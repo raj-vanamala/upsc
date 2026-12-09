@@ -1,0 +1,381 @@
+{
+ "POL-U4-001": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The everyday meaning of 'prohibition' (stopping someone from doing something) makes (a) and (d) attractive: prohibiting an officer or the government. As a writ, prohibition lies only against judicial and quasi-judicial bodies. Against an officer you'd seek mandamus or certiorari-type relief, not prohibition. (b) is a pun on liquor 'Prohibition'.",
+   "concept": "Prohibition is issued by a higher court to a lower court or tribunal to stop proceedings in excess of jurisdiction, before the decision. Certiorari is issued after the decision, to quash it. Neither lies against the legislature or private bodies.",
+   "approach": "Write the 'target' of each writ: habeas corpus (any detainer, public or private), mandamus (public official/body), prohibition and certiorari (judicial/quasi-judicial bodies), quo warranto (holder of a public office).",
+   "tip": "Writ questions test the target and timing. Prohibition is preventive (during), certiorari is curative (after)."
+  }
+ },
+ "POL-U4-002": {
+  "fix": {
+   "theme": "Federalism & Centre-State Relations"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Both statements are true, so the trap lies in the explanation step. Many choose (b), thinking the 'real reason' is the Seventh Schedule (Prisons, State List Entry 4), not a colonial Act. The Prisons Act 1894 did place prisons under provincial governments, and that administrative structure continues. UPSC's key treats II as explaining I.",
+   "concept": "Prisons are a State subject (List II, Entry 4). States frame their own prison manuals under the Prisons Act 1894. The Model Prisons Act 2023 was drafted by MHA for states to adopt.",
+   "approach": "In I-II questions, if both are true, ask whether II answers 'why is I true?'. Here II (the law placed prisons with provinces) directly explains I (states manage prisons).",
+   "tip": "Prisons, police, public order and land are State subjects whose current set-up flows from colonial-era Acts. Recent questions link them to old Acts."
+  }
+ },
+ "POL-U4-003": {
+  "fix": {
+   "theme": "High Courts & Subordinate Courts",
+   "stem": "With reference to the writs issued by the Courts in India, consider the following statements:\n1. Mandamus will not lie against a private organisation unless it is entrusted with a public duty.\n2. Mandamus will not lie against a Company even though it may be a Government Company.\n3. Any public minded person can be a petitioner to move the Court to obtain the writ of Quo Warranto.\nWhich of the statements given above are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 2 is the disputed one. Government companies are 'State' under Art. 12, and courts have issued mandamus to them when they perform public duties, so many experts mark statement 2 false and answer (c). The source book's key is (d), following the older textbook line that mandamus does not lie against a company. Treat this as a known contested key: statements 1 and 3 are settled, and statement 2 is where the marks were lost.",
+   "concept": "Mandamus lies against public officials, public bodies, corporations, tribunals and the government. It does not lie against private individuals or bodies (unless they discharge a public duty), the President or Governors, or for enforcing a contract. Quo warranto can be sought by any person.",
+   "approach": "Statements 1 and 3 are solid, so you are choosing between (c) and (d). In the exam, when a statement depends on an unsettled legal nuance, go with the mainstream current position (government companies are 'State' → mandamus can lie), and accept that keys sometimes follow older texts.",
+   "tip": "Locus standi differs by writ. Quo warranto and habeas corpus: any person. Mandamus, certiorari and prohibition: usually the aggrieved party (relaxed by PIL)."
+  }
+ },
+ "POL-U4-004": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. Pursuant to the report of H.N. Sanyal Committee, the Contempt of Courts Act, 1971 was passed.\n2. The Constitution of India empowers the Supreme Court and the High Courts to punish for contempt of themselves.\n3. The Constitution of India defines Civil Contempt and Criminal Contempt.\n4. In India, the Parliament is vested with the powers to make laws on Contempt of Court.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "b": "1, 2 and 4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 sounds like something the Constitution would do, given that Arts. 129/215 mention contempt. The definitions of civil and criminal contempt are in the Contempt of Courts Act 1971 (s.2), not the Constitution. Constitution versus statute is the trap.",
+   "concept": "Arts. 129 and 215: SC and HCs are courts of record with power to punish for contempt. The 1971 Act (H.N. Sanyal Committee, 1961-63) defines civil contempt (wilful disobedience) and criminal contempt (scandalising, prejudicing or obstructing justice). Parliament legislates via List I Entry 77 / List III Entry 14.",
+   "approach": "For 'The Constitution defines X', the Constitution rarely defines operational terms. Definitions usually sit in statutes.",
+   "tip": "Many statements test 'Constitution vs Act': e.g. 'The Constitution defines a backward class' (no), 'The Constitution defines minority' (no)."
+  }
+ },
+ "POL-U4-005": {
+  "fix": {
+   "options": {
+    "d": "Neither 1 nor 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 1 sounds like a precise technical exclusion, but it is fabricated: Advocates Act 2020 draft proposals and debates about corporate lawyers' status are distractors. Under the Advocates Act 1961, corporate lawyers enrolled with a Bar Council remain advocates. A 'specific-sounding' detail is not the same as a true one.",
+   "concept": "Under the Advocates Act 1961 the Bar Council of India lays down standards of legal education and recognises law colleges (s.7(1)(h),(i)), alongside its other functions.",
+   "approach": "When a statement makes a fine-grained exclusion you've never read about, treat it as likely fabricated. UPSC often manufactures precise-sounding false claims.",
+   "tip": "2021-22 introduced several 'legal-system' questions (custody, parole, advocates). Read the basics of CrPC custody, parole and the Advocates Act."
+  }
+ },
+ "POL-U4-006": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 swaps the locations: judicial custody means jail (under the magistrate), police custody means the police station lock-up. The swap is easy to miss because 'custody of the magistrate… locked up' reads naturally.",
+   "concept": "CrPC s.167: police custody up to 15 days in total (within the first part of the remand period), judicial custody up to 60/90 days before a chargesheet. In judicial custody, police need the court's permission to interrogate.",
+   "approach": "Visualise where the accused physically is: police → lock-up, judicial → jail.",
+   "tip": "Watch for location or authority swaps inside a correct-sounding sentence."
+  }
+ },
+ "POL-U4-007": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 turns a discretionary benefit into a right ('cannot be denied… matter of right'). Parole is a concession, not a right, and that has been held repeatedly (e.g. State of Haryana v Mohinder Singh, 2000).",
+   "concept": "Parole and furlough are governed by State rules because prisons are a State subject. Parole is a conditional release for specific reasons and is discretionary.",
+   "approach": "When a statement upgrades a privilege to a 'right' or says it 'cannot be denied', test whether the law treats it as discretionary.",
+   "tip": "Statement 2 links to the State List: prison-related rules are State rules. Same logic as POL-U4-002 (2023)."
+  }
+ },
+ "POL-U4-008": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 2 tempts doubt because Art. 137 explicitly gives the SC review power and there is no matching article for HCs. HCs do review their own judgements as courts of record (Art. 215) and under CPC Order 47 / their writ jurisdiction, so statement 2 is true on the law and the answer is (c). The source book printed (a). This app uses (c); check UPSC's final key if you need certainty.",
+   "concept": "Art. 128: the CJI, with the President's prior consent, may request a retired SC judge (or a retired HC judge qualified for the SC) to sit and act as an SC judge. HCs as courts of record have inherent power to review their own judgements.",
+   "approach": "Don't infer 'no power' from 'no explicit article'. Courts of record have inherent powers.",
+   "tip": "Ad hoc judges (Art. 127) are serving HC judges brought in for quorum, while Art. 128 covers retired judges. UPSC pairs these."
+  },
+  "fix": {
+   "answer": "c"
+  }
+ },
+ "POL-U4-009": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. The motion to impeach a Judge of the Supreme Court of India cannot be rejected by the Speaker of the Lok Sabha as per the Judges (Inquiry) Act, 1968.\n2. The Constitution of India defines and gives details of what constitutes 'incapacity and proved misbehaviour' of the Judges of the Supreme Court of India.\n3. The details of the process of impeachment of the Judges of the Supreme Court of India are given in the Judges (Inquiry) Act, 1968.\n4. If the motion for the impeachment of a Judge is taken up for voting, the law requires the motion to be backed by each House of the Parliament and supported by a majority of total membership of that House and by not less than two-thirds of total members of that House present and voting.\nWhich of the statements given above is/are correct?",
+   "year": 2019,
+   "examTag": "UPSC CSE Pre 2019"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 1 sounds like a protection of the process (the Speaker is neutral), but the Act lets the Speaker or Chairman admit or refuse the motion. Statement 2 is again the 'Constitution defines' trap: it doesn't define 'proved misbehaviour'.",
+   "concept": "Art. 124(4)-(5) plus the Judges (Inquiry) Act 1968: notice signed by 100 LS or 50 RS members; Speaker/Chairman may admit or reject; three-member inquiry committee; then a special majority (majority of total membership plus two-thirds of present and voting) in each House in the same session; then the President's order.",
+   "approach": "Statements 2 and 3 are linked: if the details are in the Act (3), they're not in the Constitution (2). That eliminates options with both.",
+   "tip": "'The Constitution defines…' has been false in most recent polity questions. Default to scepticism."
+  }
+ },
+ "POL-U4-010": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) tempts because separation of powers is a basic-structure value, and (d) because it is often described as a 'convention'. The text that enjoins it is Art. 50, a DPSP.",
+   "concept": "Art. 50: the State shall take steps to separate the judiciary from the executive in the public services of the State. It was implemented through CrPC 1973 (separating judicial magistrates from executive magistrates).",
+   "approach": "'Enjoined by' asks for the constitutional source that commands it.",
+   "tip": "Same Art. 50 fact reappears in 2025 (POL-U2-001, pair I)."
+  }
+ },
+ "POL-U4-011": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Both statements claim the Constitution expressly provides something. 'Basic structure' is a judicial doctrine (Kesavananda), and the term 'judicial review' appears nowhere in the text; it flows from Arts. 13, 32, 226 and 136. Statement 2's purpose-language sounds so correct that people tick it.",
+   "concept": "Neither 'basic structure' nor 'judicial review' is defined or named in the Constitution. Judicial review is implied, and the basic structure is judge-made.",
+   "approach": "Read 'The Constitution of India provides for X' literally: is the phrase or mechanism in the text? Both fail.",
+   "tip": "Third occurrence of 'Constitution defines/provides' (see U4-004, U4-009). It is a deliberate UPSC pattern in 2020-22."
+  }
+ },
+ "POL-U4-012": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2020",
+   "year": 2020,
+   "theme": "High Courts & Subordinate Courts",
+   "stem": "In India, Legal Services Authorities provide free legal services to which of the following type of citizens?\n1. Person with an annual income of less than Rs 1,00,000\n2. Transgender with an annual income of less than Rs 2,00,000\n3. Member of Other Backward Classes (OBC) with an annual income of less than Rs 3,00,000\n4. All Senior Citizens\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statements 3 and 4 extend eligibility to two groups that sound deserving (OBCs, senior citizens). Under s.12 of the Legal Services Authorities Act, SC/ST, women, children, the disabled and others qualify regardless of income, but OBCs and senior citizens are not categorical beneficiaries (senior citizens only under some State rules, with income limits).",
+   "concept": "Legal Services Authorities Act 1987 s.12: SC/ST, victims of trafficking or begar, women and children, persons with disabilities, victims of disaster, industrial workmen, persons in custody, and persons below the income ceiling (central: Rs 1 lakh earlier, revised later; transgender persons up to Rs 2 lakh under NALSA guidelines).",
+   "approach": "Spot 'All' in statement 4. Blanket categories are rarely given free legal aid without an income or vulnerability test.",
+   "tip": "Free legal aid is Art. 39A (DPSP, 42nd Amendment) and has been read into Art. 21 (Hussainara Khatoon 1979)."
+  }
+ },
+ "POL-U4-013": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Both statements use 'No… shall' or 'cannot', which are absolutes. Statement 2 tempts because amendments are an exercise of 'constituent power', which some think courts can't touch. After Kesavananda, amendments can be struck down for violating the basic structure (e.g. the 99th Amendment/NJAC in 2015).",
+   "concept": "HCs can declare central laws unconstitutional (Arts. 226, 13), and the 42nd Amendment's Art. 226A restriction was repealed by the 43rd. The SC reviews constitutional amendments on the basic-structure test.",
+   "approach": "Two absolute negative statements about judicial power in India usually means 'Neither'. Judicial review is basic structure.",
+   "tip": "Know the amendments struck down: 39th (Indira Gandhi v Raj Narain, clause 4), 42nd (s.4 and 55, Minerva Mills), 99th (NJAC)."
+  }
+ },
+ "POL-U4-014": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 swaps the amendment number. It was the 39th Amendment (1975) that placed the election of the PM and Speaker beyond judicial review (Art. 329A), and the 44th removed it. Students remember '44th + PM election' together and mix up the direction.",
+   "concept": "39th (1975): Art. 329A insulated elections of the PM and Speaker, after the Allahabad HC set aside Indira Gandhi's election. Indira Gandhi v Raj Narain struck down clause (4). The 44th (1978) omitted Art. 329A. The 99th (NJAC) was struck down in SC Advocates-on-Record Assn. (2015).",
+   "approach": "Use the 42nd-44th pattern: the 44th undoes Emergency-era excesses, so it would not create a protection for the PM.",
+   "tip": "Amendment-direction traps (who added, who removed) are high-yield. Make an 'added by / removed by' table."
+  }
+ },
+ "POL-U4-015": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b) 'question the wisdom' is the classic overreach. Courts review legality, not policy wisdom. (c) describes a pre-enactment review, which India doesn't have except via Art. 143 advisory references. (d) is review of judgement (Art. 137).",
+   "concept": "Judicial review is the power to examine the constitutionality of legislative enactments and executive orders of Centre and States and strike down violations.",
+   "approach": "Separate the three meanings of 'review': of laws (judicial review), of own judgements (Art. 137 review), and pre-enactment (not in India).",
+   "tip": "'Wisdom', 'desirability' and 'policy merits' are not justiciable. Any option giving courts that power is wrong."
+  }
+ },
+ "POL-U4-016": {
+  "fix": {
+   "stem": "With reference to the 'Gram Nyayalaya Act', which of the following statements is/are correct?\n1. As per the Act, Gram Nyayalayas can hear only civil cases and not criminal cases.\n2. The Act allows local social activists as mediators/reconciliators.\nSelect the correct answer using the code given below."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 uses 'only civil… not criminal', an exclusion that matches the image of 'village courts' as dispute-settlers. Gram Nyayalayas try both civil and (petty) criminal cases listed in the Schedules.",
+   "concept": "Gram Nyayalayas Act 2008: mobile courts at the intermediate panchayat level, presided over by a Nyayadhikari (a judicial officer), dealing with civil and criminal matters, encouraging conciliation, and allowing social workers to be appointed as conciliators.",
+   "approach": "'Only X, not Y' exclusions about access-to-justice institutions (Lok Adalat, Gram Nyayalaya) are usually false. These bodies are designed to be broad.",
+   "tip": "Compare with Lok Adalats (POL-U4-022, 2010), which have the same exclusion trap."
+  }
+ },
+ "POL-U4-017": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The President takes an oath to 'preserve, protect and defend the Constitution' (Art. 60), which makes (a) very tempting. 'Custodian' or 'guardian' in the judicial sense, as final interpreter, refers to the Supreme Court.",
+   "concept": "The SC is the guardian of the Constitution and protector of FRs (Art. 32) and the final interpreter. The President's oath is a political defence role.",
+   "approach": "When two options have a claim, ask who has the final say on what the Constitution means. That is the SC.",
+   "tip": "Oath wording traps: the President 'preserve, protect and defend the Constitution'; judges 'uphold the Constitution'; ministers 'bear true faith and allegiance'."
+  }
+ },
+ "POL-U4-018": {
+  "fix": {
+   "stem": "What is the provision to safeguard the autonomy of the Supreme Court of India?\n1. While appointing the Supreme Court Judges, the President of India has to consult the Chief Justice of India.\n2. The Supreme Court Judges can be removed by the Chief Justice of India only.\n3. The salaries of the Judges are charged on the Consolidated Fund of India to which the legislature does not have to vote.\n4. All appointments of officers and staffs of the Supreme Court of India are made by the Government only after consulting the Chief Justice of India.\nSelect the correct answer using the codes given below:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 4 flips who appoints. Under Art. 146, the CJI appoints SC officers and staff, not the Government after consulting the CJI. It sounds like an autonomy safeguard (consultation), but it actually describes less autonomy than the real provision.",
+   "concept": "Independence safeguards: appointment in consultation with the judiciary (collegium); removal only by Parliament through the special process (not by the CJI); salaries charged on the CFI (Art. 125); the CJI controls staff appointments (Art. 146); no discussion of judges' conduct in the legislature (Art. 121); power to punish for contempt (Art. 129).",
+   "approach": "For each statement ask 'who acts?'. Statement 2 gives the CJI removal power, and statement 4 gives the Government appointment power. Both misassign the actor.",
+   "tip": "Actor-swap is the single most common trap in judiciary statements."
+  }
+ },
+ "POL-U4-019": {
+  "fix": {
+   "options": {
+    "d": "3 and 4 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Election disputes (2) feel like 'high constitutional' matters fit for the SC's original jurisdiction. Election petitions go to High Courts under the RPA, with appeal to the SC. Centre vs UT (3) isn't a federal dispute, because a UT is not a State.",
+   "concept": "Art. 131 (exclusive original jurisdiction): disputes between Centre and States, Centre and State(s) vs other State(s), or between States, involving a legal right. It excludes disputes from pre-constitution treaties, inter-State water disputes (Art. 262) and others.",
+   "approach": "Original jurisdiction under Art. 131 = federal disputes among the units. Anything without two federal units on opposite sides is out.",
+   "tip": "Elections to President/VP go to the SC directly (Art. 71). That is an exception students often recall and wrongly generalise."
+  }
+ },
+ "POL-U4-020": {
+  "fix": {
+   "options": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "stem": "How many High Courts in India have jurisdiction over more than one State (Union Territories not included)?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Counting UTs inflates the number: Bombay covers Goa, DNH-DD; Madras covers Puducherry; Kerala covers Lakshadweep; Calcutta covers A&N. The question explicitly excludes UTs. Many count 4-5.",
+   "concept": "As of 2012, three common High Courts served more than one State: Bombay (Maharashtra, Goa), Guwahati (Assam, Nagaland, Mizoram, Arunachal) and Punjab & Haryana. Since 2019, Telangana and AP have separate HCs, and Manipur, Meghalaya and Tripura got their own HCs in 2013.",
+   "approach": "Read the exclusion in brackets first. Exclusion clauses change the answer, and they are deliberately placed in parentheses.",
+   "tip": "Counts change over time (HCs: 21 in 2012, 25 now). Answer according to the exam year."
+  }
+ },
+ "POL-U4-021": {
+  "fix": {
+   "stem": "The Supreme Court of India tenders advice to the President of India on matters of law or fact\n1. on its own initiative (on any matter of larger public interest).\n2. if he seeks such an advice.\n3. only if the matters relate to the Fundamental Rights of the citizens.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 projects suo motu activism (which the SC does in PILs) onto advisory jurisdiction. Art. 143 is reference-driven: only the President can trigger it.",
+   "concept": "Art. 143(1): any question of law or fact of public importance, where the SC may decline. Art. 143(2): disputes from pre-constitution treaties, where the SC must answer. The opinion isn't binding on the President.",
+   "approach": "Advisory jurisdiction has one door: a Presidential reference. Any other trigger is false.",
+   "tip": "Famous references: Berubari (1960), Kerala Education Bill (1958), Special Courts Bill (1978), Cauvery (1991), Ram Janmabhoomi (1993, declined), 2G/natural resources (2012)."
+  }
+ },
+ "POL-U4-022": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Each statement narrows Lok Adalats with an 'and not' exclusion: only pre-litigation (a), only civil (b), only judicial officers (c). All are false. 'None of the above' as the answer is a structural trap, because aspirants rarely choose it.",
+   "concept": "Legal Services Authorities Act 1987: Lok Adalats handle pre-litigation and pending matters, civil and compoundable criminal cases. Members include serving or retired judicial officers and other persons (social workers, lawyers). An award is deemed a civil court decree, final, with no appeal.",
+   "approach": "Three exclusions about an access-to-justice body all failing makes 'None' the answer.",
+   "tip": "In this dataset, 'None of the above' type options win less often than chance, so pick them only after positively falsifying every other option."
+  }
+ },
+ "POL-U4-023": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "(c) Replacing the parliamentary with a presidential system sounds like the most drastic change, so it 'must' violate the basic structure. The parliamentary form has not been clearly held to be basic structure, while removing equality before law from Part III would damage FR protection (Art. 14 is part of the basic structure: Indira Gandhi v Raj Narain, Minerva Mills).",
+   "concept": "Basic structure elements include the rule of law and equality (Art. 14), judicial review, federalism, secularism and democracy. Structural redesigns such as a three-tier federation or a Federal Court of Appeal don't necessarily violate it.",
+   "approach": "Choose the option that removes or weakens an enforceable fundamental guarantee. Moving Art. 14 out of Part III takes it out of Art. 32's protection.",
+   "tip": "Prefer known judicial holdings over intuition about how 'drastic' a change is."
+  }
+ },
+ "POL-U4-024": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. Justice V.R. Krishna Iyer was the Chief Justice of India.\n2. Justice V.R. Krishna Iyer is considered as one of the progenitors of Public Interest Litigation (PIL) in the Indian Judicial System.\nWhich of the statement(s) given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Krishna Iyer's stature makes statement 1 feel true. He was never CJI. P.N. Bhagwati, his co-progenitor of PIL, did become CJI, and memories blend the two.",
+   "concept": "PIL pioneers: Justices P.N. Bhagwati and V.R. Krishna Iyer (late 1970s-80s), through epistolary jurisdiction and relaxed locus standi (S.P. Gupta 1981, Hussainara Khatoon 1979).",
+   "approach": "Separate fame from office. 'Was the CJI' is a precise factual claim to verify.",
+   "tip": "Office-holder traps: 'X was the first…' or 'X was the Chairman of…' are often false attributions to famous people."
+  }
+ },
+ "POL-U4-025": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. The mode of removal of a Judge of a High Court in India is same as that of removal of a Judge of the Supreme Court.\n2. After retirement from the office, a permanent Judge of a High Court cannot plead or act in any Court or before any authority in India.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "d": "Neither 1 nor 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 applies the absolute 'any Court or before any authority' to HC judges. That rule (Art. 124(7)) is for retired SC judges, who are barred from all courts in India. Retired HC judges (Art. 220) can plead in the SC and other HCs, just not in the HC where they served.",
+   "concept": "Art. 217(1)(b): removal of HC judges is the same as for SC judges. Art. 220: post-retirement practice restriction only in the courts where the judge served permanently.",
+   "approach": "SC vs HC rules differ in retirement age (65/62), post-retirement practice and transfer. Check which rule belongs to which court.",
+   "tip": "Make an SC-HC comparison grid of about 10 items: appointment, oath, salary charged on (CFI vs Consolidated Fund of the State for salary, CFI for pension), age, removal, practice bar."
+  }
+ },
+ "POL-U4-026": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. The Parliament cannot enlarge the jurisdiction of the Supreme Court of India as its jurisdiction is limited to that conferred by the Constitution.\n2. The officers and servants of the Supreme Court and High Courts are appointed by the concerned Chief Justice and the administrative expenses are charged on the Consolidated Fund of India.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 2 is right about appointments and wrong about funds. High Court administrative expenses are charged on the Consolidated Fund of the State (Art. 229(3)), not of India. A long true clause followed by a short false one is the tail-clause trap again.",
+   "concept": "Art. 138: Parliament can enlarge SC jurisdiction on Union List matters (and others by agreement). Arts. 146/229: CJ appointments of staff; SC expenses on the CFI, HC expenses on the State's Consolidated Fund.",
+   "approach": "Split statement 2 at 'and'. Two institutions (SC, HC) and two funds means one half is likely wrong.",
+   "tip": "HC judges' salaries are charged on the State's fund, but their pensions on the CFI. A favourite fine-print fact."
+  }
+ },
+ "POL-U4-027": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The CJI (b) feels natural for 'jurisdiction of the SC'. Jurisdiction is conferred by law, and only Parliament makes law.",
+   "concept": "Art. 138(1): Parliament may by law confer further jurisdiction and powers on the SC with respect to any matter in the Union List.",
+   "approach": "Power to enlarge or create jurisdiction = legislative power = Parliament.",
+   "tip": "Same fact as POL-U4-026 statement 1. UPSC asked it twice within three years (2003, 2005)."
+  }
+ },
+ "POL-U4-028": {
+  "fix": {
+   "stem": "The concept of Public Interest Litigation originated in:",
+   "options": {
+    "b": "India"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "PIL is so associated with Indian judicial activism (Bhagwati, Krishna Iyer) that India is the tempting answer. The concept originated in the US in the 1960s (legal aid and civil rights movements).",
+   "concept": "PIL in India developed from the late 1970s. In the US it started as a 1960s movement providing representation to unrepresented interests.",
+   "approach": "'Originated' ≠ 'most developed'. Check the earliest instance.",
+   "tip": "Borrowed concepts and their origins: judicial review (US), rule of law (UK), DPSP (Ireland), concurrent list (Australia), PIL (US)."
+  }
+ },
+ "POL-U4-029": {
+  "fix": {
+   "stem": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R).\nAssertion (A): Wilful disobedience or non-compliance of Court orders and use of derogatory language about judicial behaviour amount to Contempt of Court.\nReason (R): Judicial activism cannot be practised without arming the Judiciary with punitive powers to punish contemptuous behaviour.\nIn the context of the above two statements, which one of the following is correct?",
+   "options": {
+    "d": "(A) is false but (R) is true."
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "R is a plausible-sounding claim linking contempt to activism. Contempt power exists to protect the administration of justice and the court's authority, not to enable activism. UPSC's key treats R as true but not the reason for A.",
+   "concept": "A describes civil contempt (wilful disobedience) and criminal contempt (scandalising the court). The rationale for contempt power is the dignity and authority of courts (Arts. 129/215).",
+   "approach": "Accept R as true if it is a defensible general proposition, then test the link: does activism explain why disobedience is contempt? No.",
+   "tip": "In A-R questions, a correct R that operates on a different axis (activism vs administration of justice) points to (b)."
+  }
+ },
+ "POL-U4-030": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The list of included posts is surprising (chief presidency magistrate, chief judge of small cause court), so aspirants assume those can't be district judges. Tribunals are not part of the subordinate judiciary under Art. 236.",
+   "concept": "Art. 236(a): 'district judge' includes judges of city civil courts, additional/joint/assistant district judges, chief judges of small cause courts, chief presidency magistrates, additional CPMs, sessions judges, and additional and assistant sessions judges.",
+   "approach": "In a NOT question with an unfamiliar list, look for the odd category. Tribunals are quasi-judicial bodies outside the court hierarchy.",
+   "tip": "Art. 236 definitions are a classic UPSC statement source, both for 'district judge' and 'judicial service'."
+  }
+ },
+ "POL-U4-031": {
+  "fix": {
+   "options": {
+    "a": "The writ jurisdiction of any of the other judges of the High Court"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "(b) 'Special control of the CJI' sounds hierarchical, as if the CJI supervises HC CJs. There is no such administrative hierarchy: HCs are not subordinate to the SC administratively. Administrative acts of an HC CJ are amenable to writs like any other administrative action.",
+   "concept": "An HC CJ in an administrative capacity (staff, rosters, etc.) acts as an authority whose actions are subject to judicial review under Art. 226, including by other judges of the same HC.",
+   "approach": "Separate the judicial role (immune from writs) from the administrative role (reviewable).",
+   "tip": "The SC has no administrative superintendence over HCs. HCs do have superintendence over subordinate courts (Art. 227)."
+  }
+ },
+ "POL-U4-032": {
+  "fix": {
+   "stem": "Which of the following statements regarding the Advisory Jurisdiction of the Supreme Court is correct?\n1. It is binding on the Supreme Court to give its opinion on any matter referred to it by the President.\n2. The full bench of the Supreme Court hears any reference made to it under its power of Advisory Jurisdiction.\n3. The opinion given by the Supreme Court on a reference under Advisory Jurisdiction is not binding on the government.\n4. Not more than one reference at a time can be made to the Supreme Court under its power of Advisory Jurisdiction.\nSelect the answer from the codes given below.",
+   "options": {
+    "d": "2 and 4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 sounds like constitutional duty, but under Art. 143(1) the SC may decline (as in the Ram Janmabhoomi reference, 1993). It is binding only for Art. 143(2) pre-constitution treaty disputes. Statement 4 invents a procedural limit.",
+   "concept": "Art. 145(3): references are heard by at least 5 judges (a Constitution Bench, the 'full bench' of the question). The opinion is advisory and not binding.",
+   "approach": "Lock in statement 3 (non-binding, well known). Options with 3 are (b) and (c), and the choice is between 1 and 2. Statement 1 is false (the SC can refuse), so (c).",
+   "tip": "Pair with POL-U4-021: the President-only trigger, possible refusal and non-binding opinion are the three facts that cover all advisory-jurisdiction questions."
+  }
+ }
+}

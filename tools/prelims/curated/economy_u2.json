@@ -1,0 +1,528 @@
+{
+ "ECO-U2-001": {
+  "fix": {
+   "stem": "Consider the following statements:\nStatement I: In India, income from allied agricultural activities like poultry farming and wool rearing in rural areas is exempted from any tax.\nStatement II: In India, rural agricultural land is not considered a capital asset under the provisions of the Income-tax Act, 1961.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "'Agricultural income is tax-exempt' is widely known, and the trap stretches it to allied activities. Poultry, dairy and wool rearing are not 'agricultural income' under s.2(1A), because they don't involve cultivation of land, so they are taxable. Statement II is true (s.2(14) excludes rural agricultural land from 'capital asset').",
+   "concept": "Agricultural income = rent or revenue from agricultural land, income from cultivation, and farm buildings. Allied activities (poultry, fisheries, dairy) are business income.",
+   "approach": "Test the scope of the exemption: does the activity require cultivating land? Poultry doesn't.",
+   "tip": "Scope-stretching (taking a true rule beyond its definition) is a common UPSC 2025 trap."
+  }
+ },
+ "ECO-U2-002": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy",
+   "stem": "Suppose the revenue expenditure is ₹ 80,000 crores and the revenue receipts of the Government are ₹ 60,000 crores. The Government budget also shows borrowings of ₹ 10,000 crores and interest payments of ₹ 6,000 crores. Which of the following statements are correct?\nI. Revenue deficit is ₹ 20,000 crores.\nII. Fiscal deficit is ₹ 10,000 crores.\nIII. Primary deficit is ₹ 4,000 crores.\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "People wonder whether fiscal deficit equals borrowings when revenue deficit (20,000) is larger. By definition FD = total borrowings, so 10,000. It looks inconsistent with a 20,000 RD, but only means capital receipts (disinvestment, recoveries) exceed capital expenditure.",
+   "concept": "RD = revenue expenditure − revenue receipts = 20,000. FD = borrowings and other liabilities = 10,000. PD = FD − interest = 4,000.",
+   "approach": "Use the definitions mechanically. Don't 'sanity check' against intuitions about which deficit should be bigger.",
+   "tip": "Numerical deficit questions returned in 2025 (two in one paper). Memorise the three formulas."
+  }
+ },
+ "ECO-U2-003": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy",
+   "stem": "Consider the following statements:\nI. Capital receipts create a liability or cause a reduction in the assets of the Government.\nII. Borrowings and disinvestment are capital receipts.\nIII. Interest received on loans creates a liability of the Government.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement III uses 'loans', which pattern-matches to capital receipts. Interest received is a revenue receipt: it creates neither a liability nor reduces assets.",
+   "concept": "Capital receipts create liabilities (borrowings) or reduce assets (disinvestment, loan recoveries). Revenue receipts (taxes, interest, dividends, fees) do neither.",
+   "approach": "Apply statement I's own test to statement III. Interest received doesn't create a liability.",
+   "tip": "Loan recovery = capital receipt. Interest on loans = revenue receipt. A classic pair."
+  }
+ },
+ "ECO-U2-004": {
+  "fix": {
+   "theme": "Taxation & GST",
+   "stem": "With reference to the Government of India, consider the following information:\nOrganization — Some of its functions — It works under\nI. Directorate of Enforcement — Enforcement of the Fugitive Economic Offenders Act, 2018 — Internal Security Division-I, Ministry of Home Affairs\nII. Directorate of Revenue Intelligence — Enforces the provisions of the Customs Act, 1962 — Department of Revenue, Ministry of Finance\nIII. Directorate General of Systems and Data Management — Carrying out big data analytics to assist tax officers for better policy and nabbing tax evaders — Department of Revenue, Ministry of Finance\nIn how many of the above rows is the information correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The ED investigates money laundering and fugitive offenders, which feel like internal security matters, so MHA sounds right. The ED is under the Department of Revenue, Ministry of Finance. Its function column is correct and only the ministry is swapped.",
+   "concept": "ED: PMLA, FEMA, FEOA; Dept of Revenue. DRI: Customs Act, anti-smuggling; CBIC, Dept of Revenue. DGSDM: data analytics for CBDT/CBIC.",
+   "approach": "Three-column rows have three chances of error. Check the 'works under' column separately; agencies enforcing economic laws sit under Finance.",
+   "tip": "Agency-parent table: ED, DRI, CEIB, FIU-IND → Finance; NIA, IB, NCB → Home."
+  }
+ },
+ "ECO-U2-005": {
+  "fix": {
+   "stem": "A country's fiscal deficit stands at ₹ 50,000 crores. It is receiving ₹ 10,000 crores through non-debt creating capital receipts. The country's interest liabilities are ₹ 1,500 crores. What is the gross primary deficit?",
+   "options": {
+    "a": "₹ 48,500 crores",
+    "b": "₹ 51,500 crores",
+    "c": "₹ 58,500 crores",
+    "d": "None of the above"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The ₹10,000 crores of non-debt capital receipts is a distractor. It's already inside the fiscal deficit calculation and plays no role in primary deficit. Including it gives 38,500 or 58,500.",
+   "concept": "Primary deficit = fiscal deficit − interest payments = 50,000 − 1,500 = 48,500.",
+   "approach": "Identify which given numbers the formula needs. Extra data is deliberately included.",
+   "tip": "Numerical questions often carry one irrelevant figure. Write the formula before touching the numbers."
+  }
+ },
+ "ECO-U2-006": {
+  "fix": {
+   "stem": "Which of the following statements with regard to recommendations of the 15th Finance Commission of India are correct?\nI. It has recommended grants of ₹ 4,800 crores from the year 2022-23 to the year 2025-26 for incentivizing States to enhance educational outcomes.\nII. 45% of the net proceeds of Union taxes are to be shared with States.\nIII. ₹ 45,000 crores are to be kept as performance-based incentive for all States for carrying out agricultural reforms.\nIV. It reintroduced tax effort criteria to reward fiscal performance.\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "I, II and III",
+    "b": "I, II and IV",
+    "c": "I, III and IV",
+    "d": "II, III and IV"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "45% (II) is a near-miss of 41%, and the '45,000' in statement III primes '45' as a recurring true number. The devolution share was 41% (42% minus about 1% for the J&K/Ladakh UTs).",
+   "concept": "15th FC (N.K. Singh) 2021-26: 41% vertical devolution. Criteria: income distance 45%, population 15%, area 15%, forest and ecology 10%, demographic performance 12.5%, tax effort 2.5%. Sector grants include education and agri reforms.",
+   "approach": "Lock the headline number (41%), which removes options (a), (b) and (d).",
+   "tip": "Finance Commission headline numbers: 13th 32%, 14th 42%, 15th 41%. The 16th (Panagariya) covers 2026-31."
+  }
+ },
+ "ECO-U2-007": {
+  "fix": {
+   "theme": "Infrastructure, Energy & Transport",
+   "stem": "Consider the following activities:\nI. Production of crude oil\nII. Refining, storage and distribution of petroleum\nIII. Marketing and sale of petroleum products\nIV. Production of natural gas\nHow many of the above activities are regulated by the Petroleum and Natural Gas Regulatory Board in our country?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The board's name covers 'Petroleum and Natural Gas', so you'd expect it to regulate everything including production. PNGRB regulates the downstream (refining, storage, distribution, marketing). Upstream exploration and production falls under DGH and the Ministry.",
+   "concept": "PNGRB Act 2006: downstream activities including pipelines, city gas distribution and marketing. Upstream: Directorate General of Hydrocarbons.",
+   "approach": "Separate upstream (production) from downstream (everything after). Regulators named after an industry often cover only part of it.",
+   "tip": "Name ≠ scope traps: PNGRB (downstream only), FSSAI (not alcohol licensing), TRAI (not broadcasting content)."
+  }
+ },
+ "ECO-U2-008": {
+  "fix": {
+   "stem": "Consider the following:\n1. Demographic performance\n2. Forest and ecology\n3. Governance reforms\n4. Stable government\n5. Tax and fiscal efforts\nFor the horizontal tax devolution, the Fifteenth Finance Commission used how many of the above as criteria other than population, area and income distance?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Governance reforms' and 'stable government' sound like reasonable performance criteria, especially since the 15th FC emphasised performance. They aren't devolution criteria; some reforms were tied to grants or borrowing, not to the formula.",
+   "concept": "15th FC criteria: income distance, population (2011), area, forest and ecology, demographic performance, tax and fiscal effort.",
+   "approach": "Memorise the six-criterion formula and count the matches: 1, 2 and 5 make three.",
+   "tip": "Same Finance Commission as ECO-U2-006. UPSC asked it in 2023 and 2025."
+  }
+ },
+ "ECO-U2-009": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(a) and (b) describe ordinary cross-border taxation (or double taxation). The 'indirect transfer' controversy (the Vodafone case, the 2012 retrospective amendment) is about offshore share transfers that derive value from Indian assets.",
+   "concept": "Indirect transfer: a foreign company's shares change hands abroad, but the value comes from Indian assets. India taxes it under s.9(1)(i) Explanation 5 (2012). The retrospective element was repealed by the Taxation Laws (Amendment) Act 2021.",
+   "approach": "'Indirect' means the Indian asset isn't transferred directly but through foreign shares.",
+   "tip": "Vodafone (2012 SC), Cairn and the 2021 repeal are a frequent current-affairs to economics link."
+  }
+ },
+ "ECO-U2-010": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy",
+   "stem": "With reference to the expenditure made by an organisation or a company, which of the following statements is/are correct?\n1. Acquiring new technology is capital expenditure.\n2. Debt financing is considered capital expenditure, while equity financing is considered revenue expenditure.\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 confuses financing (how money is raised) with expenditure (how it is spent). Neither debt nor equity financing is an expenditure.",
+   "concept": "Capital expenditure creates long-term assets (technology, plant). Revenue expenditure is recurring operating cost. Debt and equity are sources of funds.",
+   "approach": "Category error: 'financing' can't be 'expenditure'.",
+   "tip": "Category-error statements, mixing two different accounting axes, are a UPSC favourite."
+  }
+ },
+ "ECO-U2-011": {
+  "fix": {
+   "stem": "With reference to the Indian economy, consider the following statements:\n1. A share of the household financial savings goes towards government borrowings.\n2. Dated securities issued at market-related rates in auctions form a large component of internal debt.\nWhich of the above statements is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 sounds indirect (households save in banks, not in government bonds), but banks, LIC, PFs and small savings all invest heavily in G-secs, so household savings finance the government.",
+   "concept": "Internal debt is mostly dated G-secs auctioned by the RBI. The NSSF (small savings) also lends to government.",
+   "approach": "Follow the money: household → bank/insurer → G-sec (SLR).",
+   "tip": "SLR is the institutional channel linking household savings to government debt."
+  }
+ },
+ "ECO-U2-012": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a), (b) and (c) are real consequences of black money, and they are vivid. The government's main worry is revenue loss through tax evasion, its fiscal impact.",
+   "concept": "Black money is unaccounted income that escapes tax and distorts the economy.",
+   "approach": "'Main cause of worry to the Government' points to the government's own interest, revenue.",
+   "tip": "Perspective-specific questions ('to the Government', 'for farmers') narrow the answer to that actor's interest."
+  }
+ },
+ "ECO-U2-013": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Art. 112 governs the annual budget, so a budget-adjacent document feels constitutional. The Macro-Economic Framework Statement is a statutory requirement of FRBM 2003.",
+   "concept": "FRBM s.3: the Medium-term Fiscal Policy Statement, Fiscal Policy Strategy Statement and Macro-economic Framework Statement are laid with the budget.",
+   "approach": "Constitutional budget documents: AFS, Demands for Grants, Appropriation and Finance Bills. Everything else is statutory or conventional.",
+   "tip": "Also asked in the polity unit (POL-U9-014). Same question, cross-listed."
+  }
+ },
+ "ECO-U2-014": {
+  "fix": {
+   "theme": "Balance of Payments & Forex Reserves",
+   "options": {
+    "d": "1, 2 and 3"
+   },
+   "answer": "a"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 3 (full capital account convertibility) increases exposure to sudden capital flight, the opposite of immunity. Statement 2 (more foreign banks) also raises exposure, because foreign banks transmit global shocks into India. Only not depending on short-term foreign borrowing reduces vulnerability. The source book is inconsistent here: it keys this question (b) in one chapter and (a) in another, with an explanation that supports (a).",
+   "concept": "Crisis immunity comes from low short-term external debt, adequate reserves and capital controls. India weathered 2008 partly thanks to limited convertibility.",
+   "approach": "Ask whether each measure reduces or increases exposure to global shocks. Only statement 1 reduces it.",
+   "tip": "'Most likely to give immunity' is a judgement question. Statement 1 is certain, and statements 2-3 are where keys diverge."
+  }
+ },
+ "ECO-U2-015": {
+  "fix": {
+   "theme": "Banking System & NPAs",
+   "stem": "With reference to the governance of public sector banking in India, consider the following statements:\n1. Capital infusion into public sector banks by the Government of India has steadily increased in the last decade.\n2. To put the public sector banks in order, the merger of associate banks with the parent State Bank of India has been affected.\nWhich of the statements given above is/are correct?",
+   "answer": "b",
+   "explanation": "Statement 1 is incorrect: capital infusion into public sector banks has fluctuated year to year and has not increased steadily. Statement 2 is correct: the five associate banks and Bharatiya Mahila Bank were merged with SBI in April 2017 to strengthen public sector banking."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Steadily increased in the last decade' is a trend claim, and trend claims are almost always false because real data fluctuates. Recapitalisation came in lumpy tranches (Indradhanush 2015, the 2017 recap bonds).",
+   "concept": "The SBI associates' merger (2017) was followed by the 2019-20 mega mergers (10 PSBs into 4).",
+   "approach": "Any 'steadily increased/decreased over a decade' statement deserves scepticism.",
+   "tip": "Trend absolutes appear also in ECO-U2-020 (tax/GDP, fiscal deficit 'steadily')."
+  }
+ },
+ "ECO-U2-016": {
+  "fix": {
+   "theme": "Micro Concepts: Demand, Supply & Markets",
+   "options": {
+    "b": "the opportunity cost is ignored.",
+    "c": "the opportunity cost is transferred from the consumers of the product to the tax-paying public."
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Free' feels like zero cost (a). Resources still have alternative uses, so the cost is borne by whoever funds the government: taxpayers. (d) says 'the Government', but government money is taxpayers' money.",
+   "concept": "Opportunity cost never disappears; it shifts. 'There's no such thing as a free lunch.'",
+   "approach": "Trace who ultimately pays.",
+   "tip": "(c) vs (d) tests whether you see government as an intermediary."
+  }
+ },
+ "ECO-U2-017": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 1: the Equalisation Levy was introduced through the Finance Act 2016 as a standalone levy, outside the Income Tax Act, which is why DTAA credit doesn't apply. Statement 2 follows: since it isn't an income tax, foreign firms can't claim treaty credit.",
+   "concept": "Equalisation Levy: 6% on online advertising (2016) and 2% on e-commerce (2020, abolished 2024). It taxes digital firms without a physical presence.",
+   "approach": "Both statements depend on one fact: the levy sits outside the Income Tax Act. Know that, and both are false.",
+   "tip": "Linked statements (2 depends on 1) usually share a truth value."
+  }
+ },
+ "ECO-U2-018": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "'Processed and canned' fish sounds like basic food, but processing and packaging take it out of the exemption. Hulled cereals and cooked eggs are still 'unprocessed' enough; newspapers are exempt even with ads.",
+   "concept": "GST exemptions cover fresh or unprocessed food items, printed books and newspapers, and health and education services.",
+   "approach": "Rule of thumb: processing or branding plus packaging means taxable.",
+   "tip": "GST rate-schedule questions test the processing threshold."
+  }
+ },
+ "ECO-U2-019": {
+  "fix": {
+   "stem": "What is/are the most likely advantages of implementing 'Goods and Services Tax (GST)'?\n1. It will replace multiple taxes collected by multiple authorities and will thus create a single market in India.\n2. It will drastically reduce the 'Current Account Deficit' of India and will enable it to increase its foreign exchange reserves.\n3. It will enormously increase the growth and size of economy of India and will enable it to overtake China in the near future.\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statements 2 and 3 use hyperbole ('drastically', 'enormously', 'overtake China'). Exaggerated benefits are almost always false.",
+   "concept": "GST's main benefits: one nation one tax, removing cascading, a common market, and easier compliance.",
+   "approach": "Strike out statements with intensifiers like 'drastically' or 'enormously'.",
+   "tip": "Intensifier words are UPSC's signal of overclaim. In this dataset, 'drastically' statements are false every time."
+  }
+ },
+ "ECO-U2-020": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Two 'steadily increased' trend claims. Both ratios fluctuated through 2007-2017 (fiscal deficit peaked in 2009-10, then fell).",
+   "concept": "Tax/GDP: about 10-11% (Centre). Fiscal deficit: 6.5% (2009-10) down to 3.5% (2016-17).",
+   "approach": "'Steadily' over a decade is rarely true of macro ratios.",
+   "tip": "Same trend trap as ECO-U2-015."
+  }
+ },
+ "ECO-U2-021": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Students recall 'capital budget = asset creation' and miss that it also includes capital receipts (loans received) and capital payments (loans given).",
+   "concept": "Capital budget: capital receipts (borrowings, loan recoveries, disinvestment) and capital expenditure (assets, loans and advances to States/PSUs).",
+   "approach": "Capital budget covers both sides: receipts and payments.",
+   "tip": "Loans given to States are capital expenditure, and loans received are capital receipts."
+  }
+ },
+ "ECO-U2-022": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2016",
+   "year": 2016,
+   "theme": "RBI & Monetary Policy",
+   "stem": "With reference to 'Financial Stability and Development Council', consider the following statements:\n1. It is an organ of NITI Aayog.\n2. It is headed by the Union Finance Minister.\n3. It monitors macroprudential supervision of the economy.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "NITI Aayog is the go-to answer for 'apex coordination body', but FSDC (2010) is a Finance Ministry body chaired by the FM, with the RBI, SEBI, IRDAI and PFRDA heads as members.",
+   "concept": "FSDC: financial stability, macroprudential supervision, inter-regulatory coordination, financial literacy and inclusion. Set up on the Raghuram Rajan Committee's recommendation.",
+   "approach": "Financial-sector bodies sit with the Finance Ministry or RBI, not NITI.",
+   "tip": "FSDC sub-committee is chaired by the RBI Governor. A common follow-up statement."
+  }
+ },
+ "ECO-U2-023": {
+  "fix": {
+   "stem": "With reference to the Fourteenth Finance Commission, which of the following statements is/are correct?\n1. It has increased the share of States in the central divisible pool from 32 percent to 42 percent.\n2. It has made recommendations concerning sector-specific grants.\nSelect the correct answer using the code given below.",
+   "options": {
+    "c": "Both 1 and 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Finance Commissions usually give sector grants, so 2 feels true. The 14th FC (Y.V. Reddy) deliberately did not recommend sector-specific grants; it raised untied devolution to 42% instead.",
+   "concept": "14th FC (2015-20): 42% devolution, grants only for local bodies, disaster relief and revenue deficits.",
+   "approach": "Know the 14th FC's philosophy: more untied money, fewer conditional grants.",
+   "tip": "The 15th FC brought sector-specific grants back (ECO-U2-006)."
+  }
+ },
+ "ECO-U2-024": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "A falling tax/GDP ratio doesn't say anything about income distribution (statement 2). That depends on progressivity, not the level of collection.",
+   "concept": "Tax/GDP falls with slowing growth, tax cuts, poor compliance, or a shift to untaxed sectors.",
+   "approach": "Ask whether the indicator measures distribution. Tax/GDP is a level, not a distribution, indicator.",
+   "tip": "Know what each ratio measures: Gini (distribution), tax/GDP (fiscal capacity), ICOR (efficiency)."
+  }
+ },
+ "ECO-U2-025": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Expanding industries (4) feels pro-revenue in the long run, but in the near term budgetary support widens the deficit. New welfare schemes (2) obviously add spending.",
+   "concept": "Deficit reduction: cut revenue expenditure, rationalise subsidies, raise revenue.",
+   "approach": "Classify each as reducing spending or raising revenue versus adding spending.",
+   "tip": "Direction-of-effect classification, the same as ECO-U1-007."
+  }
+ },
+ "ECO-U2-026": {
+  "fix": {
+   "stem": "With reference to Union Budget, which of the following is/are covered under Non-Plan Expenditure?\n1. Defence expenditure\n2. Interest payments\n3. Salaries and pensions\n4. Subsidies\nSelect the correct answer using the code given below."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Defence capital spending sounds 'developmental' (plan), but defence was entirely non-plan. The Plan/Non-Plan distinction was abolished in 2017-18 (Rangarajan Committee).",
+   "concept": "Non-Plan: interest, defence, subsidies, salaries, pensions, grants to States. Now replaced by the revenue/capital classification.",
+   "approach": "Obligatory and maintenance expenditure was non-plan.",
+   "tip": "Outdated-concept alert: Plan/Non-Plan no longer exists in Indian budgets (since 2017)."
+  }
+ },
+ "ECO-U2-027": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(c) and (d) are external-sector problems; deficit financing is domestic money creation or borrowing to fund spending.",
+   "concept": "Deficit financing (in the Indian planning sense: borrowing from the RBI or printing) funded development expenditure in the plan era.",
+   "approach": "Purpose of deficit financing in the plan era = development.",
+   "tip": "Automatic monetisation (ad hoc T-bills) ended in 1997."
+  }
+ },
+ "ECO-U2-028": {
+  "fix": {
+   "theme": "Taxation & GST"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Increased sales (1) raise profits (revenue/income), not capital gains. Capital gains arise from appreciation of capital assets.",
+   "concept": "Capital gain = sale price − purchase price of a capital asset (property, shares, art).",
+   "approach": "Separate income from operations (sales) from asset appreciation.",
+   "tip": "Rural agricultural land isn't a capital asset (see ECO-U2-001)."
+  }
+ },
+ "ECO-U2-029": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) adds 'demand surge caused by rapid growth', but stimulus is used when growth is weak. (c) and (d) are sector-specific actions.",
+   "concept": "Fiscal stimulus: tax cuts or spending increases to boost aggregate demand (e.g. 2008-09).",
+   "approach": "Stimulus = boost economic activity. Pick the general option.",
+   "tip": "Pair with ECO-U2-033 (stimulus components)."
+  }
+ },
+ "ECO-U2-030": {
+  "fix": {
+   "theme": "Industry, Manufacturing & MSMEs",
+   "stem": "Why is the Government of India disinvesting its equity in the Central Public Sector Enterprises (CPSEs)?\n1. The Government intends to use the revenue earned from the disinvestment mainly to pay back the external debt.\n2. The Government no longer intends to retain the management control of the CPSEs.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 confuses disinvestment with privatisation. In 2011 policy, disinvestment kept at least 51% and management control with the government. Statement 1 wrongly earmarks proceeds for external debt; they went to the National Investment Fund and social sector.",
+   "concept": "Disinvestment = selling minority stakes. Strategic sale = transferring management control (e.g. Air India 2021).",
+   "approach": "Distinguish disinvestment from strategic disinvestment.",
+   "tip": "Policy evolved: NIF (2005), DIPAM (2016), new PSE policy (2021, strategic vs non-strategic sectors)."
+  }
+ },
+ "ECO-U2-031": {
+  "fix": {
+   "stem": "What is the difference between 'vote-on-account' and 'interim budget'?\n1. The provision of a 'vote-on-account' is used by a regular Government, while an 'interim budget' is a provision used by a caretaker Government.\n2. A 'vote-on-account' only deals with the expenditure in Government's budget, while an 'interim budget' includes both expenditure and receipts.\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 invents a regular-vs-caretaker split. Either government can use either device. The real difference is scope (statement 2).",
+   "concept": "Vote on account (Art. 116): advance grant for expenditure for part of a year. Interim budget: a full statement of receipts and expenditure, usually in election years.",
+   "approach": "Look for the scope difference, which is the defining one.",
+   "tip": "Art. 116 also covers votes of credit and exceptional grants."
+  }
+ },
+ "ECO-U2-032": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Department of Revenue and Department of Expenditure sound budget-centric. The Budget Division is in the Department of Economic Affairs.",
+   "concept": "DEA (Budget Division) prepares the Union Budget.",
+   "approach": "Budget = DEA.",
+   "tip": "Same question in the polity unit (POL-U6-034)."
+  }
+ },
+ "ECO-U2-033": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy",
+   "stem": "Consider the following actions by the government:\n1. Cutting the tax rates\n2. Increasing the government spending\n3. Abolishing the subsidies\nIn the context of economic recession, which of the above actions can be considered a part of the 'fiscal stimulus' package?",
+   "options": {
+    "d": "1, 2 and 3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Abolishing subsidies reduces spending, which is contractionary. It sneaks in as 'reform' but is the opposite of stimulus.",
+   "concept": "Stimulus: tax cuts and more spending.",
+   "approach": "Direction-of-effect test.",
+   "tip": "Same as ECO-U1-007."
+  }
+ },
+ "ECO-U2-034": {
+  "fix": {
+   "stem": "Consider the following:\n1. Encouraging Foreign Direct Investment inflows\n2. Privatization of higher educational institutions\n3. Down-sizing of bureaucracy\n4. Selling/offloading the shares of Public Sector Undertakings\nWhich of the above can be used as measures to control the fiscal deficit in India?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "FDI (1) brings foreign capital but no government revenue, so it doesn't directly cut the fiscal deficit. Privatising higher education (2) reduces subsidy outlays, which is why the key includes it, though many argue (d) 3 and 4 only. The book key is (b).",
+   "concept": "Fiscal deficit falls with lower expenditure (downsizing, reduced subsidies to institutions) and higher non-debt receipts (disinvestment).",
+   "approach": "Ask whether each item changes government receipts or expenditure directly. FDI doesn't.",
+   "tip": "Contested key. Statements 3 and 4 are certain; statement 2 is the swing."
+  }
+ },
+ "ECO-U2-035": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Securities Transaction Tax is collected at the time of a transaction, which feels like an indirect tax (like a sales tax). It is classified as direct because it is levied on the investor's transaction income.",
+   "concept": "Direct taxes (CBDT): income, corporation, FBT (abolished 2009), interest tax, STT, wealth tax (abolished 2015).",
+   "approach": "Classify by administering board: CBDT = direct, CBIC = indirect. STT is administered by CBDT.",
+   "tip": "Admin-agency rule resolves most direct/indirect classification puzzles."
+  }
+ },
+ "ECO-U2-036": {
+  "fix": {
+   "theme": "Banking System & NPAs"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The First Five-Year Plan (1951) feels like the earliest event of independent India's economy. The Banking Regulation Act (1949) came earlier.",
+   "concept": "Timeline: BR Act 1949, 1st Plan 1951, SBI nationalised 1955, life insurance nationalised 1956 (LIC), general insurance 1972.",
+   "approach": "Put each event on a year line.",
+   "tip": "Chronology questions: anchor with RBI nationalisation in 1949, the same year as the BR Act."
+  }
+ },
+ "ECO-U2-037": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy",
+   "stem": "Match List I with List II and select the correct answer using the codes given below the lists:\nList I (Term)\nA. Fiscal deficit\nB. Budget deficit\nC. Revenue deficit\nD. Primary deficit\nList II (Explanation)\n1. Excess of Total Expenditure over Total Receipts\n2. Excess of Revenue Expenditure over Revenue Receipts\n3. Excess of Total Expenditure over Total Receipts less borrowings\n4. Excess of Total Expenditure over Total Receipts less borrowings and Interest Payments\nCode: A B C D",
+   "options": {
+    "a": "3 1 2 4",
+    "b": "4 3 2 1",
+    "c": "1 3 2 4",
+    "d": "3 1 4 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Budget deficit (1) and fiscal deficit (3) differ only by 'less borrowings', so (c) swaps them. Students who think 'fiscal deficit = total expenditure − total receipts' fall for it, forgetting that receipts include borrowings.",
+   "concept": "FD = TE − (TR − borrowings). BD = TE − TR. RD = RE − RR. PD = FD − interest.",
+   "approach": "Revenue deficit is unique (matches 2), which eliminates (d). Then distinguish fiscal from budget using 'less borrowings'.",
+   "tip": "'Budget deficit' is an older concept; India stopped using it after 1997-98."
+  }
+ },
+ "ECO-U2-038": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Wealth tax (abolished 2015) might be mistaken for indirect because it's on assets, not income. It was direct.",
+   "concept": "Indirect: customs, excise (now mostly GST). Direct: corporation, income, wealth.",
+   "approach": "Ask whether the burden can be shifted to someone else. Customs and excise can be.",
+   "tip": "Same direct/indirect logic as ECO-U2-035."
+  }
+ },
+ "ECO-U2-039": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(b) 'keeps all proceeds' tempts because income tax is a Union List tax. Under Art. 270 it's part of the divisible pool shared with States.",
+   "concept": "Art. 270: taxes in the Union List (except cesses, surcharges, Art. 268/269) are shared via the Finance Commission.",
+   "approach": "Know the divisible pool: excludes cesses and surcharges.",
+   "tip": "Cess and surcharge growth reduces States' share, a current policy debate."
+  }
+ },
+ "ECO-U2-040": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The RBI publishes many economic reports (Annual Report, Monetary Policy Report). The Economic Survey is the Finance Ministry's (DEA, Chief Economic Adviser).",
+   "concept": "Economic Survey: DEA/CEA, released a day before the Budget.",
+   "approach": "Survey = Finance Ministry.",
+   "tip": "Since 2015-16, it is sometimes in two volumes."
+  }
+ },
+ "ECO-U2-041": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Mixed options (b, d) seem 'balanced'. Redistribution needs both sides progressive: tax the rich more and spend more on the poor.",
+   "concept": "Progressive taxation (rates rise with income) plus progressive expenditure (benefits concentrated on the poor).",
+   "approach": "Both instruments must point the same way.",
+   "tip": "Same 'consistent direction' logic as fiscal stimulus questions."
+  }
+ },
+ "ECO-U2-042": {
+  "fix": {
+   "options": {
+    "d": "is levied by the Union and belongs to it exclusively"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Today corporation tax is part of the divisible pool shared with States (after the 80th Amendment, 2000), so modern readers pick (c). In 1995 it belonged exclusively to the Union. The question is time-bound.",
+   "concept": "Before 2000: only income tax and some excise were shared. After the 80th Amendment: all Union taxes (with exceptions) are in the divisible pool.",
+   "approach": "Answer for the exam year (1995).",
+   "tip": "Same time-anchoring logic as POL-U9-023 and POL-U2-036."
+  }
+ }
+}

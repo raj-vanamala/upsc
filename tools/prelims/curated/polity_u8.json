@@ -1,0 +1,234 @@
+{
+"POL-U8-001": {
+ "fix": {"stem": "Consider the following statements about Lokpal:\nI. The power of Lokpal applies to public servants of India, but not to the Indian public servants posted outside India.\nII. The Chairperson or a Member shall not be a Member of the Parliament or a Member of the Legislature of any State or Union Territory, and only the Chief Justice of India, whether incumbent or retired, has to be its Chairperson.\nIII. The Chairperson or a Member shall not be a person of less than forty-five years of age on the date of assuming office as the Chairperson or Member, as the case may be.\nIV. Lokpal cannot inquire into the allegations of corruption against a sitting Prime Minister of India.\nWhich of the statements given above is/are correct?", "options": {"a": "III only", "b": "II and III", "c": "I and IV", "d": "None of the above statements is correct"}},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement II starts with a true clause (no legislators) and ends with 'only the CJI… has to be Chairperson'. The Chairperson can be a former CJI, a former SC judge, or an eminent person. Statement IV is a half-truth: the PM is covered, with restrictions (no inquiry into international relations, security or atomic energy, and approval by a two-thirds full bench).",
+  "concept": "Lokpal Act 2013: Chairperson plus up to 8 members (half judicial; at least 50% from SC/ST/OBC/minorities/women); minimum age 45; covers the PM with safeguards and public servants in India and abroad.",
+  "approach": "Two-clause statements: test the second clause. Statements about the PM's immunity: check for 'with restrictions' versus 'cannot'.",
+  "tip": "Lokpal's first Chairperson was Justice P.C. Ghose (2019), a former SC judge, not a CJI. That alone falsifies statement II."
+ }
+},
+"POL-U8-002": {
+ "fix": {"theme": "Statutory & Executive Bodies"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'Military command over the three Service Chiefs' (2) sounds like the natural power of a chief of chiefs. The CDS was deliberately created without operational command over the Service Chiefs. He is first among equals and the PMA.",
+  "concept": "The CDS (2019) heads the Department of Military Affairs as Secretary, is the Permanent Chairman of COSC, the Principal Military Adviser to the RM on tri-service matters, and the military adviser to the Nuclear Command Authority.",
+  "approach": "Separate advisory and coordinating roles from command.",
+  "tip": "Theatre-command reforms are pending. Future questions may test 'jointness' functions."
+ }
+},
+"POL-U8-003": {
+ "fix": {"stem": "Consider the following organizations/bodies in India:\n1. The National Commission for Backward Classes\n2. The National Human Rights Commission\n3. The National Law Commission\n4. The National Consumer Disputes Redressal Commission\nHow many of the above are constitutional bodies?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "NHRC (statutory, PHRA 1993) and NCDRC (statutory, Consumer Protection Act) sound constitutional because of their importance and quasi-judicial roles. The Law Commission is executive. Only NCBC is constitutional, after the 102nd Amendment (2018), Art. 338B.",
+  "concept": "Constitutional commissions: NCSC (338), NCST (338A), NCBC (338B), Finance Commission (280), UPSC/SPSCs (315), ECI (324), Special Officer for Linguistic Minorities (350B).",
+  "approach": "The source-of-authority test (Article/Act/Resolution) as in POL-U3-001.",
+  "tip": "NCBC was statutory 1993-2018 and has been constitutional since 2018. A classic 'status changed' item."
+ }
+},
+"POL-U8-004": {
+ "fix": {"stem": "In India, what is the role of the Coal Controller's Organization (CCO)?\n1. CCO is the major source of Coal Statistics in Government of India.\n2. It monitors progress of development of Captive Coal/Lignite blocks.\n3. It hears any objection to the Government's notification relating to acquisition of coal-bearing areas.\n4. It ensures that coal mining companies deliver the coal to end users in the prescribed time.\nSelect the correct answer using the code given below:"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 4 sounds like a regulator's job, but delivery is commercial and contractual, not the CCO's. Statement 3 (hearing objections under the Coal Bearing Areas Act) sounds too judicial for a statistics office, yet it's true.",
+  "concept": "CCO (Ministry of Coal, Kolkata): coal statistics, quality grading, monitoring captive blocks, and the competent authority under the CBA (Acquisition and Development) Act 1957.",
+  "approach": "Obscure-body questions: eliminate the most 'commercial-execution' sounding function, since regulators rarely guarantee delivery.",
+  "tip": "2022 had several obscure-body questions (CCO, Tea Board). Treat them as elimination exercises."
+ }
+},
+"POL-U8-005": {
+ "fix": {"stem": "With reference to the 'Tea Board' in India, consider the following statements:\n1. The Tea Board is a statutory body.\n2. It is a regulatory body attached to the Ministry of Agriculture and Farmers Welfare.\n3. The Tea Board's Head Office is situated in Bengaluru.\n4. The Board has overseas offices at Dubai and Moscow.\nWhich of the statements given above are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Tea is a crop, so Agriculture (2) feels natural. Commodity boards for plantation crops (tea, coffee, rubber, spices) are under Commerce, because they're export-oriented. Bengaluru (3) is the Coffee Board's head office; the Tea Board is in Kolkata.",
+  "concept": "Tea Board: statutory (Tea Act 1953), Ministry of Commerce, HQ Kolkata, overseas offices in Dubai and Moscow.",
+  "approach": "Plantation boards → Commerce. Then just check HQ cities.",
+  "tip": "HQs: Tea – Kolkata; Coffee – Bengaluru; Rubber – Kottayam; Spices – Kochi."
+ }
+},
+"POL-U8-006": {
+ "fix": {"theme": "Supreme Court"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) EC decisions and (c) financial emergency are irrelevant, and (d) inverts federal law-making. The only option about the SC is (b), but it reads like a frightening overreach, which is why some people avoid it.",
+  "concept": "Art. 142 'complete justice' powers: statutory limits don't bind the SC's constitutional power (Prem Chand Garg, Union Carbide, Supreme Court Bar Assn. 1998), though it can't contravene substantive law outright.",
+  "approach": "'Constitutional powers under Art. 142' are the SC's. Pick the option about the SC.",
+  "tip": "Art. 142 was used in the Ayodhya title case, Bhopal gas compensation, and the 2023 divorce judgement (irretrievable breakdown)."
+ }
+},
+"POL-U8-007": {
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 2 sounds like an odd hybrid (PM appointing on industry recommendation), so people mark it false. That's actually how QCI works, reflecting its government-industry joint structure.",
+  "concept": "QCI (1997) was set up by GoI with ASSOCHAM, CII and FICCI as a non-profit. The Chairman is appointed by the PM on the industry's recommendation. Nodal department: DPIIT.",
+  "approach": "If statement 1 (joint set-up) is true, a joint appointment process (statement 2) follows logically.",
+  "tip": "Internal consistency: linked statements often stand or fall together."
+ }
+},
+"POL-U8-008": {
+ "fix": {"theme": "PM & Council of Ministers", "stem": "Consider the following statements:\nAttorney General of India can\n1. take part in the proceedings of the Lok Sabha\n2. be a member of a committee of the Lok Sabha\n3. speak in the Lok Sabha\n4. vote in the Lok Sabha\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 2 (committee membership) looks like it implies being an MP, so people drop it. Art. 88 says the AG can be named a member of any committee but cannot vote.",
+  "concept": "Art. 88: the AG has the right to speak and take part in both Houses, joint sittings and committees (where named as a member), but no vote.",
+  "approach": "AG = all participation rights except voting.",
+  "tip": "Same Art. 88 rights apply to ministers in the House they don't belong to (POL-U5-028)."
+ }
+},
+"POL-U8-009": {
+ "fix": {"stem": "In India, other than ensuring that public funds are used efficiently and for intended purpose, what is the importance of the office of the Comptroller and Auditor General (CAG)?\n1. CAG exercises exchequer control on behalf of the Parliament when the President of India declares national emergency/financial emergency.\n2. CAG reports on the execution of projects or programmes by the ministries which are discussed by the Public Accounts Committee.\n3. Information from CAG reports can be used by investigating agencies to press charges against those who have violated the law while managing public finances.\n4. While dealing with the audit and accounting of government companies, CAG has certain judicial powers for prosecuting those who violate the law.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 sounds like an emergency safeguard but is invented. The CAG has no exchequer control at any time, unlike the British Comptroller. Statement 4 gives an auditor prosecutorial or judicial powers.",
+  "concept": "The CAG audits only (no control of the exchequer), reports to the President and Parliament, and the PAC examines its reports. Agencies (CBI) may use its findings (2G, coal).",
+  "approach": "An auditor reports. Any statement giving the CAG control or prosecution powers is false.",
+  "tip": "The Indian CAG is 'Auditor General' only. The 'Comptroller' function (control of issues) doesn't exist in India."
+ }
+},
+"POL-U8-010": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The PAC report (2) seems like something the President would present. It's a parliamentary committee's report, presented to the House by the committee itself. Constitutionally, the President lays the FC recommendations (Art. 281), CAG reports (Art. 151) and NCSC reports (Art. 338).",
+  "concept": "The President causes to be laid: the Annual Financial Statement, FC recommendations, CAG reports, UPSC, NCSC, NCST, NCBC and SOLM reports.",
+  "approach": "Ask whose report it is. Executive or constitutional bodies' reports go through the President; Parliament's own committees report directly.",
+  "tip": "Same FC fact as POL-U8-013 (2010)."
+ }
+},
+"POL-U8-011": {
+ "fix": {"options": {"b": "It facilitates the proper distribution of finances among the Public Sector Undertakings", "c": "It ensures transparency in financial administration", "d": "None of the statements given above is correct in this context"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(c) transparency sounds like any financial body's role, and it's the most tempting wrong answer. The FC distributes taxes between the Union and States and among States, and recommends grants. None of (a)-(c) describes that.",
+  "concept": "Art. 280: vertical and horizontal devolution, grants-in-aid principles (Art. 275), measures to augment State consolidated funds for local bodies, and other matters referred.",
+  "approach": "When no option matches the core function, 'None' is correct. Confirm by checking each against Art. 280.",
+  "tip": "'None of the above' wins when the options describe the wrong institution (a: FDI/DEA; b: DPE; c: CAG)."
+ }
+},
+"POL-U8-012": {
+ "fix": {"stem": "Consider the following statements:\nThe function(s) of the Finance Commission is/are\n1. to allow the withdrawal of the money out of the Consolidated Fund of India.\n2. to allocate among the States the shares of proceeds of taxes.\n3. to consider applications for grants-in-aid from States.\n4. to supervise and report on whether the Union and State Governments are levying taxes in accordance with the budgetary provisions.\nWhich of these statements is/are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 describes the CAG's (historical) or Parliament's role in withdrawals. Statement 4 describes audit. The FC is a recommending body for distribution; it neither authorises nor supervises.",
+  "concept": "FC: recommends tax sharing (vertical and horizontal) and grant-in-aid principles (Art. 275).",
+  "approach": "Map each verb to an institution: allow withdrawal → Parliament; allocate shares → FC; supervise taxation → CAG/Parliament.",
+  "tip": "FC vs CAG vs Parliament roles are a high-yield table."
+ }
+},
+"POL-U8-013": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The Finance Minister presents most financial documents, so (d) tempts. Art. 281 says the President causes the FC recommendations, with an explanatory memorandum, to be laid.",
+  "concept": "Art. 281: FC recommendations and action taken are laid before each House by the President.",
+  "approach": "'Shall cause to be laid' is the President's constitutional formula.",
+  "tip": "Same formula: Art. 112 (budget), Art. 151 (CAG), Art. 323 (UPSC)."
+ }
+},
+"POL-U8-014": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The Supreme Court is remembered for Lily Thomas (2013), which struck down the protection for sitting MPs. The disqualification rule itself is made by Parliament (RPA 1951 s.8). The question was asked in 2009, before Lily Thomas.",
+  "concept": "Art. 102(1)(e): disqualification under any law made by Parliament. RPA s.8: conviction with two or more years' imprisonment disqualifies for the sentence plus six years.",
+  "approach": "'Decision… has been made by' asks for the law-maker.",
+  "tip": "Lily Thomas (2013): immediate disqualification of sitting legislators on conviction, striking down s.8(4)."
+ }
+},
+"POL-U8-015": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The Planning Commission made plan grants and the Ministry of Finance handles revenue, but the constitutional recommender is the Finance Commission.",
+  "concept": "Art. 280: the FC recommends the distribution of net tax proceeds between the Union and States and among States.",
+  "approach": "'Principles for sharing revenues' → FC.",
+  "tip": "16th FC (Arvind Panagariya) covers 2026-31."
+ }
+},
+"POL-U8-016": {
+ "fix": {"options": {"a": "The constitution of state-level election commissions"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) sounds reformist, and State Election Commissions do exist, but via the 73rd/74th Amendments (1992), not Goswami. (b) List PR and (d) banning independents are radical ideas from other debates.",
+  "concept": "Dinesh Goswami Committee (1990): state funding of elections in kind, a multi-member EC, restrictions on independents' frivolous candidature, and EVMs.",
+  "approach": "Signature recommendation: 'state funding' points to Goswami and Indrajit Gupta (1998).",
+  "tip": "Election reform committees: Tarkunde (1975), Goswami (1990), Indrajit Gupta (1998, state funding), Law Commission 170th report (1999)."
+ }
+},
+"POL-U8-017": {
+ "fix": {"theme": "Election Commission & Elections"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(c) 'FPTP prevails' is circular: PR is an alternative to FPTP, so its presence doesn't make PR unnecessary. The logic of PR is to represent many parties fairly, and with two parties FPTP already approximates proportionality.",
+  "concept": "PR suits plural, multi-party societies. Two-party systems produce near-proportional outcomes under FPTP.",
+  "approach": "Ask what problem PR solves (under-representation of smaller parties), and then which condition removes that problem.",
+  "tip": "India uses PR (STV) only for indirect elections: RS, President, VP, Legislative Councils."
+ }
+},
+"POL-U8-018": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(d) 'EC does everything' sounds like the EC's autonomy. The notification for a general election is issued by the President (LS) or Governor (Assembly) on the EC's recommendation (RPA ss.14-15). By-election notifications are issued by the EC itself.",
+  "concept": "RPA 1951 s.14: the President notifies LS general elections on the EC's recommendation. s.15: the Governor notifies Assembly elections.",
+  "approach": "Formal acts are done by heads of state; the substance (schedule) comes from the EC.",
+  "tip": "Same formal/substantive split as POL-U5-018 (actions in the President's name)."
+ }
+},
+"POL-U8-019": {
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "(c) 'marginal victory' doesn't explain losing the deposit. A winner losing the deposit (less than one-sixth of valid votes) is only possible when votes are split among many candidates.",
+  "concept": "RPA s.158: the deposit is forfeited if the candidate gets less than one-sixth of the total valid votes. A winner below 16.7% implies a highly fragmented field.",
+  "approach": "Do the arithmetic. Winning with under 1/6 of votes requires at least seven roughly comparable candidates.",
+  "tip": "Quantitative-reasoning polity questions reward working out the numbers rather than recalling them."
+ }
+},
+"POL-U8-020": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(c) 'most exactly predicted' is the overclaim. (b) conflates exit and opinion polls. (d) is invented.",
+  "concept": "Exit poll: a survey of voters after voting. Opinion poll: before voting. RPA s.126A bans publishing exit polls until the last phase ends.",
+  "approach": "Definitions: choose the plain, non-exaggerated one.",
+  "tip": "Superlatives ('most exactly', 'always', 'perfectly') in definitions are false."
+ }
+},
+"POL-U8-021": {
+ "fix": {"stem": "Which of the election systems have been adopted for different elections in India?\n1. Direct Election System on the basis of Adult Suffrage.\n2. System of Proportional representation by a Single Transferable Vote.\n3. List System of Proportional Representation.\n4. The cumulative Voting system of Indirect Election.\nChoose the correct answer from the given code.", "options": {"c": "1, 2 and 3"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'List system of PR' (3) sounds like it must exist somewhere in such a big country. India doesn't use list PR. Cumulative voting (4) was never used either.",
+  "concept": "India: FPTP direct elections (LS, Assemblies) and STV-PR (RS, President, VP, MLCs).",
+  "approach": "Name the two systems India uses; everything else is out.",
+  "tip": "The VP is elected by STV-PR with a secret ballot by both Houses (including nominated members)."
+ }
+},
+"POL-U8-022": {
+ "fix": {"stem": "Which of the following are the functions of the Election Commission of India?\n1. To conduct elections for the post of Speaker and Deputy Speaker of Lok Sabha and the Deputy Chairman of Rajya Sabha.\n2. To conduct elections for the municipalities and municipal corporations.\n3. To make a decision on all the doubts and disputes arising from the election.\nSelect the correct answer from the code given below:"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The ECI is 'the' election body, so everything election-related feels like its job. Presiding officers are elected by the House itself, local bodies by State Election Commissions, and election disputes go to HCs/SC.",
+  "concept": "ECI (Art. 324): elections to Parliament, State legislatures, President and VP. It doesn't adjudicate election petitions.",
+  "approach": "List the ECI's four elections. Anything else is someone else's.",
+  "tip": "The ECI does resolve disputes over party splits and symbols (Symbols Order 1968), which is a different kind of dispute (see POL-U9-018)."
+ }
+},
+"POL-U8-023": {
+ "fix": {"options": {"d": "Rajamannar Commission"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Dhebar (STs), Kalelkar (backward classes) and Kher (official language) are real 1950s commissions used as decoys. Abolishing the All India Services was a State-autonomy demand from Tamil Nadu's Rajamannar Committee.",
+  "concept": "Rajamannar (1969): more State autonomy, abolition of IAS/IPS, an Inter-State Council, and deletion of Arts. 356, 357, 365.",
+  "approach": "AIS abolition is a pro-State recommendation, from the State-appointed committee.",
+  "tip": "Commission → theme: Dhebar (ST, 1960), Kalelkar (1st Backward Classes, 1953), Kher (Official Language, 1955), Rajamannar (Centre-State, 1969)."
+ }
+},
+"POL-U8-024": {
+ "fix": {"theme": "Fundamental Duties", "options": {"b": "Suitability of the Presidential form of Government", "d": "Administrative reform"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Swaran Singh is best known for Fundamental Duties (42nd Amendment). The 1976 Committee's broader brief included giving DPSP primacy over FRs, which became Art. 31C's expansion.",
+  "concept": "Swaran Singh Committee (1976): Fundamental Duties, DPSP primacy, and other 42nd Amendment ideas.",
+  "approach": "Link the committee to the 42nd Amendment, then pick the option that matches a 42nd Amendment theme.",
+  "tip": "Minerva Mills (1980) struck down the 42nd Amendment's extension of Art. 31C to all DPSPs."
+ }
+}
+}

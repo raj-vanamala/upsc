@@ -1,0 +1,832 @@
+{
+"ECO-U3-001": {
+ "fix": {"stem": "With reference to investments, consider the following:\nI. Bonds\nII. Hedge Funds\nIII. Stocks\nIV. Venture Capital\nHow many of the above are treated as Alternative Investment Funds?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Alternative' means outside conventional stocks and bonds. People count bonds or stocks because AIFs may invest in them, but the question asks which are AIF categories.",
+  "concept": "SEBI AIF Regulations 2012: Category I (VC, angel, SME, social venture, infra funds), II (PE, debt funds), III (hedge funds, complex strategies).",
+  "approach": "Eliminate the two traditional asset classes; the 'alternatives' left are hedge funds and VC.",
+  "tip": "Know the three AIF categories by an example each: VC (I), PE (II), hedge (III)."}
+},
+"ECO-U3-002": {
+ "fix": {"stem": "Which of the following are the sources of income for the Reserve Bank of India?\nI. Buying and selling Government bonds\nII. Buying and selling foreign currency\nIII. Pension fund management\nIV. Lending to private companies\nV. Printing and distributing currency notes\nSelect the correct answer using the code given below.", "options": {"a": "I and II only", "b": "II, III and IV", "c": "I, III, IV and V", "d": "I, II and V"}},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Printing currency sounds like a cost, not income. Seigniorage (the gap between face value and printing cost, earned via assets bought with issued currency) is a key RBI income source. 'Lending to private companies' (IV) is something the RBI doesn't do, and pension management is PFRDA's job.",
+  "concept": "RBI income: interest on G-secs and foreign securities, forex gains, LAF interest, seigniorage. Its surplus is transferred to the government (Bimal Jalan framework).",
+  "approach": "Remove what the RBI doesn't do (lend to private firms, manage pensions). Only (d) remains.",
+  "tip": "RBI surplus-transfer questions link to the Economic Capital Framework (2019)."}
+},
+"ECO-U3-003": {
+ "fix": {"theme": "Capital Markets, SEBI & Instruments", "options": {"d": "Neither I nor II"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement I names the wrong regulator and the wrong scope. BRSR is mandated by SEBI (not the RBI) and only for the top 1000 listed companies by market cap (not all).",
+  "concept": "BRSR (SEBI 2021) covers ESG disclosures, mostly non-financial. BRSR Core requires reasonable assurance for the top 150.",
+  "approach": "Listed-company disclosure belongs to the securities regulator, which is SEBI.",
+  "tip": "Regulator mapping: SEBI (listed companies, securities), RBI (banks, NBFCs, payments), IRDAI, PFRDA, IBBI."}
+},
+"ECO-U3-004": {
+ "fix": {"stem": "Consider the following statements:\nStatement I: As regards returns from an investment in a company, generally, bondholders are considered to be relatively at lower risk than stockholders.\nStatement II: Bondholders are lenders to a company whereas stockholders are its owners.\nStatement III: For repayment purposes, bondholders are prioritized over stockholders by a company.\nWhich one of the following is correct in respect of the above statements?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "The new three-statement format (2025) adds a decision layer: do both II and III explain I, or only one? Both are independent reasons for lower risk, so both explain it.",
+  "concept": "Bonds: fixed claim, creditor status, priority in liquidation. Equity: residual claim, ownership, last in line.",
+  "approach": "Check each explanatory statement independently against I.",
+  "tip": "Expect more Statement I-II-III questions. Treat each 'explainer' separately."}
+},
+"ECO-U3-005": {
+ "fix": {"stem": "Consider the following statements:\nI. India accounts for a very large portion of all equity option contracts traded globally thus exhibiting a great boom.\nII. India's stock market has grown rapidly in the recent past even overtaking Hong Kong's at some point of time.\nIII. There is no regulatory body either to warn the small investors about the risks of options trading or to act on unregistered financial advisors in this regard.\nWhich of the statements given above are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "III's absolute 'no regulatory body' is false: SEBI warns about F&O risk (its 2023 study found 9 in 10 retail traders lose money) and acts against unregistered 'finfluencers'.",
+  "concept": "In 2023-24 India accounted for over 80% of global equity options volumes, and its market cap overtook Hong Kong's in January 2024.",
+  "approach": "Absolute 'no regulator' claims in Indian finance are almost always false.",
+  "tip": "SEBI's 2024 F&O curbs (bigger lot sizes, fewer weekly expiries) are likely follow-up material."}
+},
+"ECO-U3-006": {
+ "fix": {"stem": "Consider the following statements in respect of RTGS and NEFT:\nI. In RTGS, the settlement time is instantaneous while in case of NEFT, it takes some time to settle payments.\nII. In RTGS, the customer is charged for inward transactions while that is not the case for NEFT.\nIII. Operating hours for RTGS are restricted on certain days while this is not true for NEFT.\nWhich of the statements given above is/are correct?", "options": {"b": "I and II", "c": "I and III", "d": "III only"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "III is out of date. Both RTGS and NEFT have been 24×7×365 since December 2020. II invents inward charges; inward transactions are free in both.",
+  "concept": "RTGS: real-time gross settlement, minimum ₹2 lakh. NEFT: half-hourly batches, no minimum.",
+  "approach": "Update your knowledge to post-2020 rules for payment-system questions.",
+  "tip": "Payment systems: UPI, IMPS (24×7 instant), NEFT (batches), RTGS (gross, high value), NACH (bulk)."}
+},
+"ECO-U3-007": {
+ "fix": {"stem": "Consider the following statements in respect of the digital rupee:\n1. It is a sovereign currency issued by the Reserve Bank of India (RBI) in alignment with its monetary policy.\n2. It appears as a liability on the RBI's balance sheet.\n3. It is insured against inflation by its very design.\n4. It is freely convertible against commercial bank money and cash.\nWhich of the statements given above are correct?", "theme": "Money Supply & Currency"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3 overclaims. A CBDC is just digital cash, subject to inflation like physical notes. 'Insured against inflation by design' confuses it with inflation-indexed bonds.",
+  "concept": "e₹ (2022): legal tender, an RBI liability like currency, convertible 1:1 with cash and bank money, non-interest bearing.",
+  "approach": "A CBDC = currency in digital form. Any property cash doesn't have (inflation protection, interest) is false.",
+  "tip": "Same CBDC theme in ECO-U3-017 (2023)."}
+},
+"ECO-U3-008": {
+ "fix": {"stem": "Consider the following statements:\n1. In India, Non-Banking Financial Companies can access the Liquidity Adjustment Facility window of the Reserve Bank of India.\n2. In India, Foreign Institutional Investors can hold the Government Securities (G-Secs).\n3. In India, Stock Exchanges can offer separate trading platforms for debts.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 1 sounds false because the LAF is for banks, but standalone Primary Dealers (registered as NBFCs) can access the LAF. The key counts it as true, so this question rewards knowing the exceptions.",
+  "concept": "LAF access: SCBs (except RRBs), standalone PDs. FPIs can hold G-Secs within limits or fully via FAR. Exchanges run debt segments (NSE, BSE).",
+  "approach": "When a statement says 'NBFCs can…', look for a special category of NBFC (PDs, HFCs) that may qualify.",
+  "tip": "Exception-based truths are UPSC's way of punishing over-generalisation."}
+},
+"ECO-U3-009": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2021", "year": 2021, "stem": "In India, which of the following can trade in Corporate Bonds and Government Securities?\n1. Insurance Companies\n2. Pension Funds\n3. Retail Investors\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Retail investors seem excluded from bond markets, which historically was largely true. They can trade via exchanges, NDS-OM, and since 2021 the RBI Retail Direct scheme.",
+  "concept": "Bond participants: banks, insurers, pension and provident funds, mutual funds, FPIs, and retail investors via exchanges and RBI Retail Direct.",
+  "approach": "If no legal bar exists, 'can trade' is true.",
+  "tip": "RBI Retail Direct (Nov 2021) lets retail investors open G-sec gilt accounts with the RBI."}
+},
+"ECO-U3-010": {
+ "fix": {"stem": "Consider the following:\n1. Exchange-Traded Funds (ETF)\n2. Motor vehicles\n3. Currency swap\nWhich of the above is/are considered financial instruments?", "options": {"c": "1, 2 and 3"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Motor vehicles are financed by instruments (auto loans), but a vehicle is a physical asset, not a financial instrument.",
+  "concept": "Financial instruments are contracts creating a financial asset for one party and a liability or equity for another: shares, bonds, ETFs, derivatives (swaps).",
+  "approach": "Ask whether it is a claim or a contract on money. A car isn't.",
+  "tip": "Physical vs financial assets: gold is physical, while gold ETFs and SGBs are financial."}
+},
+"ECO-U3-011": {
+ "fix": {"theme": "Banking System & NPAs"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "'No minimum capital' (1) is absolute and false (₹500 crore for WOS). In 2, 'at least 50% Indian nationals' is a near-miss: RBI requires at least 50% of directors to be Indian nationals/NRIs/PIOs and at least one-third to be non-executive independent directors. UPSC's key (d) treats 2 as incorrect because it states the rule incompletely.",
+  "concept": "RBI framework for WOS of foreign banks (2013): ₹500 crore minimum paid-up capital; board composition norms.",
+  "approach": "When a statement simplifies a composite rule, UPSC may treat it as false. Read the wording carefully.",
+  "tip": "Contested-style item. Statement 1 is certainly false."}
+},
+"ECO-U3-012": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Collateral' and 'Borrowing' suggest a bond market. CBLO (now replaced by TREPS) was an overnight-to-one-year collateralised money-market instrument run by CCIL.",
+  "concept": "Money market (up to one year): call money, T-bills, CP, CD, CBLO/TREPS, repo. Capital market: longer than one year.",
+  "approach": "Tenure decides the market. CBLO was short-term.",
+  "tip": "CBLO was discontinued in 2018 and replaced by TREPS (Tri-party Repo)."}
+},
+"ECO-U3-013": {
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement I reverses the tax treatment. Interest income distributed by InvITs is taxable for unitholders, while dividends are exempt if the SPV hasn't opted for the concessional regime. Statement II is true: InvITs became eligible borrowers under SARFAESI via the 2021 Finance Act amendment.",
+  "concept": "InvITs: SEBI 2014, pass-through vehicles holding infrastructure assets (roads, power transmission).",
+  "approach": "If you recall InvITs' 2021 SARFAESI inclusion, II is true; then I's reversal is the trap.",
+  "tip": "REITs vs InvITs: real estate vs infrastructure. Both pass-through and SEBI-regulated."}
+},
+"ECO-U3-014": {
+ "fix": {"answer": "a", "explanation": "Statement I is correct: after the pandemic, inflation surged and many central banks (US Fed, ECB, Bank of England, RBI) raised policy rates sharply in 2022-23. Statement II is correct and explains I: central banks raise rates because they assume monetary tightening can reduce demand and counteract rising consumer prices."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Some readers hesitate over 'assume' in II, as if it implies central banks might be wrong. It describes the standard rationale for rate hikes, so II explains I.",
+  "concept": "Inflation targeting: rates up → demand down → inflation down.",
+  "approach": "Ask why central banks hiked. Because they believe rate hikes curb inflation, which is II.",
+  "tip": "2023 had several Statement I-II items. Most were straightforward cause-effect."}
+},
+"ECO-U3-015": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Debt management (c) sounds technical and related, but sterilisation specifically neutralises the liquidity impact of forex intervention, done via OMOs (and MSS bonds, reverse repo).",
+  "concept": "When the RBI buys dollars, rupee liquidity rises. Selling G-secs through OMOs absorbs it, which is sterilisation.",
+  "approach": "Ask which tool changes liquidity in the opposite direction. OMOs.",
+  "tip": "MSS (Market Stabilisation Scheme, 2004) was created specifically for sterilisation."}
+},
+"ECO-U3-016": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Treasury bills and call money are government or bank instruments that sound 'big', but both are short-term, so they're money market.",
+  "concept": "Capital markets: long-term (stocks, bonds). Money markets: up to one year (call, T-bills, CP, CD).",
+  "approach": "Classify by tenure.",
+  "tip": "Same tenure rule as ECO-U3-012."}
+},
+"ECO-U3-017": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 (programmable expiry) sounds like science fiction, but CBDCs can carry programmed conditions (e.g. the digital yuan pilots, India's e₹ purpose-bound payments).",
+  "concept": "CBDCs enable cross-border payments outside SWIFT/USD rails (e.g. mBridge) and programmability.",
+  "approach": "Don't reject a statement just because it sounds futuristic. Check whether it's technically possible.",
+  "tip": "Same theme as ECO-U3-007 (2024)."}
+},
+"ECO-U3-018": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) arbitrage, (b) asset allocation and (c) basis risk are all finance jargon decoys.",
+  "concept": "Beta measures a stock's volatility relative to the market. β > 1 is more volatile, β < 1 less.",
+  "approach": "Pure definition.",
+  "tip": "Alpha = excess return over the benchmark. Beta = market sensitivity."}
+},
+"ECO-U3-019": {
+ "fix": {"theme": "Capital Markets, SEBI & Instruments"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Credit ratings are about creditworthiness and banks, which makes the RBI sound right. Credit rating agencies are regulated by SEBI (CRA Regulations 1999).",
+  "concept": "Indian CRAs: CRISIL, ICRA, CARE, India Ratings, Acuité, Brickwork, Infomerics.",
+  "approach": "Regulator mapping (see ECO-U3-003).",
+  "tip": "The RBI accredits CRAs only for bank capital (Basel) purposes. That nuance doesn't make it the regulator."}
+},
+"ECO-U3-020": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2022", "year": 2022, "theme": "Banking System & NPAs", "stem": "With reference to the 'Banks Board Bureau (BBB)', which of the following statements are correct?\n1. The Governor of the RBI is the Chairman of BBB.\n2. BBB recommends for the selection of heads for Public Sector Banks.\n3. BBB helps the Public Sector Banks in developing strategies and capital raising plans.\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1 assumes the RBI Governor heads every banking body. The BBB was chaired by an eminent professional (Vinod Rai was the first). It was replaced in 2022 by FSIB (Financial Services Institutions Bureau).",
+  "concept": "BBB (2016, Indradhanush): selection of PSB heads and strategy advice.",
+  "approach": "Separate the regulator (RBI) from governance or selection bodies (BBB/FSIB).",
+  "tip": "Same body tested in 2019 (ECO-U3-041)."}
+},
+"ECO-U3-021": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 sounds like jargon salad, but it is true. Equity prices tend to rise with inflation, so the conversion option gives a partial inflation hedge.",
+  "concept": "Convertible bonds pay a lower coupon in exchange for the conversion option (equity upside).",
+  "approach": "Think about the trade-off: lower coupon for an option. The option is valuable when stocks rise, including with inflation.",
+  "tip": "Hybrid instruments: convertible bonds, preference shares, FCCBs."}
+},
+"ECO-U3-022": {
+ "fix": {"stem": "With reference to the Indian economy, consider the following statements:\n1. If the inflation is too high, Reserve Bank of India (RBI) is likely to buy government securities.\n2. If the rupee is rapidly depreciating, RBI is likely to sell dollars in the market.\n3. If interest rates in the USA or European Union were to fall, that is likely to induce RBI to buy dollars.\nWhich of the statements given above are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1 reverses the OMO direction. To fight inflation the RBI sells G-secs (absorbing liquidity). Buying injects money.",
+  "concept": "Falling US rates bring capital inflows and rupee appreciation, so the RBI buys dollars to prevent over-appreciation and build reserves.",
+  "approach": "Trace each action's effect on liquidity or the rupee.",
+  "tip": "OMO direction: sell = tighten, buy = ease. The most common reversal in monetary questions."}
+},
+"ECO-U3-023": {
+ "fix": {"theme": "Government Borrowing & Public Debt"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3 overclaims. IIB interest and capital gains are taxable like other G-secs. 'Not taxable' is a tempting feature of a 'protective' bond.",
+  "concept": "IIBs (2013) are indexed to WPI/CPI. The government pays a lower real coupon, and investors get inflation protection.",
+  "approach": "Tax exemptions are explicit and rare. Assume taxable unless you know otherwise.",
+  "tip": "Tax-free bonds (e.g. NHAI, PFC) are a separate category."}
+},
+"ECO-U3-024": {
+ "fix": {"stem": "In India, which one of the following is responsible for maintaining price stability by controlling inflation?", "theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "FSDC has 'Stability' in its name, but it is about financial stability. Price stability is the RBI's statutory mandate (RBI Act s.45ZA, 2016).",
+  "concept": "Flexible inflation targeting: 4% ±2% CPI, set by the government, pursued by the MPC.",
+  "approach": "Price stability = monetary policy = RBI.",
+  "tip": "Name traps: FSDC (financial stability) vs RBI (price stability)."}
+},
+"ECO-U3-025": {
+ "fix": {"theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Borrowing from banks (c) also creates some credit, but printing new money (monetisation) adds reserve money directly, which is the most inflationary.",
+  "concept": "Deficit monetisation increases base money, and the multiplier amplifies it.",
+  "approach": "Rank by how much new money each creates. Printing is highest.",
+  "tip": "Asked in 2013 and 2021 (ECO-U3-072). The same question repeated after eight years."}
+},
+"ECO-U3-026": {
+ "fix": {"stem": "With reference to India, consider the following statements:\n1. Retail investors through demat account can invest in 'Treasury Bills' and 'Government of India Debt Bonds' in primary market.\n2. The 'Negotiated Dealing System-Order Matching' is a government securities trading platform of the Reserve Bank of India.\n3. The 'Central Depository Services Ltd.' is jointly promoted by the Reserve Bank of India and the Bombay Stock Exchange.\nWhich of the statements given above is/are correct?", "theme": "Capital Markets, SEBI & Instruments"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3 adds the RBI as a promoter of CDSL. CDSL was promoted by BSE with banks (SBI, BoB, etc.). The RBI doesn't promote depositories.",
+  "concept": "Depositories: NSDL (NSE, IDBI, UTI) and CDSL (BSE). NDS-OM is the RBI's electronic G-sec trading platform.",
+  "approach": "The RBI is a regulator and operator of G-sec systems, not a shareholder in market institutions.",
+  "tip": "Same retail-G-sec access fact as ECO-U3-009."}
+},
+"ECO-U3-027": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 attributes the government's power to direct the RBI to the Constitution. It comes from s.7 of the RBI Act 1934 (invoked for the first time in 2018 consultations).",
+  "concept": "RBI Act: Governor appointed by the Central Government (s.8); directions after consulting the Governor (s.7).",
+  "approach": "Constitution vs statute again (cf. POL-U4-004).",
+  "tip": "The RBI is a statutory body, not a constitutional one."}
+},
+"ECO-U3-028": {
+ "fix": {"theme": "Banking System & NPAs"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1 sounds natural (cooperatives are State subjects), but UCBs are under RBI supervision. The Banking Regulation (Amendment) Act 2020 tightened RBI control further.",
+  "concept": "UCBs: dual control (RBI for banking, State RCS for management), now largely RBI. The BR Act applied to co-op banks from 1966. They can issue shares (2020 amendment).",
+  "approach": "Ask who supervises banking functions. Always the RBI for banks.",
+  "tip": "PMC Bank crisis (2019) triggered the 2020 amendment."}
+},
+"ECO-U3-029": {
+ "fix": {"theme": "RBI & Monetary Policy", "stem": "In India, the central bank's function as the 'lender of last resort' usually refers to which of the following?\n1. Lending to trade and industry bodies when they fail to borrow from other sources\n2. Providing liquidity to the banks having a temporary crisis\n3. Lending to governments to finance budgetary deficits\nSelect the correct answer using the code given below."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 3 describes the 'banker to government' role (WMA), and statement 1 development finance. Lender of last resort is specifically for banks.",
+  "concept": "LoLR: emergency liquidity to solvent but illiquid banks (MSF, special liquidity windows).",
+  "approach": "Separate the RBI's roles: banker's bank/LoLR, banker to government, issuer, regulator.",
+  "tip": "Role-confusion statements are common in RBI questions."}
+},
+"ECO-U3-030": {
+ "fix": {"theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Inflation-indexed wages (3) cause cost-push or wage-price spirals, not demand-pull. Rising interest rates (5) reduce demand.",
+  "concept": "Demand-pull: excess aggregate demand from expansionary fiscal and monetary policy and higher purchasing power. Cost-push: input costs, wages, supply shocks.",
+  "approach": "Classify each item as demand-side or cost-side.",
+  "tip": "Wage indexation sits on the boundary. UPSC classes it as cost-push."}
+},
+"ECO-U3-031": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Many forget global linkages. US Fed hikes cause FPI outflows and push Indian yields up.",
+  "concept": "Bond yields depend on the policy rate, inflation expectations, fiscal deficit, global rates and liquidity.",
+  "approach": "With a broad 'influenced by', all plausible drivers count.",
+  "tip": "Bond price and yield move inversely."}
+},
+"ECO-U3-032": {
+ "fix": {"theme": "Foreign Trade, FDI & Trade Policy"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "NRE deposits (4) are foreign money in Indian banks, but they're debt or deposits, not investment. 'FII with certain conditions' sounds contradictory, but FPI holdings above 10% get reclassified as FDI.",
+  "concept": "FDI includes equity via FCCBs and GDRs (when converted into equity). Deposits are capital account debt flows.",
+  "approach": "FDI = equity ownership. Deposits don't count.",
+  "tip": "The 10% threshold separates FPI from FDI (Mayaram Committee)."}
+},
+"ECO-U3-033": {"fix": {"drop": true}},
+"ECO-U3-034": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Cooperatives are the 'farmers' banks', so statement 1 feels right. By volume, scheduled commercial banks deliver the bulk of short-term agricultural credit.",
+  "concept": "Short-term co-op structure: StCB → DCCB → PACS. DCCBs fund PACS.",
+  "approach": "Separate role (DCCBs fund PACS) from scale (SCBs dominate).",
+  "tip": "Rural credit share: SCBs about 75%, co-ops about 15%, RRBs about 10%."}
+},
+"ECO-U3-035": {
+ "fix": {"stem": "What is the importance of the term 'Interest Coverage Ratio' of a firm in India?\n1. It helps in understanding the present risk of a firm that a bank is going to give loan to.\n2. It helps in evaluating the emerging risk of a firm that a bank is going to give loan to.\n3. The higher a borrowing firm's level of Interest Coverage Ratio, the worse is its ability to service its debt.\nSelect the correct answer using the code given below."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 3 reverses the direction. A higher ICR (EBIT/interest) means better ability to pay interest.",
+  "concept": "ICR = EBIT ÷ interest expense. ICR < 1 means the firm can't cover its interest.",
+  "approach": "Write the ratio, then reason about the direction.",
+  "tip": "Ratio-direction reversals: CAR (higher is better), NPA ratio (lower is better), ICR (higher is better)."}
+},
+"ECO-U3-036": {
+ "fix": {"theme": "Capital Markets, SEBI & Instruments", "stem": "With reference to the Indian economy, consider the following statements:\n1. 'Commercial Paper' is a short-term unsecured promissory note.\n2. 'Certificate of Deposit' is a long-term instrument issued by the Reserve Bank of India to a corporation.\n3. 'Call Money' is a short-term finance used for interbank transactions.\n4. 'Zero-Coupon Bonds' are the interest bearing short-term bonds issued by the Scheduled Commercial Banks to corporations.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 makes three errors in one line: CDs are short-term, issued by banks, to anyone. Statement 4 contradicts itself ('zero-coupon' but 'interest bearing').",
+  "concept": "CP: corporates, 7 days-1 year, unsecured. CD: banks/FIs, 7 days-1 year. Call money: overnight interbank. Zero-coupon: issued at a discount, no coupon.",
+  "approach": "Look for internal contradictions. Zero-coupon + interest-bearing can't both be true.",
+  "tip": "Self-contradictory statements are free eliminations."}
+},
+"ECO-U3-037": {
+ "fix": {"theme": "Government Borrowing & Public Debt"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "'Non-financial debt' sounds like it excludes anything financial, so T-bills (3) are dropped. The term refers to debt of non-financial sectors (households, non-financial corporates, government), and that includes government T-bills.",
+  "concept": "BIS 'credit to the non-financial sector' covers households, NFCs and government.",
+  "approach": "Decode the term by sector of the borrower, not type of instrument.",
+  "tip": "Jargon whose literal reading misleads is a UPSC favourite."}
+},
+"ECO-U3-038": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "A negative stem: 'would it NOT do'. Statement 2 (raise MSF) is contractionary, so it is what the RBI wouldn't do. Some read 'cut and optimise SLR' as unusual, but cutting SLR frees funds to lend, which is expansionary.",
+  "concept": "Expansionary: cut repo, MSF, bank rate, CRR, SLR; buy via OMOs.",
+  "approach": "Classify each tool's direction, then invert for the NOT stem.",
+  "tip": "MSF is pegged to repo + 25 bps. They move together."}
+},
+"ECO-U3-039": {
+ "fix": {"theme": "MSP, Procurement & Agri Marketing"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Government's trading' (2) and 'consumer subsidies' (4) seem indirect, but OMSS sales, export curbs and PDS subsidies all affect market prices.",
+  "concept": "Rice prices are shaped by MSP (floor), FCI stockpiling, OMSS sales, PDS/PMGKAY and export bans.",
+  "approach": "With 'were affecting', any significant government intervention counts.",
+  "tip": "2023 rice export curbs make this theme current."}
+},
+"ECO-U3-040": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "CD, CP and promissory notes are real instruments but domestic money-market ones.",
+  "concept": "P-notes are offshore derivative instruments issued by FPIs. SEBI tightened KYC after 2017.",
+  "approach": "Keyword: 'overseas investors without registering' points to P-notes.",
+  "tip": "P-notes are linked to round-tripping concerns."}
+},
+"ECO-U3-041": {
+ "fix": {"theme": "Banking System & NPAs"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "The RBI and Finance Ministry seem natural selectors. The BBB (2016) recommended PSB chairmen, and the government appointed them.",
+  "concept": "BBB → FSIB (2022). The ACC approves final appointments.",
+  "approach": "Recall the Indradhanush reform (2015).",
+  "tip": "Same body as ECO-U3-020."}
+},
+"ECO-U3-042": {
+ "fix": {"stem": "The Service Area Approach was implemented under the purview of", "options": {"a": "Integrated Rural Development Programme"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "IRDP (a) was a rural credit programme of the same era, so it tempts. The Service Area Approach (1989) was part of the Lead Bank Scheme.",
+  "concept": "Lead Bank Scheme (1969): one lead bank per district. SAA: each rural branch assigned specific villages.",
+  "approach": "Spot the banking context: 'service area' is about bank branches, so the Lead Bank Scheme.",
+  "tip": "Same scheme as ECO-U3-074 (2012)."}
+},
+"ECO-U3-043": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Deposits feel like the bank's 'money', but they are liabilities owed to depositors.",
+  "concept": "Bank assets: cash, balances with the RBI, money at call, investments, advances. Liabilities: deposits, borrowings, capital.",
+  "approach": "Ask who owns it. Deposits belong to customers.",
+  "tip": "Reverse question: a loan is a liability for the borrower and an asset for the bank."}
+},
+"ECO-U3-044": {
+ "fix": {"theme": "Exchange Rate & Rupee"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Easing ECB conditions (c) sounds like more borrowing (risky), but it brings in dollars and supports the rupee. Expansionary monetary policy lowers rates, triggering outflows and a weaker rupee.",
+  "concept": "Rupee defence: attract inflows (ECB easing, masala bonds, NRI deposits), curb imports, tighten monetary policy, sell dollars.",
+  "approach": "Ask whether each measure brings dollars in or reduces dollar demand.",
+  "tip": "2013 'taper tantrum' measures included FCNR(B) swaps and gold import curbs."}
+},
+"ECO-U3-045": {
+ "fix": {"theme": "Money Supply & Currency", "stem": "Which one of the following statements correctly describes the meaning of legal tender money?", "options": {"a": "The money which is tendered in courts of law to defray the fee of legal cases"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) is a pun on 'legal' and 'tender'. (c) bank money (cheques) is not legal tender, because a creditor can refuse a cheque.",
+  "concept": "Legal tender must be accepted in settlement of debts: RBI notes and government coins (coins have limits).",
+  "approach": "Can it be refused? If not, it's legal tender.",
+  "tip": "The e₹ (CBDC) is legal tender. Cryptocurrency isn't."}
+},
+"ECO-U3-046": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 2 lets each bank choose its CAR. It's mandated by regulators (Basel III: 9% in India, plus a 2.5% conservation buffer).",
+  "concept": "CAR = capital ÷ risk-weighted assets.",
+  "approach": "Prudential ratios are set by regulators, not banks.",
+  "tip": "India's CRAR requirement (11.5% with CCB) is higher than Basel's 10.5%."}
+},
+"ECO-U3-047": {
+ "fix": {"theme": "Financial Inclusion & Digital Payments"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (d) reverse the flow (incentive to the merchant). MDR is a charge on the merchant.",
+  "concept": "MDR is the fee merchants pay to banks or acquirers for card and digital payments. MDR on RuPay debit and UPI is zero since 2020.",
+  "approach": "Discount = deduction from the merchant's receipt, so it's a charge.",
+  "tip": "Zero-MDR policy is linked to the digital payments push."}
+},
+"ECO-U3-048": {
+ "fix": {"theme": "Government Borrowing & Public Debt", "options": {"a": "1 and 2 only", "d": "1, 2 and 3"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1's 'but not any State Government Securities' is the error. The RBI manages State Development Loans too, by agreement with States.",
+  "concept": "T-bills are issued only by the Centre, at a discount. States issue SDLs.",
+  "approach": "The RBI is debt manager for the Centre (by statute) and States (by agreement).",
+  "tip": "States can't issue T-bills, a common true statement."}
+},
+"ECO-U3-049": {"fix": {"drop": true}},
+"ECO-U3-050": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3 (encouraging young entrepreneurs in rural areas) sounds like an SFB goal but is a Startup or Mudra objective. SFB guidelines target small units, small and marginal farmers, and unorganised sector entities.",
+  "concept": "SFBs (2014 guidelines, Nachiket Mor): 75% of ANBC to priority sector, 50% of loans up to ₹25 lakh.",
+  "approach": "Map each statement to the guidelines' text.",
+  "tip": "Differentiated banks: Payments Banks (no lending), SFBs (small loans)."}
+},
+"ECO-U3-051": {
+ "fix": {"stem": "Which of the following statements is/are correct regarding the Monetary Policy Committee (MPC)?\n1. It decides the RBI's benchmark interest rates.\n2. It is a 12-member body including the Governor of RBI and is reconstituted every year.\n3. It functions under the chairmanship of the Union Finance Minister.\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "The MPC has six members (three RBI, three government-nominated external members with four-year terms), chaired by the RBI Governor, not the FM.",
+  "concept": "MPC: RBI Act s.45ZB (2016). Governor has the casting vote. Meets at least four times a year.",
+  "approach": "Recall '6 members, Governor chairs'.",
+  "tip": "External members can't be reappointed."}
+},
+"ECO-U3-052": {
+ "fix": {"theme": "Money Supply & Currency"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 2 (FDI in jewellery) is unrelated. The schemes target household gold and imports.",
+  "concept": "SGB: paper gold, 2.5% interest. GMS: deposit idle gold for interest. Goals: reduce imports and CAD, mobilise idle gold.",
+  "approach": "Ask what problem gold schemes solve: the import bill and idle household gold.",
+  "tip": "SGB issuances were scaled back in 2024-25 because of high costs."}
+},
+"ECO-U3-053": {
+ "fix": {"stem": "The establishment of 'Payment Banks' is being allowed in India to promote financial inclusion. Which of the following statements is/are correct in this context?\n1. Mobile telephone companies and supermarket chains that are owned and controlled by residents are eligible to be promoters of Payment Banks.\n2. Payment Banks can issue both credit cards and debit cards.\n3. Payment Banks cannot undertake lending activities.\nSelect the correct answer using the code given below."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Bank' suggests full card issuance. Payment banks can't lend, so they can't issue credit cards (a credit card is lending). Statement 2 contradicts 3.",
+  "concept": "Payments Banks: deposits up to ₹2 lakh, debit cards, remittances. No lending.",
+  "approach": "Use statement 3 to falsify statement 2. A credit card is a loan.",
+  "tip": "Linked statements again: one's truth fixes the other."}
+},
+"ECO-U3-054": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 1 assumes all money is tracked by central banks. Bitcoin is decentralised and has no central bank.",
+  "concept": "Bitcoin: peer-to-peer, pseudonymous addresses, blockchain ledger.",
+  "approach": "'Decentralised' falsifies 1.",
+  "tip": "India taxes VDA gains at 30% plus 1% TDS (2022)."}
+},
+"ECO-U3-055": {
+ "fix": {"theme": "Banking System & NPAs", "stem": "The term 'Core Banking Solution' is sometimes seen in the news. Which of the following statements best describes/describe this term?\n1. It is a networking of a bank's branches which enables customers to operate their accounts from any branch of the bank on its network regardless of where they open their accounts.\n2. It is an effort to increase RBI's control over commercial banks through computerization.\n3. It is a detailed procedure by which a bank with huge non-performing assets is taken over by another bank.\nSelect the correct answer using the code given below."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statements 2 and 3 attach regulatory and NPA meanings to a technology term.",
+  "concept": "CBS: centralised banking software, so you can bank anywhere in the bank's network.",
+  "approach": "Decode literally: 'core banking' = a centralised core system.",
+  "tip": "Tech-in-banking terms: CBS, NACH, CTS (cheque truncation), AePS."}
+},
+"ECO-U3-056": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (d) use 'drastically' for a 50 bps change. Overclaims are false.",
+  "concept": "Lower SLR frees loanable funds, so banks may cut lending rates.",
+  "approach": "Eliminate intensifiers (see ECO-U2-019).",
+  "tip": "'May' (c) is a cautious hedge that is usually right in policy-effect questions."}
+},
+"ECO-U3-057": {
+ "fix": {"stem": "With reference to Indian economy, consider the following:\n1. Bank rate\n2. Open market operations\n3. Public debt\n4. Public revenue\nWhich of the above is/are component/components of Monetary Policy?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Public debt and revenue are fiscal policy instruments.",
+  "concept": "Monetary tools: bank rate, repo, CRR, SLR, OMO, MSF. Fiscal: taxes, spending, borrowing.",
+  "approach": "Classify by who controls it: RBI (monetary) vs government (fiscal).",
+  "tip": "Same classification idea appears repeatedly."}
+},
+"ECO-U3-058": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "The other options borrow from environmental treaties (CBD, Kyoto, Montreal), which also have 'accords' and city names.",
+  "concept": "Basel III (BCBS, 2010): capital quality, leverage ratio, LCR, NSFR.",
+  "approach": "Basel = Basel Committee on Banking Supervision (at the BIS).",
+  "tip": "Basel (banking) vs Basel Convention (hazardous waste). Same city, different topics."}
+},
+"ECO-U3-059": {
+ "fix": {"theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (b) use exclusive absolutes ('only', 'no role').",
+  "concept": "Inflation control is shared: the RBI (monetary) and government (supply-side, fiscal).",
+  "approach": "Strike out the absolutes.",
+  "tip": "Same absolute-falsification logic as POL-U5-020."}
+},
+"ECO-U3-060": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap: both are banking terms.",
+  "concept": "MSF: an overnight emergency window. NDTL: the base for CRR and SLR.",
+  "approach": "Recognise the acronyms.",
+  "tip": "NDTL is the denominator for both CRR (cash) and SLR (liquid assets)."}
+},
+"ECO-U3-061": {
+ "fix": {"answer": "a", "explanation": "Statutory reserve requirements (CRR and SLR) are monetary policy tools that let the central bank control the amount of credit banks can create (statement 1). They are not designed to guarantee the safety of depositors' money (that is the role of deposit insurance and prudential regulation), to prevent banks from earning excessive profits, or to ensure vault cash for daily needs (banks decide their own till cash)."},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 ('make deposits safe and liquid') sounds like an obvious purpose of reserves. UPSC's key treats statutory reserves mainly as a credit-control tool. Statement 4 confuses CRR (kept with the RBI) with vault cash.",
+  "concept": "CRR = cash with the RBI. SLR = liquid assets held by banks. Both restrict credit creation.",
+  "approach": "Pick the primary monetary purpose.",
+  "tip": "Contested by some (SLR does aid liquidity), but the key is (a)."}
+},
+"ECO-U3-062": {
+ "fix": {"theme": "Macro Concepts & Business Cycles"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) savings rise is the opposite: lower rates discourage saving. (a) reverses the consumption effect.",
+  "concept": "Lower interest rates mean cheaper borrowing, so investment and consumption rise.",
+  "approach": "Direction-of-effect reasoning.",
+  "tip": "Investment is the most interest-sensitive component of demand."}
+},
+"ECO-U3-063": {
+ "fix": {"theme": "Financial Inclusion & Digital Payments"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No trap; both are standard BC functions.",
+  "concept": "Business correspondents provide last-mile banking: deposits, withdrawals, DBT and small credit.",
+  "approach": "Recall the role.",
+  "tip": "BC agents are key to PMJDY and DBT delivery."}
+},
+"ECO-U3-064": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(c) and (d) describe distress or renovation finance.",
+  "concept": "VC is long-term equity capital for high-risk, high-growth start-ups.",
+  "approach": "'Venture' = new risky enterprise.",
+  "tip": "VC funds are AIF Category I (ECO-U3-001)."}
+},
+"ECO-U3-065": {
+ "fix": {"options": {"d": "All of the above"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap. Each option is a priority sector, so 'All'.",
+  "concept": "PSL (40% of ANBC for domestic banks): agriculture (18%), MSE, export credit, education, housing, social infrastructure, renewable energy, weaker sections (12%).",
+  "approach": "If every option is valid, choose 'All'.",
+  "tip": "PSL sub-targets are frequently asked: agriculture 18%, small/marginal farmers 10%, weaker sections 12%."}
+},
+"ECO-U3-066": {
+ "fix": {"stem": "Which of the following grants/grant direct credit assistance to rural households?\n1. Regional Rural Banks\n2. National Bank for Agriculture and Rural Development\n3. Land Development Banks\nSelect the correct answer using the codes given below:"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "NABARD is the apex rural bank, so people assume it lends to farmers. It's a refinancing institution and lends to banks, not directly to households.",
+  "concept": "Direct lenders: RRBs, co-op banks, LDBs (long-term co-op credit). Refinancer: NABARD.",
+  "approach": "Separate wholesale (refinance) from retail (direct) lenders.",
+  "tip": "Similar: SIDBI refinances MSE lending, and NHB refinances housing."}
+},
+"ECO-U3-067": {
+ "fix": {"stem": "The Reserve Bank of India regulates the commercial banks in matters of\n1. liquidity of assets\n2. branch expansion\n3. merger of banks\n4. winding-up of banks\nSelect the correct answer using the codes given below."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Winding-up seems like a court or government matter, but the RBI is central to it under the BR Act.",
+  "concept": "RBI powers under the BR Act: licensing, branch authorisation, mergers (s.44A), winding up (s.38).",
+  "approach": "All are standard regulatory powers.",
+  "tip": "Mergers of PSBs are done by the government under the Banking Companies Acquisition Acts. A nuance."}
+},
+"ECO-U3-068": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) reverses the direction, and (c) is the opposite policy stance.",
+  "concept": "A higher bank rate means costlier funds and a tight money policy.",
+  "approach": "Direction of effect.",
+  "tip": "Bank rate is aligned with MSF (repo + 25 bps)."}
+},
+"ECO-U3-069": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Savings deposits feel as liquid as demand deposits, but demand deposits (current accounts) are slightly more liquid. Time deposits are least liquid.",
+  "concept": "Liquidity: currency > demand deposits > savings deposits > time deposits.",
+  "approach": "Ask how quickly it can be spent without penalty.",
+  "tip": "This order mirrors M1 (narrow) to M3 (broad)."}
+},
+"ECO-U3-070": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) describes repo or bank-rate borrowing.",
+  "concept": "OMO = RBI purchase or sale of G-secs to manage liquidity.",
+  "approach": "Pure definition.",
+  "tip": "Variable rate repo and reverse repo are LAF operations, not OMOs."}
+},
+"ECO-U3-071": {
+ "fix": {"theme": "Inflation & Price Indices", "stem": "Consider the following statements:\n1. Inflation benefits the debtors.\n2. Inflation benefits the bond-holders.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Bond-holders receive interest, which sounds beneficial, but fixed payments lose real value. Bond-holders are creditors, so inflation hurts them.",
+  "concept": "Inflation redistributes from creditors (lenders, bond-holders, fixed-income earners) to debtors.",
+  "approach": "Identify debtor vs creditor and apply the rule.",
+  "tip": "IIBs (ECO-U3-023) exist precisely to protect bond-holders."}
+},
+"ECO-U3-072": {
+ "fix": {"theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Same as ECO-U3-025: (c) bank borrowing is inflationary but less than direct money creation.",
+  "concept": "Monetisation is the most inflationary.",
+  "approach": "Rank by money creation.",
+  "tip": "Repeated in 2021, so learn once."}
+},
+"ECO-U3-073": {
+ "fix": {"theme": "Money Supply & Currency"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (d) apply goods-market logic. Interest is the price of money, so higher demand with fixed supply raises interest rates.",
+  "concept": "Liquidity preference (Keynes): money demand vs supply determines the interest rate.",
+  "approach": "Treat money like any good; interest is its price.",
+  "tip": "Supply fixed and demand up means price (interest) up."}
+},
+"ECO-U3-074": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) is about office expansion and (d) deposit mobilisation. The scheme assigns districts to banks.",
+  "concept": "Lead Bank Scheme (1969, Gadgil study group, Nariman Committee).",
+  "approach": "'Lead' bank per district.",
+  "tip": "Same scheme as ECO-U3-042 (2019)."}
+},
+"ECO-U3-075": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 3 (advice) seems soft, but advising banks is part of the bankers' bank role.",
+  "concept": "Bankers' bank: holds reserves, lender of last resort, clearing house, adviser.",
+  "approach": "All three are listed functions.",
+  "tip": "Compare 'banker to government' functions (ECO-U3-103)."}
+},
+"ECO-U3-076": {
+ "fix": {"theme": "Money Supply & Currency", "options": {"b": "2 and 4 only", "c": "1 and 3 only"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Depositing currency in banks (2) only changes the composition of money (cash → deposits). It doesn't add to supply immediately. Selling G-secs (4) absorbs money.",
+  "concept": "Money supply rises when the central bank creates money: buying securities (OMO purchase) or lending to government.",
+  "approach": "Ask whether new central bank money is created.",
+  "tip": "Same composition logic as ECO-U1-009."}
+},
+"ECO-U3-077": {"fix": {"drop": true}},
+"ECO-U3-078": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) confuses lending with deposit mobilisation.",
+  "concept": "Lower bank rate means cheaper RBI funds and more liquidity.",
+  "approach": "Direction of effect.",
+  "tip": "Same as ECO-U3-068 (reverse)."}
+},
+"ECO-U3-079": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 attaches teaser loans to entrepreneurs. In India they were housing loans (2009-11), with low initial rates that reset higher.",
+  "concept": "Teaser loans were linked to sub-prime risk. The RBI raised provisioning on them in 2010.",
+  "approach": "Recall the context: housing.",
+  "tip": "Sub-prime is the 2008 US crisis analogy."}
+},
+"ECO-U3-080": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2011", "year": 2011, "theme": "Financial Inclusion & Digital Payments", "stem": "Microfinance is the provision of financial services to people of low-income groups. This includes both the consumers and the self-employed. The service/services rendered under micro-finance is/are:\n1. Credit facilities\n2. Savings facilities\n3. Insurance facilities\n4. Fund Transfer facilities\nSelect the correct answer using the codes given below the lists:"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Microfinance is often equated with microcredit only.",
+  "concept": "Microfinance covers credit, savings, insurance and remittances.",
+  "approach": "The definition says 'financial services', so all four.",
+  "tip": "Microcredit ⊂ microfinance."}
+},
+"ECO-U3-081": {
+ "fix": {"theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (b) are real causes of inflation but not 'base effect'.",
+  "concept": "Base effect: a low (high) price index in the previous year's period inflates (deflates) the current YoY rate.",
+  "approach": "'Base' = the comparison period.",
+  "tip": "Base effects explain sudden inflation spikes or dips (e.g. post-COVID)."}
+},
+"ECO-U3-082": {
+ "fix": {"theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) describes disinflation: inflation falling but still positive.",
+  "concept": "Deflation: falling general prices. Disinflation: slowing inflation.",
+  "approach": "Level vs rate (see ECO-U1-022).",
+  "tip": "Reflation = deliberately raising prices after deflation."}
+},
+"ECO-U3-083": {
+ "fix": {"options": {"d": "None of the above"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "IBA sounds like a rate-setting association. In 2010 savings rates were set by the RBI, and they were deregulated in October 2011. None of the listed bodies set them.",
+  "concept": "Savings deposit rate: RBI-administered until 2011, then market-determined by banks.",
+  "approach": "If the right authority (RBI) isn't listed, choose 'None'.",
+  "tip": "'None' is correct when the true actor is missing."}
+},
+"ECO-U3-084": {
+ "fix": {"theme": "Inflation & Price Indices", "answer": "b", "stem": "Consider the following statements:\n1. The Wholesale Price Index (WPI) in India is available on a monthly basis only.\n2. As compared to Consumer Price Index for Industrial Workers [CPI (IW)], the WPI gives less weight to food articles.\nWhich of the statements given above is/are correct?", "explanation": "Statement 1 is incorrect for 2010: at that time the WPI was released weekly for primary articles and fuel and monthly for the overall index (weekly WPI was discontinued only in 2012). Statement 2 is correct: food has a much higher weight in CPI-IW than in WPI, which is dominated by manufactured products."},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Today WPI is monthly, so statement 1 looks true. In 2010 a weekly WPI was still being published, so 'monthly only' was false then. The source book gives (c) using today's facts. This app uses (b) for the exam year.",
+  "concept": "WPI (Office of the Economic Adviser, DPIIT): base 2011-12, goods only. CPI has higher food weight.",
+  "approach": "Anchor to the exam year.",
+  "tip": "Same time-anchoring as ECO-U2-042."}
+},
+"ECO-U3-085": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Financial inclusion' sounds like a post-2005 concept, so older measures seem excluded. Nationalisation (1969), RRBs (1975) and branch adoption all expanded rural access.",
+  "concept": "Inclusion history: nationalisation, Lead Bank, RRBs, SHG-bank linkage, no-frills accounts, PMJDY.",
+  "approach": "With 'can be considered', all access-expanding steps count.",
+  "tip": "The term predates PMJDY. Check the policy history."}
+},
+"ECO-U3-086": {
+ "fix": {"theme": "Inflation & Price Indices"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "The RBI uses CPI, so it seems to compile it. CPI-IW (and CPI-AL/RL) are compiled by the Labour Bureau, and CPI-Combined by NSO.",
+  "concept": "Index makers: WPI (DPIIT), CPI-C (NSO/MoSPI), CPI-IW/AL/RL (Labour Bureau), IIP (NSO).",
+  "approach": "Memorise index → agency.",
+  "tip": "CPI-IW determines DA for central government employees."}
+},
+"ECO-U3-087": {
+ "fix": {"theme": "Banking System & NPAs"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Acting as executors of wills seems non-banking, but it's a recognised agency service.",
+  "concept": "Commercial banks' agency functions: securities trading, executor and trustee services, collecting cheques, tax payments.",
+  "approach": "Banks perform primary (deposits and loans) and secondary (agency, utility) functions.",
+  "tip": "Lockers are a utility function."}
+},
+"ECO-U3-088": {
+ "fix": {"theme": "Banking System & NPAs", "stem": "With reference to the Non-Banking Financial Companies (NBFCs) in India, consider the following statements:\n1. They cannot engage in the acquisition of securities issued by the government.\n2. They cannot accept demand deposits like Savings Account.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 1 invents a ban. NBFCs can invest in G-secs. The real restriction is on demand deposits.",
+  "concept": "NBFCs: no demand deposits, not part of the payment system, no DICGC cover. They are RBI-regulated.",
+  "approach": "Know the three bank-vs-NBFC differences.",
+  "tip": "Scale-based regulation of NBFCs since 2022 (base, middle, upper, top layers)."}
+},
+"ECO-U3-089": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) says the RBI has less to lend, which is irrelevant.",
+  "concept": "Higher CRR means banks park more with the RBI and lend less.",
+  "approach": "Direction of effect.",
+  "tip": "No interest is paid on CRR balances."}
+},
+"ECO-U3-090": {
+ "fix": {"theme": "Industry, Manufacturing & MSMEs", "options": {"b": "Partnership and management need not be separate", "c": "Internal governance may be decided by mutual agreement among partners", "d": "It is corporate body with perpetual succession"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Partners less than 20' borrows the old cap on ordinary partnerships. LLPs have no maximum.",
+  "concept": "LLP Act 2008: a body corporate, perpetual succession, at least two partners with no maximum, limited liability.",
+  "approach": "Spot the borrowed rule from another business form.",
+  "tip": "Borrowed-rule trap, as in POL-U6-049."}
+},
+"ECO-U3-091": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) defines a bull.",
+  "concept": "Bear = expects a fall. Bull = expects a rise.",
+  "approach": "Remember: a bear swipes down, a bull thrusts up.",
+  "tip": "Stag = buys IPOs to sell quickly."}
+},
+"ECO-U3-092": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "(c) overstates finality. Banking Ombudsman awards can be appealed to an Appellate Authority (RBI Deputy Governor).",
+  "concept": "Integrated Ombudsman Scheme (2021): free and RBI-appointed. NRIs with Indian accounts can complain.",
+  "approach": "'Final and binding' claims for grievance bodies are usually false because there's an appeal route.",
+  "tip": "The 2021 scheme merged the banking, NBFC and digital payments ombudsmen."}
+},
+"ECO-U3-093": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "LAF (c) is about RBI-bank liquidity, not bank-to-government credit. SLR forces banks to hold G-secs, which is how banks fund government.",
+  "concept": "SLR holdings are mostly G-secs, so banks become captive financiers of government.",
+  "approach": "Ask through which mechanism banks lend to government. SLR.",
+  "tip": "Same savings → government link as ECO-U2-011."}
+},
+"ECO-U3-094": {"fix": {"drop": true}},
+"ECO-U3-095": {
+ "fix": {"theme": "Capital Markets, SEBI & Instruments"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Shcomp sounds like 'Singapore Composite', but it's the Shanghai Composite. Singapore's index is the Straits Times.",
+  "concept": "Indices: Nikkei (Japan), FTSE (UK), Nasdaq/Dow/S&P (US), SSE Composite (China), STI (Singapore), Hang Seng (HK), DAX (Germany), CAC (France).",
+  "approach": "Decode the abbreviation.",
+  "tip": "Know about 10 global stock indices."}
+},
+"ECO-U3-096": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Tech-sounding decoys.",
+  "concept": "S&P 500: 500 large US companies.",
+  "approach": "Recall.",
+  "tip": "Same theme as ECO-U3-095."}
+},
+"ECO-U3-097": {
+ "fix": {"answer": "b", "explanation": "The National Housing Bank was set up in 1988 under the National Housing Bank Act, 1987 as a wholly owned subsidiary of the Reserve Bank of India. In 2019 the RBI's entire stake was transferred to the Government of India, so NHB is now wholly owned by the Government."},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Today the NHB is wholly government-owned (since 2019), so (d) tempts modern readers. In 2007 it was an RBI subsidiary.",
+  "concept": "NHB: refinances housing finance companies. It regulated HFCs until 2019, when regulation moved to the RBI.",
+  "approach": "Answer for the exam year.",
+  "tip": "Similarly, NABARD's RBI stake moved to the government (2010)."}
+},
+"ECO-U3-098": {
+ "fix": {"stem": "Consider the following statements:\n1. The repo rate is the rate at which other banks borrow from the Reserve Bank of India.\n2. A value of 1 for Gini Coefficient in a country implies that there is perfectly equal income for everyone in its population.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 2 reverses the Gini scale. 0 = perfect equality, 1 = perfect inequality.",
+  "concept": "Gini is derived from the Lorenz curve.",
+  "approach": "Remember: zero = equal.",
+  "tip": "India's consumption Gini is about 0.3. Income Gini is higher."}
+},
+"ECO-U3-099": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Sensex has 30 stocks (Nifty has 50), and the oldest exchange is Amsterdam (1602). The key accepts statement 2 (weightage: free-float market cap).",
+  "concept": "Sensex: 30 stocks, free-float market cap weighted, base 1978-79 = 100. BSE (1875) is Asia's oldest.",
+  "approach": "Lock the numbers: Sensex 30, Nifty 50.",
+  "tip": "Number swaps (30↔50) are the core trap."}
+},
+"ECO-U3-100": {
+ "analysis": {"difficulty": "Hard",
+  "trap": "PNB (1894) is the famous 'first Indian bank', which tempts. Oudh Commercial Bank (1881, Faizabad) was the first with limited liability managed entirely by Indians.",
+  "concept": "Bank history: Bank of Hindustan (1770), Presidency banks, Oudh Commercial (1881), PNB (1894), Imperial Bank (1921), RBI (1935).",
+  "approach": "Use the founding year as the anchor.",
+  "tip": "PNB was the first bank with entirely Indian capital that survives today."}
+},
+"ECO-U3-101": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) confuses debentures with shares.",
+  "concept": "Debenture-holders are creditors and receive fixed interest. Shareholders are owners.",
+  "approach": "Debt = creditor.",
+  "tip": "Same as ECO-U3-004 (bonds vs stocks)."}
+},
+"ECO-U3-102": {
+ "fix": {"theme": "Government Borrowing & Public Debt"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "T-bills seem too short to count as 'debt', but they are part of internal debt.",
+  "concept": "Internal debt: dated securities, T-bills, special securities (to RBI, oil bonds), compensation bonds.",
+  "approach": "All domestic government borrowings count.",
+  "tip": "External debt is loans from foreign governments and multilaterals."}
+},
+"ECO-U3-103": {
+ "fix": {"stem": "Consider the following statements regarding Reserve Bank of India:\n1. It is a banker to the Central Government.\n2. It formulates and administers monetary policy.\n3. It acts as an agent of the Government in respect of India's membership of IMF.\n4. It handles the borrowing programme of Government of India.\nWhich of these statements are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "IMF membership (3) seems like a Finance Ministry function, but the RBI is the government's fiscal agent for the IMF.",
+  "concept": "RBI functions: banker to government, debt manager, monetary authority, IMF agent.",
+  "approach": "All are standard roles.",
+  "tip": "The Finance Minister is ex-officio Governor on the IMF board, and the RBI Governor is Alternate Governor."}
+},
+"ECO-U3-104": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre. 2000", "year": 2000, "stem": "A rise in 'SENSEX' means:"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) 'all companies' overstates. The Sensex covers 30 selected companies, so a rise is an overall rise in that group, not in every share.",
+  "concept": "Sensex: 30 BSE companies, free-float weighted.",
+  "approach": "Look for 'group of companies' plus 'overall'.",
+  "tip": "Same Sensex facts as ECO-U3-099."}
+},
+"ECO-U3-105": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Gilt' sounds like gold, so (a) or (d) tempt.",
+  "concept": "Gilt-edged securities are risk-free government securities.",
+  "approach": "Recall the term.",
+  "tip": "UK origin: gilt-edged certificates."}
+},
+"ECO-U3-106": {
+ "fix": {"theme": "Basic Concepts & Sectors of Economy"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Profitability (a, b) is measured by the profit-and-loss statement, not the balance sheet.",
+  "concept": "Balance sheet: a snapshot of assets, liabilities and equity at a point in time.",
+  "approach": "Separate the stock statement (balance sheet) from the flow statement (P&L).",
+  "tip": "Market share isn't in either statement."}
+},
+"ECO-U3-107": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "In 1998 the RBI's year was July-June. Since 2020-21 (a transition year) it is April-March, so the modern answer would be (a).",
+  "concept": "RBI accounting year: July-June (1940-2020), April-March from 2021-22.",
+  "approach": "Answer for 1998.",
+  "tip": "Another time-anchored question."}
+},
+"ECO-U3-108": {
+ "fix": {"theme": "Macro Concepts & Business Cycles"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(c) consumer is the demand-side view.",
+  "concept": "Supply-side economics (Reagan era, Laffer) emphasises producers' incentives: tax cuts and deregulation.",
+  "approach": "Supply = producers.",
+  "tip": "Laffer curve: beyond a point, higher tax rates reduce revenue."}
+},
+"ECO-U3-109": {
+ "fix": {"theme": "Micro Concepts: Demand, Supply & Markets", "options": {"d": "he is able to locate new sources of income."}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) 'full comforts' overstates. Equilibrium is about maximising satisfaction within a given income.",
+  "concept": "Consumer equilibrium: MU per rupee equalised across goods within the budget constraint.",
+  "approach": "Equilibrium is subject to a constraint, so 'given income'.",
+  "tip": "Indifference-curve tangency with the budget line is the graphical version."}
+},
+"ECO-U3-110": {
+ "fix": {"theme": "Money Supply & Currency", "answer": "c", "stem": "The sum of which of the following constitutes Broad Money in India?\n1. Currency with the public\n2. Demand deposits with banks\n3. Time deposits with banks\n4. Other deposits with RBI\nChoose the correct answer using the codes given below:", "explanation": "Broad money (M3) = currency with the public + demand deposits with banks + time deposits with banks + other deposits with the RBI. Narrow money (M1) excludes time deposits: M1 = currency with the public + demand deposits + other deposits with the RBI."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) is M1, narrow money. Broad money adds time deposits.",
+  "concept": "M1 = C + DD + OD. M3 = M1 + time deposits. M2 and M4 add post office savings.",
+  "approach": "Know M1 vs M3.",
+  "tip": "M3 is the most-used money measure. Reserve money (M0) is the base."}
+},
+"ECO-U3-111": {
+ "fix": {"theme": "RBI & Monetary Policy"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Variable reserve ratios' (CRR) is a quantitative or general tool, not selective. The others target specific sectors.",
+  "concept": "Selective (qualitative) tools: margin requirements, consumer credit regulation, credit rationing, moral suasion, direct action. Quantitative: bank rate, OMO, CRR, SLR.",
+  "approach": "Ask whether it affects total credit or specific uses.",
+  "tip": "A frequent classification pair."}
+},
+"ECO-U3-112": {
+ "fix": {"options": {"d": "at which the Reserve Bank of India discounts the Bills of Exchange"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) describes lending rates of banks.",
+  "concept": "Bank rate (s.49, RBI Act) = the rate at which the RBI buys or rediscounts bills of exchange.",
+  "approach": "Textbook definition.",
+  "tip": "Today the repo rate is the operative policy rate, and bank rate is tied to MSF."}
+}
+}

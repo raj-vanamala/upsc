@@ -1,0 +1,155 @@
+{
+"POL-U3-001": {
+ "fix": {"stem": "With reference to India, consider the following:\nI. The Inter-State Council\nII. The National Security Council\nIII. Zonal Councils\nHow many of the above were established as per the provisions of the Constitution of India?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "All three are 'councils' that coordinate governments, so they feel constitutionally similar. Only the Inter-State Council has a constitutional basis (Art. 263, set up by Presidential order in 1990). Zonal Councils are statutory (States Reorganisation Act 1956), and the NSC is executive (1998). Many aspirants wrongly count Zonal Councils because they appear in polity books next to Art. 263.",
+  "concept": "Constitutional bodies are named or enabled in the text (ISC Art. 263, Finance Commission Art. 280, GST Council Art. 279A). Statutory bodies are created by an Act (Zonal Councils, NEC, NHRC). Executive bodies come from a Cabinet resolution (NSC, NITI Aayog, formerly the Planning Commission and NDC).",
+  "approach": "For each body, ask what its birth certificate is: Article, Act or resolution? Keep a three-column table of the commonly confused bodies.",
+  "tip": "Since 2023, the 'how many' format punishes partial knowledge: you must be certain of each item. Use the source-of-authority test for every 'established under the Constitution' question."
+ }
+},
+"POL-U3-002": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Each wrong option takes a Union subject and calls it a State one, using words that feel local: 'trade', 'migration', and corporation tax (companies operate in states). The setter swaps the List, not the subject.",
+  "concept": "Union List: inter-State trade and commerce (Entry 42), inter-State migration and inter-State quarantine (Entry 81), corporation tax (Entry 85). State List: trade and commerce within the State (Entry 26), public health (Entry 6).",
+  "approach": "The prefix 'inter-State' is a strong signal for the Union List, because anything crossing state borders needs a single authority. That alone eliminates (a) and (b), and the Union-tax list removes (d).",
+  "tip": "'Inter-State X' sits in the Union List in almost every case (rivers, trade, quarantine, migration). Intra-state counterparts sit in the State List."
+ }
+},
+"POL-U3-003": {
+ "fix": {"theme": "Federalism & Centre-State Relations"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "The Union Home Minister was the ex-officio Chairman of the NEC until 2018. After that the Cabinet approved the Union Home Minister as ex-officio Chairman and the DoNER Minister as Vice-Chairman, but the question asks about the composition under the 2002 amendment. Aspirants reading current news include the Home Minister and pick (d).",
+  "concept": "NEC Act 1971 (amended 2002): Governors and Chief Ministers of the eight NE states (Sikkim included in 2002) plus three members nominated by the President. The Chairman is nominated by the President. It is a statutory regional planning body under DoNER.",
+  "approach": "Separate 'members as per the 2002 amendment' from 'Chairman by later executive decision'. The question's wording, 'subsequent to the amendment… comprises', anchors you to the Act.",
+  "tip": "UPSC often anchors a question to a specific year or amendment. Answer for that point in time, not for today."
+ }
+},
+"POL-U3-004": {
+ "fix": {"theme": "Parliamentary System", "stem": "We adopted parliamentary democracy based on the British model, but how does our model differ from that model?\n1. As regards legislation, the British Parliament is supreme or sovereign but in India, the power of the Parliament to legislate is limited.\n2. In India, matters related to the constitutionality of the Amendment of an Act of the Parliament are referred to the Constitution Bench by the Supreme Court.\nSelect the correct answer using the code given below:", "options": {"d": "Neither 1 nor 2"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 2 looks too procedural to be a 'difference of models', so aspirants drop it. It captures the core distinction: India has judicial review of legislation (through Constitution Benches under Art. 145(3)), while the UK has no court that can strike down an Act of Parliament.",
+  "concept": "UK: parliamentary sovereignty (Dicey). India: constitutional supremacy, so Parliament is limited by FRs, federalism, basic structure and judicial review. Constitution Benches (5+ judges) decide substantial questions of constitutional interpretation.",
+  "approach": "Translate procedural statements into their principle. 'Referred to the Constitution Bench' means judicial review exists. Then ask whether the UK has that. It doesn't.",
+  "tip": "India vs UK differences: written constitution, judicial review, federal system, elected head of state, no parliamentary sovereignty, and a Rajya Sabha that is not hereditary."
+ }
+},
+"POL-U3-005": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2021", "year": 2021, "theme": "Federalism & Centre-State Relations", "stem": "Which one of the following in Indian polity is an essential feature that indicates that it is federal in character?", "options": {"a": "The independence of judiciary is safeguarded.", "b": "The Union Legislature has elected representatives from constituent units.", "c": "The Union Cabinet can have elected representatives from regional parties.", "d": "The Fundamental Rights are enforceable by Courts of Law."}, "answer": "a"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "(b) is the most attractive: representation of the units in the Union legislature sounds federal. Unitary states also elect representatives from regions, though, so it isn't essential. An independent judiciary is essential to federalism because it is the umpire of the division of powers.",
+  "concept": "Essential federal features: dual polity, written constitution, division of powers, supremacy of the constitution, rigid amendment, an independent judiciary to settle disputes, and a bicameral legislature with states' representation (desirable but not essential).",
+  "approach": "Test each option with 'could a unitary state also have this?'. Elected representatives from regions: yes. Regional parties in cabinet: yes. Enforceable FRs: yes. An umpire judiciary resolving Centre-State disputes is uniquely federal.",
+  "tip": "'Essential feature' means a necessary condition. Run the counter-example test (could X exist without federalism?) and drop everything that passes."
+ }
+},
+"POL-U3-006": {
+ "fix": {"options": {"d": "A society permanently living in a definite territory with a central authority, an executive responsible to the central authority and an independent judiciary."}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(b) adds 'protect natural rights, safeguard sustenance' and (d) adds 'independent judiciary'. These are features of a good or liberal state and are not definitional. (c) describes a nation or community. The setter pads wrong options with desirable functions.",
+  "concept": "The classical definition (Garner) names four elements of the State: population, territory, government and sovereignty (independence from external control). Option (a) contains exactly these.",
+  "approach": "Check each option for all four elements and nothing extra. Extra normative content means a decoy.",
+  "tip": "Definition questions reward the minimal complete definition. Padding with 'good' attributes signals a distractor."
+ }
+},
+"POL-U3-008": {
+ "fix": {"theme": "Governor, CM & State Executive"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Rajamannar (1969, appointed by Tamil Nadu) and the NCRWC (2000) also discussed Governors, and the ARC covered centre-state relations. The specific wording ('eminent person from outside the State', 'detached figure', 'not taken part in politics in the recent past') is Sarkaria's.",
+  "concept": "Sarkaria (1983-88) on Governors: an eminent outsider, not too intimately connected with local politics, appointed after consulting the CM, with a fixed tenure, and Art. 356 as a last resort. The Punchhi Commission (2007-10) added later recommendations.",
+  "approach": "Commission questions hinge on signature phrases. Memorise 2-3 phrases per commission.",
+  "tip": "Commission timeline: ARC-I (1966), Rajamannar (1969), Sarkaria (1983), NCRWC (2000), ARC-II (2005), Punchhi (2007)."
+ }
+},
+"POL-U3-009": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) 'automatically dissolved' has the absolute 'automatically', and the Assembly can be kept in suspended animation. (d) 'the President can make laws' is near-true: Parliament can delegate law-making to the President under Art. 357, but the default is that Parliament exercises the powers. (c) mixes Art. 358 (national emergency) with Art. 356.",
+  "concept": "Art. 356(1)(b): the powers of the State Legislature shall be exercisable by or under the authority of Parliament. Art. 357 lets Parliament delegate to the President. Art. 19 is suspended only under a national emergency on grounds of war or external aggression (Art. 358).",
+  "approach": "Choose the option that quotes the constitutional text. The others add an 'automatic' or borrow from a different article.",
+  "tip": "Know which effects belong to which emergency. Art. 358/359 effects (FR suspension) never belong to Art. 356 questions."
+ }
+},
+"POL-U3-010": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(b) 'continuity of policy and more efficient' is an advantage commonly claimed for the presidential system (fixed tenure). (a) describes separation of powers, which is again presidential.",
+  "concept": "The parliamentary system's defining merit is responsible government: the executive is accountable to the legislature daily through questions and motions, and removable by no-confidence.",
+  "approach": "Map each option to the system it describes. Three of the four describe the presidential model.",
+  "tip": "Parliamentary merits: harmony between legislature and executive, responsible government, prevention of despotism, wide representation. Demerits: instability, no continuity of policy, cabinet dictatorship."
+ }
+},
+"POL-U3-011": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The question has two variables: which House, and which majority. Lok Sabha options (a, b) tempt people who think 'national interest = popular house'. Option (c) gets the House right but uses the wrong majority (total membership vs present and voting).",
+  "concept": "Art. 249: the Rajya Sabha (as the federal chamber, representing States) by two-thirds of members present and voting can authorise Parliament to legislate on a State List matter in the national interest. The resolution lasts one year and is renewable, and laws lapse six months after it expires.",
+  "approach": "Logic: taking power from States needs the States' chamber to consent. That picks the Rajya Sabha, and the remaining choice is the majority type.",
+  "tip": "Rajya Sabha exclusive powers: Art. 249 (State List) and Art. 312 (new All India Services), both by two-thirds present and voting."
+ }
+},
+"POL-U3-012": {
+ "fix": {"theme": "Federalism & Centre-State Relations"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(c) 'consent of the states concerned' sounds federal-polite and is the most tempting wrong answer. Art. 253 has no consent requirement at all.",
+  "concept": "Art. 253: Parliament can make any law for the whole or any part of India to implement treaties, agreements, conventions or decisions of international bodies, even on State List subjects. Examples: the Environment Protection Act and the TRIPS-related IP laws.",
+  "approach": "Treaty implementation is a Union power (foreign affairs). Graded-consent options are decoys when the constitutional answer is 'none needed'.",
+  "tip": "Contrast with Art. 252, where two or more States can request Parliament to legislate for them, so consent is needed. UPSC pairs these."
+ }
+},
+"POL-U3-013": {
+ "fix": {"theme": "Federalism & Centre-State Relations", "stem": "Consider the following statements:\nIn India, stamp duties on financial transactions are\n1. imposed and collected by the State Government.\n2. appropriated by the Union Government.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Art. 268 splits the steps: the Union levies stamp duties on financial instruments (bills of exchange, cheques, promissory notes, etc., in the Union List), while States collect and keep them. Statement 1 gets 'collected' right but 'imposed' wrong, and statement 2 gets the appropriation wrong. Each statement is half-true.",
+  "concept": "Art. 268: duties levied by the Union but collected and appropriated by the States (stamp duties in the Union List). Art. 269: levied and collected by the Union but assigned to States. Art. 270: shared taxes.",
+  "approach": "Break tax questions into four verbs: levied, collected, appropriated, regulated. Check each verb separately.",
+  "tip": "The Art. 268/269/270 trio is a classic. Write 'L-C-A' (levy, collect, appropriate) next to each."
+ }
+},
+"POL-U3-014": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(a), (b) and (c) are features India copied from Britain (dual executive, collective responsibility, bicameralism). The trap is reading 'different' as 'features of India'.",
+  "concept": "Judicial review is absent in the UK because of parliamentary sovereignty. India borrowed it from the US.",
+  "approach": "For 'different from Britain', eliminate everything that is a Westminster borrowing.",
+  "tip": "Same concept as POL-U3-004 (2021), asked 23 years apart."
+ }
+},
+"POL-U3-015": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The Finance Commission handles tax devolution, so (a) tempts. Assignment of taxing powers is done by the Constitution itself (Seventh Schedule, State List Entry 46).",
+  "concept": "The State List includes taxes on agricultural income (Entry 46) and land revenue (45). The Union List includes income tax other than agricultural income (Entry 82).",
+  "approach": "'Assigned to' points to the source of power, which is the Constitution. Commissions recommend; they don't assign.",
+  "tip": "Agricultural income is excluded from central income tax, which makes it a favourite statement in taxation questions."
+ }
+},
+"POL-U3-016": {
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Legislative (Art. 249, 252, 253) and administrative (Art. 256, 257) controls are the constitutional levers students know, so they pick those. The 'municipal relationship' remark was made about the planning process, where the Planning Commission (extra-constitutional) treated States like municipal bodies dependent on central grants.",
+  "concept": "Critics such as K. Santhanam and the ARC noted that the Planning Commission and its discretionary grants (Art. 282) made Centre-State relations in planning resemble those between a state and its municipalities.",
+  "approach": "'Specifically termed' signals a famous quote. Recall the context of the 'municipal' metaphor: centralised planning.",
+  "tip": "Metaphors about Indian federalism: 'quasi-federal' (K.C. Wheare), 'cooperative federalism' (Granville Austin), 'bargaining federalism' (Morris-Jones), 'federation with a centralising tendency' (Ivor Jennings)."
+ }
+},
+"POL-U3-017": {
+ "fix": {"options": {"d": "Distribution of powers between union and states."}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(a) and (b) are federal features but not the determinant: a unitary state can have a written, rigid constitution and an independent judiciary. (c) 'residuary powers with the Centre' is actually a unitary feature.",
+  "concept": "Constitutional distribution of powers between two levels of government, each supreme in its sphere, is the defining feature of federalism.",
+  "approach": "'Determines' means 'defines'. Pick the feature without which it would not be federal.",
+  "tip": "Pair with POL-U3-005 (2021): same logic of 'essential vs accompanying' federal features."
+ }
+}
+}

@@ -1,0 +1,802 @@
+{
+ "PYQ-2016-Q002": {
+  "subject": "Economy",
+  "theme": "Human Development, Demography & Indices",
+  "stem": "Which of the following is/are the indicator/indicators used by IFPRI to compute the Global Hunger Index Report?\n1. Undernourishment\n2. Child stunting\n3. Child mortality\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "explanation": "The GHI (compiled by IFPRI until 2017, now by Concern Worldwide and Welthungerhilfe) combines undernourishment, child stunting, child wasting and child mortality (under-5).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "You may think only child indicators are used. Undernourishment covers the whole population.",
+   "concept": "GHI weights: undernourishment 1/3, child mortality 1/3, stunting and wasting 1/6 each. India disputes the methodology.",
+   "approach": "All three are GHI components.",
+   "tip": "Know the indicators of the indices India contests (GHI, Press Freedom, Democracy Index)."
+  }
+ },
+ "PYQ-2016-Q008": {
+  "subject": "Economy",
+  "theme": "Capital Markets, SEBI & Instruments",
+  "stem": "With reference to 'IFC Masala Bonds', sometimes seen in the news, which of the statements given below is/are correct?\n1. The International Finance Corporation, which offers these bonds, is an arm of the World Bank.\n2. They are the rupee-denominated bonds and are a source of debt financing for the public and private sector.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "The IFC (a World Bank Group member) issued the first offshore rupee bonds ('Masala bonds', 2014). They are rupee-denominated but issued abroad, so currency risk falls on investors. Indian companies and public entities later issued them too.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None, both are definitional.",
+   "concept": "Other ethnic bonds: Dim Sum (China), Samurai (Japan), Kangaroo (Australia).",
+   "approach": "Both true.",
+   "tip": "Masala bonds move currency risk to the foreign investor."
+  }
+ },
+ "PYQ-2016-Q014": {
+  "subject": "Economy",
+  "theme": "International Institutions & Groupings",
+  "stem": "Recently, which one of the following currencies has been proposed to be added to the basket of IMF's SDR?",
+  "options": {
+   "a": "Rouble",
+   "b": "Rand",
+   "c": "Indian Rupee",
+   "d": "Renminbi"
+  },
+  "answer": "d",
+  "explanation": "The IMF added the Chinese renminbi (yuan) to the SDR basket from 1 October 2016, alongside the US dollar, euro, yen and pound.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "SDR basket: USD, EUR, CNY, JPY, GBP. Reviewed every 5 years.",
+   "approach": "Direct recall.",
+   "tip": "The SDR is an IMF reserve asset, not a currency."
+  }
+ },
+ "PYQ-2016-Q016": {
+  "subject": "Polity",
+  "theme": "Governance, Rights & Policy",
+  "stem": "'Rashtriya Garima Abhiyaan' is a national campaign to",
+  "options": {
+   "a": "rehabilitate the homeless and destitute persons and provide them with suitable sources of livelihood",
+   "b": "release the sex workers from their practice and provide them with alternative sources of livelihood",
+   "c": "eradicate the practice of manual scavenging and rehabilitate the manual scavengers",
+   "d": "release the bonded labourers from their bondage and rehabilitate them"
+  },
+  "answer": "c",
+  "explanation": "Rashtriya Garima Abhiyan (2001) is a civil-society campaign to end manual scavenging and rehabilitate manual scavengers, many of them Dalit women. It is linked to the Prohibition of Employment as Manual Scavengers Act, 2013.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Garima' (dignity) fits several options.",
+   "concept": "The Manual Scavenging Act 2013 and the NAMASTE scheme (2023) for sanitation workers.",
+   "approach": "Recall 'Garima' and manual scavenging.",
+   "tip": "Know the social-justice campaigns and their focus."
+  }
+ },
+ "PYQ-2016-Q019": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Consider the following pairs:\nCommunity sometimes mentioned in the news : In the affairs of\n1. Kurd : Bangladesh\n2. Madhesi : Nepal\n3. Rohingya : Myanmar\nWhich of the pairs given above is/are correctly matched?",
+  "options": {
+   "a": "1 and 2",
+   "b": "2 only",
+   "c": "2 and 3",
+   "d": "3 only"
+  },
+  "answer": "c",
+  "explanation": "The Madhesis of Nepal's Terai protested the 2015 constitution (the border blockade), and the Rohingya are a persecuted Muslim minority of Myanmar's Rakhine state. The Kurds live in Turkey, Iraq, Iran and Syria, not Bangladesh.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None, apart from careless reading.",
+   "concept": "Communities in the news: Madhesis, Rohingya, Kurds, Uyghurs, Baloch.",
+   "approach": "Drop the Kurds. Answer (c).",
+   "tip": "Community-region pairs come up regularly."
+  }
+ },
+ "PYQ-2016-Q020": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "With reference to 'Organization for the Prohibition of Chemical Weapons (OPCW)', consider the following statements:\n1. It is an organization of European Union in working relation with NATO and WHO.\n2. It monitors chemical industry to prevent new weapons from emerging.\n3. It provides assistance and protection to States (Parties) against chemical weapons threats.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "The OPCW (The Hague, 1997) implements the Chemical Weapons Convention. It verifies destruction of stockpiles, monitors the chemical industry, and gives assistance and protection to member states. It is an independent intergovernmental body with a working relationship with the UN, not an EU organisation. It won the 2013 Nobel Peace Prize.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Its Hague location tempts an EU link.",
+   "concept": "Weapons conventions: CWC (OPCW), BWC (no verification body), NPT (IAEA safeguards).",
+   "approach": "Drop the EU claim. Answer (b).",
+   "tip": "See PYQ-2020-Q010 (the Hague Convention trap)."
+  }
+ },
+ "PYQ-2016-Q021": {
+  "subject": "Economy",
+  "theme": "Agri Credit, Insurance & Schemes",
+  "stem": "With reference to 'Pradhan Mantri Fasal Bima Yojana', consider the following statements:\n1. Under this scheme, farmers will have to pay a uniform premium of two percent for any crop they cultivate in any season of the year.\n2. This scheme covers post-harvest losses arising out of cyclones and unseasonal rains.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "PMFBY (2016) premiums: 2% for kharif, 1.5% for rabi food and oilseed crops, 5% for annual commercial and horticultural crops, so there is no uniform 2%. It covers post-harvest losses up to 14 days from cyclones, cyclonic rain and unseasonal rain for crops left to dry in the field.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Uniform' plus 'any crop' plus 'any season' are absolutes that hide the real 2/1.5/5 structure.",
+   "concept": "PMFBY covers prevented sowing, standing crop, post-harvest and localised calamities. It was made voluntary in 2020.",
+   "approach": "Recall the three premium rates. Answer (b).",
+   "tip": "Scheme numbers: 2 / 1.5 / 5 for PMFBY."
+  }
+ },
+ "PYQ-2016-Q023": {
+  "subject": "Environment & Ecology",
+  "theme": "Indian Environmental Laws, Bodies & Missions",
+  "stem": "Which of the following are the key features of 'National Ganga River Basin Authority (NGRBA)'?\n1. River basin is the unit of planning and management.\n2. It spearheads the river conservation efforts at the national level.\n3. One of the Chief Ministers of the States through which the Ganga flows becomes the Chairman of NGRBA on rotation basis.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "NGRBA (2009, under the EPA) took the river basin as the unit of planning and led Ganga conservation nationally. It was chaired by the Prime Minister, not by rotating Chief Ministers. It was replaced in 2016 by the National Council for Ganga (Rejuvenation), also PM-chaired.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Rotation sounds federal and fair, but the PM chaired it.",
+   "concept": "Ganga governance: NGRBA (2009), Namami Gange (2014), NMCG, the National Ganga Council (2016).",
+   "approach": "The PM chairs it, so drop 3. Answer (a).",
+   "tip": "Know the chairpersons of apex councils."
+  }
+ },
+ "PYQ-2016-Q024": {
+  "subject": "Economy",
+  "theme": "Irrigation, Soil & Water Management",
+  "stem": "Why does the Government of India promote the use of 'Neem-coated Urea' in agriculture?",
+  "options": {
+   "a": "Release of Neem oil in the soil increases nitrogen fixation by the soil microorganisms",
+   "b": "Neem coating slows down the rate of dissolution of urea in the soil",
+   "c": "Nitrous oxide, which is a greenhouse gas, is not at all released into atmosphere by crop fields",
+   "d": "It is a combination of a weedicide and a fertilizer for particular crops"
+  },
+  "answer": "b",
+  "explanation": "Neem coating acts as a nitrification inhibitor and slows urea's release and dissolution, so plants use more of the nitrogen. It cuts leaching and volatilisation, and also curbs diversion of subsidised urea to industry. 100% neem coating was mandated in 2015.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(c) uses 'not at all', an absolute. Emissions fall but don't stop.",
+   "concept": "Nitrogen use efficiency, Nano urea (IFFCO), soil health cards.",
+   "approach": "Slow release is the mechanism. Answer (b).",
+   "tip": "'Not at all' is almost always false."
+  }
+ },
+ "PYQ-2016-Q026": {
+  "subject": "Economy",
+  "theme": "Industry, Manufacturing & MSMEs",
+  "stem": "With reference to 'Stand Up India Scheme', which of the following statements is/are correct?\n1. Its purpose is to promote entrepreneurship among SC/ST and women entrepreneurs.\n2. It provides for refinance through SIDBI.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "Stand-Up India (2016) facilitates bank loans of ₹10 lakh to ₹1 crore for greenfield enterprises by at least one SC/ST and one woman borrower per bank branch. SIDBI provides refinance and runs the portal.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Start-up and enterprise schemes: Stand-Up India, Startup India, MUDRA (PYQ-2016-Q073).",
+   "approach": "Both true.",
+   "tip": "SIDBI is the nodal agency for MSME and Stand-Up refinance."
+  }
+ },
+ "PYQ-2016-Q032": {
+  "subject": "Science & Technology",
+  "theme": "Health Technology, Vaccines & Drugs",
+  "stem": "'Mission Indradhanush' launched by the Government of India pertains to",
+  "options": {
+   "a": "immunization of children and pregnant women",
+   "b": "construction of smart cities across the country",
+   "c": "India's own search for the Earth-like planets in outer space",
+   "d": "New Educational Policy"
+  },
+  "answer": "a",
+  "explanation": "Mission Indradhanush (December 2014) aims at full immunisation of children under 2 and pregnant women against vaccine-preventable diseases. The 'rainbow' stands for the vaccines covered. Intensified Mission Indradhanush (IMI) followed.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Universal Immunisation Programme, U-WIN portal (2024).",
+   "approach": "Direct recall.",
+   "tip": "Health missions: Indradhanush (immunisation), Poshan (nutrition), Ayushman Bharat."
+  }
+ },
+ "PYQ-2016-Q034": {
+  "subject": "Polity",
+  "theme": "Statutory & Executive Bodies",
+  "stem": "With reference to pre-packaged items in India, it is mandatory to the manufacturer to put which of the following information on the main label, as per the Food Safety and Standards (Packaging and Labelling) Regulations, 2011?\n1. List of ingredients including additives\n2. Nutrition information\n3. Recommendations, if any, made by the medical profession about the possibility of any allergic reactions\n4. Vegetarian/non-vegetarian\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "2, 3 and 4",
+   "c": "1, 2 and 4",
+   "d": "1 and 4 only"
+  },
+  "answer": "c",
+  "explanation": "The 2011 regulations required the name of the food, list of ingredients (with additives), nutritional information, the veg or non-veg symbol, net quantity, manufacturer details, batch number and dates. Medical recommendations about allergies were not mandated (allergen declaration came in later rules).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Allergen warnings are common abroad, so 3 seems likely.",
+   "concept": "FSSAI (Labelling and Display) Regulations 2020 now require allergen declaration. The green and brown dot rule.",
+   "approach": "Answer according to the 2011 rules. Drop 3.",
+   "tip": "Watch the regulation year in the stem."
+  }
+ },
+ "PYQ-2016-Q035": {
+  "subject": "Science & Technology",
+  "theme": "IT, AI, Computing & Communication",
+  "stem": "'Project Loon', sometimes seen in the news, is related to",
+  "options": {
+   "a": "waste management technology",
+   "b": "wireless communication technology",
+   "c": "solar power production technology",
+   "d": "water conservation technology"
+  },
+  "answer": "b",
+  "explanation": "Project Loon (Google X, 2013-2021) used high-altitude stratospheric balloons as floating cell towers to provide internet to remote areas.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Other internet-access projects: satellite constellations (Starlink, OneWeb) and Facebook's Aquila (drones).",
+   "approach": "Direct recall.",
+   "tip": "Tech-name questions: link the name to its mechanism (balloons)."
+  }
+ },
+ "PYQ-2016-Q036": {
+  "subject": "Economy",
+  "theme": "Infrastructure, Energy & Transport",
+  "stem": "'Net metering' is sometimes seen in the news in the context of promoting the",
+  "options": {
+   "a": "production and use of solar energy by the households/consumers",
+   "b": "use of piped natural gas in the kitchens of households",
+   "c": "installation of CNG kits in motor-cars",
+   "d": "installation of water meters in urban households"
+  },
+  "answer": "a",
+  "explanation": "Net metering lets rooftop-solar consumers feed surplus power into the grid. The meter runs both ways and they pay only for net consumption, which encourages distributed solar generation.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Metering' may suggest water or gas meters.",
+   "concept": "Rooftop solar: net metering, gross metering, PM Surya Ghar (2024).",
+   "approach": "Two-way flow means self-generation, which means solar.",
+   "tip": "See ECO-U4-002 (PM Surya Ghar)."
+  }
+ },
+ "PYQ-2016-Q037": {
+  "subject": "Economy",
+  "theme": "Human Development, Demography & Indices",
+  "stem": "India's ranking in the 'Ease of Doing Business Index' is sometimes seen in the news. Which of the following has declared that ranking?",
+  "options": {
+   "a": "Organization for Economic Cooperation and Development (OECD)",
+   "b": "World Economic Forum",
+   "c": "World Bank",
+   "d": "World Trade Organization (WTO)"
+  },
+  "answer": "c",
+  "explanation": "The World Bank's Doing Business report (2003-2020) ranked countries on regulatory ease. It was discontinued in 2021 over data irregularities and replaced by B-READY (2024).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The WEF publishes the Competitiveness index, a common confusion.",
+   "concept": "See PYQ-2019-Q077 (the Doing Business sub-indices).",
+   "approach": "Direct recall.",
+   "tip": "World Bank: Doing Business. WEF: Competitiveness."
+  }
+ },
+ "PYQ-2016-Q041": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "With reference to the 'Trans-Pacific Partnership', consider the following statements:\n1. It is an agreement among all the Pacific Rim countries except China and Russia.\n2. It is a strategic alliance for the purpose of maritime security only.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "explanation": "The TPP (signed 2016) was a trade agreement among 12 Pacific Rim countries, not all of them. After the US withdrew (2017) it became the CPTPP (11 members, with the UK acceding in 2023). It was a trade pact, not a maritime security alliance.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'All ... except' and 'only' are both absolutes.",
+   "concept": "CPTPP versus RCEP: two Asia-Pacific trade blocs, and India is in neither.",
+   "approach": "Both absolutes fail. Neither.",
+   "tip": "Spot 'all' and 'only' in the same question."
+  }
+ },
+ "PYQ-2016-Q042": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Consider the following statements:\nThe India-Africa Summit\n1. held in 2015 was the third such Summit\n2. was actually initiated by Jawaharlal Nehru in 1951\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "The India-Africa Forum Summit began in 2008 (New Delhi), followed by Addis Ababa (2011). The third (October 2015, New Delhi) was the largest, with all 54 African states. Nehru did not initiate it in 1951.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Nehru's NAM and Afro-Asian links (Bandung 1955) make 2 sound historical.",
+   "concept": "IAFS-I 2008, IAFS-II 2011, IAFS-III 2015. The fourth is long delayed.",
+   "approach": "If it started in 2008, 2 is false. Answer (a).",
+   "tip": "Summit series: learn the first year and venue."
+  }
+ },
+ "PYQ-2016-Q043": {
+  "subject": "Economy",
+  "theme": "RBI & Monetary Policy",
+  "stem": "What is/are the purpose/purposes of the 'Marginal Cost of Funds based Lending Rate (MCLR)' announced by RBI?\n1. These guidelines help improve the transparency in the methodology followed by banks for determining the interest rates on advances.\n2. These guidelines help ensure availability of bank credit at interest rates which are fair to the borrowers as well as the banks.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "MCLR (April 2016) replaced the base rate. Lending rates were linked to banks' marginal cost of funds for better policy transmission, more transparency in rate-setting, and credit at rates fair to both borrowers and banks.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. Both are stated RBI objectives.",
+   "concept": "Benchmark evolution: PLR, BPLR, Base Rate (2010), MCLR (2016), EBLR (2019, repo-linked).",
+   "approach": "Both true.",
+   "tip": "Know why each benchmark replaced the previous one (transmission)."
+  }
+ },
+ "PYQ-2016-Q045": {
+  "subject": "Environment & Ecology",
+  "theme": "Species, Fauna & Flora",
+  "stem": "Recently, our scientists have discovered a new and distinct species of banana plant which attains a height of about 11 metres and has orange-coloured fruit pulp. In which part of India has it been discovered?",
+  "options": {
+   "a": "Andaman Islands",
+   "b": "Anaimalai Forests",
+   "c": "Maikala Hills",
+   "d": "Tropical rain forests of northeast"
+  },
+  "answer": "a",
+  "explanation": "Musa indandamanensis, a wild banana about 11 m tall with orange pulp, was discovered by the Botanical Survey of India in 2014-15 in the Little Andaman (Krishna Nalah) rainforests.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The NE rainforests are the usual banana diversity hotspot.",
+   "concept": "Island endemism: the Andaman and Nicobar Islands have many new plant and animal species.",
+   "approach": "The species name 'indandamanensis' gives it away if you recall the news.",
+   "tip": "New-species discoveries: note the location."
+  }
+ },
+ "PYQ-2016-Q051": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "'Doctors Without Borders (Medecins Sans Frontieres)', often in the news, is",
+  "options": {
+   "a": "a division of World Health Organization",
+   "b": "a non-governmental international organization",
+   "c": "an inter-governmental agency sponsored by European Union",
+   "d": "a specialized agency of the United Nations"
+  },
+  "answer": "b",
+  "explanation": "MSF (founded 1971 in France) is an independent international medical humanitarian NGO working in conflicts, epidemics and disasters. It won the Nobel Peace Prize in 1999.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Its global health work may suggest a WHO or UN link.",
+   "concept": "NGO versus IGO: MSF, ICRC (a special status), Amnesty and Oxfam are non-governmental.",
+   "approach": "Direct recall.",
+   "tip": "Learn the status of major humanitarian bodies."
+  }
+ },
+ "PYQ-2016-Q060": {
+  "subject": "Economy",
+  "theme": "Taxation & GST",
+  "stem": "The term 'Base Erosion and Profit Shifting' is sometimes seen in the news in the context of",
+  "options": {
+   "a": "mining operation by multinational companies in resource-rich but backward areas",
+   "b": "curbing of the tax evasion by multinational companies",
+   "c": "exploitation of genetic resources of a country by multinational companies",
+   "d": "lack of consideration of environmental costs in the planning and implementation of developmental projects"
+  },
+  "answer": "b",
+  "explanation": "BEPS (OECD/G20, 2013-15) is about tax planning by multinationals that shifts profits to low-tax jurisdictions and erodes the tax base. India adopted the equalisation levy and the MLI, and Pillar Two (a 15% global minimum tax) followed.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Erosion' may suggest mining or the environment.",
+   "concept": "OECD Two-Pillar solution (2021): Pillar One reallocates taxing rights, Pillar Two sets a 15% minimum tax.",
+   "approach": "'Profit shifting' means tax.",
+   "tip": "Related: the 6% equalisation levy (ECO-U2-017)."
+  }
+ },
+ "PYQ-2016-Q061": {
+  "subject": "Economy",
+  "theme": "Industry, Manufacturing & MSMEs",
+  "stem": "Recently, India's first 'National Investment and Manufacturing Zone' was proposed to be set up in",
+  "options": {
+   "a": "Andhra Pradesh",
+   "b": "Gujarat",
+   "c": "Maharashtra",
+   "d": "Uttar Pradesh"
+  },
+  "answer": "a",
+  "explanation": "Under the National Manufacturing Policy (2011), NIMZs are large integrated industrial townships. The first approved was in Andhra Pradesh (Prakasam district), with others in Gujarat, Maharashtra and other states later.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Gujarat is the first guess for any industrial 'first'.",
+   "concept": "The National Manufacturing Policy aimed at 25% GDP share for manufacturing. NIMZs are at least 5,000 ha.",
+   "approach": "Pure recall (UPSC key: Andhra Pradesh).",
+   "tip": "Firsts by state are low-yield. Note them as you see them."
+  }
+ },
+ "PYQ-2016-Q063": {
+  "subject": "Polity",
+  "theme": "Governance, Rights & Policy",
+  "stem": "'SWAYAM', an initiative of the Government of India, aims at",
+  "options": {
+   "a": "promoting the Self Help Groups in rural areas",
+   "b": "providing financial and technical assistance to young start-up entrepreneurs",
+   "c": "promoting the education and health of adolescent girls",
+   "d": "providing affordable and quality education to the citizens for free"
+  },
+  "answer": "d",
+  "explanation": "SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds, 2017) is the MoE's MOOC platform offering free online courses from school to postgraduate level, with optional paid certification.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Swayam' (self) may suggest self-help groups.",
+   "concept": "Digital education: SWAYAM, SWAYAM Prabha (DTH), DIKSHA, the National Digital Library.",
+   "approach": "SWAYAM means MOOCs, which means free education.",
+   "tip": "Decode the acronym."
+  }
+ },
+ "PYQ-2016-Q064": {
+  "subject": "Modern History",
+  "theme": "Constitutional & Administrative Development (Acts)",
+  "stem": "The Montague-Chelmsford Proposals were related to",
+  "options": {
+   "a": "social reforms",
+   "b": "educational reforms",
+   "c": "reforms in police administration",
+   "d": "constitutional reforms"
+  },
+  "answer": "d",
+  "explanation": "The Montagu-Chelmsford Report (1918) led to the Government of India Act, 1919: dyarchy in the provinces, a bicameral central legislature, and separate electorates extended to Sikhs and others.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Constitutional reforms: Morley-Minto (1909), Montagu-Chelmsford (1919), Simon Commission (1927), GoI Act 1935.",
+   "approach": "Direct recall.",
+   "tip": "Dyarchy came in 1919 (provinces) and was proposed in 1935 (Centre)."
+  }
+ },
+ "PYQ-2016-Q067": {
+  "subject": "Economy",
+  "theme": "International Institutions & Groupings",
+  "stem": "Consider the following statements:\n1. New Development Bank has been set up by APEC.\n2. The headquarters of New Development Bank is in Shanghai.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "The NDB was set up by BRICS (Fortaleza summit, 2014) and is headquartered in Shanghai. Its first president was K. V. Kamath of India; Dilma Rousseff has headed it since 2023.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "APEC versus BRICS: wrong grouping.",
+   "concept": "BRICS institutions: the NDB and the Contingent Reserve Arrangement (CRA).",
+   "approach": "The NDB is the BRICS bank. Answer (b).",
+   "tip": "NDB (Shanghai), AIIB (Beijing), ADB (Manila)."
+  }
+ },
+ "PYQ-2016-Q068": {
+  "subject": "Environment & Ecology",
+  "theme": "Wetlands, Mangroves, Forests & Habitats",
+  "stem": "'Gadgil Committee Report' and 'Kasturirangan Committee Report', sometimes seen in the news, are related to",
+  "options": {
+   "a": "constitutional reforms",
+   "b": "Ganga Action Plan",
+   "c": "linking of rivers",
+   "d": "protection of Western Ghats"
+  },
+  "answer": "d",
+  "explanation": "The Western Ghats Ecology Expert Panel (Madhav Gadgil, 2011) proposed treating about 64% of the Ghats as ecologically sensitive. The Kasturirangan High-Level Working Group (2013) reduced the ESA to about 37%.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Western Ghats ESA notifications are still pending, and landslides (Wayanad 2024) revive the debate.",
+   "approach": "Direct recall.",
+   "tip": "Know the committee names linked to environmental issues."
+  }
+ },
+ "PYQ-2016-Q070": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Which of the following is not a member of 'Gulf Cooperation Council'?",
+  "options": {
+   "a": "Iran",
+   "b": "Saudi Arabia",
+   "c": "Oman",
+   "d": "Kuwait"
+  },
+  "answer": "a",
+  "explanation": "GCC (1981, Riyadh) members: Saudi Arabia, UAE, Kuwait, Qatar, Bahrain and Oman. Iran is not a member; it is the main rival of the Arab Gulf states.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Iran borders the Gulf, which is why it is the distractor.",
+   "concept": "The India-GCC FTA is under negotiation. About 9 million Indians live in GCC states.",
+   "approach": "Non-Arab Iran is not in the Arab grouping.",
+   "tip": "GCC: six Arab monarchies."
+  }
+ },
+ "PYQ-2016-Q072": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "'Belt and Road Initiative' is sometimes mentioned in the news in the context of the affairs of",
+  "options": {
+   "a": "African Union",
+   "b": "Brazil",
+   "c": "European Union",
+   "d": "China"
+  },
+  "answer": "d",
+  "explanation": "The Belt and Road Initiative (2013, Xi Jinping), also called One Belt One Road, covers the Silk Road Economic Belt over land and the 21st Century Maritime Silk Road. India opposes it because CPEC passes through PoK.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Alternatives to BRI: IMEC, PGII (G7), the Blue Dot Network.",
+   "approach": "Direct recall.",
+   "tip": "India's objection: CPEC violates sovereignty (PoK)."
+  }
+ },
+ "PYQ-2016-Q073": {
+  "subject": "Economy",
+  "theme": "Financial Inclusion & Digital Payments",
+  "stem": "Pradhan Mantri MUDRA Yojana is aimed at",
+  "options": {
+   "a": "bringing the small entrepreneurs into formal financial system",
+   "b": "providing loans to poor farmers for cultivating particular crops",
+   "c": "providing pensions to old and destitute persons",
+   "d": "funding the voluntary organizations involved in the promotion of skill development and employment generation"
+  },
+  "answer": "a",
+  "explanation": "PMMY (2015) provides collateral-free loans to non-farm micro and small enterprises: Shishu (up to ₹50,000), Kishore (up to ₹5 lakh), Tarun (up to ₹10 lakh; 'Tarun Plus' up to ₹20 lakh from 2024). MUDRA refinances lenders.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b) farm loans are KCC, not MUDRA.",
+   "concept": "MUDRA: Micro Units Development and Refinance Agency, a SIDBI subsidiary.",
+   "approach": "Micro enterprises into formal credit. Answer (a).",
+   "tip": "Shishu, Kishore, Tarun: learn the slabs."
+  }
+ },
+ "PYQ-2016-Q075": {
+  "subject": "Economy",
+  "theme": "International Institutions & Groupings",
+  "stem": "'Global Financial Stability Report' is prepared by the",
+  "options": {
+   "a": "European Central Bank",
+   "b": "International Monetary Fund",
+   "c": "International Bank for Reconstruction and Development",
+   "d": "Organization for Economic Cooperation and Development"
+  },
+  "answer": "b",
+  "explanation": "The IMF publishes the Global Financial Stability Report twice a year, alongside the World Economic Outlook and the Fiscal Monitor. The RBI publishes India's Financial Stability Report.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The IBRD (World Bank) sounds plausible for any 'global' report.",
+   "concept": "IMF flagships: WEO, GFSR, Fiscal Monitor. World Bank: Global Economic Prospects, World Development Report.",
+   "approach": "Direct recall.",
+   "tip": "See PYQ-2019-Q003 on report publishers."
+  }
+ },
+ "PYQ-2016-Q076": {
+  "subject": "Economy",
+  "theme": "Insurance & Pension",
+  "stem": "Regarding 'Atal Pension Yojana', which of the following statements is/are correct?\n1. It is a minimum guaranteed pension scheme mainly targeted at unorganized sector workers.\n2. Only one member of a family can join the scheme.\n3. Same amount of pension is guaranteed for the spouse for life after subscriber's death.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "APY (2015, PFRDA) guarantees a monthly pension of ₹1,000-5,000 from age 60, mainly for unorganised workers aged 18-40. After the subscriber's death the spouse gets the same pension for life, and then the nominee gets the corpus. Any eligible person with a bank account can join; there is no one-per-family rule.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Only one member of a family' sounds like a targeting rule.",
+   "concept": "APY versus PM-SYM (₹3,000 for unorganised workers aged 18-40, with matching Centre contribution).",
+   "approach": "Drop the 'only one' claim. Answer (c).",
+   "tip": "Restrictive 'only' rules in schemes are usually invented."
+  }
+ },
+ "PYQ-2016-Q077": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "The term 'Regional Comprehensive Economic Partnership' often appears in the news in the context of the affairs of a group of countries known as",
+  "options": {
+   "a": "G20",
+   "b": "ASEAN",
+   "c": "SCO",
+   "d": "SAARC"
+  },
+  "answer": "b",
+  "explanation": "RCEP is the ASEAN-centred trade agreement: ten ASEAN members plus China, Japan, South Korea, Australia and New Zealand (signed 2020). India withdrew from negotiations in 2019.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "See PYQ-2018-Q034 (ASEAN's FTA partners).",
+   "approach": "Direct recall.",
+   "tip": "Why India exited RCEP: the China trade deficit, safeguards, dairy and agriculture."
+  }
+ },
+ "PYQ-2016-Q078": {
+  "subject": "Science & Technology",
+  "theme": "Energy Technology",
+  "stem": "On which of the following can you find the Bureau of Energy Efficiency Star Label?\n1. Ceiling fans\n2. Electric geysers\n3. Tubular fluorescent lamps\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "BEE's Standards and Labelling programme (2006) gives star ratings to many appliances, including ceiling fans, storage water heaters (geysers), tubular fluorescent lamps, ACs, refrigerators and LED lamps. Some are mandatory and some voluntary.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "You may think star labels are only for big appliances.",
+   "concept": "BEE (Energy Conservation Act, 2001): star labels, ECBC, PAT, the UJALA LED scheme.",
+   "approach": "All three carry star labels.",
+   "tip": "Mandatory list: ACs, refrigerators, TFLs, transformers, geysers and others."
+  }
+ },
+ "PYQ-2016-Q081": {
+  "subject": "Environment & Ecology",
+  "theme": "International Conventions & Agreements",
+  "stem": "Consider the following statements:\n1. The International Solar Alliance was launched at the United Nations Climate Change Conference in 2015.\n2. The Alliance includes all the member countries of the United Nations.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "The ISA was launched by India and France at COP21 (Paris, November 2015) and is headquartered in Gurugram. Membership is open to UN members but not all have joined (about 100+ countries).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'All member countries' is an absolute.",
+   "concept": "ISA initiatives: One Sun One World One Grid (OSOWOG). It got UNGA observer status in 2021 (see PYQ-2022-Q078).",
+   "approach": "Drop the 'all'. Answer (a).",
+   "tip": "'Includes all UN members' is almost never true."
+  }
+ },
+ "PYQ-2016-Q082": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "'European Stability Mechanism', sometimes seen in the news, is an",
+  "options": {
+   "a": "agency created by EU to deal with the impact of millions of refugees arriving from Middle East",
+   "b": "agency of EU that provides financial assistance to eurozone countries",
+   "c": "agency of EU to deal with all the bilateral and multilateral agreements on trade",
+   "d": "agency of EU to deal with the conflicts arising among the member countries"
+  },
+  "answer": "b",
+  "explanation": "The ESM (2012, Luxembourg) is the eurozone's permanent bailout fund. It gives conditional loans to member states in financial difficulty (Greece, Cyprus, Spanish banks).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) refers to the 2015 migrant crisis, which was topical at the same time.",
+   "concept": "Eurozone crisis tools: EFSF, then the ESM; the ECB's OMT.",
+   "approach": "'Stability' in finance means a bailout fund.",
+   "tip": "Know EU institutions by function."
+  }
+ },
+ "PYQ-2016-Q083": {
+  "subject": "Economy",
+  "theme": "Irrigation, Soil & Water Management",
+  "stem": "Which of the following is/are the advantage/advantages of practising drip irrigation?\n1. Reduction in weed\n2. Reduction in soil salinity\n3. Reduction in soil erosion\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "None of the above is an advantage of practising drip irrigation"
+  },
+  "answer": "c",
+  "explanation": "Drip irrigation wets only the root zone, so fewer weeds germinate between rows, and it causes no runoff, so less erosion. It does not reduce existing soil salinity (salts can build up at the edge of the wetted zone), so UPSC's key excludes 2.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Drip is efficient, so you may credit it with every benefit, including salinity control.",
+   "concept": "Micro-irrigation through PMKSY's 'Per Drop More Crop'. Drip and sprinkler raise water use efficiency to over 90%.",
+   "approach": "Localised wetting means fewer weeds and no erosion. Salinity needs leaching, not drip.",
+   "tip": "Benefit questions: check that each claimed benefit follows from the mechanism."
+  }
+ },
+ "PYQ-2016-Q084": {
+  "subject": "Science & Technology",
+  "theme": "IT, AI, Computing & Communication",
+  "stem": "Regarding 'DigiLocker', sometimes seen in the news, which of the following statements is/are correct?\n1. It is a digital locker system offered by the Government under Digital India Programme.\n2. It allows you to access your e-documents irrespective of your physical location.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "DigiLocker (MeitY, 2015) is a cloud platform for issuing and verifying documents (driving licence, marksheets, Aadhaar and others) that can be accessed anywhere. Issued documents are legally equivalent to originals under the IT Rules.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "India Stack: Aadhaar, eKYC, eSign, DigiLocker, UPI. Also asked in 2022 (open-source platforms).",
+   "approach": "Both true.",
+   "tip": "Know the layers of India Stack."
+  }
+ },
+ "PYQ-2016-Q090": {
+  "subject": "Environment & Ecology",
+  "theme": "Species, Fauna & Flora",
+  "stem": "Recently, for the first time in our country, which of the following States has declared a particular butterfly as 'State Butterfly'?",
+  "options": {
+   "a": "Arunachal Pradesh",
+   "b": "Himachal Pradesh",
+   "c": "Karnataka",
+   "d": "Maharashtra"
+  },
+  "answer": "d",
+  "explanation": "Maharashtra declared the Blue Mormon (Papilio polymnestor) its state butterfly in 2015, the first state to do so. Others followed (Uttarakhand: Common Peacock; Karnataka: Southern Birdwing; Kerala: Malabar Banded Peacock).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Karnataka also has a state butterfly, but it came later.",
+   "concept": "State symbols: animal, bird, tree, flower, butterfly.",
+   "approach": "Recall 'Blue Mormon, Maharashtra, first'.",
+   "tip": "'First state to...' items: Maharashtra (butterfly), Sikkim (organic), Kerala (digital)."
+  }
+ },
+ "PYQ-2016-Q001": {
+  "subject": "Polity",
+  "theme": "Sessions, Motions & Procedures",
+  "stem": "Which of the following statements is/are correct?\n1. A Bill pending in the Lok Sabha lapses on its prorogation.\n2. A Bill pending in the Rajya Sabha, which has not been passed by the Lok Sabha, shall not lapse on dissolution of the Lok Sabha.\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Prorogation ends a session, but no pending bill lapses. On dissolution of the Lok Sabha, bills pending in it lapse, but a bill pending in the Rajya Sabha that the Lok Sabha has not passed does not lapse (Article 107(5)).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Prorogation and dissolution are often confused.",
+   "concept": "Lapse rules on dissolution (Article 107): which bills survive.",
+   "approach": "Prorogation never kills bills, so drop 1. Answer (b).",
+   "tip": "A bill passed by the Lok Sabha but pending in the Rajya Sabha does lapse on dissolution."
+  }
+ },
+ "PYQ-2016-Q003": {
+  "subject": "Economy",
+  "theme": "Budget, Deficits & Fiscal Policy",
+  "stem": "There has been a persistent deficit budget year after year. Which action/actions of the following can be taken by the Government to reduce the deficit?\n1. Reducing revenue expenditure\n2. Introducing new welfare schemes\n3. Rationalizing subsidies\n4. Reducing import duty\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "explanation": "Cutting revenue expenditure and rationalising subsidies reduce the deficit. New welfare schemes add spending, and cutting import duty reduces revenue. The same question was asked in 2015 (ECO-U2-025).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. Two options raise the deficit.",
+   "concept": "Deficit = expenditure minus receipts: cut spending or raise revenue.",
+   "approach": "Keep the spending cuts. Answer (c).",
+   "tip": "Repeated in 2015 and 2016."
+  }
+ }
+}

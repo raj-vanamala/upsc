@@ -1,0 +1,173 @@
+@@ essay-life-self-and-happiness | Essay: Life, Self and Happiness | Essay · Philosophical
+syl: Largest essay theme (22 past topics).
+## 1 What these topics look like
+- Metaphors and proverbs: "A thorn is a changed bud", "Muddy water is best cleared by leaving it alone"
+## 2 Angles
+- Individual · family · society · nation · world · past, present, future
+- Decode the metaphor first, then state your thesis
+## 3 Quotes and thinkers
+| Source | Line |
+| Socrates | the unexamined life is not worth living |
+| Gita | right to action, not to its fruits |
+| Nietzsche | he who has a why to live can bear almost any how |
+| Frankl | meaning sustains people through suffering |
+| Buddha | the middle path |
+## 4 Outline
+flow: Story opening -> Meaning of the quote -> Thesis -> 4-5 dimensions -> Counter-view -> Synthesis -> Return to story :: Works for any abstract topic.
+## 5 Example bank
+- Mandela's patience; Dashrath Manjhi's persistence; Kalam's failures; Arunima Sinha
+## 7 Opening and ending
+- Open with an anecdote; close by linking back with a forward-looking line
+src: General reading.
+
+@@ essay-ethics-values-and-character | Essay: Ethics, Values and Character | Essay · Philosophical
+syl: Gratitude, truth, contentment, adversity and power.
+## 2 Angles
+- Self, relationships, public life, business, state
+## 3 Quotes
+| Source | Line |
+| Lincoln (attributed) | nearly all can stand adversity; to test character, give power |
+| Gandhi | truth is God |
+| Aristotle | we are what we repeatedly do (Durant's paraphrase) |
+## 4 Outline
+flow: Anecdote -> Define value -> Why it matters -> Where it is tested -> Counter-case -> How to cultivate -> Close :: Value essay spine.
+## 5 Example bank
+- Harishchandra; Lal Bahadur Shastri; Satyendra Dubey
+## 7 Counter-view
+- Show when the value has limits
+src: General reading.
+
+@@ essay-knowledge-education-science-and-creativity | Essay: Knowledge, Education, Science and Creativity | Essay
+syl: Curiosity, doubt, ideas and minds.
+## 2 Angles
+- Learning, scientific temper, innovation, ethics of knowledge, AI
+## 3 Quotes
+| Source | Line |
+| Churchill | the empires of the future are the empires of the mind |
+| Einstein | imagination is more important than knowledge |
+| Descartes | I think, therefore I am |
+| Tagore | where the mind is without fear |
+## 4 Outline
+flow: Hook -> Meaning -> History of ideas -> Present (AI) -> Risks -> Education reform -> Close :: Knowledge spine.
+## 5 Example bank
+- Galileo, Ramanujan, C.V. Raman, ISRO
+## 7 Indian link
+- Art 51A(h); NEP 2020
+src: General reading.
+
+@@ essay-society-gender-and-social-justice | Essay: Society, Gender and Social Justice | Essay
+syl: Patriarchy, justice and equality.
+## 2 Angles
+- Historical, cultural, economic, legal, political
+## 3 Quotes
+| Source | Line |
+| Ambedkar | I measure progress of a community by the degree of progress women have achieved |
+| Martin Luther King | injustice anywhere is a threat to justice everywhere |
+| de Beauvoir | one is not born, but becomes, a woman |
+## 4 Outline
+flow: Vignette -> Define justice -> Roots of inequality -> Progress -> Gaps -> Way ahead -> Close :: Justice essay spine.
+## 5 Example bank
+- Savitribai Phule; female LFPR about 42% (PLFS 2023-24); 106th Amendment
+## 7 Balance
+- Include how boys and men are also bound by roles
+src: PLFS; general reading.
+
+@@ essay-polity-governance-and-leadership | Essay: Polity, Governance and Leadership | Essay
+syl: Leadership, decisions, practice.
+## 2 Angles
+- Leader and follower, vision and courage, institutions, crisis
+## 3 Quotes
+| Source | Line |
+| John F. Kennedy | the time to repair the roof is when the sun is shining |
+| Lao Tzu (paraphrase) | the best leader's people say "we did it ourselves" |
+## 4 Outline
+flow: Anecdote -> Meaning -> Leadership examples -> Failures -> Institutions -> Close :: Leadership spine.
+## 5 Example bank
+- Patel's integration; Verghese Kurien; Odisha cyclone preparedness
+## 7 Counter-view
+- Following public mood can become populism
+src: General reading.
+
+@@ essay-economy-and-development | Essay: Economy and Development | Essay
+syl: Poverty, jobs, farming, innovation, digital economy.
+## 2 Angles
+- Growth, equity, sustainability, regional, gender
+## 3 Quotes
+| Source | Line |
+| ILO Philadelphia Declaration | poverty anywhere is a danger to prosperity everywhere |
+| Amartya Sen | development as freedom |
+## 4 Outline
+flow: Data hook -> Define development -> Causes -> Impacts -> India's record -> Reforms -> Close :: Economy spine.
+## 5 Example bank
+- UPI; SHGs; MPI exit estimate of about 25 crore (NITI)
+## 7 Tip
+- Few numbers, used well
+src: NITI; ILO.
+
+@@ essay-environment-and-nature | Essay: Environment and Nature | Essay
+syl: Forests, nature's laws, technology and climate.
+## 2 Angles
+- Civilisation, economy, ethics, science, global justice
+## 3 Quotes
+| Source | Line |
+| Chateaubriand | forests precede civilisations and deserts follow them |
+| Gandhi (attributed) | earth provides for need, not greed |
+| Francis Bacon | nature to be commanded must be obeyed |
+## 4 Outline
+flow: Image -> Meaning -> History (Harappa) -> Present crisis -> Solutions -> Ethics -> Close :: Nature spine.
+## 5 Example bank
+- Chipko, Bishnois, sacred groves, ISA
+## 7 Indian link
+- Art 48A, 51A(g)
+src: General reading.
+
+@@ essay-technology-media-and-the-digital-world | Essay: Technology, Media and the Digital World | Essay
+syl: Social media, AI, cyberspace.
+## 2 Angles
+- Self, society, democracy, economy, security
+## 3 Quotes
+| Source | Line |
+| Marshall McLuhan | the medium is the message |
+| Christian Lous Lange | technology is a useful servant but a dangerous master |
+## 4 Outline
+flow: Daily-life hook -> Promise -> Peril -> Who gains -> Regulation -> Human values -> Close :: Technology spine.
+## 5 Example bank
+- UPI, deepfakes, DPDP Act 2023
+## 7 Counter-view
+- Avoid pure doom or pure praise
+src: General reading.
+
+@@ essay-international-relations-war-and-peace | Essay: International Relations, War and Peace | Essay
+syl: Power, war, borders, technology.
+## 2 Angles
+- Realism, idealism, economy, technology, small states
+## 3 Quotes
+| Source | Line |
+| Sun Tzu | the supreme art of war is to subdue the enemy without fighting |
+| African proverb | when elephants fight, the grass suffers |
+| UNESCO Constitution | wars begin in the minds of men |
+## 4 Outline
+flow: Hook -> Meaning -> Historical cases -> Today's conflicts -> India's approach -> Peace institutions -> Close :: IR spine.
+## 5 Example bank
+- Cold War proxies, Ukraine, Gaza, Panchsheel
+## 7 Indian link
+- Art 51
+src: General reading.
+
+@@ essay-history-culture-and-civilisation | Essay: History, Culture and Civilisation | Essay
+syl: Poets, history, culture and civilisation.
+## 2 Angles
+- Memory, identity, change, science, society vs state
+## 3 Quotes
+| Source | Line |
+| Shelley | poets are the unacknowledged legislators of the world |
+| Marx | history repeats, first as tragedy, then as farce |
+| Santayana | those who cannot remember the past are condemned to repeat it |
+| MacIver | civilisation is what we have, culture is what we are |
+## 4 Outline
+flow: Anecdote -> Meaning -> Two historical cases -> Counter-view -> Present relevance -> Close :: History spine.
+## 5 Example bank
+- Bhakti poets, freedom songs, Renaissance
+## 7 Tip
+- Keep examples from different regions and periods
+src: General reading.

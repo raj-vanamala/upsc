@@ -1,0 +1,422 @@
+{
+ "PYQ-2019-Q003": {
+  "subject": "Economy",
+  "theme": "International Institutions & Groupings",
+  "stem": "The Global Competitiveness Report is published by the",
+  "options": {
+   "a": "International Monetary Fund",
+   "b": "United Nations Conference on Trade and Development",
+   "c": "World Economic Forum",
+   "d": "World Bank"
+  },
+  "answer": "c",
+  "explanation": "The World Economic Forum (Geneva) publishes the Global Competitiveness Report (Global Competitiveness Index). The WEF also publishes the Global Gender Gap Report, the Global Risks Report and the Energy Transition Index.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Reports with 'Global' in the title get mixed up between the IMF, World Bank and UNCTAD.",
+   "concept": "Report-publisher pairs: WEF (Competitiveness, Gender Gap, Risks), World Bank (formerly Doing Business), IMF (World Economic Outlook, GFSR), UNCTAD (World Investment Report).",
+   "approach": "Direct recall.",
+   "tip": "Make a one-page table of reports and publishers. It is asked every year."
+  }
+ },
+ "PYQ-2019-Q004": {
+  "subject": "Modern History",
+  "theme": "Constitutional & Administrative Development (Acts)",
+  "stem": "Consider the following statements about 'the Charter Act of 1813':\n1. It ended the trade monopoly of the East India Company in India except for trade in tea and trade with China.\n2. It asserted the sovereignty of the British Crown over the Indian territories held by the Company.\n3. The revenues of India were now controlled by the British Parliament.\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "The Charter Act of 1813 ended the Company's Indian trade monopoly (keeping tea and the China trade), asserted the Crown's 'undoubted sovereignty' over Company territories, allowed missionaries in, and set aside ₹1 lakh for education. Revenues stayed under the Company's control (subject to the Board of Control), not the British Parliament.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "3 sounds like a natural step after asserting sovereignty, but direct parliamentary control of revenue came only after 1858.",
+   "concept": "Charter Acts: 1793, 1813 (monopoly ends, education grant), 1833 (all trade ends, Governor-General of India), 1853 (open competition for the civil service).",
+   "approach": "1813 is the 'monopoly ends, except tea and China' Act. 3 overreaches. Answer (a).",
+   "tip": "Learn what each Charter Act changed."
+  }
+ },
+ "PYQ-2019-Q019": {
+  "subject": "Economy",
+  "theme": "Planning, NITI Aayog & Growth Models",
+  "stem": "Atal Innovation Mission is set up under the",
+  "options": {
+   "a": "Department of Science and Technology",
+   "b": "Ministry of Labour and Employment",
+   "c": "NITI Aayog",
+   "d": "Ministry of Skill Development and Entrepreneurship"
+  },
+  "answer": "c",
+  "explanation": "The Atal Innovation Mission (2016) is NITI Aayog's flagship for innovation and entrepreneurship: Atal Tinkering Labs in schools, Atal Incubation Centres, and Atal New India Challenges.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "DST and MSDE sound like natural homes for an innovation scheme.",
+   "concept": "Under NITI Aayog: AIM, the Development Monitoring and Evaluation Office, and various indices (SDG India Index, Export Preparedness).",
+   "approach": "Direct recall.",
+   "tip": "Know the nodal body for each flagship mission."
+  }
+ },
+ "PYQ-2019-Q020": {
+  "subject": "Geography",
+  "theme": "Earth's Motions, Latitudes & Time",
+  "stem": "On 21st June, the Sun",
+  "options": {
+   "a": "does not set below the horizon at the Arctic Circle",
+   "b": "does not set below the horizon at Antarctic Circle",
+   "c": "shines vertically overhead at noon on the Equator",
+   "d": "shines vertically overhead at the Tropic of Capricorn"
+  },
+  "answer": "a",
+  "explanation": "At the June solstice the Sun is overhead at the Tropic of Cancer, and everywhere north of the Arctic Circle has 24 hours of daylight (the midnight sun), while the Antarctic Circle has 24 hours of darkness.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b) mirrors (a) for the wrong pole.",
+   "concept": "Solstice geometry: on 21 June the Sun is overhead at 23.5°N, with polar day north of 66.5°N.",
+   "approach": "June means a northern summer, so the Arctic has the midnight sun.",
+   "tip": "See GEO-U1-003 (2024) on day length on 21 June."
+  }
+ },
+ "PYQ-2019-Q021": {
+  "subject": "Economy",
+  "theme": "Crops, Cropping Patterns & Seeds",
+  "stem": "Which one of the following groups of plants was domesticated in the 'New World' and introduced into the 'Old World'?",
+  "options": {
+   "a": "Tobacco, cocoa and rubber",
+   "b": "Tobacco, cotton and rubber",
+   "c": "Cotton, coffee and sugarcane",
+   "d": "Rubber, coffee and wheat"
+  },
+  "answer": "a",
+  "explanation": "Tobacco, cocoa (cacao) and para rubber came from the Americas through the Columbian exchange. Cotton was domesticated independently in both worlds (including the Indus valley), coffee comes from Ethiopia, sugarcane from New Guinea and South Asia, and wheat from the Fertile Crescent.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "American cotton (Gossypium hirsutum) is New World, but Old World cotton (G. arboreum) was already grown in the Indus valley, so cotton fails.",
+   "concept": "Columbian exchange: from the Americas came maize, potato, tomato, chilli, cocoa, tobacco, rubber and groundnut. To the Americas went wheat, sugarcane, coffee and cattle.",
+   "approach": "Remove any option with an Old World plant (cotton, coffee, sugarcane, wheat). Answer (a).",
+   "tip": "Asked again in 2025 (fruits introduced by the Portuguese)."
+  }
+ },
+ "PYQ-2019-Q028": {
+  "subject": "Environment & Ecology",
+  "theme": "Species, Fauna & Flora",
+  "stem": "Consider the following statements:\n1. Some species of turtles are herbivores.\n2. Some species of fish are herbivores.\n3. Some species of marine mammals are herbivores.\n4. Some species of snakes are viviparous.\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2, 3 and 4 only",
+   "c": "2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "Green sea turtles are herbivores (seagrass). Many fish are herbivores (parrotfish, surgeonfish). Marine mammals such as dugongs and manatees are herbivores. Some snakes are viviparous, giving live birth (boas, some vipers, sea snakes).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Some species' makes each statement easy to satisfy. Don't overthink.",
+   "concept": "Dugongs (sea cows) graze seagrass. The Gulf of Mannar and Palk Bay have dugong conservation reserves.",
+   "approach": "'Some' needs only one example each. All four.",
+   "tip": "Hedged words ('some', 'may') usually make statements true."
+  }
+ },
+ "PYQ-2019-Q031": {
+  "subject": "Environment & Ecology",
+  "theme": "Species, Fauna & Flora",
+  "stem": "Recently, there was a growing awareness in our country about the importance of Himalayan nettle (Girardinia diversifolia) because it is found to be a sustainable source of",
+  "options": {
+   "a": "anti-malarial drug",
+   "b": "biodiesel",
+   "c": "pulp for paper industry",
+   "d": "textile fibre"
+  },
+  "answer": "d",
+  "explanation": "Himalayan nettle (allo or bichhu ghas) has strong bast fibres used to make fabric. Uttarakhand and other Himalayan states promote it as a sustainable textile fibre for rural livelihoods.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Many Himalayan plants are medicinal, so (a) is tempting.",
+   "concept": "Natural fibres: jute, ramie, sisal, banana, nettle, pineapple leaf.",
+   "approach": "Nettle fabric is a known craft (Nepal's allo cloth).",
+   "tip": "'Sustainable source of...' questions often point to fibres or biofuels."
+  }
+ },
+ "PYQ-2019-Q039": {
+  "subject": "Environment & Ecology",
+  "theme": "Waste Management & Hazardous Substances",
+  "stem": "In India, the use of carbofuran, methyl parathion, phorate and triazophos is viewed with apprehension. These chemicals are used as",
+  "options": {
+   "a": "pesticides in agriculture",
+   "b": "preservatives in processed foods",
+   "c": "fruit-ripening agents",
+   "d": "moisturising agents in cosmetics"
+  },
+  "answer": "a",
+  "explanation": "These are highly toxic organophosphate and carbamate insecticides (WHO Class I). Several were proposed for ban in India (the Anupam Verma Committee and the 2020 draft order). They are linked to farmer poisonings (Yavatmal, 2017).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(c) fruit-ripening (calcium carbide) is another food-safety worry, but these names are pesticides.",
+   "concept": "The Insecticides Act, 1968 and the proposed Pesticide Management Bill. WHO toxicity classes.",
+   "approach": "The '-phos', '-ate' and '-furan' endings point to agrochemicals.",
+   "tip": "Chemical-name questions: suffixes often reveal the class."
+  }
+ },
+ "PYQ-2019-Q051": {
+  "subject": "Polity",
+  "theme": "Scheduled & Tribal Areas",
+  "stem": "Consider the following statements about Particularly Vulnerable Tribal Groups (PVTGs) in India:\n1. PVTGs reside in 18 States and one Union Territory.\n2. A stagnant or declining population is one of the criteria for determining PVTG status.\n3. There are 95 PVTGs officially notified in the country so far.\n4. Irular and Konda Reddi tribes are included in the list of PVTGs.\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "2, 3 and 4",
+   "c": "1, 2 and 4",
+   "d": "1, 3 and 4"
+  },
+  "answer": "c",
+  "explanation": "There are 75 PVTGs (not 95) across 18 states and one UT (Andaman and Nicobar). The criteria are pre-agricultural technology, low literacy, economic backwardness and a stagnant or declining population. The Irular (Tamil Nadu) and Konda Reddi (Andhra Pradesh and Telangana) are PVTGs.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "95 is close to 75, a classic number swap.",
+   "concept": "PVTGs (Dhebar Commission, 1973) have their own schemes and PM-JANMAN (2023). Odisha has the most (13).",
+   "approach": "If you know '75 PVTGs', drop 3. Answer (c).",
+   "tip": "Numbers to remember: 75 PVTGs, 705+ STs, 18 states plus 1 UT."
+  }
+ },
+ "PYQ-2019-Q054": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Consider the following statements:\n1. The United Nations Convention against Corruption (UNCAC) has a 'Protocol against the Smuggling of Migrants by Land, Sea and Air'.\n2. The UNCAC is the ever-first legally binding global anti-corruption instrument.\n3. A highlight of the United Nations Convention against Transnational Organized Crime (UNTOC) is the inclusion of a specific chapter aimed at returning assets to their rightful owners from whom they had been taken illicitly.\n4. The United Nations Office on Drugs and Crime (UNODC) is mandated by its member States to assist in the implementation of both UNCAC and UNTOC.\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2, 3 and 4 only",
+   "c": "2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "explanation": "The migrant-smuggling protocol supplements UNTOC (Palermo, 2000), not UNCAC. The asset-recovery chapter (Chapter V) belongs to UNCAC (2003), not UNTOC. UNCAC is the first legally binding universal anti-corruption instrument, and UNODC is the guardian of both conventions.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statements 1 and 3 swap features between the two conventions. Each feature is real.",
+   "concept": "UNTOC protocols cover trafficking in persons, smuggling of migrants and firearms. UNCAC chapters cover prevention, criminalisation, cooperation, asset recovery and technical assistance.",
+   "approach": "Assign each feature to its convention: organised crime goes with smuggling, corruption with asset recovery. Answer (c).",
+   "tip": "Swapped-feature pairs are common for sibling conventions."
+  }
+ },
+ "PYQ-2019-Q060": {
+  "subject": "Economy",
+  "theme": "Employment & Labour",
+  "stem": "Consider the following statements:\nAs per the Industrial Employment (Standing Orders) Central (Amendment) Rules, 2018\n1. if rules for fixed-term employment are implemented, it becomes easier for the firms/companies to lay off workers\n2. no notice of termination of employment shall be necessary in the case of temporary workman\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "The 2018 amendment introduced fixed-term employment in all sectors. Contracts end automatically, so firms can shed workers without retrenchment procedures. The rules also state that no notice of termination is needed for a temporary workman, whether monthly-rated, weekly-rated or piece-rated.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Labour-protection instincts make 2 look wrong, but the rule says exactly that.",
+   "concept": "Fixed-term employment has since been carried into the Industrial Relations Code, 2020.",
+   "approach": "Both follow from the rules' text, so (c).",
+   "tip": "Labour codes (2019-20) consolidated 29 laws into 4 codes."
+  }
+ },
+ "PYQ-2019-Q071": {
+  "subject": "Economy",
+  "theme": "International Institutions & Groupings",
+  "stem": "With reference to Asian Infrastructure Investment Bank (AIIB), consider the following statements:\n1. AIIB has more than 80 member nations.\n2. India is the largest shareholder in AIIB.\n3. AIIB does not have any members from outside Asia.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "AIIB (Beijing, 2016) has more than 100 members today, including non-Asian ones such as the UK, Germany, France and Brazil. China is the largest shareholder and India the second.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "India's large share makes 2 tempting. China leads.",
+   "concept": "India is the largest borrower from AIIB. Compare the NDB (BRICS bank, Shanghai) and the ADB (Manila, Japan and US-led).",
+   "approach": "China-led bank, so drop 2. 'Asian' in the name doesn't mean Asia-only, so drop 3. Answer (a).",
+   "tip": "See PYQ-2022-Q066 on AIIB membership."
+  }
+ },
+ "PYQ-2019-Q072": {
+  "subject": "Economy",
+  "theme": "Banking System & NPAs",
+  "stem": "What was the purpose of Inter-Creditor Agreement signed by Indian banks and financial institutions recently?",
+  "options": {
+   "a": "To lessen the Government of India's perennial burden of fiscal deficit and current account deficit",
+   "b": "To support the infrastructure projects of Central and State Governments",
+   "c": "To act as independent regulator in case of applications for loans of ₹50 crore or more",
+   "d": "To aim at faster resolution of stressed assets of ₹50 crore or more which are under consortium lending"
+  },
+  "answer": "d",
+  "explanation": "Under Project Sashakt (2018), banks signed an Inter-Creditor Agreement so that, for consortium loans of ₹50 crore or more, a lead bank can drive a resolution plan that binds creditors once 66% by value agree. This speeds up NPA resolution outside the IBC.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(c) repeats '₹50 crore or more' to look plausible, but the ICA is not a regulator.",
+   "concept": "Project Sashakt (Sunil Mehta committee): a five-pronged NPA strategy covering SME, lead-bank, AMC, NCLT and asset-trading tracks.",
+   "approach": "Banks agreeing among themselves points to joint resolution of stressed loans.",
+   "tip": "NPA tools: IBC, the ARC, NARCL (the 'bad bank'), ICA, S4A, SDR."
+  }
+ },
+ "PYQ-2019-Q074": {
+  "subject": "Economy",
+  "theme": "Infrastructure, Energy & Transport",
+  "stem": "Consider the following statements:\n1. Petroleum and Natural Gas Regulatory Board (PNGRB) is the first regulatory body set up by the Government of India.\n2. One of the tasks of PNGRB is to ensure competitive markets for gas.\n3. Appeals against the decisions of PNGRB go before the Appellate Tribunals for Electricity.\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "PNGRB (PNGRB Act, 2006) regulates downstream petroleum and gas activities and promotes competitive markets. Appeals go to the Appellate Tribunal for Electricity (APTEL), which is designated under the Act. It was far from the first regulator (RBI 1935, SEBI 1992, TRAI 1997, CERC 1998).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "3 seems odd (an electricity tribunal for gas), but it is exactly what the Act provides.",
+   "concept": "Sectoral regulators and their appellate bodies: TRAI goes to TDSAT, CERC and PNGRB to APTEL, SEBI to SAT.",
+   "approach": "'First regulatory body' is an absolute, and false. Answer (b).",
+   "tip": "Know the regulator-to-appellate-tribunal pairs."
+  }
+ },
+ "PYQ-2019-Q076": {
+  "subject": "Polity",
+  "theme": "Governance, Rights & Policy",
+  "stem": "Which of the following statements is/are correct regarding the Maternity Benefit (Amendment) Act, 2017?\n1. Pregnant women are entitled for three months pre-delivery and three months post-delivery paid leave.\n2. Enterprises with creches must allow the mother minimum six creche visits daily.\n3. Women with two children get reduced entitlements.\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "The 2017 amendment raised paid maternity leave to 26 weeks, of which no more than 8 weeks may be taken before delivery, so a 3+3 month split is wrong. It requires crèches in establishments with 50 or more employees, with four visits a day, not six. Women with two or more surviving children get only 12 weeks.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "26 weeks is roughly 6 months, so '3 + 3 months' sounds right, but the pre-delivery cap is 8 weeks.",
+   "concept": "Maternity Benefit Act 1961, amended 2017: 26 weeks, 12 weeks for adoptive and commissioning mothers, work-from-home option.",
+   "approach": "Recall the 8-week pre-delivery cap and four crèche visits. Only 3 holds.",
+   "tip": "Numbers in welfare laws: 26 weeks, 8 weeks, 50 employees, 4 visits, 12 weeks."
+  }
+ },
+ "PYQ-2019-Q077": {
+  "subject": "Economy",
+  "theme": "Human Development, Demography & Indices",
+  "stem": "Which one of the following is not a sub-index of the World Bank's 'Ease of Doing Business Index'?",
+  "options": {
+   "a": "Maintenance of law and order",
+   "b": "Paying taxes",
+   "c": "Registering property",
+   "d": "Dealing with construction permits"
+  },
+  "answer": "a",
+  "explanation": "The Doing Business index (discontinued in 2021) had 10 indicators: starting a business, construction permits, getting electricity, registering property, getting credit, protecting minority investors, paying taxes, trading across borders, enforcing contracts, and resolving insolvency. Law and order was not one.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Law and order matters for business in reality, but it was not a Doing Business indicator.",
+   "concept": "India rose from 142 (2014) to 63 (2019). The World Bank replaced Doing Business with B-READY (Business Ready) in 2024.",
+   "approach": "Pick the non-regulatory item.",
+   "tip": "Know the indicator list for major indices."
+  }
+ },
+ "PYQ-2019-Q080": {
+  "subject": "Economy",
+  "theme": "Human Development, Demography & Indices",
+  "stem": "In the context of any country, which one of the following would be considered as part of its social capital?",
+  "options": {
+   "a": "The proportion of literates in the population",
+   "b": "The stock of its buildings, other infrastructure and machines",
+   "c": "The size of population in the working age group",
+   "d": "The level of mutual trust and harmony in the society"
+  },
+  "answer": "d",
+  "explanation": "Social capital means the networks, norms, trust and cooperation that let a society function together (Putnam). Literacy is human capital, buildings and machines are physical capital, and the working-age population is a demographic factor.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) literacy is human capital, the closest distractor.",
+   "concept": "Types of capital: physical, human, natural, social, financial.",
+   "approach": "'Social' means relationships and trust. Answer (d).",
+   "tip": "Concept-definition items are easy marks. Learn the capital types."
+  }
+ },
+ "PYQ-2019-Q087": {
+  "subject": "Economy",
+  "theme": "Financial Inclusion & Digital Payments",
+  "stem": "Consider the following statements:\nThe Reserve Bank of India's recent directives relating to 'Storage of Payment System Data', popularly known as data diktat, command the payment system providers that\n1. they shall ensure that entire data relating to payment systems operated by them are stored in a system only in India\n2. they shall ensure that the systems are owned and operated by public sector enterprises\n3. they shall submit the consolidated system audit report to the Reserve Bank of India by the end of the calendar year\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "The RBI's April 2018 circular required all payment system providers to store the entire payment data only in India within six months and to submit a system audit report (by a CERT-In empanelled auditor) to the RBI. There was no requirement for public-sector ownership.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "2 sneaks in a public-sector ownership demand, which would bar Google Pay, Visa and others outright.",
+   "concept": "Data localisation: the RBI 2018 rule, and the DPDP Act, 2023 (a negative-list approach to cross-border transfer).",
+   "approach": "Drop the absurd ownership condition. Answer (c).",
+   "tip": "Regulations rarely mandate PSU ownership for private payment firms."
+  }
+ },
+ "PYQ-2019-Q088": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Which of the following adopted a law on data protection and privacy for its citizens known as 'General Data Protection Regulation' in April 2016 and started implementation of it from 25th May, 2018?",
+  "options": {
+   "a": "Australia",
+   "b": "Canada",
+   "c": "The European Union",
+   "d": "The United States of America"
+  },
+  "answer": "c",
+  "explanation": "The EU's GDPR (Regulation 2016/679) applies from 25 May 2018. It covers consent, right to erasure, data portability, breach notification, and fines up to 4% of global turnover.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "India's Digital Personal Data Protection Act, 2023 drew on GDPR concepts (Data Fiduciary, Data Principal).",
+   "approach": "Direct recall.",
+   "tip": "Compare GDPR and the DPDP Act: consent, rights, the regulator (Data Protection Board)."
+  }
+ },
+ "PYQ-2019-Q089": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Recently, India signed a deal known as 'Action Plan for Prioritization and Implementation of Cooperation Areas in the Nuclear Field' with which of the following countries?",
+  "options": {
+   "a": "Japan",
+   "b": "Russia",
+   "c": "The United Kingdom",
+   "d": "The United States of America"
+  },
+  "answer": "b",
+  "explanation": "India and Russia signed this action plan during President Putin's visit (October 2018). It covers new nuclear power units (beyond Kudankulam), third-country projects (Rooppur in Bangladesh) and fuel cooperation.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The 2008 India-US nuclear deal is the famous one, so (d) tempts.",
+   "concept": "India-Russia nuclear cooperation: Kudankulam 1-6, Rooppur (Bangladesh), a second site in Andhra Pradesh proposed.",
+   "approach": "Kudankulam-style deep cooperation points to Russia.",
+   "tip": "Partner-specific nuclear pacts: the US (123 Agreement), France (Jaitapur), Russia (Kudankulam), Japan (2016)."
+  }
+ },
+ "PYQ-2019-Q090": {
+  "subject": "Economy",
+  "theme": "Money Supply & Currency",
+  "stem": "The money multiplier in an economy increases with which one of the following?",
+  "options": {
+   "a": "Increase in the cash reserve ratio",
+   "b": "Increase in the banking habit of the population",
+   "c": "Increase in the statutory liquidity ratio",
+   "d": "Increase in the population of the country"
+  },
+  "answer": "b",
+  "explanation": "The money multiplier rises when people hold more money as bank deposits rather than cash, because banks can then lend more. Higher CRR or SLR reduces lendable funds and lowers the multiplier. UPSC asked a near-identical question again in 2021 (ECO-U1-006).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Higher reserve ratios sound like 'more money', but they shrink the multiplier.",
+   "concept": "Money multiplier falls as the currency-deposit ratio and the reserve ratio rise.",
+   "approach": "Banking habit lowers the currency-deposit ratio, so the multiplier rises.",
+   "tip": "Repeated in 2019 and 2021."
+  }
+ }
+}

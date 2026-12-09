@@ -1,0 +1,503 @@
+{
+ "ANC-U7-001": {
+  "fix": {
+   "stem": "With reference to ancient India, Gautama Buddha was generally known by which of the following epithets?\n1. Nayaputta\n2. Shakyamuni\n3. Tathagata\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Nayaputta (Nataputta) sounds like a Pali Buddhist term; it is the Buddhist name for Mahavira (of the Jnatri clan).",
+   "concept": "Buddha's epithets: Shakyamuni (sage of the Shakyas), Tathagata ('thus-gone'), Sugata, Bhagavat. Mahavira's: Nigantha Nataputta (Nayaputta), Vardhamana, Jina, Vira.",
+   "approach": "Nayaputta belongs to Mahavira, removing 1.",
+   "tip": "Early Pali texts refer to Mahavira as 'Nigantha Nataputta', a common cross-religion trap."
+  }
+ },
+ "ANC-U7-002": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Buddhism also stresses non-violence towards living beings, so aspirants may pick it.",
+   "concept": "Jain cosmology: jiva (soul) exists in all things, including earth, water, fire, air (ekendriya beings with one sense) and plants; hence extreme ahimsa.",
+   "approach": "Souls in rocks and water = Jain animism.",
+   "tip": "Buddhism denies a permanent soul (anatta); Jainism attributes souls even to elements, an important contrast."
+  }
+ },
+ "ANC-U7-003": {
+  "fix": {
+   "stem": "The world's second tallest statue in sitting pose of Ramanuja was inaugurated by the Prime Minister of India at Hyderabad recently. Which one of the following statements correctly represents the teachings of Ramanuja?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Option (b) describes Mimamsa; (c) and (d) describe Nyaya and Yoga, all plausible-sounding philosophies.",
+   "concept": "Ramanuja (11th–12th century): Vishishtadvaita (qualified non-dualism); devotion (bhakti/prapatti, surrender) to Vishnu is the best means of salvation; influenced by the Alvars. The 'Statue of Equality' (Hyderabad, 2022) commemorates him.",
+   "approach": "Ramanuja is a bhakti philosopher, so devotion.",
+   "tip": "Statue of Equality (Ramanuja, sitting) and Statue of Unity (Patel) are current-affairs links."
+  }
+ },
+ "ANC-U7-004": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects",
+   "stem": "With reference to Indian history, consider the following texts:\n1. Nettipakarana\n2. Parishishtaparvan\n3. Avadanashataka\n4. Trishashtilakshana Mahapurana\nWhich of the above are Jaina texts?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Avadanashataka sounds Jain (similar to 'shataka' collections), but it is a Buddhist avadana collection.",
+   "concept": "Jain: Parishishtaparvan (Hemachandra; mentions Chandragupta Maurya's conversion), Trishashtilakshana Mahapurana (Jinasena/Gunabhadra, lives of 63 great men). Buddhist: Nettipakarana (Pali exegesis), Avadanashataka (stories of good deeds).",
+   "approach": "'Avadana' is a Buddhist genre (Divyavadana), removing 3. That leaves (b).",
+   "tip": "Hemachandra's Parishishtaparvan is a key source on Chandragupta Maurya's Jainism."
+  }
+ },
+ "ANC-U7-005": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects",
+   "stem": "With reference to Indian history, consider the following pairs:\nHistorical person — Known as\n1. Aryadeva — Jaina scholar\n2. Dignaga — Buddhist scholar\n3. Nathamuni — Vaishnava scholar\nHow many pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Aryadeva is an unfamiliar name; 'Arya' suggests Jain.",
+   "concept": "Aryadeva (3rd century): Buddhist Madhyamaka philosopher, disciple of Nagarjuna. Dignaga (5th–6th century): Buddhist logician. Nathamuni (10th century): compiled the Nalayira Divya Prabandham of the Alvars, first Sri Vaishnava acharya.",
+   "approach": "Dignaga and Nathamuni are standard; Aryadeva is Buddhist. Two pairs.",
+   "tip": "Buddhist logicians: Dignaga, Dharmakirti; Madhyamaka: Nagarjuna, Aryadeva."
+  }
+ },
+ "ANC-U7-006": {
+  "fix": {
+   "theme": "Literature, Languages & Scripts"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Hastimalla was a Jain poet, so (a) tempts.",
+   "concept": "Bhavabhuti (8th century: Uttararamacharita, Malatimadhava, Mahaviracharita), Hastimalla (Jain playwright, 13th century), Kshemishvara (Chandakaushika, 10th century) were playwrights.",
+   "approach": "Bhavabhuti is a famous playwright; the common category is playwrights.",
+   "tip": "Sanskrit dramatists: Bhasa, Kalidasa, Shudraka, Vishakhadatta, Harsha, Bhavabhuti."
+  }
+ },
+ "ANC-U7-007": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Option (b) (heterodox schools) and (d) (guilds) are plausible technical terms.",
+   "concept": "Paramitas: perfections a Bodhisattva cultivates (six in Mahayana: dana, shila, kshanti, virya, dhyana, prajna; ten in Theravada).",
+   "approach": "'Paramita' = 'gone beyond', i.e., perfection.",
+   "tip": "Prajnaparamita (perfection of wisdom) texts are central to Mahayana."
+  }
+ },
+ "ANC-U7-008": {
+  "fix": {
+   "stem": "With reference to the religious history of India, consider the following statements:\n1. Sthaviravadins belong to Mahayana Buddhism.\n2. Lokottaravadin sect was an offshoot of Mahasanghika sect of Buddhism.\n3. The deification of Buddha by Mahasanghikas fostered Mahayana Buddhism.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Lokottaravada ('transcendentalist') is a little-known sect name.",
+   "concept": "After the Second Council, Buddhism split into Sthaviravadins (elders, ancestors of Theravada/Hinayana) and Mahasanghikas. The Lokottaravadins (Mahasanghika offshoot) saw the Buddha as supramundane, which fostered Mahayana.",
+   "approach": "Statement 1 fails: Sthaviravada leads to Theravada, not Mahayana.",
+   "tip": "Sthavira = elder = Theravada; Mahasanghika → Mahayana."
+  }
+ },
+ "ANC-U7-009": {
+  "fix": {
+   "stem": "With reference to the cultural history of India, consider the following pairs:\n1. Parivrajaka — Renunciant and Wanderer\n2. Shramana — Priest with a high status\n3. Upasaka — Lay follower of Buddhism\nWhich of the pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Shramanas were respected ascetics, so 'high status' seems right; they were non-Brahmanical renunciants, not priests.",
+   "concept": "Parivrajaka: wandering ascetic. Shramana: ascetic outside Vedic orthodoxy (Buddhist, Jain, Ajivika). Upasaka/Upasika: lay followers.",
+   "approach": "Shramanas rejected priesthood, so pair 2 fails.",
+   "tip": "Shramana vs Brahmana: the two traditions of ancient India (also noted by Megasthenes and Ashoka's edicts)."
+  }
+ },
+ "ANC-U7-010": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Both statements name real figures, but they are chronologically mismatched.",
+   "concept": "Nimbarka (12th–13th century, Dvaitadvaita) lived long before Akbar. Kabir (15th century) predates Shaikh Ahmad Sirhindi (1564–1624, Naqshbandi orthodoxy, opposed Akbar's syncretism).",
+   "approach": "Date check removes both.",
+   "tip": "Sirhindi represents orthodox reaction to Akbar, the opposite of Kabir's syncretism."
+  }
+ },
+ "ANC-U7-011": {
+  "fix": {
+   "answer": "d",
+   "explanation": "All three are features of Mahayana Buddhism. Mahayana deified the Buddha, emphasised the Bodhisattva ideal (seeking enlightenment for the sake of all beings), and introduced image worship and elaborate rituals, unlike the earlier Hinayana tradition, which venerated symbols (footprints, stupa, wheel) rather than images."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Aspirants who see Mahayana as philosophical may doubt image worship and rituals.",
+   "concept": "Mahayana: Buddha as divine, Bodhisattvas, image worship (Gandhara and Mathura images), rituals, Sanskrit texts. Hinayana: the Buddha as a human teacher, symbols, Pali texts.",
+   "approach": "All three are standard Mahayana features.",
+   "tip": "Image worship began with Mahayana in the Kushan period."
+  }
+ },
+ "ANC-U7-012": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Avalokiteshvara, Lokeshvara and Padmapani are names of the same Bodhisattva, which leaves Maitreya as the distinct option.",
+   "concept": "Maitreya is the future Buddha. Avalokiteshvara = Padmapani = Lokeshvara (compassion).",
+   "approach": "Three options are synonyms, so they cannot all be correct; the odd one is Maitreya.",
+   "tip": "If three options are synonyms, the answer is the fourth."
+  }
+ },
+ "ANC-U7-013": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The term is unfamiliar.",
+   "concept": "Sthanakvasi: a Shvetambara Jain sect (17th century) that rejects idol worship and worships in sthanakas (halls). Terapanth is another non-idolatrous Shvetambara sect.",
+   "approach": "Direct recall of Jain sub-sects.",
+   "tip": "Jain sects: Digambara, Shvetambara (Murtipujaka, Sthanakvasi, Terapanthi)."
+  }
+ },
+ "ANC-U7-014": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2's technical language makes aspirants unsure.",
+   "concept": "Sautrantika and Sammitiya are Buddhist (Hinayana) schools. Sarvastivada ('everything exists') held that dharmas exist in past, present and future in latent form.",
+   "approach": "Statement 1 fails: these are Buddhist schools.",
+   "tip": "Hinayana schools: Sarvastivada, Sautrantika, Sammitiya, Theravada. Mahayana: Madhyamaka, Yogachara."
+  }
+ },
+ "ANC-U7-015": {
+  "fix": {
+   "stem": "With reference to the religious history of India, consider the following statements:\n1. The concept of Bodhisattva is central to Hinayana sect of Buddhism.\n2. Bodhisattva is a compassionate one on his way to enlightenment.\n3. Bodhisattva delays achieving his own salvation to help all sentient beings on their path to it.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 swaps Mahayana for Hinayana.",
+   "concept": "The Bodhisattva ideal is central to Mahayana; Hinayana stresses the arhat (individual liberation).",
+   "approach": "Remove 1.",
+   "tip": "Arhat (Hinayana) vs Bodhisattva (Mahayana)."
+  }
+ },
+ "ANC-U7-016": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Avanti was a contemporary Mahajanapada and Gandhara a famous Buddhist art centre.",
+   "concept": "The Buddha lived and taught mainly in Kosala (Shravasti, Jetavana) and Magadha (Rajagriha, Bodh Gaya). Gandhara's Buddhist importance came later (Kushans).",
+   "approach": "His life's main region: Kosala and Magadha.",
+   "tip": "Buddha's patrons: Bimbisara and Ajatashatru (Magadha), Prasenjit (Kosala), Anathapindika (Shravasti merchant)."
+  },
+  "fix": {
+   "year": 2015
+  }
+ },
+ "ANC-U7-017": {
+  "fix": {
+   "stem": "Consider the following Bhakti Saints:\n1. Dadu Dayal\n2. Guru Nanak\n3. Tyagaraja\nWho among the above was/were preaching when the Lodi dynasty fell and Babur took over?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Dadu Dayal is a north Indian nirguna saint, which suggests the same period.",
+   "concept": "Guru Nanak (1469–1539) was preaching in 1526. Dadu Dayal (1544–1603) was Akbar's contemporary; Tyagaraja (1767–1847).",
+   "approach": "Date each saint against 1526.",
+   "tip": "Guru Nanak's Babarvani describes Babur's invasion."
+  }
+ },
+ "ANC-U7-018": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Option (b) ('annihilation of self') resembles misconceptions about nirvana.",
+   "concept": "Nirvana: 'blowing out', the extinction of the fires of desire (tanha), hatred and delusion; not annihilation of a self (Buddhism denies a permanent self).",
+   "approach": "The literal meaning, 'blowing out', points to (a).",
+   "tip": "'Best describes' questions: choose the option closest to the term's literal meaning."
+  }
+ },
+ "ANC-U7-019": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 sounds extreme, but it reflects Jain belief.",
+   "concept": "Jainism: karma is a material substance that binds the soul; it is destroyed by penance (tapas) and prevented by the three jewels (right faith, knowledge, conduct). Souls exist in all objects.",
+   "approach": "All three are core Jain doctrines.",
+   "tip": "See ANC-U7-002 on Jain animism."
+  }
+ },
+ "ANC-U7-020": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Aspirants who associate Sufis with music only may drop the ascetic practices.",
+   "concept": "Sufi practices: zikr (remembrance), breath control (pas-i-anfas), chilla (40-day retreat in seclusion), sama (musical gatherings inducing ecstasy, wajd).",
+   "approach": "All three are known Sufi practices.",
+   "tip": "Sufi terms: khanqah, pir, murid, silsila, sama, zikr, chilla, wilayat."
+  }
+ },
+ "ANC-U7-021": {
+  "fix": {
+   "stem": "With reference to the history of ancient India, which of the following was/were common to both Buddhism and Jainism?\n1. Avoidance of extremities of penance and enjoyment\n2. Indifference to the authority of the Vedas\n3. Denial of efficacy of rituals\nSelect the correct answer using the codes given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 is Buddhism's middle path, but Jainism advocates extreme penance.",
+   "concept": "Shared by both: rejection of Vedic authority, rejection of ritual and sacrifice, ahimsa. Distinct: middle path (Buddhism) vs severe asceticism (Jainism).",
+   "approach": "Remove 1.",
+   "tip": "Asked again in 1996 (ANC-U7-037) with non-injury added."
+  }
+ },
+ "ANC-U7-022": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Option (a) is close: the Earth was called to witness, not to watch over Mara.",
+   "concept": "Bhumisparsha mudra (earth-touching): the Buddha calls the earth goddess to witness his merit and purity against Mara's challenge, just before enlightenment at Bodh Gaya.",
+   "approach": "'Witness' is the key word.",
+   "tip": "Mudras: abhaya (fearlessness), dhyana (meditation), dharmachakra (first sermon), varada (giving), bhumisparsha (earth witness)."
+  }
+ },
+ "ANC-U7-023": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Universal Soul' sounds like a philosophical answer.",
+   "concept": "Jainism denies a creator god; the eternal universe operates by universal law (natural laws).",
+   "approach": "No creator → universal law.",
+   "tip": "Jainism and Buddhism are non-theistic; Samkhya and Mimamsa are also atheistic within orthodox schools."
+  }
+ },
+ "ANC-U7-024": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Nagarjuna is a religious figure, but of Buddhist philosophy.",
+   "concept": "Nagarjuna: Madhyamaka (shunyavada) Buddhist philosopher (2nd century). Tukaram (Maharashtra), Tyagaraja (Carnatic) and Vallabhacharya (Pushtimarga) were bhakti saints.",
+   "approach": "Nagarjuna is not bhakti.",
+   "tip": "Separate philosophers from devotional saints."
+  }
+ },
+ "ANC-U7-025": {
+  "fix": {
+   "stem": "Why did Buddhism start declining in India in the early medieval times?\n1. Buddha was by that time considered as one of the incarnations of Vishnu and thus became a part of Vaishnavism.\n2. The invading tribes from Central Asia till the time of the last Gupta king adopted Hinduism and persecuted Buddhists.\n3. The Kings of Gupta dynasty were strongly opposed to Buddhism.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 reflects Mihirakula's persecution of Buddhists, which sounds partly true.",
+   "concept": "Decline of Buddhism: absorption into Vaishnavism (Buddha as avatar), loss of royal patronage, corruption of the sangha, Hindu revival (Shankara), Turkish invasions (Nalanda destroyed). The Guptas were tolerant (Nalanda founded under Kumaragupta).",
+   "approach": "Statement 3 fails (Guptas tolerant). Statement 2 overgeneralises. Only 1.",
+   "tip": "Gupta tolerance: Nalanda founded under Kumaragupta I."
+  }
+ },
+ "ANC-U7-026": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Mahavira is the Jain figure aspirants know best.",
+   "concept": "Mahamastakabhisheka: anointing of the Bahubali (Gomateshwara) statue at Shravanabelagola every 12 years.",
+   "approach": "Direct recall.",
+   "tip": "See ANC-U1-025 and ANC-U3-017."
+  }
+ },
+ "ANC-U7-027": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Ikshvakus were Brahmanical (performed Vedic sacrifices), which makes statement 1 seem right.",
+   "concept": "Ikshvakus (Nagarjunakonda, 3rd century): the kings were Brahmanical, but queens and women of the family patronised Buddhist monuments generously. The Palas patronised Buddhism (Vikramashila, Odantapuri).",
+   "approach": "Ikshvaku patronage of Nagarjunakonda removes 1.",
+   "tip": "Pala Buddhist universities: Vikramashila (Dharmapala), Odantapuri, Somapura."
+  }
+ },
+ "ANC-U7-028": {
+  "fix": {
+   "theme": "Indian Philosophical Schools"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Jnana (knowledge) is the liberation path of Vedanta, the more familiar school.",
+   "concept": "Purva Mimamsa (Jaimini): ritual action (karma, Vedic duties) leads to liberation; Vedanta (Uttara Mimamsa) emphasises knowledge.",
+   "approach": "Mimamsa = ritual action = karma.",
+   "tip": "Six darshanas: Nyaya (logic), Vaisheshika (atoms), Samkhya (dualism), Yoga, Mimamsa (ritual), Vedanta (knowledge)."
+  }
+ },
+ "ANC-U7-029": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Options (a) and (b) swap the roles of Bhadrabahu and Sthulabhadra.",
+   "concept": "Bhadrabahu led Jains south (Shravanabelagola) with Chandragupta Maurya; Sthulabhadra stayed in Magadha. Those who stayed became Shvetambaras; Bhadrabahu's followers, Digambaras. Kharavela (Hathigumpha inscription, 1st century BCE) patronised Jainism.",
+   "approach": "Kharavela's Jain patronage is the only correct statement.",
+   "tip": "Hathigumpha inscription: Kharavela, Jain, Kalinga."
+  }
+ },
+ "ANC-U7-030": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects",
+   "stem": "Consider the following statements:\n1. Vardhamana Mahavira's mother was the daughter of Lichchhavi King Chetaka.\n2. Gautama Buddha's mother was a princess from the Koliyan dynasty.\n3. Parshvanatha, the twenty-third Tirthankara, belonged to Banaras.\nWhich of these statements is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 1 changes 'sister' to 'daughter', a small but decisive change.",
+   "concept": "Trishala, Mahavira's mother, was the sister of the Lichchhavi chief Chetaka. Mahamaya, Buddha's mother, was a Koliyan princess. Parshvanatha was a prince of Varanasi.",
+   "approach": "Remove 1 (sister, not daughter).",
+   "tip": "UPSC changes relationships (sister/daughter, uncle/cousin); read each word carefully."
+  }
+ },
+ "ANC-U7-031": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Kabir is the most famous Hindi bhakti poet.",
+   "concept": "Ramananda (14th–15th century) used Hindi (rather than Sanskrit) to spread bhakti in north India. His disciples included Kabir, Ravidas, Sena and Dhanna.",
+   "approach": "Kabir was Ramananda's disciple, so Ramananda came first.",
+   "tip": "'First' questions: choose the teacher before the disciple."
+  }
+ },
+ "ANC-U7-032": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Option (d) describes vassa (the start of the rainy retreat), which sounds related.",
+   "concept": "Pavarana: ceremony at the end of the rainy season retreat when monks invite criticism and confess offences. Upasampada: ordination. Vassa: rainy retreat.",
+   "approach": "Pavarana marks the end of the retreat with confession.",
+   "tip": "Sangha terms: Uposatha (fortnightly recitation), Vassa (retreat), Pavarana (confession), Upasampada (ordination)."
+  }
+ },
+ "ANC-U7-033": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects",
+   "options": {
+    "c": "Mahaparinibbana Sutta"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Mahaparinibbana Sutta (Buddha's last days) is another famous text.",
+   "concept": "Dhammachakkappavattana Sutta: the first sermon at Sarnath, teaching the four noble truths and the eightfold path.",
+   "approach": "Eightfold path = first sermon.",
+   "tip": "Dipavamsa and Mahavamsa are Sri Lankan chronicles; Divyavadana is a collection of stories."
+  }
+ },
+ "ANC-U7-034": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Vajrapani and Manjushri are other Bodhisattvas.",
+   "concept": "Avalokiteshvara = Padmapani (holder of the lotus), Bodhisattva of compassion. See ANC-U5-013 (Ajanta painting).",
+   "approach": "Direct recall.",
+   "tip": "See ANC-U7-012."
+  }
+ },
+ "ANC-U7-035": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Ajmer is Muinuddin Chishti's dargah town, so 'Chishti in Ajmer' sounds right.",
+   "concept": "The Chishti order takes its name from Chisht, near Herat (Afghanistan). Muinuddin Chishti brought it to India (Ajmer, c. 1192).",
+   "approach": "Reason fails on place.",
+   "tip": "Sufi orders: Chishti (Chisht, Afghanistan), Suhrawardi (Suhraward, Iran), Naqshbandi (Bukhara)."
+  }
+ },
+ "ANC-U7-036": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Gisudaraz (Gulbarga) was also a Chishti.",
+   "concept": "Chishtis valued sama (devotional music) as a path to God; Muinuddin Chishti was its first major exponent in India.",
+   "approach": "The Chishti founder in India is the answer.",
+   "tip": "Sama is controversial among orthodox ulema; the Chishtis embraced it."
+  }
+ },
+ "ANC-U7-037": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Same trap as ANC-U7-021: the middle path is Buddhist only.",
+   "concept": "Shared: rejection of Vedic authority and rituals, ahimsa. Not shared: the middle path.",
+   "approach": "Remove 1, giving (b).",
+   "tip": "Repeated theme (1996 and 2012)."
+  }
+ },
+ "ANC-U7-038": {
+  "fix": {
+   "theme": "Religions & Religious Practices"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Miri-piri, manji and Dal Khalsa are real Sikh concepts assigned to the wrong Gurus.",
+   "concept": "Guru Arjan Dev compiled the Adi Granth (1604). Guru Hargobind: miri-piri. Guru Amar Das: manji system. Dal Khalsa: 18th-century Sikh confederacy (after Guru Gobind Singh).",
+   "approach": "Adi Granth = Guru Arjan is the best-known pair.",
+   "tip": "Sikh Gurus and their contributions: Angad (Gurmukhi), Amar Das (manji, langar), Ram Das (Amritsar), Arjan (Adi Granth, Harmandir), Hargobind (Akal Takht, miri-piri), Gobind Singh (Khalsa 1699)."
+  }
+ },
+ "ANC-U7-039": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "ANC-U7-040": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Buddhist lay ethics also have five precepts.",
+   "concept": "Anuvrata: the 'small vows' of Jain laypeople (ahimsa, satya, asteya, brahmacharya, aparigraha in moderated form); monks take the mahavratas. Acharya Tulsi's Anuvrat movement (1949) revived the term.",
+   "approach": "Anuvrata = Jain lay vows.",
+   "tip": "Mahavrata (monks) vs anuvrata (laity)."
+  }
+ },
+ "ANC-U7-041": {
+  "fix": {
+   "theme": "Indian Philosophical Schools"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Ajivikas were also fatalist/materialist-leaning.",
+   "concept": "Charvaka/Lokayata (Brihaspati): materialism, no afterlife, perception as the only valid means of knowledge; 'yavat jivet sukham jivet, rinam kritva ghritam pibet'.",
+   "approach": "Rejection of afterlife = Charvaka.",
+   "tip": "Ajivikas = fatalism (niyati, Makkhali Gosala); Charvakas = materialism."
+  }
+ },
+ "ANC-U7-042": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Bhumisparsha is the best-known Buddhist mudra.",
+   "concept": "Dharmachakra mudra (turning the wheel of law) represents the first sermon at Sarnath.",
+   "approach": "First sermon = dharmachakra.",
+   "tip": "See ANC-U7-022 for the mudra list."
+  }
+ },
+ "ANC-U7-043": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Ashoka is the best-known Buddhist emperor.",
+   "concept": "Mahayana emerged around the 1st century CE; the Fourth Council under Kanishka marks the split.",
+   "approach": "See ANC-U1-014.",
+   "tip": "Kanishka is linked to Mahayana, Gandhara art and the Fourth Council."
+  }
+ },
+ "ANC-U7-044": {
+  "fix": {
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Parshvanath (the 23rd) is easy to confuse with the 24th.",
+   "concept": "24 Tirthankaras: Rishabhadeva (1st), Parshvanatha (23rd), Mahavira (24th).",
+   "approach": "Direct recall.",
+   "tip": "Parshvanatha's four vows; Mahavira added brahmacharya."
+  }
+ },
+ "ANC-U7-045": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 1993",
+   "year": 1993,
+   "theme": "Buddhism, Jainism & Heterodox Sects"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Nirvana' is the familiar term, but it is Buddhist.",
+   "concept": "Kaivalya (kevala jnana): omniscience attained by a Jain who has destroyed karma; Mahavira attained it at Jrimbhikagrama under a sal tree.",
+   "approach": "Jain 'complete knowledge' = kaivalya.",
+   "tip": "Jina = conqueror; Kevalin = one with kevala jnana."
+  }
+ },
+ "ANC-U7-046": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Stupa worship and non-violence are common to both.",
+   "concept": "Mahayana worshipped the Buddha and Bodhisattvas as deities with images; Hinayana treated the Buddha as a teacher.",
+   "approach": "Choose the doctrinal difference: deity worship.",
+   "tip": "See ANC-U7-011."
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "hooks": [
+  ["Judges' appointment","GS2-2017-Q6","NJAC verdict","GS2-2025-Q7","Collegium, India vs USA"],
+  ["SC Commission's powers","GS2-2018-Q8","Religious minorities","GS2-2026-Q5","Enforcement powers"],
+  ["Secularism comparison","GS2-2019-Q4","France","GS2-2024-Q4","USA"],
+  ["Citizens' Charter","GS2-2018-Q15","Limitations","GS2-2024-Q14","Why the potential is unmet"],
+  ["Disabilities Act, 2016","GS2-2017-Q12","Does it empower?","GS2-2022-Q14","Needs sensitisation"],
+  ["Attorney General","GS2-2019-Q7","Chief legal adviser","GS2-2025-Q10","Responsibilities and limits"]
+ ],
+ "triggers": [
+  [2020,"Farm Acts, Covid-19","Centralising tendencies, WHO",["GS2-2020-Q1","GS2-2020-Q20"]],
+  [2021,"AUKUS","Indo-Pacific partnerships",["GS2-2021-Q20"]],
+  [2022,"Sri Lanka crisis","Neighbourhood policy",["GS2-2022-Q17"]],
+  [2022,"President and Vice-President elections","Election of President; VP as Chairman",["GS2-2022-Q4","GS2-2022-Q5"]],
+  [2024,"Public Examinations Act, 2024","A new law's aims and coverage",["GS2-2024-Q10"]],
+  [2024,"Strain with Maldives","Maritime security, neighbourhood",["GS2-2024-Q17"]],
+  [2025,"US preemptive pardons","Pardon power, India vs USA",["GS2-2025-Q5"]],
+  [2025,"Tribunal reforms","Tribunals vs courts",["GS2-2025-Q9"]],
+  [2026,"Electoral roll revision","Right to vote, powers of ECI",["GS2-2026-Q4"]],
+  [2026,"Governor assent cases","Governor's position and discretion",["GS2-2026-Q11"]],
+  [2026,"Transgender Act amendment","Privacy and Article 21",["GS2-2026-Q1"]]
+ ],
+ "watch": [
+  ["Delimitation and representation","Seats, federal balance, women's reservation"],
+  ["Sixteenth Finance Commission","Only two direct Finance Commission questions in this bank's topic tags"],
+  ["Local government","Not asked in 2025 or 2026"],
+  ["e-Governance and data protection","e-Governance was missing in 2026"]
+ ]
+}

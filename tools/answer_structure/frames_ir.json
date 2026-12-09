@@ -1,0 +1,122 @@
+{
+  "International Institutions (UN, WTO, IMF, SCO...)": {
+    "mn": "M-A-L-I-R",
+    "mnFull": "Mandate · Achievements · Limitations · India's role · Reform",
+    "pat": "17 PYQs, the most-asked IR topic. It cycles through UN/UNSC (2015, 2024, 2025), WTO (2014, 2016, 2018), SCO (2021, 2023), BRICS (2026), WHO, UNESCO, IMO, ECOSOC, NDB-AIIB and Bretton Woods. One institution question per year is close to certain.",
+    "angles": [["Mandate", "Founding year, membership, core functions (one line)"], ["Achievements", "2-3 concrete wins (e.g. WTO dispute settlement; SCO RATS; NDB loans)"], ["Limitations", "Great-power veto and rivalry; funding cuts (US withdrawal from WHO and UNESCO); consensus paralysis; outdated representation"], ["India's role", "India's stand, leadership and gains (G4, CTC chair 2022, SCO presidency 2023, BRICS 2026 chair)"], ["Reform", "UNSC expansion (IGN process), WTO Appellate Body restoration, IMF quota reform"]],
+    "arts": ["UN Charter Art 23, 27 (veto), 108 (amendment)", "WTO: Marrakesh 1994; Appellate Body defunct since Dec 2019", "UNSC Res 1373 (2001): created the CTC; 1267 sanctions committee", "SCO (2001): India a member since 2017; RATS in Tashkent", "BRICS: expanded from 2024 (Egypt, Ethiopia, Iran, UAE; Indonesia 2025); NDB (2015, Shanghai)"],
+    "cases": [],
+    "comm": ["G4 (India, Brazil, Germany, Japan) vs Uniting for Consensus ('Coffee Club')", "Ezulwini Consensus (African Union)", "L.69 group (India-led, developing countries)", "India's draft Comprehensive Convention on International Terrorism (CCIT, 1996), still pending", "Delhi Declaration on countering use of new technologies for terrorist purposes (CTC special meeting, Oct 2022)"],
+    "data": ["UNSC: 5 permanent + 10 non-permanent members; India has been elected 8 times (most recently 2021-22)", "India's share of IMF quota: about 2.75%", "WTO MC13 (Abu Dhabi, 2024): no outcome on public stockholding; MC14 in Cameroon (2026)"],
+    "intro": ["Global institutions built in 1945 face 21st-century problems with 20th-century structures. India's demand is 'reformed multilateralism'.", "Hook: 'The UNSC still reflects the world of 1945: no permanent member from Africa or Latin America, and none from the world's most populous democracy.'"],
+    "wf": ["Reformed multilateralism: UNSC expansion via text-based IGN negotiations", "Restore the WTO Appellate Body; permanent solution on public stockholding", "Strengthen Global South coalitions (Voice of Global South Summits, G20 African Union seat)", "Plurilateral and minilateral backups (I2U2, Quad) without abandoning the UN"],
+    "concl": ["Multilateralism is in crisis but not obsolete. Reform, not retreat, is India's prescription.", "India's vision of 'one earth, one family, one future' needs institutions that represent today's world."],
+    "model": {
+      "qid": "GS2-2021-Q17",
+      "intro": "The SCO (2001, from the Shanghai Five) is a Eurasian security and economic grouping. India and Pakistan joined in 2017, and Iran (2023) and Belarus (2024) followed.",
+      "body": [["Aims and objectives", ["Fight the 'three evils': terrorism, separatism, extremism (RATS)", "Regional security and confidence building", "Economic, energy and connectivity cooperation", "Cultural and people-to-people links"]], ["Critical view", ["China-Russia dominance; 'anti-West bloc' perception", "India-Pakistan and India-China tensions limit consensus", "Little economic integration; BRI divides members (India refuses to endorse it)", "RATS largely ineffective against cross-border terrorism"]], ["Importance for India", ["Access to Central Asia: energy, Chabahar, INSTC", "Platform against terrorism (RATS intelligence sharing)", "Engage Russia and China together; strategic autonomy", "India chaired the SCO in 2023 (virtual summit; SECURE theme)"]]],
+      "wf": ["Use the SCO for connectivity on India's terms (INSTC)", "Push a terrorism agenda; balance it with Quad engagement"],
+      "concl": "For India the SCO is a Eurasian window. It is limited as an alliance but valuable as a forum that serves strategic autonomy."
+    }
+  },
+  "India's Neighbourhood": {
+    "mn": "P-E-S-T-D",
+    "mnFull": "Political · Economic · Security · Tech/connectivity · Diaspora/culture, plus the China factor",
+    "pat": "16 PYQs. There were 6 in 2013 alone and about 1-2 a year until 2017, then it became sporadic (2022, 2024, 2026). Recent questions focus on China's footprint (BRI 2026, Maldives 2024, Sri Lanka crisis 2022, BIMSTEC vs SAARC 2022). In every neighbourhood question, the China factor is a mandatory heading.",
+    "angles": [["Political", "Neighbourhood First (2014), Gujral Doctrine (1996): non-reciprocity"], ["Economic", "Trade, lines of credit (about $15bn+ to the neighbourhood), energy grids (BBIN), Sri Lanka 2022 aid of about $4bn"], ["Security", "Terror from Pakistan; Indian Ocean (SAGAR 2015 to MAHASAGAR 2025); String of Pearls (Hambantota, Gwadar, Kyaukphyu)"], ["Tech/connectivity", "Kaladan, India-Myanmar-Thailand Trilateral Highway, Chabahar, BBIN MVA"], ["Diaspora/culture", "Buddhist circuit, Project Mausam, ties with Tamils in Sri Lanka, Madhesis in Nepal"]],
+    "arts": ["Neighbourhood First (2014); Act East (2014)", "SAARC (1985): summits stalled since 2016 (Islamabad summit cancelled after Uri)", "BIMSTEC (1997): Charter in force since 2024; 7 members", "Indus Waters Treaty (1960): kept in abeyance by India after Pahalgam (April 2025)"],
+    "cases": [],
+    "comm": ["Gujral Doctrine (1996): 5 principles", "Project Mausam (2014, Ministry of Culture)"],
+    "data": ["Sri Lanka 2022: India gave about $4bn in credit lines, swaps and deferments", "Maldives: $400m swap plus a Rs 30bn swap (Oct 2024) after the 'India Out' phase", "China is the largest trading partner of Bangladesh and Myanmar, and a major creditor of Sri Lanka"],
+    "intro": ["Geography is destiny: India's rise as a global power depends on a peaceful, prosperous neighbourhood (Neighbourhood First).", "Hook: 'China's BRI has turned South Asia from India's backyard into a contested commons.'"],
+    "wf": ["Faster project delivery (an Indian credibility gap vs Chinese speed)", "Regionalism through BIMSTEC and BBIN rather than a paralysed SAARC", "Indian Ocean security: Colombo Security Conclave, hydrography and coast guard cooperation", "Soft power: education scholarships, Buddhist diplomacy, UPI and digital public infrastructure exports"],
+    "concl": ["A secure neighbourhood is India's springboard to global leadership: Neighbourhood First must mean neighbourhood-first delivery.", "Sabka Saath in the neighbourhood: generosity without reciprocity (Gujral) is still India's best counter to chequebook diplomacy."],
+    "model": {
+      "qid": "GS2-2024-Q17",
+      "intro": "The Maldives, about 1,200 islands astride the Eight and One-and-a-Half Degree Channels, sits on the main East-West sea lanes. It is a 'toll gate' of the Indian Ocean for India.",
+      "body": [["Geopolitical and geostrategic importance", ["SLOCs: about 50% of India's external trade and about 80% of its energy imports pass nearby", "Proximity to Lakshadweep and Minicoy; a forward maritime picket", "A China foothold risk: Feydhoo Finolhu island lease, BRI debt, research vessels (2024)", "Net security provider role: Operation Cactus (1988), tsunami (2004), water crisis (2014), COVID (2020)"]], ["Effect on India's maritime security and regional stability", ["Hydrography, coastal radar, Uthuru Thila Falhu (UTF) harbour, Hanimaadhoo airport", "'India Out' (2023-24) led to Indian military personnel being replaced by civilians", "The Colombo Security Conclave includes the Maldives", "Reset: Oct 2024 swap, President Muizzu's 2024 visit; PM Modi's July 2025 visit"]]],
+      "wf": ["De-politicised development aid (High Impact Community Development Projects)", "Maritime domain awareness through IFC-IOR", "People-to-people links: tourism, health, education"],
+      "concl": "A stable, friendly Maldives anchors SAGAR and MAHASAGAR. The partnership should rest on mutual respect, not rivalry."
+    }
+  },
+  "Major Powers & Indo-Pacific (US, Japan, Israel, Russia, China)": {
+    "mn": "D-E-T-S",
+    "mnFull": "Defence · Economy · Technology · Strategic convergence (plus irritants)",
+    "pat": "14 PYQs, and asked every year from 2018 to 2024, plus 2026. US (2018, 2019, 2020, 2021), Quad and AUKUS (2020, 2021), IPMDA (2026), I2U2 (2022), NATO (2023), the West's 'China plus one' strategy (2024). Minilaterals are the hot sub-theme.",
+    "angles": [["Defence", "US: 4 foundational agreements (GSOMIA 2002, LEMOA 2016, COMCASA 2018, BECA 2020), Major Defence Partner status; Russia: S-400, still about 36% of imports (SIPRI 2020-24); Israel: Barak, Heron, Spike"], ["Economy", "US: largest trade partner (about $130bn in goods, FY25); Japan: Mumbai-Ahmedabad high-speed rail, 5 trillion yen investment target (2022-27)"], ["Technology", "iCET (2023) relaunched as TRUST (2025); GE F414 engine deal; semiconductors (Micron); critical minerals (MSP)"], ["Strategic", "Indo-Pacific: Quad (2017 revival), IPMDA (2022), Malabar exercise; 'China plus one' strategy; irritants: CAATSA, tariffs (2025), Russia ties"]],
+    "arts": ["Quad: leaders' summits since 2021; IPMDA (Tokyo 2022)", "AUKUS (2021): nuclear submarines for Australia (Pillar 1) and advanced tech (Pillar 2)", "I2U2 (2021-22): food parks, renewables", "IMEC (G20, 2023)"],
+    "cases": [],
+    "comm": [],
+    "data": ["India-US goods trade about $130bn (FY 2024-25, the largest of any partner); the US is India's largest export market", "Russia's share of India's arms imports fell from about 76% (2009-13) to about 36% (2020-24) (SIPRI)"],
+    "intro": ["India's foreign policy is 'multi-alignment': strategic autonomy pursued through issue-based partnerships with the US, Russia, Japan, the EU and the Gulf at once.", "Hook: 'From non-alignment to multi-alignment', or EAM Jaishankar's line about 'the India Way'."],
+    "wf": ["Diversify defence sourcing and co-develop (Make in India, iDEX)", "Use minilaterals (Quad, I2U2) for public goods: vaccines, maritime awareness, critical minerals", "Shield strategic autonomy: rupee trade, balanced Russia ties", "Resolve trade irritants through a bilateral trade agreement"],
+    "concl": ["India's partnerships are 'friends with all, allies of none'. Multi-alignment maximises India's room to manoeuvre.", "A multipolar Asia, with India as one pole, is the strategic objective behind every partnership."],
+    "model": {
+      "qid": "GS2-2020-Q17",
+      "intro": "The Quad (India, US, Japan, Australia) was revived in 2017 as a security-oriented dialogue. Since 2021 it has broadened into a 'force for good' agenda.",
+      "body": [["Security origins", ["Tsunami Core Group (2004); Quad 1.0 (2007) faded after China objected", "Malabar exercise with all 4 navies since 2020", "Shared concern over China's assertiveness in the South China Sea and Indo-Pacific"]], ["Shift to economy and public goods", ["Supply Chain Resilience Initiative (India, Japan, Australia, 2021)", "Critical and emerging tech working group; semiconductors and critical minerals", "Quad Vaccine Partnership; infrastructure (Quad Infrastructure Fellowship)", "IPMDA (2022): maritime domain awareness for small states"]], ["But not a trade bloc", ["No FTA or trade pact; members prefer IPEF for trade (India stayed out of its trade pillar)", "It is not a military alliance either: no mutual-defence clause (India's red line)"]]],
+      "wf": ["Deliver tangible public goods for the Indo-Pacific", "Keep the Quad ASEAN-central and inclusive"],
+      "concl": "The Quad is neither an Asian NATO nor a trade bloc. It is a flexible coalition for a free, open Indo-Pacific, which suits India's strategic autonomy."
+    }
+  },
+  "Africa, Central Asia, West Asia & Energy Security": {
+    "mn": "E-C-S-P",
+    "mnFull": "Energy · Connectivity · Security · Partnership (development)",
+    "pat": "7 PYQs, asked every 2-3 years. Africa (2015, 2021, 2025), Central Asia (2018, 2024), West Asia energy (2017, 2025). The framing is always 'India vs China' competition plus India's development partnership model.",
+    "angles": [["Energy", "West Asia supplies about 50-60% of crude (along with Russia since 2022); strategic petroleum reserves at Visakhapatnam, Mangaluru, Padur; Gulf LNG (Qatar)"], ["Connectivity", "Chabahar (10-year IPGL contract, May 2024), INSTC, Ashgabat Agreement (2018), IMEC (2023)"], ["Security", "Afghanistan stability, terrorism, Red Sea and Houthi shipping risk, piracy (Gulf of Aden)"], ["Partnership", "Africa: India-Africa Forum Summits (2008, 2011, 2015); African Union admitted to the G20 (2023, India's presidency); lines of credit about $12bn; e-VidyaBharati and e-ArogyaBharati; ITEC"]],
+    "arts": ["India-Central Asia Summit (Jan 2022, virtual); Connect Central Asia policy (2012)", "Link West / Think West policy; I2U2", "International Solar Alliance (many African members)"],
+    "cases": [],
+    "comm": [],
+    "data": ["India-Africa trade about $100bn (2023-24)", "About 9 million Indians live in the Gulf; Gulf remittances make up about 38% of total remittances (RBI survey)", "India imports about 85-88% of its crude oil"],
+    "intro": ["As the world's third-largest energy consumer, importing about 85% of its crude, India's foreign policy is inseparable from its energy security."],
+    "wf": ["Diversify energy sources: Russia, US, Guyana, Africa", "Fast-track Chabahar and INSTC; operationalise IMEC", "Development partnership on demand (the Kampala principles, 2018), not debt-trap lending", "Green energy partnerships: green hydrogen, ISA, critical minerals (KABIL in Argentina and Africa)"],
+    "concl": ["India's model of 'partnership without preconditions' is its strongest card against cheque-book diplomacy.", "Energy security today means diversity, reserves and the transition: oil diplomacy plus green diplomacy."],
+    "model": {
+      "qid": "GS2-2024-Q19",
+      "intro": "The five Central Asian Republics are India's 'extended neighbourhood': rich in energy and uranium, and sitting at the heart of Eurasian connectivity.",
+      "body": [["Diplomatic", ["Connect Central Asia (2012); India-Central Asia Summit (2022)", "India-Central Asia Dialogue (foreign ministers); SCO membership", "Common position on Afghanistan (Delhi Declaration 2021)"]], ["Economic", ["Uranium from Kazakhstan (Kazatomprom contracts)", "Trade of only about $2bn: no direct land access", "Chabahar, INSTC and the Ashgabat Agreement are the bypass routes; TAPI stalled"]], ["Strategic", ["Ayni airbase (Tajikistan): India's past presence", "Counter-terrorism; drug trafficking from Afghanistan", "Balancing China's BRI and Russian dominance"]], ["Rising geopolitical significance", ["Post-Ukraine 'multi-vector' foreign policies of the CARs", "Middle Corridor; critical minerals", "Competition: China, Russia, Turkey, EU, US (C5+1)"]]],
+      "wf": ["Operationalise Chabahar-INSTC fully", "Digital and educational partnerships", "Critical minerals deals"],
+      "concl": "Connectivity is the missing link. Once it is fixed, Central Asia can become India's Eurasian gateway."
+    }
+  },
+  "Indian Diaspora": {
+    "mn": "R-E-P-S",
+    "mnFull": "Remittances · Economy and knowledge · Politics (influence) · Soft power (plus challenges)",
+    "pat": "4 PYQs (2017, 2020, 2023, 2026), steady every 3 years. Questions always ask for the 'economic and political' role or 'strategic leverage'. Keep 3 country examples ready (US, UK, Gulf).",
+    "angles": [["Remittances", "India is the world's largest recipient: about $129bn (2024, World Bank)"], ["Economy and knowledge", "Silicon Valley CEOs, FDI, technology transfer, brain gain and circulation"], ["Politics", "Indian-origin leaders (former UK PM Rishi Sunak, US Vice President Kamala Harris, PMs and Presidents of Mauritius, Singapore and others); diaspora lobbying for the Indo-US nuclear deal (2008)"], ["Soft power", "Yoga, Bollywood, Pravasi Bharatiya Divas, Operation Ganga and Kaveri evacuations"]],
+    "arts": ["OCI card (2005, Citizenship Act s.7A)", "Pravasi Bharatiya Divas (since 2003, 9 January)", "Emigration Bill (pending; to replace the Emigration Act 1983)"],
+    "cases": [],
+    "comm": ["L.M. Singhvi High Level Committee on the Indian Diaspora (2001)"],
+    "data": ["About 3.5 crore overseas Indians, including about 1.5 crore NRIs (MEA)", "Remittances about $129bn (2024); about $135bn in FY25 (RBI)"],
+    "intro": ["With about 3.5 crore people, the Indian diaspora is the world's largest. It is a 'living bridge' between India and the world (PM, Pravasi Bharatiya Divas)."],
+    "wf": ["A migration and mobility partnership framework (bilateral agreements with Germany, Japan, Israel)", "Protect Gulf blue-collar workers (eMigrate, MADAD portal)", "Leverage diaspora capital: GIFT City, diaspora bonds"],
+    "concl": ["The diaspora is India's soft-power multiplier, a bridge between India's civilisational heritage and global influence."],
+    "model": {
+      "qid": "GS2-2023-Q18",
+      "intro": "From Silicon Valley boardrooms to the British cabinet, the Indian diaspora in the West has reached new heights of wealth and influence.",
+      "body": [["Economic benefits", ["Remittances: about $129bn (2024). The US is now the top source corridor (about 28%, RBI survey), overtaking the Gulf", "FDI and venture capital: diaspora investors in startups", "Tech transfer and brain circulation: CEOs such as Pichai and Nadella; returnee entrepreneurs", "Trade facilitation and philanthropy"]], ["Political benefits", ["Lobbying for the Indo-US nuclear deal (2008); the US Congress India Caucus", "Indian-origin legislators and leaders (UK, US, Canada)", "Shaping public opinion: Howdy Modi (2019) events", "Countering anti-India narratives"]], ["Challenges", ["Khalistani extremism (Canada, UK); visa restrictions (H-1B); racism"]]],
+      "wf": ["Engage the diaspora institutionally", "Mobility agreements"],
+      "concl": "The Western diaspora is now a strategic asset. Engaging it through mutual benefit strengthens India's global position."
+    }
+  },
+  "Global Order & Geopolitics": {
+    "mn": "S-H-I-F-T",
+    "mnFull": "Structure (multipolarity) · History (NAM to multi-alignment) · Interests · Forums · Trajectory",
+    "pat": "4 PYQs (2014, 2019, 2022, 2025). These are conceptual: India's changing global image (2019), climate geopolitics (2022), sovereign nationalism and deglobalisation (2025). Use foreign-policy vocabulary: strategic autonomy, multi-alignment, Vishwa Bandhu.",
+    "angles": [["Structure", "From unipolar to multipolar; US-China rivalry; deglobalisation, friend-shoring"], ["History", "Non-alignment (Nehru), then strategic autonomy, then multi-alignment ('the India Way', Jaishankar)"], ["Interests", "Development, security, energy, technology"], ["Forums", "G20 (New Delhi 2023, African Union admitted), BRICS, Voice of Global South, COP (Panchamrit)"], ["Trajectory", "India as a 'bridge power' and 'Vishwa Bandhu'"]],
+    "arts": ["Panchamrit (COP26, 2021): net zero by 2070", "Updated NDC (2022): 45% emissions-intensity cut from 2005 levels, 50% non-fossil capacity by 2030 (non-fossil capacity crossed 50% in 2025)", "International Solar Alliance (2015); LiFE Mission; Global Biofuels Alliance (2023)"],
+    "cases": [],
+    "comm": [],
+    "data": ["India hosted 3 Voice of Global South Summits (2023-24)"],
+    "intro": ["The post-Cold War order is fragmenting into multipolarity. India's response is strategic autonomy through multi-alignment."],
+    "wf": ["Leadership of the Global South (G20 African Union inclusion as proof)", "Climate justice framing (common but differentiated responsibilities and respective capabilities)", "Reformed multilateralism"],
+    "concl": ["India's aim is to be a 'leading power' that bridges North and South, East and West."],
+    "model": {
+      "qid": "GS2-2019-Q17",
+      "intro": "During the Cold War, India led NAM and the G77 as the voice of the oppressed. Its rise and its new partnerships have led some to argue that this image has faded.",
+      "body": [["Why the claim has merit", ["Closer US alignment: Quad, foundational defence agreements", "Engagement with Israel (de-hyphenated from Palestine)", "WTO and climate positions now framed as national interest rather than solidarity", "NAM summits attended at lower levels (PM skipped 2016 and 2019)"]], ["Why the image has not disappeared", ["G20 2023: African Union admitted; Voice of Global South Summits", "Vaccine Maitri (about 100 countries); HADR as 'first responder'", "Climate justice and CBDR advocacy; ISA", "Development partnership in Africa without conditions"]]],
+      "wf": ["Present India as a 'bridge power'", "Deliver Global South public goods: digital public infrastructure, health"],
+      "concl": "India has moved from leading the oppressed by rhetoric to empowering them through capacity. The image has evolved rather than disappeared."
+    }
+  }
+}

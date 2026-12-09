@@ -1,0 +1,492 @@
+{
+ "ANC-U4-001": {
+  "fix": {
+   "options": {
+    "a": "a water bag made of leather pulled over a pulley",
+    "b": "a large wheel with earthen pots tied to the outer ends of its spokes",
+    "c": "a larger earthen pot driven by bullocks",
+    "d": "a large water bucket pulled up by rope directly by hand"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Option (a) describes the charasa/mot (leather bucket over a pulley), another real irrigation device, so aspirants who know of multiple devices mix them up.",
+   "concept": "Araghatta (arahatta, rahat, the 'Persian wheel'): a wheel with a chain of pots that lifts water from wells, turned by animals through gearing. Mentioned in early medieval texts and Babur's account; the geared Persian wheel (saqiya) spread under the Sultanate.",
+   "approach": "Asked twice (2016, 2025): Araghatta = water wheel with pots. Choose the wheel option.",
+   "tip": "UPSC repeats themes years apart (Araghatta 2016 and 2025). Revise PYQ terms thoroughly."
+  }
+ },
+ "ANC-U4-002": {
+  "fix": {
+   "theme": "Vijayanagara & Bahmani",
+   "options": {
+    "c": "Muhammad Shah III"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Yusuf Adil Shah of Bijapur lost Goa to the Portuguese (1510), so he is linked to them, but as an enemy, not as a grantor.",
+   "concept": "Krishnadevaraya maintained friendly ties with the Portuguese (Albuquerque) to secure the horse trade; he allowed a fort at Bhatkal, an important port for horse imports. The Portuguese captured Goa from Bijapur in 1510.",
+   "approach": "The friendly ruler who benefited from the horse trade was Krishnadevaraya.",
+   "tip": "Vijayanagara's dependence on imported horses explains its alliance with the Portuguese."
+  }
+ },
+ "ANC-U4-003": {
+  "fix": {
+   "theme": "Vijayanagara & Bahmani"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The other options are obscure later Sangama rulers; aspirants unsure of Deva Raya I may guess randomly.",
+   "concept": "Deva Raya I (1406–1422) built a dam across the Tungabhadra and an aqueduct to bring water to Vijayanagara (recorded by Nicolo Conti and in inscriptions). Krishnadevaraya later built the Kamalapura tank region and other works.",
+   "approach": "Deva Raya I is the only notable builder among the options.",
+   "tip": "Vijayanagara rulers and their works: Deva Raya I (dam), Deva Raya II (Muslims in army, Abdur Razzaq's visit), Krishnadevaraya (Vithala temple, Hazara Rama, Amuktamalyada)."
+  }
+ },
+ "ANC-U4-004": {
+  "fix": {
+   "theme": "Regional States & Later Medieval Polities"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Mahmud Begarha is the most famous Gujarat sultan (he fought the Portuguese at Chaul and Diu in 1508–09), so aspirants link him to Diu.",
+   "concept": "Bahadur Shah of Gujarat, threatened by Humayun, signed the Treaty of Bassein (1534) and allowed the Portuguese to build a fort at Diu (1535). He was killed by the Portuguese in 1537.",
+   "approach": "Diu was surrendered under pressure from the Mughals: Bahadur Shah, a contemporary of Humayun.",
+   "tip": "Portuguese possessions and how they were acquired: Goa (1510, from Bijapur), Diu (1535, Bahadur Shah), Daman (1559), Bassein (1534)."
+  }
+ },
+ "ANC-U4-005": {
+  "fix": {
+   "options": {
+    "d": "Aurangzeb"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Shah Jahan's son Dara Shikoh was the great translator (Upanishads as Sirr-i-Akbar), so aspirants pick Shah Jahan.",
+   "concept": "Nizamuddin Panipati translated the Yogavasishtha into Persian under Akbar (c. 1597–1602), dedicated to Prince Salim. Akbar's translation bureau (Maktab Khana) produced the Razmnama (Mahabharata) and the Ramayana in Persian.",
+   "approach": "Akbar's Maktab Khana is the systematic source of Sanskrit-to-Persian translations.",
+   "tip": "Persian translations: Razmnama (Mahabharata, Akbar), Sirr-i-Akbar (Upanishads, Dara Shikoh), Majma-ul-Bahrain (Dara Shikoh's comparison of Sufism and Vedanta)."
+  }
+ },
+ "ANC-U4-006": {
+  "fix": {
+   "theme": "Vijayanagara & Bahmani"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Wrestling seems unlikely for women of the period, so aspirants drop it.",
+   "concept": "Nuniz (Portuguese horse trader, c. 1535) describes palace women who were wrestlers, astrologers, soothsayers, accountants, judges and guards in Vijayanagara.",
+   "approach": "If you recall Nuniz's surprising account of women in many roles, choose all four.",
+   "tip": "Foreign accounts of Vijayanagara: Nicolo Conti (Italian, 1420), Abdur Razzaq (Persian, 1443), Domingo Paes and Fernao Nuniz (Portuguese, 16th century)."
+  }
+ },
+ "ANC-U4-007": {
+  "fix": {
+   "options": {
+    "a": "Pargana—Sarkar—Suba",
+    "b": "Sarkar—Pargana—Suba",
+    "c": "Suba—Sarkar—Pargana",
+    "d": "Pargana—Suba—Sarkar"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The phrase 'ascending order' can be misread, leading to (c).",
+   "concept": "Mughal territorial hierarchy (largest to smallest): Suba (province, under the subedar) > Sarkar (district, faujdar) > Pargana (group of villages, shiqdar/amil) > village.",
+   "approach": "Ascending means smallest first: Pargana–Sarkar–Suba.",
+   "tip": "Read the direction words ('ascending', 'starting from the earliest') carefully before choosing."
+  }
+ },
+ "ANC-U4-008": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Nawab of Arcot was nominally subordinate to the Nizam, so statement 1 seems right. Rohilkhand was formed by Rohilla Afghans, not out of Durrani's conquests.",
+   "concept": "Carnatic Nawabs (Arcot) were separate from Hyderabad, though nominally subordinate. Mysore's Wodeyars were feudatories of Vijayanagara who became independent in 1578–1610. Rohilkhand was formed by Ali Muhammad Khan's Rohillas in the 1720s–40s.",
+   "approach": "Only statement 2 stands.",
+   "tip": "Successor states of the 18th century: Hyderabad, Bengal, Awadh (Mughal governors); Rohillas, Jats, Sikhs, Marathas (rebels); Mysore (Vijayanagara feudatory)."
+  }
+ },
+ "ANC-U4-009": {
+  "fix": {
+   "stem": "With reference to the history of India, consider the following pairs:\n1. Aurang — In-charge of treasury of the State\n2. Banian — Indian agent of the East India Company\n3. Mirasidar — Designated revenue payer to the State\nWhich of the pairs given above is/are correctly matched?",
+   "drop": true
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Aurang sounds like an official title (as in Aurangzeb), so aspirants think of an office-holder.",
+   "concept": "Aurang: Persian for warehouse (a place where goods are collected before sale). Banian: Indian agent or broker of European companies. Mirasidar: a hereditary landholder under the ryotwari system, recognised as the revenue payer.",
+   "approach": "Pairs 2 and 3 are standard colonial economic terms. Aurang meaning 'warehouse' removes pair 1.",
+   "tip": "Colonial trade vocabulary: aurang (warehouse), banian (agent), gomastha (paid agent), dadni (advance to weavers)."
+  }
+ },
+ "ANC-U4-010": {
+  "fix": {
+   "theme": "Music & Musical Instruments"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The title 'Tansen' is assumed to come from Akbar since he was Akbar's court musician. Akbar gave him the title 'Mian'.",
+   "concept": "Tansen (Ramtanu Pandey) received the title Tansen from Raja Vikramajit of Gwalior; Akbar gave him the title 'Mian'. He composed dhrupads on Hindu deities and songs praising patrons, and created ragas such as Miyan ki Todi, Miyan ki Malhar and Darbari Kanada.",
+   "approach": "The negative question asks for the false statement: (a).",
+   "tip": "Tansen's ragas bear 'Miyan ki' as a prefix, a clue to his title."
+  }
+ },
+ "ANC-U4-011": {
+  "fix": {
+   "answer": "d",
+   "explanation": "Statement 1 is incorrect: Jagirdars held land assignments (jagirs) in lieu of salary for military and administrative service, not judicial and police duties. Zamindars were hereditary holders of rights over land revenue who also performed police and military duties, maintaining troops and keeping order.\nStatement 2 is incorrect: Jagirs were not hereditary; they were transferable assignments, regularly transferred every few years. Zamindari rights were hereditary."
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Both statements reverse the characteristics of jagirdars and zamindars, so they feel plausible if you recall the two terms vaguely.",
+   "concept": "Jagirdar: a mansabdar paid through a jagir (revenue assignment), transferable, non-hereditary, assigned for military service. Zamindar: a hereditary rural intermediary with rights over land revenue, often with armed retainers and local police duties.",
+   "approach": "Statement 2 reverses heredity (jagirs were transferable; zamindari was hereditary). Statement 1 assigns judicial and police duties to the wrong holder. Neither is correct.",
+   "tip": "Transferability of jagirs was central to Mughal administration and a cause of its decline (jagirdari crisis)."
+  }
+ },
+ "ANC-U4-012": {
+  "fix": {
+   "theme": "Paintings & Visual Arts"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Akbar is the great patron of Mughal painting (Hamzanama), so aspirants pick him.",
+   "concept": "Akbar's atelier focused on illustrated manuscripts (Hamzanama, Razmnama, Akbarnama). Jahangir shifted to albums (muraqqa) and individual portraits and natural studies (Mansur, Abul Hasan, Bishandas). Shah Jahan favoured formal portraits and architecture.",
+   "approach": "Jahangir's personal interest in naturalism and portraits marks the shift.",
+   "tip": "Jahangir's painters: Mansur (birds and animals), Abul Hasan (Nadir-uz-Zaman), Bishandas (portraits)."
+  }
+ },
+ "ANC-U4-013": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Aspirants assume medieval taxation was crude and doubt that it varied with land quality or that industries were taxed.",
+   "concept": "Vijayanagara land revenue was graded by soil quality and crop; there were taxes on property, industries, professions, marriage, and so on. Nuniz and Paes describe heavy taxation.",
+   "approach": "Both statements describe standard features of Vijayanagara taxation.",
+   "tip": "Vijayanagara administration: nayankara system, ayagar system, heavy and varied taxation."
+  }
+ },
+ "ANC-U4-014": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Banjaras are now often seen as a nomadic or tribal community, which suggests agriculture or warfare.",
+   "concept": "Banjaras were itinerant grain and salt traders who moved goods with large caravans of bullocks (tanda). Jahangir and Peter Mundy described them supplying armies.",
+   "approach": "Direct recall.",
+   "tip": "Banjaras supplied Mughal armies; this link to logistics has been tested."
+  }
+ },
+ "ANC-U4-015": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None significant; it's a terminology check.",
+   "concept": "See ANC-U4-001: Araghatta is a water wheel used for irrigation.",
+   "approach": "Direct recall.",
+   "tip": "Repeated in 2025; once you know a PYQ term, expect variants."
+  }
+ },
+ "ANC-U4-016": {
+  "fix": {
+   "theme": "Early Medieval Kingdoms (Rajputs, Palas, Rashtrakutas)",
+   "stem": "Consider the following pairs:\nMedieval Indian State — Present Region\n1. Champaka — Central India\n2. Durgara — Jammu\n3. Kuluta — Malabar\nWhich of the above pairs is/are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Champaka sounds like Champa or Champaran, and Kuluta could sound like a southern name.",
+   "concept": "Early medieval hill states: Champaka (Chamba, HP), Durgara (Dogra region, Jammu), Kuluta (Kullu, HP), Trigarta (Jalandhar/Kangra). They appear in Kalhana's Rajatarangini.",
+   "approach": "Durgara → Dogra → Jammu is the anchor. Champaka → Chamba and Kuluta → Kullu are both in HP, so (b).",
+   "tip": "Look for modern names hidden in ancient ones (Kuluta → Kullu)."
+  }
+ },
+ "ANC-U4-017": {
+  "fix": {
+   "options": {
+    "b": "Ballala II",
+    "d": "Prataparudra II"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Kakatiya Prataparudra II and Hoysala Ballala III were the kings whose fall preceded Vijayanagara's rise; aspirants may confuse founder with predecessor.",
+   "concept": "Harihara I and Bukka (Sangama brothers) founded Vijayanagara (1336) on the south bank of the Tungabhadra (a tributary of the Krishna), ruling as agents of Virupaksha (Shiva), under the guidance of Vidyaranya.",
+   "approach": "Ruling 'as the agent of a deity' is characteristic of the Vijayanagara founders, who signed in Virupaksha's name.",
+   "tip": "Vijayanagara founding: Harihara and Bukka, 1336, Vidyaranya, Tungabhadra."
+  }
+ },
+ "ANC-U4-018": {
+  "fix": {
+   "stem": "Consider the following:\nThe arrival of Babur into India led to the\n1. introduction of gunpowder in the subcontinent\n2. introduction of the arch and dome in the region's architecture\n3. establishment of Timurid dynasty in the region\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Babur is credited with the first effective use of field artillery at Panipat (1526), so aspirants think he introduced gunpowder. It was known earlier (e.g., in the Bahmani and Gujarat kingdoms).",
+   "concept": "Gunpowder reached India by the 14th–15th centuries. The true arch and dome came with the Sultanate (Alai Darwaza, Balban's tomb). Babur was a Timurid (descended from Timur on his father's side), so he founded Timurid rule in India.",
+   "approach": "Statements 1 and 2 describe things that predate Babur, so only 3.",
+   "tip": "'First use' and 'introduction' are different. Babur's innovation was tactical use of artillery (tulughma, araba), not gunpowder itself."
+  }
+ },
+ "ANC-U4-019": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Option (d) is close but wrong: the debates were with scholars of different religions in Akbar's presence, not among nobles.",
+   "concept": "Ibadat Khana (1575, Fatehpur Sikri): a hall for religious debates, first among Muslims, later including Hindus, Jains, Parsis and Jesuits. It led to the Mahzar (1579), sulh-i-kul and Din-i-Ilahi (1582).",
+   "approach": "Akbar held discussions there with scholars of various faiths: (c).",
+   "tip": "Akbar's religious evolution: Ibadat Khana (1575) → Mahzar (1579) → Din-i-Ilahi/Tauhid-i-Ilahi (1582)."
+  }
+ },
+ "ANC-U4-020": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Option (b) is also true historically (Adina Beg did invite the Marathas into Punjab), and (d) seems a natural imperial motive.",
+   "concept": "In 1758 the Marathas (Raghunath Rao) expelled Abdali's son and viceroy Timur Shah from Lahore. Abdali returned to avenge this, leading to the Third Battle of Panipat (14 January 1761), where the Marathas under Sadashivrao Bhau were defeated.",
+   "approach": "The 'immediate reason' is the triggering event: the expulsion of his son.",
+   "tip": "Separate immediate and underlying causes; UPSC uses 'immediate' deliberately."
+  }
+ },
+ "ANC-U4-021": {
+  "fix": {
+   "theme": "Vijayanagara & Bahmani"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Sadashiva was ruler at Talikota (1565), the most famous late Vijayanagara event.",
+   "concept": "Raja Wodeyar became independent and took Srirangapatna (1610) during the reign of Venkata II (Venkatapati Raya, 1586–1614) of the Aravidu dynasty.",
+   "approach": "Mysore's rise came decades after Talikota, in the late Aravidu period: Venkata II.",
+   "tip": "Aravidu dynasty: Tirumala, Sriranga I, Venkata II (the last strong ruler)."
+  }
+ },
+ "ANC-U4-022": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Malik Ambar is the best-known figure of Ahmadnagar, so (d) attracts guesses. But Malik Ambar died in 1626; Ahmadnagar fell to Shah Jahan in 1633.",
+   "concept": "Ahmadnagar was annexed by the Mughals in 1633; the last Nizam Shah (Hussain Shah) was imprisoned at Gwalior. Earlier, Chand Bibi defended it against Akbar's forces (1595–1600).",
+   "approach": "The common Mughal pattern was annexation and imprisonment of the ruler, as in (a).",
+   "tip": "Deccan sultanates' fall: Ahmadnagar 1633 (Shah Jahan), Bijapur 1686 and Golconda 1687 (Aurangzeb)."
+  }
+ },
+ "ANC-U4-023": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Aspirants often think Achyuta Raya was Krishnadevaraya's son, not half-brother.",
+   "concept": "Saluva Narasimha ended the Sangama dynasty (1485). Vira Narasimha deposed the last Saluva and founded the Tuluva dynasty (1505). He was succeeded by his younger half-brother Krishnadevaraya (1509), who was succeeded by his half-brother Achyuta Raya (1529).",
+   "approach": "All four describe the standard dynastic sequence.",
+   "tip": "Four Vijayanagara dynasties: Sangama, Saluva, Tuluva, Aravidu."
+  }
+ },
+ "ANC-U4-024": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Jahandar Shah's indulgence (Lal Kunwar) suggests a death from drink.",
+   "concept": "Jahandar Shah (1712–13) was defeated at Agra by his nephew Farrukhsiyar, backed by the Sayyid brothers (the 'king-makers'), and then executed.",
+   "approach": "The Sayyid brothers' rise in Mughal succession is a recurring theme; it began with Farrukhsiyar.",
+   "tip": "Later Mughals: Bahadur Shah I, Jahandar Shah, Farrukhsiyar, Muhammad Shah (Nadir Shah's invasion 1739)."
+  }
+ },
+ "ANC-U4-025": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Daulat Khan Lodi (governor of Punjab) also invited Babur, so (d) attracts guesses.",
+   "concept": "Alam Khan Lodi, uncle of Ibrahim Lodi and a claimant to the throne, invited Babur along with Daulat Khan Lodi and (according to Babur) Rana Sanga.",
+   "approach": "Alam Khan, uncle and pretender: (a).",
+   "tip": "Those who invited Babur: Daulat Khan Lodi (governor of Punjab), Alam Khan (uncle), and allegedly Rana Sanga."
+  }
+ },
+ "ANC-U4-026": {
+  "fix": {
+   "theme": "Mughal Empire"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Dharmat sounds like a Maratha-era battle.",
+   "concept": "Battle of Dharmat (April 1658): Aurangzeb and Murad defeated Jaswant Singh, who commanded imperial troops for Dara Shikoh, during the war of succession. Then Samugarh (May 1658) and Deorai (1659).",
+   "approach": "Mughal war of succession: Dharmat, Samugarh, Deorai.",
+   "tip": "Shah Jahan's war of succession: Bahadurpur (Shuja), Dharmat, Samugarh, Khajwa (Shuja), Deorai (Dara)."
+  }
+ },
+ "ANC-U4-027": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Option (b) reflects the Mughal dream of reclaiming Samarkand, a stated longing of Babur.",
+   "concept": "Shah Jahan's Balkh campaign (1646–47) aimed to secure a friendly ruler in Balkh and Badakhshan, bordering Kabul, to protect the north-west frontier. It failed and was expensive.",
+   "approach": "Mughal Central Asian policy was defensive (secure Kabul) rather than to reclaim homelands.",
+   "tip": "Mughal north-west policy: Qandahar (contested with the Safavids), Kabul (secured), Balkh (failed campaign)."
+  }
+ },
+ "ANC-U4-028": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Cambay (Khambhat) was an important Gujarat port before Surat.",
+   "concept": "Surat was the main Mughal port and the departure point for Hajj pilgrims, hence 'Bab-ul-Mecca'. The English set up their first factory there (1613).",
+   "approach": "Surat is the main Mughal port for Hajj.",
+   "tip": "Port nicknames: Surat (Bab-ul-Mecca), Cambay (earlier main Gujarat port), Masulipatnam (Golconda)."
+  }
+ },
+ "ANC-U4-029": {
+  "fix": {
+   "theme": "Vijayanagara & Bahmani",
+   "options": {
+    "d": "Mahmud II"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Zain-ul-Abidin of Kashmir is also famous for tolerance (called 'Budshah'), so he distracts.",
+   "concept": "Ibrahim Adil Shah II of Bijapur (1580–1627) was called 'Jagadguru' and 'Abla Baba' for his tolerance; he wrote Kitab-i-Nauras in Dakhni on music, invoking Saraswati.",
+   "approach": "'Jagadguru' + Bijapur → Ibrahim Adil Shah II.",
+   "tip": "Tolerant Muslim rulers: Zain-ul-Abidin (Kashmir, Budshah), Ibrahim Adil Shah II (Jagadguru), Husain Shah (Bengal, patron of Bengali literature), Akbar."
+  }
+ },
+ "ANC-U4-030": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Rajaram was Shambhaji's successor, and Nana Phadnavis (not Nanaji Deshmukh) was a later administrator.",
+   "concept": "Balaji Vishwanath (Peshwa 1713–20) consolidated Shahu's position, negotiated the 1719 agreement with the Mughals (chauth and sardeshmukhi of the Deccan) and laid the basis of Peshwa dominance.",
+   "approach": "The architect of Maratha administrative revival in the early 18th century is Balaji Vishwanath.",
+   "tip": "Peshwas: Balaji Vishwanath, Baji Rao I, Balaji Baji Rao (Nana Saheb), Madhav Rao I."
+  }
+ },
+ "ANC-U4-031": {
+  "fix": {
+   "stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:\nList-I: A. Iqta; B. Jagir; C. Amaram; D. Mokasa\nList-II: 1. Marathas; 2. Delhi Sultans; 3. Mughals; 4. Vijayanagar\nCode: A B C D",
+   "options": {
+    "a": "3 2 1 4",
+    "b": "2 3 4 1",
+    "c": "2 3 1 4",
+    "d": "3 2 4 1"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Mokasa and Amaram are less familiar terms.",
+   "concept": "Iqta (Sultanate), Jagir (Mughal), Amaram (Vijayanagara nayaks' military fiefs), Mokasa (Maratha revenue assignment).",
+   "approach": "Iqta–Sultanate (A2) and Jagir–Mughal (B3) narrow it to (b) or (c). Amaram–Vijayanagara (C4) gives (b).",
+   "tip": "Each dynasty's assignment system: Iqta, Jagir, Amaram, Mokasa/Saranjam."
+  }
+ },
+ "ANC-U4-032": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The ratio of 20 horses for 10 cavalrymen seems excessive.",
+   "concept": "The Mughal du-aspa/sih-aspa system required spare horses, and the 10:20 rule allowed rest and replacement during campaigns.",
+   "approach": "Both are standard and the reason explains the rule.",
+   "tip": "Zat (personal rank) and sawar (cavalry rank); du-aspa sih-aspa introduced by Jahangir."
+  }
+ },
+ "ANC-U4-033": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 4 is the opposite of 2, yet sounds plausible because nobles (Mirzas) commanded troops.",
+   "concept": "Ahadis: gentlemen troopers recruited individually by the emperor, under his direct command (via a separate Bakhshi), not attached to any noble.",
+   "approach": "Statements 2 and 4 contradict each other. Only (b) includes 2 without 4.",
+   "tip": "Look for contradicting statements; both can't be correct."
+  }
+ },
+ "ANC-U4-034": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Qandahar was a buffer and a trade gateway, so options (b) and (c) look plausible.",
+   "concept": "Qandahar was strategically important for controlling routes to Central Asia and Persia and defending Kabul. It was lost to the Safavids in 1649; Shah Jahan's three attempts to retake it failed.",
+   "approach": "UPSC treated 'strategic stronghold' as the answer, the broadest of the options.",
+   "tip": "Qandahar changed hands repeatedly between Mughals and Safavids, a frequent topic."
+  }
+ },
+ "ANC-U4-035": {
+  "fix": {
+   "options": {
+    "d": "Sumant"
+   },
+   "explanation": "Sumant (Dabir) looked after foreign affairs in Shivaji's Ashtapradhan. He advised the king on questions of war and peace and received foreign envoys.\nOther members: Peshwa (prime minister), Amatya/Mazumdar (finance), Sachiv/Shurunavis (correspondence), Mantri/Waqia-navis (king's daily record), Senapati (army), Panditrao (religion), Nyayadhish (justice)."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Sachiv sounds like 'secretary' (foreign secretary), so it attracts guesses.",
+   "concept": "Ashtapradhan: Peshwa, Amatya, Sachiv, Mantri, Senapati, Sumant (foreign affairs), Panditrao, Nyayadhish.",
+   "approach": "Sumant = foreign affairs is a direct recall.",
+   "tip": "Learn the eight ministers with their portfolios."
+  }
+ },
+ "ANC-U4-036": {
+  "fix": {
+   "stem": "In the given map, the shaded part represents Akbar's empire at a certain juncture, 'A' stands for an independent state and 'B' marks the site of a city. Which one of the following alternatives gives all correct information?\n(The original question shows a map with most of north and central India shaded, with an unshaded area in central India marked A and a north-western city marked B.)",
+   "options": {
+    "d": "Akbar in 1605: Gondwana, Lahore"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Without the map, the options test whether Golconda/Khandesh could be independent and inside the shaded area.",
+   "concept": "By 1605 Akbar's empire covered north India, Gujarat, Bengal, Kabul and Kandahar, and part of the Deccan (Khandesh, Berar, part of Ahmadnagar). Parts of Gondwana stayed autonomous. Lahore was a major Mughal city (capital 1585–98).",
+   "approach": "An extensive shaded area means 1605, not 1557. Lahore is the better-known city in the north-west.",
+   "tip": "Map questions on dynastic extent appear in older papers. Learn the stages of the Mughal empire."
+  }
+ },
+ "ANC-U4-037": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Bakshi' (d) and 'Mir Bakshi' (b) differ only by 'Mir'; aspirants may miss that the provincial bakshi isn't the central head.",
+   "concept": "Mir Bakhshi was the head of the military department and mansab system; Diwan handled finance; Mir Saman the royal household; Sadr religious affairs and grants.",
+   "approach": "'Head of military department' = Mir Bakhshi.",
+   "tip": "When options differ by a prefix, the prefixed one usually denotes the higher, central rank."
+  }
+ },
+ "ANC-U4-038": {
+  "fix": {
+   "answer": "d",
+   "explanation": "Abul Fazl, the historian of Akbar's reign, was aware of the discovery of America by Christopher Columbus in 1492 and referred to it in the Ain-i-Akbari. Malik Muhammad Jayasi wrote Padmavat; Amir Khusrau (14th century) lived before the discovery; Raskhan was a Krishna-bhakti poet."
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Amir Khusrau is the most famous medieval writer, but he died in 1325, before 1492.",
+   "concept": "Writers after 1492 who would know of America: Abul Fazl (Akbarnama, Ain-i-Akbari). Jayasi (Padmavat, 1540) and Raskhan (Krishna bhakti poetry) didn't write on such topics.",
+   "approach": "Remove Amir Khusrau by date. Among the remaining, Abul Fazl wrote encyclopaedic accounts that would include world knowledge.",
+   "tip": "Use date logic: a writer cannot refer to an event after their death."
+  }
+ },
+ "ANC-U4-039": {
+  "fix": {
+   "answer": "d",
+   "explanation": "Modi was a cursive script used to write Marathi. All administrative paperwork of the Marathas and Peshwas, especially revenue and administrative records, was carried out in the Modi script. Today Marathi is written in Devanagari."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The other options are south Indian dynasties with their own administrative records.",
+   "concept": "Modi script: a cursive form of Devanagari used to write Marathi in administration from the 13th century (attributed to Hemadri, Yadava minister) to the 20th century; Peshwa records (Peshwa Daftar) are in Modi.",
+   "approach": "Modi is linked to Marathi, so the Marathas.",
+   "tip": "Scripts by region: Modi (Marathi), Grantha (Tamil Sanskrit), Sharada (Kashmir), Kaithi (Bihar), Vatteluttu (Tamil)."
+  }
+ },
+ "ANC-U4-040": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The Persian-influenced Mughal court makes 'Persia' the instinctive answer.",
+   "concept": "The mansabdari system (introduced by Akbar, 1570s) is traced to the decimal military organisation of the Mongols (Chengiz Khan's units of 10s, 100s and 1,000s). The book's key, following UPSC, is Mongolia.",
+   "approach": "Mansab ranks in decimal units (10 to 10,000) mirror the Mongol decimal army.",
+   "tip": "Mongol decimal organisation → Mughal mansab ranks (Akbar)."
+  }
+ },
+ "ANC-U4-041": {
+  "fix": {
+   "theme": "Indo-Islamic & Colonial Architecture"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Atala Masjid (Sharqi, Jaunpur) and Bara Sona Masjid (Bengal sultans, Gaur) are regional monuments from the same century, which confuses aspirants.",
+   "concept": "Sher Shah built the Qila-i-Kuhna mosque in the Purana Qila (Delhi), his own tomb at Sasaram, and Rohtas Fort. Quwwat-ul-Islam is Qutbuddin Aibak's.",
+   "approach": "Qila-i-Kuhna = Old Fort (Purana Qila), associated with Sher Shah's Delhi.",
+   "tip": "Sher Shah's works: Sasaram tomb, Qila-i-Kuhna mosque, Rohtas fort, Grand Trunk Road, rupiya coin."
+  }
+ },
+ "ANC-U4-042": {
+  "fix": {
+   "options": {
+    "d": "(A) is false, but (R) is true."
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Since Babur wrote in Turki, aspirants assume Turki was the court language.",
+   "concept": "Babur wrote the Baburnama (Tuzuk-i-Baburi) in Chagatai Turkish, his mother tongue. Persian was the court language of the Mughals; Abdur Rahim Khan-i-Khanan translated the Baburnama into Persian under Akbar.",
+   "approach": "Assertion true; reason false (Persian was the court language).",
+   "tip": "Mughal memoirs: Baburnama (Turki), Humayunnama (Gulbadan Begum, Persian), Tuzuk-i-Jahangiri (Persian)."
+  }
+ }
+}

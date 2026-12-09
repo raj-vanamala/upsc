@@ -1,0 +1,239 @@
+{
+ "about": "Answer kits for GS2 Judiciary. Each kit is built from the PYQs on one cluster: what the question really asks, arguments for and against, cite-ready cases, reforms, a comparison table, and an opening and closing line. Facts here are from the existing Judiciary note and standard sources; re-check anything dated 2025 or later before quoting it.",
+ "kits": [
+  {
+   "id": "tribunals",
+   "title": "Tribunals",
+   "pyqs": [
+    "GS2-2018-Q5",
+    "GS2-2019-Q9",
+    "GS2-2025-Q9"
+   ],
+   "asks": [
+    {
+     "qid": "GS2-2018-Q5",
+     "shape": "Judgement + validity",
+     "plan": "Part 1: take a stand on 'tribunals curtail courts' (partly agree: they take away first-instance work but the High Court's review survives). Part 2: constitutional validity (Art 323A/B, Chandra Kumar) and competency (expertise vs independence gaps). Two parts, so split the words about 50:50."
+    },
+    {
+     "qid": "GS2-2019-Q9",
+     "shape": "Explain a statement",
+     "plan": "The statement is true in effect, but only up to a limit. Show that the CAT acts like a court (decides service disputes, can test the validity of rules and most statutes) and then show the limit (High Court review under Art 226/227, appeal to the Division Bench)."
+    },
+    {
+     "qid": "GS2-2025-Q9",
+     "shape": "Need + impact of a reform",
+     "plan": "Part 1: why tribunals exist next to courts (expertise, speed, low cost, lighter docket). Part 2: assess the 2021 reform: what it set out to do (rationalise, uniform conditions) and what it got wrong (executive control, struck down by the SC). Finish with the way forward: a National Tribunals Commission."
+    }
+   ],
+   "for": [
+    "Expertise: technical members in tax, company law, telecom, environment, which general judges lack.",
+    "Speed and low cost: simpler procedure, not bound by the strict rules of evidence and the Civil Procedure Code.",
+    "Relieves courts: takes service, tax and corporate disputes off the High Courts' dockets.",
+    "Judicial review is not lost: the High Court still reviews tribunal orders (Chandra Kumar)."
+   ],
+   "against": [
+    "Independence: appointments, tenure and funding sit with the parent ministry, the same government that is often the litigant.",
+    "Vacancies and poor infrastructure: many tribunals have empty benches, so the 'speed' advantage is lost.",
+    "Extra layer: appeal to the High Court or Supreme Court adds steps instead of cutting them.",
+    "Uneven service conditions across tribunals, and retired bureaucrats on the bench lower confidence in the quality of orders.",
+    "Frequent reforms struck down: the system keeps changing without settled standards (the Madras Bar Association series)."
+   ],
+   "cases": [
+    {
+     "c": "S.P. Sampath Kumar (1987)",
+     "u": "Upheld administrative tribunals as an effective substitute for High Courts; later overruled in part."
+    },
+    {
+     "c": "L. Chandra Kumar v Union of India (1997)",
+     "u": "Cite for validity: the High Courts' power of judicial review under Arts 226/227 is part of the basic structure and cannot be excluded by a tribunal law; tribunals work as courts of first instance, with appeal to a Division Bench of the High Court."
+    },
+    {
+     "c": "R.K. Jain (1993)",
+     "u": "Cite for competency: judicial members and domain experts should be chosen so that the tribunal has real judicial quality."
+    },
+    {
+     "c": "Madras Bar Association cases (2010 to 2025)",
+     "u": "Cite for independence: repeated rulings on tenure, age limits, selection committees and executive control. The existing note records that the 2021 Act was struck down in Nov 2025: re-check the exact holding before writing it in detail."
+    }
+   ],
+   "reforms": [
+    "National Tribunals Commission: one independent body for appointments, budgets, service conditions and discipline (suggested by the SC in Chandra Kumar and later).",
+    "Move the nodal role from parent ministries to the Law Ministry or the commission, so the government is not both litigant and appointer.",
+    "Common minimum standards for tenure, pay and selection committees, with the judiciary leading the selection.",
+    "Time-bound filling of vacancies and a published disposal and pendency record for each tribunal.",
+    "Fewer, better-resourced tribunals: merge only where the subject matter really overlaps."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "Courts",
+     "Tribunals"
+    ],
+    "rows": [
+     [
+      "Bench",
+      "Judges only",
+      "Judicial plus technical or administrative members"
+     ],
+     [
+      "Procedure",
+      "Strict procedure and evidence rules",
+      "Flexible, bound by natural justice"
+     ],
+     [
+      "Jurisdiction",
+      "General, wide",
+      "Only what the statute gives (service, tax, company, etc.)"
+     ],
+     [
+      "Control",
+      "Judiciary's own administration",
+      "Often the parent ministry (funding, appointments)"
+     ],
+     [
+      "Appeal",
+      "Up the court ladder",
+      "Usually to the High Court or Supreme Court"
+     ],
+     [
+      "Main criticism",
+      "Pendency",
+      "Lack of independence and vacancies"
+     ]
+    ]
+   },
+   "intro": [
+    "Tribunals were added to the Constitution by the 42nd Amendment (Arts 323A and 323B) to give specialised, faster justice. Their test is whether they stay as independent as the courts they relieve.",
+    "The Central Administrative Tribunal, set up under Art 323A, decides service disputes of central employees, taking this load off the High Courts."
+   ],
+   "close": [
+    "Tribunals are needed, but only if they are independent. A National Tribunals Commission and High Court review together would keep both speed and the rule of law.",
+    "As the Court said in Chandra Kumar, tribunals supplement and do not supplant the High Courts: expertise with judicial review intact."
+   ],
+   "keywords": [
+    "Art 323A/B",
+    "42nd Amendment",
+    "judicial review is basic structure",
+    "L. Chandra Kumar",
+    "Madras Bar Association",
+    "National Tribunals Commission",
+    "parent ministry control",
+    "separation of powers",
+    "vacancies",
+    "expertise vs independence"
+   ],
+   "trap": "Do not write only 'tribunals reduce pendency'. Every one of these questions rewards the independence angle (who appoints and funds the members) and the High Court's review power."
+  },
+  {
+   "id": "adr",
+   "title": "Lok Adalats and Arbitration",
+   "pyqs": [
+    "GS2-2024-Q8",
+    "GS2-2023-Q8"
+   ],
+   "asks": [
+    {
+     "qid": "GS2-2024-Q8",
+     "shape": "Compare + a yes/no part",
+     "plan": "Open with a short table (basis, law, parties, award, appeal, cases handled). Then answer the last part in one line: Lok Adalats take civil and compoundable criminal matters; arbitration is for civil and commercial disputes and not for criminal offences."
+    },
+    {
+     "qid": "GS2-2023-Q8",
+     "shape": "List + assess",
+     "plan": "Part 1: who is entitled (Section 12, Legal Services Authorities Act 1987: SC/ST members, women and children, victims of trafficking, persons with disabilities, persons in custody, industrial workmen, victims of disasters or mass violence, and persons below the income limit). Part 2: assess NALSA's role (legal aid, Lok Adalats, awareness, Tele-Law) and its limits (small funding per capita, quality of panel lawyers, low awareness). Close with the Art 39A link."
+    }
+   ],
+   "for": [
+    "Faster and cheaper than courts, with settlement by consent so relations are preserved.",
+    "Lok Adalat awards are final and carry no court fee; arbitration gives commercial parties control over the arbitrator and the process.",
+    "Both cut the docket: National Lok Adalats settle large numbers of pre-litigation and pending cases."
+   ],
+   "against": [
+    "Lok Adalats rely on consent and may press parties to compromise; there is no appeal, so a weak party may settle for less.",
+    "Arbitration has become slow and costly, with heavy court challenges (Section 34), so it often returns to the courts.",
+    "Quality and enforcement vary; institutional arbitration is still thin in India."
+   ],
+   "cases": [
+    {
+     "c": "Legal Services Authorities Act 1987",
+     "u": "Gives the Lok Adalat award the status of a civil court decree, final and binding, with no appeal."
+    },
+    {
+     "c": "Arbitration and Conciliation Act 1996 (amended 2015, 2019, 2021)",
+     "u": "Arbitral award enforceable as a decree, challengeable only on limited grounds; the amendments added time limits and institutional arbitration."
+    },
+    {
+     "c": "Permanent Lok Adalats (2002 amendment)",
+     "u": "For public utility services; they can decide on merits if parties fail to settle, up to a value limit."
+    }
+   ],
+   "reforms": [
+    "Make mediation or Lok Adalat the first step for suitable civil disputes (the Mediation Act 2023 moves this way).",
+    "Strengthen institutional arbitration (the India International Arbitration Centre Act 2019) and enforce time limits.",
+    "Train and pay Lok Adalat members; record consent properly so settlements are not forced."
+   ],
+   "table": {
+    "head": [
+     "Basis",
+     "Lok Adalat",
+     "Arbitration"
+    ],
+    "rows": [
+     [
+      "Law",
+      "Legal Services Authorities Act 1987",
+      "Arbitration and Conciliation Act 1996"
+     ],
+     [
+      "Who decides",
+      "A panel of a judicial officer and members; works by compromise",
+      "One or more arbitrators chosen by the parties"
+     ],
+     [
+      "Basis",
+      "Consent and settlement",
+      "A reasoned award after hearing, by agreement to arbitrate"
+     ],
+     [
+      "Award",
+      "Deemed civil court decree; final",
+      "Enforceable as a decree; can be challenged on limited grounds"
+     ],
+     [
+      "Appeal",
+      "None (writ under Arts 226/32 is possible)",
+      "No appeal on merits; challenge to set aside"
+     ],
+     [
+      "Cost",
+      "No court fee, refund if settled",
+      "Arbitrator fees"
+     ],
+     [
+      "Cases",
+      "Civil, and criminal only if compoundable",
+      "Civil and commercial; criminal offences are not arbitrable"
+     ]
+    ]
+   },
+   "intro": [
+    "Access to justice (Art 39A) needs alternatives to slow courts. Lok Adalats and arbitration are two such routes, but one runs on public legal aid and the other on private commercial contracts."
+   ],
+   "close": [
+    "Both reduce the load on courts, but only if they stay voluntary and fair. A mediation-first culture and stronger institutions would make them real alternatives."
+   ],
+   "keywords": [
+    "Art 39A",
+    "ADR",
+    "compoundable offences",
+    "decree of civil court",
+    "NALSA",
+    "pre-litigation settlement",
+    "institutional arbitration",
+    "Section 34 challenge"
+   ],
+   "trap": "Do not say Lok Adalats handle only civil cases. They also take compoundable criminal cases. Do not say arbitration handles criminal cases; it does not."
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "PYQ-2018-Q003": {
+  "subject": "Economy",
+  "theme": "Agricultural Policy & Green Revolution",
+  "stem": "As per the NSSO 70th Round \"Situation Assessment Survey of Agricultural Households\", consider the following statements:\n1. Rajasthan has the highest percentage share of agricultural households among its rural households.\n2. Out of the total agricultural households in the country, a little over 60 percent belong to OBCs.\n3. In Kerala, a little over 60 percent of agricultural households reported to have received maximum income from sources other than agricultural activities.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "NSSO 70th round (2013): Rajasthan had the highest share of agricultural households among rural households (about 78%). About 45% of agricultural households were OBC, not 60%. In Kerala about 61% of agricultural households earned most of their income from non-agricultural sources.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "'A little over 60 percent' appears in both 2 and 3. Only Kerala's figure is real.",
+   "concept": "Situation Assessment Surveys (2013 and 2019): income, debt and land of farm households.",
+   "approach": "Kerala's remittance and service economy makes 3 plausible. 60% OBC is too high. Answer (c).",
+   "tip": "Survey statistics: remember the state extremes and the rough national shares."
+  }
+ },
+ "PYQ-2018-Q007": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "What is/are the consequence/consequences of a country becoming the member of the 'Nuclear Suppliers Group'?\n1. It will have access to the latest and most efficient nuclear technologies.\n2. It automatically becomes a member of \"The Treaty on the Non-Proliferation of Nuclear Weapons (NPT)\".\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "The NSG (48 members) coordinates nuclear export controls, and members gain easier access to nuclear technology and trade. Membership does not make a country an NPT party. NPT signature has been a de facto criterion, which is why India's bid is blocked, but there is no automatic link.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Automatically' is an absolute linking two separate regimes.",
+   "concept": "India has had an NSG waiver since 2008 but is not a member. It is in the MTCR, Wassenaar and Australia Group.",
+   "approach": "'Automatically' joins two independent regimes, so drop 2. Answer (a).",
+   "tip": "Export-control regimes are separate from treaties."
+  }
+ },
+ "PYQ-2018-Q009": {
+  "subject": "Economy",
+  "theme": "Budget, Deficits & Fiscal Policy",
+  "stem": "Consider the following statements:\n1. The Fiscal Responsibility and Budget Management (FRBM) Review Committee Report has recommended a debt to GDP ratio of 60% for the general (combined) government by 2023, comprising 40% for the Central Government and 20% for the State Governments.\n2. The Central Government has domestic liabilities of 21% of GDP as compared to that of 49% of GDP of the State Governments.\n3. As per the Constitution of India, it is mandatory for a State to take the Central Government's consent for raising any loan if the former owes any outstanding liabilities to the latter.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "The N. K. Singh FRBM Review Committee (2017) recommended general government debt of 60% of GDP by 2023 (Centre 40%, States 20%). Statement 2 reverses the figures: the Centre's domestic liabilities were about 49% of GDP and the States' about 21%. Article 293(3) requires a State to get the Centre's consent to borrow while any loan from the Centre is outstanding.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 swaps the two numbers. The Centre carries the bigger debt.",
+   "concept": "Debt anchor 60/40/20; FRBM Act amendments (2018). Article 293: state borrowing.",
+   "approach": "Common sense says the Centre owes more, so 2 is swapped. Answer (c).",
+   "tip": "Swapped numbers between two entities: check which should be larger."
+  }
+ },
+ "PYQ-2018-Q013": {
+  "subject": "Geography",
+  "theme": "World Map: Places, Straits, Lakes & Regions",
+  "stem": "Which of the following has/have shrunk immensely/dried up in the recent past due to human activities?\n1. Aral Sea\n2. Black Sea\n3. Lake Baikal\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3",
+   "c": "2 only",
+   "d": "1 and 3"
+  },
+  "answer": "a",
+  "explanation": "The Aral Sea (Kazakhstan and Uzbekistan) shrank by about 90% after Soviet-era diversion of the Amu Darya and Syr Darya for cotton irrigation. The Black Sea and Lake Baikal, the world's deepest lake, have not shrunk significantly, although Baikal faces pollution.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Baikal has environmental problems, but pollution, not drying up.",
+   "concept": "Other shrinking lakes: Lake Chad, Lake Urmia (Iran), Lake Poopó (Bolivia), the Dead Sea.",
+   "approach": "The Aral Sea is the classic case.",
+   "tip": "Learn the human-caused drying cases and their causes (irrigation diversion)."
+  }
+ },
+ "PYQ-2018-Q014": {
+  "subject": "Current Affairs & IR",
+  "theme": "Indices & Reports",
+  "stem": "\"Rule of Law Index\" is released by which of the following?",
+  "options": {
+   "a": "Amnesty International",
+   "b": "International Court of Justice",
+   "c": "The Office of UN Commissioner for Human Rights",
+   "d": "World Justice Project"
+  },
+  "answer": "d",
+  "explanation": "The WJP Rule of Law Index is published by the World Justice Project, an independent organisation based in Washington DC. It scores countries on eight factors: constraints on government power, absence of corruption, open government, fundamental rights, order and security, regulatory enforcement, civil justice and criminal justice.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The ICJ and OHCHR sound like natural publishers of a 'law' index.",
+   "concept": "Other indices: the Corruption Perceptions Index (Transparency International), the Press Freedom Index (RSF), Freedom in the World (Freedom House).",
+   "approach": "Direct recall.",
+   "tip": "Keep an index-to-publisher list."
+  }
+ },
+ "PYQ-2018-Q015": {
+  "subject": "Economy",
+  "theme": "Financial Inclusion & Digital Payments",
+  "stem": "Which one of the following links all the ATMs in India?",
+  "options": {
+   "a": "Indian Banks' Association",
+   "b": "National Securities Depository Limited",
+   "c": "National Payments Corporation of India",
+   "d": "Reserve Bank of India"
+  },
+  "answer": "c",
+  "explanation": "NPCI runs the National Financial Switch (NFS), the network connecting the ATMs of all banks for interoperable withdrawals. NPCI also runs UPI, IMPS, RuPay, NACH and FASTag.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The RBI regulates payments but doesn't operate the ATM switch.",
+   "concept": "NPCI (2008) is a not-for-profit owned by banks under the Payment and Settlement Systems Act, 2007.",
+   "approach": "ATM interconnection runs on NPCI's NFS.",
+   "tip": "List NPCI's products: UPI, IMPS, RuPay, NFS, NACH, AePS, BBPS, FASTag."
+  }
+ },
+ "PYQ-2018-Q018": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Very recently, in which of the following countries have lakhs of people either suffered from severe famine/acute malnutrition or died due to starvation caused by war/ethnic conflicts?",
+  "options": {
+   "a": "Angola and Zambia",
+   "b": "Morocco and Tunisia",
+   "c": "Venezuela and Colombia",
+   "d": "Yemen and South Sudan"
+  },
+  "answer": "d",
+  "explanation": "In 2017-18 the UN declared famine in parts of South Sudan (the civil war) and warned that Yemen (the Saudi-led coalition war) faced the world's worst humanitarian crisis, with millions near starvation.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Venezuela had shortages from economic collapse, not war-driven famine.",
+   "concept": "Conflict-driven famines: South Sudan (2017), Yemen, Somalia, Sudan (2024), Gaza (2025).",
+   "approach": "War plus famine points to Yemen and South Sudan.",
+   "tip": "See PYQ-2023-Q078 (Somalia) for the same theme."
+  }
+ },
+ "PYQ-2018-Q019": {
+  "subject": "Modern History",
+  "theme": "Education, Press & Social Legislation",
+  "stem": "Regarding Wood's Dispatch, which of the following statements are true?\n1. Grants-in-Aid system was introduced.\n2. Establishment of universities was recommended.\n3. English as a medium of instruction at all levels of education was recommended.\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Wood's Dispatch (1854), the 'Magna Carta of English education in India', introduced grants-in-aid and recommended universities on the London model (Calcutta, Bombay and Madras, 1857). It favoured vernacular languages at the primary level, with English for higher education.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'English at all levels' is the absolute. The Dispatch kept the vernacular at school level.",
+   "concept": "Education milestones: Charter Act 1813, Macaulay's Minute 1835, Wood's Dispatch 1854, Hunter Commission 1882, the Indian Universities Act 1904, Sadler 1917.",
+   "approach": "Drop the absolute in 3. Answer (a).",
+   "tip": "Wood's Dispatch: grants-in-aid, universities, a department of public instruction, vernacular primary schools."
+  }
+ },
+ "PYQ-2018-Q021": {
+  "subject": "Polity",
+  "theme": "Governance, Rights & Policy",
+  "stem": "Consider the following statements:\n1. As per the Right to Education (RTE) Act, to be eligible for appointment as a teacher in a State, a person would be required to possess the minimum qualification laid down by the concerned State Council of Teacher Education.\n2. As per the RTE Act, for teaching primary classes, a candidate is required to pass a Teacher Eligibility Test conducted in accordance with the National Council of Teacher Education guidelines.\n3. In India, more than 90% of teacher education institutions are directly under the State Governments.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2",
+   "b": "2 only",
+   "c": "1 and 3",
+   "d": "3 only"
+  },
+  "answer": "b",
+  "explanation": "Under Section 23 of the RTE Act, minimum teacher qualifications are laid down by an academic authority notified by the Centre, which is the NCTE, not a State council. Passing a TET conducted per NCTE guidelines is mandatory. Most teacher education institutions (over 90%) are private, not state-run.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Education is in the Concurrent List, so a state-level body sounds plausible for 1.",
+   "concept": "NCTE (statutory, 1993) sets norms. CTET and state TETs follow NCTE guidelines.",
+   "approach": "NCTE is the qualifying authority, so drop 1. The private sector dominates teacher training, so drop 3. Answer (b).",
+   "tip": "RTE Act 2009: Article 21A, 25% private-school quota, no-detention (amended 2019)."
+  }
+ },
+ "PYQ-2018-Q023": {
+  "subject": "Polity",
+  "theme": "Statutory & Executive Bodies",
+  "stem": "Consider the following statements:\n1. The Food Safety and Standards Act, 2006 replaced the Prevention of Food Adulteration Act, 1954.\n2. The Food Safety and Standards Authority of India (FSSAI) is under the charge of Director General of Health Services in the Union Ministry of Health and Family Welfare.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "The FSS Act, 2006 consolidated and replaced eight older food laws, including the PFA Act, 1954. FSSAI is an autonomous statutory body under the Ministry of Health and Family Welfare, headed by a Chairperson and run by a CEO, not by the DGHS.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "2 attaches FSSAI to a real official (DGHS), which sounds bureaucratically plausible.",
+   "concept": "FSSAI: 2008, a Chairperson plus 22 members. It covers standards, licensing and the Eat Right India campaign.",
+   "approach": "FSSAI is an independent statutory authority, so drop 2. Answer (a).",
+   "tip": "Know who heads each statutory regulator."
+  }
+ },
+ "PYQ-2018-Q024": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "The term \"two-state solution\" is sometimes mentioned in the news in the context of the affairs of",
+  "options": {
+   "a": "China",
+   "b": "Israel",
+   "c": "Iraq",
+   "d": "Yemen"
+  },
+  "answer": "b",
+  "explanation": "The two-state solution means an independent Palestinian state alongside Israel, based on the 1967 borders with East Jerusalem as the Palestinian capital. It is the internationally endorsed framework (UNSC resolutions, the Oslo Accords) and India's stated position.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "India supports a two-state solution and has de-hyphenated its ties with Israel and Palestine.",
+   "approach": "Direct recall.",
+   "tip": "Related: the Abraham Accords, the Arab Peace Initiative (PYQ-2023-Q094)."
+  }
+ },
+ "PYQ-2018-Q025": {
+  "subject": "Economy",
+  "theme": "Food Security, PDS & Food Processing",
+  "stem": "With reference to the provisions made under the National Food Security Act, 2013, consider the following statements:\n1. The families coming under the category of 'below poverty line (BPL)' only are eligible to receive subsidised food grains.\n2. The eldest woman in a household, of age 18 years or above, shall be the head of the household for the purpose of issuance of a ration card.\n3. Pregnant women and lactating mothers are entitled to a 'take-home ration' of 1600 calories per day during pregnancy and for six months thereafter.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2",
+   "b": "2 only",
+   "c": "1 and 3",
+   "d": "3 only"
+  },
+  "answer": "b",
+  "explanation": "NFSA covers up to 75% of the rural and 50% of the urban population (priority households and Antyodaya), not only BPL families. Section 13 makes the eldest woman aged 18 or more the head of household for ration cards. Pregnant and lactating women are entitled to free meals through anganwadis (nutritional norm about 600 kcal plus protein, Schedule II) and maternity benefit of at least ₹6,000, not 1,600 calories of take-home ration.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'BPL only' revives the pre-NFSA targeting idea. The 1,600 figure is an invented number.",
+   "concept": "NFSA: 5 kg a person a month (35 kg for AAY), women's empowerment through ration cards, PMGKAY free grain since 2023.",
+   "approach": "'Only BPL' is an absolute, so drop 1. The calorie number is wrong. Answer (b).",
+   "tip": "NFSA numbers: 75/50 coverage, 5 kg, ₹3/2/1 per kg (now free), ₹6,000 maternity benefit."
+  }
+ },
+ "PYQ-2018-Q030": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "International Labour Organization's Conventions 138 and 182 are related to",
+  "options": {
+   "a": "Child labour",
+   "b": "Adaptation of agricultural practices to global climate change",
+   "c": "Regulation of food prices and food security",
+   "d": "Gender parity at the workplace"
+  },
+  "answer": "a",
+  "explanation": "ILO Convention 138 (Minimum Age, 1973) and Convention 182 (Worst Forms of Child Labour, 1999) are the core child-labour conventions. India ratified both in 2017 after amending its child labour law in 2016.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None, if you remember the 2017 ratification news.",
+   "concept": "The ILO's eight fundamental conventions cover forced labour (29, 105), freedom of association (87, 98), equal pay and non-discrimination (100, 111) and child labour (138, 182). India has not ratified 87 and 98.",
+   "approach": "Direct recall.",
+   "tip": "Know which fundamental ILO conventions India has not ratified (87, 98)."
+  }
+ },
+ "PYQ-2018-Q033": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "In the Indian context, what is the implication of ratifying the 'Additional Protocol' with the 'International Atomic Energy Agency (IAEA)'?",
+  "options": {
+   "a": "The civilian nuclear reactors come under IAEA safeguards.",
+   "b": "The military nuclear installations come under the inspection of IAEA.",
+   "c": "The country will have the privilege to buy uranium from the Nuclear Suppliers Group (NSG).",
+   "d": "The country automatically becomes a member of the NSG."
+  },
+  "answer": "a",
+  "explanation": "India ratified the Additional Protocol to its India-specific Safeguards Agreement in 2014. It strengthens IAEA safeguards and inspection access over the civilian facilities India has declared. Military facilities stay outside, and it gives no NSG membership.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(b) is the fear critics raised, but India's protocol covers only declared civilian facilities.",
+   "concept": "Separation plan: civilian facilities under safeguards, strategic ones outside (see PYQ-2020-Q055).",
+   "approach": "Rule out the 'automatic' and military options. Answer (a).",
+   "tip": "India-specific arrangements: the 2008 NSG waiver, the 2009 Safeguards Agreement, the 2014 Additional Protocol."
+  }
+ },
+ "PYQ-2018-Q034": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Consider the following countries:\n1. Australia\n2. Canada\n3. China\n4. India\n5. Japan\n6. USA\nWhich of the above are among the 'free-trade partners' of ASEAN?",
+  "options": {
+   "a": "1, 2, 4 and 5",
+   "b": "3, 4, 5 and 6",
+   "c": "1, 3, 4 and 5",
+   "d": "2, 3, 4 and 6"
+  },
+  "answer": "c",
+  "explanation": "ASEAN has FTAs with China (ACFTA), Japan (AJCEP), South Korea, India (AITIGA), and Australia and New Zealand (AANZFTA), the 'ASEAN+6' that formed the basis of RCEP talks. Canada and the USA have no FTA with ASEAN.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The US is a major ASEAN partner, but strategically, not through an FTA.",
+   "concept": "RCEP (2020) is ASEAN plus China, Japan, Korea, Australia and New Zealand. India opted out in 2019.",
+   "approach": "Remove the US and Canada. Answer (c).",
+   "tip": "The ASEAN+6 FTA partners: China, Japan, South Korea, India, Australia, New Zealand."
+  }
+ },
+ "PYQ-2018-Q038": {
+  "subject": "Modern History",
+  "theme": "Constitutional & Administrative Development (Acts)",
+  "stem": "In the Federation established by The Government of India Act of 1935, residuary powers were given to the",
+  "options": {
+   "a": "Federal Legislature",
+   "b": "Governor General",
+   "c": "Provincial Legislature",
+   "d": "Provincial Governors"
+  },
+  "answer": "b",
+  "explanation": "Section 104 of the GoI Act, 1935 left residuary powers with the Governor-General, to be exercised at his discretion. It divided powers into Federal, Provincial and Concurrent lists. The Constitution of India gives residuary powers to Parliament (Article 248).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(a) is the post-1950 position (Parliament) carried back in time.",
+   "concept": "GoI Act 1935: provincial autonomy, dyarchy at the Centre (never implemented), the Federal Court (1937), three lists.",
+   "approach": "The 1935 Act kept key powers with the Governor-General. Answer (b).",
+   "tip": "Compare: USA (residuary with the states), Canada and India (with the Centre), 1935 (with the Governor-General)."
+  }
+ },
+ "PYQ-2018-Q054": {
+  "subject": "Art & Culture",
+  "theme": "Paintings & Visual Arts",
+  "stem": "Consider the following pairs:\nCraft : Heritage of\n1. Puthukkuli shawls : Tamil Nadu\n2. Sujni embroidery : Maharashtra\n3. Uppada Jamdani saris : Karnataka\nWhich of the pairs given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2",
+   "c": "3 only",
+   "d": "2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Puthukkuli is the Toda embroidered shawl of the Nilgiris, Tamil Nadu (GI tag). Sujni embroidery is from Bihar (Muzaffarpur). Uppada Jamdani saris are from Andhra Pradesh (East Godavari).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Each craft is real and has a GI tag, but two are placed in the wrong state.",
+   "concept": "GI crafts by state: Toda embroidery (TN), Sujni (Bihar), Uppada (AP), Pochampally (Telangana), Kantha (WB).",
+   "approach": "If you know Uppada is Andhra, (c) and (d) fall, leaving (a) or (b). Sujni is Bihar, so (a).",
+   "tip": "GI-tag crafts are an Art & Culture favourite."
+  }
+ },
+ "PYQ-2018-Q060": {
+  "subject": "Environment & Ecology",
+  "theme": "Ecosystems, Food Chains & Ecological Concepts",
+  "stem": "The term \"sixth mass extinction/sixth extinction\" is often mentioned in the news in the context of the discussion of",
+  "options": {
+   "a": "Widespread monoculture practices in agriculture and large-scale commercial farming with indiscriminate use of chemicals in many parts of the world that may result in the loss of good native ecosystems.",
+   "b": "Fears of a possible collision of a meteorite with the Earth in the near future in the manner it happened 65 million years ago that caused the mass extinction of many species including those of dinosaurs.",
+   "c": "Large scale cultivation of genetically modified crops in many parts of the world and promoting their cultivation in other parts of the world which may cause the disappearance of good native crop plants and the loss of food biodiversity.",
+   "d": "Mankind's over-exploitation/misuse of natural resources, fragmentation/loss of natural habitats, destruction of ecosystems, pollution and global climate change."
+  },
+  "answer": "d",
+  "explanation": "The 'sixth extinction' (the Holocene or Anthropocene extinction) is the current human-driven loss of species at 100-1,000 times background rates. It is caused by habitat loss, overexploitation, pollution, invasive species and climate change. The five earlier mass extinctions include the K-Pg event 66 million years ago.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b) recalls the dinosaur extinction, but the sixth is driven by humans, not a meteorite.",
+   "concept": "IPBES (2019): about one million species face extinction. The Living Planet Index shows a 69-73% decline.",
+   "approach": "Pick the broadest human-driven option.",
+   "tip": "The 'sixth extinction' is a human-caused biodiversity crisis."
+  }
+ },
+ "PYQ-2018-Q072": {
+  "subject": "Art & Culture",
+  "theme": "Indo-Islamic & Colonial Architecture",
+  "stem": "With reference to the cultural history of India, consider the following statements:\n1. White marble was used in making Buland Darwaza and Khankah at Fatehpur Sikri.\n2. Red sandstone and marble were used in making Bara Imambara and Rumi Darwaza at Lucknow.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "The Buland Darwaza (red and buff sandstone with white marble inlay) and the Khanqah at Fatehpur Sikri use white marble in decoration. Lucknow's Bara Imambara and Rumi Darwaza (Asaf-ud-Daula, 1784) were built of lakhori bricks and lime plaster, not red sandstone and marble.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Mughal-style buildings in Lucknow are assumed to share Mughal materials, but Awadhi architecture used brick and stucco.",
+   "concept": "Awadh architecture: brick, lime and stucco, the Bhool Bhulaiya, a vaulted hall without beams.",
+   "approach": "Lucknow lacked local stone, so brick was used. Drop 2. Answer (a).",
+   "tip": "Material questions: Mughal red sandstone and marble; Awadh brick and stucco; Deccan basalt."
+  }
+ },
+ "PYQ-2018-Q075": {
+  "subject": "Modern History",
+  "theme": "British Expansion & Wars",
+  "stem": "Which one of the following statements does not apply to the system of Subsidiary Alliance introduced by Lord Wellesley?",
+  "options": {
+   "a": "To maintain a large standing army at other's expense",
+   "b": "To keep India safe from Napoleonic danger",
+   "c": "To secure a fixed income for the Company",
+   "d": "To establish British paramountcy over the Indian States"
+  },
+  "answer": "c",
+  "explanation": "Under the Subsidiary Alliance (1798) Indian rulers paid for British troops stationed in their states, giving the Company a large army at others' expense, a shield against French and Napoleonic influence, and paramountcy over the states. Its aim was strategic and political control, not a fixed income. UPSC's key treats (c) as the statement that does not apply.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Subsidy payments look like 'income', but the purpose was to fund troops and gain control, not to raise revenue.",
+   "concept": "First to accept: Hyderabad (1798). Others: Mysore, Tanjore, Awadh, the Peshwa (Bassein, 1802).",
+   "approach": "Of the four goals, revenue was not one. Answer (c).",
+   "tip": "Learn Wellesley's tools: Subsidiary Alliance, Fort William College, wars against Mysore and the Marathas."
+  }
+ },
+ "PYQ-2018-Q076": {
+  "subject": "Modern History",
+  "theme": "Education, Press & Social Legislation",
+  "stem": "Which of the following led to the introduction of English Education in India?\n1. Charter Act of 1813\n2. General Committee of Public Instruction, 1823\n3. Orientalist and Anglicist Controversy\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The Charter Act of 1813 set aside ₹1 lakh for education. The General Committee of Public Instruction (1823) managed that grant. The Orientalist-Anglicist controversy was settled by Macaulay's Minute and Bentinck's resolution of 1835 in favour of English. All three steps led to English education.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "You may think only the 1835 decision counts. The question asks what 'led to' it, so the whole chain.",
+   "concept": "Chronology: 1813 grant, 1823 GCPI, 1835 Macaulay, 1854 Wood's Dispatch.",
+   "approach": "Each is a step in the chain. All three.",
+   "tip": "'Led to' questions include the precursors."
+  }
+ },
+ "PYQ-2018-Q078": {
+  "subject": "Economy",
+  "theme": "Employment & Labour",
+  "stem": "With reference to Pradhan Mantri Kaushal Vikas Yojana, consider the following statements:\n1. It is the flagship scheme of the Ministry of Labour and Employment.\n2. It, among other things, will also impart training in soft skills, entrepreneurship, financial and digital literacy.\n3. It aims to align the competencies of the unregulated workforce of the country to the National Skill Qualification Framework.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "explanation": "PMKVY (2015) is the flagship of the Ministry of Skill Development and Entrepreneurship, implemented by the NSDC. It offers short-term training, including soft skills, entrepreneurship, and financial and digital literacy, and Recognition of Prior Learning to certify informal workers against the NSQF.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Labour Ministry seems a natural home for a jobs scheme. Skilling has its own ministry (MSDE).",
+   "concept": "PMKVY 4.0 (2023) focuses on Industry 4.0 skills. Skill India Mission, NSQF levels 1-10.",
+   "approach": "Wrong ministry, so drop 1. Answer (c).",
+   "tip": "Scheme-to-ministry mismatch is one of the most common traps."
+  }
+ },
+ "PYQ-2018-Q082": {
+  "subject": "Geography",
+  "theme": "Soils of India",
+  "stem": "With reference to agricultural soils, consider the following statements:\n1. A high content of organic matter in soil drastically reduces its water holding capacity.\n2. Soil does not play any role in the sulphur cycle.\n3. Irrigation over a period of time can contribute to the salinization of some agricultural lands.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Organic matter increases water-holding capacity (humus acts like a sponge). Soil is a major part of the sulphur cycle (mineralisation, oxidation and reduction by microbes, sulphate uptake). Over-irrigation with poor drainage raises the water table and leaves salts (Punjab, Haryana, the Indira Gandhi Canal area).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statements 1 and 2 are reversals and absolutes ('drastically reduces', 'does not play any role').",
+   "concept": "Soil organic carbon improves structure, water retention and microbial life.",
+   "approach": "Drop both absolutes. Answer (b).",
+   "tip": "'Does not play any role' is almost always false in ecology."
+  }
+ },
+ "PYQ-2018-Q089": {
+  "subject": "Modern History",
+  "theme": "Education, Press & Social Legislation",
+  "stem": "With reference to educational institutions during colonial rule in India, consider the following pairs:\nInstitution : Founder\n1. Sanskrit College at Benaras : William Jones\n2. Calcutta Madarsa : Warren Hastings\n3. Fort William College : Arthur Wellesley\nWhich of the pairs given above is/are correct?",
+  "options": {
+   "a": "1 and 2",
+   "b": "2 only",
+   "c": "1 and 3",
+   "d": "3 only"
+  },
+  "answer": "b",
+  "explanation": "Warren Hastings founded the Calcutta Madrasa (1781). The Benaras Sanskrit College (1791) was founded by Jonathan Duncan; William Jones founded the Asiatic Society (1784). Fort William College (1800) was founded by Richard Wellesley, the Governor-General; Arthur Wellesley, later the Duke of Wellington, was his brother.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Pair 3 hides the error in a first name: Arthur, not Richard, Wellesley.",
+   "concept": "Founders: Calcutta Madrasa (Hastings), Asiatic Society (Jones), Benaras Sanskrit College (Duncan), Fort William College (Richard Wellesley).",
+   "approach": "Check first names. Only 2 survives.",
+   "tip": "Name-swap traps: Arthur and Richard Wellesley, Jonathan Duncan and William Jones."
+  }
+ },
+ "PYQ-2018-Q099": {
+  "subject": "Science & Technology",
+  "theme": "Biology: Plants, Animals & Microbes",
+  "stem": "Consider the following:\n1. Birds\n2. Dust blowing\n3. Rain\n4. Wind blowing\nWhich of the above spread plant diseases?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "Plant pathogens (fungal spores, bacteria, viruses) spread through wind, rain splash, dust and animal vectors including birds and insects. All four are recognised pathways.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. Each is a dispersal mode.",
+   "concept": "Disease triangle: host, pathogen, environment. Dispersal by air, water, vectors and seed.",
+   "approach": "All four, so (d).",
+   "tip": "Simple biology items: don't overthink them."
+  }
+ },
+ "PYQ-2018-Q032": {
+  "subject": "Polity",
+  "theme": "President & Vice-President",
+  "stem": "With reference to the election of the President of India, consider the following statements:\n1. The value of the vote of each MLA varies from State to State.\n2. The value of the vote of MPs of the Lok Sabha is more than the value of the vote of MPs of the Rajya Sabha.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "An MLA's vote value = state population (1971 census) / (elected MLAs x 1000), so it differs by state (highest in UP, lowest in Sikkim). Every elected MP, in either House, has the same vote value: the total MLA vote value divided by the number of elected MPs.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Lok Sabha seems more powerful, but MP vote values are equal across both Houses.",
+   "concept": "Article 55: uniformity among states and parity between the states and the Union.",
+   "approach": "MLA values vary, MP values are uniform. Answer (a).",
+   "tip": "Nominated members don't vote in the presidential election."
+  }
+ }
+}

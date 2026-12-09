@@ -1,0 +1,290 @@
+@@ gs4-ethics-and-human-interface | Ethics and Human Interface | GS4 · Section A
+syl: Essence, determinants and consequences of ethics in human actions; dimensions of ethics; ethics in private and public relationships.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Quote-based ("strength of society") | 2025, 2024 | Explain, illustrate, apply |
+| Technology and ethics (AI, social media) | 2025, 2024 | Both sides plus principle |
+| Dimensions, intuition vs reasoning | 2024, 2023 | Crisp distinctions |
+## 2 Core concepts
+- **Ethics:** principles of right conduct; **morals:** personal or social beliefs
+- Determinants: object, intention, circumstances, culture, law, conscience
+- Dimensions: meta-ethics, normative, descriptive, applied
+- Private ethics (family) vs public (impartiality, accountability)
+- Intuition: fast, felt (Haidt); reasoning: deliberate
+## 3 Ready examples
+| Value | Example |
+| Intention and consequence | A doctor lying to a patient |
+| Society over law | People helping strangers in floods |
+## 4 Diagram
+flow: Values -> Conscience -> Choice -> Action -> Consequences -> Character :: The ethics cycle.
+## 5 Answer lenses
+[Consequentialism]
+- Best result
+[Deontology]
+- Duty, rules
+[Virtue]
+- Character
+[Care]
+- Relationships
+## 6 The core debate: law vs ethics
+| Law | Ethics |
+| External, minimum | Internal, aspiration |
+## 7 Answer formula
+- Define → 2-3 dimensions → example → balanced end
+## 8 Quote
+- Potter Stewart: ethics is knowing the difference between what you have a right to do and what is right to do
+## 9 Global view
+- UNESCO Recommendation on the Ethics of AI (2021)
+## 10 Indian link
+- Art 51A; Nishkama karma
+src: Standard ethics texts; 2nd ARC 4th report.
+
+@@ gs4-human-values | Human Values | GS4 · Section A
+syl: Lessons from lives of great leaders, reformers and administrators; role of family, society and educational institutions.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Teachings of a reformer | 2023 |
+| Corruption and core values | 2023, 2022 |
+| Education, internet, gender | 2020 |
+## 2 Core concepts
+- Values: enduring beliefs about what matters
+- Agents: family (first), school, peers, media, religion
+- Guru Nanak: Naam japo, kirat karo, vand chhako; equality
+## 3 Ready examples
+| Person | Value |
+| Gandhi | truth |
+| Ambedkar | dignity |
+| E. Sreedharan | integrity, time discipline |
+| Armstrong Pame | public initiative (people's road) |
+## 4 Diagram
+flow: Family -> School -> Society -> Workplace -> Self-regulation :: Value formation.
+## 5 Answer lenses
+[Corruption]
+- Weak values plus weak systems
+[Internet]
+- New values, echo chambers
+## 6 The core debate: social vs economic values
+| Social | Economic |
+| Trust, cohesion | Growth funds welfare; balance both |
+## 7 Answer formula
+- Value → agent → example → how to inculcate
+## 8 Quote
+- Gandhi's seven social sins (e.g. "commerce without morality")
+## 9 Global view
+- Delors report: learning to live together
+## 10 Indian link
+- Fundamental duties; NEP 2020 values education
+src: Standard texts.
+
+@@ gs4-attitude | Attitude | GS4 · Section A
+syl: Attitude: content, structure, function; influence on thought and behaviour; moral and political attitudes; social influence and persuasion.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Quote on attitude | 2025 |
+| Bureaucratic attitudes | 2022, 2015 |
+| Formation and persuasion | 2021, 2016, 2014 |
+## 2 Core concepts
+- **ABC:** affective, behavioural, cognitive
+- Functions (Katz): utilitarian, knowledge, ego-defensive, value-expressive
+- Formation: conditioning, modelling, experience
+- Persuasion: source, message, channel, audience; nudge
+## 3 Ready examples
+| Case | Point |
+| Swachh Bharat | social norms and messaging |
+| LPG Give It Up | appeal to altruism |
+## 4 Diagram
+flow: Belief -> Feeling -> Intention -> Behaviour -> Feedback :: Attitude to action.
+## 5 Answer lenses
+[Bureaucratic]
+- Rule-bound, indifferent
+[Democratic]
+- Empathy, service, responsive
+## 6 The core debate: attitude or aptitude?
+| Attitude | Aptitude |
+| Direction | Capacity; both needed |
+## 7 Answer formula
+- Component → example → remedy
+## 8 Quote
+- William James: human beings can alter their lives by altering their attitudes
+## 9 Global view
+- Behavioural insights units (UK)
+## 10 Indian link
+- Mission Karmayogi: rule-based to role-based
+src: Social psychology texts.
+
+@@ gs4-aptitude-and-foundational-values | Aptitude and Foundational Values of Civil Service | GS4 · Section A
+syl: Integrity, impartiality, non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Value-specific quotes | 2025, 2021 |
+| Efficiency vs effectiveness | 2026 |
+| Mission Karmayogi, constitutional morality | 2024, 2025 |
+## 2 Core concepts
+- Integrity: consistency of values and action, even unwatched
+- Impartiality (no bias), non-partisanship (no political tilt), objectivity (evidence)
+- Empathy (feel) vs compassion (act)
+- **Nolan principles:** selflessness, integrity, objectivity, accountability, openness, honesty, leadership
+## 3 Ready examples
+| Value | Example |
+| Impartiality | T.N. Seshan |
+| Compassion | an officer opening grievance doors to the poor |
+## 4 Diagram
+flow: Foundational values -> Conduct -> Public trust -> Legitimacy -> Better delivery :: Why values matter.
+## 5 Answer lenses
+[Efficiency]
+- Doing things right
+[Effectiveness]
+- Doing the right things
+## 6 The core debate: neutrality vs commitment
+| Neutral | Committed to the Constitution |
+| No party loyalty | Active for the weak |
+## 7 Answer formula
+- Define → why for civil servant → example → how to build
+## 8 Quote
+- Ambedkar: constitutional morality must be cultivated
+## 9 Global view
+- OECD integrity recommendation
+## 10 Indian link
+- All India Services (Conduct) Rules 1968; Art 309, 311
+src: 2nd ARC; Nolan Committee (1995).
+
+@@ gs4-emotional-intelligence | Emotional Intelligence | GS4 · Section A
+syl: Emotional intelligence: concepts, utilities and application in administration and governance.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Components and development | 2020, 2013 |
+| Application in administration | 2017, 2021 |
+| Anger, hatred | 2020, 2016 |
+## 2 Core concepts
+- Salovey and Mayer; **Goleman:** self-awareness, self-regulation, motivation, empathy, social skills
+- Can be learned: reflection, feedback, mindfulness
+## 3 Ready examples
+| Situation | EI use |
+| Angry protesters | listen, acknowledge, act |
+| Stressed team in disaster | calm leadership |
+## 4 Diagram
+flow: Trigger -> Notice emotion -> Pause -> Choose response -> Constructive outcome :: Self-regulation.
+## 5 Answer lenses
+[Utility]
+- Teamwork, conflict, public contact
+[Misuse]
+- Manipulation without ethics
+## 6 The core debate: EI vs IQ
+| IQ | EI |
+| Gets the job | Helps lead |
+## 7 Answer formula
+- Component → admin situation
+## 8 Quote
+- Aristotle: anger at the right person, degree, time and purpose is not easy
+## 9 Global view
+- Workplace EI training
+## 10 Indian link
+- Gita's sthitaprajna
+src: Goleman, *Emotional Intelligence*.
+
+@@ gs4-moral-thinkers-and-philosophers | Moral Thinkers and Philosophers | GS4 · Section A
+syl: Contributions of moral thinkers and philosophers from India and the world.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Quote interpretation | 2026, 2025, 2024 (every paper) |
+| Ambedkar, Vivekananda, Mahavir | 2026, 2025, 2024 |
+| Applying a thinker to administration | 2026 |
+## 2 Core concepts
+| Thinker | One idea |
+| Socrates | the unexamined life is not worth living |
+| Aristotle | virtue as golden mean |
+| Kant | categorical imperative; treat persons as ends |
+| Mill | greatest happiness; higher pleasures |
+| Rawls | veil of ignorance |
+| Buddha | middle path |
+| Mahavir | ahimsa, anekantavada, aparigraha |
+| Kautilya | welfare of subjects |
+| Gandhi | ends and means, talisman |
+| Vivekananda | strength, service |
+| Ambedkar | liberty, equality, fraternity |
+| Thiruvalluvar | virtue in conduct and rule |
+## 4 Diagram
+flow: Quote -> Key words -> Meaning -> Thinker link -> Present-day example -> Your view :: Method for every quote question.
+## 6 The core debate: ends vs means
+| Consequences | Duty |
+| Mill | Kant, Gandhi |
+## 7 Answer formula
+- 150 words: meaning (40), two examples (80), relevance (30)
+## 8 Quote
+- Kant: in law a man is guilty when he violates others' rights; in ethics, when he thinks of doing so
+## 9 Global view
+- Peter Singer on duty to the distant needy
+## 10 Indian link
+- Constitutional values
+src: Standard texts.
+
+@@ gs4-civil-service-values-and-ethics-in-administration | Ethics in Public Administration | GS4 · Section A
+syl: Public service values and ethics; ethical concerns and dilemmas; laws, rules, regulations and conscience; international relations and funding ethics; corporate governance.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| International ethics, war and peace | 2026, 2025, 2024 |
+| National security, BNS | 2026, 2024 |
+| Institutions: school, university, business | 2026 |
+## 2 Core concepts
+- Dilemma: two valid duties in conflict
+- Sources of guidance: law, rules, regulations, conscience
+- Accountability: answerability plus enforcement
+- Corporate governance: board independence, disclosure, stakeholder duty
+## 4 Diagram
+flow: Facts -> Stakeholders -> Values in conflict -> Options -> Test (legal, fair, public) -> Decide :: Dilemma solver.
+## 5 Answer lenses
+[International]
+- Realism vs cosmopolitanism; just war theory
+[Funding]
+- Conditionality, transparency
+[Security]
+- Proportionality, rights
+## 6 The core debate: conscience vs rules
+| Rules | Conscience |
+| Predictability | Fills gaps; dissent through lawful means |
+## 7 Answer formula
+- Principle → India example → safeguard
+## 8 Quote
+- Clausewitz: war is a continuation of policy by other means
+## 9 Global view
+- UN Global Compact; SDGs
+## 10 Indian link
+- Art 51; Companies Act Sec 135, 166
+src: 2nd ARC; Kotak Committee (2017).
+
+@@ gs4-probity-in-governance | Probity in Governance | GS4 · Section A
+syl: Concept of public service; information sharing and transparency; RTI; codes of ethics and conduct; citizen's charters; work culture; quality of service; use of public funds; corruption.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Codes and work culture | 2025, 2024 |
+| Probity, social capital, whistle-blower | 2023, 2022 |
+| Good governance, RTI | 2022 |
+## 2 Core concepts
+- Probity: uprightness proven by conduct
+- Code of ethics (values) vs code of conduct (do and don't)
+- Good governance (UNESCAP): participation, rule of law, transparency, responsiveness, consensus, equity, effectiveness, accountability
+- Social capital (Putnam): trust, networks, norms
+## 3 Fact box
+| Tool | Point |
+| RTI | 2005; DPDP Act amended Sec 8(1)(j) |
+| Whistle Blowers Protection Act | 2014, not fully operational |
+| PCA | amended 2018: giving bribe is an offence |
+| Lokpal | Act 2013 |
+## 4 Diagram
+flow: Transparency -> Citizen scrutiny -> Accountability -> Less corruption -> Trust :: Probity chain.
+## 5 Answer lenses
+[Citizen charter]
+- Standards, redress (Sevottam)
+[Funds]
+- Social audit, GeM, PFMS
+## 6 The core debate: laws or values?
+| Laws deter | Values prevent |
+## 7 Answer formula
+- Concept → tool → gap → reform
+## 8 Quote
+- Lord Acton: power tends to corrupt
+## 9 Global view
+- UNCAC; Transparency International CPI
+## 10 Indian link
+- Art 19(1)(a) right to know
+src: 2nd ARC 1st and 4th reports.

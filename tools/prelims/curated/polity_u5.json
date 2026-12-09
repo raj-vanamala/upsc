@@ -1,0 +1,338 @@
+{
+"POL-U5-001": {
+ "fix": {"stem": "Consider the following statements with regard to pardoning power of the President of India:\nI. The exercise of this power by the President can be subjected to limited judicial review.\nII. The President can exercise this power without the advice of the Central Government.\nWhich of the statements given above is/are correct?", "options": {"a": "I only", "b": "II only", "c": "Both I and II", "d": "Neither I nor II"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Pardon feels like a personal prerogative of the head of state (as with the US President or the British monarch), which makes statement II attractive. In India the President exercises it on Cabinet advice (Maru Ram 1980, Kehar Singh 1989). Statement I's 'limited' is the correct hedge: review covers only arbitrariness, mala fides or irrelevant considerations (Epuru Sudhakar 2006).",
+  "concept": "Art. 72 covers court-martial cases, Union-law offences and death sentences. Art. 161 (Governor) excludes court-martial and cannot pardon death sentences, though it can commute them. Both act on ministerial advice.",
+  "approach": "Every 'without advice' claim about the President is false except in the rare discretionary zones: choosing a PM in a hung House, the Art. 74 one-time return, and a pocket veto.",
+  "tip": "Hedge words ('limited', 'may', 'subject to') often mark the true statement. In this dataset 'can' statements are true about half the time, but 'limited' review statements about constitutional authorities have been true each time."
+ }
+},
+"POL-U5-002": {
+ "fix": {"stem": "Consider the following statements:\nI. The Constitution of India explicitly mentions that in certain spheres the Governor of a State acts in his/her own discretion.\nII. The President of India can, of his/her own, reserve a bill passed by a State Legislature for his/her consideration without it being forwarded by the Governor of the State concerned.\nWhich of the statements given above is/are correct?", "options": {"a": "I only", "b": "II only", "c": "Both I and II", "d": "Neither I nor II"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement II inverts the direction of reservation. Only the Governor can reserve a State bill for the President (Art. 200); the President cannot pull one up on his own. It plays on the idea of central dominance over States.",
+  "concept": "Art. 163(1) explicitly contemplates the Governor's discretion ('except in so far as he is by or under this Constitution required to exercise his functions… in his discretion'). Express discretion: Sixth Schedule (paras 9, 18), Art. 371A-H special responsibilities, and administrator of an adjoining UT (Art. 239(2)). The President has no such express discretion.",
+  "approach": "Ask who initiates. Reservation is a Governor's act and assent is a President's act (Art. 201).",
+  "tip": "Governor vs President discretion contrast: the Governor has constitutional discretion, the President only situational discretion. A frequent statement pair."
+ }
+},
+"POL-U5-003": {
+ "fix": {"theme": "Statutory & Executive Bodies", "stem": "With reference to the following pairs:\nOrganization — Union Ministry\n1. The National Automotive Board — Ministry of Commerce and Industry\n2. The Coir Board — Ministry of Heavy Industries\n3. The National Centre for Trade Information — Ministry of Micro, Small and Medium Enterprises\nHow many of the above pairs are correctly matched?", "options": {"d": "None"}},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "A 'rotation' trap: each organisation is paired with the ministry that belongs to the next one. Automotive → Heavy Industries, Coir → MSME, Trade Information → Commerce. Every pair is wrong, but each ministry 'belongs' on the list, so partial recall makes every pair feel familiar.",
+  "concept": "NAB: Ministry of Heavy Industries. Coir Board: Ministry of MSME (statutory, Coir Industry Act 1953). NCTI: Ministry of Commerce and Industry (with ITPO).",
+  "approach": "When the same set of ministries is shuffled across rows, a cyclic shift gives 'None'. If you're certain of one pair being wrong, check whether the wrong ministry is the right answer for another row; that confirms a rotation.",
+  "tip": "'How many pairs' with 'None' as an answer has appeared in 2023-25. Don't avoid 'None' out of habit; judge each pair on its merits."
+ }
+},
+"POL-U5-004": {
+ "fix": {"stem": "Consider the following statements:\nI. The Governor of a State is not answerable to any court for the exercise and performance of the powers and duties of his/her office.\nII. No criminal proceedings shall be instituted or continued against the Governor during his/her term of office.\nIII. Members of a State Legislature are not liable to any proceedings in any court in respect of anything said within the House.\nWhich of the statements given above are correct?", "options": {"a": "I and II only", "b": "II and III only", "c": "I and III only", "d": "I, II and III"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Three absolute-sounding immunities ('not answerable to any court', 'no criminal proceedings', 'not liable to any proceedings') all turn out true, and they are lifted almost verbatim from Arts. 361(1), 361(2) and 194(2). Aspirants trained to distrust absolutes drop one.",
+  "concept": "Art. 361: personal immunity for the President and Governor (official acts; no criminal proceedings during the term; civil proceedings for personal acts only after two months' notice). Art. 194(2): legislators' freedom of speech in the House.",
+  "approach": "If the statement reads like verbatim constitutional language, absolutes are fine. The Constitution itself uses 'shall not', 'no', 'any'.",
+  "tip": "Same immunity tested in 2018 (POL-U5-014). The 2025 version added the legislators' privilege as a third leg."
+ }
+},
+"POL-U5-005": {
+ "fix": {"stem": "Consider the following statements:\n1. If the election of the President of India is declared void by the Supreme Court of India, all acts done by him/her in the performance of duties of his/her office of President before the date of decision become invalid.\n2. Election for the post of the President of India can be postponed on the ground that some Legislative Assemblies have been dissolved and elections are yet to take place.\n3. When a Bill is presented to the President of India, the Constitution prescribes time limits within which he/she has to declare his/her assent.\nHow many of the above statements are correct?", "options": {"d": "None"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Each statement sounds like a reasonable legal consequence. Statement 1: a void election 'should' invalidate acts. Statement 2: an incomplete electoral college 'should' delay the election. Statement 3: there 'should' be a deadline for assent. The Constitution says the opposite every time, which is why 'None' surprises people.",
+  "concept": "Art. 71(2): acts done before the election is voided remain valid. Art. 71(4): the election can't be challenged because of vacancies in the electoral college. 11th Amendment: there is no time limit for Presidential assent, hence the 'pocket veto' (Zail Singh, 1986).",
+  "approach": "Know the three 'continuity' protections the Constitution builds in: acts survive, the electoral college need not be complete, and no deadline is forced on assent.",
+  "tip": "The 2025 SC judgement on timelines for Governors' assent (Tamil Nadu case) makes this a live area. Expect statements on Art. 200/201 timelines."
+ }
+},
+"POL-U5-006": {
+ "fix": {"theme": "Fundamental Rights", "stem": "Consider the following statements:\n1. According to the Constitution of India, the Central Government has a duty to protect States from internal disturbances.\n2. The Constitution of India exempts the States from providing legal counsel to a person being held for preventive detention.\n3. According to the Prevention of Terrorism Act, 2002, confession of the accused before the police cannot be used as evidence.\nHow many of the above statements are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 2 sounds anti-rights, so people mark it false. Art. 22(3)(b) does exclude preventive detainees from the right to consult a lawyer under Art. 22(1). Statement 3 applies the ordinary Evidence Act rule (police confessions inadmissible) to POTA, which was exactly the special law that made such confessions admissible (s.32).",
+  "concept": "Art. 355: duty of the Union. Art. 22(1)-(2) rights don't apply to enemy aliens or preventive detainees (22(3)). POTA 2002 (repealed 2004) allowed confessions to senior police officers.",
+  "approach": "Special laws exist precisely to depart from general rules. When a statement attributes the general rule to a special law, suspect it.",
+  "tip": "Art. 22 has a two-tier structure (punitive vs preventive detention). Preventive detainees get grounds and an advisory board, but no lawyer as of right."
+ }
+},
+"POL-U5-007": {
+ "fix": {"stem": "Consider the following statements in respect of election to the President of India:\n1. The members nominated to either House of the Parliament or the Legislative Assemblies of States are also eligible to be included in the Electoral College.\n2. Higher the number of elective Assembly seats, higher is the value of vote of each MLA of that State.\n3. The value of vote of each MLA of Madhya Pradesh is greater than that of Kerala.\n4. The value of vote of each MLA of Puducherry is higher than that of Arunachal Pradesh because the ratio of total population to total number of elective seats in Puducherry is greater as compared to Arunachal Pradesh.\nHow many of the above statements are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 2 reverses the formula. Vote value = (State population ÷ elected MLAs) ÷ 1000, so more seats means a lower value per MLA. Statement 3 relies on the intuition that a bigger state means a bigger vote. MP's 230 seats dilute its 1971 population, giving 131, against Kerala's 152.",
+  "concept": "Electoral college: elected MPs plus elected MLAs of States and of Delhi, Puducherry and J&K (70th Amendment). Nominated members are excluded. Vote value uses the 1971 census (frozen till 2026).",
+  "approach": "Turn ratio statements into a formula and test the direction. Statement 4 explicitly invokes the right ratio and is true (Puducherry 16 vs Arunachal 8).",
+  "tip": "Numerical-reasoning polity questions (vote value, quorum, seats) appear about once every two years. Remember the formula, not tables."
+ }
+},
+"POL-U5-008": {
+ "fix": {"stem": "Consider the following statements:\n1. The Constitution of India classifies the ministers into four ranks viz. Cabinet Minister, Minister of State with Independent Charge, Minister of State and Deputy Minister.\n2. The total number of ministers in the Union Government, including the Prime Minister, shall not exceed 15 percent of the total number of members in the Lok Sabha.\nWhich of the statements given above is/are correct?", "options": {"a": "1 only", "c": "Both 1 and 2"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The four ranks are real practice, so statement 1 feels factual. They come from convention and the Salaries & Allowances of Ministers Act, not the Constitution. Art. 75 mentions only the 'Council of Ministers' and, since 1978, the 'Cabinet' in Art. 352.",
+  "concept": "91st Amendment (2003), Art. 75(1A): the total number of ministers including the PM must not exceed 15% of the Lok Sabha's total strength. For States, 15% of the Assembly with a minimum of 12.",
+  "approach": "'The Constitution classifies…' is another variant of the 'Constitution defines' trap.",
+  "tip": "The word 'Cabinet' appears only once in the Constitution, in Art. 352 (44th Amendment)."
+ }
+},
+"POL-U5-009": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1's 'only officers' excludes everyone else, but that's not the exact error: the AG has the right to speak and take part in Parliament's proceedings (Art. 88), while the Solicitor General has no constitutional right to participate. Statement 2 sounds like convention; the AG does traditionally resign with the government, but the Constitution says no such thing.",
+  "concept": "Art. 76: the AG holds office during the pleasure of the President, with no fixed tenure or removal procedure. Art. 88: the AG can speak in both Houses and committees but cannot vote. The SG and ASGs are statutory or executive posts.",
+  "approach": "'According to the Constitution' plus a conventional practice makes the statement false. Separate convention from text.",
+  "tip": "Constitution-vs-convention is the core skill for executive-branch questions (see POL-U5-031)."
+ }
+},
+"POL-U5-010": {
+ "fix": {"stem": "With reference to the Union Government, consider the following statements:\n1. N. Gopalaswamy Iyengar Committee suggested that a minister and a secretary be designated solely for pursuing the subject of administrative reform and promoting it.\n2. In 1970, the Department of Personnel was constituted on the recommendation of the Administrative Reforms Commission, 1966, and this was placed under the Prime Minister's charge.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 1 attributes a specific recommendation to the right era but the wrong committee. Gopalaswamy Ayyangar (1949) recommended reorganising ministries and an O&M division. The 'designated minister and secretary for administrative reform' idea is not his.",
+  "concept": "The Department of Personnel was created in 1970 in the Cabinet Secretariat, following ARC-I. It later became DoPT under the PM, with a MoS.",
+  "approach": "With an obscure committee attribution, focus on the statement you can verify (statement 2 is well documented) and use the options. Only (b) and (c) contain 2.",
+  "tip": "Administrative history: Gorwala Report (1951), Appleby (1953), Gopalaswamy Ayyangar (1949), ARC-I (1966), ARC-II (2005)."
+ }
+},
+"POL-U5-011": {
+ "fix": {"theme": "Scheduled & Tribal Areas", "stem": "At the national level, which ministry is the nodal agency to ensure effective implementation of the Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006?", "options": {"a": "Ministry of Environment, Forest and Climate Change", "d": "Ministry of Tribal Affairs"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The word 'Forest' in the Act's title pulls you to MoEFCC, which administers forests. The Act is a rights law for tribals, so its nodal ministry is Tribal Affairs.",
+  "concept": "FRA 2006 recognises individual and community forest rights. Gram Sabhas initiate claims. MoTA is the nodal ministry, and State tribal welfare departments implement it.",
+  "approach": "Ask what the law's purpose is (rights for tribals) rather than what it's about (forests).",
+  "tip": "Nodal-ministry traps: PESA → Panchayati Raj; FRA → Tribal Affairs; Wildlife Act → MoEFCC; Biological Diversity Act → MoEFCC."
+ }
+},
+"POL-U5-012": {
+ "fix": {"theme": "Sessions, Motions & Procedures", "stem": "Consider the following statements:\n1. The President of India can summon a session of the Parliament at such place as he/she thinks fit.\n2. The Constitution of India provides for three sessions of the Parliament in a year, but it is not mandatory to conduct all three sessions.\n3. There is no minimum number of days that the Parliament is required to meet in a year.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Three sessions a year (Budget, Monsoon, Winter) is so standard that people assume it's in the Constitution. It's a convention. The only constitutional rule is that six months must not pass between two sessions (Art. 85(1)).",
+  "concept": "Art. 85(1): the President summons each House 'at such time and place as he thinks fit', with no more than six months between sittings. No minimum number of sitting days (the NCRWC suggested 120 for the LS and 100 for the RS).",
+  "approach": "'The Constitution provides for three sessions' is a precise claim. Test whether you can quote the article. You can't, because it doesn't exist.",
+  "tip": "The 'place' detail in statement 1 surprises people, but the text literally says 'time and place'."
+ }
+},
+"POL-U5-013": {
+ "fix": {"theme": "State Legislature"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 says 'customary address', while Art. 176 makes it mandatory, so a careful reader may mark it false for calling it customary. UPSC's key accepts it as true. Statement 2 sounds odd, but Art. 208(2) provides that until a State makes rules, the pre-1950 provincial rules apply, and in practice States adopt Lok Sabha rules. UPSC treats it as correct.",
+  "concept": "Art. 176: the Governor's special address at the first session after each general election and at the first session of each year. Art. 208: each House makes its own rules of procedure.",
+  "approach": "When a statement describes common practice in 'soft' language, UPSC tends to accept it unless there's a hard contradiction.",
+  "tip": "Governor's address ↔ Art. 176. President's address ↔ Art. 87. Both happen at the first session after an election and at the first session of each year."
+ }
+},
+"POL-U5-014": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Statement 1's absolute 'no criminal proceedings… in any court' feels too sweeping, but it is verbatim Art. 361(2). Statement 2 mirrors the protection given to judges and the President.",
+  "concept": "Art. 361(2): no criminal proceedings during the term. Art. 158(4): emoluments not diminished during the term.",
+  "approach": "Same as POL-U5-004: verbatim constitutional absolutes are true.",
+  "tip": "Officials whose emoluments cannot be cut during tenure: President, Governor, judges, CAG, and the Chairman/Speaker under their respective Acts."
+ }
+},
+"POL-U5-015": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The Governor appoints many State officers (AG, SPSC, SEC), so statement 1 feels right. The Chief Secretary is chosen by the Chief Minister, and the appointment is formally made by the State government. There is no fixed tenure, unlike the two years assured for central posts after the Prakash Singh and T.S.R. Subramanian judgements.",
+  "concept": "The Chief Secretary is the senior-most civil servant of the State and head of the State secretariat, appointed by the State government (CM's choice) from among IAS officers.",
+  "approach": "Separate constitutional appointees (Governor) from executive appointees (CM/government).",
+  "tip": "Cabinet Secretary, Home Secretary, Defence Secretary, Foreign Secretary, IB/RAW chiefs and CBI Director have minimum two-year tenures. State Chief Secretaries don't."
+ }
+},
+"POL-U5-016": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 assigns real power where it formally isn't. Art. 53 vests executive power in the President, even though it is exercised on the PM's advice. Statement 2: the Civil Services Board is chaired by the Cabinet Secretary, not the PM, so a 'top person = top chair' guess fails.",
+  "concept": "Art. 53: executive power of the Union is vested in the President. Art. 74: aid and advice of the Council of Ministers headed by the PM. Civil Services Boards (2014 rules) are chaired by the Cabinet Secretary at the Centre and the Chief Secretary in States.",
+  "approach": "'Vested in' is a formal-legal phrase, so answer with the formal holder (the President).",
+  "tip": "Formal vs real: executive power is vested in the President and exercised by the CoM. Supreme command of the armed forces is vested in the President."
+ }
+},
+"POL-U5-017": {
+ "fix": {"stem": "Which of the following is/are the function/functions of the Cabinet Secretariat?\n1. Preparation of agenda for Cabinet Meetings\n2. Secretarial assistance to Cabinet Committees\n3. Allocation of financial resources to the Ministries\nSelect the correct answer using the code given below:"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'Allocation of financial resources' sounds like a central coordinating function, but it belongs to the Finance Ministry (Department of Expenditure/budgeting), not the Cabinet Secretariat.",
+  "concept": "The Cabinet Secretariat (under the PM) administers the Transaction of Business and Allocation of Business Rules, prepares the Cabinet agenda, services Cabinet committees, keeps minutes, and coordinates between ministries.",
+  "approach": "Map functions to institutions: money → Finance; coordination and agenda → Cabinet Secretariat; Parliament scheduling → Parliamentary Affairs.",
+  "tip": "Pairs with POL-U5-020 (2013), where the Cabinet Secretariat was wrongly placed under Parliamentary Affairs."
+ }
+},
+"POL-U5-018": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Statement 2 replaces 'President' with 'Prime Minister' in Art. 77(1), the same real-vs-formal swap as POL-U5-016. All Government of India executive action is expressed in the name of the President.",
+  "concept": "Art. 77(1) action in the President's name; 77(2) authentication; 77(3) the President makes Business Rules for convenient transaction and allocation of business.",
+  "approach": "Formal-name questions always resolve to the President (Union) or the Governor (State, Art. 166).",
+  "tip": "UPSC asks the same formal/real swap in many forms: executive power, action in name, summoning, appointments."
+ }
+},
+"POL-U5-019": {
+ "fix": {"stem": "Which of the following are the discretionary powers given to the Governor of a State?\n1. Sending a report to the President of India for imposing the President's rule\n2. Appointing the Ministers\n3. Reserving certain bills passed by the State Legislature for consideration of the President of India\n4. Making the rules to conduct the business of the State Government\nSelect the correct answer using the code given below:"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'Appointing the Ministers' feels discretionary because the Governor formally appoints them, but they are appointed on the CM's advice (Art. 164). Business rules (Art. 166(3)) are also made on ministerial advice. Only the Art. 356 report and reservation of bills involve real discretion.",
+  "concept": "Constitutional discretion: reservation of bills (Art. 200), recommending President's rule (Art. 356), administering an adjoining UT, Sixth Schedule matters, special responsibilities (Art. 371). Situational discretion: choosing a CM in a hung assembly, dismissing a ministry that has lost confidence, dissolving the assembly.",
+  "approach": "Ask whether the Governor could do it against the CM's wishes. That is real discretion.",
+  "tip": "Same discretion theme as POL-U5-002 (2025)."
+ }
+},
+"POL-U5-020": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Statement 1 stacks two absolutes ('compulsorily', 'Lok Sabha only'). Ministers can be from either House, or neither for six months. Statement 2 misplaces the Cabinet Secretariat under Parliamentary Affairs; it works directly under the PM.",
+  "concept": "Art. 75(5): a non-member minister must get elected within six months. Several PMs (Manmohan Singh) and many Cabinet ministers have been in the Rajya Sabha.",
+  "approach": "Double absolutes ('compulsorily… only') in one statement are almost always false.",
+  "tip": "Real-world counter-examples are your best tool against absolutes. One Rajya Sabha Cabinet minister disproves statement 1."
+ }
+},
+"POL-U5-021": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The CJI administers the President's oath, so (c) tempts. The PM is the 'real' head and also tempts. Resignation goes to the Vice-President (Art. 56(1)(a)).",
+  "concept": "Resignations: President → Vice-President; Vice-President → President; Speaker → Deputy Speaker; Deputy Speaker → Speaker; PM and ministers → President; Governor → President; judges → President.",
+  "approach": "Resignations go to the counterpart or the appointing authority. The President has no appointing authority, so it goes to the constitutional counterpart.",
+  "tip": "Learn the full resignation chain. It is a cheap mark that recurs."
+ }
+},
+"POL-U5-022": {
+ "fix": {"options": {"d": "Neither 1 nor 2"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Statement 1 borrows the Governor's appointment procedure (President appoints Governor) for the Advocate General, who is appointed by the Governor (Art. 165). Statement 2 gives HCs 'advisory jurisdiction', which only the SC has (Art. 143), and attributes HC jurisdiction to the CPC instead of the Constitution.",
+  "concept": "The Advocate General is the State counterpart of the AG: appointed by the Governor and holds office during his pleasure. HC jurisdiction: original, writ (Art. 226), appellate, supervisory (Art. 227), court of record.",
+  "approach": "Two layered errors in statement 2 (advisory + CPC). Any one is enough to falsify.",
+  "tip": "Advisory jurisdiction is SC-only. Any statement giving it to HCs is false."
+ }
+},
+"POL-U5-023": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 swaps both actor and adviser: ministries are created by the President on the PM's advice under the Allocation of Business Rules, not by the PM on the Cabinet Secretary's advice. The Cabinet Secretary is an official, not a constitutional adviser.",
+  "concept": "Art. 77(3) Allocation of Business Rules 1961: the President allocates business among ministers on the PM's advice. New ministries are created by amending these rules.",
+  "approach": "In the Union executive, formal acts are done by the President on the PM's advice. Any other actor-adviser pair is suspect.",
+  "tip": "Advisers have a hierarchy: the CoM/PM advise the President; officials (Cabinet Secretary) advise ministers. Statements that make an official advise a constitutional authority are usually wrong."
+ }
+},
+"POL-U5-024": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The Speaker and Deputy PM sound more powerful than a Governor, and former Presidents more prestigious. In the Table of Precedence, Governors within their States rank 4th, just after the President, Vice-President and PM.",
+  "concept": "Precedence: 1 President, 2 VP, 3 PM, 4 Governors (within their States), 5 former Presidents (5A Deputy PM), 6 CJI and Speaker, 7 Cabinet ministers…",
+  "approach": "Remember the top five. Most precedence questions need only those.",
+  "tip": "Precedence is protocol (MHA), not constitutional. UPSC asked it in 2000 and 2003, rarely since."
+ }
+},
+"POL-U5-025": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "R ('similar to America') is tempting because both are elected Presidents. The Indian President is a nominal head like the British monarch, but elected rather than hereditary. The US President is the real executive. So A is true and R false.",
+  "concept": "India's President is an elected nominal head (Art. 74 binding advice). The British monarch is a hereditary nominal head. The US President is an elected real head.",
+  "approach": "Compare on two axes: elected vs hereditary, nominal vs real. India differs from the UK on the first and from the US on the second.",
+  "tip": "Two-axis comparisons resolve many 'similar/different' A-R questions."
+ }
+},
+"POL-U5-026": {
+ "fix": {"options": {"d": "3 and 4"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Statement 3 confuses the AG's right to take part in Parliament (Art. 88) with membership. Statement 4 gives the AG an impeachment process, which only the President and judges (via removal motions) have. The AG holds office during the President's pleasure.",
+  "concept": "Art. 76: appointed by the President, qualified to be an SC judge, no fixed tenure, removable at pleasure.",
+  "approach": "Every 'impeachment' statement about anyone other than the President is suspect.",
+  "tip": "Impeachment (Art. 61) is a term used only for the President. Judges, CAG and CEC have 'removal' processes."
+ }
+},
+"POL-U5-027": {
+ "fix": {"options": {"a": "3, 4, 2, 1", "b": "4, 3, 1, 2", "c": "4, 3, 2, 1", "d": "3, 4, 1, 2"}, "stem": "Consider the following functionaries:\n1. Cabinet Secretary\n2. Chief Election Commissioner\n3. Union Cabinet Minister\n4. Chief Justice of India\nTheir correct sequence in the Order of Precedence is:"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Cabinet Ministers are political heavyweights, so (a)/(d) put them first. The CJI (rank 6) outranks Cabinet Ministers (7). The CEC (9A) sits above the Cabinet Secretary (11) even though the latter is the top civil servant.",
+  "concept": "Rank 6: CJI and Speaker; 7: Cabinet Ministers, Deputy Chairman of NITI, former PMs; 9A: CEC, CAG, UPSC Chairman; 11: Cabinet Secretary.",
+  "approach": "Lock the extremes: CJI first (a constitutional head of an organ), Cabinet Secretary last (a civil servant). Only (c) has 4 first and 1 last.",
+  "tip": "Constitutional functionaries outrank civil servants in precedence. Use that as the default ordering rule."
+ }
+},
+"POL-U5-028": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(d) borrows the 'six months' rule for non-member ministers and wrongly applies it to a member of the other House. (b) and (c) invent speaking restrictions: ministers can speak in both Houses (Art. 88). The only real limitation is voting: an RS member can't vote in the LS.",
+  "concept": "Art. 88: every minister may speak in either House. Voting is only in the House of membership, so a Rajya Sabha PM can't vote on a Lok Sabha no-confidence motion.",
+  "approach": "Separate speaking rights (both Houses) from voting rights (own House only).",
+  "tip": "RS PMs: Indira Gandhi (1966), H.D. Deve Gowda, I.K. Gujral, Manmohan Singh."
+ }
+},
+"POL-U5-029": {
+ "fix": {"theme": "PM & Council of Ministers"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) adds 'only among members', which is false because non-members can be ministers for six months. (b) and (d) invent Presidential interference. 'Full discretion' (c) sounds too absolute, but it's correct in constitutional terms; the President appoints ministers on the PM's advice (Art. 75(1)).",
+  "concept": "The PM chooses ministers, and the President is bound to appoint them. Political constraints such as coalitions are not constitutional limits.",
+  "approach": "This is a case where the absolute is true. Eliminate the options that add false conditions, and what remains is right even if it sounds strong.",
+  "tip": "Absolutes aren't automatically false. 'Full discretion' and 'obligatory assent' (POL-U2-007) are true absolutes. Use them as exceptions to the 'absolute = false' heuristic."
+ }
+},
+"POL-U5-030": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "State Legislative Councils (c) are State bodies, so they 'seem' to be part of the electoral college. MLCs are not in the electoral college. Only elected MLAs (Assemblies) participate, and they have no role in impeachment, which is purely parliamentary.",
+  "concept": "Electoral college (Art. 54): elected MPs plus elected MLAs (incl. Delhi, Puducherry, J&K). Impeachment (Art. 61): both Houses of Parliament, including nominated members.",
+  "approach": "Draw two circles. Election: elected MPs and MLAs. Impeachment: all MPs. The State assemblies sit in the first circle only.",
+  "tip": "Nominated MPs: in impeachment, but not in the election. Elected MLAs: in the election, but not in impeachment. UPSC likes both asymmetries."
+ }
+},
+"POL-U5-031": {
+ "fix": {"theme": "PM & Council of Ministers", "options": {"b": "The Prime Minister has to resign if he loses the majority in the Lower House."}},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Several options sound conventional. (a) The FM in the Lower House is a weaker convention, with exceptions. (c) Regional representation is political practice. (d) is false: the CJI officiates, not the Speaker (Presidential Succession Act 1969). The PM resigning on losing the majority is the strongest convention, flowing from collective responsibility, but it isn't written in those words.",
+  "concept": "Art. 75(3) states collective responsibility to the Lok Sabha. It doesn't spell out 'must resign on losing majority'; that follows from convention and Rule 198.",
+  "approach": "Eliminate the false fact (d). Among conventions, choose the one universally followed and directly linked to a constitutional principle.",
+  "tip": "Know the line of succession for acting President: VP → CJI → senior-most SC judge (President (Discharge of Functions) Act 1969)."
+ }
+},
+"POL-U5-032": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Reading Art. 156 in isolation, both deductions look logical: a 5-year term means no early removal and no overstay. Art. 156(1) says he holds office during the pleasure of the President (removable anytime), and 156(3) lets him continue until a successor enters office.",
+  "concept": "The Governor has no security of tenure (B.P. Singhal 2010: removal can't be arbitrary, but there's no fixed protection). He continues beyond five years until a successor takes charge.",
+  "approach": "'Which can be deduced?' questions punish reading one clause. Recall the whole article.",
+  "tip": "Same overstay rule applies to the President (Art. 56(1)(c)) and Speaker (Art. 94 proviso, till the new House meets)."
+ }
+},
+"POL-U5-033": {
+ "fix": {"stem": "Which among the following is/are appointed by the President of India?\n1. Chairman of the Finance Commission\n2. Deputy Chairman of the Planning Commission\n3. Chief Ministers of the Union Territories\nSelect the correct answer by using the following code:"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The Planning Commission's Deputy Chairman sounds like a top constitutional post, but the Commission was an executive body. Its members were appointed by the Union Cabinet/PM, not by the President. UT Chief Ministers (Delhi, Puducherry) are formally appointed by the President, not the LG.",
+  "concept": "Art. 280: the President constitutes the Finance Commission. Art. 239AA(5) (Delhi) and the UT Act (Puducherry): the CM is appointed by the President, other ministers on the CM's advice.",
+  "approach": "Constitutional or statutory posts are filled by the President; executive-resolution bodies by the Cabinet.",
+  "tip": "Delhi CM: appointed by the President, not the LG. A common trap."
+ }
+},
+"POL-U5-034": {
+ "fix": {"theme": "President & Vice-President"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) 'is a candidate' feels like a conflict of interest, but candidates who are electors can still vote. (b) 'yet to prove majority' doesn't affect membership. The vote depends on being an elected member of the Legislative Assembly; a CM who sits in the Council has no vote.",
+  "concept": "The President's electoral college includes elected MLAs only, not MLCs or nominated members.",
+  "approach": "Voting rights flow from the seat, not the office. Ask which House the CM sits in.",
+  "tip": "Same MLA/MLC distinction as POL-U5-030."
+ }
+},
+"POL-U5-035": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The PEPSU Appropriation Bill (1954) is the famous 'first' veto story in some books, and the Hindu Code Bill involved Rajendra Prasad's objections. Neither was a completed veto. The Indian Post Office (Amendment) Bill (1986) is the clearest instance: a pocket veto by Zail Singh.",
+  "concept": "Vetoes: absolute (withhold assent), suspensive (return once), pocket (no action, no time limit). Pocket veto on the Post Office Bill 1986. The PEPSU Appropriation Bill (1954) had absolute veto issues (assent withheld because of President's rule timing).",
+  "approach": "With 'only instance' questions, choose the best-documented case in standard texts. For the President, that's the Post Office Bill.",
+  "tip": "Know the 2006 Office of Profit Bill: Kalam returned it (suspensive veto) and Parliament re-passed it."
+ }
+}
+}

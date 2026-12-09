@@ -1,0 +1,285 @@
+@@ subsidies-dbt-wto | Farm Subsidies, DBT and WTO Issues | Economy · Agriculture · Data checked Dec 2026
+syl: Issues related to direct and indirect farm subsidies and minimum support prices.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Types of support + WTO AoA issues | 2026, 2023 | Direct/indirect table, then box-wise WTO analysis |
+| DBT replacing price subsidy | 2015 | Gains, risks, conditions |
+| National and state subsidies, distortions | 2013 | Centre vs state, distortion list |
+## 2 Core concepts
+[Direct]
+- PM-KISAN (₹6,000 a year), state schemes such as Rythu Bandhu
+[Indirect]
+- Fertiliser, power, irrigation water, credit subvention, insurance premium, MSP procurement
+[WTO boxes]
+- **Amber:** trade-distorting; de minimis **10%** for developing countries
+- **Blue:** with production limits · **Green:** minimal distortion (research, infrastructure)
+- **Art 6.2:** development box for low-income farmers' inputs
+## 3 Latest data box
+| Indicator | Value |
+| Fertiliser subsidy, BE 2026-27 | about **₹1.70 lakh crore** |
+| PMGKAY food subsidy, BE 2026-27 | **₹2,27,429 crore** |
+| WTO peace clause | Bali 2013; India has invoked it for rice since 2018-19 |
+## 4 Diagram
+flow: Cheap urea and free power -> Overuse -> NPK imbalance, falling water table -> Higher cost of cultivation -> Demand for more subsidy :: The distortion spiral.
+## 5 Multidimensional analysis
+[Benefits]
+- Protects small farmers, food security, price stability
+[Distortions]
+- Fiscal burden, crowds out capital investment
+- Environmental damage, benefits skewed to large and irrigated farms
+[WTO disputes]
+- Market price support measured against **1986-88 external reference price**
+- Public stockholding permanent solution pending
+- Cotton and sugar challenges (sugar dispute brought by Brazil, Australia, Guatemala)
+## 6 The core debate: DBT in place of price subsidy
+| Gains | Risks |
+| Less leakage, farmer choice, fewer distortions | Tenant exclusion, inflation eroding value, banking gaps |
+| WTO-friendlier if decoupled | Prices of inputs may shock cash-poor farmers |
+## 7 Reforms and way forward
+- Neem-coated urea; **DBT in fertiliser** (subsidy paid to firms on Aadhaar-based sale); Nutrient Based Subsidy for P and K (2010)
+- PM-PRANAM: reward states that cut chemical fertiliser
+- Power: feeder separation, PM-KUSUM solar pumps, Punjab's Pani Bachao Paise Kamao
+- Way forward: shift to income support and public investment, bring urea under NBS gradually, seek updated reference price at WTO
+## 8 Committees
+- **Shanta Kumar (2015):** cash transfer for fertiliser · **Economic Survey 2014-15:** JAM trinity
+- **Ashok Dalwai:** move from input subsidy to income growth
+## 9 Global view
+- US and EU support per farmer is far higher; EU shifted to decoupled payments
+- G-33 coalition (India) on public stockholding and Special Safeguard Mechanism
+## 10 National framework
+- Art 38, 39(b); FRBM limits; WTO Agreement on Agriculture (1995): market access, domestic support, export competition
+src: PRS Demand for Grants analysis 2026-27; WTO AoA.
+
+@@ pds-nfsa | PDS, NFSA and Food Security | Economy · Agriculture · Data checked Dec 2026
+syl: Public Distribution System: objectives, functioning, limitations, revamping; buffer stocks and food security.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| PDS challenges, transparency | 2022 | Problem → technology fix pairs |
+| Reforms in distribution | 2019 | End-to-end computerisation, ONORC |
+| NFSA features and hunger | 2021 | Numbers plus nutrition verdict |
+| NFSA apprehensions and WTO | 2013 | Fiscal, procurement, WTO |
+## 2 Core concepts
+[NFSA 2013]
+- Covers up to **75% rural and 50% urban** population
+- Priority households: 5 kg per person a month; AAY: 35 kg per household
+- Maternity benefit ₹6,000; meals for children; eldest woman is head of household for ration card
+- Grievance: District officer, State Food Commission
+[PMGKAY]
+- NFSA grain **free** for five years from January 2024
+## 3 Latest data box
+| Indicator | Value |
+| Beneficiaries | about **81 crore** |
+| Food subsidy under PMGKAY, BE 2026-27 | ₹2,27,429 crore |
+| Coverage basis | 2011 Census, so many eligible people are left out |
+| ONORC | rolled out in all states and UTs by 2022 |
+## 4 Diagram
+flow: MSP procurement -> FCI and state storage -> Central issue to states -> Fair price shop -> ePoS with Aadhaar -> Beneficiary :: Leakage can occur at each hand-over.
+## 5 Multidimensional analysis
+[Challenges]
+- Inclusion and exclusion errors, leakage, poor storage, weak FPS viability
+[Nutrition]
+- Calories improved; protein and micronutrients remain weak
+[Fiscal and market]
+- Large subsidy, open-ended procurement, WTO limits
+[Technology fixes]
+- Ration card digitisation, ePoS, GPS tracking, social audit, SMART-PDS
+## 6 The core debate: has NFSA ended hunger?
+| Gains | Gaps |
+| Legal entitlement; safety net during COVID | NFHS-5: stunting 35.5%, wasting 19.3%, women's anaemia 57% |
+| Women's empowerment in ration card | Food is not only grain: water, sanitation, health matter |
+## 7 Reforms and way forward
+- Chhattisgarh and Tamil Nadu models: wider coverage, cooperative shops
+- Fortified rice distribution; Antyodaya targeting
+- Way forward: update coverage with new Census data, diversify basket (pulses, millets), strengthen grievance redress, test cash or food choice only where markets work
+## 8 Committees and cases
+- **Wadhwa Committee** (PDS corruption) · **Shanta Kumar** (reduce coverage to 40%)
+- **PUCL v Union of India (2001):** right to food under Art 21
+## 9 Global view
+- SDG 2; FAO State of Food Security; Brazil's Zero Hunger; US food stamps (SNAP)
+## 10 National framework
+- Art 21, 39(a), 47; Concurrent entry 33; NFSA 2013; Essential Commodities Act
+src: PRS Demand for Grants 2026-27; NFSA 2013; NFHS-5.
+
+@@ food-processing | Food Processing Industries | Economy · Agriculture · Data checked Dec 2026
+syl: Food processing and related industries: scope, significance, location, upstream and downstream requirements, supply chain management.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Scope and employment measures | 2025, 2022 | Data, then schemes |
+| Challenges, opportunities, farmer income | 2020 | Link processing to farm income |
+| Policy for the sector | 2019 | PMKSY components |
+| Why small units are not accepted | 2017 | Finance, scale, market, skill |
+> **Trend:** near-yearly in some form; keep one data box ready.
+## 2 Core concepts
+- **Primary:** cleaning, grading, milling · **Secondary:** flour to bread, milk to cheese · **Tertiary:** ready-to-eat
+- Location: near raw material (perishables) or near markets
+- Linkages: backward (farms), forward (retail, exports)
+## 3 Latest data box
+| Indicator | Value |
+| Share of GVA | about **8% of manufacturing and of agriculture** GVA (sources differ slightly) |
+| Processed share of agri exports | 13.7% (2014-15) → **20.4% (2024-25)** |
+| PMKSY | 1,256 projects sanctioned (Jun 2026) |
+| PLI for food processing | ₹3,271 crore incentives paid (Jun 2026) |
+## 4 Diagram
+flow: Farm surplus -> Collection and cold chain -> Processing unit -> Branding and retail -> Higher farmer income, rural jobs :: Processing converts perishability into value.
+## 5 Multidimensional analysis
+[Significance]
+- Cuts wastage, off-farm jobs, exports, nutrition, price stability
+[Upstream problems]
+- Small holdings, unsuitable varieties, irregular supply
+[Downstream problems]
+- Cold chain, power, quality standards, credit, branding
+[Why small units lag]
+- Low scale, weak technology and skills, compliance cost, no market link
+## 6 The core debate: will processing raise farm incomes?
+| Yes, if | Not automatically |
+| Contracts and FPOs pass value back | Big processors may capture margins |
+| Local clusters absorb surplus | Raw material may be imported |
+## 7 Reforms and way forward
+- **PM Kisan SAMPADA Yojana** (mega food parks, cold chain, agro clusters, Operation Greens)
+- **PM Formalisation of Micro Food Processing Enterprises** (One District One Product)
+- **PLISFPI** (2021-27, ₹10,900 crore); 100% FDI under automatic route
+- Way forward: cluster approach, FPO ownership, common testing labs, single-window compliance
+## 8 Committees and bodies
+- Dalwai Committee · NABCONS study on post-harvest losses (2022) · APEDA, FSSAI
+## 9 Global view
+- Thailand and Brazil built export-oriented agro-processing; Codex Alimentarius standards
+## 10 National framework
+- Food Safety and Standards Act 2006; MoFPI; Make in India
+src: PIB / MoFPI releases (2026); IBEF infographics 2026.
+
+@@ supply-chain | Agri Supply Chain, Cold Chain and Biotechnology for Perishables | Economy · Agriculture · Data checked Dec 2026
+syl: Supply chain management; transport and marketing of agricultural produce; biotechnology.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Biotech for processing perishables (two examples) | 2026 | Two precise examples |
+| Scope and significance of SCM | 2025 | Farm-to-fork stages |
+| Supermarkets and intermediaries | 2018 | Mechanism, and limits |
+| Impediments and e-commerce | 2015 | Barrier → e-commerce fix |
+## 2 Core concepts
+- SCM: planning flow of produce, information and money from farm to consumer
+[Biotech examples]
+- **Enzymes** (pectinase, amylase) for juice clarification and yield
+- **Fermentation cultures** for curd, cheese, pickles, probiotics
+- **Tissue-culture** banana: uniform ripening and quality
+- Edible coatings and **ripening control** (ethylene management) to extend shelf life
+## 3 Latest data box
+| Indicator | Value |
+| Post-harvest losses | about ₹1.5 lakh crore a year (NABCONS, 2022) |
+| Horticulture output | over 360 million tonnes (2024-25) |
+| PMKSY | 1,256 projects sanctioned (Jun 2026) |
+## 4 Diagram
+flow: Harvest -> Pack house, pre-cooling -> Reefer transport -> Cold store -> Retail -> Consumer :: An unbroken cold chain; most losses occur where it breaks.
+## 5 Multidimensional analysis
+[Significance]
+- Less wastage, stable prices, quality, exports, jobs
+[Impediments]
+- Fragmented farms, many intermediaries, poor roads and power, high cold-chain cost
+[Supermarkets and e-commerce]
+- Direct sourcing, grading, forecasting, quick payment
+[Limits]
+- Reject non-grade produce, favour larger farmers, hurt small vendors
+## 6 The core debate: do supermarkets remove middlemen?
+| Yes | Only partly |
+| Collection centres buy directly | New aggregators replace old agents |
+| Shorter chain | Small share of total retail |
+## 7 Reforms and way forward
+- Operation Greens (extended from TOP to all fruits and vegetables), Kisan Rail, Krishi Udan, Agriculture Infrastructure Fund, National Logistics Policy 2022
+- Way forward: FPO pack houses, solar cold rooms, ONDC for farm produce, standard grades
+## 8 Reports
+- Dalwai Committee on post-production; National Centre for Cold-chain Development
+## 9 Global view
+- FAO: roughly a seventh of food is lost between harvest and retail; SDG 12.3 halve food waste
+## 10 National framework
+- Warehousing (Development and Regulation) Act 2007; FSSAI; BioE3 policy 2024 (biomanufacturing)
+src: NABCONS 2022; PIB 2026; FAO SOFA 2019.
+
+@@ livestock-allied | Livestock, Dairy and Fisheries | Economy · Agriculture · Data checked Dec 2026
+syl: Economics of animal rearing.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Livestock for non-farm jobs and income | 2015 | Data, constraints, measures |
+| Pink revolution and nutrition | 2013 | Meat processing, both sides |
+> Likely again: allied sector as the growth driver of agriculture.
+## 2 Core concepts
+- Livestock: dairy, poultry, sheep and goat, piggery · Pink revolution: modernising meat and poultry processing
+## 3 Latest data box
+| Indicator | Value |
+| Milk, 2024-25 | **247.9 million tonnes** (world no. 1); about 485 g per person a day |
+| Fish, 2024-25 | **19.8 million tonnes** (world no. 2); fisheries 7.4% of agri GVA |
+| Growth | Economic Survey 2025-26: livestock and fisheries drove farm growth |
+## 4 Diagram
+flow: Fodder and breed -> Veterinary care -> Collection and cold chain -> Processing -> Market and export :: Dairy value chain; the cooperative model joins all links.
+## 5 Multidimensional analysis
+[Economic]
+- Regular income, drought insurance, exports (buffalo meat, shrimp)
+[Social]
+- Employs many women and landless households
+[Constraints]
+- Low yield per animal, fodder shortage, disease (FMD, lumpy skin), weak credit and insurance
+[Environmental]
+- Methane, water use, antibiotic resistance
+## 6 The core debate: push meat production?
+| For | Concerns |
+| Protein, jobs, exports | Food safety, slaughterhouse pollution |
+| Value from spent animals | Cultural sensitivities, state laws vary |
+## 7 Reforms and way forward
+- Rashtriya Gokul Mission, National Livestock Mission, Animal Husbandry Infrastructure Development Fund
+- PM Matsya Sampada Yojana (2020); National Animal Disease Control Programme (2019)
+- Way forward: better breeds and fodder banks, mobile vet units, KCC and insurance, cooperatives in eastern India
+## 8 Committees
+- NDDB / Operation Flood (Anand pattern) · Dalwai Committee on allied income
+## 9 Global view
+- FAO One Health; WOAH disease standards
+## 10 National framework
+- Art 48 (including cattle preservation), Art 51A(g); Prevention of Cruelty to Animals Act 1960; State List entry 15
+src: PIB factsheets on dairy and fisheries (2026); Economic Survey 2025-26.
+
+@@ land-reforms | Land Reforms, Holdings, Leasing and Acquisition | Economy · Agriculture · Data checked Dec 2026
+syl: Land reforms in India.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Why successful in some states | 2024, 2016 | Political will, records, mobilisation |
+| Objectives, measures, ceiling | 2023 | Economic test of ceiling |
+| Impact on small farmers, poverty, productivity | 2021, 2013 | Causal chain with state examples |
+| Contract farming and leasing | 2015 | Pros, cons, safeguards |
+| LARR Act 2013 | 2014 | Features and effects on industry and farms |
+> **Most repeated agriculture theme:** 7 questions since 2013.
+## 2 Core concepts
+[Four measures]
+- Abolition of intermediaries · tenancy reform · ceiling and redistribution · consolidation
+[LARR 2013]
+- Consent: **80%** (private), **70%** (PPP); compensation up to 4× rural, 2× urban; social impact assessment; rehabilitation
+## 3 Latest data box
+| Indicator | Value |
+| Average holding | 1.15 ha (2010-11) → **1.08 ha** (2015-16) |
+| Small and marginal | 86% of holdings |
+| DILRMP | land records computerised in most villages |
+| SVAMITVA | drone-based property cards for village residents |
+## 4 Diagram
+flow: Secure rights -> Incentive to invest -> Credit on records -> Higher productivity -> Lower poverty :: Land reform to poverty reduction chain.
+## 5 Multidimensional analysis
+[Successes]
+- Kerala (1963/1969 reforms), West Bengal (**Operation Barga**, 1978), J&K
+[Why successful there]
+- Political will, peasant mobilisation, updated records, panchayat support
+[Why failed elsewhere]
+- Loopholes, benami transfers, poor records, litigation
+[Women]
+- Few women hold land; Hindu Succession (Amendment) Act 2005
+## 6 The core debate: are ceilings still efficient?
+| Keep | Relax |
+| Equity, prevents concentration | Fragmentation, no scale economies |
+| Inverse size-productivity relation (older studies) | Leasing and pooling give scale without sale |
+## 7 Reforms and way forward
+- **Model Agricultural Land Leasing Act 2016** (NITI Aayog): legal lease, owner keeps title, tenant gets credit
+- **Model Contract Farming Act 2018:** no land transfer to sponsor
+- Way forward: conclusive titling, legal leasing, FPO pooling, protect tribal land
+## 8 Committees and cases
+- **Kumarappa (1949)** Agrarian Reforms Committee · **Tarlok Haque** (leasing, 2016)
+- **I.R. Coelho (2007):** Ninth Schedule laws open to basic-structure review; **Indore Development Authority (2020)** on lapse of acquisition
+## 9 Global view
+- East Asia (Japan, South Korea, Taiwan): redistribution preceded industrial take-off
+## 10 National framework
+- Art 31A, 31B, Ninth Schedule (1st Amendment); Art 39(b)(c); Art 300A; land is State List entry 18
+- PESA 1996 and Forest Rights Act 2006
+src: Agriculture Census 2015-16; LARR Act 2013; Model Acts.

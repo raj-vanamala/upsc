@@ -1,0 +1,242 @@
+{
+"GEO-U2-001": {
+ "fix": {"theme": "Plate Tectonics & Continental Drift", "stem": "Which of the following are the evidences for the phenomenon of continental drift?\nI. The belt of ancient rocks from Brazil coast matches with those from Western Africa.\nII. The gold deposits of Ghana are derived from the Brazil plateau when the two continents lay side by side.\nIII. The Gondwana system of sediments from India is known to have its counterparts in six different landmasses of the Southern Hemisphere.\nSelect the correct answer using the code given below.", "options": {"a": "I and III only", "b": "I and II only", "c": "I, II and III", "d": "II and III only"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement II sounds odd (gold in Ghana coming from Brazil?) so you may drop it. It is NCERT's 'placer deposits' evidence, word for word: Ghana's gold has no source rock in Ghana, and the source rocks lie in Brazil.",
+  "concept": "NCERT Class 11 lists Wegener's evidence: jig-saw fit, rocks of the same age across oceans (2,000-million-year belt, Brazil and W Africa), tillite (Gondwana sediments with counterparts in six southern landmasses), placer deposits (Ghana gold), and fossils (Mesosaurus, Glossopteris).",
+  "approach": "Match each statement to an NCERT evidence head: rocks of the same age, placer deposits, tillite. All three are textbook lines.",
+  "tip": "2025 lifted text straight from NCERT. Odd-sounding NCERT sentences are often true."}
+},
+"GEO-U2-002": {
+ "fix": {"theme": "Rocks & Minerals", "stem": "Consider the following statements:\nStatement I: In the context of effect of water on rocks, chalk is known as a very permeable rock whereas clay is known as quite impermeable or least permeable rock.\nStatement II: Chalk is porous and hence can absorb water.\nStatement III: Clay is not at all porous.\nWhich one of the following is correct in respect of the above statements?", "options": {"a": "Both Statement II and Statement III are correct and both of them explain Statement I", "b": "Both Statement II and Statement III are correct but only one of them explains Statement I", "c": "Only one of the Statements II and III is correct and that explains Statement I", "d": "Neither Statement II nor Statement III is correct"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "You equate porous with permeable. Clay is actually highly porous (it holds a lot of water) but impermeable, because its pores are tiny and poorly connected. 'Not at all porous' is an absolute claim and it is false.",
+  "concept": "Porosity is the share of a rock that is pore space. Permeability is how easily water flows through it. Clay: high porosity, low permeability. Chalk and sandstone: porous and permeable.",
+  "approach": "Spot 'not at all' in III, test it, and it fails. II is true and explains chalk's permeability, so (c).",
+  "tip": "Porosity ≠ permeability. Clay is the standard counter-example, and this is why clay layers form aquicludes."}
+},
+"GEO-U2-003": {
+ "fix": {"theme": "Earthquakes, Volcanoes & Tsunamis", "stem": "Consider the following:\n1. Pyroclastic debris\n2. Ash and dust\n3. Nitrogen compounds\n4. Sulphur compounds\nHow many of the above are products of volcanic eruptions?", "options": {"a": "Only one", "b": "Only two", "c": "Only three", "d": "All four"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Nitrogen compounds sound like atmospheric or agricultural chemistry rather than volcanic output, which pulls you towards 'Only three'.",
+  "concept": "NCERT: volcanic material includes lava flows, pyroclastic debris, volcanic bombs, ash and dust, and gases such as nitrogen compounds, sulphur compounds and minor amounts of chlorine, hydrogen and argon.",
+  "approach": "Recall the NCERT sentence, which names all four.",
+  "tip": "In 'How many' questions built from one NCERT sentence, the answer is often 'All'."}
+},
+"GEO-U2-004": {
+ "fix": {"theme": "Landforms & Geomorphic Processes", "stem": "Consider the following statements:\nStatement-I: Rainfall is one of the reasons for weathering of rocks.\nStatement-II: Rain water contains carbon dioxide in solution.\nStatement-III: Rain water contains atmospheric oxygen.\nWhich one of the following is correct in respect of the above statements?", "options": {"a": "Both Statement-II and Statement-III are correct and both of them explain Statement-I", "b": "Both Statement-II and Statement-III are correct, but only one of them explains Statement-I", "c": "Only one of the Statements II and III is correct and that explains Statement-I", "d": "Neither Statement-II nor Statement-III is correct"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "You may pick (b), thinking CO2 (carbonic acid) is 'the' rain-weathering agent and oxygen belongs to rusting. Rusting is also weathering, so both explain I.",
+  "concept": "Chemical weathering processes: carbonation (CO2 dissolved in rain forms carbonic acid and dissolves limestone), oxidation (dissolved O2 attacks iron minerals, causing reddening), solution, and hydration.",
+  "approach": "Ask of each gas: does it drive a weathering process? CO2 gives carbonation, O2 gives oxidation. Both do, so (a).",
+  "tip": "Learn the chemical weathering list: solution, carbonation, hydration, oxidation and reduction."}
+},
+"GEO-U2-005": {
+ "fix": {"theme": "Landforms & Geomorphic Processes", "stem": "Consider the following information:\nRegion | Name of the mountain range | Type of mountain\n1. Central Asia | Vosges | Fold mountain\n2. Europe | Alps | Block mountain\n3. North America | Appalachians | Fold mountain\n4. South America | Andes | Fold mountain\nIn how many of the above rows is the given information correctly matched?", "options": {"a": "Only one", "b": "Only two", "c": "Only three", "d": "All four"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Row 1 and row 2 each carry one wrong cell. The Vosges is a block mountain in Europe, not Central Asia. The Alps are young fold mountains, not block. Every other cell looks right, so a quick read says 'three'.",
+  "concept": "Block mountains (horsts): Vosges, Black Forest, Sierra Nevada (USA). Young fold mountains: Alps, Andes, Himalaya, Rockies. Old fold mountains: Appalachians, Aravallis, Urals.",
+  "approach": "In three-column rows, check every cell. One wrong cell makes the row wrong.",
+  "tip": "The Vosges and Black Forest face each other across the Rhine rift valley, a classic horst and graben pair."}
+},
+"GEO-U2-006": {
+ "fix": {"theme": "Landforms & Geomorphic Processes"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Uganda and South Sudan are near, but they drain to the Nile. Nigeria drains to the Niger.",
+  "concept": "Congo Basin countries: DR Congo, Republic of Congo, Cameroon, Central African Republic, Gabon, Equatorial Guinea, plus parts of Angola and Zambia.",
+  "approach": "Think of the drainage divide. East African countries face the Nile and the Rift lakes, and Cameroon borders the Congo rainforest.",
+  "tip": "Congo rainforest: the second-largest tropical forest and a big carbon sink. It is in the news for the Congo Basin forest initiatives."}
+},
+"GEO-U2-007": {
+ "fix": {"theme": "Insolation, Heat Budget & Temperature", "options": {"b": "Infrared rays constitute roughly two-thirds of insolation."}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(b) is close: about half (not two-thirds) of solar energy is infrared. (a) exaggerates the equator-pole ratio, which is about 2.5 times annually, not 10. (d) mislabels IR as visible.",
+  "concept": "Water vapour and CO2 absorb infrared strongly, and both are concentrated in the lower troposphere. This is why the atmosphere is heated mainly from below, by terrestrial radiation.",
+  "approach": "Eliminate the wrong numbers (a, b) and the wrong category (d). (c) is the conceptual fact.",
+  "tip": "Solar spectrum split: about 50% IR, 40% visible, about 10% UV."}
+},
+"GEO-U2-008": {
+ "fix": {"theme": "Earth's Interior & Magnetism"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "None, apart from doubting the textbook description in statement 2.",
+  "concept": "P waves are the fastest: longitudinal, travel through solids, liquids and gases, and arrive first. S waves are transverse, travel only through solids, and arrive second. The S-wave shadow zone is evidence of the liquid outer core.",
+  "approach": "Both are NCERT definitions, so (c).",
+  "tip": "Shadow zones: S waves have no record beyond 105°, P waves from 105° to 145°."}
+},
+"GEO-U2-009": {
+ "fix": {"theme": "Ocean Relief, Salinity & Temperature", "stem": "With reference to the water on the planet Earth, consider the following statements:\n1. The amount of water in the rivers and lakes is more than the amount of groundwater.\n2. The amount of water in polar ice caps and glaciers is more than the amount of groundwater.\nWhich of the statements given above is/are correct?", "options": {"d": "Neither 1 nor 2"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Rivers and lakes are the water we see, so you may overestimate them. They hold under 1% of freshwater.",
+  "concept": "Freshwater share: ice caps and glaciers about 69%, groundwater about 30%, surface water (lakes, rivers, swamps) about 1%. Of all water, oceans hold about 97%.",
+  "approach": "Recall the order: ice > groundwater > surface.",
+  "tip": "These hydrosphere percentages are asked again and again. Memorise 97/2/1 and 69/30/1."}
+},
+"GEO-U2-010": {
+ "fix": {"theme": "Earth's Interior & Magnetism", "stem": "Consider the following statements:\n1. The Earth's magnetic field has reversed every few hundred thousand years.\n2. When the Earth was created more than 4000 million years ago, there was 54% oxygen and no carbon dioxide.\n3. When living organisms originated, they modified the early atmosphere of the Earth.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 uses a precise-looking number (54%) to sound authoritative. The early atmosphere had almost no free oxygen and was rich in CO2, water vapour and nitrogen.",
+  "concept": "Palaeomagnetism shows periodic polarity reversals (evidence for sea-floor spreading). Photosynthesis by cyanobacteria caused the Great Oxidation Event, about 2.4 billion years ago.",
+  "approach": "Statement 2 contradicts basic biology (oxygen is a product of life), so drop it. That leaves 1 and 3, answer (c).",
+  "tip": "Evolution of the atmosphere: primordial (H, He, lost), then degassing (CO2, H2O, N2), then photosynthesis (O2)."}
+},
+"GEO-U2-011": {
+ "fix": {"theme": "Plate Tectonics & Continental Drift", "answer": "c", "explanation": "Both phenomena influenced evolution. Continental drift separated populations and changed climates, driving speciation and distinct faunas (e.g., Australian marsupials). Glacial cycles caused repeated habitat shifts, isolation in refugia, extinctions (e.g., megafauna) and adaptation to cold.", "clears": ["nokey"]},
+ "analysis": {"difficulty": "Easy",
+  "trap": "You may think geology is too slow to matter. Over millions of years both drift and glaciation reshaped where life could exist.",
+  "concept": "Biogeography: isolation leads to allopatric speciation. Glacial-interglacial cycles drive range shifts, bottlenecks and extinctions.",
+  "approach": "'Might have influenced' is soft, hedged wording, so accept both.",
+  "tip": "Hedged stems ('might', 'may') usually make broad statements true."}
+},
+"GEO-U2-012": {
+ "fix": {"theme": "Landforms & Geomorphic Processes", "stem": "Which one of the following pairs is correctly matched?\nGeographic Feature : Region", "options": {"a": "Abyssinian Plateau : Arabia", "b": "Atlas Mountains : North-Western Africa", "c": "Guiana Highlands : South-Western Africa", "d": "Okavango Basin : Patagonia"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Each wrong pair puts a real feature on the wrong continent: Abyssinia is Ethiopia, Guiana is northern South America, and the Okavango is in Botswana.",
+  "concept": "The Atlas Mountains run through Morocco, Algeria and Tunisia. They are young fold mountains formed by the Africa-Eurasia collision.",
+  "approach": "Picture the map. Only Atlas and NW Africa fit.",
+  "tip": "The Okavango Delta (Botswana) is an inland delta and a UNESCO site."}
+},
+"GEO-U2-013": {
+ "fix": {"theme": "Landforms & Geomorphic Processes", "stem": "Consider the following:\n1. Electromagnetic radiation\n2. Geothermal energy\n3. Gravitational force\n4. Plate movements\n5. Rotation of the earth\n6. Revolution of the earth\nWhich of the above are responsible for bringing dynamic changes on the surface of the earth?", "options": {"d": "1, 2, 3, 4, 5 and 6"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Rotation and revolution seem 'astronomical', not surface-shaping. Yet they drive day and night heating, seasons, Coriolis-deflected winds and currents, and tides.",
+  "concept": "Exogenic processes are driven by solar radiation and gravity. Endogenic processes are driven by internal heat and plate movement. Earth's motions modulate both.",
+  "approach": "For each item ask: does it change the surface, even indirectly? All six do.",
+  "tip": "In 'which are responsible' questions with broad causes, the answer is usually 'all'."}
+},
+"GEO-U2-014": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2012", "year": 2012, "theme": "Universe, Stars & Galaxies", "stem": "Which one of the following sets of elements was primarily responsible for the origin of life on the Earth?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Oxygen appears in many options because it is 'essential for life', but the early atmosphere had little free oxygen.",
+  "concept": "Life's building blocks are CHNOPS (carbon, hydrogen, nitrogen, oxygen, phosphorus, sulphur). Amino acids, the backbone of proteins, need C, H and N. Miller-Urey used methane, ammonia, hydrogen and water.",
+  "approach": "Carbon must be present, and the option without sodium or potassium is (b).",
+  "tip": "Miller-Urey (1953) produced amino acids from CH4, NH3, H2 and H2O with electric sparks."}
+},
+"GEO-U2-015": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "A person stood alone in a desert on a dark night and wanted to reach his village which was situated 5 km east of the point where he was standing. He had no instruments to find the direction but he located the polestar. The most convenient way now to reach his village is to walk in the"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Left and right confusion. Facing north, east is to your right, so you might pick (d). But the question asks where the polestar should be while you walk east.",
+  "concept": "The polestar marks north. Walking east, north is on your left.",
+  "approach": "Face east and point at north: it is on your left.",
+  "tip": "Simple orientation questions reward drawing a quick compass in the margin."}
+},
+"GEO-U2-016": {
+ "fix": {"theme": "World Map: Places, Straits, Lakes & Regions"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Brazil is on the equator but Zambia and Sudan are not. Venezuela and Ethiopia are just north of it.",
+  "concept": "Equator countries: Ecuador, Colombia, Brazil (South America); São Tomé, Gabon, Congo, DRC, Uganda, Kenya, Somalia (Africa); Maldives (waters), Indonesia, Kiribati.",
+  "approach": "Find one wrong country in each option. Only (b) is fully right.",
+  "tip": "Lake Victoria is on the equator, so Uganda and Kenya are on it too."}
+},
+"GEO-U2-017": {
+ "fix": {"theme": "Earth's Interior & Magnetism", "stem": "In the structure of the planet Earth, below the mantle, the core is mainly made up of which one of the following?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Silicon and aluminium describe the crust (SiAl).",
+  "concept": "Core = NiFe (nickel-iron). Mantle = SiMa (silica-magnesium). Crust = SiAl.",
+  "approach": "Direct recall.",
+  "tip": "The outer core is liquid and the inner core solid. The geodynamo in the outer core generates the magnetic field."}
+},
+"GEO-U2-018": {
+ "fix": {"theme": "Climate Types & Climate Change", "stem": "Consider the following statements:\n1. In the world, the tropical deserts occur along the western margins of continents within the trade wind belt.\n2. In India the East Himalayan region gets high rainfall from north-east winds.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "The north-east monsoon is real, so statement 2 sounds plausible. It rains on Tamil Nadu, not the Eastern Himalaya, which gets its rain from the south-west monsoon (the Bay of Bengal branch).",
+  "concept": "Trade winds lose moisture on the eastern sides of continents and are offshore on the west. Cold currents (Peru, Benguela, Canary) also stabilise the air, so the west margins are deserts (Atacama, Namib, Sahara).",
+  "approach": "Ask which wind brings moisture to the NE region: the SW monsoon. So 1 only.",
+  "tip": "The NE monsoon matters for coastal Tamil Nadu and south Andhra Pradesh."}
+},
+"GEO-U2-019": {
+ "fix": {"theme": "World Map: Places, Straits, Lakes & Regions", "stem": "Match List I and List II and select the correct answer using the code given below:\nList I (Geographic feature) | List II (Country)\nA. Great Victoria Desert | 1. Australia\nB. Grand Canyon | 2. Canada\nC. Lake Winnipeg | 3. New Zealand\nD. Southern Alps | 4. USA", "options": {"a": "A-1, B-2, C-4, D-3", "b": "A-1, B-4, C-2, D-3", "c": "A-3, B-2, C-4, D-1", "d": "A-3, B-4, C-2, D-1"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "The Southern Alps might suggest Europe or Australia. They are New Zealand's spine (Aoraki/Mt Cook).",
+  "concept": "Great Victoria Desert: Australia. Grand Canyon (Colorado River): USA. Lake Winnipeg: Canada. Southern Alps: New Zealand's South Island.",
+  "approach": "A-1 is certain, which removes (c) and (d). B-4 (Grand Canyon, USA) picks (b).",
+  "tip": "In matching questions, lock in the two easiest pairs first."}
+},
+"GEO-U2-020": {
+ "fix": {"theme": "Universe, Stars & Galaxies", "stem": "Which of the following pairs is/are correctly matched?\nTheory/Law : Associated Scientist\n1. Continental Drift : Edwin Hubble\n2. Expansion of Universe : Alfred Wegener\n3. Photoelectric Effect : Albert Einstein"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "The scientists in pairs 1 and 2 are simply swapped. Both names are relevant, just in each other's place.",
+  "concept": "Wegener: continental drift (1912). Hubble: expansion of the universe (1929, redshift). Einstein: photoelectric effect (Nobel 1921).",
+  "approach": "Spot the swap. Only 3 is right.",
+  "tip": "Swapped pairs are a classic matching trap. Check whether two names fit each other's slot."}
+},
+"GEO-U2-021": {
+ "fix": {"theme": "Landforms & Geomorphic Processes"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Many people learn 'rocky coast = erosional (cliffs, terraces, stacks)' and 'low coast = depositional (bars, lagoons)', and pick (a). NCERT's 'high rocky coasts' paragraph goes on to say that eroded material is deposited as bars and barrier bars offshore, and that bars and spits blocking a bay form lagoons. The book key (d) follows NCERT.",
+  "concept": "NCERT Class 11 (Landforms): along high rocky coasts, erosion dominates (cliffs, wave-cut platforms, caves, arches, stacks). The material supplied builds offshore bars and barriers, and lagoons form behind them.",
+  "approach": "When a stem echoes an NCERT section heading ('rocky coast'), list everything NCERT discusses under that heading.",
+  "tip": "Some coaching keys give (a). In this app the book/NCERT key (d) is used."}
+},
+"GEO-U2-022": {
+ "fix": {"theme": "World Map: Places, Straits, Lakes & Regions"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Jakarta is in Indonesia, which the equator crosses, so it feels closest. But Jakarta is about 6°S, while Singapore is about 1.3°N.",
+  "concept": "Approximate latitudes: Singapore 1.3°N, Jakarta 6.2°S, Colombo 6.9°N, Manila 14.6°N.",
+  "approach": "Don't infer from the country. Recall the city's own latitude.",
+  "tip": "Singapore is the classic 'closest to the equator' capital in Asia."}
+},
+"GEO-U2-023": {
+ "fix": {"theme": "World Map: Places, Straits, Lakes & Regions", "options": {"d": "Strait of Gibraltar"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "None.",
+  "concept": "The IDL runs along about 180° through the Pacific and bends through the Bering Strait between Russia and Alaska.",
+  "approach": "Of the four straits only Bering is in the Pacific.",
+  "tip": "See GEO-U1-002 (Anadyr and Nome) for the same geography."}
+},
+"GEO-U2-024": {
+ "fix": {"theme": "Ocean Relief, Salinity & Temperature"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "1:4 sounds right if you remember 'about 70-80% water'. In fact land is about 29% and water about 71%, roughly 1:2.4.",
+  "concept": "Land area is about 148.9 million km² (about 1,489 lakh km², so '1475 lakh' is an acceptable approximation). The Pacific is the largest and deepest ocean and holds about half of the ocean's water.",
+  "approach": "Test the ratio with arithmetic. 29:71 is not 20:80, so drop 2. Answer (a).",
+  "tip": "A ratio question needs a quick calculation, not a feel."}
+},
+"GEO-U2-025": {
+ "fix": {"theme": "World Map: Places, Straits, Lakes & Regions"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Swapping North America and Africa. Africa (about 30.4 M km²) is larger than North America (about 24.7 M km²).",
+  "concept": "Continents by area: Asia > Africa > North America > South America > Antarctica > Europe > Australia.",
+  "approach": "Africa must come first, which leaves (b) or (d). South America is larger than Europe, so (b).",
+  "tip": "Europe is the second smallest continent."}
+},
+"GEO-U2-026": {
+ "fix": {"theme": "Earthquakes, Volcanoes & Tsunamis"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "All the options are Ring of Fire countries.",
+  "concept": "Mount St Helens is in Washington state (Cascades), USA. Its 1980 eruption was the deadliest in US history.",
+  "approach": "Direct recall. The Cascades volcanoes are Rainier, St Helens and Hood.",
+  "tip": "Volcano-country pairs keep coming back (see GEO-U2-030)."}
+},
+"GEO-U2-027": {
+ "fix": {"theme": "Rocks & Minerals"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 3 ('contain fossils') is not true of every sedimentary rock, but as a general statement it is accepted.",
+  "concept": "Sedimentary rocks form from weathered sediment that is transported, deposited and lithified. They are layered (strata) and the main fossil-bearing rock type.",
+  "approach": "Each is a textbook characteristic, so (d).",
+  "tip": "Fossils come from sedimentary rocks, not igneous ones. That is why rock dating uses strata."}
+},
+"GEO-U2-028": {
+ "fix": {"theme": "Earthquakes, Volcanoes & Tsunamis", "options": {"b": "Black Sea"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "The Black Sea and Caspian Sea look 'calm', but they sit near the active Caucasus and Anatolian zones (mud volcanoes in Azerbaijan, for example). The Caribbean has Montserrat.",
+  "concept": "The Baltic Sea lies on the stable, old Baltic (Fennoscandian) Shield, with no plate boundary.",
+  "approach": "Ask which sea lies on an ancient shield. The Baltic does.",
+  "tip": "Shields (Canadian, Baltic, Indian Peninsular) are tectonically stable."}
+},
+"GEO-U2-029": {
+ "fix": {"theme": "Earthquakes, Volcanoes & Tsunamis", "stem": "Consider the following statement about earthquake:\n1. Intensity of earthquake is measured on Mercalli Scale.\n2. Earthquake's magnitude is the measurement of energy released.\n3. Magnitude of earthquake depends directly upon Amplitude of an earthquake waves.\n4. Every integer on Richter Scale shows 100 times increase in energy released.\nWhich of the statements are true?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "100× is a confused number. Each Richter step is 10× in amplitude and about 32× in energy.",
+  "concept": "Magnitude (Richter or moment magnitude) measures energy and is logarithmic. Intensity (Mercalli, I-XII) measures observed damage.",
+  "approach": "Statement 4 has the suspect number, so drop it. That leaves (a).",
+  "tip": "Magnitude is energy, one number per quake. Intensity is the effect and varies by place."}
+},
+"GEO-U2-030": {
+ "fix": {"theme": "Earthquakes, Volcanoes & Tsunamis", "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Volcano) | List-II (Country)\nA. Mount Rainier | 1. Italy\nB. Etna | 2. Mexico\nC. Paricutin | 3. Philippines\nD. Taal | 4. USA", "options": {"a": "A-4, B-2, C-1, D-3", "b": "A-4, B-1, C-2, D-3", "c": "A-2, B-1, C-4, D-3", "d": "A-4, B-3, C-2, D-1"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Paricutin is less known. It is the Mexican cinder cone that famously grew out of a cornfield in 1943.",
+  "concept": "Rainier: Washington, USA. Etna: Sicily, Italy. Paricutin: Mexico. Taal: Luzon, Philippines.",
+  "approach": "Etna-Italy and Rainier-USA together give (b) straight away.",
+  "tip": "Paricutin is one of the 'seven natural wonders' and was a newborn volcano."}
+}
+}

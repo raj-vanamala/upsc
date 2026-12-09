@@ -1,0 +1,271 @@
+@@ gs1-indian-society-and-diversity | Indian Society, Diversity, Caste and Family | Society · Data checked Dec 2026
+syl: Salient features of Indian society, diversity of India.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Caste: change and continuity | 2026, 2023, 2020 | "Both fluid and persistent" with examples |
+| Unity in diversity, uniqueness | 2026, 2021, 2019 | Mechanisms of integration |
+| Family and marriage | 2024, 2023 | Change, not collapse |
+| Tribes and knowledge | 2022, 2021 | Specific examples |
+| Vedic society | 2024, 2023 | Continuities today |
+## 2 Core concepts
+- Features: caste, kinship, religion, language, region, joint family
+- **Sanskritisation, dominant caste** (M.N. Srinivas); **secularisation of caste**
+- Unity: Constitution, composite culture, federalism, markets
+## 3 Fact box
+| Item | Point |
+| Languages | 22 in the Eighth Schedule; hundreds of mother tongues |
+| Scheduled Tribes | 8.6% of population (Census 2011) |
+| Intercaste marriage | around 5% of marriages (IHDS) |
+## 4 Diagram
+flow: Urbanisation and education -> Weaker ritual hierarchy -> Caste networks in jobs, housing -> Political mobilisation -> Caste persists in new forms :: Is caste disappearing? Its form changes.
+## 5 Multidimensional analysis
+[Social]
+- Individualisation, nuclear families with joint support
+[Economic]
+- Occupational mobility; caste housing and hiring bias
+[Political]
+- Caste associations and vote
+[Technology]
+- Mobile phones and childcare; matrimonial sites reproduce caste
+## 6 The core debate: is marriage losing value?
+| Change | Continuity |
+| Later marriage, divorce, live-in | Near-universal marriage, family-arranged |
+## 7 How to end the answer
+- Constitutional morality plus fraternity as the glue
+## 8 Thinkers
+- Srinivas, Andre Béteille, Ambedkar (Annihilation of Caste)
+## 9 Global view
+- Compare melting pot vs salad bowl models
+## 10 National framework
+- Art 14-17, 25-30, 46; Fifth and Sixth Schedules
+src: Census 2011; IHDS.
+
+@@ gs1-population-poverty-and-migration | Population, Poverty and Migration | Society · Data checked Dec 2026
+syl: Population and associated issues, poverty and developmental issues.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Demography | 2026, 2024, 2021, 2015 | Transition stages, dividend, ageing |
+| Poverty and development | 2025, 2023, 2018, 2016 | Why gaps persist |
+| Migration and work | 2015, 2022 | Trends and social effects |
+## 2 Core concepts
+- Demographic transition: high birth/death → low birth/death
+- **Demographic winter:** sustained below-replacement fertility, shrinking and ageing population
+## 3 Fact box
+| Indicator | Value |
+| Total fertility rate | 2.0 (NFHS-5), below replacement 2.1 |
+| Population | India became the most populous country in 2023 (UN) |
+| Multidimensional poverty | about 25 crore exited between 2013-14 and 2022-23 (NITI estimate) |
+| Census | next Census reference date 2027 |
+## 4 Diagram
+flow: Falling fertility -> Large working-age share -> Jobs and skills needed -> Dividend or burden -> Ageing by mid-century :: The window is time-bound.
+## 5 Multidimensional analysis
+[Population and poverty]
+- Two-way link: poverty raises fertility; growth with education lowers it
+[Regional]
+- Southern states ageing; north younger; delimitation concern
+[Migration]
+- Distress and opportunity; remittances; urban informality
+[Work from home]
+- Flexibility, blurred roles, added burden on women
+## 6 The core debate: is population the cause of poverty?
+| Yes | No |
+| Pressure on land and services | Poor education and health drive fertility |
+## 7 How to end the answer
+- Human capital, women's agency, social security for old age
+## 8 Reports
+- UNFPA State of World Population; Population Education objectives: informed family choices
+## 9 Global view
+- Japan, South Korea, China ageing
+## 10 National framework
+- National Population Policy 2000; Concurrent entry 20A
+src: NFHS-5; UN; NITI Aayog.
+
+@@ gs1-urbanization-and-smart-cities | Urbanisation and Smart Cities | Society · Data checked Dec 2026
+syl: Urbanisation, their problems and remedies.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Smart cities | 2025, 2016, 2015 | Poverty, justice, rural link |
+| Migration and city size | 2024, 2022 | Pull factors, Tier 2 |
+| Segregation and problems | 2023, 2013, 2021 | Marginalisation |
+| Planning and transport | 2019, 2014 | Indus planning legacy, mass transit |
+## 2 Core concepts
+- Agglomeration economies; primacy of metros; peri-urbanisation
+- Smart Cities Mission (2015): 100 cities, area-based development
+## 3 Fact box
+| Item | Point |
+| Urban share | 31% (Census 2011); estimated above 35% now |
+| Slums | about 65 million people (2011) |
+| Amenities | AMRUT, PMAY-Urban 2.0 |
+## 4 Diagram
+flow: Rural distress and urban pull -> Migration -> Housing shortage -> Slums and informality -> Segregation :: Unplanned urbanisation chain.
+## 5 Multidimensional analysis
+[Social]
+- Ghettos, gated enclaves, crime, anonymity
+[Economic]
+- IT hubs, new middle class, informal services
+[Environment]
+- Floods, heat islands, waste, air
+[Justice]
+- Smart enclaves may bypass poor areas
+## 6 The core debate: smart cities without smart villages?
+| Link needed | Why |
+| Rural livelihoods and services | Reduces distress migration |
+## 7 How to end the answer
+- Inclusive, mixed land use, transit-oriented, empowered local bodies
+## 8 Reports
+- Isher Ahluwalia HPEC (2011); NITI urban planning report (2021)
+## 9 Global view
+- SDG 11; New Urban Agenda
+## 10 National framework
+- 74th Amendment, Twelfth Schedule
+src: Census 2011; MoHUA.
+
+@@ gs1-women-and-gender | Women and Gender | Society · Data checked Dec 2026
+syl: Role of women and women's organisations.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Concepts | 2024 | Equality, equity, empowerment distinguished |
+| Violence, suicide, patriarchy | 2023, 2014, 2019 | Structural causes |
+| Sex ratio | 2015, 2014 | Regional paradox |
+| Work and movements | 2021, 2018, 2013 | Gig economy, class and caste |
+## 2 Core concepts
+- **Equality:** same rights · **Equity:** fair treatment by need · **Empowerment:** capacity to choose
+- Intersectionality: gender with caste and class
+## 3 Fact box
+| Indicator | Value |
+| Female LFPR (PLFS 2023-24, 15+) | about 42% |
+| Sex ratio at birth (NFHS-5) | 929 per 1000 |
+| Anaemia in women | 57% (NFHS-5) |
+## 4 Diagram
+flow: Education -> Paid work -> Income control -> Decision power -> Lower fertility and better child outcomes :: Why empowerment affects population.
+## 5 Multidimensional analysis
+[Suicide among young women]
+- Marriage pressure, violence, dowry, mental health gaps
+[Prosperous regions, adverse sex ratio]
+- Son preference plus access to sex selection
+[Tribes]
+- Less son preference, higher women's work
+[Gig economy]
+- Flexibility, but no social security, digital gap
+## 6 The core debate: has the women's movement reached lower strata?
+| Reach | Gaps |
+| SHGs, anti-liquor, labour movements | Urban, upper-caste leadership at the top |
+## 7 How to end the answer
+- Care infrastructure, property rights, political voice (106th Amendment)
+## 8 Reports
+- Towards Equality (1974); Justice Verma (2013)
+## 9 Global view
+- CEDAW; SDG 5; Beijing Platform
+## 10 National framework
+- Art 15(3), 39(d), 42, 51A(e); PCPNDT, DV Act 2005, POSH 2013
+src: NFHS-5; PLFS.
+
+@@ gs1-tribal-issues-and-development | Tribal Development: Displacement and Rehabilitation | Society · Data checked Dec 2026
+syl: Social empowerment; salient features of Indian society.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Displacement and rehabilitation as axes | 2025 | Agree partly, add other axes |
+## 2 Core concepts
+- Approaches: isolation (Elwin), assimilation (Ghurye), integration (Nehru's tribal Panchsheel)
+## 3 Fact box
+| Item | Point |
+| ST share | 8.6% (2011) |
+| PVTGs | 75 groups; PM-JANMAN (2023) |
+## 4 Diagram
+flow: Project -> Land acquisition -> Displacement -> Weak rehabilitation -> Loss of livelihood and culture :: The displacement chain.
+## 5 Multidimensional analysis
+[Other axes]
+- Health, education, nutrition, forest rights, culture, self-rule
+[Governance]
+- PESA and FRA implementation gaps
+## 6 The core debate
+| Two axes | Broader view |
+| Dams and mines dominate | Autonomy and identity also central |
+## 7 How to end the answer
+- Free, informed consent; development with dignity
+## 8 Committees
+- Xaxa Committee (2014); Bhuria Commission
+## 9 Global view
+- ILO 169; UN Declaration on Indigenous Peoples
+## 10 National framework
+- Art 244, 275(1), 338A; PESA 1996, FRA 2006
+src: Xaxa report; MoTA.
+
+@@ gs1-effects-of-globalization | Effects of Globalisation on Indian Society | Society · Data checked Dec 2026
+syl: Effects of globalization on Indian society.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Culture: homogenisation vs identity | 2025, 2020, 2019, 2018, 2016 | Both homogenisation and "glocalisation" |
+| Groups: youth, women, aged | 2026, 2015, 2013 | Gains and losses |
+| Technology, consumption, migration | 2025, 2024, 2022, 2021 | Concrete examples |
+## 2 Core concepts
+- **Glocalisation:** global forms adapted locally (McAloo Tikki)
+- Cultural homogenisation vs hybridisation
+## 3 Fact box
+| Item | Point |
+| Digital | UPI, ONDC, DigiLocker as digital public infrastructure |
+| Remittances | India is the largest recipient, over USD 120 bn (2024) |
+## 4 Diagram
+flow: Flows of capital, people, media -> New aspirations -> Consumption and migration -> Identity assertion -> Hybrid culture :: Globalisation to identity.
+## 5 Multidimensional analysis
+[Youth]
+- Opportunity, skills; stress, consumerism
+[Women]
+- Jobs and exposure; commodification, double burden
+[Aged]
+- Migration of children; isolation, new elder services
+[Fast food]
+- Urban work patterns, health concerns
+## 6 The core debate: threat to diversity?
+| Threat | Resilience |
+| Language loss, uniform tastes | Revival of local crafts, regional media online |
+## 7 How to end the answer
+- India absorbs selectively; protect vulnerable cultures
+## 8 Thinkers
+- Giddens, Appadurai, Yogendra Singh
+## 9 Global view
+- UNESCO Convention on diversity of cultural expressions (2005)
+## 10 National framework
+- Art 29, 51A(f)
+src: World Bank remittance data; sociology texts.
+
+@@ gs1-social-empowerment-communalism-and-secularism | Communalism, Regionalism, Secularism and Social Empowerment | Society · Data checked Dec 2026
+syl: Social empowerment, communalism, regionalism and secularism.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Secularism: Indian vs western | 2019, 2018, 2014 | Principled distance |
+| Communalism | 2023, 2018, 2017 | Causes and one example |
+| Regionalism and disparity | 2024, 2020, 2016, 2013 | Causes beyond economy |
+| Empowerment, disability, digital | 2026, 2024 | Barriers and policy |
+## 2 Core concepts
+- **Indian secularism:** equal respect, state reform allowed (Bhargava's "principled distance"); western: strict separation
+- **Communalism:** political use of religious identity; religiosity is personal faith
+- Regional disparity (unequal development) vs diversity (difference)
+## 3 Fact box
+| Item | Point |
+| Disability | RPwD Act 2016: 21 types, 4% job reservation |
+| Case | S.R. Bommai (1994): secularism is basic structure |
+| Aspirational Districts | 112 districts: convergence, collaboration, competition |
+## 4 Diagram
+flow: Relative deprivation -> Identity mobilisation -> Political entrepreneurs -> Rumour and trigger -> Violence :: How communalism escalates.
+## 5 Multidimensional analysis
+[Economic]
+- Liberalisation raised competition and identity claims
+[Political]
+- Vote banks, statehood demands
+[Social]
+- Customs vs reason; social reform
+[Digital]
+- Access and voice, but divide and misinformation
+## 6 The core debate: is regionalism bad?
+| Positive | Negative |
+| Voice, federal balance | Sons-of-soil, separatism |
+## 7 How to end the answer
+- Fraternity, balanced development, constitutional morality
+## 8 Committees
+- Sachar (2006), Ranganath Misra, Punchhi
+## 9 Global view
+- UNCRPD; French laïcité
+## 10 National framework
+- Preamble, Art 25-30, 38, 41, 46
+src: RPwD Act; Supreme Court judgments.

@@ -1,0 +1,202 @@
+{
+  "Government Schemes & Policy Design": {
+    "mn": "PIE-FIT",
+    "mnFull": "Planning · Implementation · Exclusion · Funding · Institutions · Transparency",
+    "pat": "12 PYQs. The scheme named changes every year (MDM, PURA, WASH, Gati Shakti, Earn While You Learn, the Public Examinations Act 2024), but the skeleton never does: objective, design, implementation gaps, measures. The 2026 question moved to 'rights-based welfare amid non-integrated governance', a conceptual angle.",
+    "angles": [["Planning", "Targeting errors; top-down design; little State or local input; no baseline data"], ["Implementation", "Last-mile capacity; frontline worker shortage; delays"], ["Exclusion", "Aadhaar-authentication failures; digital divide; migrants (fixed by ONORC)"], ["Funding", "Under-utilisation; delayed releases; States' matching share"], ["Institutions", "Silos between ministries; Centre-State coordination (PM Gati Shakti tackles this)"], ["Transparency", "Social audit (MGNREGA s.17); dashboards; grievance redress"]],
+    "arts": ["Art 38, 39, 41, 43, 47 (DPSP basis of welfare)", "Art 282 (discretionary grants, the base of central schemes)", "National Food Security Act 2013; MGNREGA 2005; RTE 2009 (rights-based welfare)", "Public Examinations (Prevention of Unfair Means) Act 2024: Central exams (UPSC, SSC, RRB, NTA, banking); 3-10 years jail; up to Rs 1 crore fine; States can adopt it"],
+    "cases": ["PUCL v UoI (2001, Right to Food): mid-day meals became a legal entitlement", "Swaraj Abhiyan (2016): drought relief, NFSA implementation"],
+    "comm": ["2nd ARC: outcome budgeting", "NITI Aayog DMEO (Development Monitoring and Evaluation Office): scheme evaluations", "B.K. Chaturvedi Committee (2011): rationalising centrally sponsored schemes"],
+    "data": ["PM POSHAN covers about 11-12 crore children", "PM Gati Shakti (Oct 2021): 7 engines (railways, roads, ports, waterways, airports, mass transport, logistics), with 16 ministries on a GIS platform", "Centrally sponsored schemes rationalised to about 75 (2016-17), with funding mostly 60:40"],
+    "intro": ["A scheme succeeds not at its launch but at the last mile. India's welfare challenge is less about design than about delivery.", "Quote the Rajiv Gandhi '15 paise' remark (1985) for leakage-themed questions, then the DBT fix."],
+    "wf": ["Outcome-based monitoring (DMEO); independent evaluation", "Convergence platforms (PM Gati Shakti, JAM)", "Social audit and community participation in design", "Flexi-funds for States (about 25% of CSS outlay)"],
+    "concl": ["From entitlements to outcomes: the next leap in Indian welfare is effectiveness, not expansion.", "Good policy design is cooperative federalism in action."],
+    "model": {
+      "qid": "GS2-2013-Q9",
+      "intro": "The mid-day meal traces back to the Madras Corporation (1925) and Kamaraj's scheme in the 1950s. It is now PM POSHAN, a legal right under NFSA 2013 (s.5).",
+      "body": [["Twin objectives", ["Nutrition: fight classroom hunger and malnutrition", "Education: enrolment, attendance and retention, especially of girls and SC/ST children; social equity through children eating together"]], ["Latest mandates", ["NFSA 2013 s.5: hot cooked meal for classes I-VIII", "PM POSHAN 2021: extended to Balvatikas; school nutrition gardens; tithi bhojan (community-contributed meals)", "Millets and fortified rice"]], ["Success and gaps", ["+ Higher enrolment, especially among girls (studies in TN and Rajasthan)", "+ Large employment for women cooks", "- Quality and hygiene lapses (Bihar Chhapra tragedy, 2013)", "- Caste discrimination in serving; delays in releasing funds; meagre cooking costs"]]],
+      "wf": ["Social audit; eggs and protein where locally accepted", "Real-time monitoring (IVRS dashboards)"],
+      "concl": "MDM shows how a well-designed scheme can serve nutrition and education together. Its quality now decides its legacy."
+    }
+  },
+  "e-Governance & ICT": {
+    "mn": "S-M-A-R-T",
+    "mnFull": "Simple · Moral · Accountable · Responsive · Transparent (2nd ARC's definition)",
+    "pat": "10 PYQs, asked almost every year from 2018 to 2025. UPSC asks about the 'human side' of e-gov rather than the technology: user-centric design (2025), the interactive service model (2024), inadequacies (2023), DBT limits (2022), digital illiteracy (2021). Always include a 'beyond technology' heading.",
+    "angles": [["G2C, G2B, G2G, G2E", "The 4 interaction models; the 'Interactive Service Model' means two-way feedback"], ["Stages", "Information, interaction, transaction, transformation (the Gartner model)"], ["Gains", "DBT savings; UPI; DigiLocker; CoWIN; e-Courts; GeM; CPGRAMS"], ["Gaps", "Digital divide; exclusion through authentication failure; privacy; backend-heavy design; low digital literacy; language barriers"]],
+    "arts": ["IT Act 2000", "Aadhaar Act 2016", "DPDP Act 2023", "RTI Act s.4 (proactive disclosure)"],
+    "cases": ["Puttaswamy II (2018): Aadhaar upheld for welfare, but not mandatory for bank accounts, mobile numbers or school admission", "Shreya Singhal (2015)"],
+    "comm": ["2nd ARC 11th Report 'Promoting e-Governance: The SMART Way Forward' (2008)", "NeGP 2006 (27 Mission Mode Projects, later 31)", "Digital India 2015 (9 pillars)"],
+    "data": ["DBT cumulative savings of about Rs 3.48 lakh crore (claimed by the DBT Mission by 2023; verify the latest)", "UPI handled about 50%+ of global real-time payments (2023-24)", "Rural internet users are about 50%+ of all users, but only about 25% of rural households have a computer or internet skills (NSS 78th round)"],
+    "intro": ["e-Governance is not about digitising files but about re-engineering how citizens experience the State: SMART governance (2nd ARC).", "Hook: 'From the 15-paise leakage of 1985 to DBT's direct transfers: technology has rewired welfare.'"],
+    "wf": ["Process re-engineering before digitising", "Assisted-digital access: Common Service Centres, Bhashini (language)", "Offline and fallback options to prevent exclusion", "Privacy by design (DPDP Act); grievance redress built into apps"],
+    "concl": ["Technology is the means; citizen trust is the end. e-governance must be people-first, not portal-first.", "Digital public infrastructure plus digital inclusion is the path to 'Minimum Government, Maximum Governance'."],
+    "model": {
+      "qid": "GS2-2025-Q16",
+      "intro": "India's e-governance (NeGP 2006, Digital India 2015) has focused on databases, integration and platforms. Citizen experience has often come second.",
+      "body": [["Evidence of technology/backend bias", ["Database-first: Aadhaar seeding, interoperability, data lakes", "Mandatory online-only interfaces (e.g. early CoWIN registration)", "Biometric authentication failures led to exclusion (Jharkhand PDS starvation reports)", "English-first, complex forms; poor accessibility for persons with disabilities"]], ["Why", ["Technocratic, vendor-driven project design", "Metrics count transactions, not satisfaction", "Little user research or field testing"]], ["Counter-evidence", ["UMANG, DigiLocker, UPI are user-friendly", "Bhashini for languages; CSCs for assisted access"]]],
+      "wf": ["Human-centred design and user testing", "Citizen satisfaction metrics (Sevottam)", "Offline fallbacks"],
+      "concl": "e-governance succeeds when it is designed around the citizen at the margin, not the database at the centre."
+    }
+  },
+  "NGOs, Civil Society & Charitable Trusts": {
+    "mn": "R-E-A-L",
+    "mnFull": "Role · Examples · Accountability issues · Legal-regulatory framework",
+    "pat": "9 PYQs, and recent questions are framed as 'Do you agree?' (2022, 2025). Stance-taking is expected: CSOs as anti-state vs non-state actors, donor dependence, an alternative delivery model.",
+    "angles": [["Role", "Service delivery, advocacy, watchdog, capacity building, last-mile reach"], ["Examples", "MKSS (RTI), SEWA, Pratham (ASER), Akshaya Patra, Goonj, CRY"], ["Accountability", "Opacity; foreign funding concerns; IB report (2014) on NGOs 'stalling' projects; dependence on donors"], ["Legal", "FCRA 2010 (amended 2020), Societies Registration Act 1860, Indian Trusts Act 1882, s.12A/80G Income Tax, Companies Act s.8, CSR s.135"]],
+    "arts": ["Art 19(1)(c)", "Art 43 (cooperatives), Art 43B (97th Amendment)", "FCRA 2020 amendment: no sub-granting; 20% administrative-expense cap (from 50%); mandatory SBI New Delhi account; Aadhaar for office-bearers"],
+    "cases": ["Noel Harper v UoI (2022): FCRA 2020 amendments upheld; foreign funding is not a fundamental right"],
+    "comm": ["2nd ARC 9th Report 'Social Capital - A Shared Destiny' (2008)", "National Policy on the Voluntary Sector (2007)"],
+    "data": ["Over 20,000 FCRA licences cancelled since 2015 (MHA, in Parliament)", "CSR spending: about Rs 30,000 crore a year (MCA, FY23)"],
+    "intro": ["Civil society is the 'third sector' between State and market. It is the space where citizens organise to speak, serve and scrutinise."],
+    "wf": ["An accreditation and self-regulation code (Credibility Alliance)", "A single-window registration and transparent FCRA process", "Partnership models: NGO-panchayat convergence, social audit"],
+    "concl": ["Civil society is not anti-State but pro-citizen. A confident State works with it, not against it.", "Partnership, not suspicion, turns non-state actors into nation-builders."],
+    "model": {
+      "qid": "GS2-2025-Q12",
+      "intro": "CSOs are 'non-state' actors: autonomous of the State, not opposed to it. The 'anti-state' label usually comes from their watchdog role.",
+      "body": [["Why they are seen as anti-State", ["Protest-led advocacy that stalls projects (IB report 2014; Kudankulam, Narmada)", "Foreign funding concerns, leading to FCRA tightening (2020)", "Litigation and PILs against government policy", "Critical reports on human rights and the environment"]], ["Why they are non-State partners (my stance: largely partners)", ["RTI (MKSS), NREGA (civil-society drafting), Forest Rights Act", "Service delivery: Akshaya Patra (mid-day meals), Pratham (ASER)", "Disaster relief: COVID-19, Kerala floods", "SHG movement (SEWA, MYRADA) partnered NABARD"]]],
+      "wf": ["Structured consultation", "Transparent regulation", "Joint delivery models"],
+      "concl": "Dissent is not disloyalty. A mature democracy treats CSOs as critical partners."
+    }
+  },
+  "Accountability, Transparency & Citizens' Charter": {
+    "mn": "C-L-E-A-R",
+    "mnFull": "Charter · Law (RTI, Lokpal, whistleblower) · e-Transparency · Audit (social and CAG) · Redress (grievances)",
+    "pat": "7 PYQs. The Citizens' Charter was asked 3 times (2013, 2018, 2024), always as limitations plus measures. 2026 moved to trust and participatory governance. Know Sevottam, Right to Services Acts and CPGRAMS.",
+    "angles": [["Charter", "Since 1997 (UK origin: John Major, 1991); not justiciable; often a copy-paste format; no consultation"], ["Law", "RTI 2005; Lokpal 2013; Whistle Blowers Protection Act 2014; Right to Services Acts (MP 2010 first)"], ["e-Transparency", "Dashboards, GeM procurement, proactive disclosure (RTI s.4)"], ["Audit", "Social audit (Meghalaya Social Audit Act 2017 was first); CAG"], ["Redress", "CPGRAMS; grievance redress index; time-bound service delivery"]],
+    "arts": ["RTI Act 2005 (s.4, s.8 exemptions)", "Lokpal and Lokayuktas Act 2013", "Whistle Blowers Protection Act 2014 (2015 amendment bill was controversial)", "Prevention of Corruption (Amendment) Act 2018"],
+    "cases": ["Raj Narain (1975): right to know", "Anjali Bhardwaj (2019): fill vacancies in Information Commissions"],
+    "comm": ["2nd ARC 12th Report 'Citizen Centric Administration' (2009): 7-step charter model", "2nd ARC 4th Report 'Ethics in Governance'", "Sevottam model (DARPG, 2006): charter, grievance redress, service delivery capability"],
+    "data": ["CPGRAMS: about 20+ lakh grievances a year, average disposal about 15-20 days (DARPG 2024)"],
+    "intro": ["Accountability answers 'who answers to whom'. Transparency answers 'who can see what'. Together they turn power into trust."],
+    "wf": ["A statutory, justiciable charter with compensation for delay (Right to Services model)", "Citizen consultation in drafting; periodic review", "Sevottam-compliant departments; independent audits"],
+    "concl": ["Transparency builds trust; trust builds legitimacy. That is the real return on accountability.", "A Citizens' Charter must move from a promise on a wall to a right in law."],
+    "model": {
+      "qid": "GS2-2024-Q14",
+      "intro": "Adopted in 1997 (UK model), Citizens' Charters set service standards. But most remain symbolic, without legal force.",
+      "body": [["Factors hindering it", ["Not legally enforceable; no compensation", "Drafted top-down without consultation (2nd ARC)", "Uniform templates; rarely updated", "Staff not trained or aware; no ownership", "Low citizen awareness; no grievance link"]], ["Measures", ["One-size-does-not-fit-all: decentralised charters (2nd ARC)", "Statutory backing through Right to Services Acts (MP, Bihar, Punjab), with time limits and penalties", "Sevottam certification", "Wide consultation; periodic review", "Link to CPGRAMS and dashboards"]]],
+      "wf": ["A central Right to Services law (draft bill 2011, lapsed)"],
+      "concl": "A charter becomes real when citizens can enforce it, moving from courtesy to commitment."
+    }
+  },
+  "Civil Services & Bureaucracy": {
+    "mn": "N-E-R-A",
+    "mnFull": "Neutrality · Efficiency · Responsiveness · Accountability",
+    "pat": "6 PYQs (2014, 2016, 2017, 2020, 2024, 2026). Questions focus on reform: cadre system, generalist vs specialist (2026), integrity and perception (2024). Use Mission Karmayogi and lateral entry as recent examples.",
+    "angles": [["Neutrality", "Political neutrality vs commitment (the 'committed bureaucracy' debate of the 1970s); politicisation through transfers"], ["Efficiency", "Generalist-heavy structure; rule-boundedness; red tape"], ["Responsiveness", "Citizen-centric delivery; outcome orientation"], ["Accountability", "APAR reform; 360-degree appraisal; Art 311 protection vs performance"]],
+    "arts": ["Art 309-312 (Art 312: All India Services)", "Art 311: protection against arbitrary dismissal", "AIS (Conduct) Rules 1968"],
+    "cases": ["T.S.R. Subramanian (2013): Civil Services Boards; fixed tenure; written orders", "Prakash Singh (2006): police reforms"],
+    "comm": ["Kothari (1976), Satish Chandra (1989), Alagh (2001), Hota (2004) committees", "2nd ARC 10th Report 'Refurbishing of Personnel Administration' (2008): mid-career reviews; domain assignment", "Mission Karmayogi (NPCSCB, 2020): iGOT platform, competency-based"],
+    "data": ["Lateral entry: 63 appointments by 2024 (in Parliament); the Aug 2024 advertisement was withdrawn over reservation concerns"],
+    "intro": ["Sardar Patel called the civil services the 'steel frame of India'. The challenge now is turning steel into a flexible frame."],
+    "wf": ["Domain specialisation after 13 years (2nd ARC)", "Fixed tenure and Civil Services Boards (TSR Subramanian)", "Competency framework (Karmayogi); 360-degree appraisal", "Calibrated lateral entry for specialist roles"],
+    "concl": ["Weber's ideal bureaucracy must evolve into a citizen-centric one: neutral, competent and empathetic.", "Reform is not about replacing the steel frame but making it fit for Viksit Bharat."],
+    "model": {
+      "qid": "GS2-2026-Q8",
+      "intro": "The Indian civil services, especially the IAS, are designed around generalists who rotate across sectors. This legacy of the ICS is now debated against the specialised needs of modern governance.",
+      "body": [["Advantages", ["Big-picture and coordination skills: district collector as integrator", "Field exposure across sectors leads to holistic policy-making", "National integration through AIS cadres (Art 312)", "Flexibility in deployment during crises (COVID, elections)"]], ["Limitations", ["Lack of domain depth in tech-heavy sectors (AI, climate, finance)", "Frequent transfers cut tenure: average about 16 months in some posts", "Specialists are sidelined (the 'generalist-specialist' conflict)", "Slow to adapt to outcome-based governance"]]],
+      "wf": ["Domain assignment after mid-career review (2nd ARC)", "Lateral entry and specialist tracks", "Mission Karmayogi competency mapping"],
+      "concl": "India needs 'T-shaped' civil servants: generalist breadth with specialist depth."
+    }
+  },
+  "Self-Help Groups & Microfinance": {
+    "mn": "F-E-S-C",
+    "mnFull": "Financial inclusion · Empowerment · Social capital · Constraints",
+    "pat": "6 PYQs, all from 2013 to 2021 (none in 2022-26, so a revival is possible). Always linked with women's empowerment and poverty. Know SBLP, DAY-NRLM, Kudumbashree and Lakhpati Didi.",
+    "angles": [["Financial inclusion", "SBLP (NABARD 1992), credit without collateral, joint liability; bank linkage"], ["Empowerment", "Women's decision-making, mobility, political participation (SHG members became panchayat members)"], ["Social capital", "Collective action against liquor and dowry; health and nutrition messaging"], ["Constraints", "Patriarchy (control by male relatives); MFI over-indebtedness (Andhra crisis, 2010); low-value enterprises; weak market linkage"]],
+    "arts": ["DAY-NRLM (2011), DAY-NULM", "RBI Microfinance Regulations (2022)", "AP Microfinance Ordinance (2010)"],
+    "cases": [],
+    "comm": ["Malegam Committee (2011): MFI regulation", "NABARD SBLP (1992)"],
+    "data": ["DAY-NRLM: about 10 crore women in about 90 lakh SHGs (MoRD 2024)", "Lakhpati Didi: target of 3 crore; about 1.5 crore+ reported by 2025 (verify)", "SHG NPAs are low, about 2-3% (NABARD 'Status of Microfinance')", "Kudumbashree (Kerala, 1998): about 46 lakh members"],
+    "intro": ["SHGs are India's 'own innovation' in poverty alleviation. With the 1992 SBLP they turned women from beneficiaries into bankable entrepreneurs."],
+    "wf": ["Move from credit to enterprise: market linkage, ONDC, e-commerce (Saras melas)", "Digital bookkeeping (e-Shakti)", "SHG federations into producer companies", "Responsible-lending caps for MFIs (RBI 2022)"],
+    "concl": ["SHGs show that development works best when the poor organise themselves. Social capital becomes economic capital.", "Women-led development is the multiplier for Viksit Bharat."],
+    "model": {
+      "qid": "GS2-2021-Q13",
+      "intro": "Gender inequality, poverty and malnutrition reinforce one another. Microfinance through women's SHGs attacks all three at once.",
+      "body": [["Breaking the poverty link", ["Collateral-free credit leads to micro-enterprises (Kudumbashree, Jeevika in Bihar)", "Income smoothing; less dependence on moneylenders", "Lakhpati Didi: livelihood diversification"]], ["Breaking the gender link", ["Control over income raises bargaining power in the household", "Leadership: SHG women contest panchayat polls", "Collective action against domestic violence and liquor (Andhra, Bihar)"]], ["Breaking the malnutrition link", ["Women's income is spent more on food and children", "SHGs run take-home rations and community kitchens (Kerala)", "Poshan Abhiyaan behaviour change through SHG meetings"]], ["Limits", ["Male capture of loans", "Over-indebtedness (Andhra 2010)", "Low-productivity activities"]]],
+      "wf": ["Enterprise and market linkage", "Financial literacy", "Convergence with ICDS"],
+      "concl": "SHG microfinance can break the vicious cycle, but only when credit comes with capability and voice."
+    }
+  },
+  "Poverty, Hunger & Inequality": {
+    "mn": "I-N-C-O-M-E",
+    "mnFull": "Incidence · Nutrition · Causes · Outcomes (HDI) · Measures · Equity",
+    "pat": "11 PYQs, the most-asked Social Justice topic. It rose sharply after 2017 and was asked in 2017 (twice), 2018, 2019 (twice), 2020, 2022, 2024, 2025 and 2026. Questions use the multidimensional lens (MPI 2020, the poverty-malnutrition cycle in 2024 and 2026, the 'paradox of poverty' in 2025). Fresh data is the differentiator.",
+    "angles": [["Incidence", "Poverty lines: Lakdawala, Tendulkar (21.9% in 2011-12), Rangarajan (29.5%); MPI; World Bank $3/day"], ["Nutrition", "NFHS-5: stunting 35.5%, wasting 19.3%, underweight 32.1%, anaemia in women 57%"], ["Causes", "Asset inequality (land, education); informality; low social spending; caste and gender"], ["Outcomes", "HDI rank about 130 (UNDP 2025); learning poverty"], ["Measures", "NFSA, PMGKAY (free grain to about 81 crore people), MGNREGA, PM-JAY, PM POSHAN, Poshan 2.0"], ["Equity", "Top 10% hold about 58-65% of wealth (various estimates); regional gaps (Bihar vs Kerala)"]],
+    "arts": ["Art 38 (welfare state; reduce inequality), Art 39(b), (c) (distribution of resources)", "Art 47 (nutrition and public health)", "NFSA 2013"],
+    "cases": ["PUCL (2001): Right to Food", "Property Owners Association (2024): Art 39(b) interpreted narrowly; not all private resources are 'material resources of the community'"],
+    "comm": ["Tendulkar (2009), Rangarajan (2014) committees", "NITI Aayog National MPI (2023)", "UNDP-OPHI Global MPI"],
+    "data": ["NITI MPI: 24.82 crore escaped multidimensional poverty (2013-14 to 2022-23); headcount 29.17% to 11.28%", "World Bank (2025): extreme poverty ($3/day) 27.1% (2011-12) to 5.3% (2022-23)", "NFHS-5 (2019-21): stunting 35.5%, wasting 19.3%, underweight 32.1%", "HCES 2022-23: rural-urban MPCE gap narrowed to about 70%"],
+    "intro": ["Poverty in India is now less about income alone than about deprivations in health, education and living standards (MPI). Hunger is about more than a lack of food.", "Hook: 'India lifted about 25 crore out of multidimensional poverty in a decade (NITI 2023), yet more than a third of its children are stunted (NFHS-5).'"],
+    "wf": ["A life-cycle approach: first 1,000 days (Poshan 2.0, ICDS)", "Shift from calories to nutrition: millets, fortification, diet diversity", "Human-capital spending: health 2.5% of GDP (NHP 2017), education 6% (NEP)", "Asset redistribution: land records, skilling, credit for the poor"],
+    "concl": ["Ending poverty means expanding capabilities (Amartya Sen), not just raising incomes.", "SDG 1 and 2 by 2030 need welfare plus growth plus good governance, all three together."],
+    "model": {
+      "qid": "GS2-2024-Q13",
+      "intro": "Poverty leads to poor diet, which leads to stunting and low learning, which leads to low earnings, which leads to poverty. NFHS-5 shows 35.5% of children stunted: a human capital crisis.",
+      "body": [["How the cycle works", ["Maternal anaemia (57%) leads to low birth weight", "Food insecurity and poor diet diversity", "Ill health causes out-of-pocket spending and debt", "Cognitive deficits lead to low productivity (World Bank Human Capital Index: 0.49)"]], ["Steps to break it", ["Nutrition: Poshan 2.0, fortified rice, millets, PM POSHAN", "Health: Ayushman Arogya Mandirs, PM-JAY, Anaemia Mukt Bharat", "Income: MGNREGA, SHG livelihoods (Lakhpati Didi), skilling", "WASH: Swachh Bharat, Jal Jeevan Mission (diarrhoea causes wasting)", "Women's education and empowerment as the multiplier", "Monitoring: Poshan Tracker; convergence at the anganwadi"]]],
+      "wf": ["First 1,000 days focus", "Convergence of ICDS, health and WASH", "Behaviour change (Jan Andolan)"],
+      "concl": "Investing in nutrition is the highest-return investment for India's demographic dividend."
+    }
+  },
+  "Women, Children & Vulnerable Sections": {
+    "mn": "L-I-S-A",
+    "mnFull": "Law · Institutions · Schemes · Attitudes (social change)",
+    "pat": "12 PYQs, the broadest Social Justice topic: disability (RPwD Act, twice), children (NCPCR digital era 2025, National Child Policy), women (social capital 2025, patriarchy 2021), tribals (2026), the vulnerable in general (2019, 2023). The usual frame is 'law exists, implementation and attitude lag'.",
+    "angles": [["Law", "RPwD 2016, POCSO 2012, JJ Act 2015, PCPNDT, PWDVA 2005, SC/ST (PoA) Act 1989, FRA 2006, PESA 1996, Transgender Persons Act 2019"], ["Institutions", "NCW, NCPCR, NCSC, NCST, Chief Commissioner for Persons with Disabilities"], ["Schemes", "BBBP, Mission Shakti, Sugamya Bharat, PM-JANMAN (PVTGs), Eklavya schools"], ["Attitudes", "Patriarchy, stigma, ableism; sensitisation; representation"]],
+    "arts": ["Art 15(3), 15(4), 16(4), 17, 23, 24, 39(e), (f), 41, 46", "5th and 6th Schedules; Art 244, 275(1)", "Art 243D, 243T, 330A (women's reservation)"],
+    "cases": ["Vishaka (1997)", "NALSA (2014): transgender persons are a 'third gender'", "Vikash Kumar (2021): reasonable accommodation under RPwD", "Samatha (1997): tribal land", "Orissa Mining Corp (Niyamgiri, 2013): Gram Sabha consent"],
+    "comm": ["Xaxa Committee (2014): tribal status", "Verma Committee (2013): crimes against women", "Lokur Committee (2018): tribal identification criteria (earlier)"],
+    "data": ["Female LFPR (PLFS 2023-24): about 41.7%, up from 23.3% in 2017-18", "Disability: 2.21% of the population (Census 2011), likely undercounted", "RPwD: 21 disabilities; 4% job reservation; 5% in higher education", "PVTGs: 75 groups"],
+    "intro": ["The test of a civilisation is how it treats its weakest. Art 46 makes the State's duty to the vulnerable a constitutional directive."],
+    "wf": ["Move from welfare to rights and dignity (rights-based approach)", "Participation of beneficiaries in design (the 2019 PYQ theme)", "Sensitisation of officials; accessible infrastructure (Sugamya Bharat)", "Disaggregated data (disability census, gender budgeting)"],
+    "concl": ["Inclusion is not charity but the Constitution's promise of 'justice: social, economic and political'.", "Antyodaya, the last person first, is the measure of development."],
+    "model": {
+      "qid": "GS2-2022-Q14",
+      "intro": "The RPwD Act 2016 brought India in line with the UNCRPD, expanding recognised disabilities from 7 to 21. But law without attitudinal change remains paper.",
+      "body": [["Strong legal design", ["Rights-based: equality, non-discrimination, reasonable accommodation", "4% job reservation; 5% in higher education", "Accessibility mandates; Chief and State Commissioners; special courts"]], ["Why it remains a legal document", ["Low awareness among officials, so certificates are delayed (UDID backlog)", "Inaccessible buildings and transport despite Sugamya Bharat", "Stigma: disability seen as charity or karma", "Vacancies in reserved posts; weak penalties"]], ["Sensitisation is the missing link", ["Training of officials (Karmayogi modules)", "Inclusive schooling, which normalises disability", "Media and celebrity campaigns (Paralympians)"]]],
+      "wf": ["Accessibility audits", "Penalties for non-compliance", "Disabled persons' organisations in policy"],
+      "concl": "Rights for persons with disabilities become real only when society changes how it sees them."
+    }
+  },
+  "Education & Skills": {
+    "mn": "A-E-Q-E",
+    "mnFull": "Access · Equity · Quality · Employability",
+    "pat": "8 PYQs. NEP 2020 (2020), the RTE Act (2022), the education-skill-employment link (2023), HRD (2023), welfare vs strategic investment (2026). Recent questions treat education as human capital and development.",
+    "angles": [["Access", "GER: primary about 100%; higher education about 28% (AISHE 2021-22), NEP target 50% by 2035"], ["Equity", "Girls, SC/ST, rural, digital divide; RTE 25% EWS quota"], ["Quality", "ASER 2024: only about 23% of Class 3 children in government schools can read a Class 2 text (recovering after COVID); teacher vacancies"], ["Employability", "India Skills Report: about 50-55% graduates employable; PMKVY; apprenticeships; NSQF"]],
+    "arts": ["Art 21A (86th Amendment 2002)", "Art 45 (early childhood)", "Art 51A(k)", "RTE Act 2009", "Concurrent List entry 25 (42nd Amendment)"],
+    "cases": ["Mohini Jain (1992), Unnikrishnan (1993): right to education", "Society for Unaided Private Schools (2012): 25% quota upheld", "Pramati (2014): RTE not applicable to minority schools"],
+    "comm": ["Kothari Commission (1964-66): 6% of GDP", "Kasturirangan Committee: NEP 2020", "Yash Pal Committee (2009)"],
+    "data": ["NEP 2020: 5+3+3+4; mother tongue to Class 5; 6% of GDP target (actual about 4.1-4.6%)", "AISHE 2021-22: GER 28.4%", "PLFS: youth unemployment among graduates is about 2-3 times the overall rate"],
+    "intro": ["Education is the 'most powerful weapon to change the world' (Mandela). For India it decides whether the demographic dividend becomes a demographic disaster."],
+    "wf": ["Foundational literacy and numeracy (NIPUN Bharat)", "Spend 6% of GDP; teacher training", "Integrate vocational education from Class 6 (NEP)", "Industry-linked apprenticeships; Skill India Digital"],
+    "concl": ["Education is both a welfare right and a strategic investment. The two are complementary, not competing.", "A learning society is the foundation of a knowledge economy (SDG 4)."],
+    "model": {
+      "qid": "GS2-2023-Q14",
+      "intro": "India adds about 1.2 crore people to its workforce a year, yet only about half of graduates are employable (India Skills Report). The education-skill-employment chain is weak.",
+      "body": [["The linkages", ["Education gives foundational and cognitive skills, which make skilling possible", "Skilling gives job-specific competence, which leads to employability", "Employment feeds back into demand for relevant education (signalling)"]], ["Where the chain breaks", ["Weak foundations (ASER) undermine skill training", "Skilling is supply-driven; low placement rates under PMKVY (flagged by parliamentary committees)", "Vocational education carries stigma; only about 4% of the workforce has formal vocational training (PLFS)", "Industry-academia gap; informal jobs"]], ["Reforms underway", ["NEP 2020: vocational education from Class 6, internships", "NSQF; Academic Bank of Credits", "National Apprenticeship Promotion Scheme"]]],
+      "wf": ["Demand-led skilling (district skill plans)", "Dual system (German model)", "Recognition of prior learning"],
+      "concl": "Seamless links from classroom to career turn human resources into human capital."
+    }
+  },
+  "Health": {
+    "mn": "A-A-Q-F",
+    "mnFull": "Access · Affordability · Quality · Financing (plus Community)",
+    "pat": "7 PYQs, about every 2 years (2013, 2015, 2016, 2018, 2020, 2021, 2024). Primary and community health is the repeated focus (2018, 2021, 2024), along with public vs private (2015, 2024). Use the Alma-Ata / PHC framing.",
+    "angles": [["Access", "PHC and HWC network (Ayushman Arogya Mandirs, about 1.75 lakh); doctor-population ratio; rural shortfalls (Rural Health Statistics)"], ["Affordability", "Out-of-pocket spending about 39% (NHA 2021-22), down from 64% in 2013-14; PM-JAY Rs 5 lakh cover"], ["Quality", "NQAS accreditation; specialist shortfall of about 80% in CHCs"], ["Financing", "Public health spending about 1.8-1.9% of GDP vs the NHP 2017 target of 2.5% by 2025"], ["Community", "ASHAs (about 10 lakh), VHSNCs, Jan Arogya Samitis"]],
+    "arts": ["Art 21 (health is part of the right to life: Paschim Banga Khet Mazdoor Samity, 1996)", "Art 47", "Public health is a State List subject (entry 6)"],
+    "cases": ["Paschim Banga Khet Mazdoor Samity (1996): emergency treatment", "Parmanand Katara (1989)"],
+    "comm": ["Bhore Committee (1946)", "Alma-Ata Declaration (1978): Health for All", "NHP 2017", "High Level Expert Group on UHC (K. Srinath Reddy, 2011)"],
+    "data": ["NHA 2021-22: OOPE about 39.4% of total health expenditure", "PM-JAY: about 55 crore people covered; extended to all 70+ seniors (2024)", "MMR 97 per lakh (2018-20, SRS); IMR 28 (2020)"],
+    "intro": ["Health is wealth, and for the poor, ill health is the fastest path into poverty: OOPE pushes about 5-6 crore people into poverty each year (WHO/NHA estimates)."],
+    "wf": ["Raise public spending to 2.5% of GDP", "Strengthen PHCs (gatekeeping, a free essential medicines list)", "Regulated PPP; Clinical Establishments Act adoption", "Digital health (ABDM); a public health cadre (as in TN)"],
+    "concl": ["Universal health coverage (SDG 3.8) is both a moral imperative and an economic multiplier.", "A strong primary health system is the first line of defence for a healthy, productive India."],
+    "model": {
+      "qid": "GS2-2024-Q12",
+      "intro": "With OOPE at about 39% and a growing private share, marketisation risks excluding the poor. The State must anchor public healthcare.",
+      "body": [["Adverse impacts of marketisation", ["Cost escalation and catastrophic spending", "Urban concentration of hospitals; rural neglect", "Over-medicalisation and unnecessary procedures", "Weak regulation of private hospitals"]], ["Measures to expand grassroots reach", ["Ayushman Arogya Mandirs: 12 service packages, teleconsultation (e-Sanjeevani)", "ASHAs and Community Health Officers; mid-level providers", "Free drugs and diagnostics (TN, Rajasthan models); Jan Aushadhi", "Mobile medical units for tribal and hilly areas", "Public health cadre (TN model); NQAS quality", "Community monitoring through Jan Arogya Samitis"]], ["Regulating the market", ["Clinical Establishments Act; price caps (NPPA stents)"]]],
+      "wf": ["2.5% of GDP public spending", "Strategic purchasing through PM-JAY"],
+      "concl": "The State must be the steward, not a bystander, so that health is a right and not a commodity."
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+ "GEO-U3-001": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2023",
+   "year": 2023,
+   "theme": "Insolation, Heat Budget & Temperature",
+   "stem": "Consider the following statements:\nStatement-I: The temperature contrast between continents and oceans is greater during summer than in winter.\nStatement-II: The specific heat of water is more than that of land surface.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement II is obviously true and seems to 'explain' a land-sea contrast, so (a) is tempting. The question is in which season the contrast is larger. In winter, continents in high latitudes (Siberia, Canada) get far colder while oceans stay mild, so the gap is wider than in summer.",
+   "concept": "NCERT's January isotherm map shows isotherms bending sharply equatorward over cold continents and poleward over warm oceans (Gulf Stream, North Atlantic Drift). That is the sharpest land-sea contrast of the year.",
+   "approach": "Picture a Siberian January (about −40 °C) next to the North Atlantic (about +5 °C), then a July (about 20 °C land and 15 °C sea). Winter contrast is bigger, so I is false.",
+   "tip": "Statement I-II format: decide the truth of each statement before thinking about 'explains'."
+  }
+ },
+ "GEO-U3-002": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2020",
+   "year": 2020,
+   "theme": "Ocean Relief, Salinity & Temperature",
+   "stem": "With reference to Ocean Mean Temperature (OMT), which of the following statements is/are correct?\n1. OMT is measured up to a depth of 26°C isotherm which is 129 meters in the south-western Indian Ocean during January-March.\n2. OMT collected during January-March can be used in assessing whether the amount of rainfall in monsoon will be less or more than a certain long-term mean.\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The precise '129 m' figure makes statement 1 look lifted from a source. The 26 °C isotherm depth in the SW Indian Ocean during January-March is about 50-100 m, so the number is off.",
+   "concept": "OMT (the average temperature from the surface to the 26 °C isotherm) captures ocean heat content better than sea surface temperature. Its January-March value predicts whether the Indian monsoon will be above or below normal with about 80% accuracy.",
+   "approach": "Statement 2 states the purpose of OMT and is clearly true. Statement 1 rests on a hyper-specific number; when in doubt, distrust it. Answer 2 only.",
+   "tip": "Current-affairs science questions often take statements from a single news article. The purpose statement is usually true and the inserted number is the trap."
+  }
+ },
+ "GEO-U3-003": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U3-004": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves",
+   "stem": "Tides occur in the oceans and seas due to which among the following?\n1. Gravitational force of the Sun\n2. Gravitational force of the Moon\n3. Centrifugal force of the Earth\nSelect the correct answer using the code given below:",
+   "options": {
+    "a": "1 only",
+    "d": "1, 2 and 3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "You may drop centrifugal force as 'not real'. NCERT explicitly says gravitation and centrifugal force together cause the two tidal bulges.",
+   "concept": "Gravity creates the bulge facing the Moon, and centrifugal force (Earth-Moon rotation about their common centre) creates the opposite bulge. The Sun's pull adds spring and neap tides.",
+   "approach": "Two bulges need two forces, and the Sun matters for spring tides. All three, so (d).",
+   "tip": "Spring tides at new and full moon (alignment), neap tides at the quarters (right angle)."
+  }
+ },
+ "GEO-U3-005": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature",
+   "stem": "Which of the following have coral reefs?\n1. Andaman and Nicobar Islands\n2. Gulf of Kachchh\n3. Gulf of Mannar\n4. Sunderbans\nSelect the correct answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Sunderbans is a famous coastal ecosystem, but it is a muddy, fresh-brackish delta, unsuitable for corals.",
+   "concept": "India's four major reef areas: Gulf of Mannar, Gulf of Kachchh, Andaman and Nicobar, Lakshadweep. Palk Bay also has some reefs.",
+   "approach": "Corals need clear, saline water. River deltas carrying silt and fresh water rule out the Sunderbans.",
+   "tip": "Mangroves and corals rarely co-dominate: a delta means mangroves, a clear sea means corals."
+  }
+ },
+ "GEO-U3-006": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves",
+   "options": {
+    "a": "warm and cold atmospheric currents meet",
+    "b": "rivers drain out large amounts of fresh water into the sea",
+    "d": "continental shelf is undulating"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) swaps 'oceanic' for 'atmospheric', a one-word trap.",
+   "concept": "Convergence of warm and cold currents (e.g., Gulf Stream and Labrador at the Grand Banks, Kuroshio and Oyashio off Japan) mixes nutrients and drives plankton blooms, which feed fish.",
+   "approach": "Read the noun carefully: oceanic, not atmospheric.",
+   "tip": "The world's great fishing grounds: Grand Banks, Dogger Bank, NW Pacific, Peru (upwelling)."
+  }
+ },
+ "GEO-U3-007": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Revolution looks as relevant as rotation. Revolution only gives seasons; it doesn't directly drive currents. The Coriolis effect comes from rotation.",
+   "concept": "Primary forces on currents: solar heating, wind, gravity, Coriolis (rotation). Secondary: temperature and salinity differences (density), plus coastlines.",
+   "approach": "Keep 1, 2 and 3 as textbook factors. Drop 4, which leaves (b).",
+   "tip": "Rotation (Coriolis) shows up in winds, currents and cyclones. Revolution belongs with seasons and day length."
+  }
+ },
+ "GEO-U3-008": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Deepening Malacca sounds like it helps shipping. It would let bigger ships in, but it doesn't shorten the route: same path, same distance.",
+   "concept": "A Kra Isthmus canal in southern Thailand would bypass the Malacca Strait and cut about 1,200 km off the India-East Asia route. Thailand is debating it (the 'Thai Canal' and land-bridge proposals).",
+   "approach": "Ask what reduces distance: a shortcut, not a deeper channel.",
+   "tip": "Chokepoints: Malacca, Hormuz, Bab-el-Mandeb, Suez, Panama. Kra is the proposed bypass."
+  }
+ },
+ "GEO-U3-009": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'95%' is an inflated figure for ice. The true share is about 69%, with groundwater about 30%.",
+   "concept": "Of all water, about 2.5-3% is fresh. Usable surface and ground freshwater is under 1% of the total.",
+   "approach": "Recall 69/30/1 (see GEO-U2-009). 95% is wrong, so (a).",
+   "tip": "The same data is tested in a different frame, so learn it once."
+  }
+ },
+ "GEO-U3-010": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "You may think 'bigger ocean, bigger range'. It is the reverse: bigger water bodies have smaller ranges. The narrower Atlantic, flanked by large continents, has the greater range.",
+   "concept": "The Northern Hemisphere has more land, so it has greater continentality and greater annual ranges. The Southern Hemisphere is ocean-dominated and its ranges are moderated.",
+   "approach": "Apply one rule to both statements: more land means a higher range. Pacific (more water) has the lower range; NH (more land) has the higher range. So (b).",
+   "tip": "Continentality is behind many climate statements. Water moderates temperature."
+  }
+ },
+ "GEO-U3-011": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves",
+   "stem": "Consider the following statements:\n1. Ocean currents are the slow-surface movement of water in the ocean.\n2. Ocean currents assist in maintaining the Earth's heat balance.\n3. Ocean currents are set in motion primarily by prevailing winds.\n4. Ocean currents are affected by the configuration of the ocean.\nWhich of these statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Slow-surface' may look wrong because deep (thermohaline) currents exist. As a general description of the main surface currents it is accepted.",
+   "concept": "Surface currents are wind-driven gyres that carry heat poleward. Coastlines and basin shape deflect them.",
+   "approach": "Each is a broad textbook statement, so (d).",
+   "tip": "Older (pre-2010) questions often have 'all correct' answers built from definitions."
+  }
+ },
+ "GEO-U3-012": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves",
+   "stem": "Which of the following pair of oceanic currents is shown in the given map? (The map in the book shows the coast of West and South-West Africa: a cold current flowing north along the south-western coast and a warm current flowing east along the Gulf of Guinea coast.)",
+   "options": {
+    "d": "Benguela and Guinea"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Agulhas is also an African current, but it runs along the east coast (Indian Ocean side).",
+   "concept": "Benguela: cold, flows northward along Namibia and Angola, and creates the Namib desert. Guinea Current: warm, flows eastward into the Gulf of Guinea.",
+   "approach": "West African map plus a cold current on the SW coast means Benguela. The current in the Gulf is the Guinea current.",
+   "tip": "Map-reading: cold currents on the west of continents, warm ones on the east (in the tropics)."
+  }
+ },
+ "GEO-U3-013": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves",
+   "options": {
+    "d": "Indian Ocean has greater variation in salinity"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Half an ocean' and 'land-locked' describe the Indian Ocean's shape (closed in the north), which matters, but the reversal itself comes from seasonal monsoon winds.",
+   "concept": "North Indian Ocean currents reverse: clockwise in summer (SW monsoon drift) and anticlockwise in winter (NE monsoon drift). This is the only major ocean where currents reverse seasonally.",
+   "approach": "A change in direction needs a changing driver. Monsoon winds reverse, so (b).",
+   "tip": "The Somali Current reverses with the monsoon, and summer upwelling off Somalia boosts fisheries."
+  }
+ }
+}

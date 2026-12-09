@@ -1,0 +1,1473 @@
+{
+ "GEO-U5-001": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Cashew and papaya are so common in India (Kerala cashew, roadside papaya) that they feel native. Both were brought by the Portuguese from the Americas.",
+   "concept": "Exotic: cashew (Brazil), papaya (Central America), also chilli, tomato, potato, guava, pineapple. Native: red sanders (Pterocarpus santalinus, endemic to the Seshachalam hills in AP, IUCN Endangered).",
+   "approach": "Ask which plants came with the Columbian exchange. Only red sanders is native, so one.",
+   "tip": "Red sanders is in the news for smuggling (the 'Pushpa' film) and is CITES Appendix II."
+  }
+ },
+ "GEO-U5-002": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "options": {
+    "a": "Ghaghara - Gomati - Gandak - Kosi",
+    "b": "Gomati - Ghaghara - Gandak - Kosi",
+    "c": "Ghaghara - Gomati - Kosi - Gandak",
+    "d": "Gomati - Ghaghara - Kosi - Gandak"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Ghaghara is the bigger, more famous river, so you may put it first. The Gomati joins near Varanasi (Ghazipur), before the Ghaghara (at Chhapra).",
+   "concept": "Left-bank Ganga tributaries below Prayagraj, west to east: Gomati, Ghaghara, Gandak (at Patna, Hajipur), Kosi (near Kursela).",
+   "approach": "Kosi is clearly last (Bihar-Nepal east), which removes (c) and (d). Then Gomati comes before Ghaghara.",
+   "tip": "Strictly the Gomati is plains-fed (Pilibhit), not Himalayan, but UPSC ignored that."
+  }
+ },
+ "GEO-U5-003": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the following information:\nWaterfall | Region | River\n1. Dhuandhar | Malwa | Narmada\n2. Hundru | Chota Nagpur | Subarnarekha\n3. Gersoppa | Western Ghats | Netravati\nIn how many of the above rows is the given information correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Each wrong row has one bad cell. Dhuandhar is on the Narmada near Jabalpur (Mahakoshal, not Malwa). Gersoppa (Jog) is in the Western Ghats but on the Sharavati, not the Netravati.",
+   "concept": "Hundru Falls, near Ranchi on the Chota Nagpur plateau, is on the Subarnarekha. Jog/Gersoppa is on the Sharavati in Shimoga, Karnataka.",
+   "approach": "Check every cell. Only row 2 is fully right.",
+   "tip": "Learn waterfall-river pairs: Jog (Sharavati), Shivasamudram (Cauvery), Athirapally (Chalakudy), Dudhsagar (Mandovi), Chitrakote (Indravati)."
+  }
+ },
+ "GEO-U5-004": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the following statements:\n1. Jhelum River passes through Wular Lake.\n2. Krishna River directly feeds Kolleru Lake.\n3. Meandering of Gandak River formed Kanwar Lake.\nHow many of the statements given above are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Kolleru lies between the Krishna and Godavari deltas, so 'Krishna feeds it' sounds right, but it is fed by seasonal streams (Budameru, Tammileru). Kanwar Lake (Begusarai) is an oxbow of the Burhi Gandak, not the Gandak.",
+   "concept": "Wular, India's largest freshwater lake, is on the Jhelum. Kolleru is a Ramsar site and a freshwater lake between the deltas. Kanwar Taal is Bihar's first Ramsar site.",
+   "approach": "Watch the qualifier 'directly' and the exact river name (Burhi Gandak). Only 1 survives.",
+   "tip": "Ramsar sites are frequent picks. Learn which river and how each lake formed."
+  }
+ },
+ "GEO-U5-005": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Bhitarkanika and Naupada are marshy coastal wetlands, but they owe their existence to river deltas and lagoons, not repeated sea-level falls.",
+   "concept": "The Rann of Kutch was a shallow arm of the Arabian Sea. Tectonic uplift and repeated sea-level falls left a vast seasonal salt marsh.",
+   "approach": "Ask which marsh used to be sea. The Rann (it was navigable in historical times).",
+   "tip": "The Great Rann is also home to the Indian wild ass (Little Rann) and the 'white desert' festival."
+  }
+ },
+ "GEO-U5-006": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "Consider the following statements:\n1. Amarkantak Hills are at the confluence of Vindhya and Sahyadri Ranges.\n2. Biligirirangan Hills constitute the easternmost part of Satpura Range.\n3. Seshachalam Hills constitute the southernmost part of Western Ghats.\nHow many of the statements given above are correct?",
+   "options": {
+    "d": "None"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Each statement places a real hill range in the wrong system. Amarkantak is where the Vindhya meets the Satpura (not the Sahyadri). Biligirirangan (BRT) is where the Eastern and Western Ghats meet. Seshachalam is in the Eastern Ghats (Tirupati).",
+   "concept": "Eastern Ghats hills: Nallamala, Seshachalam, Javadi, Shevaroy, BR Hills. Western Ghats southern end: Agasthyamalai and Cardamom hills.",
+   "approach": "Know which system each hill belongs to. All three are wrong, so none.",
+   "tip": "'Correct hill, wrong range' is the standard 2023 pattern."
+  }
+ },
+ "GEO-U5-007": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "answer": "b",
+   "explanation": "Gandikota canyon ('Grand Canyon of India') in Kadapa district, Andhra Pradesh, was cut by the Pennar (Penna) river through the Erramala hills.",
+   "clears": [
+    "nokey"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Tungabhadra and Krishna gorges are well known (Hampi, Srisailam), but Gandikota is in Kadapa on the Pennar.",
+   "concept": "The Pennar rises in Karnataka (Nandi Hills area) and flows east through Rayalaseema to the Bay of Bengal near Nellore.",
+   "approach": "Gandikota is in Kadapa district, and the Pennar flows through Kadapa.",
+   "tip": "Gandikota also has a Pemmasani-era fort and is a tourism hotspot."
+  }
+ },
+ "GEO-U5-008": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "Consider the following pairs:\nPeak : Mountains\n1. Namcha Barwa : Garhwal Himalaya\n2. Nanda Devi : Kumaon Himalaya\n3. Nokrek : Sikkim Himalaya\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Nokrek sounds Himalayan but is the highest peak of the Garo Hills (Meghalaya), a biosphere reserve. Namcha Barwa is at the eastern Himalayan syntaxis in Tibet, near Arunachal.",
+   "concept": "Nanda Devi falls in the Kumaon Himalaya (between the Sutlej and Kali). The Kumaon and Garhwal division is debated; NCERT places it in Kumaon.",
+   "approach": "Eliminate 1 and 3, leaving (b).",
+   "tip": "Nokrek is a biosphere reserve and home to wild citrus (Citrus indica)."
+  }
+ },
+ "GEO-U5-009": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "With reference to the Indus River system, of the following four rivers, three of them pour into one of them which joins the Indus direct. Among the following, which one is such river that joins the Indus direct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Chenab is the biggest of the five and collects the Jhelum and Ravi, so it looks like the trunk. The Chenab then joins the Sutlej (as the Panjnad), which meets the Indus near Mithankot.",
+   "concept": "Jhelum and Ravi go into the Chenab, the Chenab with the Beas-fed Sutlej forms the Panjnad, and the Panjnad joins the Indus.",
+   "approach": "Follow the confluence chain to its end.",
+   "tip": "The Beas joins the Sutlej at Harike in Punjab (a Ramsar wetland)."
+  }
+ },
+ "GEO-U5-010": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "answer": "d",
+   "explanation": "Didwana, Kuchaman, Sargol and Khatu are saline lakes of Rajasthan (like Sambhar, Pachpadra and Lunkaransar), formed in the arid interior drainage of the Thar region.",
+   "clears": [
+    "nokey"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Ramsar sites' is the trendy option. Only Sambhar among Rajasthan's salt lakes is a Ramsar site.",
+   "concept": "Rajasthan's inland drainage produces salt lakes: Sambhar (the largest), Didwana, Pachpadra, Lunkaransar, Kuchaman.",
+   "approach": "Rajasthan names point to the desert, where glaciers and mangroves are impossible. Answer: saline lakes.",
+   "tip": "Sambhar supplies a large share of Rajasthan's salt and is a flamingo site."
+  }
+ },
+ "GEO-U5-011": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The Brahmani and Subarnarekha flow through Odisha too, but they rise on the Chota Nagpur plateau in Jharkhand.",
+   "concept": "The Nagavali and Vamsadhara rise in the Eastern Ghats (Kalahandi and Rayagada, Odisha) and flow into Andhra Pradesh.",
+   "approach": "Know which plateau feeds each river. Chota Nagpur rivers: Damodar, Subarnarekha, Brahmani (South Koel).",
+   "tip": "The Vamsadhara water dispute between AP and Odisha keeps this river in the news."
+  }
+ },
+ "GEO-U5-012": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Granite and schist give red soils, not black.",
+   "concept": "Regur (black cotton soil) forms from Deccan Trap basalt (fissure eruptions). It is rich in lime, iron and magnesium, low in nitrogen and phosphorus, and has high moisture retention with self-ploughing cracks.",
+   "approach": "Black soil comes from basalt, which comes from fissure volcanism.",
+   "tip": "Soil and parent rock: black from basalt, red from granite and gneiss, laterite from leaching, alluvial from river deposits."
+  }
+ },
+ "GEO-U5-013": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Aksai Chin and Leh are nearby references, but Siachen lies north-west of both.",
+   "concept": "Siachen glacier is in the eastern Karakoram, north of the Nubra Valley. Its meltwater feeds the Nubra, a tributary of the Shyok.",
+   "approach": "Picture it: Nubra Valley, then Siachen to the north, then the Karakoram Pass.",
+   "tip": "Siachen is the second-longest non-polar glacier (after Fedchenko)."
+  }
+ },
+ "GEO-U5-014": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U5-015": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the following pairs:\nFamous Place : River\n1. Pandharpur : Chandrabhaga\n2. Tiruchirappalli : Cauvery\n3. Hampi : Malaprabha\nWhich of the pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Malaprabha is near famous Chalukyan sites (Pattadakal, Aihole, Badami). Hampi sits on the Tungabhadra.",
+   "concept": "Pandharpur is on the Chandrabhaga, the local name of the Bhima. Srirangam island at Tiruchirappalli is on the Cauvery.",
+   "approach": "Hampi-Tungabhadra is well known, so drop 3. Answer (a).",
+   "tip": "Temple-river pairs: Pattadakal (Malaprabha), Nashik (Godavari), Omkareshwar (Narmada)."
+  }
+ },
+ "GEO-U5-016": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Uranium is a recent-news distractor.",
+   "concept": "Aliyar Dam (Tamil Nadu), Isapur Dam (Penganga, Maharashtra), Kangsabati Dam (West Bengal) are all reservoirs.",
+   "approach": "If you know even one (Kangsabati is a well-known irrigation project), the answer is reservoirs.",
+   "tip": "'What is common to' questions: one known item usually solves it."
+  }
+ },
+ "GEO-U5-017": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the following pairs:\nGlacier : River\n1. Bandarpunch : Yamuna\n2. Bara Shigri : Chenab\n3. Milam : Mandakini\n4. Siachen : Nubra\n5. Zemu : Manas\nWhich of the pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Milam is a big Kumaon glacier, but it feeds the Goriganga, not the Mandakini (which comes from Chorabari, Kedarnath). Zemu feeds the Teesta in Sikkim, not the Manas.",
+   "concept": "Bandarpunch feeds the Yamuna, Bara Shigri (Lahaul) the Chandra and so the Chenab, Siachen the Nubra.",
+   "approach": "Sure ones: Siachen-Nubra and Bandarpunch-Yamuna. Only (a) has 1 and 4 without 3 or 5.",
+   "tip": "The 2023 Sikkim GLOF came from South Lhonak lake in the Teesta basin."
+  }
+ },
+ "GEO-U5-018": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Which one of the following is an artificial lake?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Hill-station lakes all look similar. Nainital is a natural tectonic lake, Renuka is natural, and Kolleru is a natural freshwater lake.",
+   "concept": "Kodaikanal lake was created in 1863 by Sir Vere Henry Levinge by damming streams.",
+   "approach": "Recall the British-era construction story.",
+   "tip": "Other man-made lakes: Hussain Sagar, Ooty Lake, Sukhna Lake (Chandigarh)."
+  }
+ },
+ "GEO-U5-019": {
+  "fix": {
+   "theme": "Earthquakes, Volcanoes & Tsunamis",
+   "stem": "Consider the following statements:\n1. The Barren Island volcano is an active volcano located in the Indian territory.\n2. Barren Island lies about 140 km east of Great Nicobar.\n3. The last time the Barren Island volcano erupted was in 1991 and it has remained inactive since then."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 uses the famous 1991 eruption date, but there have been several eruptions since (2005, 2017 and later). 'Inactive since then' is false.",
+   "concept": "Barren Island is India's only confirmed active volcano, about 140 km north-east of Port Blair, in the Andaman Sea.",
+   "approach": "2 gets the reference island wrong, and 3 claims a permanent state. Answer 1 only.",
+   "tip": "Narcondam is a dormant volcano and home of the Narcondam hornbill."
+  }
+ },
+ "GEO-U5-020": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2018",
+   "year": 2018,
+   "theme": "States, Borders & Location-based",
+   "stem": "Among the following cities, which one lies on a longitude closest to that of Delhi?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Nagpur is India's geographic centre and Hyderabad seems central. Delhi is about 77.2°E and Bengaluru about 77.6°E.",
+   "concept": "Longitudes: Delhi 77.2, Bengaluru 77.6, Hyderabad 78.5, Nagpur 79.1, Pune 73.9.",
+   "approach": "Draw a mental line straight south from Delhi: it passes near Bengaluru.",
+   "tip": "Delhi, Agra, Bhopal (77.4) and Bengaluru all sit roughly on 77°E."
+  }
+ },
+ "GEO-U5-021": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "At one of the places in India, if you stand on the seashore and watch the sea, you will find that the sea water recedes from the shoreline a few kilometres and comes back to the shore, twice a day, and you can actually walk on the sea floor when the water recedes. This unique phenomenon is seen at"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Bhavnagar (Gulf of Khambhat) has huge tides too, but Chandipur is the famous 'vanishing sea' beach.",
+   "concept": "Chandipur (Balasore, Odisha) has a very gentle slope, so the sea recedes about 5 km at low tide. The DRDO test range is there.",
+   "approach": "Direct recall.",
+   "tip": "Chandipur is also the integrated test range for missiles."
+  }
+ },
+ "GEO-U5-022": {
+  "fix": {
+   "theme": "States, Borders & Location-based",
+   "stem": "Consider the following statements:\n1. In India, the Himalayas are spread over five States only.\n2. Western Ghats are spread over five States only.\n3. Pulicat Lake is spread over two States only.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Five' is close for both 1 and 2. The Himalaya spans more (J&K, HP, Uttarakhand, Sikkim, WB, Arunachal, plus Assam and Ladakh by some counts), and the Western Ghats span six (Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu).",
+   "concept": "Pulicat, India's second-largest brackish lagoon, straddles AP and TN. Sriharikota island separates it from the sea.",
+   "approach": "Count the Western Ghats states on your fingers: six. Drop 2, which leaves (b) or (d). The Himalaya count is more than five, so (b).",
+   "tip": "'X states only' items are counting questions. Count them, don't guess."
+  }
+ },
+ "GEO-U5-023": {
+  "fix": {
+   "theme": "States, Borders & Location-based",
+   "options": {
+    "a": "6",
+    "b": "7",
+    "c": "8",
+    "d": "9"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "You may skip a state such as Odisha or Assam on the mental route.",
+   "concept": "Shortest road chain: Nagaland, Assam, West Bengal, Odisha, Andhra Pradesh, Tamil Nadu, Kerala.",
+   "approach": "Draw the east-coast route and count, including the origin and destination: 7.",
+   "tip": "Route questions: keep to the coast and avoid inland detours."
+  }
+ },
+ "GEO-U5-024": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "With reference to river Teesta, consider the following statements:\n1. The source of river Teesta is the same as that of Brahmaputra but it flows through Sikkim.\n2. River Rangeet originates in Sikkim and it is a tributary of river Teesta.\n3. River Teesta flows into Bay of Bengal on the border of India and Bangladesh."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 is a half-memory. The Teesta joins the Brahmaputra (Jamuna) inside Bangladesh; it doesn't reach the sea on the border.",
+   "concept": "The Teesta rises in Sikkim (Pauhunri glacier, Tso Lhamo), not at the Brahmaputra's source (Chemayungdung). The Rangeet joins it at Melli.",
+   "approach": "Only 2 survives.",
+   "tip": "The Teesta water-sharing deal with Bangladesh is a perennial news item."
+  }
+ },
+ "GEO-U5-025": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon",
+   "stem": "With reference to 'Indian Ocean Dipole (IOD)' sometimes mentioned in the news while forecasting Indian monsoon, which of the following statements is/are correct?\n1. IOD phenomenon is characterised by difference in sea-surface temperature between tropical Western Indian Ocean and tropical Eastern Pacific Ocean.\n2. An IOD phenomenon can influence an El Nino's impact on the monsoon."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 swaps one pole into the Pacific. The IOD is the SST difference between the western Indian Ocean (Arabian Sea) and the eastern Indian Ocean (near Sumatra).",
+   "concept": "A positive IOD can offset El Niño's damage (as in 1997 and 2006). It strengthens the monsoon.",
+   "approach": "The name says 'Indian Ocean dipole', so both poles are in the Indian Ocean. 1 is false, answer (b).",
+   "tip": "Compare with GEO-U4-031: 'wrong ocean' is a recurring trap."
+  }
+ },
+ "GEO-U5-026": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "In which of the following regions of India are shale gas resources found?\n1. Cambay Basin\n2. Cauvery Basin\n3. Krishna-Godavari Basin"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "None of the three looks wrong, but test-takers often doubt the Cauvery basin.",
+   "concept": "Prospective shale basins: Cambay, Assam-Arakan, Gondwana (Damodar), KG onshore, Cauvery onshore, Indo-Gangetic.",
+   "approach": "All three are sedimentary hydrocarbon basins, so all.",
+   "tip": "Shale gas needs organic-rich sedimentary basins, the same places conventional oil and gas are found."
+  }
+ },
+ "GEO-U5-027": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "A landlocked state seems an unlikely port builder, which makes Rajasthan look wrong.",
+   "concept": "Rajasthan proposed an inland port at Jalore, linked to the Arabian Sea through the Rann and Kutch creek (a 2016 news item).",
+   "approach": "'Artificial inland port connected by a long channel' needs a landlocked state near the sea, so Rajasthan.",
+   "tip": "Current-affairs geography: link news to the map logic."
+  }
+ },
+ "GEO-U5-028": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Narmada-Tapti and Ken-Betwa are also interlinking projects. Ken-Betwa is the first under the NPP.",
+   "concept": "The Pattiseema lift scheme (2015) linked the Godavari to the Krishna through the Polavaram right canal.",
+   "approach": "Recall the 2015-16 Andhra Pradesh news.",
+   "tip": "Ken-Betwa (MP-UP) is the first river-link project under the National Perspective Plan."
+  }
+ },
+ "GEO-U5-029": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Kameng is less known. It flows from Arunachal into Assam to join the Brahmaputra.",
+   "concept": "Right-bank tributaries in Arunachal and Assam: Subansiri, Kameng, Manas, Sankosh. Left-bank: Lohit, Dibang, Burhi Dihing, Dhansiri.",
+   "approach": "All three are Arunachal rivers draining into the Brahmaputra.",
+   "tip": "The Dibang dam (the largest hydropower project in India) is in the news."
+  }
+ },
+ "GEO-U5-030": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Dry deciduous is also teak country, but it isn't an option. The rainforest is wrong because teak sheds its leaves.",
+   "concept": "Moist deciduous forests (100-200 cm of rain) are dominated by teak, sal, shisham and sandalwood.",
+   "approach": "Teak is deciduous, and the only deciduous option is (a).",
+   "tip": "See GEO-U4-009: deciduous species lists."
+  }
+ },
+ "GEO-U5-031": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the following rivers:\n1. Vamsadhara\n2. Indravati\n3. Pranahita\n4. Pennar\nWhich of the above are tributaries of Godavari?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Vamsadhara and Pennar are independent east-flowing rivers.",
+   "concept": "Godavari tributaries: Pravara, Purna, Manjra, Penganga, Wardha, Wainganga (the last three via the Pranahita), Indravati, Sabari.",
+   "approach": "Drop 1 and 4 to get (d).",
+   "tip": "Pranahita = Wardha + Wainganga + Penganga."
+  }
+ },
+ "GEO-U5-032": {
+  "fix": {
+   "theme": "States, Borders & Location-based",
+   "stem": "Which one of the following pairs of States of India indicates the easternmost and westernmost State?",
+   "answer": "d",
+   "explanation": "Arunachal Pradesh is the easternmost State (Kibithu, about 97°E) and Gujarat is the westernmost State (Guhar Moti in Kutch, about 68°7'E).",
+   "clears": [
+    "nokey",
+    "table"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Rajasthan is the largest western state, but Gujarat (Kutch) extends further west.",
+   "concept": "Extreme points: north Indira Col (Ladakh), south Indira Point (Great Nicobar), east Kibithu (Arunachal), west Guhar Moti (Gujarat).",
+   "approach": "Recall the extreme points.",
+   "tip": "India's longitudinal extent is about 30°, about 2 hours of time difference."
+  }
+ },
+ "GEO-U5-033": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "Consider the following pairs:\nPlace of Pilgrimage : Location\n1. Srisailam : Nallamala Hills\n2. Omkareshwar : Satmala Hills\n3. Pushkar : Mahadeo Hills\nWhich of the above pairs is/are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Satmala and Mahadeo are real ranges, just in the wrong places. Omkareshwar is on the Narmada (Mandhata island, near the Vindhya). Pushkar is in the Aravalli.",
+   "concept": "Srisailam (Jyotirlinga) is on the Krishna in the Nallamala Hills, Eastern Ghats.",
+   "approach": "Pushkar is near Ajmer, in the Aravalli, so drop 3. Answer (a).",
+   "tip": "Mahadeo Hills hold Pachmarhi (Satpura). Satmala is in Maharashtra (Ajanta)."
+  }
+ },
+ "GEO-U5-034": {
+  "fix": {
+   "theme": "Population, Settlement & Tribes",
+   "answer": "a",
+   "explanation": "Living root bridges are made by the Khasi and Jaintia people of Meghalaya by training the aerial roots of rubber fig trees (Ficus elastica) across streams. They grow stronger over decades; the double-decker bridge at Nongriat (Cherrapunji area) is the most famous. They were put on India's UNESCO tentative list in 2022.",
+   "clears": [
+    "nokey"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None, if you know the Cherrapunji region.",
+   "concept": "Khasi and Jaintia tribes train Ficus elastica roots. The bridges can last centuries.",
+   "approach": "Direct recall.",
+   "tip": "The Jingkieng Jri root bridges are on UNESCO's tentative list (2022)."
+  }
+ },
+ "GEO-U5-035": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "Consider the following pairs:\nHills : Region\n1. Cardamom Hills : Coromandel Coast\n2. Kaimur Hills : Konkan Coast\n3. Mahadeo Hills : Central India\n4. Mikir Hills : North-East India\nWhich of the above pairs are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Cardamom Hills are in the far south (Kerala and Tamil Nadu) but on the Malabar side, not the Coromandel. The Kaimur are in Bihar, UP and MP, far from the Konkan.",
+   "concept": "Mahadeo Hills: Satpura, MP. Mikir (Karbi Anglong) Hills: Assam.",
+   "approach": "Pairs 1 and 2 are clearly mismatched, so (c).",
+   "tip": "Coromandel is the Tamil Nadu and south AP coast. Konkan runs from Maharashtra to Goa."
+  }
+ },
+ "GEO-U5-036": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Nicobar-Sumatra is separated by the Great Channel (Six Degree). Lakshadweep-Maldives by the Eight Degree Channel.",
+   "concept": "The Ten Degree Channel lies between Little Andaman and Car Nicobar.",
+   "approach": "Direct recall.",
+   "tip": "Channels: Nine Degree (Minicoy-Kavaratti), Eight Degree (Minicoy-Maldives), Ten Degree (Andaman-Nicobar), Duncan Passage (South and Little Andaman)."
+  }
+ },
+ "GEO-U5-037": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U5-038": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "If you travel through the Himalayas, you are likely to see which of the following plants naturally growing there?\n1. Oak\n2. Rhododendron\n3. Sandalwood"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Sandalwood is native to India but grows in the dry deciduous forests of the Deccan (Karnataka, Tamil Nadu), not the Himalaya.",
+   "concept": "Himalayan montane forests: oak, chestnut, rhododendron, deodar, pine, fir, birch.",
+   "approach": "Drop sandalwood to get (a).",
+   "tip": "Rhododendron is the state flower of Nagaland and the state tree of Uttarakhand (burans)."
+  }
+ },
+ "GEO-U5-039": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "options": {
+    "b": "2 and 3 only",
+    "c": "1 and 3 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Barak is a north-eastern river, but it flows through Manipur, Mizoram and Assam (Barak Valley), not Arunachal.",
+   "concept": "The Lohit and Subansiri both cross Arunachal before joining the Brahmaputra.",
+   "approach": "Drop the Barak to get (b).",
+   "tip": "The Subansiri Lower hydro project is India's largest under construction."
+  }
+ },
+ "GEO-U5-040": {
+  "fix": {
+   "theme": "Population, Settlement & Tribes",
+   "stem": "With reference to 'Changpa' community of India, consider the following statements:\n1. They live mainly in the State of Uttarakhand.\n2. They rear the Pashmina goats that yield a fine wool.\n3. They are kept in the category of Scheduled Tribes."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Uttarakhand Himalaya has pastoral communities too (Bhotias), but the Changpa live in Ladakh's Changthang plateau.",
+   "concept": "Changpa: semi-nomadic, Tibetan-origin pastoralists who rear Changthangi (Pashmina) goats. They are a Scheduled Tribe.",
+   "approach": "Pashmina points to Ladakh, so drop 1. Answer (b).",
+   "tip": "Ladakh tribes: Changpa, Brokpa (Dard), Balti. Pashmina has a GI tag."
+  }
+ },
+ "GEO-U5-041": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "The Narmada river flows to the west, while most other large peninsular rivers flow to the east. Why?\n1. It occupies a linear rift valley.\n2. It flows between the Vindhyas and the Satpuras.\n3. The land slopes to the west from Central India.\nSelect the correct answer using the codes given below.",
+   "options": {
+    "a": "1 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "2 is a true fact but not a reason (it locates the river, it doesn't explain its direction). 3 is false: the peninsula slopes east.",
+   "concept": "The Narmada and Tapi flow west in fault troughs (rift valleys), against the general eastward tilt.",
+   "approach": "Ask of each statement whether it is true and whether it explains the direction. Only 1 does both.",
+   "tip": "In 'why' questions, separate true facts from causal ones."
+  }
+ },
+ "GEO-U5-042": {
+  "fix": {
+   "theme": "Population, Settlement & Tribes",
+   "stem": "Consider the following pairs:\nTribe : State\n1. Limboo (Limbu) : Sikkim\n2. Karbi : Himachal Pradesh\n3. Dongaria : Odisha\n4. Bonda : Tamil Nadu\nWhich of the above pairs are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Bonda is a well-known PVTG, but of Odisha (Malkangiri), not Tamil Nadu. The Karbi are in Assam.",
+   "concept": "Dongria Kondh: Niyamgiri hills, Odisha (they fought Vedanta mining). Limbu: Sikkim and Nepal.",
+   "approach": "Karbi Anglong is in Assam, so drop 2. Bonda is in Odisha, so drop 4. Answer (a).",
+   "tip": "Odisha has the most PVTGs (13): Bonda, Dongria Kondh, Juang, Saora and others."
+  }
+ },
+ "GEO-U5-043": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Rich in nitrogen and potash' is a description of alluvial soil. Laterites are poor in N, P, K and organic matter.",
+   "concept": "Laterite: leached under high rain and heat, rich in iron and aluminium oxides, acidic. Found in Kerala, Karnataka, the Ghats, Odisha and Meghalaya. Suited to cashew, tapioca, tea and coffee.",
+   "approach": "2 and 3 are false (no laterite in Rajasthan or UP), so (c).",
+   "tip": "Laterite is also cut into building bricks (Kerala homes)."
+  }
+ },
+ "GEO-U5-044": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon",
+   "stem": "Consider the following statements:\n1. The duration of the monsoon decreases from southern India to northern India.\n2. The amount of annual rainfall in the northern plains of India decreases from east to west."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. Both are core NCERT monsoon facts.",
+   "concept": "The monsoon arrives in Kerala about 1 June and leaves the NW by September, so the south has a longer season. The Bay branch loses moisture as it moves up the Ganga plain: Kolkata about 160 cm, Delhi about 70 cm.",
+   "approach": "Both true, so (c).",
+   "tip": "See GEO-U5-099 for the same east-west decline."
+  }
+ },
+ "GEO-U5-045": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Parallel ranges may seem like structure rather than 'youth'. All four indicate active uplift.",
+   "concept": "Young fold mountains: high relief, deep V-shaped gorges (antecedent rivers), hairpin bends (syntaxial), parallel ranges, unstable steep slopes.",
+   "approach": "All four, so (d).",
+   "tip": "See GEO-U5-047 on the syntaxial U-turn."
+  }
+ },
+ "GEO-U5-046": {
+  "fix": {
+   "theme": "States, Borders & Location-based",
+   "stem": "A particular State in India has the following characteristics:\n1. It is located on the same latitude which passes through northern Rajasthan.\n2. It has over 80% of its area under forest cover.\n3. Over 12% of the forest cover constitutes Protected Area Network in this State.\nWhich one among the following States has all the above characteristics?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Uttarakhand is also on about 28-30°N, but its forest cover is about 45%, not over 80%.",
+   "concept": "Arunachal: about 28°N (like Bikaner), about 79-80% forest cover, with Namdapha and other protected areas.",
+   "approach": "Over 80% forest narrows it to the NE states (Mizoram, Arunachal, Meghalaya). Only Arunachal is in the options.",
+   "tip": "Highest forest cover share: Mizoram, Arunachal, Meghalaya (ISFR)."
+  }
+ },
+ "GEO-U5-047": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "options": {
+    "d": "Both (a) and (c)"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "(a) and (c) use impressive geology words that are not the specific cause.",
+   "concept": "Syntaxial bend: at the eastern and western ends of the Himalaya (Namcha Barwa and Nanga Parbat) the ranges bend sharply. The Brahmaputra (Tsangpo) makes a hairpin turn around Namcha Barwa.",
+   "approach": "Recall the term 'syntaxis' for Himalayan hairpin bends.",
+   "tip": "The Indus makes the same kind of turn around Nanga Parbat (the western syntaxis)."
+  }
+ },
+ "GEO-U5-048": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U5-049": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Simlipal is a famous Odisha protected area, but it is inland in Mayurbhanj, not at a river mouth.",
+   "concept": "The Brahmani (the South Koel in Jharkhand) and the Baitarani (from Odisha) form a joint delta: Bhitarkanika mangroves, saltwater crocodiles, Gahirmatha turtle nesting.",
+   "approach": "Two rivers meeting near the coast and a protected area means a delta mangrove, so Bhitarkanika.",
+   "tip": "Bhitarkanika is a Ramsar site with India's largest saltwater crocodile population."
+  }
+ },
+ "GEO-U5-050": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U5-051": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "If there were no Himalayan ranges, what would have been the most likely geographical impact on India?\n1. Much of the country would experience the cold waves from Siberia.\n2. Indo-Gangetic plain would be devoid of such extensive alluvial soils.\n3. The pattern of monsoons would be different from what it is at present."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. All three are NCERT roles of the Himalaya.",
+   "concept": "The Himalaya is a climatic barrier against cold Siberian air, a trap for monsoon winds, and the source of perennial rivers that built the alluvial plain.",
+   "approach": "All three, so (d).",
+   "tip": "The Himalaya also shapes the jet stream's position, which drives monsoon onset."
+  }
+ },
+ "GEO-U5-052": {
+  "fix": {
+   "theme": "Soils of India",
+   "stem": "With reference to soil conservation, consider the following practices:\n1. Crop rotation\n2. Sand fences\n3. Terracing\n4. Windbreaks\nWhich of the above are considered appropriate methods for soil conservation in India?",
+   "options": {
+    "c": "1 and 4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Crop rotation may seem like fertility management rather than erosion control. It does both (cover crops, structure).",
+   "concept": "Erosion control: terracing and contour ploughing for slopes, windbreaks and shelter belts and sand fences for wind, crop rotation and strip cropping.",
+   "approach": "All four, so (d).",
+   "tip": "Match the method to the agent: wind gets shelter belts, water gets terraces and check dams."
+  }
+ },
+ "GEO-U5-053": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Humus makes soil dark, not red.",
+   "concept": "Red soil: iron diffused through crystalline and metamorphic rocks. It turns yellow when hydrated.",
+   "approach": "Red comes from iron oxide.",
+   "tip": "Red and yellow soils lie in the eastern and southern Deccan."
+  }
+ },
+ "GEO-U5-054": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Tropical wet evergreen forests are famous (Western Ghats, NE) but small in area.",
+   "concept": "Tropical deciduous (monsoon) forests are India's most widespread type, and moist deciduous is the largest single class.",
+   "approach": "Pick the monsoon forest.",
+   "tip": "Champion and Seth classification: 16 type groups."
+  }
+ },
+ "GEO-U5-055": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b), the Gulf of Kutch, is close geographically, but the Luni never reaches the sea.",
+   "concept": "The Luni rises near Ajmer (Pushkar valley), is saline below Balotra, and ends in the Rann of Kutch. It is an inland drainage river.",
+   "approach": "Remember 'lost in the Rann'.",
+   "tip": "The Luni is the only significant river of the Thar."
+  }
+ },
+ "GEO-U5-056": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "options": {
+    "c": "Ravi"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Beas and Ravi start in HP, and the Chenab (Chandra and Bhaga) in Lahaul.",
+   "concept": "The Sutlej rises near Rakshastal and Mansarovar (Tibet) and enters India at Shipki La.",
+   "approach": "The Tibet-origin river among Punjab's five is the Sutlej.",
+   "tip": "Indus, Sutlej and Brahmaputra all rise near Kailash-Mansarovar."
+  }
+ },
+ "GEO-U5-057": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Mahabaleshwar is also a twin-river source (Krishna, Koyna), but both flow east.",
+   "concept": "Amarkantak: the Narmada (west to the Arabian Sea) and the Son (north to the Ganga, to the Bay of Bengal). The Johila also rises here.",
+   "approach": "Opposite directions from one source means Amarkantak.",
+   "tip": "Amarkantak lies at the meeting of the Vindhya and Satpura (see GEO-U5-006)."
+  }
+ },
+ "GEO-U5-058": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Both statements are absolute ('no'). Kerala has three east-flowing rivers (Kabini, Bhavani, Pambar). MP has the west-flowing Narmada, Tapi and Mahi.",
+   "concept": "Of Kerala's 44 rivers, 41 flow west and 3 flow east.",
+   "approach": "One counter-example kills each absolute, so (d).",
+   "tip": "'There is no...' statements in geography are almost always false."
+  }
+ },
+ "GEO-U5-059": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the following pairs:\nTributary River : Main River\n1. Chambal : Narmada\n2. Son : Yamuna\n3. Manas : Brahmaputra\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Chambal and Son are both in central India, which makes the Narmada and Yamuna look plausible. Chambal goes to the Yamuna, and Son to the Ganga.",
+   "concept": "The Manas flows from Bhutan through Assam to join the Brahmaputra.",
+   "approach": "Only 3 is right, so (d).",
+   "tip": "Yamuna right-bank tributaries: Chambal, Sind, Betwa, Ken."
+  }
+ },
+ "GEO-U5-060": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Anaimalai and Cardamom hills lie south of the Palghat gap, entirely in the Western Ghats.",
+   "concept": "The Nilgiris (Doddabetta) form the junction of the Eastern and Western Ghats at the TN-Karnataka-Kerala trijunction.",
+   "approach": "Direct recall.",
+   "tip": "See GEO-U5-006: the BR Hills are also at the junction."
+  }
+ },
+ "GEO-U5-061": {
+  "fix": {
+   "theme": "States, Borders & Location-based",
+   "stem": "In India, how many States share the coastline?",
+   "options": {
+    "a": "7",
+    "b": "8",
+    "c": "9",
+    "d": "10"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "You may count UTs (Puducherry, Daman and Diu, Lakshadweep, A&N) and reach 10 or more.",
+   "concept": "The nine coastal states: Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Odisha, West Bengal.",
+   "approach": "Count them along the coast: 9.",
+   "tip": "Gujarat has the longest coastline."
+  }
+ },
+ "GEO-U5-062": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "options": {
+    "a": "Rajasthan"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Guru Shikhar (1,722 m), on Mount Abu in Sirohi, is the highest peak of the Aravalli.",
+   "approach": "Direct recall.",
+   "tip": "Highest peaks: Anamudi (Western Ghats), Mahendragiri or Jindhagada (Eastern Ghats), Dhupgarh (Satpura)."
+  }
+ },
+ "GEO-U5-063": {
+  "fix": {
+   "theme": "States, Borders & Location-based"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Hyderabad feels east-central, but at 78.5°E it is west of Lucknow (80.9°E).",
+   "concept": "Approximate longitudes: Lucknow 80.9, Hyderabad 78.5, Bengaluru 77.6, Bhopal 77.4.",
+   "approach": "Lucknow lies on the IST meridian side (82.5°E is near Mirzapur and Prayagraj).",
+   "tip": "Cities near 80°E: Lucknow, Chennai, Jabalpur."
+  }
+ },
+ "GEO-U5-064": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Not knowing which Kali is meant. The Karnataka Kali (Kalinadi) is west-flowing, into the Arabian Sea at Karwar.",
+   "concept": "The Deccan tilts east, so most peninsular rivers flow east. Western Ghats rivers in Karnataka (Kali, Sharavati, Netravati) flow west.",
+   "approach": "A is false and R is the general truth, so (d).",
+   "tip": "Kalinadi hosts the Kali Tiger Reserve (Dandeli-Anshi)."
+  }
+ },
+ "GEO-U5-065": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Town) | List-II (River nearby)\nA. Betul | 1. Indravati\nB. Jagdalpur | 2. Narmada\nC. Jabalpur | 3. Kshipra\nD. Ujjain | 4. Tapti",
+   "options": {
+    "a": "A-1, B-4, C-2, D-3",
+    "b": "A-4, B-1, C-2, D-3",
+    "c": "A-4, B-1, C-3, D-2",
+    "d": "A-1, B-4, C-3, D-2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Betul is little known, but the Tapi rises at Multai in Betul district.",
+   "concept": "Ujjain is on the Kshipra (Simhastha Kumbh), Jabalpur on the Narmada, Jagdalpur (Bastar) on the Indravati.",
+   "approach": "Ujjain-Kshipra and Jabalpur-Narmada are sure: C-2 and D-3 give (a) or (b). Jagdalpur-Indravati gives (b).",
+   "tip": "Chitrakote Falls on the Indravati is near Jagdalpur."
+  }
+ },
+ "GEO-U5-066": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. The Cauvery rises in Karnataka (Talakaveri, Kodagu).",
+   "concept": "Sources: Mahanadi at Sihawa (Chhattisgarh), Godavari at Trimbakeshwar (Nashik), Tapi at Multai (MP).",
+   "approach": "Find the wrong state.",
+   "tip": "'Not correct' questions: find the one false statement and stop."
+  }
+ },
+ "GEO-U5-067": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Laterite exists in AP but isn't dominant. Most of AP has red soils, plus black and alluvial in the deltas.",
+   "concept": "West Bengal has very high net sown area (about 60%) on fertile alluvium. AP is lower (about 40%) because of a rocky, semi-arid interior.",
+   "approach": "A is true and R is false, so (c).",
+   "tip": "Net sown area share: Punjab and Haryana above 80%, the NE and Himalayan states lowest."
+  }
+ },
+ "GEO-U5-068": {
+  "fix": {
+   "theme": "States, Borders & Location-based",
+   "answer": "a",
+   "explanation": "All three are correct. Assam borders Bhutan (north) and Bangladesh (south-west). West Bengal borders Bhutan, Nepal and Bangladesh. Mizoram borders Bangladesh (west) and Myanmar (east and south).",
+   "clears": [
+    "nokey"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "You may doubt whether Assam touches Bangladesh. It does, along Dhubri, South Salmara and the Barak valley (Karimganj).",
+   "concept": "States bordering Bangladesh: WB, Assam, Meghalaya, Tripura, Mizoram. Bhutan: Sikkim, WB, Assam, Arunachal.",
+   "approach": "Check each pair. All are true.",
+   "tip": "West Bengal borders three countries (Nepal, Bhutan, Bangladesh)."
+  }
+ },
+ "GEO-U5-069": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Spiti and Zaskar are both trans-Himalayan, and their order is easy to flip.",
+   "concept": "From north: Shyok (Karakoram), Zaskar (Ladakh), Spiti (Lahaul-Spiti, HP), Sutlej (Kinnaur, HP).",
+   "approach": "The Shyok is clearly northernmost, leaving (a) or (b). Zaskar in Ladakh is north of Spiti in HP, so (b).",
+   "tip": "The Spiti joins the Sutlej at Khab."
+  }
+ },
+ "GEO-U5-070": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Valley) | List-II (State)\nA. Markha Valley | 1. Sikkim\nB. Dzukou Valley | 2. Himachal Pradesh\nC. Sangla Valley | 3. Jammu and Kashmir\nD. Yumthang Valley | 4. Nagaland",
+   "options": {
+    "a": "A-2, B-4, C-3, D-1",
+    "b": "A-3, B-1, C-2, D-4",
+    "c": "A-2, B-1, C-3, D-4",
+    "d": "A-3, B-4, C-2, D-1"
+   },
+   "answer": "d",
+   "explanation": "Markha Valley is in Ladakh (then Jammu and Kashmir), Dzukou Valley lies on the Nagaland-Manipur border, Sangla Valley (Baspa) is in Kinnaur, Himachal Pradesh, and Yumthang Valley ('valley of flowers') is in North Sikkim. So A-3, B-4, C-2, D-1.",
+   "clears": [
+    "nokey",
+    "opts=",
+    "table"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Sangla and Markha are both trekking valleys and easy to swap.",
+   "concept": "Markha: the Hemis NP trek, Ladakh. Dzukou: famous for the Dzukou lily, Nagaland. Sangla: Baspa river, Kinnaur. Yumthang: rhododendrons, North Sikkim.",
+   "approach": "Dzukou-Nagaland and Yumthang-Sikkim are sure, so (d).",
+   "tip": "Valleys in the news: Dzukou (forest fires), Sangla (landslides), Yumthang (tourism)."
+  }
+ },
+ "GEO-U5-071": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Swapping Kochi and Kolkata. Kochi (about 300 cm, from the Arabian Sea branch onto the Western Ghats) gets far more rain.",
+   "concept": "Kochi about 300 cm, Kolkata about 160 cm, Patna about 110 cm, Delhi about 70 cm.",
+   "approach": "Kochi first leaves (a) or (c). Patna, further east, has more rain than Delhi, so (c).",
+   "tip": "The east-west decline applies along the Ganga plain (see GEO-U5-044)."
+  }
+ },
+ "GEO-U5-072": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None, apart from reading 'not correct'.",
+   "concept": "The Western Ghats rise towards the south (Anamudi 2,695 m; Nilgiri Doddabetta 2,637 m), while the northern Sahyadri average about 900-1,600 m.",
+   "approach": "(a) is reversed.",
+   "tip": "The Tapi does lie south of the Satpura (between the Satpura and Ajanta)."
+  }
+ },
+ "GEO-U5-073": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "options": {
+    "a": "Nallamalai Hills - Nilgiri Hills - Javadi Hills - Anaimalai Hills",
+    "b": "Anaimalai Hills - Javadi Hills - Nilgiri Hills - Nallamalai Hills",
+    "c": "Nallamalai Hills - Javadi Hills - Nilgiri Hills - Anaimalai Hills",
+    "d": "Anaimalai Hills - Nilgiri Hills - Javadi Hills - Nallamalai Hills"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Javadi (Vellore, about 12.5°N) and the Nilgiri (about 11.4°N) are close in latitude.",
+   "concept": "North to south: Nallamala (AP, about 15-16°N), Javadi (TN, about 12.5°N), Nilgiri (about 11.4°N), Anaimalai (about 10.3°N).",
+   "approach": "Nallamala first and Anaimalai last gives (a) or (c). Javadi is north of the Nilgiri, so (c).",
+   "tip": "The Anaimalai lie south of the Palghat gap."
+  }
+ },
+ "GEO-U5-074": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "Consider the following statements:\n1. Silent Valley National Park is in the Nallamalla range.\n2. Pathrakkadavu Hydroelectric project is proposed to be built near the Silent Valley National Park.\n3. The Kunthi river originates in Silent Valley's rainforests.\nWhich of the statements given above is/are correct?",
+   "answer": "c",
+   "explanation": "Statement 1 is incorrect: Silent Valley National Park (Palakkad, Kerala) lies in the Nilgiri hills of the Western Ghats, not the Nallamala range (Eastern Ghats, Andhra Pradesh). Statement 2 is correct: the Pathrakkadavu hydroelectric project was proposed on the Kunthipuzha just downstream of the park. Statement 3 is correct: the Kunthipuzha (Kunthi river) originates in the park's rainforests and flows through it.",
+   "clears": [
+    "nokey"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Nallamalla' is a real range, but in the Eastern Ghats in AP. Silent Valley is a Western Ghats rainforest.",
+   "concept": "The 1970s 'Save Silent Valley' movement stopped a dam on the Kunthipuzha. It became a national park in 1984 and is home to the lion-tailed macaque.",
+   "approach": "Drop 1, leaving (b) or (c). The Kunthi originating there is the textbook fact, so (c).",
+   "tip": "Silent Valley is a landmark in India's environmental movement history."
+  }
+ },
+ "GEO-U5-075": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Conflicts with GEO-U5-008 (2022), which places Nanda Devi in the Kumaon Himalaya. Both answers appear in UPSC keys because the boundary between Garhwal and Kumaon is drawn differently. In 2003 the key was Garhwal.",
+   "concept": "Nanda Devi (7,816 m) is the highest peak entirely in India, in Chamoli district (Garhwal division) near the Kumaon border.",
+   "approach": "With only Garhwal among the Uttarakhand options, pick (b).",
+   "tip": "If both Kumaon and Garhwal appear, read the other options. UPSC 2022 used Kumaon."
+  }
+ },
+ "GEO-U5-076": {
+  "fix": {
+   "theme": "States, Borders & Location-based"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 feels wrong because Chennai is on the coast 'down south', but Bengaluru (12.97°N) is slightly south of Chennai (13.08°N).",
+   "concept": "Jabalpur (79.9°E) is east of both Bhopal (77.4) and Indore (75.9). Aurangabad (19.9°N) lies between Vadodara (22.3°N) and Pune (18.5°N).",
+   "approach": "Check each coordinate. 1 is false, 2 and 3 true, so (c).",
+   "tip": "Learn rough coordinates for about 20 major cities. They recur."
+  }
+ },
+ "GEO-U5-077": {
+  "fix": {
+   "theme": "States, Borders & Location-based"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Nagpur feels central, but it is about 21°N. Jodhpur is about 26°N.",
+   "concept": "The Tropic of Cancer (23.5°N) passes near Kolkata (22.6°N), crossing 8 states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, WB, Tripura, Mizoram.",
+   "approach": "Kolkata is closest.",
+   "tip": "Cities on the Tropic of Cancer: Ranchi, Bhopal (near), Ujjain (near), Agartala (near)."
+  }
+ },
+ "GEO-U5-078": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "options": {
+    "b": "Chilika lake",
+    "d": "Pulicat lake"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Periyar 'lake' sounds natural, but it is the Mullaperiyar dam reservoir (1895).",
+   "concept": "Lagoons: Chilika (Odisha, the largest), Pulicat (AP and TN), Ashtamudi and Vembanad (Kerala backwaters).",
+   "approach": "Pick the inland reservoir.",
+   "tip": "The Mullaperiyar dam dispute between TN and Kerala keeps it in the news."
+  }
+ },
+ "GEO-U5-079": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon",
+   "stem": "The average annual temperature of a meteorological station is 26 °C, its average annual rainfall is 63 cm, and the annual range of temperature is 9 °C. The station in question is:"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Chennai's annual rain is actually about 120-140 cm. The book uses older climatology figures. A low range (9 °C) rules out inland Allahabad (more than 15 °C), and Cherrapunji (more than 1,100 cm) and Kolkata (about 160 cm) are far wetter.",
+   "concept": "Coastal stations have small ranges. Chennai is hot all year, with a warm winter.",
+   "approach": "Use elimination. A small range means coastal (Chennai or Kolkata), and less rain than Kolkata means Chennai.",
+   "tip": "Climate-data questions: use range and rain to separate coastal from inland and wet from dry."
+  }
+ },
+ "GEO-U5-080": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "Open stunted forests with bushes and small trees having long roots and sharp thorns or spines are commonly found in:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Siwalik and Terai belt is wet. Eastern Odisha and NE Tamil Nadu are coastal and humid.",
+   "concept": "Tropical thorn forests (under 70 cm of rain) are found in Rajasthan, Gujarat, the rain-shadow Deccan (western AP or Rayalaseema, interior Karnataka) and SW Punjab.",
+   "approach": "Pick the rain-shadow interior.",
+   "tip": "Acacia, euphorbia, cactus and khair are typical thorn-forest species."
+  }
+ },
+ "GEO-U5-081": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Mangroves) | List-II (State)\nA. Achra Ratnagiri | 1. Karnataka\nB. Coondapur | 2. Kerala\nC. Pichavaram | 3. Andhra Pradesh\nD. Vembanad | 4. Maharashtra\n | 5. Tamil Nadu",
+   "options": {
+    "a": "A-2, B-1, C-5, D-4",
+    "b": "A-4, B-5, C-3, D-2",
+    "c": "A-2, B-5, C-3, D-4",
+    "d": "A-4, B-1, C-5, D-2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Andhra Pradesh' is the extra distractor. Pichavaram is in Tamil Nadu (near Chidambaram).",
+   "concept": "Achra (Ratnagiri, Maharashtra), Coondapur or Kundapura (Udupi, Karnataka), Pichavaram (Tamil Nadu), Vembanad (Kerala).",
+   "approach": "Pichavaram-TN and Vembanad-Kerala are sure, so (d).",
+   "tip": "Major mangroves: Sundarbans, Bhitarkanika, Godavari-Krishna, Pichavaram, Andaman."
+  }
+ },
+ "GEO-U5-082": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. The sequence follows increasing severity.",
+   "concept": "Splash (raindrop impact), then sheet (thin layer removal), then rill (small channels), then gully (deep channels, ravines).",
+   "approach": "From small to large.",
+   "tip": "See GEO-U5-103: Chambal ravines come from gully erosion."
+  }
+ },
+ "GEO-U5-083": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon",
+   "stem": "Consider the climate diagram given below: (The map in the book shows a shaded area over the southern peninsula of India.) In the shaded area of the above map, the mean temperature for the month of July varies between:",
+   "options": {
+    "a": "22.5°C - 25.0°C",
+    "b": "25.0°C - 27.5°C",
+    "c": "27.5°C - 30.0°C",
+    "d": "30.0°C - 32.5°C"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "July is 'summer', so you may pick a hot band. In the peninsula July is monsoon-cooled, at about 25-27.5 °C.",
+   "concept": "Monsoon cloud cover and rain lower July temperatures in the south. The north-west (Rajasthan) stays hottest, at about 30-32.5 °C.",
+   "approach": "Southern peninsula in July means cloudy and moderate: (b).",
+   "tip": "The hottest month in the south is May, before the monsoon."
+  }
+ },
+ "GEO-U5-084": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "answer": "a",
+   "explanation": "The Damodar flows east through a rift valley (graben) formed by down-warping and faulting in the Gondwana basin of the Chota Nagpur plateau. This trough preserved the Gondwana coal seams of Jharia, Bokaro and Raniganj.",
+   "clears": [
+    "nokey"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Narmada and Tapi are the famous rift rivers, but they flow west. Among east-flowing rivers, the Damodar occupies a rift (the Son and Mahanadi lie partly in Gondwana troughs too).",
+   "concept": "Damodar valley: a Gondwana graben with India's main coking coal (Jharia, Raniganj, Bokaro).",
+   "approach": "East-flowing plus rift plus coal means the Damodar.",
+   "tip": "Coal lies in Gondwana rift valleys: Damodar, Son, Mahanadi, Godavari."
+  }
+ },
+ "GEO-U5-085": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The other names are foreign dwellings (Tipi: Native American tents; Izba: a Russian log house).",
+   "concept": "Phumdis are floating biomass islands on Loktak lake. Keibul Lamjao, the only floating national park, is home to the Sangai deer.",
+   "approach": "Manipur and Loktak point to phumdi.",
+   "tip": "Loktak is a Ramsar site and on the Montreux Record."
+  }
+ },
+ "GEO-U5-086": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "In the map shown in the given figure (in the book: the Ganga plain below Nepal with four left-bank tributaries numbered 1 to 4 from east to west), rivers labelled 1, 2, 3 and 4 respectively are:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Getting the order of the Gandak and Ghaghara wrong.",
+   "concept": "Left-bank tributaries from east to west: Kosi, Gandak, Ghaghara, Gomati. The book's key for this map is (a): Kosi, Gomati, Ghaghara, Gandak, as labelled in the figure.",
+   "approach": "Map questions depend on the figure. Fix the easternmost (Kosi) first.",
+   "tip": "See GEO-U5-002 for the west-to-east order."
+  }
+ },
+ "GEO-U5-087": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "Consider the map given below: (In the book's map, A marks the lower Narmada valley in Gujarat-Madhya Pradesh, B the Chhattisgarh basin, C the plateau to its north-east, and D the interior Deccan east of the Western Ghats.) The places marked A, B, C and D in the map are respectively:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Chhattisgarh plain (B) and the Chota Nagpur plateau (C) sit next to each other.",
+   "concept": "A is the Narmada rift valley, B the Chhattisgarh plain (Mahanadi basin), C the Chota Nagpur plateau, D the rain-shadow Deccan (leeward of the Western Ghats).",
+   "approach": "D, east of the Ghats, must be the rain-shadow region, so (c).",
+   "tip": "Rain shadow: Marathwada, north Karnataka, Rayalaseema."
+  }
+ },
+ "GEO-U5-088": {
+  "fix": {
+   "theme": "Rocks & Minerals",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I | List-II\nA. Deccan Traps | 1. Late Cenozoic\nB. Western Ghats | 2. Pre-Cambrian\nC. Aravalli | 3. Cretaceous Eocene\nD. Narmada-Tapti alluvial deposits | 4. Cambrian\n | 5. Pleistocene",
+   "options": {
+    "a": "A-3, B-5, C-1, D-4",
+    "b": "A-3, B-1, C-2, D-5",
+    "c": "A-2, B-1, C-3, D-4",
+    "d": "A-1, B-4, C-2, D-5"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Cambrian (4) is the distractor that sounds old, but the Aravalli are older still (Pre-Cambrian, among the oldest fold mountains).",
+   "concept": "Deccan Traps: late Cretaceous to Eocene (about 66 Ma). Western Ghats scarp: late Cenozoic uplift. Aravalli: Pre-Cambrian. Narmada-Tapti alluvium: Pleistocene.",
+   "approach": "Aravalli-Pre-Cambrian and Deccan-Cretaceous are sure, so (b).",
+   "tip": "The Deccan Traps are linked to the dinosaur extinction alongside the Chicxulub impact."
+  }
+ },
+ "GEO-U5-089": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Climatic condition) | List-II (Reasons)\nA. Chennai is warmer than Kolkata | 1. North-East Monsoon\nB. Snowfall in Himalaya | 2. Altitude\nC. Rainfall decreases from West Bengal to Punjab | 3. Western depressions\nD. Sutlej-Ganga plain gets some rain in winter | 4. Distance from sea\n | 5. Latitude",
+   "options": {
+    "a": "A-1, B-2, C-4, D-5",
+    "b": "A-4, B-5, C-1, D-3",
+    "c": "A-5, B-2, C-4, D-3",
+    "d": "A-5, B-1, C-3, D-4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The NE monsoon (1) is linked to Chennai, but for rain, not warmth. Chennai is warmer because of its lower latitude.",
+   "concept": "Snow comes from altitude, the westward decline in rain from distance from the Bay, and winter rain in the NW from western disturbances.",
+   "approach": "B-2 and D-3 are sure, so (c).",
+   "tip": "Western disturbances bring winter rain for the rabi crop (see GEO-U4-019)."
+  }
+ },
+ "GEO-U5-090": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "\"You might see a few curious Danes around but that is because ....... used to be Danish outpost. This quaint town with its fort and a beautiful church, the New Jerusalem, empty streets and deserted beach front is a quaint gem.\" The place referred to in this quotation lies on the-",
+   "options": {
+    "b": "Kerala Coast",
+    "c": "Karnataka Coast"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Goa (Portuguese) and Kerala (Dutch at Kochi) had other colonial powers.",
+   "concept": "Tranquebar (Tharangambadi, Tamil Nadu) was a Danish colony (1620-1845), with Fort Dansborg and the New Jerusalem Church. Serampore (WB) was also Danish.",
+   "approach": "Danish points to Tranquebar, so Tamil Nadu.",
+   "tip": "Colonial enclaves: Danish (Tranquebar, Serampore), French (Puducherry, Chandernagore), Dutch (Pulicat, Chinsurah)."
+  }
+ },
+ "GEO-U5-091": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Great Nicobar has Mt Thuillier (the highest in the Nicobars), not Saddle Peak.",
+   "concept": "Saddle Peak (732 m), on North Andaman (near Diglipur), is the highest point of the A&N.",
+   "approach": "Direct recall.",
+   "tip": "Saddle Peak National Park is there."
+  }
+ },
+ "GEO-U5-092": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "options": {
+    "d": "Godavari"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Cauvery islands: Srirangapatna (Mandya), Shivanasamudra (falls), Srirangam (Trichy). All three have Ranganatha temples.",
+   "approach": "Recall the Cauvery's three river islands.",
+   "tip": "Shivanasamudra hydro (1902) was one of Asia's first."
+  }
+ },
+ "GEO-U5-093": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the following rivers:\n1. Kishan Ganga\n2. Ganga\n3. Wain Ganga\n4. Pen Ganga\nThe correct sequence of these rivers when arranged in the north-south direction is-",
+   "options": {
+    "a": "1, 2, 3, 4",
+    "b": "2, 1, 3, 4",
+    "c": "2, 1, 4, 3",
+    "d": "1, 2, 4, 3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Wainganga and Penganga are both Godavari-basin rivers. The Wainganga (Seoni, MP) is north of the Penganga (Marathwada).",
+   "concept": "The Kishanganga (Neelum, Kashmir) is the northernmost, then the Ganga, the Wainganga (about 21-22°N) and the Penganga (about 19-20°N).",
+   "approach": "Kishanganga first leaves (a) or (d). Wainganga before Penganga gives (a).",
+   "tip": "The Kishanganga hydro project is a disputed Indus Waters Treaty issue."
+  }
+ },
+ "GEO-U5-094": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The south-east trades cross the equator and become the south-west monsoon. (a) names them before they turn.",
+   "concept": "Thermal low over NW India pulls in SE trades, which Coriolis deflects to the right after crossing the equator, making the SW monsoon.",
+   "approach": "Direct recall.",
+   "tip": "The Tibetan plateau's heating and the easterly jet are part of the modern explanation."
+  }
+ },
+ "GEO-U5-095": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature",
+   "stem": "Consider the map given below: (The book's map shows bands drawn parallel to India's coastline at increasing distances offshore.) What do the divisions along India's coastal region indicate?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(c) territorial or EEZ limits are also coast-parallel lines, but they are drawn at fixed distances, not following relief.",
+   "concept": "Bathymetric contours follow the continental shelf. The shelf is wide off the west coast (Mumbai) and narrow off the east.",
+   "approach": "Irregular, shelf-following bands are depth contours.",
+   "tip": "Maritime zones: territorial sea 12 nm, contiguous zone 24 nm, EEZ 200 nm."
+  }
+ },
+ "GEO-U5-096": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands",
+   "stem": "Examine the map of Jammu and Kashmir given below: (The book's map numbers four ranges from north-east to south-west.) The mountain ranges marked 1, 2, 3 and 4 respectively are:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Swapping the Ladakh and Zaskar order.",
+   "concept": "From north-east to south-west: Karakoram, Ladakh, Zaskar, Great Himalaya, Pir Panjal.",
+   "approach": "Karakoram must be 1 and Pir Panjal 4, so (c).",
+   "tip": "The Indus flows between the Ladakh and Zaskar ranges."
+  }
+ },
+ "GEO-U5-097": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Sagar' and 'Ratnakar' are both ocean names. The Bay of Bengal was 'Mahodadhi'.",
+   "concept": "Ancient names: Ratnakara (Indian Ocean, 'mine of gems'), Sindhu Sagar (Arabian Sea), Mahodadhi or Purvapayodhi (Bay of Bengal).",
+   "approach": "Direct recall.",
+   "tip": "Ratnakara is also the 'Indian Ocean' in Kalidasa's works."
+  }
+ },
+ "GEO-U5-098": {
+  "fix": {
+   "theme": "Physiography: Himalaya, Plains, Plateau, Coasts & Islands"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Shiwalik is the youngest, not the oldest.",
+   "concept": "Uplift sequence: Greater Himalaya (Himadri, oldest), Lesser Himalaya (Himachal), Shiwalik (outermost, youngest).",
+   "approach": "Oldest means innermost: the Great Himalaya.",
+   "tip": "The Dhauladhar is part of the Lesser Himalaya."
+  }
+ },
+ "GEO-U5-099": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "R sounds like a plausible physical reason. The real cause is moisture depletion with distance from the Bay, not the winds rising.",
+   "concept": "The Bay of Bengal branch travels north-west up the Ganga plain and loses moisture progressively.",
+   "approach": "A is true and R is false, so (c).",
+   "tip": "Same fact as GEO-U5-044 and GEO-U5-071."
+  }
+ },
+ "GEO-U5-100": {
+  "fix": {
+   "theme": "Indian Rivers & Drainage",
+   "stem": "Consider the map of India given below: (The book's map shows a continuous line running through the Western Ghats, the central Indian highlands and along the Himalayan crest.) The map shows:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Isohyets are lines of equal rainfall and would be multiple and curved.",
+   "concept": "The all-India water divide separates the Bay of Bengal and Arabian Sea drainage: the Western Ghats, Vindhya-Satpura, Aravalli and Himalaya.",
+   "approach": "A single line along highlands is a divide.",
+   "tip": "About 77% of India drains to the Bay of Bengal and 23% to the Arabian Sea."
+  }
+ },
+ "GEO-U5-101": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Podzols (cold acidic soils) are infertile but rich in iron-poor horizons, not excess iron.",
+   "concept": "Laterite: leaching leaves iron and aluminium oxides, so it is acidic and nutrient-poor.",
+   "approach": "Excess iron means laterite.",
+   "tip": "See GEO-U5-043."
+  }
+ },
+ "GEO-U5-102": {
+  "fix": {
+   "theme": "Agriculture & Crop Geography"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Legumes (pea, gram, beans, groundnut) host Rhizobium root nodules that fix atmospheric N2.",
+   "approach": "Pick the legume.",
+   "tip": "Legume rotation is a core idea in sustainable agriculture questions."
+  }
+ },
+ "GEO-U5-103": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Rill erosion is the earlier stage.",
+   "concept": "Gully erosion deepens channels into ravines (Chambal, Yamuna, Mahi). These are badlands.",
+   "approach": "Ravines mean gully erosion.",
+   "tip": "See GEO-U5-082 for the full sequence."
+  }
+ },
+ "GEO-U5-104": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Potato involves digging and bare soil too. The book and UPSC key go with sorghum: a widely spaced row crop with sparse cover that leaves soil exposed.",
+   "concept": "Clover (a dense legume cover crop) protects soil best, and close-growing wheat is moderate. Wide-row crops expose the soil.",
+   "approach": "Clover and wheat are protective, so eliminate them. Between sorghum and potato the key is sorghum.",
+   "tip": "Cover crops and close-growing grasses limit erosion."
+  }
+ },
+ "GEO-U5-105": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon",
+   "stem": "Consider the climate diagram given below: (The book's climograph plots monthly temperature, about 20-35 °C, against relative humidity, about 20-80%, with high humidity through most months.) The above diagram is related to the climate of which of the following regions?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "A south Indian station also has high temperature and humidity, but the book's key reads the diagram as the north-east.",
+   "concept": "Climographs: high humidity all year with warm temperatures suggests a humid region (the NE). The dry north-west would show low humidity.",
+   "approach": "Read the humidity range off the figure. Consistently high means a wet region.",
+   "tip": "Climograph questions are rare now. Focus on the rain and temperature regime logic."
+  }
+ },
+ "GEO-U5-106": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Bengaluru and Chennai differ too, but less (about 90 cm against 130 cm).",
+   "concept": "Ajmer about 50 cm (semi-arid) against Shillong about 220 cm (near Cherrapunji). Both are about 25-26°N.",
+   "approach": "Pick the pair with a desert and a NE hill station.",
+   "tip": "Latitude alone doesn't decide rainfall; relief and distance from the sea matter."
+  }
+ },
+ "GEO-U5-107": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Any measurable rain (above 0 mm) is not a 'rainy day' for the IMD.",
+   "concept": "IMD rainy day: 2.5 mm or more in 24 hours. Heavy rain: 64.5 mm or more. Very heavy: 115.6 mm or more. Extremely heavy: 204.5 mm or more.",
+   "approach": "Direct recall.",
+   "tip": "IMD thresholds come up in disaster-management questions too."
+  }
+ },
+ "GEO-U5-108": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Desert soils are poor in nitrogen and organic matter.",
+   "concept": "Arid soils: low leaching, so calcium carbonate (kankar) builds up and the soil is alkaline. Phosphate is moderate.",
+   "approach": "Low rain means little leaching, so calcium accumulates.",
+   "tip": "Arid soils are sandy, saline and calcareous."
+  }
+ },
+ "GEO-U5-109": {
+  "fix": {
+   "theme": "Soils of India"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Most crops do best in slightly acidic to neutral soil (pH 6-7.5). Below 5.5 lime is added; above 8.5 gypsum is added.",
+   "approach": "Neutral soil is fertile.",
+   "tip": "Saline and sodic (usar) soils have high pH and are treated with gypsum."
+  }
+ }
+}

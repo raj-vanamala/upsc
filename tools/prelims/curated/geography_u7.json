@@ -1,0 +1,785 @@
+{
+ "GEO-U7-001": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following countries:\nI. Bolivia\nII. Brazil\nIII. Colombia\nIV. Ecuador\nV. Paraguay\nVI. Venezuela\nAndes mountains pass through how many of the above countries?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Brazil is the giant of South America, but the Andes stay on the west. Venezuela is easy to forget, because the Andes' northern tip (Cordillera de Mérida) reaches it.",
+   "concept": "Andes countries: Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile, Argentina (7). Paraguay and Brazil are lowland (Chaco, Brazilian Highlands).",
+   "approach": "Trace the west coast from north to south. Bolivia, Colombia, Ecuador and Venezuela make four.",
+   "tip": "Landlocked South America: Bolivia (Andean) and Paraguay (not Andean)."
+  }
+ },
+ "GEO-U7-002": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following water bodies:\nI. Lake Tanganyika\nII. Lake Tonle Sap\nIII. Patos Lagoon\nThrough how many of them does the equator pass?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Lake Tanganyika is an East African Rift lake close to Lake Victoria, which the equator does cross, so it is tempting. Tanganyika lies at about 3-9°S.",
+   "concept": "Tonle Sap (Cambodia) is about 12-13°N. Patos Lagoon (southern Brazil) is about 30-31°S. Lake Victoria is the equator's lake.",
+   "approach": "Place each water body by latitude. None is on 0°.",
+   "tip": "Equator water bodies: Lake Victoria, the Congo river (crosses it twice), the Gulf of Guinea area, the Maldives (near)."
+  }
+ },
+ "GEO-U7-003": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following pairs:\nRegion : Country\nI. Mallorca : Italy\nII. Normandy : Spain\nIII. Sardinia : France\nIn how many of the above rows is the given information correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The countries are rotated by one. Each region belongs to its neighbour's country: Mallorca to Spain, Normandy to France, Sardinia to Italy.",
+   "concept": "Mallorca: the Balearic Islands (Spain). Normandy: northern France (D-Day). Sardinia: Italy. Corsica, just north of Sardinia, is French.",
+   "approach": "Spot the rotation, so none.",
+   "tip": "Mediterranean islands: Balearics (Spain), Corsica (France), Sardinia and Sicily (Italy), Crete (Greece), Cyprus, Malta."
+  }
+ },
+ "GEO-U7-004": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature",
+   "stem": "Consider the following statements:\n1. The Red Sea receives very little precipitation in any form.\n2. No water enters the Red Sea from rivers.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 is an absolute ('No water'), and the Nile is nearby, so you doubt it. The Nile drains into the Mediterranean. No permanent river flows into the Red Sea.",
+   "concept": "The Red Sea is among the saltiest seas (about 40‰): high evaporation, little rain, no river inflow, and a narrow link (Bab-el-Mandeb) to the Indian Ocean.",
+   "approach": "Both true, so (c).",
+   "tip": "Not every absolute is false. Here 'no rivers' is the explanation for its salinity."
+  }
+ },
+ "GEO-U7-005": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Finland and Russia are Baltic Sea countries, not North Sea ones.",
+   "concept": "North Sea coasts: UK, Norway, Denmark, Germany, Netherlands, Belgium, France.",
+   "approach": "Germany and Norway make two.",
+   "tip": "Baltic: Finland, Russia, Estonia, Latvia, Lithuania, Poland, Germany, Denmark, Sweden."
+  }
+ },
+ "GEO-U7-006": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Kazakhstan-Russia (about 7,600 km) is the longest continuous land border. Including Alaska, US-Canada is about 8,900 km and the longest overall.",
+   "concept": "Chile-Argentina is about 5,300 km. India-China is about 3,488 km.",
+   "approach": "Pick US-Canada.",
+   "tip": "India's longest land border is with Bangladesh (about 4,096 km)."
+  }
+ },
+ "GEO-U7-007": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-008": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following pairs:\nArea of conflict mentioned in news : Country where it is located\n1. Donbas : Syria\n2. Kachin : Ethiopia\n3. Tigray : North Yemen\nHow many of the above pairs are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The pairs are rotated: each conflict zone gets another region's country.",
+   "concept": "Donbas: Ukraine. Kachin: Myanmar. Tigray: Ethiopia.",
+   "approach": "All wrong, so none.",
+   "tip": "'Regions in news' questions: link each region to its conflict."
+  }
+ },
+ "GEO-U7-009": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following countries:\n1. Bulgaria\n2. Czech Republic\n3. Hungary\n4. Latvia\n5. Lithuania\n6. Romania\nHow many of the above countries share a land border with Ukraine?",
+   "options": {
+    "d": "Only five"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Latvia, Lithuania and Bulgaria are nearby. Belarus separates the Baltics from Ukraine, and the Black Sea separates Bulgaria from it.",
+   "concept": "Ukraine's neighbours: Russia, Belarus, Poland, Slovakia, Hungary, Romania, Moldova.",
+   "approach": "Only Hungary and Romania from the list, so two.",
+   "tip": "War-related map questions are frequent: learn the neighbours of Ukraine, Israel and Sudan."
+  }
+ },
+ "GEO-U7-010": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following countries:\n1. Azerbaijan\n2. Kyrgyzstan\n3. Tajikistan\n4. Turkmenistan\n5. Uzbekistan\nWhich of the above have borders with Afghanistan?",
+   "options": {
+    "d": "1, 2, 3, 4 and 5"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Kyrgyzstan is close, but Tajikistan's Pamirs (and the Wakhan corridor) separate it from Afghanistan. Azerbaijan is across the Caspian.",
+   "concept": "Afghanistan borders Turkmenistan, Uzbekistan, Tajikistan, China (Wakhan), Pakistan and Iran.",
+   "approach": "The 'stan' trio to its north makes (c).",
+   "tip": "Learn the borders of landlocked countries."
+  }
+ },
+ "GEO-U7-011": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following pairs:\nRegion often mentioned in the news : Country\n1. Anatolia : Turkey\n2. Amhara : Ethiopia\n3. Cabo Delgado : Spain\n4. Catalonia : Italy\nHow many of the above pairs are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Cabo Delgado sounds Spanish but is a Portuguese-named province of Mozambique (ISIS insurgency). Catalonia is in Spain.",
+   "concept": "Anatolia: Asian Turkey. Amhara: Ethiopia (the conflict after Tigray).",
+   "approach": "Two are correct, so (b).",
+   "tip": "Lusophone place names in Africa usually point to Mozambique or Angola."
+  }
+ },
+ "GEO-U7-012": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following pairs:\nRiver : Flows into\n1. Mekong : Andaman Sea\n2. Thames : Irish Sea\n3. Volga : Caspian Sea\n4. Zambezi : Indian Ocean\nWhich of the pairs given above is/are correctly matched?",
+   "options": {
+    "d": "1, 2 and 4 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Mekong passes near the Andaman region but drains into the South China Sea (Vietnam delta). The Thames flows east into the North Sea.",
+   "concept": "The Volga, Europe's longest river, flows to the Caspian. The Zambezi (Victoria Falls) reaches the Indian Ocean through Mozambique.",
+   "approach": "3 and 4 are right, so (c).",
+   "tip": "The Irrawaddy and Salween drain into the Andaman Sea."
+  }
+ },
+ "GEO-U7-013": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following pairs:\nSea : Bordering country\n1. Adriatic Sea : Albania\n2. Black Sea : Croatia\n3. Caspian Sea : Kazakhstan\n4. Mediterranean Sea : Morocco\n5. Red Sea : Syria\nWhich of the pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Croatia is on the Adriatic, not the Black Sea. Syria is on the Mediterranean, not the Red Sea.",
+   "concept": "Morocco borders both the Mediterranean and the Atlantic.",
+   "approach": "1, 3 and 4 are right, so (b).",
+   "tip": "Know the coastal countries for each sea. They are asked almost every year."
+  }
+ },
+ "GEO-U7-014": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following pairs:\nRegions sometimes mentioned in news : Country\n1. Catalonia : Spain\n2. Crimea : Hungary\n3. Mindanao : Philippines\n4. Oromia : Nigeria\nWhich of the pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Oromia is in Ethiopia, not Nigeria. Crimea is in Ukraine (annexed by Russia).",
+   "concept": "Catalonia: Spain (independence referendum). Mindanao: Philippines (Bangsamoro).",
+   "approach": "1 and 3, so (c).",
+   "tip": "Separatist regions in the news: Catalonia, Kurdistan, Bangsamoro, Oromia, Tigray, Balochistan."
+  }
+ },
+ "GEO-U7-015": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the following pairs:\nTowns sometimes mentioned in news : Country\n1. Aleppo : Syria\n2. Kirkuk : Yemen\n3. Mosul : Palestine\n4. Mazar-i-sharif : Afghanistan\nWhich of the pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Kirkuk and Mosul are both in Iraq.",
+   "concept": "Aleppo: northern Syria. Mazar-i-Sharif: northern Afghanistan.",
+   "approach": "1 and 4, so (b).",
+   "tip": "Iraq news cities: Mosul (ISIS), Kirkuk (oil, Kurdish), Basra, Erbil."
+  }
+ },
+ "GEO-U7-016": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Sri Lanka feels like the nearest neighbour, but Great Nicobar is far east of it.",
+   "concept": "Indira Point (Great Nicobar) is about 150-160 km from Sumatra (Aceh) across the Great Channel.",
+   "approach": "Sumatra.",
+   "tip": "The Great Nicobar development project (port, airport) is in the news."
+  }
+ },
+ "GEO-U7-017": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Mediterranean Sea is a border of which of the following countries?\n1. Jordan\n2. Iraq\n3. Lebanon\n4. Syria"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Jordan is close to Israel, but its only coast is the Gulf of Aqaba (Red Sea).",
+   "concept": "Eastern Mediterranean coast: Turkey, Syria, Lebanon, Israel, Gaza, Egypt.",
+   "approach": "3 and 4, so (c).",
+   "tip": "See GEO-U7-019, the same concept."
+  }
+ },
+ "GEO-U7-018": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-019": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Jordan is nearly landlocked (Aqaba only).",
+   "approach": "Pick Jordan.",
+   "tip": "Asked in 2015 and 2017. Repeats happen."
+  }
+ },
+ "GEO-U7-020": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Caspian is east of the Caucasus. Turkey doesn't touch it.",
+   "concept": "Turkey has the Black Sea to the north, the Aegean and Mediterranean to the west and south, and the Bosporus and Dardanelles straits.",
+   "approach": "(b).",
+   "tip": "The Montreux Convention gives Turkey control of the straits."
+  }
+ },
+ "GEO-U7-021": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Singapore and Jakarta order: Jakarta (6°S) is south of Singapore (1°N).",
+   "concept": "Jakarta 6°S, Singapore 1°N, Bangkok 14°N, Hanoi 21°N.",
+   "approach": "3-4-1-2, so (c).",
+   "tip": "Jakarta is the only southern-hemisphere capital among these."
+  }
+ },
+ "GEO-U7-022": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-023": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-024": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Dahej is a large, busy LNG port, so it seems 'major'. Major ports are those under the Centre (Major Port Authorities Act). Dahej is a Gujarat Maritime Board port.",
+   "concept": "India has 12 major ports (13 with Vadhavan): Kandla, Mumbai, JNPT, Mormugao, New Mangalore, Kochi, Chennai, Kamarajar, VOC (Tuticorin), Visakhapatnam, Paradip, Kolkata-Haldia.",
+   "approach": "Dahej is not on the list.",
+   "tip": "Major and non-major describe administration, not size."
+  }
+ },
+ "GEO-U7-025": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "options": {
+    "d": "North Sea"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Malta lies south of Sicily, in the central Mediterranean.",
+   "approach": "Direct recall.",
+   "tip": "The capital is Valletta (see GEO-U7-029's options)."
+  }
+ },
+ "GEO-U7-026": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-027": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-028": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "The Great Barrier Reef (Queensland) runs about 2,300 km and faces repeated mass bleaching.",
+   "approach": "Direct recall.",
+   "tip": "Coral bleaching events are recurring news (2016, 2017, 2020, 2022, 2024)."
+  }
+ },
+ "GEO-U7-029": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Copacabana is in Rio de Janeiro, Brazil.",
+   "approach": "Direct recall.",
+   "tip": "Older papers had pure general-knowledge geography. Newer ones prefer map logic."
+  }
+ },
+ "GEO-U7-030": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "The Channel Tunnel (1994) runs Folkestone to Coquelles under the Strait of Dover.",
+   "approach": "Direct recall.",
+   "tip": "Other undersea tunnels: Seikan (Japan), Marmaray (Bosporus)."
+  }
+ },
+ "GEO-U7-031": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature",
+   "answer": "c",
+   "explanation": "The Diamantina Trench (Diamantina Fracture Zone) lies in the south-eastern Indian Ocean, south-west of Australia, and is one of the deepest points of the Indian Ocean (about 8,000 m). (The source book's key prints (b) Atlantic, but its own explanation names the Indian Ocean; corrected to (c).)"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "A key typo in the source: it gives (b) while its explanation says Indian Ocean. Learn the location, not the letter.",
+   "concept": "Indian Ocean deeps: Sunda (Java) Trench (the deepest, about 7,450 m), the Diamantina fracture zone. Atlantic: Puerto Rico Trench. Pacific: Mariana.",
+   "approach": "Diamantina, named after an Australian ship, lies off SW Australia in the Indian Ocean.",
+   "tip": "Deepest trench in each ocean: Pacific (Mariana), Atlantic (Puerto Rico), Indian (Java/Sunda), Southern (South Sandwich), Arctic (Molloy)."
+  }
+ },
+ "GEO-U7-032": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-033": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Other than India and China, which one of the following groups of countries border with Myanmar?",
+   "options": {
+    "a": "Bangladesh, Thailand and Vietnam"
+   },
+   "answer": "d",
+   "explanation": "Myanmar borders Bangladesh (west), India (north-west), China (north-east), Laos (east, along the Mekong) and Thailand (south-east). It does not border Vietnam, Cambodia or Malaysia.",
+   "clears": [
+    "nokey"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Vietnam and Malaysia are in the region but don't touch Myanmar.",
+   "concept": "Myanmar has five neighbours: Bangladesh, India, China, Laos, Thailand. The short Laos border lies on the Mekong (Golden Triangle).",
+   "approach": "(d).",
+   "tip": "The Golden Triangle is where Myanmar, Laos and Thailand meet."
+  }
+ },
+ "GEO-U7-034": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "options": {
+    "a": "Beijing"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "The Huangpu divides Shanghai into Puxi and Pudong and joins the Yangtze estuary.",
+   "approach": "Direct recall.",
+   "tip": "River cities: Ho Chi Minh (Saigon river), Manila (Pasig)."
+  }
+ },
+ "GEO-U7-035": {
+  "fix": {
+   "theme": "Maps, Geographic Tools & Misc"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Harmattan is a West African wind, not East African. Greece and Albania are on the Balkan Peninsula; Iberia is Spain and Portugal.",
+   "concept": "Statute mile about 1.609 km, nautical mile 1.852 km.",
+   "approach": "Only 1 is true, so (d).",
+   "tip": "Harmattan is the 'doctor' wind of West Africa (dry, NE)."
+  }
+ },
+ "GEO-U7-036": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "options": {
+    "a": "1 and 3",
+    "d": "1, 2 and 3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Hawaii is in the Pacific.",
+   "concept": "The Bermuda Triangle has its vertices at Miami, Bermuda and Puerto Rico.",
+   "approach": "(b).",
+   "tip": "Its 'mystery' is popular lore. Statistically it has no unusual loss rate."
+  }
+ },
+ "GEO-U7-037": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The look-alike names Slovenia and Slovakia.",
+   "concept": "Slovenia: Ljubljana. Slovakia: Bratislava.",
+   "approach": "(a).",
+   "tip": "Look-alike pairs: Austria and Australia, Niger and Nigeria, Guinea and Guinea-Bissau."
+  }
+ },
+ "GEO-U7-038": {
+  "fix": {
+   "theme": "Maps, Geographic Tools & Misc",
+   "stem": "Consider the following:\n1. Champaner-Pavagarh Archaeological Park\n2. Chhatrapati Shivaji Railway Station, Mumbai\n3. Mamallapuram\n4. Sun Temple (Konark Temple)\nWhich of the above are included in the World Heritage List of UNESCO?",
+   "options": {
+    "a": "1, 2 and 3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "A railway station may seem an odd heritage site. CST was inscribed in 2004.",
+   "concept": "Konark (1984), Mahabalipuram (1984), Champaner-Pavagadh (2004), CST (2004).",
+   "approach": "All four.",
+   "tip": "India has 43+ UNESCO sites. The 2024-25 additions are in the news."
+  }
+ },
+ "GEO-U7-039": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U7-040": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Ukraine is near but separated by Belarus.",
+   "concept": "Lithuania borders Latvia, Belarus, Poland and Russia (Kaliningrad).",
+   "approach": "(b).",
+   "tip": "The Suwałki Gap (Poland-Lithuania) is a NATO flashpoint."
+  }
+ },
+ "GEO-U7-041": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Great Britain (the island) excludes Northern Ireland. That is the UK.",
+   "concept": "England is about 130,000 km² of the UK's 243,000 km², about 53%, so under 60%.",
+   "approach": "1 is false and 2 true, so (b).",
+   "tip": "British Isles, then UK, then Great Britain, then England: know the hierarchy."
+  }
+ },
+ "GEO-U7-042": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Belmopan is a Central American capital, but of Belize.",
+   "concept": "Nicaragua: Managua.",
+   "approach": "(c).",
+   "tip": "Central American capitals: Belmopan, Guatemala City, San Salvador, Tegucigalpa, Managua, San José, Panama City."
+  }
+ },
+ "GEO-U7-043": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "The Seikan tunnel links Honshu and Hokkaido in Japan. Rogun is a very tall dam in Tajikistan (on the Vakhsh).",
+   "approach": "(a).",
+   "tip": "Engineering landmarks are asked occasionally."
+  }
+ },
+ "GEO-U7-044": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Atomic Power Plants/Heavy Water Plant) | List-II (State)\nA. Thal | 1. Andhra Pradesh\nB. Manuguru | 2. Gujarat\nC. Kakrapara | 3. Maharashtra\nD. Kaiga | 4. Rajasthan\n | 5. Karnataka",
+   "options": {
+    "a": "A-2, B-1, C-4, D-5",
+    "b": "A-3, B-5, C-2, D-1",
+    "c": "A-2, B-5, C-4, D-1",
+    "d": "A-3, B-1, C-2, D-5"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Manuguru is now in Telangana. In 2005 it was in Andhra Pradesh, so match it to AP for the key.",
+   "concept": "Heavy water plants: Thal (Maharashtra), Manuguru (Telangana), Kota (Rajasthan), Hazira and Baroda (Gujarat). Nuclear power plants: Kakrapar (Gujarat), Kaiga (Karnataka).",
+   "approach": "Kaiga-Karnataka and Kakrapar-Gujarat are sure, so (d).",
+   "tip": "Nuclear plants by state: Tarapur (MH), Rawatbhata (RJ), Kudankulam and Kalpakkam (TN), Narora (UP)."
+  }
+ },
+ "GEO-U7-045": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Armenia is in the Caucasus beside Azerbaijan, but landlocked.",
+   "concept": "Caspian states: Russia, Kazakhstan, Turkmenistan, Iran, Azerbaijan.",
+   "approach": "(a).",
+   "tip": "The Caspian is the world's largest lake (by area)."
+  }
+ },
+ "GEO-U7-046": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Bosnia has only about 20 km of coast (Neum), so you may drop it. Macedonia is landlocked.",
+   "concept": "Adriatic coasts: Italy, Slovenia, Croatia, Bosnia (Neum), Montenegro, Albania.",
+   "approach": "1, 2 and 3, so (b).",
+   "tip": "See GEO-U7-013, the same sea."
+  }
+ },
+ "GEO-U7-047": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "In the map given below (in the book: four islands numbered off East Africa and Arabia), four islands of Indian Ocean region i.e., (A) Seychelles, (B) Chagos, (C) Mauritius and (D) Socotra are marked as 1, 2, 3 and 4. Match them and select the correct answer from the codes given below:",
+   "options": {
+    "a": "A-1, B-3, C-4, D-2",
+    "b": "A-3, B-1, C-2, D-4",
+    "c": "A-1, B-3, C-2, D-4",
+    "d": "A-3, B-1, C-4, D-2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Mauritius and the Seychelles are both off Africa. The Seychelles are further north (about 4°S), Mauritius about 20°S.",
+   "concept": "Socotra: Gulf of Aden (Yemen). Seychelles: NE of Madagascar. Mauritius: east of Madagascar. Chagos: central Indian Ocean (Diego Garcia).",
+   "approach": "Socotra is the one near the Horn of Africa, so (d).",
+   "tip": "Chagos sovereignty transfer to Mauritius (2024-25) is in the news."
+  }
+ },
+ "GEO-U7-048": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Oceanic Trench) | List-II (Location)\nA. Aleutian | 1. Indian Ocean\nB. Kermadec | 2. North Pacific\nC. Sunda | 3. South Pacific\nD. S. Sandwich | 4. South Atlantic Ocean",
+   "options": {
+    "a": "A-2, B-4, C-1, D-3",
+    "b": "A-2, B-3, C-1, D-4",
+    "c": "A-1, B-3, C-2, D-4",
+    "d": "A-1, B-4, C-2, D-3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Kermadec trench (north of New Zealand) might be misplaced.",
+   "concept": "Aleutian: Alaska, North Pacific. Kermadec-Tonga: South Pacific. Sunda/Java: Indian Ocean. South Sandwich: South Atlantic.",
+   "approach": "Aleutian-NP and Sunda-Indian, so (b).",
+   "tip": "See GEO-U7-031 for the deepest trench in each ocean."
+  }
+ },
+ "GEO-U7-049": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 3, 'prevents siltation', sounds odd. Tidal scour does flush silt from harbours and estuaries.",
+   "concept": "Tidal ports: Kandla (Gulf of Kutch), Diamond Harbour and Kolkata (Hooghly). Tides aid navigation (ships enter at high tide) and fishing.",
+   "approach": "All four.",
+   "tip": "The Gulf of Khambhat and Kutch have India's largest tidal ranges, which is why they host tidal energy proposals."
+  }
+ },
+ "GEO-U7-050": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes",
+   "examTag": "UPSC CSE Pre 2000",
+   "stem": "Match the different ports of Union Territory of Pondicherry labelled as A, B, C and D in the given map (in the book: A on the west coast in Kerala, B and C on the Tamil Nadu coast with B south of C, D on the Andhra Pradesh coast) with their respective names and select the correct answer using the codes given below the list of ports:\n1. Karaikal\n2. Mahe\n3. Pondicherry\n4. Yanam",
+   "clears": [
+    "tags=2",
+    "table",
+    "renum51"
+   ]
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Karaikal and Pondicherry are both on the Tamil Nadu coast. Karaikal is further south (near Nagapattinam).",
+   "concept": "Puducherry UT is in four enclaves: Puducherry and Karaikal (TN coast), Mahe (Kerala coast), Yanam (AP, Godavari delta).",
+   "approach": "Mahe is on the west coast and Yanam in AP, so (a).",
+   "tip": "These were former French enclaves, and Chandernagore (WB) was the fifth."
+  }
+ },
+ "GEO-U7-052": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Zambezi is a river, not a lake. Malawi borders Tanzania but not Uganda.",
+   "concept": "Lake Victoria is shared by Uganda, Kenya and Tanzania. It is the source of the White Nile.",
+   "approach": "(c).",
+   "tip": "African Great Lakes: Victoria, Tanganyika (the deepest), Malawi/Nyasa."
+  }
+ },
+ "GEO-U7-053": {
+  "fix": {
+   "theme": "Maps, Geographic Tools & Misc"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "A choropleth shades areas by value. It doesn't draw lines.",
+   "concept": "Isopleths: isobars (pressure), isotherms, isohyets (rain), contours.",
+   "approach": "Lines of equal value make an isopleth map.",
+   "tip": "Choropleth: density shading by unit. Chorochromatic: colours for categories."
+  }
+ },
+ "GEO-U7-054": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Philippines also has thousands of islands (about 7,600), but Aceh is in Sumatra.",
+   "concept": "Indonesia has about 17,000 islands. Aceh (NW Sumatra) to Papua is about 5,000 km or more.",
+   "approach": "Aceh points to Indonesia.",
+   "tip": "Indonesia is moving its capital to Nusantara (Borneo)."
+  }
+ },
+ "GEO-U7-055": {
+  "fix": {
+   "theme": "Maps, Geographic Tools & Misc",
+   "stem": "Consider the map given below (in the book: a dotted line separating Afghanistan from Baluchistan and the North-West Frontier, west of Punjab and Rajputana). The dotted (broken) line in the map is the-",
+   "options": {
+    "b": "Mac Mahon line"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The McMahon line is the eastern (India-China) boundary.",
+   "concept": "The Durand Line (1893) is the Afghanistan-British India boundary, now Afghanistan-Pakistan, which Afghanistan disputes.",
+   "approach": "A line between Afghanistan and Baluchistan is the Durand.",
+   "tip": "Boundary lines: Durand, McMahon, Radcliffe."
+  }
+ },
+ "GEO-U7-056": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Palk Bay lies north of Adam's Bridge and opens through the Palk Strait to the Bay of Bengal. The Gulf of Mannar is to the south.",
+   "approach": "(b).",
+   "tip": "Katchatheevu island in Palk Bay is a news item."
+  }
+ },
+ "GEO-U7-057": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I | List-II\nA. European Trans-Continental Railway | 1. Paris to Istanbul\nB. Trans-Andean Railway | 2. Leningrad to Vladivostok\nC. Trans-Siberian Railway | 3. Leningrad to Volgograd\nD. Orient Express | 4. Buenos Aires to Valparaiso\n | 5. Paris to Warsaw",
+   "options": {
+    "a": "A-5, B-4, C-2, D-1",
+    "b": "A-1, B-4, C-3, D-2",
+    "c": "A-5, B-1, C-2, D-3",
+    "d": "A-1, B-2, C-3, D-4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Option 3 (Leningrad to Volgograd) is a distractor for the Trans-Siberian.",
+   "concept": "The Orient Express ran Paris to Istanbul, the Trans-Siberian Moscow or Leningrad to Vladivostok, and the Trans-Andean Buenos Aires to Valparaíso.",
+   "approach": "Orient-Istanbul and Trans-Siberian-Vladivostok, so (a).",
+   "tip": "Great railways: Trans-Siberian (the longest), Canadian Pacific, Trans-Australian."
+  }
+ },
+ "GEO-U7-058": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Asia has Everest and Tibet, but its mean elevation (about 960 m) is lower than Antarctica's (about 2,500 m, mostly ice sheet).",
+   "concept": "Antarctica is the highest, driest, coldest and windiest continent.",
+   "approach": "(a).",
+   "tip": "Mean elevation is not the same as the highest peak."
+  }
+ },
+ "GEO-U7-059": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Given below is a map of some countries which were parts of the erstwhile Soviet Union, with water bodies shown by shaded areas (in the book: five Central Asian republics numbered 1 to 5, with 1 the largest in the north, 2 along the Caspian, 3 in the centre, and 4 and 5 in the south-east highlands). The countries marked 1, 2, 3, 4 and 5 are respectively:",
+   "options": {
+    "a": "Tajikistan, Turkmenia, Uzbekistan, Kirgizia, Kazakhstan",
+    "b": "Turkmenia, Kirgizia, Tajikistan, Uzbekistan, Kazakhstan",
+    "c": "Kazakhstan, Uzbekistan, Tajikistan, Kirgizia, Turkmenia",
+    "d": "Kazakhstan, Turkmenia, Uzbekistan, Kirgizia, Tajikistan"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Kyrgyzstan and Tajikistan are both small mountain states in the south-east. Kyrgyzstan lies north of Tajikistan.",
+   "concept": "Kazakhstan is the largest, in the north. Turkmenistan is on the Caspian, Uzbekistan in the middle (doubly landlocked).",
+   "approach": "1 is Kazakhstan, which leaves (c) or (d). The Caspian-side country (2) is Turkmenistan, so (d).",
+   "tip": "Uzbekistan and Liechtenstein are the only doubly landlocked countries."
+  }
+ },
+ "GEO-U7-060": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes",
+   "stem": "Even though the Railways are the most pervasive mode of transport in India, it is road transport which received the maximum impetus in most of the post-independence period. Which of the following are the reasons for this?\n1. Railways are cheap to operate but the associated capital costs are very high.\n2. Given the geographic spread of human settlements, it is unrealistic that the railways alone can serve the needs of transport.\n3. Transport of goods by road is cheaper compared to rail transport.\n4. Given the indivisible nature of the Railways, it is not always convenient for the population to avail it with the same ease as private cars, buses or two-wheelers.\nSelect the correct answer by using codes given below:",
+   "options": {
+    "c": "1, 3 and 4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 sounds practical, but rail freight is cheaper per tonne-km for bulk over long distances.",
+   "concept": "Roads offer door-to-door flexibility and need lower capital per unit, and they reach dispersed settlements.",
+   "approach": "Drop 3 to get (b).",
+   "tip": "Dedicated Freight Corridors aim to shift freight back to rail."
+  }
+ },
+ "GEO-U7-061": {
+  "fix": {
+   "theme": "World Map: Places, Straits, Lakes & Regions",
+   "stem": "Consider the map given below (in the book: an Atlantic Ocean map with four island groups numbered 1 to 4). The numbers marked 1, 2, 3 and 4 respectively indicate the islands of:",
+   "options": {
+    "a": "The Bahamas, Azores, Falkland and Cape Verde",
+    "b": "The Bahamas, Azores, Cape Verde and Falkland"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Azores (mid-North Atlantic) and Cape Verde (off West Africa) are easy to swap.",
+   "concept": "Azores (Portugal, about 38°N), Cape Verde (about 15°N, off Senegal), Bahamas (off Florida), Falklands (off Argentina, about 51°S).",
+   "approach": "Follow the map numbering. The book key is (c).",
+   "tip": "Atlantic islands: Canaries (Spain), Madeira and Azores (Portugal), St Helena, Ascension (UK)."
+  }
+ },
+ "GEO-U7-062": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Mombasa and Aden look plausible on a flat map. The great-circle route from Perth to London passes over the Indian Ocean, then India and the Middle East.",
+   "concept": "Great-circle routes are the shortest paths on a sphere. Perth-London passes near Mumbai.",
+   "approach": "(a).",
+   "tip": "Great-circle logic explains polar air routes (Delhi to San Francisco over the Arctic)."
+  }
+ },
+ "GEO-U7-151": {
+  "fix": {
+   "drop": true
+  }
+ }
+}

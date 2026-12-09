@@ -1,0 +1,390 @@
+@@ psir1-indian-nationalism | Perspectives on Indian Nationalism | PSIR Paper I · Section B
+syl: Perspectives on Indian national movement: political strategies and different currents.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Dalit perspective | 2025, 2024, 2019 |
+| Swadeshi, revolutionaries | 2026, 2020 |
+| Satyagraha, Marxist, socialist | 2023, 2021, 2020 |
+## 2 Core concepts
+- Perspectives: liberal, Marxist (R.P. Dutt, A.R. Desai), Cambridge (elite competition), nationalist, **Subaltern** (Ranajit Guha), Dalit (Ambedkar)
+- Strategies: constitutionalism, militant nationalism, satyagraha, revolution
+## 3 Quote bank
+| Source | Idea |
+| Desai | nationalism grew from colonial capitalism |
+| Chatterjee | "derivative discourse" with an inner spiritual domain |
+## 4 Diagram
+flow: Moderates -> Swadeshi and Swaraj -> Revolutionaries -> Gandhian mass politics -> Left and Dalit currents -> Independence :: Currents of the movement.
+## 5 Multidimensional analysis
+[Dalit view]
+- Political freedom without social freedom is hollow
+[Socialists]
+- CSP (1934): peasants, workers
+## 6 The core debate: bourgeois or people's movement?
+| Marxist | Reply |
+| Bourgeois leadership | Wide popular participation, autonomy of masses |
+## 7 Exam tip
+- Name two historians per perspective
+## 8 Key texts
+- Desai, *Social Background of Indian Nationalism*
+## 9 Global view
+- Anderson's imagined communities
+## 10 Indian link
+- Preamble values grew from these currents
+src: Standard texts.
+
+@@ psir1-making-of-the-indian-constitution | Making of the Indian Constitution | PSIR Paper I · Section B
+syl: Making of the Indian Constitution: legacies of British rule; different social and political perspectives.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Objectives Resolution, cornerstone | 2024, 2023 |
+| Colonial imprint, borrowing | 2023, 2021 |
+| Concerns: unity, inequality | 2020, 2019 |
+## 2 Core concepts
+- Constituent Assembly (1946-49), indirectly elected; Objectives Resolution (Nehru, Dec 1946)
+- GoI Act 1935: federal scheme, emergency, public service commissions
+- Austin: "seamless web" of unity, social revolution, democracy
+## 3 Quote bank
+| Source | Line |
+| Austin | first and foremost a social document |
+| Jennings | a lawyers' paradise |
+## 4 Diagram
+flow: Colonial acts -> National demands -> Constituent Assembly debates -> Consensus and accommodation -> Adoption 26 Nov 1949 :: Making process.
+## 5 Multidimensional analysis
+[Critiques]
+- Limited franchise basis, Congress dominance, borrowed
+[Defence]
+- Wide debate, adaptation, durability
+## 6 The core debate: borrowed or original?
+| Borrowed | Adapted |
+| UK, US, Ireland features | Combined for Indian needs |
+## 7 Exam tip
+- Quote Ambedkar's final speech (25 Nov 1949)
+## 8 Key texts
+- Austin, *The Indian Constitution: Cornerstone of a Nation*
+## 9 Global view
+- Longevity compared with other post-colonial constitutions
+## 10 Indian link
+- Preamble, Parts III and IV
+src: CAD; Austin.
+
+@@ psir1-salient-features-of-the-constitution | Salient Features of the Constitution | PSIR Paper I · Section B
+syl: Preamble, Fundamental Rights and Duties, Directive Principles, parliamentary system, amendment procedures, judicial review and basic structure.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Secularism, Preamble | 2026, 2022 |
+| FR, DPSP, duties, remedies | 2024, 2023 |
+| Basic structure, amendment | 2022, 2021 |
+| Constitutional morality | 2024 |
+## 2 Core concepts
+- Art 32: Ambedkar's "heart and soul"
+- Cases: Golaknath (1967) → Kesavananda (1973) → Minerva Mills (1980)
+- Amendment: simple, special, special + ratification (Art 368)
+## 3 Quote bank
+| Source | Line |
+| Ambedkar | constitutional morality is not a natural sentiment; it has to be cultivated |
+## 4 Diagram
+flow: Preamble (goals) -> FR (limits on state) -> DPSP (directions) -> Duties (citizens) -> Judiciary (guardian) :: Architecture.
+## 5 Multidimensional analysis
+[FR-DPSP]
+- Conflict to harmony (Minerva Mills)
+[Duties]
+- 42nd Amendment; non-justiciable
+## 6 The core debate: is basic structure legitimate?
+| Yes | No |
+| Guards against majoritarian excess | Judges as unelected veto |
+## 7 Exam tip
+- Link each feature to one recent case
+## 8 Cases
+- S.R. Bommai (secularism), Navtej Johar (constitutional morality)
+## 9 Global view
+- Germany's eternity clause
+## 10 Indian link
+- Whole of Parts III, IV, IVA
+src: Constitution; Supreme Court judgments.
+
+@@ psir1-principal-organs-of-union-and-state-government | Principal Organs of Union and State Government | PSIR Paper I · Section B
+syl: Executive, legislature and judiciary: role and actual working.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| President, advisory jurisdiction | 2025, 2021 |
+| Parliament, committees, Speaker, Council | 2025, 2024, 2022 |
+| Executive shifts, restraints | 2026 |
+| Judiciary | 2023 |
+## 2 Core concepts
+- President acts on aid and advice (Art 74); limited discretion; pocket veto
+- PM-centred government; PMO
+- Art 143 advisory opinion: not binding
+- Legislative Council: delays only (Art 197); created or abolished under Art 169
+## 3 Quote bank
+| Source | Line |
+| Ambedkar | President is head of state, not of the executive |
+## 4 Diagram
+flow: Legislature makes law -> Executive implements -> Judiciary reviews -> Committees and CAG check -> Voters decide :: Checks and balances.
+## 5 Multidimensional analysis
+[Executive dominance]
+- Ordinances, anti-defection, low committee referral
+[Judicial expansion]
+- PIL, guidelines; overreach charge
+[Governor]
+- Assent delays; 2025 Presidential Reference opinion on timelines
+## 6 The core debate: judiciary as third chamber?
+| Needed | Overreach |
+| Fills governance vacuum | Unaccountable policy-making |
+## 7 Exam tip
+- Use current data: bills referred to committees fell to about 16% in the 17th Lok Sabha
+## 8 Reports
+- NCRWC (2002); Punchhi
+## 9 Global view
+- Westminster comparison
+## 10 Indian link
+- Parts V and VI
+src: PRS; Constitution.
+
+@@ psir1-grassroots-democracy | Grassroots Democracy | PSIR Paper I · Section B
+syl: Panchayati Raj and municipal government; significance of 73rd and 74th Amendments; grassroot movements.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Women and proxy leadership | 2026, 2025 |
+| Gram Sabha, DPC | 2024, 2023 |
+| Amendments: impact | 2023, 2022, 2020, 2019 |
+## 2 Core concepts
+- 3-tier; five-year term; reservation for SC/ST and at least one-third women (many states 50%)
+- State Finance Commission, State Election Commission; DPC (Art 243ZD)
+- 3Fs: funds, functions, functionaries
+## 3 Fact box
+| Item | Point |
+| Women representatives | about 46% of elected PRI members |
+| Committees | Balwant Rai Mehta (1957), Ashok Mehta (1978), L.M. Singhvi (1986) |
+## 4 Diagram
+flow: Constitutional status -> State law -> Devolution of 3Fs -> Gram Sabha oversight -> Accountable local services :: Where the chain breaks: devolution.
+## 5 Multidimensional analysis
+[Gains]
+- Inclusion, leadership
+[Limits]
+- Bureaucratic control, low own revenue, sarpanch-pati
+## 6 The core debate: decentralisation without administration?
+| Political | Administrative and fiscal |
+| Regular elections | Weak transfer |
+## 7 Exam tip
+- Examples: Kerala People's Plan, Hiware Bazar
+## 8 Reports
+- 2nd ARC 6th report; Mani Shankar Aiyar committee
+## 9 Global view
+- Porto Alegre participatory budgeting
+## 10 Indian link
+- Art 40; Parts IX, IXA; PESA
+src: MoPR.
+
+@@ psir1-statutory-institutions-and-commissions | Statutory Institutions and Commissions | PSIR Paper I · Section B
+syl: Election Commission, CAG, Finance Commission, UPSC, National Commissions for SC, ST, Women, Human Rights, Minorities, Backward Classes.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| NHRC, Women, Minorities, NCBC | 2025, 2024, 2023, 2022 |
+| Election Commission | 2025, 2021, 2020 |
+| CAG | 2019 |
+## 2 Core concepts
+- Constitutional: ECI (324), CAG (148), FC (280), UPSC (315), NCSC (338), NCST (338A), NCBC (338B, 102nd Amendment)
+- Statutory: NHRC (1993), NCW (1990), NCM (1992)
+- CEC appointment: 2023 Act; panel of PM, Leader of Opposition, a Union Minister (after Anoop Baranwal, 2023)
+## 3 Quote bank
+| Source | Line |
+| Common critique | NHRC called a "toothless tiger": its recommendations do not bind |
+## 4 Diagram
+flow: Mandate -> Appointment -> Inquiry powers -> Recommendations -> Government action (weak link) :: Why commissions underperform.
+## 5 Multidimensional analysis
+[Strengths]
+- Awareness, inquiry, advisory
+[Weaknesses]
+- Non-binding, vacancies, funding, government appointees
+## 6 The core debate: independent appointments?
+| Independence | Executive role |
+| Judicial or balanced panel | Government majority in panel |
+## 7 Exam tip
+- Give one reform per body
+## 8 Reports
+- Dinesh Goswami (1990); Law Commission 255th
+## 9 Global view
+- Paris Principles; GANHRI accreditation (India's rating deferred in recent reviews)
+## 10 Indian link
+- Parts XV, XVI
+src: Constitution; statutes.
+
+@@ psir1-federalism | Federalism | PSIR Paper I · Section B
+syl: Federalism: constitutional provisions; changing nature of centre-state relations; integrationist tendencies and regional aspirations; inter-state disputes.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Centre-state relations and change | 2026, 2025, 2023, 2021 |
+| Water and inter-state disputes | 2026, 2020 |
+| Inter-State Council | 2022 |
+## 2 Core concepts
+- "Union of States" (Art 1); quasi-federal (Wheare), bargaining (Morris-Jones), cooperative, competitive
+- Phases: one-party → bargaining → coalition → dominant party again
+- ISC (Art 263); Art 262 water tribunals
+## 3 Fact box
+| Item | Point |
+| 16th FC | award 2026-31 |
+| Commissions | Sarkaria (1988), Punchhi (2010) |
+## 4 Diagram
+flow: Legislative lists -> Administrative relations -> Fiscal transfers -> Institutions (ISC, GST Council) -> Political party system :: Five levers of federal balance.
+## 5 Multidimensional analysis
+[Frictions]
+- Governor, Art 356, central agencies, cess, delimitation
+[Integration vs region]
+- Language, special provisions (Art 371)
+## 6 The core debate: has centralisation eroded federalism?
+| Eroding | Resilient |
+| Fiscal and agency pressure | Strong state parties, judicial checks |
+## 7 Exam tip
+- Bommai and GST Council as markers
+## 8 Reports
+- Rajamannar (1971)
+## 9 Global view
+- Compare US coming-together vs Indian holding-together (Stepan)
+## 10 Indian link
+- Part XI, XII; Seventh Schedule
+src: Constitution; commission reports.
+
+@@ psir1-planning-and-economic-development | Planning and Economic Development | PSIR Paper I · Section B
+syl: Nehruvian and Gandhian perspectives; role of planning and public sector; Green Revolution, land reforms; liberalisation.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Nehru vs Gandhi | 2025, 2024 |
+| Liberalisation | 2026, 2020 |
+| NITI vs Planning Commission | 2024, 2023 |
+| Land reforms and amendments | 2025 |
+## 2 Core concepts
+- Nehru: mixed economy, heavy industry (Mahalanobis, 2nd Plan)
+- Gandhi: village industry, trusteeship
+- 1991 reforms; NITI (2015): cooperative and competitive federalism, no fund allocation
+- 1st, 4th, 17th Amendments protect land reform
+## 3 Fact box
+| Item | Point |
+| Planning Commission | 1950-2014 |
+| Frankel | India's political economy: gradual revolution |
+## 4 Diagram
+flow: Planning and public sector -> Green Revolution -> Crisis of 1991 -> Liberalisation -> Regulatory and welfare state :: Policy phases.
+## 5 Multidimensional analysis
+[Liberalisation and agriculture]
+- Exports, but input costs, volatility, low public investment
+[Social development]
+- Health, education lag
+## 6 The core debate: has growth been inclusive?
+| Gains | Gaps |
+| Poverty reduction | Jobs, inequality |
+## 7 Exam tip
+- Bardhan's three dominant classes
+## 8 Key texts
+- Bardhan, *Political Economy of Development in India*
+## 9 Global view
+- East Asian developmental state
+## 10 Indian link
+- Art 39(b)(c); Concurrent entry 20
+src: Standard texts.
+
+@@ psir1-caste-religion-and-ethnicity-in-politics | Caste, Religion and Ethnicity in Indian Politics | PSIR Paper I · Section B
+syl: Caste, religion and ethnicity in Indian politics.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Identity and ethnic conflict | 2026, 2024, 2022, 2018 |
+| Caste mobilisation | 2025, 2023, 2021 |
+| Religion in elections | 2020 |
+## 2 Core concepts
+- Rajni Kothari: politicisation of caste; Rudolphs: caste associations
+- Ethnicity: primordial, instrumental, constructivist
+- Relative deprivation (Gurr)
+## 3 Fact box
+| Item | Point |
+| Census 2027 | includes caste enumeration |
+| Mandal | OBC 27% (1990) |
+## 4 Diagram
+flow: Social cleavage -> Elite mobilisation -> Electoral competition -> Policy claims -> Cross-cutting or polarised politics :: Identity to politics.
+## 5 Multidimensional analysis
+[Positive]
+- Representation of the excluded
+[Negative]
+- Fragmentation, violence
+[North-East, others]
+- Autonomy, insurgency, Manipur violence since 2023
+## 6 The core debate: modernisation weakens identity?
+| Theory | Reality |
+| It should fade | Identity gets politicised |
+## 7 Exam tip
+- Use Jaffrelot's "silent revolution"
+## 8 Key texts
+- Kothari, *Caste in Indian Politics*
+## 9 Global view
+- Horowitz, *Ethnic Groups in Conflict*
+## 10 Indian link
+- Art 15, 16, 25, 29; RP Act Sec 123(3); Abhiram Singh (2017)
+src: Standard texts.
+
+@@ psir1-party-system-and-electoral-behaviour | Party System and Electoral Behaviour | PSIR Paper I · Section B
+syl: National and regional parties; ideological and social bases; coalition politics; pressure groups; electoral behaviour.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Coalitions, phases | 2026, 2023, 2021 |
+| Voting behaviour | 2026, 2022 |
+| Regional parties, party system | 2025, 2022 |
+| Pressure groups, census | 2024, 2025 |
+## 2 Core concepts
+- Kothari: Congress system; Yadav: three electoral systems; 1989: Mandal, Mandir, market
+- Voting: caste, class, leader, welfare ("labharthi"), women voters
+## 3 Fact box
+| Item | Point |
+| 2024 Lok Sabha | NDA government; BJP 240 seats, short of own majority |
+| Delimitation | linked to post-2026 Census |
+## 4 Diagram
+flow: One-party dominance -> Fragmentation -> Coalitions -> BJP dominance -> Coalition again (2024) :: Party system phases.
+## 5 Multidimensional analysis
+[Regional parties]
+- Federal voice; dynastic tendencies
+[Pressure groups]
+- Business, farmers, caste; farm protests 2020-21
+## 6 The core debate: social factors or performance?
+| Identity | Issues |
+| Caste, religion | Welfare delivery, leadership |
+## 7 Exam tip
+- Use CSDS-Lokniti findings
+## 8 Key texts
+- Chhibber and Verma, *Ideology and Identity*
+## 9 Global view
+- Duverger, Sartori typologies
+## 10 Indian link
+- RP Acts; Tenth Schedule
+src: ECI; CSDS.
+
+@@ psir1-social-movements | Social Movements | PSIR Paper I · Section B
+syl: Civil liberties, human rights, women's and environmental movements.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Environment | 2026, 2024, 2023 |
+| Peasant, workers | 2025, 2022 |
+| Women, Dalit, civil liberty | 2024, 2023, 2020 |
+## 2 Core concepts
+- Old (class) vs new (identity, environment) movements
+- **Environmentalism of the poor** (Guha, Martinez-Alier)
+- PUCL, PUDR (civil liberties); anti-arrack (Nellore, 1992)
+## 3 Fact box
+| Movement | Point |
+| Chipko 1973, Narmada Bachao 1985 | forest and displacement |
+| SEWA 1972 | informal women workers |
+| AITUC 1920 | first national trade union federation |
+## 4 Diagram
+flow: Grievance -> Organisation -> Mobilisation -> State response -> Law or policy change :: Movement cycle (e.g. RTI, FRA).
+## 5 Multidimensional analysis
+[Contribution]
+- Deepens democracy
+[Limits]
+- Fragmentation, co-optation, FCRA limits
+## 6 The core debate: movements vs parties
+| Alternative | Complement |
+| Voice for unrepresented | Need parties for law |
+## 7 Exam tip
+- Link to Rudolphs' "demand polity"
+## 8 Key texts
+- Omvedt, *Reinventing Revolution*
+## 9 Global view
+- Fridays for Future
+## 10 Indian link
+- Art 19, 21, 48A
+src: Standard texts.

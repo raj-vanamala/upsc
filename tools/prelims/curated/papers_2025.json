@@ -1,0 +1,142 @@
+{
+ "PYQ-2025-Q021": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Consider the following countries:\nI. Austria\nII. Bulgaria\nIII. Croatia\nIV. Serbia\nV. Sweden\nVI. North Macedonia\nHow many of the above are members of the North Atlantic Treaty Organization?",
+  "options": {
+   "a": "Only three",
+   "b": "Only four",
+   "c": "Only five",
+   "d": "All the six"
+  },
+  "answer": "b",
+  "explanation": "NATO members among these: Bulgaria (2004), Croatia (2009), North Macedonia (2020) and Sweden (2024). Austria is constitutionally neutral and Serbia follows military neutrality; neither is a member.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Sweden was neutral for two centuries, so older notes leave it out. It joined in March 2024 after the Ukraine war.",
+   "concept": "NATO has 32 members. Recent entrants: Montenegro (2017), North Macedonia (2020), Finland (2023), Sweden (2024). EU members that are not in NATO: Austria, Ireland, Malta, Cyprus.",
+   "approach": "Remove the neutral states (Austria, Serbia) and you get four.",
+   "tip": "Watch membership changes in groupings (NATO, BRICS, SCO, EU) for the year before the exam."
+  }
+ },
+ "PYQ-2025-Q062": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "India is one of the founding members of the International North-South Transport Corridor (INSTC), a multimodal transportation corridor, which will connect",
+  "options": {
+   "a": "India to Central Asia to Europe via Iran",
+   "b": "India to Central Asia via China",
+   "c": "India to South-East Asia through Bangladesh and Myanmar",
+   "d": "India to Europe through Azerbaijan"
+  },
+  "answer": "a",
+  "explanation": "INSTC (agreement 2000, founders India, Iran and Russia) is a 7,200 km ship-rail-road network from Mumbai to Bandar Abbas and Chabahar (Iran), then over land through Iran and Azerbaijan or Central Asia to Russia and on to Europe.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(d) mentions Azerbaijan, which is on one route, but 'through Azerbaijan' alone misses Iran, the corridor's core.",
+   "concept": "INSTC avoids the Suez route and cuts time and cost by about 30-40%. Chabahar port (India runs a terminal there) is its eastern node.",
+   "approach": "INSTC means India, Iran, Russia. Pick the option with Iran.",
+   "tip": "Corridors: INSTC (north-south), IMEC (India-Middle East-Europe), Kaladan (Myanmar), the Trilateral Highway (Thailand)."
+  }
+ },
+ "PYQ-2025-Q089": {
+  "subject": "Geography",
+  "theme": "Minerals & Energy Resources",
+  "stem": "Consider the following statements:\nStatement I: In India, State Governments have no power for making rules for grant of concessions in respect of extraction of minor minerals even though such minerals are located in their territories.\nStatement II: In India, the Central Government has the power to notify minor minerals under the relevant law.\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "explanation": "Under Section 15 of the MMDR Act, 1957, State Governments make the rules for granting concessions for minor minerals, so Statement I is wrong. Under Section 3(e), the Central Government notifies which minerals are minor minerals, so Statement II is correct.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement I is an absolute ('no power'). It reverses the actual division: the Centre declares, the States regulate.",
+   "concept": "Minor minerals (sand, stone, brick earth and others) are state-regulated. The Centre only adds to the notified list. See GEO-U6-016 (2019).",
+   "approach": "Recall Section 15 (state rules), so I is false. Answer (d).",
+   "tip": "The same concept came back in 2019, 2020 and 2025 in different formats."
+  }
+ },
+ "PYQ-2025-Q092": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Consider the following statements in respect of BIMSTEC:\nI. It is a regional organization consisting of seven member States till January 2025.\nII. It came into existence with the signing of the Dhaka Declaration, 1999.\nIII. Bangladesh, India, Sri Lanka, Thailand and Nepal are founding member States of BIMSTEC.\nIV. In BIMSTEC, the subsector of 'tourism' is being led by India.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "I and II",
+   "b": "II and III",
+   "c": "I and IV",
+   "d": "I only"
+  },
+  "answer": "c",
+  "explanation": "BIMSTEC has seven members (Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand). It was founded by the Bangkok Declaration of 6 June 1997 (not Dhaka 1999) as BIST-EC by Bangladesh, India, Sri Lanka and Thailand. Myanmar joined in 1997, and Nepal and Bhutan in 2004, so Nepal is not a founder. India is the lead country for the tourism sub-sector. (The tourism-lead statement is the least certain; check the official key.)",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "II changes the city and year (Bangkok 1997, not Dhaka 1999). III slips Nepal into the founders. Each sounds like a minor detail.",
+   "concept": "BIMSTEC: Bangkok Declaration 1997, secretariat in Dhaka, Charter adopted at the 5th Summit (Colombo, 2022). Sectors were cut from 14 to 7.",
+   "approach": "Eliminate II and III on hard facts, leaving (c) or (d). India's lead on tourism decides it.",
+   "tip": "For groupings, learn the founding declaration (place and year), the founders and the secretariat."
+  }
+ },
+ "PYQ-2025-Q097": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Consider the following statements with regard to BRICS:\nI. 16th BRICS Summit was held under the Chairship of Russia in Kazan.\nII. Indonesia has become a full member of BRICS.\nIII. The theme of the 16th BRICS Summit was Strengthening Multiculturalism for Just Global Development and Security.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "I and II",
+   "b": "II and III",
+   "c": "I and III",
+   "d": "I only"
+  },
+  "answer": "a",
+  "explanation": "The 16th BRICS Summit was held in Kazan (October 2024) under Russia's chairship. Indonesia became a full member in January 2025. The summit theme was 'Strengthening Multilateralism for Just Global Development and Security', not 'Multiculturalism'.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "A one-word swap: multiculturalism for multilateralism. Read themes letter by letter.",
+   "concept": "BRICS expansion: Egypt, Ethiopia, Iran and the UAE joined in 2024 (Saudi Arabia invited), and Indonesia in 2025. There are also 'partner countries'.",
+   "approach": "I and II are hard facts. III fails on the swapped word, so (a).",
+   "tip": "Summit themes are a favourite one-word trap."
+  }
+ },
+ "PYQ-2025-Q099": {
+  "subject": "Current Affairs & IR",
+  "theme": "Awards, Sports, Persons & Misc",
+  "stem": "Consider the following statements in respect of the first Kho Kho World Cup:\nI. The event was held in Delhi, India.\nII. Indian men beat Nepal with a score of 78-40 in the final to become the World Champion in men category.\nIII. Indian women beat Nepal with a score of 54-36 in the final to become the World Champion in women category.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "I only",
+   "b": "II and III only",
+   "c": "I and III only",
+   "d": "I, II and III"
+  },
+  "answer": "a",
+  "explanation": "The first Kho Kho World Cup was held in New Delhi (January 2025), and India won both titles against Nepal. The scores are swapped in the statements: the women won 78-40 and the men won 54-36. So only I is correct.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Both finals really were India vs Nepal and both were won by India. Only the scorelines are swapped between the men's and women's finals.",
+   "concept": "The first Kho Kho World Cup (2025, IGI Stadium, Delhi) had both titles won by India.",
+   "approach": "If you remember the women's 78-40 win, II and III both fall. If not, it is a guess between (a) and (d).",
+   "tip": "UPSC 2025 included pure sports-news facts. Read the sports pages for the year before the exam."
+  }
+ },
+ "PYQ-2025-Q100": {
+  "subject": "Current Affairs & IR",
+  "theme": "Awards, Sports, Persons & Misc",
+  "stem": "Consider the following statements:\nI. In the finals of the 45th Chess Olympiad held in 2024, Gukesh Dommaraju became the world's youngest winner after defeating the Russian player Ian Nepomniachtchi.\nII. Abhimanyu Mishra, an American chess player, holds the record of becoming world's youngest ever Grandmaster.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "I only",
+   "b": "II only",
+   "c": "Both I and II",
+   "d": "Neither I nor II"
+  },
+  "answer": "b",
+  "explanation": "Gukesh became the youngest undisputed World Champion by beating Ding Liren (China) in the World Chess Championship (Singapore, December 2024). The 45th Chess Olympiad (Budapest, 2024) is a team event, in which India won both golds, and it has no 'final' against Nepomniachtchi. Statement I mixes up the events. Abhimanyu Mishra (USA) became the youngest Grandmaster in 2021, at 12 years 4 months 25 days.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement I blends three real 2024 events (Olympiad gold, Candidates, World Championship) into one false sentence.",
+   "concept": "2024: India won both Olympiad golds (Budapest). Gukesh won the Candidates (Toronto) and then the World Championship against Ding Liren.",
+   "approach": "Gukesh's opponent in the title match was Ding Liren, so I is false. II is true, so (b).",
+   "tip": "Mixed-event statements: check event, opponent and venue separately."
+  }
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "POL-U9-001": {
+  "fix": {
+   "theme": "Governance, Rights & Policy",
+   "stem": "Who amongst the following are members of the Jury to select the recipient of 'Gandhi Peace Prize'?\nI. The President of India\nII. The Prime Minister of India\nIII. The Chief Justice of India\nIV. The Leader of Opposition in the Lok Sabha\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "II and IV only",
+    "b": "I, II and III",
+    "c": "II, III and IV",
+    "d": "I and III only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The President confers most national honours, so I feels right. The Gandhi Peace Prize jury is chaired by the PM and includes the CJI, the LoP (or leader of the single largest opposition party) and two eminent persons. The President isn't on it.",
+   "concept": "Gandhi Peace Prize (1995, Ministry of Culture): Rs 1 crore. Jury: PM (chair), CJI, LoP-LS, and two eminent persons (e.g. the Speaker or Lal Bahadur Shastri's family have served).",
+   "approach": "The jury composition mirrors other high-level selection panels (CBI Director, Lokpal: PM, CJI, LoP). Recognising that pattern points to (c).",
+   "tip": "PM + CJI + LoP panels: CBI Director, Lokpal selection, CIC (with a minister), NHRC (PM-led, wider)."
+  }
+ },
+ "POL-U9-002": {
+  "fix": {
+   "stem": "Consider the following pairs:\nInternational Year — Year\nI. International Year of the Woman Farmer — 2026\nII. International Year of Sustainable and Resilient Tourism — 2027\nIII. International Year of Peace and Trust — 2025\nIV. International Year of Asteroid Awareness and Planetary Defence — 2029\nHow many of the pairs given above are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "UN years are announced far in advance and are easy to scramble. Pairs this specific seem made for a swap, so most people guess 'Only two' or 'Only three'. Here all four are correct.",
+   "concept": "UNGA proclamations: 2025 Peace and Trust (also Quantum Science, Glaciers' Preservation, Cooperatives); 2026 Woman Farmer; 2027 Sustainable and Resilient Tourism; 2029 Asteroid Awareness (Apophis flyby, April 2029).",
+   "approach": "Use anchors. The 2029 Apophis asteroid flyby is a well-known date that confirms pair IV.",
+   "tip": "Keep a running list of UN international years and decades (e.g. 2021-2030 Decade of Ecosystem Restoration, Ocean Science)."
+  }
+ },
+ "POL-U9-003": {
+  "fix": {
+   "theme": "UTs & Special Provisions",
+   "stem": "Consider the following pairs:\nState — Description\n1. Arunachal Pradesh — The capital is named after a fort, and the State has two National Parks\n2. Nagaland — The State came into existence on the basis of a Constitutional Amendment Act\n3. Tripura — Initially a Part 'C' State, it became a centrally administered territory with the reorganization of States in 1956 and later attained the status of a full-fledged State\nHow many of the above pairs are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Pair 2: Nagaland was created by the State of Nagaland Act 1962, an Art. 3 law, with the 13th Amendment adding Art. 371A only for special provisions. 'Came into existence on the basis of a Constitutional Amendment' blends the two. Pair 1's 'two National Parks' sounds too specific to be true, but Namdapha and Mouling are the two.",
+   "concept": "Itanagar is named after Ita Fort. Tripura: Part C (1950), UT (1956), State (1972, NE Areas (Reorganisation) Act 1971). Nagaland: State in 1963.",
+   "approach": "New States are created by Art. 3 laws, not constitutional amendments (Art. 4 says such laws aren't amendments). That fact kills pair 2.",
+   "tip": "Only Sikkim's integration used constitutional amendments (35th, 36th). Most States came from ordinary Art. 3 laws."
+  }
+ },
+ "POL-U9-004": {
+  "fix": {
+   "theme": "Parliament: Composition & Members"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 assumes immediate implementation. The Act takes effect only after the first census and delimitation after its commencement, so not from the 18th Lok Sabha (2024).",
+   "concept": "106th Amendment (2023): one-third of seats for women in the LS, State Assemblies and Delhi; includes SC/ST women within SC/ST quotas; no OBC sub-quota; 15 years, extendable; rotation after each delimitation.",
+   "approach": "Know the trigger conditions (census + delimitation) of conditional reforms.",
+   "tip": "Arts. 330A, 332A, 239AA(2)(ba), 334A. The Bill was numbered 128th and enacted as the 106th Amendment."
+  }
+ },
+ "POL-U9-005": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Most remember the 2002 commission (Kuldip Singh) and the 'freeze' debates, and guess fewer. There have been four: 1952, 1963, 1973 and 2002 (the J&K-specific 2020 commission was not a national one).",
+   "concept": "Delimitation Commissions under Delimitation Acts of 1952, 1962, 1972 and 2002. Their orders have the force of law and can't be questioned in court (Art. 329(a)).",
+   "approach": "Commissions follow each census except where seats were frozen. Count: 1951, 1961, 1971 and 2001 census.",
+   "tip": "Same 'cannot be challenged' fact in POL-U9-021 (2012)."
+  }
+ },
+ "POL-U9-006": {
+  "fix": {
+   "theme": "Governance, Rights & Policy",
+   "stem": "With reference to Home Guards, consider the following statements:\n1. Home Guards are raised under the Home Guards Act and Rules of the Central Government.\n2. The role of the Home Guards is to serve as an auxiliary force to the police in maintenance of internal security.\n3. To prevent infiltration on the international border/coastal areas, the Border Wing Home Guards Battalions have been raised in some States.\nHow many of the above statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 attributes Home Guards to Central law. They are raised under State/UT Home Guards Acts and Rules (police is a State subject), with MHA only setting policy.",
+   "concept": "Home Guards: a voluntary auxiliary force (1946, Bombay), under State Acts. Border Wing Home Guard battalions exist in border States and assist the BSF.",
+   "approach": "Police-related forces: State laws unless clearly central (CAPFs).",
+   "tip": "State-subject logic again (prisons, police, public order). See POL-U4-002 and U4-007."
+  }
+ },
+ "POL-U9-007": {
+  "fix": {
+   "stem": "With reference to the following pairs:\nAction — The Act under which it is covered\n1. Unauthorized wearing of police or military uniforms — The Official Secrets Act, 1923\n2. Knowingly misleading or otherwise interfering with a police officer or military officer when engaged in their duties — The Indian Evidence Act, 1872\n3. Celebratory gunfire which can endanger the personal safety of others — The Arms (Amendment) Act, 2019\nHow many of the above pairs are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Pair 2 attaches an offence to the Evidence Act, which is procedural (rules of evidence) and creates no offences. Interfering with officers is covered by the Official Secrets Act s.7 / IPC.",
+   "concept": "OSA 1923 s.6: unauthorised use of uniforms; s.7: interfering with police or military. Arms (Amendment) Act 2019: celebratory gunfire is an offence.",
+   "approach": "Classify Acts as substantive (create offences) or procedural (Evidence, CrPC). Offences can't live in procedural Acts.",
+   "tip": "Note the 2023 replacements: BNS (IPC), BNSS (CrPC), BSA (Evidence Act)."
+  }
+ },
+ "POL-U9-008": {
+  "options": {},
+  "fix": {
+   "options": {
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   },
+   "stem": "Consider the following statements in respect of the National Flag of India according to the Flag Code of India, 2002:\nStatement-I: One of the standard sizes of the National Flag of India is 600 mm x 400 mm.\nStatement-II: The ratio of the length to the height (width) of the Flag shall be 3:2.\nWhich one of the following is correct in respect of the above statements?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "600 × 400 is exactly 3:2, so Statement-I looks consistent with II, and people pick (a). The Flag Code lists nine standard sizes (6300×4200, 3600×2400, 2700×1800, 1800×1200, 1350×900, 900×600, 450×300, 225×150, 150×100). 600×400 is not among them.",
+   "concept": "Flag Code 2002 (amended 2021-22: polyester and machine-made flags allowed; flying day and night if displayed in the open).",
+   "approach": "Consistency with a ratio doesn't prove membership of a list. Statement-I is a factual list claim.",
+   "tip": "UPSC 2023 built several Statement I-II questions where I is false but superficially consistent with II."
+  }
+ },
+ "POL-U9-009": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "POL-U9-010": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "POL-U9-011": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. 'Right to the city' is an agreed human right and the UN-Habitat monitors the commitments made by each country in this regard.\n2. 'Right to the city' gives every occupant of the city the right to reclaim public spaces and public participation in the city.\n3. 'Right to the city' means that the State cannot deny any public service or facility to the unauthorized colonies in the city.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 1 promotes an advocacy concept (Lefebvre, the New Urban Agenda) to an 'agreed human right' with UN monitoring. It isn't codified in a treaty. Statement 3 sounds absolute, but 'cannot deny any public service… to unauthorised colonies' follows from the principle as articulated in India (UPSC key: (d)).",
+   "concept": "Right to the City: residents' collective right to shape and use urban space; included in the 2016 New Urban Agenda as a vision, not a binding right.",
+   "approach": "'Agreed human right' and 'UN monitors' are institutional claims. Check for a treaty. None exists.",
+   "tip": "Soft-law concepts (right to the city, right to development) are often wrongly described as binding rights."
+  }
+ },
+ "POL-U9-012": {
+  "fix": {
+   "stem": "Consider the following statements in respect of Bharat Ratna and Padma Awards:\n1. Bharat Ratna and Padma awards are titles under Article 18(1) of the Constitution of India.\n2. Padma Awards, which were instituted in the year 1954, were suspended only once.\n3. The number of Bharat Ratna Awards is restricted to a maximum of five in a particular year.\nWhich of the above statements are not correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "A NOT question where every statement is false. Statement 2 is the subtle one: Padma awards were suspended twice (1977-80, 1993-97). Statement 3 swaps 'three' for 'five'.",
+   "concept": "Balaji Raghavan (1995): national awards are not 'titles' under Art. 18 and must not be used as prefixes or suffixes. Bharat Ratna: maximum three per year (five were given in 2024, as a deviation).",
+   "approach": "Check numbers carefully: once/twice, three/five.",
+   "tip": "2024 had five Bharat Ratnas, which could make statement 3 look true. The official cap is three, and 2024 was an exception."
+  }
+ },
+ "POL-U9-013": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. Aadhaar metadata cannot be stored for more than three months.\n2. State cannot enter into any contract with private corporations for sharing of Aadhaar data.\n3. Aadhaar is mandatory for obtaining insurance products.\n4. Aadhaar is mandatory for getting benefits funded out of the Consolidated Fund of India.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 changes the number: six months, not three. Statement 3 extends Aadhaar to private services such as insurance, which Puttaswamy-II (2018) barred.",
+   "concept": "Puttaswamy (Aadhaar) 2018: valid for welfare (s.7, CFI-funded benefits); s.57 (private use) struck down; metadata not beyond six months; not mandatory for bank accounts, mobiles or school admission.",
+   "approach": "Remember the judgement's three-way split: welfare (valid), private (struck down), PAN linking (valid).",
+   "tip": "Numbers in statements (three vs six months) are UPSC's favourite single-point falsifiers."
+  }
+ },
+ "POL-U9-014": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "POL-U9-015": {
+  "fix": {
+   "theme": "Political Theory & Concepts",
+   "options": {
+    "d": "economic determinism"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(c) abolition of private property tempts because Gandhi's trusteeship critiques property. He favoured trusteeship, not abolition. Class struggle and economic determinism are purely Marxist.",
+   "concept": "Both envisage a stateless society as the ideal end (Marx: withering away; Gandhi: enlightened anarchy/Ram Rajya), with opposite means (violence and revolution vs non-violence).",
+   "approach": "Look for the end-state commonality, since the means differ entirely.",
+   "tip": "Gandhi's 'enlightened anarchy' quote: 'that State is best which governs the least' (Thoreau)."
+  }
+ },
+ "POL-U9-016": {
+  "fix": {
+   "theme": "Parliament: Composition & Members",
+   "stem": "Consider the following statements:\n1. The Parliament (Prevention of Disqualification) Act, 1959 exempts several posts from disqualification on the grounds of 'Office of Profit'.\n2. The above-mentioned Act was amended five times.\n3. The term 'Office of Profit' is well-defined in the Constitution of India.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 is again the 'Constitution defines' trap: 'office of profit' is not defined. Courts evolved tests (appointment, control, remuneration). Statement 2 (five amendments) sounds random but is accurate.",
+   "concept": "Art. 102(1)(a): MPs are disqualified for holding an office of profit except offices exempted by Parliament's law (the 1959 Act). Jaya Bachchan (2006) and the 2006 amendment that Kalam returned.",
+   "approach": "'Well-defined in the Constitution' has been false in most UPSC statements.",
+   "tip": "Office-of-profit tests: who appoints, who removes, who pays, what functions, and whether there is real profit."
+  }
+ },
+ "POL-U9-017": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b) residence in the constituency is a common misconception (true only for some local elections). Any elector anywhere in India can contest any LS seat.",
+   "concept": "RPA s.4(d): to contest an LS seat, you must be an elector of any parliamentary constituency. A proposer must be from the constituency itself.",
+   "approach": "LS = national. The voter registration can be anywhere.",
+   "tip": "For the RS, since 2003, residence in the State is no longer required (Kuldip Nayar 2006 upheld this)."
+  }
+ },
+ "POL-U9-018": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. The Election Commission of India is a five-member body.\n2. Union Ministry of Home Affairs decides the election schedule for the conduct of both general elections and bye-elections.\n3. Election Commission resolves the disputes relating to splits/mergers of recognised political parties.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 inflates the size (it's three: CEC plus two ECs since 1993). Statement 2 hands the EC's core power to the MHA.",
+   "concept": "Art. 324: the CEC and such number of ECs as the President fixes. The EC decides schedules. Paragraph 15 of the Symbols Order: the EC decides splinter-group disputes (e.g. Shiv Sena 2023, NCP 2024).",
+   "approach": "Know the EC's size and its exclusive powers.",
+   "tip": "The 2023 CEC and other ECs Act changed the appointment panel to PM + LoP + a Union Minister (CJI dropped)."
+  }
+ },
+ "POL-U9-019": {
+  "fix": {
+   "theme": "Statutory & Executive Bodies",
+   "stem": "The National Green Tribunal Act, 2010 was enacted in consonance with which of the following provisions of the Constitution of India?\n1. Right to healthy environment, construed as a part of Right to life under Article 21\n2. Provision of grants for raising the level of administration in the Scheduled Areas for the welfare of Scheduled Tribes under Article 275(1)\n3. Powers and functions of Gram Sabha as mentioned under Article 243(A)\nSelect the correct answer using the codes given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statements 2 and 3 are real articles with tribal or local links that sound environmental, because forests are tribal and gram sabhas manage commons. The NGT preamble cites only the Art. 21 right to a healthy environment (and Rio commitments).",
+   "concept": "NGT Act 2010: a specialised environment tribunal. Its preamble invokes Art. 21 and the 1992 Rio Conference. Benches in Delhi, Bhopal, Pune, Kolkata and Chennai.",
+   "approach": "'Enacted in consonance with' → the constitutional justification in the preamble.",
+   "tip": "Also linked: Art. 48A (DPSP) and 51A(g) (FD) on the environment."
+  }
+ },
+ "POL-U9-020": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. Union Territories are not represented in the Rajya Sabha.\n2. It is within the purview of the Chief Election Commissioner to adjudicate the election disputes.\n3. According to the Constitution of India, the Parliament consists of the Lok Sabha and the Rajya Sabha only.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Three familiar half-truths. Most UTs lack RS seats, but Delhi, Puducherry and J&K have them. The CEC is 'the election authority', but disputes go to courts. Parliament 'is' two Houses in common speech, but Art. 79 includes the President.",
+   "concept": "Art. 79: President + RS + LS. Art. 80: UT representation by law. Art. 329(b): election petitions before courts.",
+   "approach": "Every statement is falsified by one known exception. Look for it.",
+   "tip": "Same Art. 79 trap as POL-U6-046."
+  }
+ },
+ "POL-U9-021": {
+  "fix": {
+   "stem": "With reference to the Delimitation Commission, consider the following statements:\n1. The orders of the Delimitation Commission cannot be challenged in a Court of Law.\n2. When the orders of the Delimitation Commission are laid before the Lok Sabha or State Legislative Assembly, they cannot effect any modifications in the orders.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Both are absolutes, and absolute bars on judicial review are usually false in India. Here they're true: Art. 329(a) and the Delimitation Act bar challenges (reaffirmed in Meghraj Kothari 1967), and legislatures can't modify the orders.",
+   "concept": "Delimitation orders have the force of law, are published in the Gazette, and are laid before the LS and Assemblies without any power of modification.",
+   "approach": "Know the few genuine 'no-court' zones: delimitation orders (Art. 329), parliamentary proceedings (Art. 122), the Speaker's money-bill certificate (largely).",
+   "tip": "The 'absolute = false' heuristic fails for well-known constitutional immunities. Keep the exceptions list."
+  }
+ },
+ "POL-U9-022": {
+  "fix": {
+   "options": {
+    "d": "Neither 1 nor 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Shastri (1964-66) is a decoy era. Art. 323A was added by the 42nd Amendment (1976, Indira Gandhi), and CAT was set up in 1985 under Rajiv Gandhi.",
+   "concept": "Administrative Tribunals Act 1985: CAT (Principal Bench in Delhi), with judicial and administrative members. L. Chandra Kumar (1997): HC judicial review over tribunals is basic structure.",
+   "approach": "Dates: Art. 323A in 1976, CAT in 1985, so neither era is Shastri's.",
+   "tip": "323A (administrative tribunals, Parliament only) vs 323B (other tribunals, Parliament and States)."
+  }
+ },
+ "POL-U9-023": {
+  "fix": {
+   "answer": "a",
+   "stem": "Consider the following statements:\n1. The Commonwealth has no charter, treaty or constitution.\n2. All the territories/countries once under the British Empire (jurisdiction/rule/mandate) automatically joined the Commonwealth as its members.\nWhich of the statements given above is/are correct?",
+   "explanation": "As of 2010, the Commonwealth had no charter, treaty or constitution; it operated through declarations (e.g. Singapore 1971, Harare 1991). A Commonwealth Charter was adopted later, in 2012-13. Membership is voluntary: several former British territories (e.g. Myanmar, Ireland since 1949, the Gulf states) are not members, and Mozambique and Rwanda joined without a British colonial link."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Today's Commonwealth has a Charter (2013), so statement 1 looks false to a reader in 2026. The question was asked in 2010, so answer as of then. Statement 2's 'automatically' is the falsifier: membership is voluntary.",
+   "concept": "Commonwealth: 56 members, voluntary association; London Declaration 1949; Charter 2013; Gabon and Togo joined in 2022.",
+   "approach": "Always anchor time-sensitive facts to the exam year.",
+   "tip": "Same 'answer for the year asked' logic as POL-U2-036 (93rd Amendment Bill)."
+  }
+ },
+ "POL-U9-024": {
+  "fix": {
+   "theme": "Official Language",
+   "stem": "Which Article of the Constitution provides that every State shall endeavour to provide adequate facilities for instruction in the mother-tongue at the primary stage of education?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Arts. 350 (language of representations), 350B (Special Officer for linguistic minorities) and 351 (development of Hindi) are neighbours with similar themes.",
+   "concept": "Art. 350A: mother-tongue instruction at the primary stage for linguistic-minority children (added by the 7th Amendment, 1956).",
+   "approach": "Lettered articles are later insertions. The 1956 linguistic reorganisation added 350A/350B.",
+   "tip": "Part XVII (Official Language): 343-351. Know 343 (Hindi in Devanagari), 348 (court language), 350A, 350B, 351."
+  }
+ },
+ "POL-U9-025": {
+  "fix": {
+   "theme": "Parliament: Composition & Members"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "R is true, since parties can voluntarily field 33% women. It tempts you into thinking reservation is likewise just a policy choice. Reservation of legislative seats requires constitutional amendment, as the 106th Amendment (2023) later confirmed.",
+   "concept": "Seat reservation in legislatures needs constitutional backing (Arts. 330, 332 for SC/ST; 330A, 332A for women).",
+   "approach": "Separate party-level choice (no law needed) from legislative-seat reservation (amendment needed).",
+   "tip": "Pairs with POL-U9-004 (2024) on the Nari Shakti Vandan Adhiniyam."
+  }
+ },
+ "POL-U9-026": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Non-alignment is Nehru's other famous foreign-policy principle and sits in the same mental box. It isn't one of Panchsheel's five.",
+   "concept": "Panchsheel (1954, India-China): mutual respect for territorial integrity and sovereignty, mutual non-aggression, non-interference, equality and mutual benefit, peaceful co-existence.",
+   "approach": "Recall the five. Anything else is out.",
+   "tip": "The NAM came later (Belgrade, 1961)."
+  }
+ },
+ "POL-U9-027": {
+  "fix": {
+   "theme": "Political Theory & Concepts",
+   "stem": "Match List-I (Functionaries) with List-II (Oaths or affirmations) and select the correct answer using the codes given below the lists:\nList-I\nA. President of India\nB. Judges of Supreme Court\nC. Members of Parliament\nD. Ministers for the Union\nList-II\n1. Secrecy of Information\n2. Faithful discharge of Duties\n3. Faith and Allegiance to the Constitution of India\n4. Upholding the sanctity of the Constitution and Law\nCode: A B C D",
+   "options": {
+    "a": "3 4 1 2",
+    "b": "4 3 2 1",
+    "c": "3 4 2 1",
+    "d": "4 3 1 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The pairing is a simplification by the key. The real President's oath is to 'preserve, protect and defend the Constitution and the law'. Under the key, ministers get secrecy (they swear an oath of secrecy) and MPs get faithful discharge of duty.",
+   "concept": "Third Schedule oaths: ministers (office and secrecy), MPs (faith and allegiance, faithfully discharge duty), judges (uphold the Constitution and the laws). The President's oath is Art. 60.",
+   "approach": "Lock the unique one: secrecy goes only with ministers (D-1). That leaves (b) and (c), and judges uphold (B-4) gives (c).",
+   "tip": "Only ministers take a separate oath of secrecy. That is the anchor fact for any oath question."
+  }
+ },
+ "POL-U9-028": {
+  "fix": {
+   "stem": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R):\nAssertion (A): In India, the political parties which formed the governments represented the majority of seats secured in the elections to the House of the People at the Centre and the Legislative Assemblies in the States but not the majority of votes.\nReason (R): The result of elections based on the majority-vote-system is decided on the basis of the relative majority of votes secured.\nIn the context of the above two statements, which one of the following is correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "R's term 'majority-vote-system' sounds like it needs an absolute majority, which would contradict A. It means FPTP, decided by relative (plurality) majority, which explains why seat majorities come without vote majorities.",
+   "concept": "FPTP converts plurality vote shares into seat majorities (e.g. 2014: BJP 31% of votes → 282 seats).",
+   "approach": "Translate jargon: 'relative majority' = plurality. Then the causal link is clear.",
+   "tip": "No party has won 50%+ of the national vote in a Lok Sabha election. The highest was Congress, 48.1% in 1984."
+  }
+ },
+ "POL-U9-029": {
+  "fix": {
+   "theme": "International & Foreign Policy",
+   "options": {
+    "d": "Any member of the Security Council may use Veto Power to stop a resolution going to be passed with a majority."
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Several options are technically wrong. (a) misstates procedural voting (any nine votes suffice, with no P5 veto on procedural matters), and (c) the word 'veto' doesn't appear in Art. 27. The key picks (d) as the most clearly false: only the P5 have a veto. Choosing among several flawed options means picking the 'most' false.",
+   "concept": "UN Charter Art. 27: procedural decisions need 9 affirmative votes; substantive decisions need 9 including the concurring votes of the P5 (the veto). Abstention isn't a veto by practice.",
+   "approach": "When multiple options look false, choose the one that contradicts the most basic, universally known fact (veto = P5 only).",
+   "tip": "Old (1990s) questions sometimes have imperfect options. Use 'most clearly false' logic."
+  }
+ }
+}

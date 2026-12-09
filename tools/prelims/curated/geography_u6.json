@@ -1,0 +1,592 @@
+{
+ "GEO-U6-001": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Consider the following statements:\nI. India has joined the Minerals Security Partnership as a member.\nII. India is a resource-rich country in all the 30 critical minerals that it has identified.\nIII. The Parliament in 2023 has amended the Mines and Minerals (Development and Regulation) Act, 1957 empowering the Central Government to exclusively auction mining lease and composite license for certain critical minerals.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'All the 30' in II is an absolute claim. India identified 30 critical minerals precisely because it is import-dependent for many of them (lithium, cobalt, nickel and others).",
+   "concept": "The MSP is a US-led club; India joined in June 2023. The MMDR Amendment 2023 gave the Centre exclusive auction powers for 24 critical and strategic minerals. KABIL acquires minerals abroad, and the National Critical Mineral Mission dates from 2025.",
+   "approach": "'Resource-rich in all' contradicts the reason the list exists. Drop II to get (c).",
+   "tip": "Critical-minerals policy is a 2024-25 hot topic: MSP, KABIL, NCMM, offshore mineral auctions."
+  }
+ },
+ "GEO-U6-002": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Consider the following statements:\nStatement I: Some rare earth elements are used in the manufacture of flat television screens and computer monitors.\nStatement II: Some rare earth elements have phosphorescent properties.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "You may think REEs in screens are used for magnets or electronics generally, and pick (b). Phosphors (europium for red, terbium for green, yttrium) are exactly why REEs go into displays.",
+   "concept": "REEs are 17 elements (15 lanthanides plus Sc and Y). Uses: permanent magnets (Nd, Dy), phosphors, catalysts, lasers. China dominates processing.",
+   "approach": "Ask why a screen needs an REE: to emit coloured light, which is phosphorescence. So (a).",
+   "tip": "India's REE source is monazite (IREL). See GEO-U6-012."
+  }
+ },
+ "GEO-U6-003": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Consider the following pairs:\nCountry : Resource-rich in\nI. Botswana : Diamond\nII. Chile : Lithium\nIII. Indonesia : Nickel\nIn how many of the above rows is the given information correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Chile is famous for copper, so lithium may look wrong. Chile is part of the 'lithium triangle' with Argentina and Bolivia and is the second-largest producer.",
+   "concept": "Botswana is the largest diamond producer by value. Indonesia is the largest nickel producer (and banned raw ore exports). Chile: copper and lithium.",
+   "approach": "All three are textbook matches, so (c).",
+   "tip": "EV minerals by country: lithium (Australia, Chile), cobalt (DRC), nickel (Indonesia), graphite (China)."
+  }
+ },
+ "GEO-U6-004": {
+  "fix": {
+   "theme": "Agriculture & Crop Geography"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None, if you know the West African cocoa belt.",
+   "concept": "Côte d'Ivoire (about 40%) and Ghana (about 15-20%) lead world cocoa. It is a humid tropical crop.",
+   "approach": "Cocoa belongs to the Gulf of Guinea.",
+   "tip": "Crop-country leaders: coffee (Brazil), tea (China), rubber (Thailand), palm oil (Indonesia)."
+  }
+ },
+ "GEO-U6-005": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2023",
+   "year": 2023,
+   "theme": "Minerals & Energy Resources",
+   "stem": "Consider the following statements:\nStatement-I: India, despite having uranium deposits, depends on coal for most of its electricity production.\nStatement-II: Uranium, enriched to the extent of at least 60%, is required for the production of electricity.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "c": "Statement-I is correct but Statement-II is incorrect",
+    "d": "Statement-I is incorrect but Statement-II is correct"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "60% sounds like a technical threshold. Power reactors use natural uranium (India's PHWRs, 0.7% U-235) or low-enriched uranium (3-5%). Around 60-90% is weapons or research grade.",
+   "concept": "Coal provides about 70% of India's electricity. Nuclear is about 3%, held back by low-grade domestic ore and import dependence.",
+   "approach": "Know the LEU range (3-5%). II is false, so (c).",
+   "tip": "India's three-stage programme: PHWR (natural U), then FBR (plutonium), then thorium reactors."
+  }
+ },
+ "GEO-U6-006": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes",
+   "stem": "Consider the following pairs:\nPort : Well known as\n1. Kamarajar Port : First major port in India registered as a company\n2. Mundra Port : Largest privately owned port in India\n3. Visakhapatnam : Largest container port in India\nHow many of the above pairs are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Visakhapatnam is a big, deep port, but the largest container port is JNPT (Nhava Sheva), Mumbai.",
+   "concept": "Kamarajar (Ennore) is the first corporatised major port. Mundra (Adani) is the largest private port. JNPT handles the most containers.",
+   "approach": "Drop 3, so two.",
+   "tip": "Port superlatives: deepest is Vizhinjam (transshipment), largest cargo is Paradip or Kandla, largest container is JNPT."
+  }
+ },
+ "GEO-U6-007": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Ilmenite (FeTiO3) contains iron, so (c) tempts. It is mined for titanium.",
+   "concept": "Kerala, Tamil Nadu and Odisha beach sands hold ilmenite, rutile, zircon, monazite and sillimanite. IREL and KMML process them.",
+   "approach": "Rutile (TiO2) settles it: titanium.",
+   "tip": "Beach-sand minerals are a recurring theme (see GEO-U6-039)."
+  }
+ },
+ "GEO-U6-008": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Zambia, not Botswana, is the DRC's copper-belt neighbour. Argentina is a lithium producer.",
+   "concept": "The DRC's Katanga copper-cobalt belt supplies about 70-75% of the world's cobalt, with concerns about artisanal mining and child labour.",
+   "approach": "Cobalt means the DRC.",
+   "tip": "Pair with GEO-U6-003 for EV mineral geography."
+  }
+ },
+ "GEO-U6-009": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes",
+   "stem": "With reference to India's projects on connectivity, consider the following statements:\n1. East-West Corridor under Golden Quadrilateral Project connects Dibrugarh and Surat.\n2. Trilateral Highway connects Moreh in Manipur and Chiang Mai in Thailand via Myanmar.\n3. Bangladesh-China-India-Myanmar Economic Corridor connects Varanasi in Uttar Pradesh with Kunming in China.\nHow many of the above statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Each statement has one wrong endpoint. The EW corridor runs Silchar-Porbandar and is part of NHDP, not the Golden Quadrilateral. The Trilateral Highway ends at Mae Sot, not Chiang Mai. BCIM runs Kolkata-Kunming, not Varanasi.",
+   "concept": "Golden Quadrilateral: Delhi, Mumbai, Chennai, Kolkata. NS corridor: Srinagar-Kanyakumari. EW corridor: Silchar-Porbandar.",
+   "approach": "Check both endpoints of every corridor. All three fail, so none.",
+   "tip": "'Correct project, wrong endpoint' is the 2023 pattern."
+  }
+ },
+ "GEO-U6-010": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U6-011": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "With reference to coal-based thermal power plants in India, consider the following statements:\n1. None of them uses seawater.\n2. None of them is set up in water-stressed district.\n3. None of them is privately owned.\nHow many of the above statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Three 'none' statements. Each falls to a single example.",
+   "concept": "Coastal plants (Mundra, Tata) use seawater cooling. Many plants are in water-stressed districts (Vidarbha, for example). Private owners include Adani, Tata, JSW and Reliance.",
+   "approach": "One counter-example for each, so none.",
+   "tip": "A run of 'none of them' statements usually means 'None' is the answer."
+  }
+ },
+ "GEO-U6-012": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "options": {
+    "d": "1, 2, 3 and 4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Entire Indian coastal sands' overreaches. Monazite is concentrated in specific placers (Kerala, Tamil Nadu, Odisha, AP).",
+   "concept": "Monazite is a phosphate of REEs and thorium. Being a prescribed substance (atomic minerals), only IREL (a government body) may process or export it.",
+   "approach": "Drop 3 to get (b).",
+   "tip": "'Entire', 'all' and 'only' in resource questions: check the geography."
+  }
+ },
+ "GEO-U6-013": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Gujarat (Khavda, now the largest RE park) feels right. In 2022 the largest solar park was Bhadla in Rajasthan. The largest floating solar was Ramagundam (Telangana), not Goa.",
+   "concept": "Cochin International Airport (2015) is the world's first fully solar-powered airport.",
+   "approach": "Only 2 is the well-known 'first'. Answer (b).",
+   "tip": "Time-sensitive superlatives: answer according to the question's year."
+  }
+ },
+ "GEO-U6-014": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Bentonite is industrially important (drilling mud), but it is a minor mineral, so the states regulate it.",
+   "concept": "The MMDR Act's First and Second Schedules list major minerals. The Centre declares minor minerals (sand, gravel, bentonite, brick earth and others). Chromite, kyanite and sillimanite are major.",
+   "approach": "Drop bentonite to get (d).",
+   "tip": "Minor minerals are state-regulated (see GEO-U6-016)."
+  }
+ },
+ "GEO-U6-015": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U6-016": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 reverses the power. States, not the Centre, frame rules for minor minerals (Section 15, MMDR).",
+   "concept": "Sand is a minor mineral. States grant leases, frame rules, and act against illegal mining (Section 23C).",
+   "approach": "Drop 2 to get (a).",
+   "tip": "The Centre's role in minor minerals is limited to declaring what counts as one."
+  }
+ },
+ "GEO-U6-017": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statements 1 and 2 are 'do not' absolutes. States do auction non-coal mines (MMDR 2015), and AP (Ramagiri) and Jharkhand (Parasi, Lawa) have gold.",
+   "concept": "Rajasthan has iron ore in Jaipur, Udaipur and Jhunjhunu.",
+   "approach": "Drop both 'do not' statements, leaving 3. Answer (d).",
+   "tip": "Gold in India: Karnataka (Kolar, Hutti) dominates."
+  }
+ },
+ "GEO-U6-018": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U6-019": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U6-020": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U6-021": {
+  "fix": {
+   "theme": "Industries & Industrial Regions"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Bhadrachalam is a temple town and Karnal an agriculture and dairy hub.",
+   "concept": "Chanderi (MP) and Kanchipuram (TN) silk sarees both have GI tags.",
+   "approach": "Pick the two well-known saree towns.",
+   "tip": "GI textiles: Banarasi, Paithani, Pochampally, Muga, Kota Doria, Chanderi, Kanjeevaram."
+  }
+ },
+ "GEO-U6-022": {
+  "fix": {
+   "theme": "Transport, Ports & Trade Routes",
+   "stem": "Consider the following pairs:\nNational Highway : Cities connected\n1. NH 4 : Chennai and Hyderabad\n2. NH 6 : Mumbai and Kolkata\n3. NH 15 : Ahmedabad and Jodhpur\nWhich of the above pairs is/are correctly matched?",
+   "options": {
+    "c": "1 and 3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The old NH numbering (before 2010) is confusing. NH4 was Mumbai-Pune-Bengaluru-Chennai, NH6 was Hazira (Surat)-Kolkata, and NH15 was Pathankot-Samakhiali (via Bikaner and Jaisalmer, not Ahmedabad).",
+   "concept": "In 2010 NHs were renumbered: north-south even numbers, east-west odd numbers (NH 44 Srinagar-Kanyakumari).",
+   "approach": "None match, so (d).",
+   "tip": "Today: NH 44 is the longest (Srinagar-Kanyakumari) and NH 48 runs Delhi-Mumbai-Chennai."
+  }
+ },
+ "GEO-U6-023": {
+  "fix": {
+   "theme": "Agriculture & Crop Geography",
+   "stem": "Consider the following pairs:\nProgramme/Project : Ministry\n1. Drought-Prone Area Programme : Ministry of Agriculture\n2. Desert Development Programme : Ministry of Environment and Forests\n3. National Watershed Development Project for Rainfed Areas : Ministry of Rural Development\nWhich of the above pairs is/are correctly matched?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The ministries are shuffled. DPAP and DDP were under Rural Development (Department of Land Resources), and NWDPRA under Agriculture.",
+   "concept": "In 2009 these were merged into the IWMP, now WDC-PMKSY under the Department of Land Resources.",
+   "approach": "If you know DPAP and DDP were rural development programmes, all three are wrong.",
+   "tip": "Scheme-ministry pairs: check against the nodal department."
+  }
+ },
+ "GEO-U6-024": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U6-025": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 sounds technical. Indian coal has a high ash fusion temperature (above 1,400 °C) because of refractory ash.",
+   "concept": "Indian coal is Gondwana, drift origin: high ash (30-45%), low sulphur, low calorific value. That is why it is blended with imports.",
+   "approach": "High ash and low sulphur are standard. Answer (a).",
+   "tip": "Coal washeries exist because of the high ash."
+  }
+ },
+ "GEO-U6-026": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Dharwar system is famous for metallic minerals (gold, iron, manganese), not petroleum. Gondwana means coal.",
+   "concept": "Koderma (Jharkhand) is the 'mica capital'. Petroleum is in Tertiary sedimentary basins (Assam, Cambay, Bombay High).",
+   "approach": "Match rock systems to resources. Only 2 holds.",
+   "tip": "Dharwar: metals. Cuddapah: limestone and diamonds. Gondwana: coal. Tertiary: oil."
+  }
+ },
+ "GEO-U6-027": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Despite having large reserves of coal, why does India import millions of tonnes of coal?\n1. It is the policy of India to save its own coal reserves for future and import it from other countries for the present use.\n2. Most of the power plants in India are coal based and they are not able to get sufficient supplies of coal from within the country.\n3. Steel companies need large quantity of coking coal which has to be imported.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 invents a 'conservation policy'. Imports come from necessity, not strategy.",
+   "concept": "Domestic coking coal is scarce and high-ash, so steel imports it (from Australia). Power plants face supply gaps and some are designed for imported coal.",
+   "approach": "Drop 1 to get (b).",
+   "tip": "Coking coal imports are a big item in India's import bill."
+  }
+ },
+ "GEO-U6-028": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U6-029": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "options": {
+    "b": "More than 90% of India's coal reserves are found in them."
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Gondwana (about 250 Ma) basins (Damodar, Son, Mahanadi, Godavari) hold about 98% of India's coal. Tertiary coal is in the NE (Assam, Meghalaya).",
+   "approach": "Gondwana means coal.",
+   "tip": "See GEO-U6-030 for coalfield-valley pairs."
+  }
+ },
+ "GEO-U6-030": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Coal Producing Areas) | List-II (Coalfields)\nA. Damodar Valley | 1. Talcher\nB. Son Valley | 2. Barakar\nC. Godavari Valley | 3. Umaria\nD. Mahanadi Valley | 4. Singareni",
+   "options": {
+    "a": "A-2, B-3, C-4, D-1",
+    "b": "A-3, B-2, C-1, D-4",
+    "c": "A-1, B-3, C-4, D-2",
+    "d": "A-4, B-1, C-2, D-3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Umaria is less known. It is an MP coalfield in the Son valley.",
+   "concept": "Damodar: Jharia, Raniganj, Bokaro, Barakar. Mahanadi: Talcher, Ib. Godavari: Singareni (Telangana). Son: Singrauli, Umaria.",
+   "approach": "Singareni-Godavari and Talcher-Mahanadi are sure, so (a).",
+   "tip": "Singareni Collieries is a Telangana-Centre joint enterprise."
+  }
+ },
+ "GEO-U6-031": {
+  "fix": {
+   "theme": "Industries & Industrial Regions"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Black cotton soil means a cotton industry' is a tempting chain. Tamil Nadu's soil is mainly red. Its mills thrive on skilled labour, hydro and wind power, the Coimbatore cluster, and markets.",
+   "concept": "Mill industries need power, labour and markets more than local raw cotton. Coimbatore is the 'Manchester of South India'.",
+   "approach": "1 is factually wrong, so (b).",
+   "tip": "Industry location factors: raw material, power, labour, market, capital."
+  }
+ },
+ "GEO-U6-032": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 is an absolute and plainly false. India has about 25% of the world's thorium.",
+   "concept": "Kerala's monazite contains thorium and small amounts of uranium.",
+   "approach": "Drop 1 to get (b).",
+   "tip": "Thorium powers stage 3 of India's nuclear programme."
+  }
+ },
+ "GEO-U6-033": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Tin seems unusual. Chhattisgarh (Bastar, Dantewada) is India's only tin-producing state.",
+   "concept": "Chhattisgarh minerals: iron (Bailadila), bauxite (Amarkantak, Mainpat), dolomite, limestone, coal (Korba), tin (Bastar).",
+   "approach": "All four, so (d).",
+   "tip": "'Only state producing X' facts: tin (Chhattisgarh), mica (Jharkhand, AP, Rajasthan)."
+  }
+ },
+ "GEO-U6-034": {
+  "fix": {
+   "theme": "Industries & Industrial Regions"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Bhilai (Soviet collaboration) and Rourkela (German) are easily swapped. Durgapur was British.",
+   "concept": "Second Plan steel plants: Rourkela (West Germany), Bhilai (USSR), Durgapur (UK). Bokaro was later Soviet too.",
+   "approach": "Recall the collaborator for each plant.",
+   "tip": "Learn the plant-collaborator triad."
+  }
+ },
+ "GEO-U6-035": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The two minerals are swapped between the two places.",
+   "concept": "Balaghat (MP) means manganese. Majhgawan (Panna, MP) is India's only active diamond mine (NMDC).",
+   "approach": "Spot the swap, so neither.",
+   "tip": "Panna is diamonds (and a tiger reserve)."
+  }
+ },
+ "GEO-U6-036": {
+  "fix": {
+   "theme": "Industries & Industrial Regions",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Aluminium Company) | List-II (Location)\nA. BALCO | 1. Hirakud\nB. HINDALCO | 2. Korba\nC. Indian Aluminium | 3. Koraput\nD. NALCO | 4. Renukoot",
+   "options": {
+    "a": "A-3, B-1, C-4, D-2",
+    "b": "A-2, B-4, C-1, D-3",
+    "c": "A-3, B-4, C-1, D-2",
+    "d": "A-2, B-1, C-4, D-3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Hirakud and Koraput are both in Odisha and easy to swap.",
+   "concept": "BALCO: Korba (Chhattisgarh). HINDALCO: Renukoot (UP). INDAL: Hirakud (Odisha). NALCO: Angul smelter, Damanjodi in Koraput (mines and refinery).",
+   "approach": "BALCO-Korba and HINDALCO-Renukoot are sure, so (b).",
+   "tip": "Aluminium plants sit near cheap power (hydro or coal) as well as bauxite."
+  }
+ },
+ "GEO-U6-037": {
+  "fix": {
+   "theme": "Agriculture & Crop Geography",
+   "options": {
+    "b": "Both (A) and (R) are individually true, but (R) is not the correct explanation of (A)."
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "A is an absolute ('no ... any'). Kenya is one of the world's top tea exporters.",
+   "concept": "African tea: Kenya, Uganda, Malawi, Tanzania, Rwanda. Tea needs acidic, well-drained, humus-rich soil and high rainfall on slopes.",
+   "approach": "A is false and R is true, so (d).",
+   "tip": "Tea producers: China, India, Kenya, Sri Lanka."
+  }
+ },
+ "GEO-U6-038": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The name 'German silver'.",
+   "concept": "German silver (nickel silver) is copper, nickel and zinc. Horn silver is AgCl, ruby silver Ag3SbS3, lunar caustic AgNO3.",
+   "approach": "Pick the alloy named for its look.",
+   "tip": "Misleading-name questions: German silver, lead pencil (graphite), dry ice (CO2)."
+  }
+ },
+ "GEO-U6-039": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Tungsten is a hard-rock mineral (Degana, Rajasthan), not a beach placer.",
+   "concept": "Kerala's Chavara sands: ilmenite, rutile, leucoxene, zircon, sillimanite, monazite, garnet.",
+   "approach": "Drop tungsten to get (b).",
+   "tip": "See GEO-U6-007 and GEO-U6-012."
+  }
+ },
+ "GEO-U6-040": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The USA is a big consumer but a small producer.",
+   "concept": "Uranium producers: Kazakhstan (largest), Canada (Athabasca basin, high-grade), Namibia, Australia.",
+   "approach": "Canada is the classic producer.",
+   "tip": "India imports uranium from Kazakhstan, Canada and Uzbekistan."
+  }
+ },
+ "GEO-U6-041": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Consider the following image: (The book's map of India marks black spots in Jharkhand-Bihar (Koderma-Gaya), Andhra Pradesh (Nellore) and Rajasthan.) In the above map, the black marks show the distribution of:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Limestone is far more widespread and would show many more spots.",
+   "concept": "Mica belts: Koderma-Gaya-Hazaribagh (Jharkhand), Nellore (AP), Bhilwara-Ajmer (Rajasthan).",
+   "approach": "Three clusters (Jharkhand, Nellore, Rajasthan) mean mica.",
+   "tip": "Mineral distribution maps: learn the three or four main belts per mineral."
+  }
+ },
+ "GEO-U6-042": {
+  "fix": {
+   "theme": "Rocks & Minerals"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Limestone becomes marble, and shale becomes slate.",
+   "concept": "Metamorphic pairs: sandstone to quartzite, limestone to marble, shale to slate to schist, granite to gneiss, coal to graphite.",
+   "approach": "Direct recall.",
+   "tip": "Learn the five parent-to-metamorphic pairs."
+  }
+ },
+ "GEO-U6-043": {
+  "fix": {
+   "theme": "Agriculture & Crop Geography",
+   "options": {
+    "a": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "R sounds like a cultural cause. The real reason is geography: vast dry rangelands (outback) suit extensive beef ranching, and the beef is largely exported.",
+   "concept": "Australia: extensive ranching in the semi-arid interior, dairy in the wetter south-east. It is a top beef exporter.",
+   "approach": "Both are true, but R doesn't explain A. Answer (b).",
+   "tip": "Commercial ranching follows environment and markets, not local diet."
+  }
+ },
+ "GEO-U6-044": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Minerals) | List-II (Major Producer)\nA. Mineral Oil | 1. Zambia\nB. Copper | 2. Guyana\nC. Manganese | 3. Venezuela\nD. Bauxite | 4. Gabon",
+   "options": {
+    "a": "A-3, B-1, C-4, D-2",
+    "b": "A-3, B-1, C-2, D-4",
+    "c": "A-1, B-3, C-2, D-4",
+    "d": "A-1, B-3, C-4, D-2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Guyana is now an oil producer (since 2019), but in the 2000-era key it means bauxite.",
+   "concept": "Venezuela has the largest oil reserves. Zambia: the Copperbelt. Gabon: manganese (Moanda). Guyana and Suriname: bauxite.",
+   "approach": "Venezuela-oil and Zambia-copper give (a) or (b). Gabon-manganese gives (a).",
+   "tip": "Guyana's new offshore oil is a current-affairs twist."
+  }
+ },
+ "GEO-U6-045": {
+  "fix": {
+   "theme": "Minerals & Energy Resources"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Still' may make you doubt A. Chile remains the top producer (about 25-28%).",
+   "concept": "The Andes subduction zone formed huge porphyry copper deposits (Escondida, Chuquicamata).",
+   "approach": "R gives the geological cause of A, so (a).",
+   "tip": "Copper's top three: Chile, Peru, DRC."
+  }
+ },
+ "GEO-U6-046": {
+  "fix": {
+   "theme": "Minerals & Energy Resources",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Ores) | List-II (State where they are mined)\nA. Manganese | 1. Madhya Pradesh\nB. Nickel | 2. Odisha\nC. Lead-zinc | 3. Rajasthan\nD. Asbestos | 4. Andhra Pradesh",
+   "options": {
+    "a": "A-1, B-3, C-2, D-4",
+    "b": "A-4, B-3, C-2, D-1",
+    "c": "A-1, B-2, C-3, D-4",
+    "d": "A-4, B-2, C-3, D-1"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Odisha is also a manganese leader, but here manganese has to take MP so that nickel (Sukinda, Odisha) fits.",
+   "concept": "Lead-zinc: Rajasthan (Zawar, Rampura Agucha, HZL). Asbestos: AP (Cuddapah, Pulivendula) and Rajasthan. Nickel: Sukinda (Odisha).",
+   "approach": "Lead-zinc-Rajasthan and nickel-Odisha are sure, so (c).",
+   "tip": "Rajasthan is the lead-zinc state."
+  }
+ },
+ "GEO-U6-047": {
+  "fix": {
+   "theme": "Population, Settlement & Tribes"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Azerbaijan once had 'Red Kurdistan', but the main Kurdish community of the former USSR was the Yazidi Kurds in Armenia.",
+   "concept": "Kurds live in Turkey, Iraq, Iran and Syria, with smaller groups in Armenia (Yazidis) and the Caucasus.",
+   "approach": "The book's key is Armenia.",
+   "tip": "Kurdistan regions are in the news: Iraqi Kurdistan (KRG), Rojava (Syria)."
+  }
+ }
+}

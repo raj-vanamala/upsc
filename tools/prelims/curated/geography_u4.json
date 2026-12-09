@@ -1,0 +1,775 @@
+{
+ "GEO-U4-001": {
+  "fix": {
+   "theme": "Atmosphere: Composition & Layers",
+   "stem": "Consider the following statements:\nStatement I: The amount of dust particles in the atmosphere is more in subtropical and temperate areas than in equatorial and polar regions.\nStatement II: Subtropical and temperate areas have less dry winds.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement II reverses the cause. More dust in the subtropics happens because they have more dry winds (deserts, high-pressure belts), not less.",
+   "concept": "NCERT: dust is concentrated in the subtropical and temperate regions due to dry winds, compared with the equatorial and polar regions. Dust particles act as hygroscopic nuclei for condensation.",
+   "approach": "Ask what lifts dust: dry wind over bare land. 'Less dry winds' contradicts I's own logic, so II is false and the answer is (c).",
+   "tip": "When the explanation contradicts the mechanism, the reason statement is false."
+  }
+ },
+ "GEO-U4-002": {
+  "fix": {
+   "theme": "Insolation, Heat Budget & Temperature",
+   "stem": "Consider the following statements:\nStatement I: In January, in the Northern Hemisphere, the isotherms bend equatorward while crossing the landmasses, and poleward while crossing the oceans.\nStatement II: In January, the air over the oceans is warmer than that over the landmasses in the Northern Hemisphere.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "c": "Statement I is correct but Statement II is not correct",
+    "d": "Statement I is not correct but Statement II is correct"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Getting the bend direction mixed up. Over cold continents a given isotherm has to move south (equatorward) to find that temperature; over warm oceans it moves north.",
+   "concept": "In January the Northern Hemisphere continents are much colder than the oceans (water has higher specific heat, and the Gulf Stream helps). This is why isotherms deviate sharply.",
+   "approach": "Follow one isotherm (say 0 °C): over Siberia it drops south, over the Atlantic it rises north. II is the cause, so (a).",
+   "tip": "The same idea was asked in 2024 (GEO-U4-006) and 2023 (GEO-U3-001). It is a hot topic."
+  }
+ },
+ "GEO-U4-003": {
+  "fix": {
+   "theme": "Insolation, Heat Budget & Temperature",
+   "stem": "Consider the following statements:\nI. Without the atmosphere, temperature would be well below freezing point everywhere on the Earth's surface.\nII. Heat absorbed and trapped by the atmosphere maintains our planet's average temperature.\nIII. Atmosphere's gases, like carbon dioxide, are particularly good at absorbing and trapping radiation.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "I and III only",
+    "b": "I and II only",
+    "c": "I, II and III",
+    "d": "II and III only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Average about −18 °C without greenhouse gases' is a well-known figure, which makes I sound true. 'Everywhere' is the problem: with no atmosphere the sunlit side would get extremely hot, as on the Moon (+120 °C).",
+   "concept": "The greenhouse effect keeps Earth's average at about +15 °C instead of −18 °C. Without an atmosphere there is no moderation, so there are extreme day-night swings, not uniform cold.",
+   "approach": "Spot the absolute 'everywhere' in I and think of the Moon. II and III are standard, so (d).",
+   "tip": "The average versus every-place distinction is a common 2025-style trap."
+  }
+ },
+ "GEO-U4-004": {
+  "fix": {
+   "theme": "Climate Types & Climate Change",
+   "options": {
+    "a": "Equatorial climate",
+    "b": "China type climate",
+    "c": "Humid subtropical climate",
+    "d": "Marine West coast climate"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Rain throughout the year' and 'low range' point to equatorial, but equatorial rain is far above 250 cm, so the 50-250 cm band rules it out. China type has hot summers and a larger range.",
+   "concept": "Marine west coast (British type, Cfb): onshore westerlies and warm currents (North Atlantic Drift) give mild winters, cool summers and year-round moderate rain.",
+   "approach": "Use the number: 50-250 cm with a low range means a maritime mid-latitude climate.",
+   "tip": "Climate description questions: compare rainfall amount and season and the temperature range against the Köppen types."
+  }
+ },
+ "GEO-U4-005": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "With reference to \"Coriolis force\", which of the following statements is/are correct?\n1. It increases with an increase in wind velocity.\n2. It is maximum at the poles and is absent at the equator."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "You may think Coriolis depends only on latitude and drop 1. It is proportional to both speed and sin(latitude).",
+   "concept": "Coriolis force = 2mvΩ sinφ. It is zero at the equator, which is why cyclones don't form within about 5° of the equator, and maximum at the poles.",
+   "approach": "Recall the formula, which has v and sinφ, so both are true.",
+   "tip": "No Coriolis at the equator means no tropical cyclones between 0° and 5°."
+  }
+ },
+ "GEO-U4-006": {
+  "fix": {
+   "theme": "Insolation, Heat Budget & Temperature",
+   "stem": "Which of the following is/are correct inference/inferences from isothermal maps in the month of January?\n1. The isotherms deviate to the north over the ocean and to the south over the continent.\n2. The presence of cold ocean currents, Gulf Stream and North Atlantic Drift make the isotherms bend towards the north.\nSelect the answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 calls the Gulf Stream and North Atlantic Drift 'cold'. They are warm currents, and that one adjective makes it false.",
+   "concept": "Warm currents make Atlantic isotherms bulge poleward in January (NCERT, Figure 9.6).",
+   "approach": "Check each adjective. 'Cold' is wrong, so 1 only.",
+   "tip": "Warm currents: Gulf Stream, NAD, Kuroshio, Brazil, Agulhas, East Australian. Cold: Labrador, Canary, Benguela, Humboldt, California, Oyashio."
+  }
+ },
+ "GEO-U4-007": {
+  "fix": {
+   "theme": "Insolation, Heat Budget & Temperature",
+   "stem": "Consider the following statements:\nStatement-I: The atmosphere is heated more by incoming solar radiation than by terrestrial radiation.\nStatement-II: Carbon dioxide and other greenhouse gases in the atmosphere are good absorbers of long wave radiation.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "It feels natural that the Sun heats the air directly. Actually the atmosphere is largely transparent to shortwave radiation and is heated from below by longwave terrestrial radiation.",
+   "concept": "Of the incoming 100 units, the atmosphere absorbs about 14 directly and about 48 via terrestrial radiation. GHGs absorb the longwave (infrared) radiation.",
+   "approach": "II is true, and it actually proves I false: the GHGs absorb longwave from Earth. Answer (d).",
+   "tip": "'The atmosphere is heated from below' is a core NCERT line."
+  }
+ },
+ "GEO-U4-008": {
+  "fix": {
+   "theme": "Atmosphere: Composition & Layers",
+   "stem": "Consider the following statements:\nStatement-I: Thickness of the troposphere at the equator is much greater as compared to poles.\nStatement-II: At the equator, heat is transported to great heights by strong convectional currents.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+    "c": "Statement-I is correct, but Statement-II is incorrect"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Some recall the equatorial bulge (centrifugal force) as the cause. NCERT gives convection as the reason.",
+   "concept": "The troposphere is about 18 km thick at the equator and about 8 km at the poles. Strong convection lifts heat higher at the equator.",
+   "approach": "NCERT line: 'thickest at the equator because heat is transported to great heights by strong convectional currents'. So (a).",
+   "tip": "When the reason is a direct NCERT 'because' clause, it explains the statement."
+  }
+ },
+ "GEO-U4-009": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "Consider the following trees:\n1. Jackfruit (Artocarpus heterophyllus)\n2. Mahua (Madhuca indica)\n3. Teak (Tectona grandis)\nHow many of the above are deciduous trees?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Jackfruit grows across tropical India alongside deciduous trees, but it is evergreen.",
+   "concept": "Moist and dry deciduous trees: teak, sal, mahua, sandalwood, khair, shisham. Evergreen: jackfruit, mahogany, rosewood (some), ebony.",
+   "approach": "Recall NCERT's deciduous list: teak and mahua are both in it. Jackfruit is not, so two.",
+   "tip": "Mahua flowers make liquor and its seeds oil. It is a key tribal NTFP (non-timber forest product) in central India."
+  }
+ },
+ "GEO-U4-010": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "Consider the following statements:\nStatement-I: The soil in tropical rain forests is rich in nutrients.\nStatement-II: The high temperature and moisture of tropical rain forests cause dead organic matter in the soil to decompose quickly.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Lush vegetation suggests rich soil. Most nutrients are actually locked in the biomass. Fast decomposition followed by rapid uptake and heavy leaching leaves the soil (laterite) poor.",
+   "concept": "Rainforest nutrient cycling is 'tight': it happens in the biomass and the thin litter layer. Cleared land loses fertility within a few years (see GEO-U4-045).",
+   "approach": "II is true, but rapid decomposition means nutrients don't build up in the soil. I is false, so (d).",
+   "tip": "Rainforest is rich in biomass and poor in soil. This contrast is a classic UPSC trap."
+  }
+ },
+ "GEO-U4-011": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The two statements are mirror images, so you may think only one can be true. Both are true because different winds dominate different zones.",
+   "concept": "Tropics: easterly trades pile warm water on the western side (the Western Pacific warm pool). Temperate zone: westerlies push warm currents (Gulf Stream, North Atlantic Drift) to the eastern side (NW Europe).",
+   "approach": "Ask of each zone which way the wind blows and where it pushes warm water. Trades go east to west and warm the west; westerlies go west to east and warm the east. Both true.",
+   "tip": "This is why the UK is mild and Labrador, at the same latitude, is frozen."
+  }
+ },
+ "GEO-U4-012": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "\"Leaf litter decomposes faster than in any other biome and as a result the soil surface is often almost bare. Apart from trees, the vegetation is largely composed of plant forms that reach up into the canopy vicariously, by climbing the trees or growing as epiphytes, rooted on the upper branches of trees.\" This is the most likely description of"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Mangroves also have unusual plant forms, but the clues of fastest decomposition, climbers (lianas) and epiphytes point to the rainforest.",
+   "concept": "Tropical rainforest: hot and wet, so decomposition is quickest. Light competition favours lianas and epiphytes (orchids, bromeliads).",
+   "approach": "Pick out the keywords: 'fastest decomposition' and 'epiphytes'.",
+   "tip": "Biome passage questions: pick two signature clues and match."
+  }
+ },
+ "GEO-U4-013": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Soil properties and termites sound plausible because savanna soils are poor. The standard answer is fire, grazing and seasonal rainfall (the 'disturbance plus drought' model).",
+   "concept": "Savannas persist because recurrent fires kill tree seedlings, large herbivores browse and graze, and a long dry season limits tree growth.",
+   "approach": "If you know two of fire, grazing and seasonal rain, only (c) has 2, 3 and 4 together.",
+   "tip": "Learn savanna determinants as a triad: fire, herbivory, seasonality."
+  }
+ },
+ "GEO-U4-014": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "Consider the following statements:\n1. Jet streams occur in the Northern Hemisphere only.\n2. Only some cyclones develop an eye.\n3. The temperature inside the eye of a cyclone is nearly 10°C lesser than that of the surroundings."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 reverses the sign. The eye is warmer than its surroundings (a warm core, from sinking air). 'Only' in statement 1 is the absolute-word trap.",
+   "concept": "Jet streams (subtropical and polar) exist in both hemispheres. Only well-developed tropical cyclones form an eye; temperate cyclones and weak storms don't. The eye is calm, clear and warm.",
+   "approach": "Eliminate 1 ('only'), then recall the warm-core eye to drop 3. Answer (c).",
+   "tip": "Tropical cyclones are warm-core and temperate cyclones cold-core, with fronts."
+  }
+ },
+ "GEO-U4-015": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U4-016": {
+  "fix": {
+   "theme": "Humidity, Clouds & Precipitation"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(a) is close. Clouds do absorb longwave radiation, but what keeps the ground warm is that they re-radiate and reflect it back. UPSC's key is (b).",
+   "concept": "Dew forms when the ground cools below the dew point by night-time radiation. That needs clear, calm nights. Clouds act like a blanket and keep the surface warm.",
+   "approach": "Ask what stops cooling: returned radiation. (c) contradicts it (it would be warmer), and (d) is irrelevant.",
+   "tip": "Ideal dew conditions: clear sky, calm air, high humidity, long nights."
+  }
+ },
+ "GEO-U4-017": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Low SST (a) is partly true, because the cold Humboldt and Benguela currents play a role. UPSC's key is the ITCZ, which rarely moves south of the equator there, so there is no convergence zone to seed cyclones.",
+   "concept": "Cyclogenesis needs SST above 27 °C, Coriolis force (beyond about 5°), low vertical wind shear, and a pre-existing disturbance, usually along the ITCZ.",
+   "approach": "(c) is wrong because those latitudes have Coriolis force, and (d) is irrelevant. Between (a) and (b), go with the distinctive one, the ITCZ.",
+   "tip": "Rare South Atlantic cyclones exist (Catarina, 2004), but they are exceptions."
+  }
+ },
+ "GEO-U4-018": {
+  "fix": {
+   "theme": "Ocean Currents, Tides & Waves"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(d), the doldrums, is related: weak winds allow the counter-current. The driver, though, is water piled up in the west by the two equatorial currents flowing back east.",
+   "concept": "The North and South Equatorial Currents push water westward, and sea level rises in the west. The water returns eastward as the Equatorial Counter-Current in the low-wind doldrum belt.",
+   "approach": "Think of it as a return flow: a pile-up in the west drains back to the east. Answer (b).",
+   "tip": "Counter-currents are a compensation flow, in the same family as upwelling."
+  }
+ },
+ "GEO-U4-019": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "Consider the following statements:\n1. The winds which blow between 30°N and 60°S latitudes throughout the year are known as westerlies.\n2. The moist air masses that cause winter rains in North-Western region of India are part of westerlies."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'30°N and 60°S' looks like a typo but is the trap: westerlies blow between 30° and 60° in each hemisphere, not across the equator from 30°N to 60°S.",
+   "concept": "Western disturbances (Mediterranean origin) are carried by the subtropical westerly jet and bring winter rain to Punjab, Haryana and J&K, which is vital for the rabi crop.",
+   "approach": "Read the latitudes literally. The band 30°N to 60°S includes the tropics, so 1 is false. Answer (b).",
+   "tip": "Read the numbers and hemisphere letters in every statement; that is where UPSC hides traps."
+  }
+ },
+ "GEO-U4-020": {
+  "fix": {
+   "theme": "Climate Types & Climate Change",
+   "stem": "\"Each day is more or less the same, the morning is clear and bright with a sea breeze; as the Sun climbs high in the sky, heat mounts up, dark clouds form, then rain comes with thunder and lightning. But rain is soon over.\" Which of the following regions is described in the above passage?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Monsoon regions also have thunderstorms, but 'each day is the same' means no seasons, which is the equatorial signature.",
+   "concept": "Equatorial climate: daily afternoon convectional rain ('4 o'clock rain'), and the daily range exceeds the annual range.",
+   "approach": "Match the clue 'each day the same, afternoon rain' to equatorial.",
+   "tip": "See also GEO-U4-055 on convectional rain at noon near the equator."
+  }
+ },
+ "GEO-U4-021": {
+  "fix": {
+   "theme": "Earth's Motions, Latitudes & Time"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b), the elliptical orbit, is a famous misconception. Earth is actually nearest the Sun in January. Seasons and changing day length come from the tilt.",
+   "concept": "The 23.5° tilt with a fixed axis direction during revolution changes the Sun's declination, and with it day length.",
+   "approach": "Rotation gives day and night but not the variation in their length. The tilt plus revolution gives (d).",
+   "tip": "Perihelion (about 3 Jan) and aphelion (about 4 July) don't cause seasons."
+  }
+ },
+ "GEO-U4-022": {
+  "fix": {
+   "theme": "Ocean Relief, Salinity & Temperature"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Lakes and rivers are what we see and use, but groundwater is about 30 times larger.",
+   "concept": "Freshwater: about 69% ice, 30% groundwater, under 1% surface water, and atmospheric moisture tiny.",
+   "approach": "Recall 69/30/1.",
+   "tip": "Third time this data appears (GEO-U2-009, GEO-U3-009)."
+  }
+ },
+ "GEO-U4-023": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. All three are textbook xerophytic adaptations.",
+   "concept": "Xerophytes: a waxy cuticle, reduced leaf area or leaflessness, spines (cacti), sunken stomata, deep roots and succulent stems.",
+   "approach": "Each reduces transpiration, so all three.",
+   "tip": "Desert-plant adaptations are an easy marks area. Learn five or six."
+  }
+ },
+ "GEO-U4-024": {
+  "fix": {
+   "theme": "Insolation, Heat Budget & Temperature",
+   "stem": "The annual range of temperature in the interior of the continents is high as compared to coastal areas. What is/are the reason/reasons?\n1. Thermal difference between land and water.\n2. Variation in altitude between continents and oceans.\n3. Presence of strong winds in the interior.\n4. Heavy rains in the interior as compared to coasts.\nSelect the correct answer using the codes given below."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Altitude affects temperature, so 2 sounds scientific, but it doesn't explain the range. Interiors are drier, not rainier.",
+   "concept": "Continentality: land heats and cools quickly (low specific heat), and the moderating sea breeze is absent.",
+   "approach": "4 is factually reversed, and 2 and 3 are not causes. Answer (a).",
+   "tip": "Annual range: Verkhoyansk (Siberia) above 60 °C, coastal Mumbai about 5 °C."
+  }
+ },
+ "GEO-U4-025": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Unique' may make you doubt broad statements. All three are defining traits of equatorial forest.",
+   "concept": "Equatorial rainforest: a multi-layered closed canopy, the highest species richness, and abundant epiphytes and lianas.",
+   "approach": "Each is a textbook feature, so (d).",
+   "tip": "See GEO-U4-012 for the same biome."
+  }
+ },
+ "GEO-U4-026": {
+  "fix": {
+   "theme": "Climate Types & Climate Change"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Tundra also has nomadic herders (reindeer), but tundra is cold rather than 'extreme', with low precipitation as snow. Prairies are farmed, not herded.",
+   "concept": "Central Asian steppe: an extreme continental climate, about 25-50 cm of rain, and a history of pastoral nomads (Kazakhs, Mongols, Kyrgyz).",
+   "approach": "'Extreme, scanty rain, nomadic herders' are the three clues for the steppe.",
+   "tip": "Temperate grasslands: steppe (Eurasia), prairie (N America), pampas (Argentina), veld (S Africa), downs (Australia)."
+  }
+ },
+ "GEO-U4-027": {
+  "fix": {
+   "theme": "Humidity, Clouds & Precipitation",
+   "stem": "During a thunderstorm, the thunder in the skies is produced by the\n1. meeting of cumulonimbus clouds in the sky.\n2. lightning that separates the nimbus clouds.\n3. violent upward movement of air and water particles.\nSelect the correct answer using the codes given below."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The folk idea that 'clouds colliding' make thunder (1). Statement 3 describes thunderstorm formation, not the sound.",
+   "concept": "Lightning heats the air to about 30,000 °C almost instantly. The explosive expansion creates a shock wave, which we hear as thunder.",
+   "approach": "None of the statements mentions rapid air expansion by lightning heating, so (d).",
+   "tip": "'None of the above' is valid when every option names a related but wrong mechanism."
+  }
+ },
+ "GEO-U4-028": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "options": {
+    "b": "The mangroves provide both food and medicines which people are in need of after any natural disaster.",
+    "c": "The mangrove trees are tall with dense canopies and serve as an excellent shelter during a cyclone or tsunami.",
+    "d": "The mangrove trees do not get uprooted by storms and tides because of their extensive roots."
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) describes a buffer zone, but the reason is that people don't venture there, not a protective property. Mangroves are not tall shelters either.",
+   "concept": "Dense prop and stilt roots and pneumatophores absorb wave energy, trap sediment and stay anchored. After 2004, villages behind mangroves (e.g., Pichavaram, Tamil Nadu) suffered less.",
+   "approach": "Choose the mechanism that physically protects: the roots.",
+   "tip": "Mangrove schemes in the news: MISHTI (mangrove plantation), Mangrove Alliance for Climate (MAC)."
+  }
+ },
+ "GEO-U4-029": {
+  "fix": {
+   "theme": "Atmosphere: Composition & Layers",
+   "stem": "The jet aircrafts fly very easily and smoothly in the lower stratosphere. What could be the appropriate explanation?\n1. There are no clouds or water-vapour in the lower stratosphere.\n2. There are no vertical winds in the lower stratosphere.\nWhich of the statements given above is/are correct in this context?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'No' is an absolute (there is trace vapour and nacreous clouds). In UPSC's context, though, both are accepted as broadly true.",
+   "concept": "The stratosphere has a temperature inversion (it warms with height), so it is stable: no convection, little turbulence, almost no weather.",
+   "approach": "Both explain smooth flight, so (c).",
+   "tip": "Not every absolute word is a trap. Judge it against the context ('in this context')."
+  }
+ },
+ "GEO-U4-030": {
+  "fix": {
+   "theme": "Climate Types & Climate Change",
+   "stem": "What could be the main reason/reasons for the formation of African and Eurasian desert belt?\n1. It is located in the sub-tropical high pressure cells.\n2. It is under the influence of warm ocean currents.\nWhich of the statements given above is/are correct in this context?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Ocean currents do matter for deserts, but cold currents (Canary, Benguela) help create them. Warm currents bring moisture.",
+   "concept": "The Sahara, Arabian and Thar deserts lie under subtropical high pressure, where descending air warms and dries.",
+   "approach": "'Warm' currents would add rain, so 2 is false. Answer (a).",
+   "tip": "West-coast deserts and cold currents: Atacama (Humboldt), Namib (Benguela), Sahara (Canary)."
+  }
+ },
+ "GEO-U4-031": {
+  "fix": {
+   "theme": "Climate Types & Climate Change",
+   "stem": "La Nina is suspected to have caused recent floods in Australia. How is La Nina different from El Nino?\n1. La Nina is characterised by unusually cold ocean temperature in equatorial Indian Ocean whereas El Nino is characterised by unusually warm ocean temperature in the equatorial Pacific Ocean.\n2. El Nino has adverse effect on south-west monsoon of India, but La Nina has no effect on monsoon climate.",
+   "options": {
+    "d": "Neither 1 nor 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 swaps the ocean (Indian for Pacific) for La Niña. Statement 2 says 'no effect', an absolute. La Niña usually strengthens the Indian monsoon.",
+   "concept": "Both are phases of ENSO in the equatorial Pacific. El Niño means a warm east Pacific and a weak Indian monsoon; La Niña means a cool east Pacific and a good monsoon (and Australian floods).",
+   "approach": "Both statements have clear errors, so (d).",
+   "tip": "The Indian Ocean analogue is the IOD (Indian Ocean Dipole). Don't mix it with ENSO."
+  }
+ },
+ "GEO-U4-032": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "Westerlies in southern hemisphere are stronger and persistent than in northern hemisphere. Why?\n1. Southern hemisphere has less landmass as compared to northern hemisphere.\n2. Coriolis force is higher in southern hemisphere as compared to northern hemisphere.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Coriolis force depends on latitude and speed, not hemisphere. It is symmetric.",
+   "concept": "Little land between 40° and 60°S means little friction, hence the Roaring Forties, Furious Fifties and Shrieking Sixties.",
+   "approach": "Drop the hemisphere-asymmetric Coriolis claim. Answer (a).",
+   "tip": "Coriolis is the same magnitude at the same latitude in either hemisphere; only the direction differs."
+  }
+ },
+ "GEO-U4-033": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "The seasonal reversal of winds is the typical characteristic of",
+   "examTag": "UPSC CSE Pre 2014",
+   "year": 2014
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(d) 'All' is tempting in older papers, but equatorial and Mediterranean climates don't have reversing winds.",
+   "concept": "'Monsoon' comes from the Arabic mausim (season). The defining feature is the seasonal wind reversal.",
+   "approach": "Definition recall.",
+   "tip": "Monsoon climates: South and SE Asia, northern Australia, West Africa."
+  }
+ },
+ "GEO-U4-034": {
+  "fix": {
+   "theme": "Insolation, Heat Budget & Temperature",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 is reversed. Moisture is concentrated near the surface.",
+   "concept": "Normal lapse rate is 6.5 °C per km. The atmosphere is heated from below, and thinner air higher up holds less heat (and expands and cools).",
+   "approach": "2 is false, and 1 and 3 are true, so (c).",
+   "tip": "Inversions are the exception: valleys at night, the stratosphere, and over cold currents."
+  }
+ },
+ "GEO-U4-035": {
+  "fix": {
+   "theme": "Climate Types & Climate Change",
+   "stem": "Which one of the following is the characteristic climate of the Tropical Savannah Region?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None of significance.",
+   "concept": "Savanna (Aw): a wet summer (the ITCZ overhead) and a long dry winter.",
+   "approach": "Definition recall.",
+   "tip": "See GEO-U4-013 for savanna vegetation controls."
+  }
+ },
+ "GEO-U4-036": {
+  "fix": {
+   "theme": "Climate Types & Climate Change",
+   "stem": "A geographic region has the following distinct characteristics:\n1. Warm and dry climate.\n2. Mild and wet winter.\n3. Evergreen oak trees.\nThe above features are the distinct characteristics of which one of the following regions?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Eastern China also has evergreen oaks but gets summer rain.",
+   "concept": "Mediterranean (Cs): dry summers and wet winters (westerlies). Vegetation is sclerophyllous: cork oak, holm oak, olive.",
+   "approach": "Dry summer plus wet winter means Mediterranean.",
+   "tip": "The Mediterranean is the only climate with winter-maximum rain."
+  }
+ },
+ "GEO-U4-037": {
+  "fix": {
+   "theme": "Insolation, Heat Budget & Temperature"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Sand deserts are bright (albedo about 0.4), but fresh snow is about 0.8-0.9.",
+   "concept": "Albedo ranks roughly: fresh snow > old snow > sand > grassland > forest > water and asphalt.",
+   "approach": "Pick the whitest surface.",
+   "tip": "Snow-albedo feedback amplifies Arctic warming."
+  }
+ },
+ "GEO-U4-038": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Equatorial belt: tropical evergreen rainforest (Amazon, Congo, SE Asia).",
+   "approach": "Direct recall.",
+   "tip": "Forest belts run poleward: tropical, then deciduous, then coniferous (taiga), then tundra."
+  }
+ },
+ "GEO-U4-039": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "GEO-U4-040": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "Consider the following statements:\n1. Either of the two belts over the oceans at about 30° to 35° N and S latitudes is known as Horse Latitudes.\n2. Horse Latitudes are low pressure belts.",
+   "options": {
+    "a": "1 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Calm air may suggest 'low pressure' (like the doldrums). The horse latitudes are subtropical highs with calm, descending air.",
+   "concept": "Calms: the doldrums (equatorial low, rising air) and the horse latitudes (subtropical high, sinking air).",
+   "approach": "Remember the two calm belts by pressure type.",
+   "tip": "The name is said to come from sailors throwing horses overboard when becalmed."
+  }
+ },
+ "GEO-U4-041": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "options": {
+    "d": "Rosewood"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None, apart from not knowing the genus name.",
+   "concept": "Dalbergia: Indian rosewood (D. latifolia), shisham (D. sissoo). Several species are CITES-listed.",
+   "approach": "Botanical name recall.",
+   "tip": "Learn common tree genera: Tectona (teak), Shorea (sal), Santalum (sandalwood), Dalbergia (rosewood, shisham)."
+  }
+ },
+ "GEO-U4-042": {
+  "fix": {
+   "theme": "Humidity, Clouds & Precipitation"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. The chain is textbook.",
+   "concept": "Latitude sets temperature, which sets saturation vapour pressure, which sets moisture content. Equatorial air is humid and polar air dry.",
+   "approach": "R gives the mechanism behind A, so (a).",
+   "tip": "Warm air holds more moisture, about 7% more per °C (the Clausius-Clapeyron relation)."
+  }
+ },
+ "GEO-U4-043": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "A is loose. Winds blow clockwise around highs in the NH but anticlockwise around lows (cyclones). The book and UPSC accept A as a statement of Coriolis-driven rotation.",
+   "concept": "Coriolis deflects to the right in the NH and to the left in the SH, which sets the rotation sense of anticyclones, cyclones and ocean gyres.",
+   "approach": "Read A as the general Coriolis pattern. R is the textbook cause, so (a).",
+   "tip": "Know the precise rule: NH cyclones are anticlockwise and anticyclones clockwise, reversed in the SH."
+  }
+ },
+ "GEO-U4-044": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Tropical rainforests are the famous forests, but the boreal taiga (Russia, Canada, Scandinavia) is the largest single continuous forest biome.",
+   "concept": "Taiga or boreal coniferous forest covers about a third of the world's forest area, from Siberia to Canada.",
+   "approach": "Think of the area of Russia plus Canada, which is mostly conifer.",
+   "tip": "Russia has the largest forest area of any country, then Brazil and Canada."
+  }
+ },
+ "GEO-U4-045": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "options": {
+    "a": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "High productivity (R, true) suggests fertile land. Cleared rainforest soils lose fertility within 2-3 years because of leaching.",
+   "concept": "Rainforest nutrients sit in the biomass, not the soil. This is why shifting cultivation (slash and burn) moves plots frequently.",
+   "approach": "A contradicts the poor-soil fact, so (d).",
+   "tip": "Same concept as GEO-U4-010 (2023): rich biomass, poor soil."
+  }
+ },
+ "GEO-U4-046": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "answer": "c",
+   "explanation": "Assertion (A) is true: surface winds converge and spiral inwards towards the low-pressure centre of a cyclone (anticlockwise in the northern hemisphere). Reason (R) is false: in a cyclone the converging air rises at the centre, which produces clouds and rain. Descending air that spreads out at the surface is the mark of an anticyclone. (Within a tropical cyclone's eye there is weak subsidence, but that is not what makes the surface winds spiral inwards.)"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The book key is (a), with reasoning that sinking air spreads out and so makes winds spiral in. That is physically backwards: sinking and outflow describe an anticyclone. Key corrected to (c) here.",
+   "concept": "Cyclone: low pressure, convergence, rising air, clouds and rain. Anticyclone: high pressure, subsidence, divergence, clear skies.",
+   "approach": "Pair inflow at the surface with rising air. R contradicts this, so (c).",
+   "tip": "Know both pairs: convergence goes with ascent, divergence with descent."
+  }
+ },
+ "GEO-U4-047": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "Consider the following statements:\nAssertion (A): 60°-65° latitudes in both hemispheres have a low-pressure belt instead of high pressure.\nReason (R): The low-pressure areas are stable over oceans rather than on land."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "R is true (sub-polar lows such as the Aleutian and Icelandic lows are oceanic), but it doesn't explain why a low exists there.",
+   "concept": "The sub-polar low is dynamically caused: the warm westerlies meet the cold polar easterlies, and the air rises (the polar front). Earth's rotation also pushes air away from the poles.",
+   "approach": "Both are true, but R describes where the low is stable, not why it forms. Answer (b).",
+   "tip": "Thermal belts: the equatorial low and polar high. Dynamic belts: the subtropical high and sub-polar low."
+  }
+ },
+ "GEO-U4-048": {
+  "fix": {
+   "theme": "Climate Types & Climate Change",
+   "stem": "Consider the following statements:\n1. In Equatorial regions, the year is divided into four main seasons.\n2. In the Mediterranean region, summer receives more rain.\n3. In China type climate, rainfall occurs throughout the year.\n4. Tropical highlands exhibit vertical zonation of different climates.\nWhich of these statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 reverses the Mediterranean rain season, the most common climate-swap trap.",
+   "concept": "Equatorial: no seasons. Mediterranean: winter rain. China type (Cfa): year-round rain with a summer maximum. Andes and East African highlands: altitudinal zones (tierra caliente, templada, fría).",
+   "approach": "Eliminate 1 and 2 to get (d).",
+   "tip": "See GEO-U4-036 on the Mediterranean."
+  }
+ },
+ "GEO-U4-049": {
+  "fix": {
+   "theme": "Indian Climate & Monsoon"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "La Niña is linked to a good monsoon, the opposite.",
+   "concept": "ENSO (El Niño-Southern Oscillation) is a key input to IMD's monsoon forecast. El Niño years are often drought years (2002, 2009, 2015).",
+   "approach": "Weak monsoon means El Niño. (c) names ENSO, the coupled ocean-atmosphere system.",
+   "tip": "IMD's forecast inputs: ENSO, IOD, Eurasian snow cover."
+  }
+ },
+ "GEO-U4-050": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Local Wind) | List-II (Region)\nA. Foehn | 1. Argentina\nB. Simoom | 2. Kurdistan\nC. Santa Ana | 3. California\nD. Zonda | 4. Alps",
+   "options": {
+    "a": "A-2, B-4, C-1, D-3",
+    "b": "A-4, B-2, C-3, D-1",
+    "c": "A-2, B-4, C-3, D-1",
+    "d": "A-4, B-2, C-1, D-3"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Simoom is usually linked to the Sahara and Arabia. Here it is matched to Kurdistan (the region to its north and east). Zonda is the Andean foehn on Argentina's side.",
+   "concept": "Foehn: Alps, warm and dry, on the leeward side. Chinook: Rockies. Zonda: Argentina. Santa Ana: southern California, dry and fire-spreading. Simoom: a hot sand-laden wind of Arabia and the Sahara.",
+   "approach": "Foehn-Alps and Santa Ana-California are sure, so (b).",
+   "tip": "Local winds come back often. Learn ten: Foehn, Chinook, Zonda, Santa Ana, Sirocco, Mistral, Bora, Harmattan, Loo, Simoom."
+  }
+ },
+ "GEO-U4-051": {
+  "fix": {
+   "theme": "Pressure Belts, Winds & Jet Streams",
+   "options": {
+    "d": "1, 2 and 4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 says 'uninterrupted in both hemispheres'. In the north, landmasses interrupt them; only the Southern Ocean lets them blow freely.",
+   "concept": "The Roaring Forties (40°-50°S) are strong, steady westerlies (NW to SE in the SH), bringing rain and stormy weather.",
+   "approach": "Drop 1 using the land-friction logic of GEO-U4-032. Answer (b).",
+   "tip": "Sailors used the Roaring Forties for fast routes from Europe to Australia."
+  }
+ },
+ "GEO-U4-052": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 1998",
+   "year": 1998,
+   "theme": "Ocean Currents, Tides & Waves",
+   "stem": "Consider the following statements:\nAssertion (A): During the times of neap-tide, high-tide is below normal and low-tide is above normal.\nReason (R): Neap-tides occurs during the new-moon instead of full-Moon.\nChoose the correct answer using the following options."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "New moon is linked with spring tide. R puts neap tide there.",
+   "concept": "Neap tides come at the first and last quarter (Sun and Moon at right angles), with a small tidal range. Spring tides come at new and full moon, with the largest range.",
+   "approach": "A is correct (small range). R is wrong, so (c).",
+   "tip": "See GEO-U3-004."
+  }
+ },
+ "GEO-U4-053": {
+  "fix": {
+   "theme": "Atmosphere: Composition & Layers",
+   "options": {
+    "d": "Stratosphere, Troposphere, Mesosphere, Ionosphere."
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) puts the ionosphere before the mesosphere.",
+   "concept": "Troposphere, stratosphere (ozone), mesosphere (coldest, where meteors burn), thermosphere or ionosphere (radio reflection), exosphere.",
+   "approach": "The troposphere must come first, leaving (a) or (c). The mesosphere comes before the ionosphere, so (c).",
+   "tip": "Mnemonic: 'The Strong Man Throws Everything'."
+  }
+ },
+ "GEO-U4-054": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "answer": "c",
+   "explanation": "India is the world's largest producer of fuelwood (wood fuel). FAO forestry statistics have consistently placed India first, at roughly 300 million cubic metres a year, followed by China and Brazil, because a large share of rural households cook with firewood. Russia is a major producer of industrial roundwood (timber), not fuelwood. (The source book gives Russia; corrected here.)"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Russia has the largest forest area, so the book (and many guesses) assume it leads in fuelwood. Fuelwood production follows household demand, not forest area: India and China have hundreds of millions of rural users.",
+   "concept": "FAO separates wood fuel from industrial roundwood. Asia and Africa dominate wood fuel; Russia, the USA and Canada dominate industrial timber.",
+   "approach": "Ask who burns the wood, not who has the forest. Answer India. The source key (b) is corrected to (c).",
+   "tip": "Keep 'forest area' rankings (Russia, Brazil, Canada) separate from 'fuelwood' rankings (India, China, Brazil)."
+  }
+ },
+ "GEO-U4-055": {
+  "fix": {
+   "theme": "Climate Types & Climate Change"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. R explains A.",
+   "concept": "Near the equator, intense heating and moisture drive daily convectional rain in the afternoon, so it rains throughout the year.",
+   "approach": "R is the mechanism, so (a).",
+   "tip": "See GEO-U4-020 for the same climate."
+  }
+ },
+ "GEO-U4-056": {
+  "fix": {
+   "theme": "Natural Vegetation, Forests & Protected Areas",
+   "stem": "Match list-I with list-II and select the correct answer using the codes given below the lists:\nList-I (Timber) | List-II (Country)\nA. Cedar | 1. Myanmar\nB. Douglas Fir | 2. Canada\nC. Mahogany | 3. Mexico\nD. Teak | 4. Honduras",
+   "options": {
+    "a": "A-3, B-2, C-1, D-4",
+    "b": "A-3, B-2, C-4, D-1",
+    "c": "A-2, B-3, C-4, D-1",
+    "d": "A-2, B-3, C-1, D-4"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Cedar could suggest Canada (Western red cedar), but Douglas fir is the classic Canadian (British Columbia) timber, which pushes cedar to Mexico.",
+   "concept": "Teak: Myanmar (the largest natural teak forests). Mahogany: Honduras (Central American mahogany, Swietenia macrophylla). Douglas fir: Canada and the US Pacific NW.",
+   "approach": "Teak-Myanmar and Mahogany-Honduras are sure, so (b).",
+   "tip": "Lock the two certain pairs, then read off the option."
+  }
+ }
+}

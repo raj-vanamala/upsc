@@ -1,0 +1,428 @@
+{
+"POL-U2-001": {
+ "fix": {"theme": "Directive Principles (DPSP)", "stem": "Consider the following pairs:\nProvision in the Constitution of India — Stated under\nI. Separation of Judiciary from the Executive in the public services of the State — The Directive Principles of State Policy\nII. Valuing and preserving the rich heritage of our composite culture — The Fundamental Duties\nIII. Prohibition of employment of children below the age of 14 years in factories — The Fundamental Rights\nHow many of the above pairs are correctly matched?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "After years of pairs questions where one or two pairs are deliberately wrong, aspirants assume at least one must be wrong and pick 'Only two'. Here every pair is correct. Pair III sounds like a welfare goal (DPSP), but child-labour prohibition is a Fundamental Right (Art. 24). The setter relies on the habit that 'welfare = DPSP'.",
+  "concept": "Art. 50 (DPSP): separate judiciary from executive. Art. 51A(f) (Fundamental Duty): value and preserve the rich heritage of our composite culture. Art. 24 (FR, Right against Exploitation): no child below 14 in factories, mines or hazardous employment.",
+  "approach": "Judge each pair on its own merits. In 'how many' questions there is no prior that some pairs are wrong. Ask whether the provision is a negative injunction on the State or society (FR), a goal for the State (DPSP), or an expectation from citizens (FD).",
+  "tip": "The FR-versus-DPSP classifier: 'The State shall not…' or 'No person shall…' → FR; 'The State shall endeavour/strive/direct its policy…' → DPSP; 'It shall be the duty of every citizen…' → FD."
+ }
+},
+"POL-U2-002": {
+ "fix": {"stem": "Consider the following subjects under the Constitution of India:\nI. List I-Union List, in the Seventh Schedule\nII. Extent of the executive power of a State\nIII. Conditions of the Governor's office\nFor a constitutional amendment with respect to which of the above, ratification by the Legislatures of not less than one-half of the States is required before presenting the bill to the President of India for assent?", "options": {"a": "I and II only", "b": "II and III only", "c": "I and III only", "d": "I, II and III"}},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "'Conditions of the Governor's office' (Art. 158) sounds deeply federal: the Governor is the Centre's link with the State. Yet Art. 368(2) proviso does not list it, so ratification is not needed. Conversely, 'Extent of executive power of a State' (Art. 162) sounds like an internal State matter, but it is explicitly in the proviso.",
+  "concept": "Art. 368(2) proviso requires ratification for: Arts. 54, 55 (President's election); 73, 162 (extent of executive power of Union/States); 241, 279A (High Courts for UTs, GST Council); Chapter IV Part V, Chapter V Part VI, Chapter I Part XI (Union judiciary, High Courts, legislative relations); any List in the Seventh Schedule; representation of States in Parliament; Art. 368 itself.",
+  "approach": "Don't reason from 'how federal it feels'. Recall the actual list. A good memory hook is 'PEJ-LRS-368': President's election, Executive power extent, Judiciary (SC/HC), Legislative relations and Lists, Representation of States, GST Council, Art. 368 itself.",
+  "tip": "The same proviso was tested in 1995 (POL-U2-041) and again in 2025, thirty years apart. UPSC recycles constitutional lists across decades, so drill the exact items."
+ }
+},
+"POL-U2-003": {
+ "fix": {"theme": "Official Language", "stem": "The Constitution (71st Amendment) Act, 1992 amends the Eighth Schedule to the Constitution to include which of the following languages?\n1. Konkani\n2. Manipuri\n3. Nepali\n4. Maithili\nSelect the correct answer using the code given below:"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Maithili is the 'odd one out' of the same family: it was added later by the 92nd Amendment (2003) along with Bodo, Dogri and Santhali. The setter mixes languages from two amendment batches, so a candidate who knows only 'these were later additions' cannot separate them.",
+  "concept": "Additions to the Eighth Schedule: Sindhi (21st, 1967); Konkani, Manipuri, Nepali (71st, 1992); Bodo, Dogri, Maithili, Santhali (92nd, 2003). Total 22 languages.",
+  "approach": "Every option contains three of the four languages, so you only need to identify the odd one. Knowing that Maithili came in 2003 kills options (b), (c) and (d) at once.",
+  "tip": "When each option omits exactly one item, the question is really 'which item doesn't belong'. Find one confident exclusion and you're done."
+ }
+},
+"POL-U2-004": {
+ "fix": {"theme": "Schedules, Parts & Sources"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 says 'powers of Municipalities' rather than 'Municipalities', which makes some aspirants wonder whether powers lie in the 12th Schedule instead. Art. 243W (in Part IXA) confers the powers and refers to the 12th Schedule, so the statement holds. UPSC wrote three true statements in an 'all correct' question, which many people distrust.",
+  "concept": "Part IX: Panchayats; IXA: Municipalities; IXB: Co-operative Societies; XVIII: Emergency (Arts. 352-360); XX: Amendment (Art. 368); XXI: Temporary/transitional/special provisions; XXII: Short title, commencement, Hindi text.",
+  "approach": "Part-number questions are pure recall. Memorise the last 10 parts (XIV onwards) because they produce most of these questions.",
+  "tip": "Part-number traps usually swap adjacent parts (IX vs IXA, XVIII vs XIX, XX vs XXI). Learn the boundaries."
+ }
+},
+"POL-U2-005": {
+ "fix": {"theme": "Fundamental Rights"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Art. 19 tempts because privacy relates to expression and movement, and Puttaswamy did say privacy also emanates from other Part III freedoms. The anchor, however, is Art. 21 (life and personal liberty).",
+  "concept": "K.S. Puttaswamy v Union of India (2017), 9 judges: privacy is intrinsic to Art. 21 and to the freedoms of Part III. It overruled M.P. Sharma (1954) and Kharak Singh (1962) to that extent.",
+  "approach": "Single-article questions about 'new' unenumerated rights almost always point to Art. 21 (privacy, dignity, livelihood, clean environment, shelter, speedy trial, legal aid, right to die with dignity).",
+  "tip": "UPSC asked the privacy-Art. 21 link in 2017, 2018 and 2024. It is a perennial."
+ }
+},
+"POL-U2-006": {
+ "fix": {"options": {"a": "1 and 2 only", "b": "2 and 3 only"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'Repeal' sounds too drastic for an amending power, especially once you know the basic-structure limits, so people drop 3. Art. 368(1) itself uses the words 'addition, variation or repeal'. The basic-structure limit is judicial, not textual.",
+  "concept": "Art. 368(1) was inserted by the 24th Amendment (1971): 'Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitution…'.",
+  "approach": "When the question says 'As per Article X', answer from the text, not from judicial gloss. Constitutional-text questions reward literal recall.",
+  "tip": "Keep 'text versus doctrine' separate. Text: Parliament can amend any provision. Doctrine (Kesavananda): it cannot destroy the basic structure."
+ }
+},
+"POL-U2-007": {
+ "fix": {"stem": "Consider the following statements:\n1. A bill amending the Constitution requires a prior recommendation of the President of India.\n2. When a Constitution Amendment Bill is presented to the President of India, it is obligatory for the President of India to give his/her assent.\n3. A Constitution Amendment Bill must be passed by both the Lok Sabha and the Rajya Sabha by a special majority and there is no provision for joint sitting.\nWhich of the statements given above are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 borrows the procedure for Money Bills and Art. 3 (new states) bills, which do need prior Presidential recommendation. Constitution amendment bills don't. Students who mix up special bill procedures fall for it.",
+  "concept": "An Art. 368 bill can be introduced in either House by a minister or a private member, with no prior Presidential sanction. Each House passes it separately by special majority, with no joint sitting. The President must assent (24th Amendment, 1971), so there is no pocket or suspensive veto.",
+  "approach": "Make a 'which bills need prior Presidential recommendation' list: Money Bills (Art. 117/110), Art. 3 bills, bills affecting taxes in which States are interested (Art. 274), and certain State bills restricting trade (Art. 304(b)). Amendment bills are not on it.",
+  "tip": "'Obligatory' in statement 2 is an absolute that is true here. Not every absolute is false. In this dataset, statements with 'must' turn out true about half the time."
+ }
+},
+"POL-U2-008": {
+ "fix": {"theme": "Fundamental Rights", "options": {"d": "Article 44"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'Unguided discretion' reads like an administrative-law problem, and Art. 32 (remedies) is a tempting procedural answer. The doctrine is substantive: arbitrariness is the antithesis of equality (E.P. Royappa 1974, Maneka 1978).",
+  "concept": "Art. 14 has two tests: (1) reasonable classification (intelligible differentia plus rational nexus) and (2) non-arbitrariness. Excessive delegation without policy guidelines violates Art. 14 (Shree Meenakshi Mills, Ram Krishna Dalmia).",
+  "approach": "'Arbitrary', 'unguided', 'uncontrolled' and 'unreasonable discrimination' point to Art. 14.",
+  "tip": "Learn the trigger words for each article. Arbitrariness → 14; procedure established by law → 21; reasonable restrictions → 19(2)-(6); untouchability → 17; titles → 18."
+ }
+},
+"POL-U2-009": {
+ "fix": {"stem": "Concentration of wealth violates"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) 'Right to equality' is tempting because inequality and equality look like opposites, but Art. 14 deals with equal treatment by the State, not with wealth distribution. (d) 'Concept of welfare' is vague and true-sounding, and the most attractive wrong answer for people who reason by meaning.",
+  "concept": "Art. 39(c) (DPSP): the State shall secure that the economic system does not result in the concentration of wealth and means of production to the common detriment.",
+  "approach": "When one option is a specific constitutional category and another a vague concept, UPSC prefers the specific category that literally contains the phrase.",
+  "tip": "Art. 39 is the most tested DPSP article (clauses a-f: livelihood, distribution of resources, wealth concentration, equal pay, health of workers, children)."
+ }
+},
+"POL-U2-010": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Students remember 'no longer a fundamental right' but not to whom the legal right is available. 'No person shall be deprived…' (Art. 300A) covers all persons, not only citizens. Option (a) tempts by assuming the right shrank in coverage when it changed status.",
+  "concept": "The 44th Amendment (1978) deleted Arts. 19(1)(f) and 31 and inserted Art. 300A (Part XII): a constitutional or legal right available to any person, including companies and non-citizens. It is enforceable via Art. 226, not Art. 32.",
+  "approach": "Check the text. Most rights phrased as 'No person shall…' or 'any person' extend to non-citizens. Rights phrased as 'All citizens…' (Art. 19) are citizen-only.",
+  "tip": "Coverage matrix: citizen-only FRs are Arts. 15, 16, 19, 29, 30. Everyone else's rights include 14, 20, 21, 21A, 22, 23-28."
+ }
+},
+"POL-U2-011": {
+ "fix": {"stem": "Which one of the following categories of Fundamental Rights incorporate protection against untouchability as a form of discrimination?", "options": {"b": "Right to Freedom"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Untouchability feels like exploitation (forced manual scavenging, begar), which pulls students to (a). Constitutionally, Art. 17 sits in the Right to Equality (Arts. 14-18).",
+  "concept": "Right to Equality: Art. 14 (equality before law), 15 (non-discrimination), 16 (public employment), 17 (untouchability abolished, an absolute right enforceable against private persons too), 18 (titles).",
+  "approach": "Classify by article number, not by subject feel. Know the ranges: equality 14-18, freedom 19-22, exploitation 23-24, religion 25-28, cultural/educational 29-30, remedies 32.",
+  "tip": "Art. 17 is one of the few FRs enforceable against private individuals (others: Arts. 15(2), 23, 24)."
+ }
+},
+"POL-U2-012": {
+ "fix": {"theme": "Directive Principles (DPSP)"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Statements 1 and 2 are direct opposites, so exactly one is true. That halves the options at once. The subtle point is statement 3: 'influence the making of laws' paraphrases Art. 37's 'fundamental in the governance… duty of the State to apply these principles in making laws'.",
+  "concept": "Art. 37: DPSPs are not enforceable by any court but are fundamental in governance, and the State must apply them in making laws.",
+  "approach": "Contradictory statement pairs are a gift: drop any option containing both or neither. Here only (b) and (d) survive, and the difference is statement 3.",
+  "tip": "Watch for 'mutually exclusive statements' in code questions. They give free eliminations."
+ }
+},
+"POL-U2-013": {
+ "fix": {"options": {"d": "Article 29"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Art. 25 (religion) tempts because inter-faith marriage involves religion, and Art. 19 because choice feels like a freedom. The Supreme Court located the right in Art. 21 (Shafin Jahan/Hadiya 2018, Shakti Vahini 2018, Lata Singh 2006).",
+  "concept": "Choice of a life partner is part of personal liberty and dignity under Art. 21. Courts have struck down honour-killing diktats of khap panchayats on this basis.",
+  "approach": "Personal autonomy rights (privacy, marriage, sexual orientation in Navtej 2018, reproductive choice) are all Art. 21.",
+  "tip": "If the right concerns the person's inner life or body, think Art. 21 first."
+ }
+},
+"POL-U2-014": {
+ "fix": {"year": 2019, "examTag": "UPSC CSE Pre. 2019", "theme": "Political Theory & Concepts", "stem": "In the context of polity, which one of the following would you accept as the most appropriate definition of liberty?", "options": {"a": "Protection against the tyranny of political rulers", "b": "Absence of restraint", "c": "Opportunity to do whatever one likes", "d": "Opportunity to develop oneself fully"}, "answer": "d", "explanation": "Liberty in the positive sense means the presence of conditions in which individuals can develop their personality fully. It is not the mere absence of restraint (negative liberty) or licence to do whatever one likes. The Preamble secures liberty of thought, expression, belief, faith and worship as a means to this end."},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(b) 'Absence of restraint' is the textbook negative-liberty definition (Hobbes, Berlin) and is not wrong, but the question asks for the 'most appropriate' one in the context of polity. (c) is licence, not liberty. (a) is a historical, narrow view (liberty against kings).",
+  "concept": "Positive liberty (T.H. Green, Laski, Barker): liberty is the opportunity for self-development. Indian constitutionalism, with FRs plus DPSP and reasonable restrictions, follows the positive conception.",
+  "approach": "Grade the options from narrow to broad: (a) protection against rulers ⊂ (b) absence of restraint ⊂ (d) full development. 'Most appropriate' usually means the most complete and modern conception.",
+  "tip": "UPSC political-theory questions (2017-2021) consistently reward the positive, developmental reading of liberty, equality and democracy."
+ }
+},
+"POL-U2-015": {
+ "fix": {"theme": "Fundamental Rights", "options": {"c": "Article 21 and the freedoms guaranteed in Part III", "d": "Article 24 and the provisions under the 44th Amendment to the Constitution"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Each wrong option pairs a real article with an unrelated real amendment or part (Art. 14 + 42nd, Art. 17 + DPSP, Art. 24 + 44th). The words 'correctly and appropriately' warn that both halves must fit.",
+  "concept": "Puttaswamy (2017): privacy is protected as an intrinsic part of Art. 21 and as part of the freedoms guaranteed by Part III.",
+  "approach": "For two-part options, verify both halves. The first half (Art. 21) alone identifies (c), and the second half confirms it.",
+  "tip": "Same fact as POL-U2-005 (2024): the privacy question repeats with different option framing."
+ }
+},
+"POL-U2-016": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) 'More laws, less liberty' is the popular libertarian intuition, and it is the trap. (d) sounds wise. The question is about political theory (Locke): law is the condition of liberty, not its enemy.",
+  "concept": "Locke: 'where there is no law, there is no freedom'. Law protects each person's liberty from others. Without law there is licence for the strong, not liberty for all.",
+  "approach": "For 'most appropriate relationship' questions, choose the option that expresses the classical theoretical position, not common-sense opinion.",
+  "tip": "Pairs with POL-U2-014: liberty is positive and law-enabled. UPSC's political-theory questions follow the Barker/Laski/Locke line found in standard NCERT Political Theory (Class XI)."
+ }
+},
+"POL-U2-017": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Parliament has passed laws that enforce some duties (Prevention of Insults to National Honour Act 1971, Wildlife Protection Act, Environment Protection Act), so statement 1 feels true. The statement claims a legislative process has been provided for enforcing the duties as such, which the Constitution does not provide. 'Correlative to legal duties' (2) is jargon dressed as truth.",
+  "concept": "Art. 51A duties (11 duties: 10 from the 42nd Amendment and 1 from the 86th) are non-justiciable. There is no constitutional mechanism for enforcing them, though Parliament may enforce particular duties by ordinary law (Swaran Singh Committee).",
+  "approach": "Read 'has been provided' as 'exists in the Constitution'. Constitutional questions are about the text.",
+  "tip": "Know the Verma Committee (1999) list of laws that operationalise some duties. It appears in statement-based questions."
+ }
+},
+"POL-U2-018": {
+ "fix": {"theme": "Emergency Provisions"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "The negative stem 'not necessarily' reverses the logic. Removal of the State Council of Ministers always happens under Art. 356, so 2 is a necessary consequence and not part of the answer. Assembly dissolution is optional (it may be suspended), and local bodies are untouched.",
+  "concept": "Under Art. 356 the President assumes the State's executive functions and dismisses the CM and Council of Ministers. The Assembly is dissolved or kept in suspended animation (S.R. Bommai 1994: dissolution only after Parliament approves). Local bodies are constitutionally separate (Parts IX/IXA).",
+  "approach": "Restate the question positively ('which of these always happen?') and answer that. Then pick the complement.",
+  "tip": "Negative-stem questions with 'not necessarily' are the hardest to read under time pressure. Underline the negation and invert before answering."
+ }
+},
+"POL-U2-019": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Voting is so central to democracy that most people assume it is a Fundamental Right. It is not in Part III. The courts have described it as a statutory right (Jyoti Basu 1982, Kuldip Nayar 2006), while UPSC's key treats it as constitutional (Art. 326), which is a known grey area. 'Legal right' (d) is the jurist's answer and 'constitutional right' (c) is the official UPSC answer.",
+  "concept": "Art. 326: elections on the basis of adult suffrage. The right to vote is regulated by the RPA 1950/1951. In PUCL (2003) and Rajbala (2015) courts called it a constitutional right, while freedom of voting (expression) is part of Art. 19(1)(a).",
+  "approach": "When options differ only by the source of a right, pick the highest source that explicitly provides it in the text. Art. 326 mentions adult suffrage, so 'constitutional' beats 'legal'.",
+  "tip": "Known ambiguous items (right to vote, right to property, right to strike) are best answered with the UPSC key's logic: where is it written? Art. 300A → constitutional (also 'legal'); Art. 326 → constitutional; strike → neither FR nor explicitly constitutional."
+ }
+},
+"POL-U2-020": {
+ "fix": {"stem": "Which of the following are envisaged by the Right against Exploitation in the Constitution of India?\n1. Prohibition of traffic in human beings and forced labour\n2. Abolition of untouchability\n3. Protection of the interests of minorities\n4. Prohibition of employment of children in factories and mines\nSelect the correct answer using the code given below:"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Untouchability (2) feels exploitative, which pulls students to option (a). It belongs to the Right to Equality (Art. 17). This is the same misclassification UPSC exploited again in 2020 (POL-U2-011).",
+  "concept": "Right against Exploitation: Art. 23 (traffic in human beings, begar, forced labour) and Art. 24 (child labour in factories, mines, hazardous work).",
+  "approach": "Map each item to its article number. 2 → 17 (equality), 3 → 29/30 (cultural), so only 1 and 4 remain.",
+  "tip": "UPSC deliberately re-tests the Art. 17 classification. It is a known 'feel versus text' trap."
+ }
+},
+"POL-U2-021": {
+ "fix": {"stem": "With reference to the Constitution of India, the Directive Principles of State Policy constitute limitations upon\n1. legislative function.\n2. executive function.\nWhich of the above statements is/are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "DPSPs direct legislative and executive action, so it is tempting to call them 'limitations'. Constitutionally a limitation is something enforceable that invalidates contrary action. DPSPs are non-justiciable, so a law contrary to them is not void. They are directions, not limits.",
+  "concept": "FRs are limitations on State power (Art. 13 voids inconsistent laws). DPSPs are positive obligations without judicial enforcement (Art. 37).",
+  "approach": "Ask what happens if the State ignores a DPSP. Nothing in court. So it is not a 'limitation'.",
+  "tip": "'Limitation', 'restriction' and 'check' imply enforceability. FRs limit, DPSPs direct, FDs expect."
+ }
+},
+"POL-U2-022": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "All four are DPSP provisions, so the question is about the timeline. Equal pay (39(d)), right to work/education (41) and living wage (43) were in the original 1950 text. Workers' participation in management (43A) was added in 1976.",
+  "concept": "The 42nd Amendment added Arts. 39(f) (child development), 39A (free legal aid), 43A (workers in management) and 48A (environment, forests and wildlife). The 44th added 38(2) (minimise inequalities of income). The 86th changed Art. 45 (early childhood care), and the 97th added 43B (co-operatives).",
+  "approach": "Look for the article with a letter suffix. Articles numbered 'nA' were inserted later by amendment, so 43A is the giveaway.",
+  "tip": "Lettered articles (21A, 39A, 43A, 43B, 48A, 51A, 243A…) are always later insertions. That is useful for any 'added by amendment' question."
+ }
+},
+"POL-U2-023": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(c) and (d) use 'X, not Y' framing, which is almost always wrong in theory questions because rights and duties are complementary. (b) 'Rights are personal and independent of society' is an atomistic liberal view rejected by Indian constitutional philosophy.",
+  "concept": "Laski and Hohfeld: every right implies a duty in others, and duties make rights meaningful. The 42nd Amendment added FDs on this reasoning (Swaran Singh Committee).",
+  "approach": "Eliminate exclusionary 'not' framings in political theory. The balanced or correlative option is usually right.",
+  "tip": "'Only X' or 'X, not Y' in theory questions is false over 80% of the time in this dataset."
+ }
+},
+"POL-U2-024": {
+ "fix": {"theme": "Directive Principles (DPSP)", "options": {"d": "Seventh Schedule"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The Preamble mentions social and economic justice, so (a) is attractive. The ideal of a 'welfare state' is operationalised and 'enshrined' in DPSP. The Preamble states objectives, and DPSP provides the welfare programme.",
+  "concept": "DPSP embody the concept of a 'welfare state' as opposed to a 'police state' (Ambedkar). Arts. 38-47 lay out the welfare programme.",
+  "approach": "'Enshrined in' asks where the detailed content lives. Choose the part that contains the specific programme.",
+  "tip": "Mapping: welfare state → DPSP; economic democracy → DPSP; political democracy → FR/Art. 326; socialist pattern → Preamble (42nd Am.) + DPSP."
+ }
+},
+"POL-U2-025": {
+ "fix": {"stem": "Which of the following is/are among the Fundamental Duties of citizens laid down in the Indian Constitution?\n1. To preserve the rich heritage of our composite culture.\n2. To protect the weaker sections from social injustice.\n3. To develop the scientific temper and spirit of inquiry.\n4. To strive towards excellence in all spheres of individual and collective activity.\nSelect the correct answer using the codes given below:"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 2 is a DPSP (Art. 46: the State shall protect weaker sections from social injustice and exploitation) disguised in the 'To…' style of duties. The setter writes a State obligation in duty-language so it blends in.",
+  "concept": "Art. 51A has 11 duties: (a) Constitution, flag, anthem; (b) ideals of the freedom struggle; (c) sovereignty, unity and integrity; (d) defend the country; (e) harmony, dignity of women; (f) composite culture; (g) environment and compassion for living creatures; (h) scientific temper; (i) public property, abjure violence; (j) excellence; (k) parents to educate children aged 6-14.",
+  "approach": "Ask who the actor is. Citizens can't 'protect weaker sections from social injustice' as a constitutional function; that's the State's job (DPSP).",
+  "tip": "Memorise duties by their verbs (abide, cherish, uphold, defend, promote, value, protect, develop, safeguard, strive, provide). Any verb outside this list is suspect."
+ }
+},
+"POL-U2-026": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 4 (leisure and cultural opportunities for workers, Art. 43) sounds Gandhian because of 'cultural', but it belongs to the socialistic group. Statement 1 (UCC, Art. 44) is liberal-intellectual. Students lump anything rural or ethical into 'Gandhian'.",
+  "concept": "Gandhian DPSPs: Art. 40 (village panchayats), 43 (cottage industries in rural areas), 43B (co-operatives), 46 (SC/ST and weaker sections), 47 (prohibition of intoxicants), 48 (cow slaughter ban and animal husbandry).",
+  "approach": "Art. 43 contains both a socialistic part (living wage, leisure) and a Gandhian part (cottage industries). Split the article by clause.",
+  "tip": "The three-fold classification (socialistic, Gandhian, liberal-intellectual) is from Laxmikanth/M.P. Jain, and UPSC follows it."
+ }
+},
+"POL-U2-027": {
+ "fix": {"theme": "Directive Principles (DPSP)"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'Fulfilled' tempts students to include FRs because social assistance relates to the right to life (Art. 21, dignity). NSAP is a direct implementation of Art. 41 (public assistance in old age, sickness and disablement).",
+  "concept": "NSAP (1995) covers old age pension, family benefit and later disability and widow pensions, implementing Arts. 41 and 42.",
+  "approach": "Schemes are policy, and policy implements DPSP. FRs are protections, not programmes.",
+  "tip": "Scheme → DPSP mapping is a recurring easy mark: MGNREGA (Art. 41), Mid-day meal (Art. 47), legal aid (Art. 39A), panchayats (Art. 40)."
+ }
+},
+"POL-U2-028": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(a) invents a federal split, and (b) is factually wrong. Both target students who know nothing. (d) 'None of these' is the safe-feeling option for the unsure.",
+  "concept": "FRs are justiciable (Art. 32), negative and mostly limit the State. DPSPs are non-justiciable (Art. 37) and positive directions. Both bind Union and States.",
+  "approach": "This is a basic distinction: the enforceability difference is the core one.",
+  "tip": "Advanced versions ask about harmony (Minerva Mills: balance between FRs and DPSP is basic structure) and Art. 31C (DPSP 39(b),(c) protected from Arts. 14 and 19 challenges)."
+ }
+},
+"POL-U2-029": {
+ "fix": {"options": {"d": "Neither 1 nor 2"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Trafficking prohibition sounds like a welfare goal, but it is a Fundamental Right (Art. 23), which is the same FR-vs-DPSP confusion as POL-U2-020. Prohibition of intoxicating drinks (Art. 47) is a DPSP.",
+  "concept": "Art. 23 (FR): trafficking and forced labour prohibited. Art. 47 (DPSP): nutrition, public health and prohibition of intoxicants except for medicinal purposes.",
+  "approach": "The word 'Prohibition' appears in both statements. Don't classify by vocabulary; classify by the duty-bearer and enforceability.",
+  "tip": "'Prohibition of X' can be an FR (trafficking, child labour) or a DPSP (intoxicants, cow slaughter). The verb doesn't decide, the article does."
+ }
+},
+"POL-U2-030": {
+ "fix": {"theme": "Emergency Provisions", "stem": "Consider the following statements in respect of financial emergency under Article 360 of the Constitution of India:\n1. A Proclamation of financial emergency issued shall cease to operate at the expiration of two months, unless, before the expiration of that period, it has been approved by the resolutions of both Houses of Parliament.\n2. If any Proclamation of financial emergency is in operation, it is competent for the President of India to issue directions for the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of the Union but excluding the Judges of the Supreme Court and the High Courts.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 2 is accurate until the last clause, 'but excluding the Judges'. Art. 360(4)(b) explicitly includes judges of the SC and HCs. The exclusion feels right because of judicial independence (salaries charged on the Consolidated Fund, Art. 125), which is exactly why it fools well-read aspirants.",
+  "concept": "Financial emergency: approval within 2 months by simple majority, then it continues indefinitely until revoked. The Centre can direct States on financial matters, reserve money bills, and reduce salaries of all, including judges. It has never been invoked.",
+  "approach": "Watch the tail clause. A long accurate statement with a short exception at the end is UPSC's signature construction, and the exception is where the error lives.",
+  "tip": "Emergency comparison grid (national / state / financial): approval period, majority required, duration, extension, effect on FRs. It is a top-5 polity table."
+ }
+},
+"POL-U2-031": {
+ "fix": {"stem": "Consider the following statements:\n1. Article 301 is related to Right to Property.\n2. Right to Property is a legal right but not a Fundamental Right.\n3. Article 300-A was inserted in Indian Constitution by 44th Amendment during the period of Congress Government.\nWhich of the aforesaid statements is/are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Two neighbouring-number traps: Art. 301 (freedom of trade) sits next to Art. 300A (property). And the 44th Amendment was passed by the Janata Government (Morarji Desai, 1978) to undo the Emergency-era 42nd. Attributing it to Congress is a plausible-but-false political detail.",
+  "concept": "Art. 300A (Part XII, Chapter IV): no person deprived of property save by authority of law. It was inserted by the 44th Amendment (1978), Janata Government, Law Minister Shanti Bhushan.",
+  "approach": "Check every proper noun and number in a statement. The error is often in a 'decorative' detail (which government, which year) rather than the main claim.",
+  "tip": "42nd = Indira (Congress), 1976. 44th = Janata, 1978. Many statements test this pairing."
+ }
+},
+"POL-U2-032": {
+ "fix": {"theme": "Emergency Provisions"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Art. 325 (no one excluded from electoral rolls on religious grounds) and Art. 275 (grants-in-aid) are numerically similar decoys. Art. 215 makes High Courts courts of record.",
+  "concept": "Art. 355: the duty of the Union to protect States against external aggression and internal disturbance and to ensure governance per the Constitution. It is the basis for Art. 356 and for central deployment of forces.",
+  "approach": "The Emergency provisions are clustered at 352-360. 'Duty of the Union to protect' sits there, so 355.",
+  "tip": "Know the 352-360 sequence: 352 national emergency, 353 effects, 354 revenue distribution, 355 duty of Union, 356 President's rule, 357 legislative powers, 358 suspension of Art. 19, 359 suspension of other FRs, 360 financial emergency."
+ }
+},
+"POL-U2-033": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(c) 'Gandhian democracy' tempts because some DPSPs are Gandhian. (b) 'Social democracy' is partially right but incomplete. The best answer combines social and economic.",
+  "concept": "Ambedkar: FRs establish political democracy, and DPSPs aim at social and economic democracy.",
+  "approach": "When one option is a superset of another (social ⊂ social+economic), check whether the superset is fully true. Here it is.",
+  "tip": "Superset options win when every component is true. Verify each component."
+ }
+},
+"POL-U2-034": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Lettered articles 48A (environment) and 43A (workers' participation) are decoys that look 'special'. Art. 41 is right to work.",
+  "concept": "Art. 51 (DPSP): promote international peace and security, just and honourable relations among nations, respect for international law, and settlement of disputes by arbitration.",
+  "approach": "International peace is the last DPSP, and Art. 51 closes Part IV.",
+  "tip": "Bookends help: Art. 36 (definition of State) opens Part IV and Art. 51 (international peace) closes it."
+ }
+},
+"POL-U2-035": {
+ "fix": {"theme": "President & Vice-President", "options": {"b": "40th", "c": "42nd", "d": "44th"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The 42nd Amendment is the famous one about the President, but it made ministerial advice binding (Art. 74(1)). The 44th added the proviso letting the President send advice back once for reconsideration. Students remember 'President + Art. 74 + amendment' and pick the more famous number.",
+  "concept": "42nd (1976): the President 'shall act in accordance with' advice. 44th (1978): the President may require reconsideration once, and after reconsideration must act on the advice.",
+  "approach": "With paired amendments (42nd/44th), recall that the 44th often reversed or tempered the 42nd.",
+  "tip": "Other 42nd → 44th corrections: 'internal disturbance' → 'armed rebellion' (Art. 352); written cabinet advice for emergency; Arts. 20 and 21 not suspended during an emergency."
+ }
+},
+"POL-U2-036": {
+ "fix": {"options": {"c": "Reservation of 30 percent posts for women in government recruitments"}},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "The question says '93rd Constitution Amendment Bill', and it was asked in 2002. The 93rd Amendment Bill (2001) became the 86th Amendment Act (2002), which inserted Art. 21A, free and compulsory education for 6-14. The 93rd Amendment Act (2005), a different law, enabled OBC reservation in educational institutions (Art. 15(5)). Bill numbers and Act numbers differ, and that is the trap for anyone answering from today's numbering.",
+  "concept": "Art. 21A (86th Amendment, 2002) and the RTE Act 2009. Art. 15(5) (93rd Amendment Act, 2005) is upheld in Ashoka Kumar Thakur (2008).",
+  "approach": "Read the year of the question and whether it says 'Bill' or 'Act'. Old questions reference bill numbers.",
+  "tip": "Bill number ≠ Act number. The same happened with the GST bill (122nd Bill → 101st Act) and the Women's Reservation bill (128th Bill → 106th Act)."
+ }
+},
+"POL-U2-037": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "All options are five consecutive articles. The trap is the off-by-one shift. Art. 13 (laws inconsistent with FRs) is a general provision, not part of the equality group.",
+  "concept": "Equality group: Arts. 14-18.",
+  "approach": "Anchor on one article you know for certain (Art. 14 = equality before law) and the answer follows.",
+  "tip": "The 'sliding window' format is a recurring UPSC trick. Anchor on the first or last element."
+ }
+},
+"POL-U2-038": {
+ "fix": {"stem": "Match List-I (Article of Indian Constitution) with List-II (Provisions) and select the correct answer using the code given below the lists:\nList-I\nA. Article 16(2)\nB. Article 29(2)\nC. Article 30(1)\nD. Article 31(1)\nList-II\n1. No person shall be deprived of his property save by the authority of law.\n2. No person can be discriminated against in the matter of public appointment on the grounds of race, religion or caste.\n3. All minorities, whether based on religion or language, shall have the right to establish and administer educational institutions of their choice.\n4. No citizen shall be denied admission into any educational institution maintained by the State, or receiving State aid, on grounds of religion, race, caste, language or any of them.\nCode: A B C D"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Arts. 29(2) and 30(1) both deal with educational institutions, so they're easy to swap. The setter made option (d) and (b) by exactly that swap. Art. 31 (property, deleted by the 44th Amendment) appears because this is a 2002-era question written in the old numbering.",
+  "concept": "16(2): no discrimination in public employment. 29(2): no denial of admission to State-aided institutions. 30(1): minorities' right to establish and administer educational institutions. 31(1): property (repealed 1978; now Art. 300A).",
+  "approach": "Lock in one certain pair (16 → public employment = 2), which removes (b) and (d). Then decide between 29 and 30: 'minorities establish' = 30.",
+  "tip": "In match-the-list questions, one certain pair usually halves the options. Start with the pair you're surest of, not with row A."
+ }
+},
+"POL-U2-039": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 1999", "year": 1999, "theme": "Fundamental Rights", "stem": "A British citizen staying in India cannot claim Right to:"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Freedom of religion (Art. 25) sounds like a 'citizen's' right to students who think FRs are citizen-centric. Art. 25 uses 'all persons'. Only the Art. 19 freedoms (including trade and profession, 19(1)(g)) are citizen-only.",
+  "concept": "Citizen-only FRs: Arts. 15, 16, 19, 29, 30. Available to foreigners: Arts. 14, 20, 21, 21A, 22, 23-28, 32 (except enemy aliens for some).",
+  "approach": "Look for the article whose text begins 'All citizens shall have the right…'. That is Art. 19.",
+  "tip": "Same coverage matrix as POL-U2-010."
+ }
+},
+"POL-U2-040": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'President' tempts because the President summons Parliament and assents to bills, and 'State legislatures' because they ratify some amendments. Initiation is only by a bill introduced in either House of Parliament.",
+  "concept": "Art. 368(2): an amendment may be initiated only by introducing a bill in either House of Parliament. State legislatures cannot initiate (unlike the US). The President has no initiating role.",
+  "approach": "Separate the stages: initiation (either House), passage (special majority), ratification (half the States for federal provisions), assent (President, obligatory).",
+  "tip": "One exception for States: Art. 169 resolutions (create or abolish a Legislative Council) are initiated by the State Assembly, but that is ordinary law, not an Art. 368 amendment."
+ }
+},
+"POL-U2-041": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Abolition of a State Legislative Council (4) involves a State, so it feels like it needs State ratification. It is done by an ordinary Act of Parliament under Art. 169 after the State Assembly's resolution, which is not even an Art. 368 amendment.",
+  "concept": "Same Art. 368(2) proviso as POL-U2-002: President's election (54, 55), representation of States in Parliament, and the Seventh Schedule Lists need ratification by half the States.",
+  "approach": "Separate the 'Art. 368 special majority + ratification' category from 'simple majority, deemed not an amendment' (Arts. 2, 3, 4, 169, 239A, 240, Fifth/Sixth Schedules).",
+  "tip": "Repeated in 2025: learn the proviso list once and you have two questions 30 years apart."
+ }
+},
+"POL-U2-042": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'On the ground of religion' pushes students to the Right to Freedom of Religion (Arts. 25-28). Art. 15 is non-discrimination, so equality, whatever the ground.",
+  "concept": "Art. 15 (Right to Equality): no discrimination on grounds only of religion, race, caste, sex, place of birth. It enables special provisions (15(3) women and children, 15(4) SEBC/SC/ST, 15(5) education, 15(6) EWS).",
+  "approach": "Classify by article number, not by the content word.",
+  "tip": "Same 'feel vs number' trap as untouchability (POL-U2-011, U2-020)."
+ }
+},
+"POL-U2-043": {
+ "fix": {"theme": "Amendment & Basic Structure", "options": {"c": "The Constitution cannot be amended except in accordance with the procedure laid down in Article 368.", "d": "The Preamble of the Constitution cannot be amended for it is not a part of the Constitution and at the same time represents its real spirit."}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(b) is Golaknath (1967), the precursor doctrine, which Kesavananda overruled. (d) mixes Berubari (not a part) with the 'real spirit' idea and gets both wrong. (c) is a true statement but describes the procedure, not the doctrine.",
+  "concept": "Kesavananda Bharati (1973): Parliament can amend any part, including FRs, but cannot destroy or abrogate the basic structure.",
+  "approach": "Separate the doctrines by case: Golaknath (FRs unamendable) → Kesavananda (basic structure) → Minerva (limited amending power is itself basic structure).",
+  "tip": "Know 10 basic-structure features: supremacy of the Constitution, republic, secularism, separation of powers, federalism, judicial review, free and fair elections, rule of law, FR-DPSP harmony, limited amending power."
+ }
+},
+"POL-U2-044": {
+ "fix": {"options": {"d": "emanates from the operation of the Rule of Law in the country"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(a) 'specifically provided' is the trap. Press freedom is not written into Art. 19 (unlike the US First Amendment). The SC read it into 19(1)(a) (Romesh Thappar 1950, Indian Express Newspapers 1985).",
+  "concept": "Freedom of the press is implied in freedom of speech and expression and is subject to Art. 19(2) restrictions.",
+  "approach": "'Specifically' versus 'implied' is the whole question. Recall whether the word 'press' appears in Art. 19. It does not.",
+  "tip": "Many rights are implied rather than explicit: press (19(1)(a)), privacy, right to know/information (19(1)(a)), right to travel abroad (21)."
+ }
+}
+}

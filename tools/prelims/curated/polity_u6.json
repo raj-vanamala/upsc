@@ -1,0 +1,587 @@
+{
+ "POL-U6-001": {
+  "fix": {
+   "stem": "Consider the following statements:\nI. On the dissolution of the House of the People, the Speaker shall not vacate his/her office until immediately before the first meeting of the House of the People after the dissolution.\nII. According to the provisions of the Constitution of India, a Member of the House of the People on being elected as Speaker shall resign from his/her political party immediately.\nIII. The Speaker of the House of the People may be removed from his/her office by a resolution of the House of the People passed by a majority of all the then Members of the House, provided that no resolution shall be moved unless at least fourteen days' notice has been given of the intention to move the resolution.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement II describes the British convention (the Speaker leaves the party) and frames it as an Indian constitutional rule. The Constitution has no such requirement; the Tenth Schedule para 5 only exempts a Speaker who does leave from defection. III quotes Art. 94(c) word for word, '14 days' notice' included, and looks too specific to be true.",
+   "concept": "Art. 94: the Speaker continues after dissolution until the new House meets, can be removed by an effective majority (all the then members) after 14 days' notice, and resigns to the Deputy Speaker.",
+   "approach": "'According to the Constitution…' plus a Westminster convention makes the statement false. India borrowed the office, not all its conventions.",
+   "tip": "Effective majority (majority of all the then members): removal of the Speaker, Deputy Speaker and Vice-President (RS). Special majority: judges' removal, constitutional amendments."
+  }
+ },
+ "POL-U6-002": {
+  "fix": {
+   "stem": "Consider the following statements:\nI. If any question arises as to whether a Member of the House of the People has become subject to disqualification under the Tenth Schedule, the President's decision in accordance with the opinion of the Council of Union Ministers shall be final.\nII. There is no mention of the word 'political party' in the Constitution of India.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement I splices two disqualification regimes. Art. 103 (general disqualifications) has the President deciding on the Election Commission's opinion. The Tenth Schedule (defection) has the Speaker or Chairman decide. The setter also swaps in the 'Council of Ministers' for the EC. Statement II exploits the belief that parties are extra-constitutional; the Tenth Schedule uses 'political party' many times.",
+   "concept": "Art. 102/103: President decides, binding EC opinion. Tenth Schedule para 6: Speaker/Chairman decides, subject to judicial review (Kihoto Hollohan 1992).",
+   "approach": "Ask which regime the question is about (defection or general disqualification) and who decides under it.",
+   "tip": "'Political party' appears in the Tenth Schedule (52nd Amendment). Before 1985 the Constitution didn't mention parties."
+  }
+ },
+ "POL-U6-003": {
+  "fix": {
+   "theme": "President & Vice-President",
+   "stem": "Consider the following statements:\nI. An Ordinance can amend any central Act.\nII. An Ordinance can abridge a Fundamental Right.\nIII. An Ordinance can come into effect from a back date.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "'Any central Act' (I) sounds like an overreach, but an ordinance has the same force as an Act of Parliament (Art. 123(2)), so it can amend any Act Parliament could. II feels plausible for the same reason, but an ordinance is a 'law' under Art. 13 and is void if it abridges FRs, exactly like a statute. Retrospective effect (III) is allowed, just as for statutes.",
+   "concept": "Art. 123: ordinances only when a House is not in session, on the President's satisfaction (justiciable after the 44th Amendment), lapse six weeks after Parliament reassembles, cannot amend the Constitution, and are subject to Art. 13 (A.K. Roy 1982; Krishna Kumar Singh 2017).",
+   "approach": "Treat an ordinance exactly like an Act of Parliament: what an Act can do (amend Acts, operate retrospectively), the ordinance can do; what an Act can't do (abridge FRs), it can't either.",
+   "tip": "Ordinance limits: no constitutional amendment, no FR abridgement, no money taken from the CFI without appropriation, and re-promulgation without placing it before the legislature is a fraud on the Constitution (2017)."
+  }
+ },
+ "POL-U6-004": {
+  "fix": {
+   "stem": "With reference to the Speaker of the Lok Sabha, consider the following statements:\nWhile any resolution for the removal of the Speaker of the Lok Sabha is under consideration\n1. He/She shall not preside.\n2. He/She shall not have the right to speak.\n3. He/She shall not be entitled to vote on the resolution in the first instance.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Every statement is a plausible 'recusal' rule, and natural justice suggests the Speaker should step back from all three. Art. 96 says the opposite for 2 and 3: the Speaker may speak and take part, and may vote in the first instance (but not on an equality of votes).",
+   "concept": "Art. 96(1): shall not preside. Art. 96(2): right to speak and take part, and to vote in the first instance, but not to give a casting vote. Same for the Deputy Speaker.",
+   "approach": "Remember the inversion: a normal Speaker has a casting vote but no first vote. During a removal motion, the Speaker has a first vote but no casting vote.",
+   "tip": "Vice-President as RS Chairman (Art. 92): same rule, but the VP is not a member of the RS, so cannot vote at all."
+  }
+ },
+ "POL-U6-005": {
+  "fix": {
+   "answer": "b",
+   "stem": "With reference to the Indian Parliament, consider the following statements:\n1. A bill pending in the Lok Sabha lapses on its dissolution.\n2. A bill passed by the Lok Sabha and pending in the Rajya Sabha lapses on the dissolution of the Lok Sabha.\n3. A bill in regard to which the President of India notified his/her intention to summon the Houses to a joint sitting lapses on the dissolution of the Lok Sabha.\nWhich of the statements given above is/are correct?",
+   "explanation": "On dissolution of the Lok Sabha: a bill pending in the Lok Sabha lapses (whether it originated there or was transmitted by the Rajya Sabha); a bill passed by the Lok Sabha but pending in the Rajya Sabha lapses. A bill pending in the Rajya Sabha but not passed by the Lok Sabha does not lapse. A bill for which the President has notified a joint sitting before dissolution does not lapse (Art. 108(5)). Bills passed by both Houses awaiting assent, or returned by the President, also do not lapse."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 tempts because 'everything connected with the dissolved House lapses' sounds logical. Art. 108(5) protects bills already notified for a joint sitting. Statement 2 surprises people who think a bill 'safely' in the RS survives; it lapses because it originated in or was passed by the dissolved House.",
+   "concept": "Lapse rule: a bill lapses if it is currently in the Lok Sabha, or passed by the LS and pending in the RS. It survives if it originated in the RS and is still pending there, is notified for a joint sitting, or awaits/was returned on assent.",
+   "approach": "Track where the bill physically is and whether the Lok Sabha has 'touched' it last.",
+   "tip": "Only the Lok Sabha dissolves. The Rajya Sabha is permanent, which is why RS-originated bills not yet sent to the LS survive."
+  }
+ },
+ "POL-U6-006": {
+  "fix": {
+   "answer": "c",
+   "stem": "With reference to the Parliament of India, consider the following statements:\n1. Prorogation of a House by the President of India does not require the advice of the Council of Ministers.\n2. Prorogation of a House is generally done after the House is adjourned sine die but there is no bar to the President of India prorogating the House which is in session.\n3. Dissolution of the Lok Sabha is done by the President of India who, save in exceptional circumstances, does so on the advice of the Council of Ministers.\nWhich of the statements given above is/are correct?",
+   "explanation": "The President prorogues the Houses under Art. 85(2)(a) on the advice of the Council of Ministers, like all other functions under Art. 74. Prorogation usually follows adjournment sine die, but the President can also prorogue a House that is in session. Dissolution of the Lok Sabha (Art. 85(2)(b)) is done on the advice of the Council of Ministers, except in exceptional circumstances such as when a government that has lost its majority advises dissolution."
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Prorogation looks like a routine 'housekeeping' act that the President might do on his own (statement 1). Every Art. 85 power is exercised on ministerial advice. Statement 3's 'save in exceptional circumstances' hedge is true: a defeated government's advice to dissolve can be refused.",
+   "concept": "Adjournment (Speaker/Chairman; ends a sitting), adjournment sine die (presiding officer; ends a session), prorogation (President; ends the session formally), dissolution (President; ends the LS itself).",
+   "approach": "Who does what: presiding officer adjourns, President prorogues and dissolves, all on advice.",
+   "tip": "Effects: prorogation doesn't lapse bills; dissolution does (see POL-U6-005)."
+  }
+ },
+ "POL-U6-007": {
+  "fix": {
+   "stem": "With reference to Union Budget, consider the following statements:\n1. The Union Finance Minister on behalf of the Prime Minister lays the Annual Financial Statement before both the Houses of Parliament.\n2. At the Union level, no demand for a grant can be made except on the recommendation of the President of India.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "c": "Both 1 and 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 1 says the FM acts 'on behalf of the Prime Minister', while Art. 112 says the President causes the statement to be laid. On the strict text, statement 1 is wrong. UPSC's official 2024 key nevertheless gave (c), apparently reading statement 1 loosely as 'the FM lays the budget'. This shows that the UPSC key sometimes rewards the broad fact over the exact actor.",
+   "concept": "Art. 112: the President causes the AFS to be laid. Art. 113(3): no demand for grant except on the President's recommendation. Art. 117: money bills need the President's recommendation.",
+   "approach": "In the exam, for budget-procedure statements with an actor detail, consider whether UPSC is testing the actor or the event. Here both statements describe real practice, and the key accepted both.",
+   "tip": "Known quirky key. Learn the textual rule (President) for future questions, which tend to test it more strictly."
+  }
+ },
+ "POL-U6-008": {
+  "fix": {
+   "stem": "Which of the following statements about the Ethics Committee in the Lok Sabha are correct?\n1. Initially it was an ad-hoc Committee.\n2. Only a Member of the Lok Sabha can make a complaint relating to unethical conduct of a member of the Lok Sabha.\n3. This Committee cannot take up any matter which is sub-judice."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2's 'only a Member' sounds like a natural parliamentary-privilege restriction. Any person can complain, though through an MP, so it's an absolute with a hidden route. It was topical in 2023 (the Mahua Moitra 'cash for query' case).",
+   "concept": "The Lok Sabha Ethics Committee was ad hoc (2000, Speaker Balayogi) and made permanent in 2015. Complaints come through an MP (or the Speaker can refer). It does not take up sub-judice matters or media-report-only complaints.",
+   "approach": "Current-affairs-linked polity: read the rules of the committee in the news that year.",
+   "tip": "The Rajya Sabha Ethics Committee came first (1997). A useful contrast statement."
+  }
+ },
+ "POL-U6-009": {
+  "fix": {
+   "stem": "Which of the following statements are correct in respect of a Money Bill in the Parliament?\n1. Article 109 mentions special procedure in respect of Money Bills.\n2. A Money Bill shall not be introduced in the Council of States.\n3. The Rajya Sabha can either approve the Bill or suggest changes but cannot reject it.\n4. Amendments to a Money Bill suggested by the Rajya Sabha have to be accepted by the Lok Sabha.\nSelect the answer using the code given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 4 inverts the power: the Lok Sabha may accept or reject RS recommendations. 'Have to be accepted' makes the RS superior. Students also confuse Art. 109 (procedure) with Art. 110 (definition), which might make them doubt statement 1.",
+   "concept": "Art. 109: introduced only in the LS; the RS has 14 days and can only recommend; the LS may accept or reject; there is no joint sitting. Art. 110: definition; the Speaker certifies.",
+   "approach": "Money Bills are about Lok Sabha supremacy. Any statement giving the RS a binding role is false.",
+   "tip": "Money Bill vs Financial Bill (Art. 117) vs Finance Bill: see POL-U6-010."
+  }
+ },
+ "POL-U6-010": {
+  "fix": {
+   "stem": "With reference to Finance Bill and Money Bill in the Indian Parliament, consider the following statements:\n1. When the Lok Sabha transmits Finance Bill to the Rajya Sabha, it can amend or reject the Bill.\n2. When the Lok Sabha transmits Money Bill to the Rajya Sabha, it cannot amend or reject the Bill, it can only make recommendations.\n3. In the case of disagreement between the Lok Sabha and the Rajya Sabha, there is no joint sitting for Money Bill, but joint sitting becomes necessary for Finance Bill.\nHow many of the above statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "'Finance Bill' is ambiguous. The annual Finance Bill (budget taxation) is certified as a Money Bill, so the RS can't amend or reject it (statement 1 false). A Financial Bill (category I, Art. 117(1)) can be amended. Statement 3's 'joint sitting becomes necessary' is false: joint sittings are possible, never 'necessary'.",
+   "concept": "Money Bill (Art. 110); Financial Bill I (Art. 117(1): money matters plus others, LS-only introduction, President's recommendation, joint sitting possible); Financial Bill II (Art. 117(3)); Finance Bill (annual taxation, usually a Money Bill).",
+   "approach": "Disambiguate the term first. UPSC uses 'Finance Bill' here to mean the annual budget bill.",
+   "tip": "'Necessary' or 'mandatory' joint sittings never exist. The President 'may' summon them (Art. 108)."
+  }
+ },
+ "POL-U6-011": {
+  "fix": {
+   "options": {
+    "d": "3 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Emergency ratification feels like a 'people's house' power, but both Houses approve proclamations (Art. 352(4)). Impeachment involves both Houses. Only the no-confidence motion is exclusive to the LS (Art. 75(3)).",
+   "concept": "Exclusive LS powers: no-confidence motion, Money Bills (introduction and final say), voting on demands for grants, and (since the 44th Amendment) a special sitting to disapprove an emergency (Art. 352(8), on 1/10 members' notice).",
+   "approach": "If the matter needs 'Parliament', both Houses are involved. Exclusive LS powers trace back to Art. 75(3) collective responsibility and money control.",
+   "tip": "Exclusive RS powers: Arts. 249 and 312 (POL-U3-011)."
+  }
+ },
+ "POL-U6-012": {
+  "fix": {
+   "stem": "With reference to Deputy Speaker of Lok Sabha, consider the following statements:\n1. As per the Rules of Procedure and Conduct of Business in Lok Sabha, the election of Deputy Speaker shall be held on such date as the Speaker may fix.\n2. There is a mandatory provision that the election of a candidate, as Deputy Speaker of Lok Sabha, shall be from either the principal opposition party or the ruling party.\n3. The Deputy Speaker has the same power as of the Speaker when presiding over the sitting of the House and no appeal lies against his rulings.\n4. The well-established parliamentary practice regarding the appointment of Deputy Speaker is that the motion is moved by the Speaker and duly seconded by the Prime Minister.\nWhich of the statements given above are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 turns a convention (Deputy Speaker from the opposition) into a 'mandatory provision', which doesn't exist; the post has been vacant 2019-24. Statement 4 invents a 'practice' by naming the Speaker and PM. Precise-sounding procedural detail is a classic fabrication.",
+   "concept": "Rule 8: the Speaker fixes the date of the Deputy Speaker's election (the President fixes the Speaker's). When presiding, the Deputy Speaker has full Speaker powers and his rulings are final.",
+   "approach": "'Mandatory provision' about appointments of presiding officers is almost always false. These are matters of convention.",
+   "tip": "The Constitution says the LS 'shall, as soon as may be, choose' a Deputy Speaker (Art. 93), with no time limit, which is why the post can stay vacant."
+  }
+ },
+ "POL-U6-013": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 reverses the six-month rule. A nominated member may join a party within six months of taking the seat; joining after six months disqualifies. The phrasing 'cannot join… within six months' sounds like a natural cooling-off rule.",
+   "concept": "Tenth Schedule para 2(3): nominated members may join a party within six months. No time limit for the Speaker's decision (Keisham Meghachandra 2020 suggested three months, but it isn't law).",
+   "approach": "Recall the logic: nominated members get a six-month window to choose a party, after which they're frozen.",
+   "tip": "Independents can never join a party after election. Nominated members can, within six months. A frequent contrast."
+  }
+ },
+ "POL-U6-014": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "POL-U6-015": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "POL-U6-016": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) All India Services is an RS exclusive power (Art. 312), not an equal one. (c) Removal of government and (d) cut motions are LS-only. Amendments need each House separately with no joint sitting, so the Houses are truly equal there.",
+   "concept": "Equal powers: constitutional amendments, ordinary bills (subject to joint sitting), election and impeachment of the President, removal of judges, approval of emergencies and ordinances.",
+   "approach": "Classify each option as LS-only, RS-only or equal.",
+   "tip": "The LS-RS power matrix is a top-10 polity table. Memorise it."
+  }
+ },
+ "POL-U6-017": {
+  "fix": {
+   "stem": "In India, which of the following review the independent regulators in sectors like telecommunications, insurance, electricity, etc.?\n1. Ad Hoc Committees set up by the Parliament\n2. Parliamentary Department Related Standing Committees\n3. Finance Commission\n4. Financial Sector Legislative Reforms Commission\n5. NITI Aayog\nSelect the correct answer using the code given below."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "FSLRC (4) designed regulatory architecture, so it sounds like a reviewer of regulators. It was a one-time commission (2011-13), not an ongoing review body. NITI Aayog is a think tank with no oversight role.",
+   "concept": "Independent regulators are accountable to Parliament via DRSCs and ad hoc committees, which examine their reports and functioning.",
+   "approach": "'Review' implies oversight, and oversight of statutory bodies is Parliament's job.",
+   "tip": "Parliamentary oversight tools: committees, questions, motions, audit (CAG reports go to the PAC)."
+  }
+ },
+ "POL-U6-018": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2018",
+   "year": 2018,
+   "theme": "Parliament: Composition & Members",
+   "stem": "Consider the following statements:\n1. In the first Lok Sabha, the single largest party in the opposition was the Swatantra Party.\n2. In the Lok Sabha, a 'Leader of the Opposition' was recognised for the first time in 1969.\n3. In the Lok Sabha, if a party does not have a minimum of 75 members, its leader cannot be recognised as the Leader of the Opposition.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1: the Swatantra Party was founded in 1959, after the first Lok Sabha (1952-57). The largest opposition party then was the CPI. Statement 3 invents '75 members'. The convention is 10% of the House (55), from Speaker Mavalankar's directions.",
+   "concept": "The first recognised LoP in the Lok Sabha was Ram Subhag Singh (Congress (O)) in 1969. Statutory recognition followed in the Salary and Allowances of Leaders of Opposition Act 1977.",
+   "approach": "Date-check statement 1: did the party exist in 1952? No.",
+   "tip": "Fabricated numbers (75) are common. Know the real threshold (10% of the total strength)."
+  }
+ },
+ "POL-U6-019": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The difference between Consolidated Fund and Contingency Fund is one word. Money Bills deal with appropriation from the Consolidated Fund (Art. 110(1)(d)); the Contingency Fund is used by executive advance, later regularised. Statement (b) is true because custody of both funds is a Money Bill matter.",
+   "concept": "Art. 110(1) has seven items: taxes; borrowing/guarantees; custody of the CFI/CoFI; appropriation from the CFI; charged expenditure; receipt and custody of money in the CFI/Public Account; matters incidental.",
+   "approach": "In a NOT question with near-identical options, the odd one out differs by a single word. Compare options pairwise.",
+   "tip": "'Custody' covers both funds; 'appropriation' covers the CFI only."
+  }
+ },
+ "POL-U6-020": {
+  "fix": {
+   "theme": "State Legislature"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 sounds logical (no House, no Speaker), but Art. 179 makes the Speaker continue until immediately before the first meeting of the new Assembly. This continuity rule was tested again in 2025 for the Lok Sabha (POL-U6-001).",
+   "concept": "Art. 179: the Speaker vacates on ceasing to be a member, resigns to the Deputy Speaker, or is removed by an effective majority with 14 days' notice. He continues past dissolution.",
+   "approach": "Continuity offices (Speaker, President, Governor) all have 'continue until successor/new House' clauses.",
+   "tip": "Asked for the State Assembly in 2018 and the Lok Sabha in 2025. Same rule, different House."
+  }
+ },
+ "POL-U6-021": {
+  "fix": {
+   "stem": "With reference to the Parliament of India, which of the following Parliamentary Committees scrutinizes and reports to the House whether the powers to make regulations, rules, sub-rules, by-laws, etc. conferred by the Constitution or delegated by the Parliament are being properly exercised by the Executive within the scope of such delegation?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Committee on Government Assurances also checks executive follow-through, so it tempts. 'Rules Committee' tempts by the word 'rules', but it deals with the House's own procedure rules.",
+   "concept": "The Committee on Subordinate Legislation (15 LS / 15 RS members) scrutinises delegated legislation.",
+   "approach": "Match keyword to committee: delegated legislation → Subordinate Legislation; promises → Assurances; House procedure → Rules; time allocation → Business Advisory.",
+   "tip": "Committee keyword table: Estimates (economies), PAC (CAG reports), COPU (PSUs), Petitions, Privileges, Ethics."
+  }
+ },
+ "POL-U6-022": {
+  "fix": {
+   "theme": "Parliamentary System"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b) and (d) describe efficiency or leadership benefits, and (a) a cynical motive. The underlying principle of cabinet government is collective responsibility.",
+   "concept": "Art. 75(3): the Council of Ministers is collectively responsible to the Lok Sabha, and through it to the people.",
+   "approach": "'Principle underlying' asks for the normative core, not a side benefit.",
+   "tip": "Same principle tested in POL-U3-010 (2017, same year)."
+  }
+ },
+ "POL-U6-023": {
+  "fix": {
+   "theme": "Election Commission & Elections",
+   "stem": "Consider the following statements:\n1. In the election for Lok Sabha or State Assembly, the winning candidate must get at least 50 percent of the votes polled, to be declared elected.\n2. According to the provisions laid down in the Constitution of India, in Lok Sabha, the Speaker's post goes to the majority party and the Deputy Speaker's to the Opposition."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 describes a majoritarian or run-off system, but India uses first-past-the-post (plurality). Statement 2 elevates a convention to 'the Constitution', a recurring trap.",
+   "concept": "FPTP for the LS and Assemblies; STV-PR for the RS, President and VP.",
+   "approach": "'Must get 50%' would be a two-round system. India doesn't have one.",
+   "tip": "Same Speaker/Deputy convention trap in POL-U6-012 (2022)."
+  }
+ },
+ "POL-U6-024": {
+  "fix": {
+   "stem": "With reference to the Parliament of India, consider the following statements:\n1. A private member's bill is a bill presented by a Member of Parliament who is not elected but only nominated by the President of India.\n2. Recently, a private member's bill has been passed in the Parliament of India for the first time in its history.\nWhich of the statements given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 redefines 'private member' as a nominated member. A private member is any MP who isn't a minister. Statement 2 relies on the 2015 news of the Rights of Transgender Persons Bill passing the Rajya Sabha, which was the first in 45 years in the RS, not the first ever and not passed by Parliament. Fourteen private members' bills have become law, the last in 1970.",
+   "concept": "Private members' bills are introduced by non-minister MPs, with one month's notice and discussion on Fridays.",
+   "approach": "News-derived statements often overstate ('first time in history'). Check the exact claim.",
+   "tip": "'First time' and 'for the first time in history' claims are often false or exaggerated."
+  }
+ },
+ "POL-U6-025": {
+  "fix": {
+   "drop": true
+  }
+ },
+ "POL-U6-026": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Both statements borrow from the wrong model. 1: the Council can't exceed one-third of the Assembly (Art. 171), so 'larger than half' is false. 2: the Chairman is elected by the Council from its members; nomination by the Governor borrows the 'nominated members' idea.",
+   "concept": "Legislative Council: max one-third of the Assembly, min 40. Composition: 1/3 by MLAs, 1/3 by local bodies, 1/12 by graduates, 1/12 by teachers, 1/6 nominated by the Governor.",
+   "approach": "Presiding officers in India are always elected by their House (the exception is the RS Chairman, who is the ex-officio VP).",
+   "tip": "Six States have Councils: AP, Telangana, Bihar, Maharashtra, Karnataka, UP."
+  }
+ },
+ "POL-U6-027": {
+  "fix": {
+   "stem": "With reference to the Union Government, consider the following statements:\n1. The Department of Revenue is responsible for the preparation of Union Budget that is presented to the Parliament.\n2. No amount can be withdrawn from the Consolidated Fund of India without the authorization from the Parliament of India.\n3. All the disbursements made from Public Account also need the authorization from the Parliament of India.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 and 2 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 extends the CFI rule to the Public Account, where the government acts as a banker (PF, deposits), so no appropriation is needed. Statement 1 names the wrong department: the budget is prepared by the Department of Economic Affairs, not Revenue.",
+   "concept": "CFI: appropriation needed (Art. 114). Public Account (Art. 266(2)): executive action. Contingency Fund (Art. 267): executive advance, regularised later.",
+   "approach": "Three funds, three rules. Make sure each statement attaches the rule to the right fund.",
+   "tip": "Asked as 'Department of Economic Affairs prepares budget' in 2010 (POL-U6-034) too."
+  }
+ },
+ "POL-U6-028": {
+  "fix": {
+   "answer": "b",
+   "theme": "Political Theory & Concepts",
+   "explanation": "A constitutional government is a limited government: the constitution places effective restrictions on the authority of the State in order to protect individual liberty. Restrictions on liberty in the interest of State authority describe an authoritarian rather than a constitutional order."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 mirrors statement 2 with the direction reversed. Students who think of 'reasonable restrictions' under Art. 19 may tick 1. Constitutionalism limits the State, not the individual.",
+   "concept": "Constitutional government = limited government (see POL-U1-003, U1-008, U1-012).",
+   "approach": "Mirror statements: exactly one is right, and the principle decides it.",
+   "tip": "This idea has been asked about five times (2014, 2020, 2021, 2023). It is the most repeated concept in UPSC political theory."
+  }
+ },
+ "POL-U6-029": {
+  "fix": {
+   "answer": "b",
+   "explanation": "The Estimates Committee is the largest committee of Parliament, with 30 members, all from the Lok Sabha. The Public Accounts Committee and the Committee on Public Undertakings have 22 members each (15 from Lok Sabha and 7 from Rajya Sabha)."
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The PAC is the most famous and powerful financial committee, so people assume it's the largest. Size isn't importance: Estimates has 30, PAC 22, COPU 22.",
+   "concept": "Estimates: 30 (all LS), Chairman appointed by the Speaker from the ruling party. PAC: 22 (15 LS + 7 RS), Chairman from the opposition by convention since 1967. COPU: 22.",
+   "approach": "Recall member counts: 30 vs 22.",
+   "tip": "The Estimates Committee is called a 'continuous economy committee'."
+  }
+ },
+ "POL-U6-030": {
+  "fix": {
+   "theme": "Sessions, Motions & Procedures"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Students expect such an important mechanism to be in the Constitution. Only collective responsibility (Art. 75(3)) is; the no-confidence motion lives in Lok Sabha Rule 198. Statement 2 is a true 'only'.",
+   "concept": "No-confidence needs the support of 50 members to be admitted, no reasons need be stated, and it applies only in the LS. Confidence motions are moved by the government.",
+   "approach": "Many parliamentary devices are in the Rules, not the Constitution: no-confidence, zero hour, calling attention, short-duration discussion.",
+   "tip": "Zero Hour isn't even in the Rules. It is an Indian parliamentary innovation (1962)."
+  }
+ },
+ "POL-U6-031": {
+  "fix": {
+   "theme": "PM & Council of Ministers",
+   "stem": "Consider the following statements:\n1. The Council of Ministers in the Centre shall be collectively responsible to the Parliament.\n2. The Union Ministers shall hold the office during the pleasure of the President of India.\n3. The Prime Minister shall communicate to the President about the proposals for legislation.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 swaps 'House of the People' for 'Parliament'. Collective responsibility is to the Lok Sabha alone (Art. 75(3)). It's a one-word substitution that most readers skim past.",
+   "concept": "Art. 75(2): ministers hold office during the President's pleasure. Art. 78(a): the PM communicates all decisions of the CoM on administration and proposals for legislation to the President.",
+   "approach": "Watch the substitution of 'Parliament' for 'Lok Sabha'. They are not interchangeable.",
+   "tip": "Same trap shape as POL-U6-011 (exclusive LS powers)."
+  }
+ },
+ "POL-U6-032": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The question is phrased like a NOT question but isn't one. (c) 'Finance Minister resigns' tempts as an individual-accountability reflex. The budget is a confidence matter: its defeat equals loss of confidence, so the whole Council resigns.",
+   "concept": "Defeat on a Money Bill, a cut motion or the budget is treated as a no-confidence vote, with collective resignation.",
+   "approach": "Collective responsibility means collective consequences.",
+   "tip": "Cut motions: policy cut (Re 1), economy cut, token cut (Rs 100). Their passage means loss of confidence."
+  },
+  "fix": {
+   "year": 2011,
+   "examTag": "UPSC CSE Pre 2011"
+  }
+ },
+ "POL-U6-033": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Constitution Amendment Bills feel 'big enough' for joint sittings. Art. 368 requires each House separately, with no joint sitting. Money Bills don't need one because the LS prevails.",
+   "concept": "Joint sitting (Art. 108): ordinary bills and financial bills only. Three held: Dowry Prohibition 1961, Banking Service Commission Repeal 1978, POTA 2002.",
+   "approach": "Ask which bills can actually deadlock. Ordinary and financial bills only.",
+   "tip": "Same 'no joint sitting for amendment bills' fact in POL-U2-007."
+  },
+  "fix": {
+   "year": 2012,
+   "examTag": "UPSC CSE Pre 2012"
+  }
+ },
+ "POL-U6-034": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Revenue and Expenditure sound budget-related, and DEA's name is less intuitive. The Budget Division sits in DEA.",
+   "concept": "DEA (Budget Division) prepares the Union Budget and budgets for States under President's rule and for UTs with legislatures.",
+   "approach": "Remember: Budget = DEA.",
+   "tip": "Same fact tested again in 2015 (POL-U6-027)."
+  }
+ },
+ "POL-U6-035": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "(a) 'no role in the creation' sounds false to people who think of Parliament as all-powerful over money. It's true because the executive prepares the budget. (b) is the false one: charged expenditure is discussable but not votable (Art. 113(1)).",
+   "concept": "Charged expenditure covers the President's emoluments, Speaker/Chairman salaries, judges' salaries, CAG, debt charges and court decrees. It is non-votable.",
+   "approach": "In a NOT question, find the statement that contradicts a known rule. 'Charged' means non-votable.",
+   "tip": "Charged ≠ secret: Parliament discusses charged expenditure but can't vote on it."
+  }
+ },
+ "POL-U6-036": {
+  "fix": {
+   "stem": "In India Lok Sabha Speaker is-",
+   "options": {
+    "a": "Nominated",
+    "b": "Chosen",
+    "c": "Elected",
+    "d": "Appointed"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "A pure wording trap. 'Elected' is the everyday answer and is tempting, but Art. 93 says the House 'shall… choose two members… to be respectively Speaker and Deputy Speaker'. The key follows the constitutional verb.",
+   "concept": "Art. 93 (LS) and Art. 178 (State Assembly) use 'choose'. In practice it's an election by the House.",
+   "approach": "When two options are near-synonyms, the question tests exact constitutional vocabulary.",
+   "tip": "Know the verbs: President 'elected' (Art. 54), Speaker 'chosen' (Art. 93), PM 'appointed' (Art. 75), Governor 'appointed' (Art. 155)."
+  }
+ },
+ "POL-U6-037": {
+  "fix": {
+   "exam": "UPSC CSE",
+   "examTag": "UPSC CSE Pre 2008",
+   "year": 2008,
+   "theme": "State Legislature",
+   "stem": "Consider the following statements:\nThe Constitution of India provides that-\n1. The Legislative Assembly of each State shall consist of not more than 450 members chosen by direct election from territorial constituencies in the State.\n2. A person shall not be qualified to be chosen to fill a seat in the Legislative Assembly of a State if he/she is less than 25 years of age.\nWhich of the statements given above is/are correct?",
+   "options": {
+    "d": "Neither 1 nor 2"
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The number 450 is fabricated but close. The real cap is 500 (min 60) under Art. 170. A plausible-but-wrong number is a standard falsifier.",
+   "concept": "Art. 170: 60-500 members (exceptions: Sikkim, Goa, Mizoram). Art. 173: minimum age 25 for the Assembly, 30 for the Council.",
+   "approach": "Memorise exact constitutional numbers. UPSC changes them slightly.",
+   "tip": "Number set: LS 550 (530+20, the Anglo-Indian 2 removed), RS 250 (238+12), Assembly 60-500, Council ≤1/3 and ≥40."
+  }
+ },
+ "POL-U6-038": {
+  "fix": {
+   "theme": "Parliamentary Committees",
+   "stem": "Consider the following statements:\n1. The Chairman of the Committee on Public Accounts is appointed by the Speaker of the Lok Sabha.\n2. The Committee on Public Accounts comprises Members of Lok Sabha, Members of Rajya Sabha and a few eminent persons of industry and trade.\nWhich of the statement(s) given above is/are correct?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 adds outside experts. Parliamentary committees have only MPs; experts may be heard as witnesses but are never members.",
+   "concept": "PAC: 15 LS + 7 RS, elected annually by STV. The Chairman is appointed by the Speaker (an opposition member by convention). It examines the CAG's audit reports.",
+   "approach": "'Eminent persons' in a parliamentary committee is the giveaway.",
+   "tip": "Ministers can't be members of financial committees."
+  }
+ },
+ "POL-U6-039": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Every statement contains a checkable detail (article, year, bill). Statement 3's 'Banking Service Commission (Repeal) Bill' sounds obscure enough to be made up, but it was the real second joint sitting (1978).",
+   "concept": "Joint sittings: 1961 Dowry Prohibition; 1978 Banking Service Commission (Repeal); 2002 Prevention of Terrorism (POTA).",
+   "approach": "Obscure ≠ false. Verify against what you know rather than how familiar it sounds.",
+   "tip": "Only three joint sittings in 75 years. A complete, memorisable list."
+  }
+ },
+ "POL-U6-040": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The 42nd Amendment froze seats until 2001 (later extended to 2026 by the 84th), so (d) tempts anyone who links '42nd' with Lok Sabha seats. Raising the number was the 7th (1956) and 31st (1973).",
+   "concept": "7th Amendment: states reorganised and LS composition revised. 31st: maximum from States raised from 500 to 525. 42nd: freeze on seat allocation.",
+   "approach": "'Raising the number' versus 'freezing the allocation' are different amendments.",
+   "tip": "Seat freeze: 42nd (till 2001), 84th (till 2026), so delimitation after the first census post-2026."
+  }
+ },
+ "POL-U6-041": {
+  "fix": {
+   "stem": "Consider the following statements:\n1. While members of the Rajya Sabha are associated with Committees on Public Accounts and Public Undertakings, members of Committee on Estimates are drawn entirely from Lok Sabha.\n2. The Ministry of Parliamentary Affairs works under the overall direction of the Cabinet Committee on Parliamentary Affairs.\n3. The Minister of Parliamentary Affairs nominates members of Parliament on Committees, Councils, Boards and Commissions, etc. set up by the Government of India in various ministries.\nWhich of these statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 3 sounds like an overreach of a minister's role, but nominating MPs to government bodies is actually one of the Ministry of Parliamentary Affairs' listed functions.",
+   "concept": "Estimates: all LS. PAC and COPU: LS + RS. MoPA functions: coordination of Parliament business, whips, nominations of MPs to government bodies, and the youth parliament scheme.",
+   "approach": "When all statements describe ordinary administrative functions without absolutes, they are likely true.",
+   "tip": "Same Estimates/PAC/COPU composition fact as POL-U6-029."
+  }
+ },
+ "POL-U6-042": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) 'under any circumstances' is the absolute that fails. (b) and (d) give wrong durations. During a national emergency the LS term can be extended by one year at a time, and by no more than six months after the emergency ends.",
+   "concept": "Art. 83(2) proviso. Under the 42nd Amendment (1976) the LS term became six years; the 44th restored five.",
+   "approach": "Remember the 1-year/6-month pair.",
+   "tip": "The 5th Lok Sabha (1971-77) was extended during the Emergency, the only instance."
+  }
+ },
+ "POL-U6-043": {
+  "fix": {
+   "theme": "Schedules, Parts & Sources",
+   "options": {
+    "d": "It allocates seats in the Council of States."
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Neighbouring-schedule decoys: Seventh (powers), Eighth (languages), Fifth/Sixth (tribal areas).",
+   "concept": "Fourth Schedule: allocation of Rajya Sabha seats to States and UTs, broadly by population.",
+   "approach": "Schedule-number recall (see POL-U1-021 for the full list).",
+   "tip": "The Fourth Schedule is amended when States are created (Art. 4). See POL-U1-031."
+  }
+ },
+ "POL-U6-044": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(b) Advisory Committees of ministries (consultative committees) are informal and advisory; they don't exercise control. (d) Parliament doesn't issue writs, courts do.",
+   "concept": "Parliamentary control over administration: committees (financial and DRSCs), questions, motions, debates, and the CAG via the PAC.",
+   "approach": "'Control' requires a formal, ongoing mechanism, which is the committee system.",
+   "tip": "DRSCs (since 1993, 24 committees) examine Demands for Grants and bills."
+  }
+ },
+ "POL-U6-045": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Crossing the floor' (passing between the member speaking and the Chair, or changing sides) and 'interpellation' (a formal question to a minister) are real parliamentary terms used as decoys.",
+   "concept": "Yielding the floor: a member gives way so another can speak, on the Speaker's direction or voluntarily.",
+   "approach": "Pure vocabulary. Know the 10-12 parliamentary terms in standard texts.",
+   "tip": "Others: guillotine, kangaroo closure, half-an-hour discussion, point of order, lame-duck session."
+  }
+ },
+ "POL-U6-046": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 is the trap for people who know Art. 79 well: they reason 'the President is part of Parliament, so he must be a member'. Art. 59(1) explicitly says the President shall not be a member of either House. Both statements are stated in the Constitution, and the apparent contradiction makes people pick one.",
+   "concept": "Art. 79: Parliament = President + two Houses. Art. 59(1): the President is not a member of either House; if a member is elected, the seat is vacated.",
+   "approach": "'Part of Parliament' ≠ 'member of a House'.",
+   "tip": "Same for Governors and the State legislature (Arts. 158(1), 168)."
+  }
+ },
+ "POL-U6-047": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Maharashtra, Bihar and Karnataka do have Councils. Madhya Pradesh was authorised by the 7th Amendment (Art. 168(1)) but never created one. The trap is knowing the Constitution's list versus reality.",
+   "concept": "Art. 168(1) originally named States with Councils, and the 7th Amendment (1956) included MP. It was never operationalised.",
+   "approach": "Eliminate the States you know have Councils.",
+   "tip": "Councils were created or abolished: AP (abolished 1985, revived 2007), J&K (abolished 2019), Tamil Nadu (abolished 1986)."
+  }
+ },
+ "POL-U6-048": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Elected MPs vote in the RS? No. RS members are elected by MLAs. (a) and (b) are distractors from the presidential electoral college.",
+   "concept": "MLAs vote in LS elections as ordinary citizens and elect RS members (Art. 80(4)). That gives them a role in both.",
+   "approach": "Think of MLAs as both voters and electors.",
+   "tip": "MLAs also elect the President (but not the VP) and MLCs (one-third)."
+  }
+ },
+ "POL-U6-049": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) borrows 'pleasure of the President' (for ministers/Governors). (b) borrows the six-month rule for ministers. (c) contradicts Art. 94 (the Speaker continues after dissolution).",
+   "concept": "Art. 94: the Speaker resigns to the Deputy Speaker and is removed by an effective majority.",
+   "approach": "Each wrong option imports a rule from another office. Spot the borrowed rule.",
+   "tip": "Resignation chain: see POL-U5-021."
+  }
+ }
+}

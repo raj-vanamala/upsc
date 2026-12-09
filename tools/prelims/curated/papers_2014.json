@@ -1,0 +1,462 @@
+{
+ "PYQ-2014-Q008": {
+  "subject": "Art & Culture",
+  "theme": "Literature, Languages & Scripts",
+  "stem": "Consider the following languages:\n1. Gujarati\n2. Kannada\n3. Telugu\nWhich of the above has/have been declared as 'Classical Language/Languages' by the Government?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Kannada and Telugu were declared classical languages in 2008. Gujarati is not a classical language.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. Gujarati's literature doesn't meet the antiquity criterion.",
+   "concept": "See PYQ-2015-Q075 for the full list (11 languages since 2024).",
+   "approach": "Drop Gujarati. Answer (c).",
+   "tip": "Classical languages by year: 2004, 2005, 2008, 2013, 2014, 2024."
+  }
+ },
+ "PYQ-2014-Q009": {
+  "subject": "Geography",
+  "theme": "Natural Vegetation, Forests & Protected Areas",
+  "stem": "Consider the following pairs:\n1. Dampa Tiger Reserve : Mizoram\n2. Gumti Wildlife Sanctuary : Sikkim\n3. Saramati Peak : Nagaland\nWhich of the above pairs is/are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "explanation": "Dampa Tiger Reserve is in Mizoram. Gumti Wildlife Sanctuary is in Tripura, not Sikkim. Saramati (3,826 m) is Nagaland's highest peak, on the Myanmar border.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "All three are NE locations. Gumti is the one placed in the wrong NE state.",
+   "concept": "NE protected areas: Dampa (Mizoram), Namdapha (Arunachal), Nokrek (Meghalaya), Keibul Lamjao (Manipur).",
+   "approach": "Gumti is the Tripura river and dam. Answer (c).",
+   "tip": "Learn the highest peak of each NE state."
+  }
+ },
+ "PYQ-2014-Q011": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "With reference to a grouping of countries known as BRICS, consider the following statements:\n1. The First Summit of BRICS was held in Rio de Janeiro in 2009.\n2. South Africa was the last to join the BRICS grouping.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "The first BRIC summit was held in Yekaterinburg, Russia (2009). South Africa joined in 2010-11, making BRICS. In 2014 it was the last to join; Egypt, Ethiopia, Iran and the UAE joined in 2024 and Indonesia in 2025.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Rio sounds right because Brazil is a founder.",
+   "concept": "BRICS summits rotate. See PYQ-2025-Q097 (the expansion).",
+   "approach": "First summit in Russia. Answer (b).",
+   "tip": "'Last to join' depends on the year. Answer by the question's year."
+  }
+ },
+ "PYQ-2014-Q017": {
+  "subject": "Environment & Ecology",
+  "theme": "Species, Fauna & Flora",
+  "stem": "Consider the following:\n1. Bats\n2. Bears\n3. Rodents\nThe phenomenon of hibernation can be observed in which of the above kinds of animals?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1, 2 and 3",
+   "d": "Hibernation cannot be observed in any of the above"
+  },
+  "answer": "c",
+  "explanation": "Many bats, bears (a form of torpor or winter sleep) and rodents (ground squirrels, marmots, dormice) hibernate or enter deep torpor in winter.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Some argue bears only 'den' and don't truly hibernate, but in general usage all three hibernate.",
+   "concept": "Hibernation (winter) vs aestivation (summer: snails, lungfish).",
+   "approach": "All three, so (c).",
+   "tip": "Know examples of hibernators and aestivators."
+  }
+ },
+ "PYQ-2014-Q019": {
+  "subject": "Environment & Ecology",
+  "theme": "Ecosystems, Food Chains & Ecological Concepts",
+  "stem": "Which of the following adds/add carbon dioxide to the carbon cycle on the planet Earth?\n1. Volcanic action\n2. Respiration\n3. Photosynthesis\n4. Decay of organic matter\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "explanation": "Volcanic outgassing, respiration and decomposition release CO2. Photosynthesis removes CO2 from the atmosphere.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Photosynthesis is part of the carbon cycle but takes CO2 out.",
+   "concept": "Carbon sources (respiration, decay, combustion, volcanism) and sinks (photosynthesis, ocean uptake, sedimentation).",
+   "approach": "Drop photosynthesis. Answer (c).",
+   "tip": "Read the direction: 'adds' vs 'removes'."
+  }
+ },
+ "PYQ-2014-Q024": {
+  "subject": "Environment & Ecology",
+  "theme": "Air Pollution & Pollutants",
+  "stem": "Which of the following are some important pollutants released by steel industry in India?\n1. Oxides of sulphur\n2. Oxides of nitrogen\n3. Carbon monoxide\n4. Carbon dioxide\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1, 3 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "Integrated steel plants (coke ovens, blast furnaces, sinter plants) emit SOx, NOx, CO, CO2 and particulates. Steel is one of the most carbon-intensive industries.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None. All four come from combustion and reduction processes.",
+   "concept": "Green steel: hydrogen-based DRI, the Green Steel taxonomy (2024).",
+   "approach": "Coal plus iron-ore reduction produces all four.",
+   "tip": "Coal-based industries emit the full set of combustion gases."
+  }
+ },
+ "PYQ-2014-Q026": {
+  "subject": "Environment & Ecology",
+  "theme": "Species, Fauna & Flora",
+  "stem": "Every year, a month long ecologically important campaign/festival is held during which certain communities/tribes plant saplings of fruit-bearing trees. Which of the following are such communities/tribes?",
+  "options": {
+   "a": "Bhutia and Lepcha",
+   "b": "Gond and Korku",
+   "c": "Irula and Toda",
+   "d": "Sahariya and Agariya"
+  },
+  "answer": "b",
+  "explanation": "The Gond and Korku tribes of central India (Madhya Pradesh, Maharashtra) hold a month-long tree-planting festival in which saplings of fruit-bearing trees are planted. UPSC's key gives (b).",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "All four are real tribal pairs, and the festival is obscure.",
+   "concept": "Tribal ecological traditions: sacred groves (devrai, orans), the Bishnoi tradition, tree-planting festivals.",
+   "approach": "Central Indian forest tribes are the most likely. Accept the key.",
+   "tip": "Low-yield recall. Don't spend time here."
+  }
+ },
+ "PYQ-2014-Q027": {
+  "subject": "Economy",
+  "theme": "Taxation & GST",
+  "stem": "The sales tax you pay while purchasing a toothpaste is a",
+  "options": {
+   "a": "tax imposed by the Central Government",
+   "b": "tax imposed by the Central Government but collected by the State Government",
+   "c": "tax imposed by the State Government but collected by the Central Government",
+   "d": "tax imposed and collected by the State Government"
+  },
+  "answer": "d",
+  "explanation": "Before GST (2017), sales tax and VAT on intra-state sales was a State subject (Entry 54, List II), imposed and collected by States. GST has since subsumed it: CGST and SGST are levied concurrently on intra-state supply.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Answer by 2014. Today it would be GST (CGST plus SGST).",
+   "concept": "Pre-GST: CST (inter-state, levied by the Centre, collected and kept by States), VAT (intra-state, States).",
+   "approach": "In 2014 sales tax was a State tax.",
+   "tip": "Know which taxes GST subsumed."
+  }
+ },
+ "PYQ-2014-Q034": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Recently, a series of uprisings of people referred to as 'Arab Spring' originally started from",
+  "options": {
+   "a": "Egypt",
+   "b": "Lebanon",
+   "c": "Syria",
+   "d": "Tunisia"
+  },
+  "answer": "d",
+  "explanation": "The Arab Spring began in Tunisia (December 2010) after street vendor Mohamed Bouazizi's self-immolation, toppling Ben Ali. It spread to Egypt, Libya, Yemen, Syria and Bahrain.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Egypt's Tahrir Square protests are the iconic image.",
+   "concept": "Tunisia is the 'Jasmine Revolution'. Tunisia is again in the news for democratic backsliding (PYQ-2022-Q087).",
+   "approach": "Direct recall.",
+   "tip": "Origins of movements are a favourite one-liner."
+  }
+ },
+ "PYQ-2014-Q035": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Organisations & Groupings",
+  "stem": "Consider the following countries:\n1. Denmark\n2. Japan\n3. Russian Federation\n4. United Kingdom\n5. United States of America\nWhich of the above are the members of the Arctic Council?",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "2, 3 and 4",
+   "c": "1, 4 and 5",
+   "d": "1, 3 and 5"
+  },
+  "answer": "d",
+  "explanation": "Arctic Council members (1996, Ottawa Declaration): Canada, Denmark (through Greenland), Finland, Iceland, Norway, Russia, Sweden and the USA. Japan, the UK, India and China are observers.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The UK and Japan are active Arctic stakeholders, but only as observers.",
+   "concept": "India has been an observer since 2013. Himadri station in Svalbard. Arctic Policy 2022.",
+   "approach": "Members are the eight states with Arctic territory.",
+   "tip": "Arctic Council: 8 members and 13 observers, including India."
+  }
+ },
+ "PYQ-2014-Q036": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Consider the following pairs:\nRegion often in news : Country\n1. Chechnya : Russian Federation\n2. Darfur : Mali\n3. Swat Valley : Iraq\nWhich of the above pairs is/are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "Chechnya is a Russian republic (separatist wars). Darfur is in western Sudan (the genocide since 2003), not Mali. Swat Valley is in Pakistan's Khyber Pakhtunkhwa (Taliban, Malala Yousafzai), not Iraq.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Darfur and Mali are both Sahel conflict zones.",
+   "concept": "Region-country pairs: see the 2018-2023 versions of this question type.",
+   "approach": "Only Chechnya is right. Answer (a).",
+   "tip": "The pattern recurs every few years."
+  }
+ },
+ "PYQ-2014-Q038": {
+  "subject": "Economy",
+  "theme": "Infrastructure, Energy & Transport",
+  "stem": "With reference to two non-conventional energy sources called 'coalbed methane' and 'shale gas', consider the following statements:\n1. Coalbed methane is the pure methane gas extracted from coal seams, while shale gas is a mixture of propane and butane only that can be extracted from fine-grained sedimentary rocks.\n2. In India abundant coalbed methane sources exist, but so far no shale gas sources have been found.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "explanation": "Shale gas is mostly methane (natural gas trapped in shale), not a propane-butane mixture (which is LPG). India has identified shale gas prospects in Cambay, KG, Cauvery and Damodar basins (see GEO-U5-026 and GEO-U6-018), so 2 is wrong too.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Propane and butane only' confuses shale gas with LPG.",
+   "concept": "Unconventional gas: CBM (Jharia, Raniganj), shale gas (fracking), gas hydrates (KG basin).",
+   "approach": "Both statements contain clear errors. Neither.",
+   "tip": "Shale gas is natural gas (methane) from a different rock."
+  }
+ },
+ "PYQ-2014-Q042": {
+  "subject": "Geography",
+  "theme": "Soils of India",
+  "stem": "In India, the problem of soil erosion is associated with which of the following?\n1. Terrace cultivation\n2. Deforestation\n3. Tropical climate\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "Deforestation is a major cause of soil erosion. Terrace cultivation is a soil-conservation method. UPSC's key treats 'tropical climate' as not a cause in itself, so only 2.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Terrace farming is linked to hills, which are linked to erosion, but terraces prevent erosion.",
+   "concept": "Conservation measures: terracing, contour ploughing, strip cropping, shelter belts (see GEO-U5-052).",
+   "approach": "Drop terracing. The key keeps only deforestation.",
+   "tip": "Treat conservation methods as remedies, not causes."
+  }
+ },
+ "PYQ-2014-Q044": {
+  "subject": "Art & Culture",
+  "theme": "Temple Architecture & Sculpture",
+  "stem": "With reference to the cultural history of India, the term 'Panchayatan' refers to",
+  "options": {
+   "a": "an assembly of village elders",
+   "b": "a religious sect",
+   "c": "a style of temple construction",
+   "d": "an administrative functionary"
+  },
+  "answer": "c",
+  "explanation": "Panchayatana is a temple plan with a main shrine surrounded by four subsidiary shrines at the corners (five shrines in all), for example the Dashavatara temple at Deogarh and the Kandariya Mahadev at Khajuraho.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Panchayat' suggests village assemblies.",
+   "concept": "Nagara temple features: shikhara, mandapa, garbhagriha, panchayatana layout.",
+   "approach": "Panch (five) plus ayatana (shrines) gives a temple layout.",
+   "tip": "Decode the Sanskrit roots of architectural terms."
+  }
+ },
+ "PYQ-2014-Q047": {
+  "subject": "Art & Culture",
+  "theme": "Indian Philosophical Schools",
+  "stem": "Which one of the following pairs does not form part of the six systems of Indian Philosophy?",
+  "options": {
+   "a": "Mimamsa and Vedanta",
+   "b": "Nyaya and Vaisheshika",
+   "c": "Lokayata and Kapalika",
+   "d": "Sankhya and Yoga"
+  },
+  "answer": "c",
+  "explanation": "The six orthodox (astika) darshanas are Nyaya, Vaisheshika, Sankhya, Yoga, Mimamsa and Vedanta. Lokayata (Charvaka, materialist) is heterodox, and Kapalika is a Shaiva ascetic sect.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Orthodox schools come in pairs: Nyaya-Vaisheshika, Sankhya-Yoga, Mimamsa-Vedanta. Heterodox: Charvaka, Buddhism, Jainism, Ajivika.",
+   "approach": "Pick the pair not in the six.",
+   "tip": "Learn the founders: Gautama (Nyaya), Kanada (Vaisheshika), Kapila (Sankhya), Patanjali (Yoga), Jaimini (Mimamsa), Badarayana (Vedanta)."
+  }
+ },
+ "PYQ-2014-Q050": {
+  "subject": "Environment & Ecology",
+  "theme": "Protected Areas, National Parks & Reserves",
+  "stem": "The most important strategy for the conservation of biodiversity together with traditional human life is the establishment of",
+  "options": {
+   "a": "biosphere reserves",
+   "b": "botanical gardens",
+   "c": "national parks",
+   "d": "wildlife sanctuaries"
+  },
+  "answer": "a",
+  "explanation": "Biosphere reserves (UNESCO Man and the Biosphere) combine a protected core, a buffer zone where limited human use is allowed, and a transition zone with settlements. They integrate conservation with traditional livelihoods.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "National parks are the strongest protection but exclude human activity.",
+   "concept": "India has 18 biosphere reserves, 12 of them in UNESCO's MAB network.",
+   "approach": "'Together with human life' means biosphere reserves.",
+   "tip": "Core, buffer and transition zones: know their permitted uses."
+  }
+ },
+ "PYQ-2014-Q057": {
+  "subject": "Economy",
+  "theme": "Planning, NITI Aayog & Growth Models",
+  "stem": "Which of the following are associated with 'Planning' in India?\n1. The Finance Commission\n2. The National Development Council\n3. The Union Ministry of Rural Development\n4. The Union Ministry of Urban Development\n5. The Parliament\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1, 2 and 5 only",
+   "b": "1, 3 and 4 only",
+   "c": "2 and 5 only",
+   "d": "1, 2, 3, 4 and 5"
+  },
+  "answer": "c",
+  "explanation": "The National Development Council approved Five Year Plans, and Parliament debated and approved them, giving them legitimacy. The Finance Commission deals with tax devolution, not planning. UPSC's key treats the ministries as implementers, not as planning bodies.",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Ministries prepare sectoral plans, so you might include them. The key focuses on the formal approval chain.",
+   "concept": "Plan process (before 2014): the Planning Commission drafted it, the Cabinet considered it, the NDC approved it, and Parliament adopted it.",
+   "approach": "Keep the plan-approving bodies: the NDC and Parliament. Answer (c).",
+   "tip": "The NDC was dissolved along with the Planning Commission. NITI's Governing Council replaced it."
+  }
+ },
+ "PYQ-2014-Q071": {
+  "subject": "Polity",
+  "theme": "Supreme Court",
+  "stem": "The power of the Supreme Court of India to decide disputes between the Centre and the States falls under its",
+  "options": {
+   "a": "advisory jurisdiction",
+   "b": "appellate jurisdiction",
+   "c": "original jurisdiction",
+   "d": "writ jurisdiction"
+  },
+  "answer": "c",
+  "explanation": "Article 131 gives the Supreme Court exclusive original jurisdiction over disputes between the Centre and States or between States.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Supreme Court jurisdictions: original (Article 131), writ (Article 32), appellate (Articles 132-136), advisory (Article 143).",
+   "approach": "Direct recall.",
+   "tip": "Match each jurisdiction to its Article."
+  }
+ },
+ "PYQ-2014-Q090": {
+  "subject": "Ancient & Medieval History",
+  "theme": "Bhakti & Sufi Movements",
+  "stem": "Consider the following statements:\n1. 'Bijak' is a composition of the teachings of Saint Dadu Dayal.\n2. The Philosophy of Pushti Marg was propounded by Madhvacharya.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "explanation": "The Bijak is the compilation of Kabir's teachings (Kabir Panth); Dadu Dayal's sayings are the Dadu Vani. Pushti Marg (path of grace) was founded by Vallabhacharya; Madhvacharya taught Dvaita.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Both are name swaps among Bhakti saints.",
+   "concept": "Saint-work pairs: Kabir (Bijak), Tulsidas (Ramcharitmanas), Surdas (Sursagar), Vallabha (Pushti Marg), Madhva (Dvaita), Ramanuja (Vishishtadvaita).",
+   "approach": "Both swapped. Neither.",
+   "tip": "Bhakti saint-philosophy-work tables are worth memorising."
+  }
+ },
+ "PYQ-2014-Q092": {
+  "subject": "Modern History",
+  "theme": "Revolt of 1857",
+  "stem": "What was/were the object/objects of Queen Victoria's Proclamation (1858)?\n1. To disclaim any intention to annex Indian States\n2. To place the Indian administration under the British Crown\n3. To regulate East India Company's trade with India\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "explanation": "The Queen's Proclamation (1 November 1858, read at Allahabad) transferred India from the Company to the Crown, disclaimed further annexations (ending the Doctrine of Lapse), and promised religious tolerance and equal opportunity. The Company's trade had already ended in 1833.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "3 revives the Company's trade, which ended in 1833 and was irrelevant after 1858.",
+   "concept": "Government of India Act 1858: Secretary of State for India, the Viceroy title.",
+   "approach": "The Company was abolished, so drop 3. Answer (a).",
+   "tip": "1858: the Crown takes over, with no further annexations."
+  }
+ },
+ "PYQ-2014-Q025": {
+  "subject": "Ancient & Medieval History",
+  "theme": "Mahajanapadas & Magadha",
+  "stem": "Which of the following Kingdoms were associated with the life of the Buddha?\n1. Avanti\n2. Gandhara\n3. Kosala\n4. Magadha\nSelect the correct answer using the code given below.",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "2 and 4",
+   "c": "3 and 4 only",
+   "d": "1, 3 and 4"
+  },
+  "answer": "d",
+  "explanation": "The Buddha's life was centred on Magadha (Bodh Gaya, Rajagriha, King Bimbisara) and Kosala (Shravasti, King Prasenajit). Avanti (Ujjain, King Pradyota) had links through his disciple Mahakaccana. Gandhara in the far north-west had no direct role in his life. UPSC asked this again in 2015 with a different option order (ANC-U7-016).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Gandhara is famous for Buddhist art, but that came centuries later (the Kushana period).",
+   "concept": "Kingdoms in the Buddha's time: Magadha, Kosala, Vatsa, Avanti. Gandhara art dates from the 1st-5th century AD.",
+   "approach": "Drop Gandhara. The only option with 1, 3 and 4 is (d).",
+   "tip": "Buddhist art centres (Gandhara, Mathura) are not the same as places in the Buddha's life."
+  }
+ },
+ "PYQ-2014-Q055": {
+  "subject": "Polity",
+  "theme": "Directive Principles (DPSP)",
+  "stem": "In the Constitution of India, promotion of international peace and security is included in the",
+  "options": {
+   "a": "Preamble to the Constitution",
+   "b": "Directive Principles of State Policy",
+   "c": "Fundamental Duties",
+   "d": "Ninth Schedule"
+  },
+  "answer": "b",
+  "explanation": "Article 51 (a DPSP) directs the State to promote international peace and security, maintain just and honourable relations between nations, and respect international law.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The Preamble mentions sovereignty and fraternity, not world peace.",
+   "concept": "DPSP Article 51.",
+   "approach": "Direct recall.",
+   "tip": "A similar question was asked in 2002 (POL-U2-034)."
+  }
+ },
+ "PYQ-2014-Q075": {
+  "subject": "Polity",
+  "theme": "Supreme Court",
+  "stem": "The power to increase the number of judges in the Supreme Court of India is vested in",
+  "options": {
+   "a": "the President of India",
+   "b": "the Parliament",
+   "c": "the Chief Justice of India",
+   "d": "the Law Commission"
+  },
+  "answer": "b",
+  "explanation": "Article 124(1) lets Parliament change the number of Supreme Court judges by law (the Supreme Court (Number of Judges) Act; 34 including the CJI since 2019).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "The President appoints judges but doesn't fix their number.",
+   "concept": "Article 124 composition; strength raised in 1956, 1960, 1977, 1986, 2008, 2019.",
+   "approach": "Direct recall.",
+   "tip": "Appointment is by the President; strength is set by Parliament."
+  }
+ }
+}

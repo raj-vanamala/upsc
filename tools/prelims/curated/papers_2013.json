@@ -1,0 +1,362 @@
+{
+ "PYQ-2013-Q001": {
+  "subject": "Polity",
+  "theme": "Bills, Budget & Financial Procedure",
+  "stem": "What will follow if a Money Bill is substantially amended by the Rajya Sabha?",
+  "options": {
+   "a": "The Lok Sabha may still proceed with the Bill, accepting or not accepting the recommendations of the Rajya Sabha",
+   "b": "The Lok Sabha cannot consider the Bill further",
+   "c": "The Lok Sabha may send the Bill to the Rajya Sabha for reconsideration",
+   "d": "The President may call a joint sitting for passing the Bill"
+  },
+  "answer": "a",
+  "explanation": "Under Article 109 the Rajya Sabha can only make recommendations on a Money Bill, within 14 days. The Lok Sabha may accept or reject any or all of them, and the Bill is deemed passed by both Houses. There is no joint sitting for Money Bills.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(d) a joint sitting applies to ordinary bills, not Money Bills.",
+   "concept": "Money Bill procedure: certified by the Speaker (Article 110), recommendations only from the Rajya Sabha.",
+   "approach": "Lok Sabha supremacy. Answer (a).",
+   "tip": "See PYQ-2015-Q027 (Rajya Sabha financial powers)."
+  }
+ },
+ "PYQ-2013-Q002": {
+  "subject": "Polity",
+  "theme": "Governor, CM & State Executive",
+  "stem": "Which one of the following statements is correct?",
+  "options": {
+   "a": "In India, the same person cannot be appointed as Governor for two or more States at the same time",
+   "b": "The Judges of the High Court of the States in India are appointed by the Governor of the State just as the Judges of the Supreme Court are appointed by the President",
+   "c": "No procedure has been laid down in the Constitution of India for the removal of a Governor from his/her post",
+   "d": "In the case of a Union Territory having a legislative setup, the Chief Minister is appointed by the Lt. Governor on the basis of majority support"
+  },
+  "answer": "c",
+  "explanation": "The Governor holds office during the President's pleasure (Article 156); the Constitution sets no removal procedure. The 7th Amendment (1956) allows one Governor for two or more states. High Court judges are appointed by the President. A UT Chief Minister (Delhi, Puducherry) is appointed by the President.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Each wrong option has one wrong authority: Governor instead of President, Lt Governor instead of President.",
+   "concept": "Article 155 (appointment), Article 156 (pleasure), Article 217 (HC judges by the President). B.P. Singhal (2010) required reasons for removal.",
+   "approach": "Check each appointing authority. Only (c) holds.",
+   "tip": "Know who appoints whom."
+  }
+ },
+ "PYQ-2013-Q009": {
+  "subject": "Modern History",
+  "theme": "Towards Independence & Partition (1942-47)",
+  "stem": "With reference to Indian History, the Members of the Constituent Assembly from the Provinces were",
+  "options": {
+   "a": "directly elected by the people of those Provinces",
+   "b": "nominated by the Indian National Congress and the Muslim League",
+   "c": "elected by the Provincial Legislative Assemblies",
+   "d": "selected by the Government for their expertise in constitutional matters"
+  },
+  "answer": "c",
+  "explanation": "Under the Cabinet Mission Plan (1946), the 292 provincial members were elected indirectly by the provincial legislative assemblies, through proportional representation by single transferable vote. Princely states' representatives were nominated by their rulers.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) is the common misconception. There was no universal-franchise election.",
+   "concept": "Constituent Assembly: 389 seats (296 British India, 93 princely states). First met 9 December 1946.",
+   "approach": "Indirect election by assemblies. Answer (c).",
+   "tip": "See PYQ-2015-Q051 (Cabinet Mission)."
+  }
+ },
+ "PYQ-2013-Q017": {
+  "subject": "Geography",
+  "theme": "Natural Vegetation, Forests & Protected Areas",
+  "stem": "Consider the following pairs:\n1. Nokrek Biosphere Reserve : Garo Hills\n2. Loktak Lake : Barail Range\n3. Namdapha National Park : Dafla Hills\nWhich of the above pairs is/are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "None"
+  },
+  "answer": "a",
+  "explanation": "Nokrek is in the Garo Hills of Meghalaya. Loktak Lake lies in the Manipur valley, not the Barail Range. Namdapha (Arunachal) lies near the Patkai and Mishmi hills, not the Dafla Hills.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "All are NE features, but two are paired with the wrong hill ranges.",
+   "concept": "See GEO-U5-008 (2022) on Nokrek and GEO-U5-085 on Loktak and phumdis.",
+   "approach": "Nokrek-Garo is sure. Answer (a).",
+   "tip": "NE hill ranges: Garo-Khasi-Jaintia (Meghalaya), Patkai, Naga, Mishmi, Dafla."
+  }
+ },
+ "PYQ-2013-Q019": {
+  "subject": "Polity",
+  "theme": "Statutory & Executive Bodies",
+  "stem": "Which of the following bodies does not/do not find mention in the Constitution?\n1. National Development Council\n2. Planning Commission\n3. Zonal Councils\nSelect the correct answer using the codes given below.",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "The NDC (1952) and the Planning Commission (1950) were set up by executive resolutions. Zonal Councils are statutory bodies under the States Reorganisation Act, 1956. None is mentioned in the Constitution.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Zonal Councils sound constitutional, but they are statutory. The Inter-State Council (Article 263) is the constitutional one.",
+   "concept": "Constitutional vs statutory vs executive bodies.",
+   "approach": "None is in the Constitution. Answer (d).",
+   "tip": "Bodies created by executive resolution: Planning Commission, NDC, NITI Aayog."
+  }
+ },
+ "PYQ-2013-Q023": {
+  "subject": "Environment & Ecology",
+  "theme": "Ecosystems, Food Chains & Ecological Concepts",
+  "stem": "Which one of the following is the correct sequence of ecosystems in the order of decreasing productivity?",
+  "options": {
+   "a": "Oceans, lakes, grasslands, mangroves",
+   "b": "Mangroves, oceans, grasslands, lakes",
+   "c": "Mangroves, grasslands, lakes, oceans",
+   "d": "Oceans, mangroves, lakes, grasslands"
+  },
+  "answer": "c",
+  "explanation": "Net primary productivity per unit area is highest in estuaries, mangroves and reefs, followed by grasslands, lakes and streams. The open ocean has very low productivity per unit area (a nutrient-poor 'desert'), though its total output is large because of its size.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The ocean's huge total productivity makes you rank it high. The question is about productivity per unit area.",
+   "concept": "NPP ranking: tropical rainforest and estuary or reef at the top, open ocean and desert at the bottom.",
+   "approach": "The open ocean is lowest, so it must be last. Answer (c).",
+   "tip": "Productivity per area vs total: a classic ecology trap."
+  }
+ },
+ "PYQ-2013-Q024": {
+  "subject": "Geography",
+  "theme": "Soils of India",
+  "stem": "Contour bunding is a method of soil conservation used in",
+  "options": {
+   "a": "desert margins, liable to strong wind action",
+   "b": "low flat plains, close to stream courses, liable to flooding",
+   "c": "scrublands, liable to spread of weed growth",
+   "d": "None of the above"
+  },
+  "answer": "d",
+  "explanation": "Contour bunding builds earthen embankments along contours on gently sloping land in low-to-moderate rainfall areas, to check runoff and erosion. None of the three situations listed is where it is used.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Each option names a real erosion problem, but bunding is for slopes.",
+   "concept": "Methods by terrain: slopes (contour bunding, terracing), wind (shelter belts), gullies (check dams).",
+   "approach": "'Contour' implies slopes. None of the options mentions slopes, so (d).",
+   "tip": "'None of the above' is valid when every option misplaces the method."
+  }
+ },
+ "PYQ-2013-Q027": {
+  "subject": "Science & Technology",
+  "theme": "Biology: Plants, Animals & Microbes",
+  "stem": "Improper handling and storage of cereal grains and oilseeds result in the production of toxins known as aflatoxins which are not generally destroyed by normal cooking process. Aflatoxins are produced by",
+  "options": {
+   "a": "bacteria",
+   "b": "protozoa",
+   "c": "moulds",
+   "d": "viruses"
+  },
+  "answer": "c",
+  "explanation": "Aflatoxins are produced by Aspergillus flavus and A. parasiticus moulds (fungi) growing on damp groundnuts, maize and grains. They are carcinogenic (liver cancer) and heat-stable.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Food toxins are usually associated with bacteria.",
+   "concept": "Mycotoxins: aflatoxin (Aspergillus), ergot (Claviceps). FSSAI sets aflatoxin limits.",
+   "approach": "'Afla' comes from Aspergillus flavus, a mould.",
+   "tip": "Know the organism behind common food toxins."
+  }
+ },
+ "PYQ-2013-Q049": {
+  "subject": "Environment & Ecology",
+  "theme": "Air Pollution & Pollutants",
+  "stem": "Photochemical smog is a resultant of the reaction among",
+  "options": {
+   "a": "NO2, O3 and peroxyacetyl nitrate in the presence of sunlight",
+   "b": "CO, O2 and peroxyacetyl nitrate in the presence of sunlight",
+   "c": "CO, CO2 and NO2 at low temperature",
+   "d": "high concentration of NO2, O3 and CO in the evening"
+  },
+  "answer": "a",
+  "explanation": "Photochemical (Los Angeles-type) smog forms when NOx and volatile organic compounds react in sunlight to produce ozone, PAN (peroxyacetyl nitrate) and aldehydes. It is a summer, daytime, oxidising smog, unlike London-type sulphurous smog.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(d) 'evening' contradicts the need for sunlight.",
+   "concept": "Classical (London) smog: SO2, smoke, fog, reducing. Photochemical smog: NOx, VOCs, O3, PAN, oxidising.",
+   "approach": "'Photo' means sunlight, and PAN plus O3 points to (a).",
+   "tip": "Know both smog types."
+  }
+ },
+ "PYQ-2013-Q051": {
+  "subject": "Polity",
+  "theme": "Parliamentary Committees",
+  "stem": "Consider the following statements:\nThe Parliamentary Committee on Public Accounts\n1. consists of not more than 25 Members of the Lok Sabha\n2. scrutinizes appropriation and finance accounts of the Government\n3. examines the report of the Comptroller and Auditor General of India\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "The PAC has 22 members (15 from the Lok Sabha and 7 from the Rajya Sabha). It examines the appropriation and finance accounts and the CAG's audit reports. By convention an opposition member chairs it.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'25 members of the Lok Sabha' is a number swap (the Estimates Committee has 30, all from the Lok Sabha).",
+   "concept": "Financial committees: PAC (22), Estimates (30, Lok Sabha only), COPU (22).",
+   "approach": "The PAC has 22 including the Rajya Sabha, so drop 1. Answer (b).",
+   "tip": "Committee sizes: 22, 30, 22."
+  }
+ },
+ "PYQ-2013-Q058": {
+  "subject": "Art & Culture",
+  "theme": "Indian Philosophical Schools",
+  "stem": "With reference to the history of philosophical thought in India, consider the following statements regarding Sankhya school:\n1. Sankhya does not accept the theory of rebirth or transmigration of soul.\n2. Sankhya holds that it is the self-knowledge that leads to liberation and not any exterior influence or agent.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Sankhya (Kapila) is dualist (purusha and prakriti). It accepts rebirth and holds that liberation comes from discriminative knowledge of the self as distinct from matter, not from an external agent or God (classical Sankhya is atheistic).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Sankhya's atheism may make you think it also rejects rebirth.",
+   "concept": "Six darshanas (see PYQ-2014-Q047). Charvaka is the school that rejects rebirth.",
+   "approach": "Only the materialists (Charvaka) deny rebirth, so drop 1. Answer (b).",
+   "tip": "Learn each school's core tenet."
+  }
+ },
+ "PYQ-2013-Q069": {
+  "subject": "Polity",
+  "theme": "Schedules, Parts & Sources",
+  "stem": "Consider the following statements:\n1. National Development Council is an organ of the Planning Commission.\n2. The Economic and Social Planning is kept in the Concurrent List in the Constitution of India.\n3. The Constitution of India prescribes that Panchayats should be assigned the task of preparation of plans for economic development and social justice.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "explanation": "The NDC was an independent body set up by executive resolution (1952), not an organ of the Planning Commission. 'Economic and social planning' is Entry 20 of the Concurrent List. Article 243G mandates that panchayats prepare plans for economic development and social justice.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The NDC and the Planning Commission worked closely, so 'organ' sounds right.",
+   "concept": "Concurrent List Entry 20. Articles 243G and 243W (municipal planning), Article 243ZD (District Planning Committee).",
+   "approach": "Drop 1. Answer (b).",
+   "tip": "See PYQ-2013-Q019 on the NDC's non-constitutional status."
+  }
+ },
+ "PYQ-2013-Q070": {
+  "subject": "Polity",
+  "theme": "Speaker & Presiding Officers",
+  "stem": "Consider the following statements:\n1. The Chairman and the Deputy Chairman of the Rajya Sabha are not the members of that House.\n2. While the nominated members of the two Houses of the Parliament have no voting right in the presidential election, they have the right to vote in the election of the Vice President.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "The Chairman (the Vice-President) is not a member of the Rajya Sabha, but the Deputy Chairman is elected from among its members, so 1 is wrong. Nominated members cannot vote in the presidential election (Article 54) but do vote in the vice-presidential election (Article 66, all members of both Houses).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "1 bundles the Chairman (not a member) with the Deputy Chairman (a member).",
+   "concept": "Electoral colleges: President (elected MPs and MLAs), Vice-President (all MPs, including nominated).",
+   "approach": "Split the bundled claim. Answer (b).",
+   "tip": "Watch for one true and one false item bundled into a single statement."
+  }
+ },
+ "PYQ-2013-Q071": {
+  "subject": "Polity",
+  "theme": "Statutory & Executive Bodies",
+  "stem": "With reference to National Legal Services Authority, consider the following statements:\n1. Its objective is to provide free and competent legal services to the weaker sections of the society on the basis of equal opportunity.\n2. It issues guidelines for the State Legal Services Authorities to implement the legal programmes and schemes throughout the country.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "explanation": "NALSA (Legal Services Authorities Act, 1987; set up 1995) provides free legal aid to weaker sections (Article 39A), organises Lok Adalats and guides State and District Legal Services Authorities. The Chief Justice of India is Patron-in-Chief.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None.",
+   "concept": "Article 39A: equal justice and free legal aid. Lok Adalat awards are final.",
+   "approach": "Both true.",
+   "tip": "Who heads NALSA: the CJI is patron-in-chief, the senior-most SC judge is executive chairman."
+  }
+ },
+ "PYQ-2013-Q077": {
+  "subject": "Geography",
+  "theme": "Industries & Industrial Regions",
+  "stem": "Which one among the following industries is the maximum consumer of water in India?",
+  "options": {
+   "a": "Engineering",
+   "b": "Paper and pulp",
+   "c": "Textiles",
+   "d": "Thermal power"
+  },
+  "answer": "d",
+  "explanation": "Thermal power plants (cooling and condensing) account for the largest share of industrial water use in India, about 80-90% by most estimates. The MoEFCC capped water use by thermal plants in 2015.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Paper and textiles are known as water-intensive per unit of output, but power's sheer scale makes it the largest user.",
+   "concept": "Water stress and coal plants (see PYQ-2023 on thermal plants and seawater use).",
+   "approach": "Scale of consumption: thermal power.",
+   "tip": "Total use vs intensity per unit: read which is asked."
+  }
+ },
+ "PYQ-2013-Q098": {
+  "subject": "Economy",
+  "theme": "Planning, NITI Aayog & Growth Models",
+  "stem": "Who among the following constitute the National Development Council?\n1. The Prime Minister\n2. The Chairman, Finance Commission\n3. Ministers of the Union Cabinet\n4. Chief Ministers of the States\nSelect the correct answer using the codes given below.",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "1, 3 and 4 only",
+   "c": "2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "explanation": "The NDC comprised the PM (chair), all Union Cabinet ministers, Chief Ministers of states and administrators of UTs, and Planning Commission members. The Finance Commission chairman was not a member.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Including the Finance Commission because it is a 'finance' body.",
+   "concept": "The NDC was dissolved along with the Planning Commission. NITI's Governing Council is its successor.",
+   "approach": "Drop the Finance Commission. Answer (b).",
+   "tip": "The Finance Commission is a constitutional body (Article 280) separate from planning."
+  }
+ },
+ "PYQ-2013-Q030": {
+  "subject": "Environment & Ecology",
+  "theme": "Air Pollution & Pollutants",
+  "stem": "Acid rain is caused by the pollution of environment by",
+  "options": {
+   "a": "carbon dioxide and nitrogen",
+   "b": "carbon monoxide and carbon dioxide",
+   "c": "ozone and carbon dioxide",
+   "d": "nitrous oxide and sulphur dioxide"
+  },
+  "answer": "d",
+  "explanation": "Acid rain comes from sulphur dioxide and nitrogen oxides, which form sulphuric and nitric acids in the atmosphere.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "CO2 makes rain mildly acidic, but it isn't the cause of acid rain.",
+   "concept": "SOx and NOx come from coal plants, vehicles and smelters.",
+   "approach": "Direct recall.",
+   "tip": "Acid rain: SO2 plus NOx."
+  }
+ },
+ "PYQ-2013-Q038": {
+  "subject": "Polity",
+  "theme": "Directive Principles (DPSP)",
+  "stem": "According to the Constitution of India, which of the following are fundamental for the governance of the country?",
+  "options": {
+   "a": "Fundamental Rights",
+   "b": "Fundamental Duties",
+   "c": "Directive Principles of State Policy",
+   "d": "Fundamental Rights and Fundamental Duties"
+  },
+  "answer": "c",
+  "explanation": "Article 37 says the Directive Principles are 'fundamental in the governance of the country' and the State shall apply them in making laws, though courts cannot enforce them.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Fundamental' in the names of Rights and Duties tempts (a) or (d).",
+   "concept": "Article 37: non-justiciable but fundamental in governance.",
+   "approach": "Recall Article 37's wording.",
+   "tip": "Quote-to-provision questions: Article 37 is the classic."
+  }
+ }
+}

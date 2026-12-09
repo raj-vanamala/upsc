@@ -1,0 +1,121 @@
+India's defence establishment | President is Supreme Commander (Art. 53(2)); Cabinet Committee on Security takes top decisions
+  Higher command | Who advises and decides
+    President | Supreme Commander of the Armed Forces
+    Cabinet Committee on Security | Chaired by the Prime Minister
+    Nuclear Command Authority | Political Council (Prime Minister) authorises; Executive Council (National Security Adviser) advises
+    Defence Minister | Political head of the Ministry of Defence
+    Chief of Defence Staff | Heads Military Affairs; no operational command over service chiefs
+    Chiefs of Staff Committee | CDS is Permanent Chairman; Army, Navy and Air chiefs are members
+  Ministry of Defence | Five departments
+    Department of Defence | Defence Secretary; policy, budget, Coast Guard, Border Roads
+      Border Roads Organisation | Builds roads in border areas
+      National Cadet Corps | Youth training
+    Department of Military Affairs | CDS is Secretary; armed forces matters and jointness
+    Department of Defence Production | Indigenisation, exports, defence public sector units
+      Older public sector units | HAL, BEL, BEML, BDL, MIDHANI
+      Shipyards | Mazagon Dock (Mumbai), GRSE (Kolkata), Goa Shipyard, Hindustan Shipyard (Visakhapatnam)
+      From the Ordnance Factory Board (2021) | AWEIL, MIL, AVNL, YIL, India Optel, Gliders India, Troop Comforts
+    Department of Defence R&D | DRDO
+    Department of Ex-Servicemen Welfare | Pensions, resettlement, health
+  Indian Army | Land forces; head: Chief of the Army Staff
+    Commands | 6 operational and 1 training
+      @commands:Army
+    Formation ladder | Largest to smallest
+      @ladder
+    Combat arms | Do the fighting
+      Infantry | Basic unit: battalion
+        Regiments | Regimental centre shown for each
+          @regiments
+        Rashtriya Rifles | Counter-insurgency force, Jammu and Kashmir, raised 1990
+        Para (Special Forces) | Army special forces
+      Armoured Corps | Basic unit: regiment; sub-unit: squadron
+        Tanks | T-90 (Bhishma), T-72 (Ajeya), Arjun (indigenous)
+      Mechanised Infantry | BMP-2 (Sarath) infantry combat vehicles
+    Combat support arms | Support the fighting
+      Artillery | Unit: regiment; sub-unit: battery
+        Guns and rockets | K9 Vajra, M777, Dhanush, ATAGS, Pinaka rocket launcher
+      Army Air Defence | Protects against air threats
+      Engineers | Bridges, mines, construction
+      Signals | Communications
+      Army Aviation | Helicopters
+      Intelligence Corps | Military intelligence
+    Services | Logistics and support
+      Army Service Corps | Supplies and transport
+      Ordnance Corps | Stores and ammunition
+      Electronics and Mechanical Engineers | Repair and maintenance
+      Army Medical Corps | Medical care
+      Corps of Military Police | Discipline
+    New formations | Announced from 2025
+      @newf
+    Territorial Army | Part-time volunteer reserve
+  Indian Navy | Sea forces; head: Chief of the Naval Staff
+    Commands | Western and Eastern operational; Southern for training
+      @commands:Navy
+    Fleets | Western Fleet (Mumbai), Eastern Fleet (Visakhapatnam)
+    Surface ships | Largest to smaller
+      Aircraft carriers | INS Vikramaditya (from Russia), INS Vikrant (indigenous, 2022)
+      Destroyers | Visakhapatnam, Kolkata, Delhi and Rajput classes
+      Frigates | Nilgiri (Project 17A), Shivalik, Talwar classes
+      Corvettes | Kamorta (anti-submarine), Kora, Khukri classes
+    Submarines | Two kinds of propulsion
+      Nuclear ballistic missile (SSBN) | INS Arihant, INS Arighaat
+      Conventional (diesel-electric) | Kalvari (Scorpene), Sindhughosh (Kilo), Shishumar (German design) classes
+    Naval aviation | MiG-29K, P-8I maritime patrol, MH-60R helicopters
+    MARCOS | Marine commandos
+    Bases to know | INS Kadamba (Karwar), INS Baaz (Campbell Bay), INS Jatayu (Minicoy)
+  Indian Air Force | Air forces; head: Chief of the Air Staff
+    Commands | 5 operational, plus Training and Maintenance
+      @commands:Air Force
+    Formation ladder | Command > Wing / Station > Squadron > Flight
+    Aircraft | By role
+      Fighters | Su-30MKI, Rafale, Mirage 2000, MiG-29, Jaguar, Tejas (MiG-21 retired in 2025)
+      Transport | C-17, C-130J, Il-76, C-295, An-32, Dornier
+      Helicopters | Apache, Chinook, Mi-17, Prachand (light combat), Dhruv
+      Early warning and refuelling | Phalcon and Netra (airborne early warning), Il-78 (refueller)
+    Air defence systems | S-400, Akash, MR-SAM, SPYDER
+    Garud Commando Force | Air Force special forces
+  Tri-service organisations | Cut across all three services
+    @commands:Tri-service
+    HQ Integrated Defence Staff | Staff support for jointness
+    Defence Cyber Agency | Cyber operations
+    Defence Space Agency | Space operations
+    Armed Forces Special Operations Division | Joint special operations
+    Theatre commands (proposed) | Not notified as per reports of November 2026
+  Missiles | Strategic and tactical
+    Ballistic | Prithvi, Agni series
+    Submarine launched ballistic | K-15, K-4
+    Cruise | BrahMos (India-Russia), Nirbhay
+    Surface to air | Akash, MR-SAM, QRSAM
+    Anti-tank | Nag, HELINA
+    Air to air | Astra
+  Indian Coast Guard | Ministry of Defence; maritime zones; head: Director General
+    Regions and headquarters | Five regions
+      North West | Gandhinagar
+      West | Mumbai
+      East | Chennai
+      North East | Kolkata
+      Andaman and Nicobar | Sri Vijaya Puram
+  Forces under other authorities | Often confused with the Army
+    Home Affairs | Armed police forces and others
+      Assam Rifles | Raised 1835; Myanmar border; Army has operational control
+      Central Reserve Police Force | 1939; internal security; has CoBRA and Rapid Action Force
+      Border Security Force | 1965; Pakistan and Bangladesh borders
+      Indo-Tibetan Border Police | 1962; China border
+      Sashastra Seema Bal | 1963; Nepal and Bhutan borders
+      Central Industrial Security Force | 1969; airports and vital installations
+      National Security Guard | 1984; counter-terror
+      National Disaster Response Force | 2006; disaster response
+    Cabinet Secretariat | Not under Defence or Home
+      Special Protection Group | Prime Minister's security
+      Special Frontier Force | Special unit
+    Railways | Own protection force
+      Railway Protection Force | Railway property and passengers
+  Training institutions | Where officers are trained
+    Joint | NDA (Khadakwasla), Defence Services Staff College (Wellington), National Defence College (New Delhi)
+    Army | Indian Military Academy (Dehradun), Officers Training Academy (Chennai), High Altitude Warfare School (Gulmarg), Counter Insurgency and Jungle Warfare School (Vairengte)
+    Navy | Indian Naval Academy (Ezhimala)
+    Air Force | Air Force Academy (Dundigal)
+  Ranks | Army / Navy / Air Force equivalents
+    @ranks
+  Military exercises | Grouped by partner
+    @exercises

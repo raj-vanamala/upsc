@@ -1,0 +1,282 @@
+{
+ "PYQ-2024-Q012": {
+  "subject": "Geography",
+  "theme": "Atmosphere: Composition & Layers",
+  "stem": "With reference to \"water vapour\", which of the following statements is/are correct?\n1. It is a gas, the amount of which decreases with altitude.\n2. Its percentage is maximum at the poles.\nSelect the answer using the code given below:",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "explanation": "Water vapour is a variable gas, concentrated in the lowest layers, and decreases with altitude. It is highest in warm, humid tropics (up to about 4% by volume) and lowest in cold polar and desert air (under 1%).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 2 reverses the rule. Cold air holds little moisture, so the poles have the least, not the most.",
+   "concept": "NCERT: water vapour varies from about 4% in warm wet tropics to under 1% in dry cold areas, and decreases with height.",
+   "approach": "Warm air holds more vapour, so the poles have the least. Answer 1 only.",
+   "tip": "See GEO-U4-042: moisture capacity rises with temperature."
+  }
+ },
+ "PYQ-2024-Q016": {
+  "subject": "Environment & Ecology",
+  "theme": "Wetlands, Mangroves, Forests & Habitats",
+  "stem": "One of the following regions has the world's largest tropical peatland, which holds about three years worth of global carbon emissions from fossil fuels; and the possible destruction of which can exert detrimental effect on the global climate. Which one of the following denotes that region?",
+  "options": {
+   "a": "Amazon Basin",
+   "b": "Congo Basin",
+   "c": "Kikori Basin",
+   "d": "Rio de la Plata Basin"
+  },
+  "answer": "b",
+  "explanation": "The Cuvette Centrale peatlands of the Congo Basin (Republic of Congo and DRC), mapped in 2017, are the world's largest tropical peatland complex (about 145,000 km², about 29 billion tonnes of carbon, roughly three years of global fossil emissions).",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The Amazon is the default answer for any 'largest tropical' superlative, but this peatland discovery was in the Congo.",
+   "concept": "Peatlands store about twice as much carbon as all the world's forests. Drainage and fire release it (Indonesia 2015). The Brazzaville Declaration (2018) protects the Cuvette Centrale.",
+   "approach": "Recall the 2017 Nature paper (Dargie et al.) on the Congo peatland.",
+   "tip": "Peatlands are now a COP and UNEP topic (the Global Peatlands Initiative)."
+  }
+ },
+ "PYQ-2024-Q020": {
+  "subject": "Environment & Ecology",
+  "theme": "Species, Fauna & Flora",
+  "stem": "Consider the following statements:\nStatement-I: The Indian Flying Fox is placed under the \"vermin\" category in the Wild Life (Protection) Act, 1972.\nStatement-II: The Indian Flying Fox feeds on the blood of other animals.\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+   "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+   "c": "Statement-I is correct, but Statement-II is incorrect",
+   "d": "Statement-I is incorrect, but Statement-II is correct"
+  },
+  "answer": "c",
+  "explanation": "The Indian flying fox (Pteropus medius) was listed in Schedule V (vermin) of the WPA, 1972, because it raids fruit orchards. It is a fruit and nectar eater, not a blood feeder; blood-feeding (vampire) bats live only in the Americas.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Vermin' and a bat together suggest vampires, but Indian bats don't drink blood. The vermin listing is about crop damage.",
+   "concept": "Fruit bats are key pollinators and seed dispersers. The WPA Amendment 2022 reorganised the schedules (Schedule V vermin listing was removed; species can now be declared vermin by notification).",
+   "approach": "II is false (fruit bat), which leaves (c) or (d). I was the textbook listing, so (c).",
+   "tip": "Know which animals were in Schedule V (vermin): common crow, fruit bats, mice, rats."
+  }
+ },
+ "PYQ-2024-Q052": {
+  "subject": "Economy",
+  "theme": "Banking System & NPAs",
+  "stem": "Consider the following statements:\nStatement-I: Syndicated lending spreads the risk of borrower default across multiple lenders.\nStatement-II: The syndicated loan can be a fixed amount/lump sum of funds, but cannot be a credit line.\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+   "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+   "c": "Statement-I is correct, but Statement-II is incorrect",
+   "d": "Statement-I is incorrect, but Statement-II is correct"
+  },
+  "answer": "c",
+  "explanation": "A syndicated loan is provided by a group of lenders (a syndicate) to one borrower, arranged by a lead bank, which spreads the default risk. It can be a term loan (lump sum), a revolving credit line, or a mix.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Cannot be a credit line' is an absolute. Syndicated revolving credit facilities are common.",
+   "concept": "Syndication is used for very large loans (infrastructure, acquisitions). The lead arranger structures it and others take shares.",
+   "approach": "Spot the absolute in II. Answer (c).",
+   "tip": "Statement I-II questions: an absolute word in II usually makes it false."
+  }
+ },
+ "PYQ-2024-Q057": {
+  "subject": "Modern History",
+  "theme": "Colonial Economy & Land Revenue",
+  "stem": "With reference to the revenue collection by Cornwallis, consider the following statements:\n1. Under the Ryotwari Settlement of revenue collection, the peasants were exempted from revenue payment in case of bad harvests or natural calamities.\n2. Under the Permanent Settlement in Bengal, if the Zamindar failed to pay his revenues to the state, on or before the fixed date, he would be removed from his Zamindari.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "explanation": "Under the Permanent Settlement (1793), the 'sunset law' meant a zamindar who failed to pay by sunset on the due date lost his estate, which was auctioned. Under the Ryotwari system (Munro, Madras and Bombay) the ryot paid directly. Revenue was high and rigid, with no automatic remission for bad harvests.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "The stem attributes both to Cornwallis, but Ryotwari was Munro and Reed's. And 'exempted in bad harvests' is the opposite of the harsh reality.",
+   "concept": "Colonial land revenue: Permanent (Bengal, Bihar, Odisha), Ryotwari (Madras, Bombay, Assam), Mahalwari (NW Provinces, Punjab).",
+   "approach": "Colonial revenue was never lenient, so drop 1. The sunset law makes 2 true.",
+   "tip": "Rigid collection with no remission is the common theme of all three settlements."
+  }
+ },
+ "PYQ-2024-Q067": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Consider the following countries:\n1. Italy\n2. Japan\n3. Nigeria\n4. South Korea\n5. South Africa\nWhich of the above countries are frequently mentioned in the media for their low birth rates, or ageing population or declining population?",
+  "options": {
+   "a": "1, 2 and 4",
+   "b": "1, 3 and 5",
+   "c": "2 and 4 only",
+   "d": "3 and 5 only"
+  },
+  "answer": "a",
+  "explanation": "South Korea has the world's lowest total fertility rate (about 0.7), Japan's population has been falling since about 2010, and Italy has among Europe's lowest birth rates and an old population. Nigeria (TFR about 5) and South Africa have young, growing populations.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "None for most aspirants. African countries have the youngest populations in the world.",
+   "concept": "Demographic transition: East Asia and Southern Europe are in stage 5 (population decline). Sub-Saharan Africa is in stage 2-3.",
+   "approach": "Drop the African countries. Answer (a).",
+   "tip": "India's TFR is now 2.0, below replacement (NFHS-5)."
+  }
+ },
+ "PYQ-2024-Q069": {
+  "subject": "Current Affairs & IR",
+  "theme": "Security & Defence",
+  "stem": "Which of the following is/are correctly matched in terms of equivalent rank in the three services of Indian Defence forces?\nArmy | Airforce | Navy\n1. Brigadier | Air Commodore | Commander\n2. Major General | Air Vice Marshal | Vice Admiral\n3. Major | Squadron Leader | Lieutenant Commander\n4. Lieutenant Colonel | Group Captain | Captain\nSelect the correct answer using the code given below:",
+  "options": {
+   "a": "1 and 4",
+   "b": "1 and 3",
+   "c": "2, 3 and 4",
+   "d": "3 only"
+  },
+  "answer": "d",
+  "explanation": "Equivalents: Brigadier = Air Commodore = Commodore (not Commander). Major General = Air Vice Marshal = Rear Admiral (not Vice Admiral). Major = Squadron Leader = Lieutenant Commander (correct). Lieutenant Colonel = Wing Commander = Commander (Group Captain and Captain equal Colonel).",
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "The navy column shifts one rank in rows 1, 2 and 4: Commander/Commodore, Vice/Rear Admiral, Captain/Commander.",
+   "concept": "Ladder: Lt = Flying Officer = Sub-Lt; Capt = Flt Lt = Lt; Maj = Sqn Ldr = Lt Cdr; Lt Col = Wg Cdr = Cdr; Col = Gp Capt = Capt; Brig = Air Cdre = Cdre; Maj Gen = AVM = RAdm; Lt Gen = Air Mshl = VAdm.",
+   "approach": "Major = Squadron Leader = Lt Commander is the best-known equivalence. Only 3 is right.",
+   "tip": "Memorise the rank ladder once. It is static general knowledge."
+  }
+ },
+ "PYQ-2024-Q078": {
+  "subject": "Current Affairs & IR",
+  "theme": "Security & Defence",
+  "stem": "Operations undertaken by the Army towards upliftment of the local population in remote areas to include addressing of their basic needs is called:",
+  "options": {
+   "a": "Operation Sankalp",
+   "b": "Operation Maitri",
+   "c": "Operation Sadbhavana",
+   "d": "Operation Madad"
+  },
+  "answer": "c",
+  "explanation": "Operation Sadbhavana (from 1998, J&K, Ladakh and the North-East) is the Army's civic action programme: schools, health camps, women's empowerment and infrastructure in remote areas. Sankalp is the Navy's Gulf maritime security operation, Maitri was the Nepal earthquake relief (2015), and Madad was Kerala flood relief (2018).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "All four are real operations. Maitri and Madad are humanitarian, but they were one-off disaster responses.",
+   "concept": "Operations in the news: Ganga (Ukraine evacuation), Kaveri (Sudan), Ajay (Israel), Dost (Türkiye quake), Sindoor (2025).",
+   "approach": "'Sadbhavana' means goodwill, a continuing civic programme.",
+   "tip": "Keep a list of named operations by service and purpose."
+  }
+ },
+ "PYQ-2024-Q086": {
+  "subject": "Current Affairs & IR",
+  "theme": "Awards, Sports, Persons & Misc",
+  "stem": "Who of the following is the author of the books \"The India Way\" and \"Why Bharat Matters\"?",
+  "options": {
+   "a": "Bhupender Yadav",
+   "b": "Nalin Mehta",
+   "c": "Shashi Tharoor",
+   "d": "Subrahmanyam Jaishankar"
+  },
+  "answer": "d",
+  "explanation": "External Affairs Minister S. Jaishankar wrote 'The India Way: Strategies for an Uncertain World' (2020) and 'Why Bharat Matters' (2024).",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Tharoor writes prolifically on India ('Why I Am a Hindu', 'An Era of Darkness').",
+   "concept": "Foreign-policy books by practitioners are in the news around elections and launches.",
+   "approach": "'The India Way' is a foreign-policy book, so the EAM.",
+   "tip": "Books and authors: keep a short list from the year before the exam."
+  }
+ },
+ "PYQ-2024-Q087": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Consider the following pairs:\nCountry : Reason for being in the news\n1. Argentina : Worst economic crisis\n2. Sudan : War between the country's regular army and paramilitary forces\n3. Turkey : Rescinded its membership of NATO\nHow many of the pairs given above are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "b",
+  "explanation": "Argentina faced its worst economic crisis in decades (inflation above 200%, Milei's 'shock therapy'). Sudan's civil war since April 2023 is between the Sudanese Armed Forces and the paramilitary Rapid Support Forces. Turkey remains a NATO member; it was in the news for delaying Sweden's accession.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Turkey was in NATO news, but for blocking and then approving Sweden's entry, not for leaving.",
+   "concept": "No country has ever left NATO (France left the integrated command in 1966-2009 but stayed a member).",
+   "approach": "Turkey leaving NATO would be historic, and it didn't happen. So two.",
+   "tip": "'Reason in news' pairs: check the reason, not just the country."
+  }
+ },
+ "PYQ-2024-Q088": {
+  "subject": "Geography",
+  "theme": "Transport, Ports & Trade Routes",
+  "stem": "Consider the following statements:\nStatement-I: Sumed pipeline is a strategic route for Persian Gulf oil and natural gas shipments to Europe.\nStatement-II: Sumed pipeline connects the Red Sea with the Mediterranean Sea.\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+   "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+   "c": "Statement-I is correct, but Statement-II is incorrect",
+   "d": "Statement-I is incorrect, but Statement-II is correct"
+  },
+  "answer": "a",
+  "explanation": "The SUMED (Suez-Mediterranean) pipeline in Egypt runs from Ain Sukhna on the Gulf of Suez (Red Sea) to Sidi Kerir near Alexandria (Mediterranean). It lets very large tankers from the Persian Gulf, too big for the Suez Canal when fully laden, send oil on to Europe. Linking the two seas is why it is strategic for Gulf-to-Europe flows.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "You may think a pipeline route doesn't 'explain' strategic value, but the Red Sea-Mediterranean link is exactly the reason.",
+   "concept": "Chokepoints: Hormuz, Bab-el-Mandeb, Suez and SUMED. Houthi attacks (2023-24) diverted ships around the Cape.",
+   "approach": "Both are facts, and II gives the geography behind I, so (a).",
+   "tip": "Learn energy routes: SUMED, East-West (Petroline, Saudi), the Kirkuk-Ceyhan pipeline."
+  }
+ },
+ "PYQ-2024-Q091": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Consider the following statements:\nStatement-I: There is instability and worsening security situation in the Sahel region.\nStatement-II: There have been military takeovers/coups d'etat in several countries of the Sahel region in the recent past.\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+   "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+   "c": "Statement-I is correct, but Statement-II is incorrect",
+   "d": "Statement-I is incorrect, but Statement-II is correct"
+  },
+  "answer": "a",
+  "explanation": "Coups in Mali (2020, 2021), Burkina Faso (2022, twice) and Niger (2023) brought the expulsion of French and UN forces and jihadist expansion, worsening security across the Sahel. The juntas then formed the Alliance of Sahel States and left ECOWAS.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "You may argue that jihadism, not the coups, causes the instability, and pick (b). UPSC's key treats the coups as explaining it.",
+   "concept": "The Sahel is the semi-arid belt south of the Sahara, from Senegal to Sudan. It is known as the 'coup belt'.",
+   "approach": "Both are true, and the coups are a direct cause, so (a).",
+   "tip": "Sahel news: the Alliance of Sahel States (AES), Wagner/Africa Corps, ECOWAS exits."
+  }
+ },
+ "PYQ-2024-Q097": {
+  "subject": "Current Affairs & IR",
+  "theme": "International Relations & Places in News",
+  "stem": "Consider the following statements:\nStatement-I: Recently, Venezuela has achieved a rapid recovery from its economic crisis and succeeded in preventing its people from fleeing/emigrating to other countries.\nStatement-II: Venezuela has the world's largest oil reserves.\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+   "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+   "c": "Statement-I is correct, but Statement-II is incorrect",
+   "d": "Statement-I is incorrect, but Statement-II is correct"
+  },
+  "answer": "d",
+  "explanation": "Venezuela has the largest proven oil reserves (about 300 billion barrels), but more than 7.7 million people have left since 2014 because of hyperinflation, collapse and political crisis. There has been no rapid recovery.",
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Oil wealth suggests prosperity. Venezuela is the classic 'resource curse' case.",
+   "concept": "Venezuela's exodus is one of the largest displacement crises in the world (UNHCR). Sanctions and mismanagement are causes.",
+   "approach": "I is false and II true, so (d).",
+   "tip": "Largest reserves: oil (Venezuela, Saudi Arabia), gas (Russia, Iran, Qatar)."
+  }
+ },
+ "PYQ-2024-Q098": {
+  "subject": "Polity",
+  "theme": "Governance, Rights & Policy",
+  "stem": "With reference to the Digital India Land Records Modernisation Programme, consider the following statements:\n1. To implement the scheme, the Central Government provides 100% funding.\n2. Under the Scheme, Cadastral Maps are digitised.\n3. An initiative has been undertaken to transliterate the Records of Rights from local language to any of the languages recognized by the Constitution of India.\nWhich of the statements given above are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "explanation": "DILRMP (revamped 2016 as a Central Sector Scheme) is 100% centrally funded. It covers computerisation of records of rights, digitisation of cadastral maps, ULPIN (the 14-digit land parcel ID), NGDRS, and transliteration of RoRs into the 22 Scheduled languages.",
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'100% funding' is easy to doubt, because many land schemes are centrally sponsored with state shares.",
+   "concept": "Land records are a State subject, but DILRMP is fully funded by the Centre (Department of Land Resources).",
+   "approach": "If you know it became a Central Sector Scheme, all three hold.",
+   "tip": "Related: SVAMITVA (drone survey of village homes), ULPIN, e-Courts linkage."
+  }
+ }
+}

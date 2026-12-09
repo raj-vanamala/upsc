@@ -1,0 +1,4116 @@
+{
+ "updated": "2026-12-03",
+ "papers": [
+  {
+   "paper": "GS2",
+   "subjects": [
+    {
+     "name": "Polity",
+     "units": [],
+     "about": "135 PYQs, 2013-2026, about 10 questions (118 marks) every GS2 paper. 2026 asked 10.",
+     "themes": [
+      {
+       "title": "A. Constitution: foundations",
+       "topics": [
+        {
+         "id": "preamble-morality",
+         "src": "Constitutional Morality, Preamble & Secularism",
+         "title": "Preamble, constitutional morality and secularism",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/preamble-morality.html",
+         "pyqs": [
+          "GS2-2025-Q1",
+          "GS2-2021-Q1",
+          "GS2-2016-Q2"
+         ],
+         "rel": []
+        },
+        {
+         "id": "fr-dpsp",
+         "src": "Fundamental Rights, DPSP & Article 21",
+         "title": "Fundamental Rights, DPSP and Article 21",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/fr-dpsp.html",
+         "pyqs": [
+          "GS2-2026-Q1",
+          "GS2-2024-Q1",
+          "GS2-2023-Q2",
+          "GS2-2023-Q3",
+          "GS2-2022-Q1",
+          "GS2-2017-Q2",
+          "GS2-2015-Q1",
+          "GS2-2015-Q2",
+          "GS2-2015-Q7",
+          "GS2-2014-Q1",
+          "GS2-2013-Q2"
+         ],
+         "rel": []
+        },
+        {
+         "id": "basic-structure",
+         "src": "Basic Structure & Amendment",
+         "title": "Amendment and the basic structure doctrine",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/basic-structure.html",
+         "pyqs": [
+          "GS2-2025-Q6",
+          "GS2-2023-Q5",
+          "GS2-2019-Q1",
+          "GS2-2017-Q1",
+          "GS2-2016-Q3",
+          "GS2-2014-Q3",
+          "GS2-2013-Q4"
+         ],
+         "rel": []
+        },
+        {
+         "id": "special-provisions",
+         "src": "Special Provisions (Art 370/371, J&K)",
+         "title": "Special provisions: Article 370, 371 and J&K",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/special-provisions.html",
+         "pyqs": [
+          "GS2-2025-Q2",
+          "GS2-2016-Q1",
+          "GS2-2013-Q3"
+         ],
+         "rel": []
+        },
+        {
+         "id": "comparative",
+         "src": "Comparative Constitutions",
+         "title": "Comparing the Indian Constitution with other countries",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/comparative.html",
+         "pyqs": [
+          "GS2-2026-Q14",
+          "GS2-2025-Q5",
+          "GS2-2024-Q4",
+          "GS2-2023-Q9",
+          "GS2-2022-Q4",
+          "GS2-2021-Q3",
+          "GS2-2020-Q5",
+          "GS2-2019-Q4"
+         ],
+         "rel": []
+        }
+       ]
+      },
+      {
+       "title": "B. Organs of government",
+       "topics": [
+        {
+         "id": "parliament",
+         "src": "Parliament: Functioning & Committees",
+         "title": "Parliament: functioning, committees and decline",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/parliament.html",
+         "pyqs": [
+          "GS2-2026-Q2",
+          "GS2-2026-Q3",
+          "GS2-2024-Q5",
+          "GS2-2023-Q10",
+          "GS2-2023-Q6",
+          "GS2-2022-Q5",
+          "GS2-2021-Q4",
+          "GS2-2021-Q5",
+          "GS2-2021-Q6",
+          "GS2-2020-Q6",
+          "GS2-2020-Q7",
+          "GS2-2019-Q5",
+          "GS2-2018-Q3",
+          "GS2-2017-Q4",
+          "GS2-2017-Q5",
+          "GS2-2015-Q6",
+          "GS2-2014-Q4",
+          "GS2-2014-Q6",
+          "GS2-2013-Q1"
+         ],
+         "rel": []
+        },
+        {
+         "id": "executive",
+         "src": "Executive Powers (President, Governor, Ordinances, Emergency)",
+         "title": "Executive: President, Governor, ordinances and emergency",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/executive.html",
+         "pyqs": [
+          "GS2-2026-Q11",
+          "GS2-2023-Q4",
+          "GS2-2022-Q6",
+          "GS2-2018-Q1",
+          "GS2-2015-Q5",
+          "GS2-2014-Q5"
+         ],
+         "rel": []
+        },
+        {
+         "id": "judiciary",
+         "src": "Judiciary, Tribunals & Dispute Redressal",
+         "title": "Judiciary, tribunals and dispute redressal",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/judiciary.html",
+         "pyqs": [
+          "GS2-2026-Q12",
+          "GS2-2025-Q7",
+          "GS2-2025-Q9",
+          "GS2-2024-Q6",
+          "GS2-2024-Q8",
+          "GS2-2023-Q1",
+          "GS2-2023-Q8",
+          "GS2-2022-Q7",
+          "GS2-2021-Q8",
+          "GS2-2020-Q4",
+          "GS2-2019-Q3",
+          "GS2-2019-Q9",
+          "GS2-2018-Q5",
+          "GS2-2017-Q6",
+          "GS2-2015-Q8"
+         ],
+         "rel": []
+        }
+       ]
+      },
+      {
+       "title": "C. Federalism and local government",
+       "topics": [
+        {
+         "id": "federalism",
+         "src": "Union-State Relations & Federalism",
+         "title": "Centre–State relations and federalism",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/federalism.html",
+         "pyqs": [
+          "GS2-2026-Q13",
+          "GS2-2025-Q3",
+          "GS2-2025-Q4",
+          "GS2-2024-Q3",
+          "GS2-2022-Q3",
+          "GS2-2021-Q2",
+          "GS2-2020-Q1",
+          "GS2-2020-Q2",
+          "GS2-2019-Q2",
+          "GS2-2018-Q4",
+          "GS2-2016-Q5",
+          "GS2-2016-Q6",
+          "GS2-2015-Q3",
+          "GS2-2014-Q2",
+          "GS2-2013-Q5",
+          "GS2-2013-Q6"
+         ],
+         "rel": []
+        },
+        {
+         "id": "finance-commission",
+         "src": "Finance Commission & Fiscal Federalism",
+         "title": "Finance Commission and fiscal federalism",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/finance-commission.html",
+         "pyqs": [
+          "GS2-2021-Q9",
+          "GS2-2018-Q9"
+         ],
+         "rel": []
+        },
+        {
+         "id": "local-govt",
+         "src": "Local Governance (Panchayats/ULBs)",
+         "title": "Local government: Panchayats and urban local bodies",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/local-govt.html",
+         "pyqs": [
+          "GS2-2024-Q2",
+          "GS2-2023-Q7",
+          "GS2-2022-Q2",
+          "GS2-2020-Q3",
+          "GS2-2019-Q12",
+          "GS2-2018-Q2",
+          "GS2-2017-Q3",
+          "GS2-2015-Q4",
+          "GS2-2013-Q7"
+         ],
+         "rel": []
+        }
+       ]
+      },
+      {
+       "title": "D. Bodies, elections and parties",
+       "topics": [
+        {
+         "id": "const-bodies",
+         "src": "Constitutional, Statutory & Regulatory Bodies",
+         "title": "Constitutional, statutory and regulatory bodies",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/const-bodies.html",
+         "pyqs": [
+          "GS2-2026-Q5",
+          "GS2-2025-Q10",
+          "GS2-2024-Q9",
+          "GS2-2023-Q11",
+          "GS2-2022-Q10",
+          "GS2-2021-Q10",
+          "GS2-2020-Q10",
+          "GS2-2020-Q9",
+          "GS2-2019-Q7",
+          "GS2-2018-Q7",
+          "GS2-2018-Q8",
+          "GS2-2017-Q9",
+          "GS2-2016-Q8",
+          "GS2-2016-Q9",
+          "GS2-2015-Q9",
+          "GS2-2014-Q7",
+          "GS2-2014-Q8",
+          "GS2-2013-Q17",
+          "GS2-2013-Q8"
+         ],
+         "rel": []
+        },
+        {
+         "id": "elections",
+         "src": "Elections & RPA 1951",
+         "title": "Elections, ECI and the Representation of the People Act",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/elections.html",
+         "pyqs": [
+          "GS2-2026-Q4",
+          "GS2-2025-Q8",
+          "GS2-2024-Q7",
+          "GS2-2022-Q8",
+          "GS2-2022-Q9",
+          "GS2-2020-Q8",
+          "GS2-2019-Q8",
+          "GS2-2018-Q6",
+          "GS2-2017-Q20",
+          "GS2-2017-Q8"
+         ],
+         "rel": []
+        },
+        {
+         "id": "parties-pressure",
+         "src": "Pressure Groups & Parties",
+         "title": "Political parties and pressure groups",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/parties-pressure.html",
+         "pyqs": [
+          "GS2-2026-Q15",
+          "GS2-2025-Q13",
+          "GS2-2021-Q7",
+          "GS2-2019-Q6",
+          "GS2-2017-Q7",
+          "GS2-2016-Q7",
+          "GS2-2013-Q10"
+         ],
+         "rel": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Governance",
+     "units": [],
+     "about": "50 PYQs, 2013-2026, about 4 questions (44 marks) every GS2 paper. 2026 asked 3.",
+     "themes": [
+      {
+       "title": "A. Policy and delivery",
+       "topics": [
+        {
+         "id": "schemes-policy",
+         "src": "Government Schemes & Policy Design",
+         "title": "Government schemes and policy design",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/schemes-policy.html",
+         "pyqs": [
+          "GS2-2026-Q17",
+          "GS2-2024-Q10",
+          "GS2-2022-Q11",
+          "GS2-2021-Q11",
+          "GS2-2019-Q10",
+          "GS2-2018-Q10",
+          "GS2-2017-Q10",
+          "GS2-2016-Q10",
+          "GS2-2014-Q11",
+          "GS2-2014-Q9",
+          "GS2-2013-Q14",
+          "GS2-2013-Q9"
+         ],
+         "rel": []
+        },
+        {
+         "id": "e-governance",
+         "src": "e-Governance & ICT",
+         "title": "e-Governance and digital public infrastructure",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/e-governance.html",
+         "pyqs": [
+          "GS2-2025-Q16",
+          "GS2-2024-Q15",
+          "GS2-2023-Q13",
+          "GS2-2022-Q13",
+          "GS2-2021-Q18",
+          "GS2-2020-Q15",
+          "GS2-2019-Q15",
+          "GS2-2018-Q14",
+          "GS2-2014-Q10",
+          "GS2-2013-Q13"
+         ],
+         "rel": []
+        },
+        {
+         "id": "shg-microfinance",
+         "src": "Self-Help Groups & Microfinance",
+         "title": "Self-help groups and microfinance",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/shg-microfinance.html",
+         "pyqs": [
+          "GS2-2021-Q13",
+          "GS2-2020-Q11",
+          "GS2-2017-Q11",
+          "GS2-2015-Q11",
+          "GS2-2014-Q12",
+          "GS2-2013-Q11"
+         ],
+         "rel": []
+        }
+       ]
+      },
+      {
+       "title": "B. Accountability and institutions",
+       "topics": [
+        {
+         "id": "accountability",
+         "src": "Accountability, Transparency & Citizens' Charter",
+         "title": "Transparency, accountability and citizens' charters",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/accountability.html",
+         "pyqs": [
+          "GS2-2026-Q16",
+          "GS2-2024-Q14",
+          "GS2-2018-Q15",
+          "GS2-2016-Q15",
+          "GS2-2016-Q4",
+          "GS2-2015-Q15",
+          "GS2-2013-Q16"
+         ],
+         "rel": []
+        },
+        {
+         "id": "civil-services",
+         "src": "Civil Services & Bureaucracy",
+         "title": "Civil services and bureaucratic reform",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/civil-services.html",
+         "pyqs": [
+          "GS2-2026-Q8",
+          "GS2-2024-Q16",
+          "GS2-2020-Q16",
+          "GS2-2017-Q15",
+          "GS2-2016-Q16",
+          "GS2-2014-Q20"
+         ],
+         "rel": []
+        },
+        {
+         "id": "ngo-civil-society",
+         "src": "NGOs, Civil Society & Charitable Trusts",
+         "title": "NGOs, civil society and charitable trusts",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/ngo-civil-society.html",
+         "pyqs": [
+          "GS2-2025-Q12",
+          "GS2-2024-Q11",
+          "GS2-2023-Q15",
+          "GS2-2022-Q12",
+          "GS2-2021-Q12",
+          "GS2-2019-Q11",
+          "GS2-2016-Q14",
+          "GS2-2015-Q10",
+          "GS2-2015-Q12"
+         ],
+         "rel": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Social Justice",
+     "units": [],
+     "about": "38 PYQs, 2013-2026, about 3 questions (34 marks) every GS2 paper. 2026 asked 3.",
+     "themes": [
+      {
+       "title": "A. Vulnerable sections",
+       "topics": [
+        {
+         "id": "vulnerable",
+         "src": "Women, Children & Vulnerable Sections",
+         "title": "Women, children and vulnerable sections",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/vulnerable.html",
+         "pyqs": [
+          "GS2-2026-Q6",
+          "GS2-2025-Q11",
+          "GS2-2025-Q14",
+          "GS2-2023-Q17",
+          "GS2-2022-Q14",
+          "GS2-2021-Q14",
+          "GS2-2019-Q20",
+          "GS2-2018-Q11",
+          "GS2-2017-Q12",
+          "GS2-2016-Q11",
+          "GS2-2014-Q15",
+          "GS2-2013-Q12"
+         ],
+         "rel": []
+        }
+       ]
+      },
+      {
+       "title": "B. Human development",
+       "topics": [
+        {
+         "id": "poverty-hunger",
+         "src": "Poverty, Hunger & Inequality",
+         "title": "Poverty, hunger and inequality",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/poverty-hunger.html",
+         "pyqs": [
+          "GS2-2026-Q7",
+          "GS2-2025-Q15",
+          "GS2-2024-Q13",
+          "GS2-2022-Q15",
+          "GS2-2020-Q14",
+          "GS2-2019-Q13",
+          "GS2-2019-Q14",
+          "GS2-2018-Q13",
+          "GS2-2017-Q13",
+          "GS2-2017-Q14",
+          "GS2-2015-Q19"
+         ],
+         "rel": []
+        },
+        {
+         "id": "education",
+         "src": "Education & Skills",
+         "title": "Education and skills",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/education.html",
+         "pyqs": [
+          "GS2-2026-Q18",
+          "GS2-2023-Q12",
+          "GS2-2023-Q14",
+          "GS2-2022-Q16",
+          "GS2-2020-Q12",
+          "GS2-2016-Q13",
+          "GS2-2015-Q13",
+          "GS2-2014-Q13"
+         ],
+         "rel": []
+        },
+        {
+         "id": "health",
+         "src": "Health",
+         "title": "Health",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/health.html",
+         "pyqs": [
+          "GS2-2024-Q12",
+          "GS2-2021-Q16",
+          "GS2-2020-Q13",
+          "GS2-2018-Q12",
+          "GS2-2016-Q12",
+          "GS2-2015-Q14",
+          "GS2-2013-Q15"
+         ],
+         "rel": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "International Relations",
+     "units": [],
+     "about": "62 PYQs, 2013-2026, about 4 questions (54 marks) every GS2 paper. 2026 asked 4.",
+     "themes": [
+      {
+       "title": "A. Neighbourhood and regions",
+       "topics": [
+        {
+         "id": "neighbourhood",
+         "src": "India's Neighbourhood",
+         "title": "India and its neighbourhood",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/neighbourhood.html",
+         "pyqs": [
+          "GS2-2026-Q20",
+          "GS2-2024-Q17",
+          "GS2-2022-Q17",
+          "GS2-2022-Q20",
+          "GS2-2017-Q16",
+          "GS2-2016-Q17",
+          "GS2-2016-Q19",
+          "GS2-2015-Q16",
+          "GS2-2015-Q17",
+          "GS2-2014-Q14",
+          "GS2-2013-Q18",
+          "GS2-2013-Q19",
+          "GS2-2013-Q21",
+          "GS2-2013-Q22",
+          "GS2-2013-Q23",
+          "GS2-2013-Q24"
+         ],
+         "rel": []
+        },
+        {
+         "id": "regions-energy",
+         "src": "Africa, Central Asia, West Asia & Energy Security",
+         "title": "Africa, Central Asia, West Asia and energy security",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/regions-energy.html",
+         "pyqs": [
+          "GS2-2025-Q17",
+          "GS2-2025-Q19",
+          "GS2-2024-Q19",
+          "GS2-2021-Q19",
+          "GS2-2018-Q17",
+          "GS2-2017-Q19",
+          "GS2-2015-Q20"
+         ],
+         "rel": []
+        },
+        {
+         "id": "diaspora",
+         "src": "Indian Diaspora",
+         "title": "Indian diaspora",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/diaspora.html",
+         "pyqs": [
+          "GS2-2026-Q19",
+          "GS2-2023-Q18",
+          "GS2-2020-Q19",
+          "GS2-2017-Q17"
+         ],
+         "rel": []
+        }
+       ]
+      },
+      {
+       "title": "B. Major powers and global order",
+       "topics": [
+        {
+         "id": "major-powers",
+         "src": "Major Powers & Indo-Pacific (US, Japan, Israel, Russia, China)",
+         "title": "Major powers and the Indo-Pacific",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/major-powers.html",
+         "pyqs": [
+          "GS2-2026-Q9",
+          "GS2-2024-Q18",
+          "GS2-2023-Q19",
+          "GS2-2022-Q18",
+          "GS2-2021-Q15",
+          "GS2-2021-Q20",
+          "GS2-2020-Q17",
+          "GS2-2020-Q18",
+          "GS2-2019-Q16",
+          "GS2-2019-Q18",
+          "GS2-2018-Q16",
+          "GS2-2018-Q18",
+          "GS2-2018-Q20",
+          "GS2-2013-Q20"
+         ],
+         "rel": []
+        },
+        {
+         "id": "intl-institutions",
+         "src": "International Institutions (UN, WTO, IMF, SCO...)",
+         "title": "International institutions: UN, WTO, IMF, SCO and others",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/intl-institutions.html",
+         "pyqs": [
+          "GS2-2026-Q10",
+          "GS2-2025-Q20",
+          "GS2-2024-Q20",
+          "GS2-2023-Q16",
+          "GS2-2023-Q20",
+          "GS2-2021-Q17",
+          "GS2-2020-Q20",
+          "GS2-2019-Q19",
+          "GS2-2018-Q19",
+          "GS2-2017-Q18",
+          "GS2-2016-Q18",
+          "GS2-2016-Q20",
+          "GS2-2015-Q18",
+          "GS2-2014-Q16",
+          "GS2-2014-Q18",
+          "GS2-2014-Q19",
+          "GS2-2013-Q25"
+         ],
+         "rel": []
+        },
+        {
+         "id": "global-order",
+         "src": "Global Order & Geopolitics",
+         "title": "Global order and geopolitics",
+         "units": [],
+         "status": "done",
+         "file": "notes/gs2/global-order.html",
+         "pyqs": [
+          "GS2-2025-Q18",
+          "GS2-2022-Q19",
+          "GS2-2019-Q17",
+          "GS2-2014-Q17"
+         ],
+         "rel": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "GS3",
+   "subjects": [
+    {
+     "name": "Agriculture & Food",
+     "units": [
+      "GS3-U07",
+      "GS3-U08",
+      "GS3-U09",
+      "GS3-U10"
+     ],
+     "about": "56 PYQs, 2013-2026: about 3-4 questions (about 45 marks) every GS3 paper. 2026 asked 4 agriculture questions.",
+     "themes": [
+      {
+       "title": "A. Production, cropping and transformation",
+       "topics": [
+        {
+         "id": "agri-transformation",
+         "title": "Agricultural transformation: revolutions, scarcity to surplus, technology missions",
+         "units": [
+          "GS3-U07"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q13",
+          "GS3-2026-Q3",
+          "GS3-2017-Q5"
+         ],
+         "rel": [
+          "GS1-2014-Q23"
+         ],
+         "file": "notes/gs3/agri-transformation.html"
+        },
+        {
+         "id": "cropping-diversification",
+         "title": "Cropping patterns and crop diversification (rice-wheat trap, high-value crops)",
+         "units": [
+          "GS3-U07"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2025-Q5",
+          "GS3-2023-Q7",
+          "GS3-2021-Q4",
+          "GS3-2020-Q5",
+          "GS3-2018-Q7",
+          "GS3-2017-Q4"
+         ],
+         "rel": [
+          "GS3-2017-Q6"
+         ],
+         "file": "notes/gs3/cropping-diversification.html"
+        },
+        {
+         "id": "millets",
+         "title": "Millets and nutritional security",
+         "units": [
+          "GS3-U07",
+          "GS3-U08"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2024-Q3",
+          "GS3-2018-Q5"
+         ],
+         "rel": [],
+         "file": "notes/gs3/millets.html"
+        },
+        {
+         "id": "ifs-sustainable",
+         "title": "Integrated Farming System and sustainable / natural farming",
+         "units": [
+          "GS3-U07"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2022-Q3",
+          "GS3-2019-Q5",
+          "GS3-2016-Q7"
+         ],
+         "rel": [],
+         "file": "notes/gs3/ifs-sustainable.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Inputs: water and technology",
+       "topics": [
+        {
+         "id": "irrigation",
+         "title": "Irrigation, water-use efficiency, micro-irrigation and watersheds",
+         "units": [
+          "GS3-U07"
+         ],
+         "status": "done",
+         "file": "notes/gs3/irrigation.html",
+         "pyqs": [
+          "GS3-2024-Q5",
+          "GS3-2021-Q5",
+          "GS3-2020-Q6",
+          "GS3-2019-Q6",
+          "GS3-2016-Q6"
+         ],
+         "rel": [
+          "GS3-2025-Q14",
+          "GS3-2020-Q13",
+          "GS1-2024-Q20",
+          "GS1-2019-Q14",
+          "GS1-2018-Q14",
+          "GS1-2017-Q14",
+          "GS1-2016-Q15",
+          "GS1-2015-Q18"
+         ],
+         "think": true
+        },
+        {
+         "id": "digital-agri",
+         "title": "Digital agriculture and e-technology (AgriStack, drones, e-NAM)",
+         "units": [
+          "GS3-U07"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2023-Q5",
+          "GS3-2015-Q5"
+         ],
+         "rel": [],
+         "file": "notes/gs3/digital-agri.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Marketing, credit and risk",
+       "topics": [
+        {
+         "id": "agri-marketing",
+         "title": "Agricultural marketing: APMC, e-NAM, transport and marketing constraints",
+         "units": [
+          "GS3-U07",
+          "GS3-U09"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q4",
+          "GS3-2022-Q6",
+          "GS3-2020-Q4",
+          "GS3-2014-Q3"
+         ],
+         "rel": [],
+         "file": "notes/gs3/agri-marketing.html"
+        },
+        {
+         "id": "credit-insurance",
+         "title": "Agricultural credit, cooperatives and crop insurance",
+         "units": [
+          "GS3-U07",
+          "GS3-U08"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2016-Q8",
+          "GS3-2014-Q4"
+         ],
+         "rel": [
+          "GS3-2017-Q6"
+         ],
+         "file": "notes/gs3/credit-insurance.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Price support, subsidies and food security",
+       "topics": [
+        {
+         "id": "msp-buffer",
+         "title": "MSP, procurement, buffer stocks and storage",
+         "units": [
+          "GS3-U08"
+         ],
+         "status": "done",
+         "file": "notes/gs3/msp-buffer.html",
+         "pyqs": [
+          "GS3-2024-Q4",
+          "GS3-2018-Q6",
+          "GS3-2017-Q6"
+         ],
+         "rel": [
+          "GS3-2026-Q14",
+          "GS3-2023-Q6",
+          "GS3-2020-Q5",
+          "GS3-2014-Q3",
+          "GS3-2026-Q13"
+         ],
+         "think": true
+        },
+        {
+         "id": "subsidies-dbt-wto",
+         "title": "Farm subsidies, DBT and WTO issues",
+         "units": [
+          "GS3-U08"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q14",
+          "GS3-2023-Q6",
+          "GS3-2015-Q6",
+          "GS3-2013-Q5"
+         ],
+         "rel": [
+          "GS2-2014-Q19"
+         ],
+         "file": "notes/gs3/subsidies-dbt-wto.html"
+        },
+        {
+         "id": "pds-nfsa",
+         "title": "PDS, NFSA and food security",
+         "units": [
+          "GS3-U08"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2022-Q4",
+          "GS3-2021-Q6",
+          "GS3-2019-Q7",
+          "GS3-2013-Q4"
+         ],
+         "rel": [],
+         "file": "notes/gs3/pds-nfsa.html"
+        }
+       ]
+      },
+      {
+       "title": "E. Food processing and supply chain",
+       "topics": [
+        {
+         "id": "food-processing",
+         "title": "Food processing industry: scope, bottlenecks and policy",
+         "units": [
+          "GS3-U09"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2025-Q7",
+          "GS3-2022-Q5",
+          "GS3-2020-Q7",
+          "GS3-2019-Q8",
+          "GS3-2017-Q7"
+         ],
+         "rel": [],
+         "file": "notes/gs3/food-processing.html"
+        },
+        {
+         "id": "supply-chain",
+         "title": "Agri supply chain, cold chain and biotech for perishables",
+         "units": [
+          "GS3-U09"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q5",
+          "GS3-2025-Q6",
+          "GS3-2018-Q8",
+          "GS3-2015-Q19"
+         ],
+         "rel": [],
+         "file": "notes/gs3/supply-chain.html"
+        }
+       ]
+      },
+      {
+       "title": "F. Allied sectors",
+       "topics": [
+        {
+         "id": "livestock-allied",
+         "title": "Livestock, dairy and fisheries",
+         "units": [
+          "GS3-U08"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2015-Q4",
+          "GS3-2013-Q6"
+         ],
+         "rel": [],
+         "file": "notes/gs3/livestock-allied.html"
+        }
+       ]
+      },
+      {
+       "title": "G. Land",
+       "topics": [
+        {
+         "id": "land-reforms",
+         "title": "Land reforms, holdings, leasing and land acquisition",
+         "units": [
+          "GS3-U10"
+         ],
+         "status": "done",
+         "pyqs": [
+          "GS3-2024-Q6",
+          "GS3-2023-Q8",
+          "GS3-2021-Q7",
+          "GS3-2016-Q9",
+          "GS3-2015-Q3",
+          "GS3-2014-Q5",
+          "GS3-2013-Q8"
+         ],
+         "rel": [],
+         "file": "notes/gs3/land-reforms.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Economy",
+     "units": [],
+     "about": "71 PYQs, 2013-2026, about 5.1 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Indian Economy & Planning",
+       "topics": [
+        {
+         "id": "gs3-indian-economy-and-planning",
+         "title": "Indian Economy & Planning",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q1",
+          "GS3-2025-Q1",
+          "GS3-2024-Q2",
+          "GS3-2023-Q2",
+          "GS3-2023-Q3",
+          "GS3-2023-Q4",
+          "GS3-2022-Q1",
+          "GS3-2021-Q1",
+          "GS3-2021-Q2",
+          "GS3-2020-Q3",
+          "GS3-2019-Q2",
+          "GS3-2018-Q1",
+          "GS3-2018-Q2",
+          "GS3-2017-Q1",
+          "GS3-2016-Q1",
+          "GS3-2015-Q1",
+          "GS3-2015-Q2",
+          "GS3-2014-Q2"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-indian-economy-and-planning.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Inclusive Growth",
+       "topics": [
+        {
+         "id": "gs3-inclusive-growth",
+         "title": "Inclusive Growth",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q2",
+          "GS3-2025-Q4",
+          "GS3-2024-Q1",
+          "GS3-2022-Q2",
+          "GS3-2020-Q2",
+          "GS3-2019-Q3",
+          "GS3-2017-Q2",
+          "GS3-2016-Q3",
+          "GS3-2016-Q5",
+          "GS3-2014-Q15",
+          "GS3-2013-Q1"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-inclusive-growth.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Government Budgeting",
+       "topics": [
+        {
+         "id": "gs3-government-budgeting",
+         "title": "Government Budgeting",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2025-Q2",
+          "GS3-2021-Q3",
+          "GS3-2020-Q1",
+          "GS3-2019-Q1",
+          "GS3-2019-Q4",
+          "GS3-2018-Q4",
+          "GS3-2017-Q3",
+          "GS3-2016-Q19",
+          "GS3-2013-Q10",
+          "GS3-2013-Q2",
+          "GS3-2013-Q3"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-government-budgeting.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Liberalization & Industrial Policy",
+       "topics": [
+        {
+         "id": "gs3-liberalization-and-industrial-policy",
+         "title": "Liberalization & Industrial Policy",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q12",
+          "GS3-2025-Q3",
+          "GS3-2025-Q8",
+          "GS3-2024-Q7",
+          "GS3-2023-Q1",
+          "GS3-2017-Q8",
+          "GS3-2017-Q9",
+          "GS3-2016-Q2",
+          "GS3-2015-Q7",
+          "GS3-2015-Q8",
+          "GS3-2014-Q1",
+          "GS3-2013-Q7"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-liberalization-and-industrial-policy.html"
+        }
+       ]
+      },
+      {
+       "title": "E. Infrastructure",
+       "topics": [
+        {
+         "id": "gs3-infrastructure",
+         "title": "Infrastructure",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q11",
+          "GS3-2024-Q8",
+          "GS3-2022-Q7",
+          "GS3-2021-Q8",
+          "GS3-2020-Q20",
+          "GS3-2018-Q11",
+          "GS3-2018-Q3",
+          "GS3-2016-Q10",
+          "GS3-2016-Q4",
+          "GS3-2015-Q9",
+          "GS3-2014-Q6",
+          "GS3-2013-Q11"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-infrastructure.html"
+        }
+       ]
+      },
+      {
+       "title": "F. Investment Models",
+       "topics": [
+        {
+         "id": "gs3-investment-models",
+         "title": "Investment Models",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2022-Q8",
+          "GS3-2020-Q8",
+          "GS3-2017-Q10",
+          "GS3-2014-Q7",
+          "GS3-2014-Q8",
+          "GS3-2013-Q12",
+          "GS3-2013-Q9"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-investment-models.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Science & Tech",
+     "units": [],
+     "about": "46 PYQs, 2013-2026, about 3.3 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Science & Technology",
+       "topics": [
+        {
+         "id": "gs3-science-and-technology",
+         "title": "Science & Technology",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q6",
+          "GS3-2025-Q9",
+          "GS3-2024-Q10",
+          "GS3-2024-Q11",
+          "GS3-2023-Q10",
+          "GS3-2023-Q9",
+          "GS3-2022-Q10",
+          "GS3-2022-Q9",
+          "GS3-2021-Q10",
+          "GS3-2021-Q9",
+          "GS3-2020-Q10",
+          "GS3-2020-Q9",
+          "GS3-2019-Q10",
+          "GS3-2018-Q9",
+          "GS3-2017-Q11",
+          "GS3-2017-Q12",
+          "GS3-2016-Q11",
+          "GS3-2014-Q10",
+          "GS3-2014-Q9",
+          "GS3-2013-Q14",
+          "GS3-2013-Q15",
+          "GS3-2013-Q17"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-science-and-technology.html"
+        }
+       ]
+      },
+      {
+       "title": "B. IT, Space, Biotech & IPR",
+       "topics": [
+        {
+         "id": "gs3-it-space-biotech-and-ipr",
+         "title": "IT, Space, Biotech & IPR",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q15",
+          "GS3-2026-Q16",
+          "GS3-2025-Q10",
+          "GS3-2025-Q11",
+          "GS3-2024-Q12",
+          "GS3-2024-Q9",
+          "GS3-2023-Q11",
+          "GS3-2022-Q11",
+          "GS3-2022-Q12",
+          "GS3-2021-Q11",
+          "GS3-2020-Q11",
+          "GS3-2019-Q11",
+          "GS3-2019-Q12",
+          "GS3-2019-Q9",
+          "GS3-2018-Q10",
+          "GS3-2017-Q13",
+          "GS3-2016-Q12",
+          "GS3-2015-Q10",
+          "GS3-2015-Q11",
+          "GS3-2015-Q12",
+          "GS3-2015-Q13",
+          "GS3-2014-Q11",
+          "GS3-2013-Q13",
+          "GS3-2013-Q16"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-it-space-biotech-and-ipr.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Environment & Disasters",
+     "units": [],
+     "about": "55 PYQs, 2013-2026, about 3.9 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Environment, Conservation & Pollution",
+       "topics": [
+        {
+         "id": "gs3-climate-change-and-global-agreements",
+         "title": "Climate Change & Global Agreements",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2025-Q12",
+          "GS3-2025-Q15",
+          "GS3-2023-Q13",
+          "GS3-2023-Q15",
+          "GS3-2022-Q13",
+          "GS3-2022-Q14",
+          "GS3-2021-Q12",
+          "GS3-2021-Q14",
+          "GS3-2017-Q15",
+          "GS3-2014-Q12"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-climate-change-and-global-agreements.html"
+        },
+        {
+         "id": "gs3-water-and-river-management",
+         "title": "Water & River Management",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2025-Q13",
+          "GS3-2025-Q14",
+          "GS3-2024-Q13",
+          "GS3-2024-Q15",
+          "GS3-2020-Q13",
+          "GS3-2017-Q14",
+          "GS3-2015-Q14",
+          "GS3-2013-Q20"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-water-and-river-management.html"
+        },
+        {
+         "id": "gs3-eia-mining-and-development-impact",
+         "title": "EIA, Mining & Development Impact",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2025-Q16",
+          "GS3-2024-Q14",
+          "GS3-2020-Q12",
+          "GS3-2019-Q13",
+          "GS3-2016-Q13",
+          "GS3-2014-Q13",
+          "GS3-2013-Q19"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-eia-mining-and-development-impact.html"
+        },
+        {
+         "id": "gs3-pollution-waste-and-air-quality",
+         "title": "Pollution, Waste & Air Quality",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q17",
+          "GS3-2023-Q12",
+          "GS3-2021-Q13",
+          "GS3-2020-Q14",
+          "GS3-2019-Q14",
+          "GS3-2018-Q12"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-pollution-waste-and-air-quality.html"
+        },
+        {
+         "id": "gs3-wetlands-biodiversity-and-conservation",
+         "title": "Wetlands, Biodiversity & Conservation",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q8",
+          "GS3-2023-Q14",
+          "GS3-2018-Q13",
+          "GS3-2018-Q14",
+          "GS3-2018-Q15"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-wetlands-biodiversity-and-conservation.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Disaster Management",
+       "topics": [
+        {
+         "id": "gs3-disaster-management",
+         "title": "Disaster Management",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q18",
+          "GS3-2026-Q7",
+          "GS3-2024-Q16",
+          "GS3-2024-Q17",
+          "GS3-2023-Q16",
+          "GS3-2022-Q15",
+          "GS3-2022-Q16",
+          "GS3-2021-Q15",
+          "GS3-2021-Q16",
+          "GS3-2020-Q15",
+          "GS3-2019-Q15",
+          "GS3-2019-Q16",
+          "GS3-2018-Q16",
+          "GS3-2017-Q16",
+          "GS3-2016-Q14",
+          "GS3-2016-Q15",
+          "GS3-2015-Q15",
+          "GS3-2014-Q14",
+          "GS3-2013-Q18"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-disaster-management.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Internal Security",
+     "units": [],
+     "about": "57 PYQs, 2013-2026, about 4.1 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Development & Spread of Extremism",
+       "topics": [
+        {
+         "id": "gs3-development-and-spread-of-extremism",
+         "title": "Development & Spread of Extremism",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q19",
+          "GS3-2025-Q18",
+          "GS3-2022-Q17",
+          "GS3-2020-Q16",
+          "GS3-2018-Q17",
+          "GS3-2017-Q17",
+          "GS3-2017-Q18",
+          "GS3-2015-Q16",
+          "GS3-2013-Q24"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-development-and-spread-of-extremism.html"
+        }
+       ]
+      },
+      {
+       "title": "B. External Actors & Internal Security",
+       "topics": [
+        {
+         "id": "gs3-external-actors-and-internal-security",
+         "title": "External Actors & Internal Security",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2025-Q17",
+          "GS3-2023-Q17",
+          "GS3-2022-Q19",
+          "GS3-2021-Q17",
+          "GS3-2019-Q17",
+          "GS3-2019-Q20",
+          "GS3-2018-Q18",
+          "GS3-2016-Q18",
+          "GS3-2016-Q20",
+          "GS3-2015-Q18",
+          "GS3-2014-Q16",
+          "GS3-2014-Q20"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-external-actors-and-internal-security.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Cyber Security & Money Laundering",
+       "topics": [
+        {
+         "id": "gs3-cyber-security-and-money-laundering",
+         "title": "Cyber Security & Money Laundering",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q20",
+          "GS3-2026-Q9",
+          "GS3-2024-Q20",
+          "GS3-2023-Q20",
+          "GS3-2022-Q18",
+          "GS3-2021-Q18",
+          "GS3-2021-Q19",
+          "GS3-2020-Q17",
+          "GS3-2019-Q18",
+          "GS3-2018-Q20",
+          "GS3-2017-Q19",
+          "GS3-2016-Q17",
+          "GS3-2015-Q17",
+          "GS3-2013-Q21",
+          "GS3-2013-Q22",
+          "GS3-2013-Q23"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-cyber-security-and-money-laundering.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Border Security & Organized Crime",
+       "topics": [
+        {
+         "id": "gs3-border-security-and-organized-crime",
+         "title": "Border Security & Organized Crime",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2026-Q10",
+          "GS3-2025-Q19",
+          "GS3-2025-Q20",
+          "GS3-2024-Q18",
+          "GS3-2024-Q19",
+          "GS3-2023-Q18",
+          "GS3-2022-Q20",
+          "GS3-2021-Q20",
+          "GS3-2020-Q18",
+          "GS3-2020-Q19",
+          "GS3-2019-Q19",
+          "GS3-2018-Q19",
+          "GS3-2017-Q20",
+          "GS3-2016-Q16",
+          "GS3-2014-Q17",
+          "GS3-2014-Q18",
+          "GS3-2014-Q19",
+          "GS3-2013-Q25"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-border-security-and-organized-crime.html"
+        }
+       ]
+      },
+      {
+       "title": "E. Security Forces & Agencies",
+       "topics": [
+        {
+         "id": "gs3-security-forces-and-agencies",
+         "title": "Security Forces & Agencies",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS3-2023-Q19",
+          "GS3-2015-Q20"
+         ],
+         "rel": [],
+         "file": "notes/gs3/gs3-security-forces-and-agencies.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "GS1",
+   "subjects": [
+    {
+     "name": "Art & Culture",
+     "units": [],
+     "about": "28 PYQs, 2013-2026, about 2.0 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Indian Art, Culture & Heritage",
+       "topics": [
+        {
+         "id": "gs1-indian-art-culture-and-heritage",
+         "title": "Indian Art, Culture & Heritage",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q1",
+          "GS1-2026-Q11",
+          "GS1-2025-Q1",
+          "GS1-2025-Q2",
+          "GS1-2025-Q3",
+          "GS1-2024-Q2",
+          "GS1-2024-Q3",
+          "GS1-2022-Q1",
+          "GS1-2022-Q2",
+          "GS1-2022-Q3",
+          "GS1-2021-Q1",
+          "GS1-2020-Q1",
+          "GS1-2020-Q2",
+          "GS1-2020-Q3",
+          "GS1-2020-Q4",
+          "GS1-2019-Q1",
+          "GS1-2018-Q1",
+          "GS1-2018-Q2",
+          "GS1-2017-Q1",
+          "GS1-2016-Q1",
+          "GS1-2016-Q2",
+          "GS1-2015-Q1",
+          "GS1-2015-Q2",
+          "GS1-2014-Q16",
+          "GS1-2014-Q2",
+          "GS1-2014-Q3",
+          "GS1-2013-Q1",
+          "GS1-2013-Q2"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-indian-art-culture-and-heritage.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "History",
+     "units": [],
+     "about": "69 PYQs, 2013-2026, about 4.9 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Modern Indian History",
+       "topics": [
+        {
+         "id": "gs1-modern-indian-history",
+         "title": "Modern Indian History",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q2",
+          "GS1-2025-Q4",
+          "GS1-2024-Q5",
+          "GS1-2023-Q2",
+          "GS1-2023-Q3",
+          "GS1-2023-Q5",
+          "GS1-2023-Q6",
+          "GS1-2022-Q4",
+          "GS1-2022-Q5",
+          "GS1-2021-Q2",
+          "GS1-2019-Q2",
+          "GS1-2019-Q3",
+          "GS1-2018-Q4",
+          "GS1-2018-Q6",
+          "GS1-2017-Q2",
+          "GS1-2017-Q3",
+          "GS1-2017-Q4",
+          "GS1-2016-Q3",
+          "GS1-2015-Q5",
+          "GS1-2014-Q4",
+          "GS1-2014-Q5",
+          "GS1-2013-Q5"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-modern-indian-history.html"
+        }
+       ]
+      },
+      {
+       "title": "B. The Freedom Struggle",
+       "topics": [
+        {
+         "id": "gs1-the-freedom-struggle",
+         "title": "The Freedom Struggle",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q3",
+          "GS1-2024-Q4",
+          "GS1-2021-Q3",
+          "GS1-2021-Q4",
+          "GS1-2020-Q5",
+          "GS1-2020-Q6",
+          "GS1-2019-Q4",
+          "GS1-2019-Q5",
+          "GS1-2018-Q3",
+          "GS1-2017-Q5",
+          "GS1-2017-Q6",
+          "GS1-2016-Q4",
+          "GS1-2016-Q5",
+          "GS1-2015-Q3",
+          "GS1-2015-Q4",
+          "GS1-2014-Q6",
+          "GS1-2014-Q7",
+          "GS1-2013-Q3",
+          "GS1-2013-Q4",
+          "GS1-2013-Q8"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-the-freedom-struggle.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Post-Independence Consolidation",
+       "topics": [
+        {
+         "id": "gs1-post-independence-consolidation",
+         "title": "Post-Independence Consolidation",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q12",
+          "GS1-2026-Q13",
+          "GS1-2025-Q5",
+          "GS1-2022-Q6",
+          "GS1-2021-Q5",
+          "GS1-2018-Q5",
+          "GS1-2017-Q7",
+          "GS1-2016-Q6",
+          "GS1-2013-Q10",
+          "GS1-2013-Q6",
+          "GS1-2013-Q7",
+          "GS1-2013-Q9"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-post-independence-consolidation.html"
+        }
+       ]
+      },
+      {
+       "title": "D. World History",
+       "topics": [
+        {
+         "id": "gs1-world-history",
+         "title": "World History",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2025-Q6",
+          "GS1-2024-Q6",
+          "GS1-2023-Q4",
+          "GS1-2021-Q6",
+          "GS1-2019-Q6",
+          "GS1-2017-Q8",
+          "GS1-2016-Q7",
+          "GS1-2015-Q6",
+          "GS1-2015-Q7",
+          "GS1-2014-Q8",
+          "GS1-2014-Q9",
+          "GS1-2013-Q11",
+          "GS1-2013-Q12",
+          "GS1-2013-Q13",
+          "GS1-2013-Q14"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-world-history.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Society",
+     "units": [],
+     "about": "90 PYQs, 2013-2026, about 6.4 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Indian Society & Diversity",
+       "topics": [
+        {
+         "id": "gs1-indian-society-and-diversity",
+         "title": "Indian Society & Diversity",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q18",
+          "GS1-2026-Q8",
+          "GS1-2025-Q7",
+          "GS1-2024-Q1",
+          "GS1-2024-Q7",
+          "GS1-2024-Q8",
+          "GS1-2023-Q1",
+          "GS1-2023-Q7",
+          "GS1-2023-Q8",
+          "GS1-2023-Q9",
+          "GS1-2022-Q11",
+          "GS1-2022-Q7",
+          "GS1-2021-Q7",
+          "GS1-2021-Q8",
+          "GS1-2020-Q7",
+          "GS1-2019-Q20",
+          "GS1-2019-Q7",
+          "GS1-2018-Q7",
+          "GS1-2017-Q10",
+          "GS1-2017-Q9",
+          "GS1-2016-Q8",
+          "GS1-2015-Q8",
+          "GS1-2015-Q9",
+          "GS1-2014-Q19"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-indian-society-and-diversity.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Women, Population & Urbanization",
+       "topics": [
+        {
+         "id": "gs1-population-poverty-and-migration",
+         "title": "Population, Poverty & Migration",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q19",
+          "GS1-2025-Q16",
+          "GS1-2025-Q9",
+          "GS1-2024-Q10",
+          "GS1-2024-Q12",
+          "GS1-2023-Q11",
+          "GS1-2022-Q8",
+          "GS1-2021-Q11",
+          "GS1-2020-Q8",
+          "GS1-2018-Q8",
+          "GS1-2016-Q9",
+          "GS1-2015-Q10",
+          "GS1-2015-Q13"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-population-poverty-and-migration.html"
+        },
+        {
+         "id": "gs1-urbanization-and-smart-cities",
+         "title": "Urbanization & Smart Cities",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2025-Q8",
+          "GS1-2024-Q9",
+          "GS1-2023-Q12",
+          "GS1-2022-Q9",
+          "GS1-2021-Q9",
+          "GS1-2019-Q9",
+          "GS1-2017-Q11",
+          "GS1-2016-Q10",
+          "GS1-2015-Q11",
+          "GS1-2015-Q12",
+          "GS1-2014-Q1",
+          "GS1-2013-Q15"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-urbanization-and-smart-cities.html"
+        },
+        {
+         "id": "gs1-women-and-gender",
+         "title": "Women & Gender",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2024-Q11",
+          "GS1-2023-Q10",
+          "GS1-2021-Q10",
+          "GS1-2019-Q10",
+          "GS1-2019-Q8",
+          "GS1-2018-Q9",
+          "GS1-2015-Q15",
+          "GS1-2014-Q10",
+          "GS1-2014-Q11",
+          "GS1-2014-Q12",
+          "GS1-2013-Q16"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-women-and-gender.html"
+        },
+        {
+         "id": "gs1-tribal-issues-and-development",
+         "title": "Tribal Issues & Development",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2025-Q10"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-tribal-issues-and-development.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Effects of Globalization",
+       "topics": [
+        {
+         "id": "gs1-effects-of-globalization",
+         "title": "Effects of Globalization",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q20",
+          "GS1-2025-Q11",
+          "GS1-2025-Q12",
+          "GS1-2024-Q13",
+          "GS1-2022-Q10",
+          "GS1-2021-Q12",
+          "GS1-2020-Q20",
+          "GS1-2020-Q9",
+          "GS1-2019-Q11",
+          "GS1-2018-Q10",
+          "GS1-2016-Q11",
+          "GS1-2015-Q14",
+          "GS1-2013-Q17"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-effects-of-globalization.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Social Empowerment, Communalism & Secularism",
+       "topics": [
+        {
+         "id": "gs1-social-empowerment-communalism-and-secularism",
+         "title": "Social Empowerment, Communalism & Secularism",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q10",
+          "GS1-2026-Q9",
+          "GS1-2024-Q14",
+          "GS1-2024-Q15",
+          "GS1-2023-Q13",
+          "GS1-2022-Q12",
+          "GS1-2020-Q10",
+          "GS1-2020-Q11",
+          "GS1-2019-Q12",
+          "GS1-2018-Q11",
+          "GS1-2018-Q12",
+          "GS1-2018-Q13",
+          "GS1-2017-Q12",
+          "GS1-2016-Q12",
+          "GS1-2014-Q20",
+          "GS1-2013-Q18"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-social-empowerment-communalism-and-secularism.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Geography",
+     "units": [],
+     "about": "103 PYQs, 2013-2026, about 7.4 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. World Physical Geography",
+       "topics": [
+        {
+         "id": "gs1-atmosphere-climate-and-oceans",
+         "title": "Atmosphere, Climate & Oceans",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q14",
+          "GS1-2026-Q4",
+          "GS1-2024-Q17",
+          "GS1-2024-Q18",
+          "GS1-2024-Q19",
+          "GS1-2023-Q15",
+          "GS1-2023-Q19",
+          "GS1-2022-Q18",
+          "GS1-2022-Q19",
+          "GS1-2020-Q13",
+          "GS1-2019-Q15",
+          "GS1-2018-Q16",
+          "GS1-2017-Q15",
+          "GS1-2017-Q17",
+          "GS1-2017-Q20",
+          "GS1-2016-Q16",
+          "GS1-2015-Q17",
+          "GS1-2015-Q19",
+          "GS1-2014-Q17"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-atmosphere-climate-and-oceans.html"
+        },
+        {
+         "id": "gs1-landforms-rocks-and-tectonics",
+         "title": "Landforms, Rocks & Tectonics",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q6",
+          "GS1-2025-Q14",
+          "GS1-2023-Q14",
+          "GS1-2022-Q13",
+          "GS1-2021-Q13",
+          "GS1-2021-Q20",
+          "GS1-2020-Q12",
+          "GS1-2014-Q13",
+          "GS1-2014-Q14",
+          "GS1-2013-Q19",
+          "GS1-2013-Q20",
+          "GS1-2013-Q21"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-landforms-rocks-and-tectonics.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Natural Resources & Industrial Location",
+       "topics": [
+        {
+         "id": "gs1-water-resources-and-rivers",
+         "title": "Water Resources & Rivers",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q7",
+          "GS1-2024-Q20",
+          "GS1-2023-Q16",
+          "GS1-2021-Q14",
+          "GS1-2020-Q15",
+          "GS1-2020-Q18",
+          "GS1-2019-Q14",
+          "GS1-2018-Q14",
+          "GS1-2018-Q17",
+          "GS1-2018-Q20",
+          "GS1-2017-Q14",
+          "GS1-2016-Q13",
+          "GS1-2016-Q14",
+          "GS1-2016-Q15",
+          "GS1-2016-Q20",
+          "GS1-2015-Q18",
+          "GS1-2014-Q18",
+          "GS1-2014-Q23",
+          "GS1-2013-Q23"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-water-resources-and-rivers.html"
+        },
+        {
+         "id": "gs1-minerals-energy-and-industry",
+         "title": "Minerals, Energy & Industry",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2025-Q17",
+          "GS1-2025-Q18",
+          "GS1-2022-Q15",
+          "GS1-2022-Q16",
+          "GS1-2022-Q17",
+          "GS1-2021-Q16",
+          "GS1-2020-Q16",
+          "GS1-2019-Q16",
+          "GS1-2019-Q17",
+          "GS1-2017-Q13",
+          "GS1-2017-Q18",
+          "GS1-2015-Q20",
+          "GS1-2013-Q24",
+          "GS1-2013-Q25"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-minerals-energy-and-industry.html"
+        },
+        {
+         "id": "gs1-oceans-arctic-and-strategic-geography",
+         "title": "Oceans, Arctic & Strategic Geography",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q16",
+          "GS1-2026-Q5",
+          "GS1-2025-Q20",
+          "GS1-2023-Q17",
+          "GS1-2022-Q20",
+          "GS1-2018-Q19",
+          "GS1-2014-Q24",
+          "GS1-2014-Q25"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-oceans-arctic-and-strategic-geography.html"
+        },
+        {
+         "id": "gs1-agriculture-food-and-forests",
+         "title": "Agriculture, Food & Forests",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q15",
+          "GS1-2025-Q15",
+          "GS1-2023-Q18",
+          "GS1-2023-Q20",
+          "GS1-2020-Q17",
+          "GS1-2018-Q15",
+          "GS1-2017-Q16",
+          "GS1-2014-Q22"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-agriculture-food-and-forests.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Geophysical Phenomena & Geography Features",
+       "topics": [
+        {
+         "id": "gs1-geophysical-phenomena-and-geography-features",
+         "title": "Geophysical Phenomena & Geography Features",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS1-2026-Q17",
+          "GS1-2025-Q13",
+          "GS1-2025-Q19",
+          "GS1-2024-Q16",
+          "GS1-2022-Q14",
+          "GS1-2021-Q15",
+          "GS1-2021-Q17",
+          "GS1-2021-Q18",
+          "GS1-2021-Q19",
+          "GS1-2020-Q14",
+          "GS1-2020-Q19",
+          "GS1-2019-Q13",
+          "GS1-2019-Q18",
+          "GS1-2019-Q19",
+          "GS1-2018-Q18",
+          "GS1-2017-Q19",
+          "GS1-2016-Q17",
+          "GS1-2016-Q18",
+          "GS1-2016-Q19",
+          "GS1-2015-Q16",
+          "GS1-2014-Q15",
+          "GS1-2014-Q21",
+          "GS1-2013-Q22"
+         ],
+         "rel": [],
+         "file": "notes/gs1/gs1-geophysical-phenomena-and-geography-features.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "GS4",
+   "subjects": [
+    {
+     "name": "Ethics Theory (Section A)",
+     "units": [],
+     "about": "108 PYQs, 2013-2026, about 7.7 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Ethics & Human Interface",
+       "topics": [
+        {
+         "id": "gs4-ethics-and-human-interface",
+         "title": "Ethics & Human Interface",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q3",
+          "GS4-2026-Q8",
+          "GS4-2025-Q1",
+          "GS4-2025-Q2",
+          "GS4-2024-Q1",
+          "GS4-2024-Q2",
+          "GS4-2024-Q3",
+          "GS4-2023-Q3",
+          "GS4-2022-Q1",
+          "GS4-2022-Q1b",
+          "GS4-2022-Q3",
+          "GS4-2022-Q5",
+          "GS4-2021-Q1",
+          "GS4-2020-Q1",
+          "GS4-2019-Q1",
+          "GS4-2018-Q1",
+          "GS4-2018-Q6",
+          "GS4-2017-Q1",
+          "GS4-2017-Q2",
+          "GS4-2017-Q3",
+          "GS4-2016-Q2",
+          "GS4-2015-Q1",
+          "GS4-2014-Q1",
+          "GS4-2014-Q13",
+          "GS4-2014-Q2",
+          "GS4-2014-Q6",
+          "GS4-2013-Q1",
+          "GS4-2013-Q7"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-ethics-and-human-interface.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Human Values",
+       "topics": [
+        {
+         "id": "gs4-human-values",
+         "title": "Human Values",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2023-Q1",
+          "GS4-2023-Q6",
+          "GS4-2022-Q4",
+          "GS4-2020-Q2",
+          "GS4-2020-Q3",
+          "GS4-2020-Q4",
+          "GS4-2016-Q3",
+          "GS4-2015-Q3",
+          "GS4-2014-Q3",
+          "GS4-2013-Q3"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-human-values.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Attitude",
+       "topics": [
+        {
+         "id": "gs4-attitude",
+         "title": "Attitude",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2025-Q3",
+          "GS4-2025-Q4",
+          "GS4-2022-Q2",
+          "GS4-2021-Q3",
+          "GS4-2020-Q5",
+          "GS4-2017-Q5",
+          "GS4-2016-Q4",
+          "GS4-2015-Q5",
+          "GS4-2014-Q11"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-attitude.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Aptitude & Foundational Values",
+       "topics": [
+        {
+         "id": "gs4-aptitude-and-foundational-values",
+         "title": "Aptitude & Foundational Values",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q12",
+          "GS4-2026-Q9",
+          "GS4-2025-Q10",
+          "GS4-2025-Q11",
+          "GS4-2025-Q5",
+          "GS4-2025-Q6",
+          "GS4-2024-Q4",
+          "GS4-2022-Q2b",
+          "GS4-2021-Q2",
+          "GS4-2021-Q4",
+          "GS4-2021-Q5",
+          "GS4-2021-Q6",
+          "GS4-2018-Q2",
+          "GS4-2017-Q6",
+          "GS4-2017-Q7",
+          "GS4-2016-Q5",
+          "GS4-2015-Q6",
+          "GS4-2014-Q5",
+          "GS4-2014-Q9",
+          "GS4-2013-Q2"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-aptitude-and-foundational-values.html"
+        }
+       ]
+      },
+      {
+       "title": "E. Emotional Intelligence",
+       "topics": [
+        {
+         "id": "gs4-emotional-intelligence",
+         "title": "Emotional Intelligence",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2023-Q2",
+          "GS4-2021-Q7",
+          "GS4-2020-Q6",
+          "GS4-2020-Q7",
+          "GS4-2019-Q3",
+          "GS4-2017-Q8",
+          "GS4-2016-Q6",
+          "GS4-2013-Q4"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-emotional-intelligence.html"
+        }
+       ]
+      },
+      {
+       "title": "F. Moral Thinkers & Philosophers",
+       "topics": [
+        {
+         "id": "gs4-moral-thinkers-and-philosophers",
+         "title": "Moral Thinkers & Philosophers",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q13",
+          "GS4-2026-Q5",
+          "GS4-2026-Q6",
+          "GS4-2026-Q7",
+          "GS4-2025-Q7",
+          "GS4-2024-Q5",
+          "GS4-2024-Q6",
+          "GS4-2024-Q7",
+          "GS4-2023-Q11",
+          "GS4-2023-Q12",
+          "GS4-2023-Q13",
+          "GS4-2021-Q10",
+          "GS4-2021-Q8",
+          "GS4-2021-Q9",
+          "GS4-2020-Q10",
+          "GS4-2020-Q11",
+          "GS4-2020-Q8",
+          "GS4-2020-Q9",
+          "GS4-2019-Q11",
+          "GS4-2019-Q12",
+          "GS4-2019-Q13",
+          "GS4-2018-Q1b",
+          "GS4-2018-Q3",
+          "GS4-2018-Q4",
+          "GS4-2018-Q5",
+          "GS4-2017-Q11",
+          "GS4-2017-Q9",
+          "GS4-2016-Q7",
+          "GS4-2016-Q8",
+          "GS4-2015-Q7",
+          "GS4-2015-Q8",
+          "GS4-2014-Q7",
+          "GS4-2013-Q6"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-moral-thinkers-and-philosophers.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ethics in Administration (Section A)",
+     "units": [],
+     "about": "66 PYQs, 2013-2026, about 4.7 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Civil Service Values & Ethics in Administration",
+       "topics": [
+        {
+         "id": "gs4-civil-service-values-and-ethics-in-administration",
+         "title": "Civil Service Values & Ethics in Administration",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q1",
+          "GS4-2026-Q10",
+          "GS4-2026-Q11",
+          "GS4-2026-Q2",
+          "GS4-2026-Q4",
+          "GS4-2025-Q8",
+          "GS4-2025-Q9",
+          "GS4-2024-Q11",
+          "GS4-2024-Q1b",
+          "GS4-2024-Q8",
+          "GS4-2024-Q9",
+          "GS4-2023-Q10",
+          "GS4-2023-Q4",
+          "GS4-2023-Q5",
+          "GS4-2023-Q7",
+          "GS4-2022-Q3b",
+          "GS4-2022-Q6",
+          "GS4-2022-Q8",
+          "GS4-2021-Q11",
+          "GS4-2021-Q12",
+          "GS4-2020-Q12",
+          "GS4-2020-Q13",
+          "GS4-2019-Q2",
+          "GS4-2019-Q4",
+          "GS4-2018-Q7",
+          "GS4-2018-Q8",
+          "GS4-2018-Q9",
+          "GS4-2017-Q12",
+          "GS4-2017-Q13",
+          "GS4-2017-Q4",
+          "GS4-2016-Q1",
+          "GS4-2016-Q10",
+          "GS4-2016-Q9",
+          "GS4-2015-Q11",
+          "GS4-2015-Q4",
+          "GS4-2015-Q9",
+          "GS4-2014-Q12",
+          "GS4-2013-Q5",
+          "GS4-2013-Q8"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-civil-service-values-and-ethics-in-administration.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Probity in Governance",
+       "topics": [
+        {
+         "id": "gs4-probity-in-governance",
+         "title": "Probity in Governance",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2025-Q12",
+          "GS4-2025-Q1b",
+          "GS4-2024-Q10",
+          "GS4-2024-Q2b",
+          "GS4-2023-Q8",
+          "GS4-2023-Q9",
+          "GS4-2022-Q10",
+          "GS4-2022-Q7",
+          "GS4-2022-Q9",
+          "GS4-2021-Q13",
+          "GS4-2019-Q10",
+          "GS4-2019-Q5",
+          "GS4-2019-Q6",
+          "GS4-2019-Q7",
+          "GS4-2019-Q8",
+          "GS4-2019-Q9",
+          "GS4-2018-Q10",
+          "GS4-2018-Q11",
+          "GS4-2018-Q12",
+          "GS4-2017-Q1b",
+          "GS4-2016-Q11",
+          "GS4-2016-Q12",
+          "GS4-2015-Q12",
+          "GS4-2015-Q13",
+          "GS4-2014-Q10",
+          "GS4-2014-Q4",
+          "GS4-2014-Q8"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-probity-in-governance.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Case Studies (Section B)",
+     "units": [],
+     "about": "82 PYQs, 2013-2026, about 5.9 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Ethics Case Studies",
+       "topics": [
+        {
+         "id": "gs4-case-corruption-conflict-of-interest-and-integrity",
+         "title": "Case: Corruption, Conflict of Interest & Integrity",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q3b",
+          "GS4-2025-Q3b",
+          "GS4-2025-Q4b",
+          "GS4-2025-Q5b",
+          "GS4-2024-Q12",
+          "GS4-2024-Q13",
+          "GS4-2023-Q1b",
+          "GS4-2023-Q3b",
+          "GS4-2023-Q5b",
+          "GS4-2023-Q6b",
+          "GS4-2022-Q11",
+          "GS4-2022-Q4b",
+          "GS4-2022-Q5b",
+          "GS4-2021-Q1b",
+          "GS4-2021-Q3b",
+          "GS4-2020-Q1b",
+          "GS4-2020-Q2b",
+          "GS4-2019-Q3b",
+          "GS4-2018-Q13",
+          "GS4-2018-Q5b",
+          "GS4-2017-Q3b",
+          "GS4-2016-Q2b",
+          "GS4-2015-Q6b",
+          "GS4-2014-Q2b",
+          "GS4-2014-Q3b",
+          "GS4-2014-Q4b",
+          "GS4-2014-Q5b",
+          "GS4-2013-Q10",
+          "GS4-2013-Q12",
+          "GS4-2013-Q14"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-case-corruption-conflict-of-interest-and-integrity.html"
+        },
+        {
+         "id": "gs4-case-gender-harassment-and-social-issues",
+         "title": "Case: Gender, Harassment & Social Issues",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2025-Q2b",
+          "GS4-2024-Q5b",
+          "GS4-2024-Q6b",
+          "GS4-2023-Q4b",
+          "GS4-2022-Q6b",
+          "GS4-2021-Q4b",
+          "GS4-2021-Q6b",
+          "GS4-2020-Q4b",
+          "GS4-2020-Q5b",
+          "GS4-2019-Q4b",
+          "GS4-2019-Q5b",
+          "GS4-2018-Q2b",
+          "GS4-2017-Q4b",
+          "GS4-2016-Q5b",
+          "GS4-2016-Q6b",
+          "GS4-2015-Q1b",
+          "GS4-2015-Q2",
+          "GS4-2015-Q3b",
+          "GS4-2015-Q4b",
+          "GS4-2015-Q5b",
+          "GS4-2013-Q11"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-case-gender-harassment-and-social-issues.html"
+        },
+        {
+         "id": "gs4-case-crisis-law-and-order-and-public-safety",
+         "title": "Case: Crisis, Law & Order & Public Safety",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q5b",
+          "GS4-2022-Q12",
+          "GS4-2020-Q6b",
+          "GS4-2018-Q3b",
+          "GS4-2018-Q6b",
+          "GS4-2017-Q2b",
+          "GS4-2017-Q6b",
+          "GS4-2016-Q1b",
+          "GS4-2016-Q3b"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-case-crisis-law-and-order-and-public-safety.html"
+        },
+        {
+         "id": "gs4-case-technology-media-and-data-ethics",
+         "title": "Case: Technology, Media & Data Ethics",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q2b",
+          "GS4-2024-Q3b",
+          "GS4-2024-Q4b",
+          "GS4-2023-Q2b",
+          "GS4-2022-Q13",
+          "GS4-2021-Q2b",
+          "GS4-2020-Q7b",
+          "GS4-2013-Q13"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-case-technology-media-and-data-ethics.html"
+        },
+        {
+         "id": "gs4-case-public-service-delivery-and-welfare",
+         "title": "Case: Public Service Delivery & Welfare",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q4b",
+          "GS4-2025-Q6b",
+          "GS4-2021-Q5b",
+          "GS4-2019-Q1b",
+          "GS4-2019-Q2b",
+          "GS4-2017-Q5b",
+          "GS4-2014-Q6b"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-case-public-service-delivery-and-welfare.html"
+        },
+        {
+         "id": "gs4-case-personal-and-professional-dilemmas",
+         "title": "Case: Personal & Professional Dilemmas",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2026-Q1b",
+          "GS4-2026-Q6b",
+          "GS4-2019-Q6b",
+          "GS4-2013-Q9"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-case-personal-and-professional-dilemmas.html"
+        },
+        {
+         "id": "gs4-case-environment-development-and-displacement",
+         "title": "Case: Environment, Development & Displacement",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "GS4-2018-Q4b",
+          "GS4-2016-Q4b",
+          "GS4-2014-Q1b"
+         ],
+         "rel": [],
+         "file": "notes/gs4/gs4-case-environment-development-and-displacement.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "PSIR1",
+   "subjects": [
+    {
+     "name": "Political Theory",
+     "units": [],
+     "about": "154 PYQs, 2016-2026, about 14.0 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Political Theory: Meaning & Approaches",
+       "topics": [
+        {
+         "id": "psir1-political-theory-meaning-and-approaches",
+         "title": "Political Theory: Meaning & Approaches",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q1a",
+          "PSIR1-2025-Q1a",
+          "PSIR1-2025-Q3a",
+          "PSIR1-2024-Q1a",
+          "PSIR1-2024-Q2a",
+          "PSIR1-2023-Q1a",
+          "PSIR1-2023-Q1e",
+          "PSIR1-2023-Q2c",
+          "PSIR1-2022-Q1a",
+          "PSIR1-2021-Q2b",
+          "PSIR1-2020-Q4b",
+          "PSIR1-2019-Q1a",
+          "PSIR1-2018-Q1b",
+          "PSIR1-2016-Q1b"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-political-theory-meaning-and-approaches.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Theories of the State",
+       "topics": [
+        {
+         "id": "psir1-theories-of-the-state",
+         "title": "Theories of the State",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q1b",
+          "PSIR1-2025-Q2a",
+          "PSIR1-2024-Q1b",
+          "PSIR1-2023-Q3c",
+          "PSIR1-2022-Q3a",
+          "PSIR1-2021-Q1a",
+          "PSIR1-2020-Q1a",
+          "PSIR1-2019-Q1b",
+          "PSIR1-2018-Q2a",
+          "PSIR1-2017-Q1b",
+          "PSIR1-2016-Q2b"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-theories-of-the-state.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Justice",
+       "topics": [
+        {
+         "id": "psir1-justice",
+         "title": "Justice",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2025-Q2c",
+          "PSIR1-2023-Q2b",
+          "PSIR1-2022-Q4a",
+          "PSIR1-2022-Q4c",
+          "PSIR1-2021-Q2a",
+          "PSIR1-2020-Q2a",
+          "PSIR1-2019-Q2b",
+          "PSIR1-2018-Q1c",
+          "PSIR1-2018-Q2b",
+          "PSIR1-2017-Q2a",
+          "PSIR1-2016-Q2c"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-justice.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Equality",
+       "topics": [
+        {
+         "id": "psir1-equality",
+         "title": "Equality",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q4b",
+          "PSIR1-2025-Q1b",
+          "PSIR1-2024-Q2c",
+          "PSIR1-2023-Q3b",
+          "PSIR1-2022-Q2b",
+          "PSIR1-2021-Q1b",
+          "PSIR1-2021-Q1c",
+          "PSIR1-2020-Q1b",
+          "PSIR1-2018-Q2c",
+          "PSIR1-2016-Q1c"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-equality.html"
+        }
+       ]
+      },
+      {
+       "title": "E. Rights",
+       "topics": [
+        {
+         "id": "psir1-rights",
+         "title": "Rights",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q1c",
+          "PSIR1-2026-Q2a",
+          "PSIR1-2024-Q3a",
+          "PSIR1-2023-Q1b",
+          "PSIR1-2022-Q1b",
+          "PSIR1-2022-Q3b",
+          "PSIR1-2021-Q2c",
+          "PSIR1-2020-Q2c",
+          "PSIR1-2019-Q2c",
+          "PSIR1-2019-Q4b",
+          "PSIR1-2018-Q3a",
+          "PSIR1-2017-Q3c",
+          "PSIR1-2016-Q3c"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-rights.html"
+        }
+       ]
+      },
+      {
+       "title": "F. Democracy",
+       "topics": [
+        {
+         "id": "psir1-democracy",
+         "title": "Democracy",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q4a",
+          "PSIR1-2025-Q1e",
+          "PSIR1-2024-Q3b",
+          "PSIR1-2023-Q2a",
+          "PSIR1-2022-Q2c",
+          "PSIR1-2021-Q4c",
+          "PSIR1-2020-Q2b",
+          "PSIR1-2019-Q1d",
+          "PSIR1-2018-Q1d",
+          "PSIR1-2018-Q3b",
+          "PSIR1-2017-Q3b",
+          "PSIR1-2016-Q4b"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-democracy.html"
+        }
+       ]
+      },
+      {
+       "title": "G. Power, Hegemony, Ideology & Legitimacy",
+       "topics": [
+        {
+         "id": "psir1-power-hegemony-ideology-and-legitimacy",
+         "title": "Power, Hegemony, Ideology & Legitimacy",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q1d",
+          "PSIR1-2025-Q1c",
+          "PSIR1-2025-Q4c",
+          "PSIR1-2024-Q1e",
+          "PSIR1-2024-Q4a",
+          "PSIR1-2023-Q1d",
+          "PSIR1-2022-Q1d",
+          "PSIR1-2021-Q1d",
+          "PSIR1-2021-Q3c",
+          "PSIR1-2020-Q3b",
+          "PSIR1-2019-Q1c",
+          "PSIR1-2019-Q3a",
+          "PSIR1-2018-Q3c",
+          "PSIR1-2016-Q1e"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-power-hegemony-ideology-and-legitimacy.html"
+        }
+       ]
+      },
+      {
+       "title": "H. Political Ideologies",
+       "topics": [
+        {
+         "id": "psir1-political-ideologies",
+         "title": "Political Ideologies",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q3a",
+          "PSIR1-2026-Q3b",
+          "PSIR1-2025-Q1d",
+          "PSIR1-2025-Q2b",
+          "PSIR1-2025-Q3c",
+          "PSIR1-2024-Q1d",
+          "PSIR1-2024-Q2b",
+          "PSIR1-2023-Q3a",
+          "PSIR1-2022-Q2a",
+          "PSIR1-2020-Q1c",
+          "PSIR1-2019-Q3c",
+          "PSIR1-2019-Q4c",
+          "PSIR1-2018-Q1e",
+          "PSIR1-2017-Q1c",
+          "PSIR1-2017-Q1d",
+          "PSIR1-2017-Q2c",
+          "PSIR1-2017-Q3a",
+          "PSIR1-2017-Q4b",
+          "PSIR1-2016-Q2a"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-political-ideologies.html"
+        }
+       ]
+      },
+      {
+       "title": "I. Indian Political Thought",
+       "topics": [
+        {
+         "id": "psir1-indian-political-thought",
+         "title": "Indian Political Thought",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q2c",
+          "PSIR1-2026-Q3c",
+          "PSIR1-2026-Q4c",
+          "PSIR1-2025-Q3b",
+          "PSIR1-2024-Q3c",
+          "PSIR1-2024-Q4c",
+          "PSIR1-2023-Q4a",
+          "PSIR1-2023-Q4c",
+          "PSIR1-2022-Q4b",
+          "PSIR1-2021-Q3b",
+          "PSIR1-2021-Q4a",
+          "PSIR1-2020-Q1d",
+          "PSIR1-2020-Q3a",
+          "PSIR1-2020-Q3c",
+          "PSIR1-2019-Q1e",
+          "PSIR1-2019-Q3b",
+          "PSIR1-2018-Q4b",
+          "PSIR1-2017-Q1a",
+          "PSIR1-2017-Q4a",
+          "PSIR1-2017-Q4c",
+          "PSIR1-2016-Q1d",
+          "PSIR1-2016-Q3a",
+          "PSIR1-2016-Q4c"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-indian-political-thought.html"
+        }
+       ]
+      },
+      {
+       "title": "J. Western Political Thought",
+       "topics": [
+        {
+         "id": "psir1-western-political-thought",
+         "title": "Western Political Thought",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q1e",
+          "PSIR1-2026-Q2b",
+          "PSIR1-2025-Q4a",
+          "PSIR1-2025-Q4b",
+          "PSIR1-2024-Q1c",
+          "PSIR1-2024-Q4b",
+          "PSIR1-2023-Q1c",
+          "PSIR1-2023-Q4b",
+          "PSIR1-2022-Q1c",
+          "PSIR1-2022-Q1e",
+          "PSIR1-2022-Q3c",
+          "PSIR1-2021-Q1e",
+          "PSIR1-2021-Q3a",
+          "PSIR1-2021-Q4b",
+          "PSIR1-2020-Q1e",
+          "PSIR1-2020-Q4a",
+          "PSIR1-2020-Q4c",
+          "PSIR1-2019-Q2a",
+          "PSIR1-2019-Q4a",
+          "PSIR1-2018-Q1a",
+          "PSIR1-2018-Q4a",
+          "PSIR1-2018-Q4c",
+          "PSIR1-2017-Q1e",
+          "PSIR1-2017-Q2b",
+          "PSIR1-2016-Q1a",
+          "PSIR1-2016-Q3b",
+          "PSIR1-2016-Q4a"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-western-political-thought.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Indian Government & Politics",
+     "units": [],
+     "about": "154 PYQs, 2016-2026, about 14.0 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Indian Nationalism",
+       "topics": [
+        {
+         "id": "psir1-indian-nationalism",
+         "title": "Indian Nationalism",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q5a",
+          "PSIR1-2026-Q6a",
+          "PSIR1-2025-Q5b",
+          "PSIR1-2024-Q7a",
+          "PSIR1-2023-Q5d",
+          "PSIR1-2021-Q5d",
+          "PSIR1-2020-Q5a",
+          "PSIR1-2020-Q6b",
+          "PSIR1-2019-Q5b",
+          "PSIR1-2019-Q6a",
+          "PSIR1-2018-Q5a",
+          "PSIR1-2017-Q5a",
+          "PSIR1-2017-Q8c",
+          "PSIR1-2016-Q5a"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-indian-nationalism.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Making of the Indian Constitution",
+       "topics": [
+        {
+         "id": "psir1-making-of-the-indian-constitution",
+         "title": "Making of the Indian Constitution",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2024-Q5b",
+          "PSIR1-2023-Q5a",
+          "PSIR1-2023-Q6c",
+          "PSIR1-2022-Q8b",
+          "PSIR1-2021-Q5a",
+          "PSIR1-2021-Q5b",
+          "PSIR1-2020-Q5b",
+          "PSIR1-2019-Q5a",
+          "PSIR1-2018-Q5b"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-making-of-the-indian-constitution.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Salient Features of the Constitution",
+       "topics": [
+        {
+         "id": "psir1-salient-features-of-the-constitution",
+         "title": "Salient Features of the Constitution",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q5b",
+          "PSIR1-2024-Q5a",
+          "PSIR1-2024-Q5c",
+          "PSIR1-2024-Q6a",
+          "PSIR1-2023-Q7b",
+          "PSIR1-2022-Q5b",
+          "PSIR1-2022-Q6b",
+          "PSIR1-2021-Q5c",
+          "PSIR1-2021-Q5e",
+          "PSIR1-2021-Q6a",
+          "PSIR1-2020-Q5c",
+          "PSIR1-2019-Q8a",
+          "PSIR1-2019-Q8c",
+          "PSIR1-2017-Q5b",
+          "PSIR1-2016-Q5c",
+          "PSIR1-2016-Q5d",
+          "PSIR1-2016-Q8c"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-salient-features-of-the-constitution.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Principal Organs of Union & State Government",
+       "topics": [
+        {
+         "id": "psir1-principal-organs-of-union-and-state-government",
+         "title": "Principal Organs of Union & State Government",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q7b",
+          "PSIR1-2026-Q8b",
+          "PSIR1-2025-Q6a",
+          "PSIR1-2025-Q6b",
+          "PSIR1-2024-Q5d",
+          "PSIR1-2023-Q8c",
+          "PSIR1-2022-Q5c",
+          "PSIR1-2022-Q7b",
+          "PSIR1-2021-Q6b",
+          "PSIR1-2021-Q8b",
+          "PSIR1-2020-Q5d",
+          "PSIR1-2020-Q7b",
+          "PSIR1-2019-Q6c",
+          "PSIR1-2019-Q8b",
+          "PSIR1-2018-Q6a",
+          "PSIR1-2018-Q6b",
+          "PSIR1-2018-Q7b",
+          "PSIR1-2017-Q6a",
+          "PSIR1-2017-Q7b",
+          "PSIR1-2017-Q8a",
+          "PSIR1-2016-Q7b"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-principal-organs-of-union-and-state-government.html"
+        }
+       ]
+      },
+      {
+       "title": "E. Grassroots Democracy",
+       "topics": [
+        {
+         "id": "psir1-grassroots-democracy",
+         "title": "Grassroots Democracy",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q5d",
+          "PSIR1-2025-Q7a",
+          "PSIR1-2024-Q8c",
+          "PSIR1-2023-Q5c",
+          "PSIR1-2023-Q6a",
+          "PSIR1-2022-Q7a",
+          "PSIR1-2021-Q6c",
+          "PSIR1-2020-Q6c",
+          "PSIR1-2019-Q5d",
+          "PSIR1-2018-Q5c",
+          "PSIR1-2018-Q7a",
+          "PSIR1-2017-Q6b",
+          "PSIR1-2016-Q8a"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-grassroots-democracy.html"
+        }
+       ]
+      },
+      {
+       "title": "F. Statutory Institutions & Commissions",
+       "topics": [
+        {
+         "id": "psir1-statutory-institutions-and-commissions",
+         "title": "Statutory Institutions & Commissions",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2025-Q5e",
+          "PSIR1-2025-Q7c",
+          "PSIR1-2024-Q6b",
+          "PSIR1-2023-Q5e",
+          "PSIR1-2022-Q5d",
+          "PSIR1-2021-Q8a",
+          "PSIR1-2020-Q6a",
+          "PSIR1-2019-Q7b",
+          "PSIR1-2019-Q7c",
+          "PSIR1-2017-Q7c",
+          "PSIR1-2016-Q7c",
+          "PSIR1-2016-Q8b"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-statutory-institutions-and-commissions.html"
+        }
+       ]
+      },
+      {
+       "title": "G. Federalism",
+       "topics": [
+        {
+         "id": "psir1-federalism",
+         "title": "Federalism",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q6c",
+          "PSIR1-2026-Q8a",
+          "PSIR1-2025-Q5d",
+          "PSIR1-2025-Q6c",
+          "PSIR1-2023-Q7a",
+          "PSIR1-2022-Q6c",
+          "PSIR1-2021-Q7b",
+          "PSIR1-2020-Q5e",
+          "PSIR1-2020-Q7a",
+          "PSIR1-2019-Q5c",
+          "PSIR1-2018-Q5d",
+          "PSIR1-2018-Q7c",
+          "PSIR1-2017-Q5c",
+          "PSIR1-2016-Q5e"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-federalism.html"
+        }
+       ]
+      },
+      {
+       "title": "H. Planning & Economic Development",
+       "topics": [
+        {
+         "id": "psir1-planning-and-economic-development",
+         "title": "Planning & Economic Development",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q5e",
+          "PSIR1-2025-Q5c",
+          "PSIR1-2025-Q8b",
+          "PSIR1-2024-Q6c",
+          "PSIR1-2024-Q7b",
+          "PSIR1-2023-Q6b",
+          "PSIR1-2022-Q7c",
+          "PSIR1-2021-Q7c",
+          "PSIR1-2020-Q7c",
+          "PSIR1-2019-Q6b",
+          "PSIR1-2018-Q8a",
+          "PSIR1-2017-Q8b",
+          "PSIR1-2016-Q6a",
+          "PSIR1-2016-Q7a"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-planning-and-economic-development.html"
+        }
+       ]
+      },
+      {
+       "title": "I. Caste, Religion & Ethnicity in Politics",
+       "topics": [
+        {
+         "id": "psir1-caste-religion-and-ethnicity-in-politics",
+         "title": "Caste, Religion & Ethnicity in Politics",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q5c",
+          "PSIR1-2026-Q7c",
+          "PSIR1-2025-Q7b",
+          "PSIR1-2024-Q8b",
+          "PSIR1-2023-Q8a",
+          "PSIR1-2022-Q8a",
+          "PSIR1-2021-Q8c",
+          "PSIR1-2020-Q8b",
+          "PSIR1-2018-Q6c",
+          "PSIR1-2017-Q5e",
+          "PSIR1-2017-Q6c",
+          "PSIR1-2016-Q5b",
+          "PSIR1-2016-Q6b"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-caste-religion-and-ethnicity-in-politics.html"
+        }
+       ]
+      },
+      {
+       "title": "J. Party System & Electoral Behaviour",
+       "topics": [
+        {
+         "id": "psir1-party-system-and-electoral-behaviour",
+         "title": "Party System & Electoral Behaviour",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q6b",
+          "PSIR1-2026-Q7a",
+          "PSIR1-2025-Q8a",
+          "PSIR1-2025-Q8c",
+          "PSIR1-2024-Q7c",
+          "PSIR1-2023-Q8b",
+          "PSIR1-2022-Q6a",
+          "PSIR1-2022-Q8c",
+          "PSIR1-2021-Q7a",
+          "PSIR1-2020-Q8a",
+          "PSIR1-2019-Q7a",
+          "PSIR1-2018-Q5e",
+          "PSIR1-2018-Q8b",
+          "PSIR1-2017-Q5d",
+          "PSIR1-2017-Q7a",
+          "PSIR1-2016-Q6c"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-party-system-and-electoral-behaviour.html"
+        }
+       ]
+      },
+      {
+       "title": "K. Social Movements",
+       "topics": [
+        {
+         "id": "psir1-social-movements",
+         "title": "Social Movements",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR1-2026-Q8c",
+          "PSIR1-2025-Q5a",
+          "PSIR1-2024-Q5e",
+          "PSIR1-2024-Q8a",
+          "PSIR1-2023-Q5b",
+          "PSIR1-2023-Q7c",
+          "PSIR1-2022-Q5a",
+          "PSIR1-2022-Q5e",
+          "PSIR1-2020-Q8c",
+          "PSIR1-2019-Q5e",
+          "PSIR1-2018-Q8c"
+         ],
+         "rel": [],
+         "file": "notes/psir1/psir1-social-movements.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "PSIR2",
+   "subjects": [
+    {
+     "name": "Comparative Politics & International Politics",
+     "units": [],
+     "about": "158 PYQs, 2016-2026, about 14.4 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Comparative Politics",
+       "topics": [
+        {
+         "id": "psir2-comparative-politics",
+         "title": "Comparative Politics",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q1a",
+          "PSIR2-2025-Q1a",
+          "PSIR2-2024-Q1a",
+          "PSIR2-2023-Q1a",
+          "PSIR2-2023-Q1b",
+          "PSIR2-2022-Q1a",
+          "PSIR2-2021-Q1a",
+          "PSIR2-2020-Q1a",
+          "PSIR2-2019-Q2a",
+          "PSIR2-2018-Q1a",
+          "PSIR2-2017-Q1a",
+          "PSIR2-2016-Q1a"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-comparative-politics.html"
+        }
+       ]
+      },
+      {
+       "title": "B. State in Comparative Perspective",
+       "topics": [
+        {
+         "id": "psir2-state-in-comparative-perspective",
+         "title": "State in Comparative Perspective",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q1b",
+          "PSIR2-2026-Q2a",
+          "PSIR2-2025-Q2a",
+          "PSIR2-2024-Q2b",
+          "PSIR2-2021-Q2a",
+          "PSIR2-2021-Q4a",
+          "PSIR2-2020-Q1b",
+          "PSIR2-2019-Q4c",
+          "PSIR2-2018-Q1b",
+          "PSIR2-2017-Q2b",
+          "PSIR2-2017-Q2c",
+          "PSIR2-2016-Q1e"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-state-in-comparative-perspective.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Politics of Representation & Participation",
+       "topics": [
+        {
+         "id": "psir2-politics-of-representation-and-participation",
+         "title": "Politics of Representation & Participation",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q1d",
+          "PSIR2-2025-Q1d",
+          "PSIR2-2025-Q1e",
+          "PSIR2-2025-Q3a",
+          "PSIR2-2024-Q3a",
+          "PSIR2-2024-Q3b",
+          "PSIR2-2023-Q1c",
+          "PSIR2-2022-Q2a",
+          "PSIR2-2022-Q2b",
+          "PSIR2-2021-Q1b",
+          "PSIR2-2021-Q3a",
+          "PSIR2-2020-Q1c",
+          "PSIR2-2019-Q2b",
+          "PSIR2-2019-Q4b",
+          "PSIR2-2018-Q1c",
+          "PSIR2-2017-Q1c",
+          "PSIR2-2016-Q1b",
+          "PSIR2-2016-Q4c"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-politics-of-representation-and-participation.html"
+        }
+       ]
+      },
+      {
+       "title": "D. Globalisation",
+       "topics": [
+        {
+         "id": "psir2-globalisation",
+         "title": "Globalisation",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2025-Q3c",
+          "PSIR2-2024-Q2a",
+          "PSIR2-2023-Q4a",
+          "PSIR2-2022-Q1b",
+          "PSIR2-2021-Q3b",
+          "PSIR2-2020-Q1d",
+          "PSIR2-2017-Q1b",
+          "PSIR2-2016-Q1c"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-globalisation.html"
+        }
+       ]
+      },
+      {
+       "title": "E. Approaches to the Study of IR",
+       "topics": [
+        {
+         "id": "psir2-approaches-to-the-study-of-ir",
+         "title": "Approaches to the Study of IR",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q1e",
+          "PSIR2-2026-Q3b",
+          "PSIR2-2025-Q1b",
+          "PSIR2-2024-Q1b",
+          "PSIR2-2024-Q1d",
+          "PSIR2-2023-Q2b",
+          "PSIR2-2023-Q4b",
+          "PSIR2-2022-Q1c",
+          "PSIR2-2022-Q4b",
+          "PSIR2-2021-Q1c",
+          "PSIR2-2021-Q2b",
+          "PSIR2-2020-Q1e",
+          "PSIR2-2019-Q3a",
+          "PSIR2-2018-Q1d",
+          "PSIR2-2018-Q4c",
+          "PSIR2-2017-Q1e",
+          "PSIR2-2017-Q2a",
+          "PSIR2-2017-Q4c",
+          "PSIR2-2016-Q1d"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-approaches-to-the-study-of-ir.html"
+        }
+       ]
+      },
+      {
+       "title": "F. Key Concepts in IR",
+       "topics": [
+        {
+         "id": "psir2-key-concepts-in-ir",
+         "title": "Key Concepts in IR",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q1c",
+          "PSIR2-2026-Q2c",
+          "PSIR2-2025-Q2c",
+          "PSIR2-2025-Q3b",
+          "PSIR2-2024-Q4a",
+          "PSIR2-2022-Q1e",
+          "PSIR2-2022-Q3b",
+          "PSIR2-2021-Q2c",
+          "PSIR2-2020-Q2a",
+          "PSIR2-2019-Q1a",
+          "PSIR2-2018-Q1e",
+          "PSIR2-2016-Q4a",
+          "PSIR2-2016-Q4b"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-key-concepts-in-ir.html"
+        }
+       ]
+      },
+      {
+       "title": "G. Changing International Political Order",
+       "topics": [
+        {
+         "id": "psir2-changing-international-political-order",
+         "title": "Changing International Political Order",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q3a",
+          "PSIR2-2026-Q3c",
+          "PSIR2-2024-Q1c",
+          "PSIR2-2024-Q3c",
+          "PSIR2-2023-Q2a",
+          "PSIR2-2023-Q3a",
+          "PSIR2-2023-Q4c",
+          "PSIR2-2022-Q1d",
+          "PSIR2-2022-Q3a",
+          "PSIR2-2021-Q3c",
+          "PSIR2-2020-Q2c",
+          "PSIR2-2020-Q3a",
+          "PSIR2-2019-Q1b",
+          "PSIR2-2019-Q3b",
+          "PSIR2-2018-Q2a",
+          "PSIR2-2018-Q2b",
+          "PSIR2-2018-Q4b",
+          "PSIR2-2017-Q3a",
+          "PSIR2-2017-Q3b",
+          "PSIR2-2016-Q2c",
+          "PSIR2-2016-Q3b",
+          "PSIR2-2016-Q7c"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-changing-international-political-order.html"
+        }
+       ]
+      },
+      {
+       "title": "H. Evolution of the International Economic System",
+       "topics": [
+        {
+         "id": "psir2-evolution-of-the-international-economic-system",
+         "title": "Evolution of the International Economic System",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q4b",
+          "PSIR2-2024-Q4b",
+          "PSIR2-2022-Q4a",
+          "PSIR2-2020-Q3b",
+          "PSIR2-2020-Q3c",
+          "PSIR2-2019-Q4a",
+          "PSIR2-2018-Q2c",
+          "PSIR2-2016-Q3a",
+          "PSIR2-2016-Q7b"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-evolution-of-the-international-economic-system.html"
+        }
+       ]
+      },
+      {
+       "title": "I. United Nations",
+       "topics": [
+        {
+         "id": "psir2-united-nations",
+         "title": "United Nations",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2023-Q1d",
+          "PSIR2-2023-Q1e",
+          "PSIR2-2022-Q2c",
+          "PSIR2-2021-Q1d",
+          "PSIR2-2020-Q2b",
+          "PSIR2-2020-Q4a",
+          "PSIR2-2019-Q1c",
+          "PSIR2-2019-Q2c",
+          "PSIR2-2018-Q3a",
+          "PSIR2-2017-Q3c",
+          "PSIR2-2016-Q2b"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-united-nations.html"
+        }
+       ]
+      },
+      {
+       "title": "J. Regionalisation of World Politics",
+       "topics": [
+        {
+         "id": "psir2-regionalisation-of-world-politics",
+         "title": "Regionalisation of World Politics",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q4a",
+          "PSIR2-2025-Q4a",
+          "PSIR2-2025-Q4b",
+          "PSIR2-2025-Q4c",
+          "PSIR2-2024-Q2c",
+          "PSIR2-2024-Q4c",
+          "PSIR2-2023-Q3b",
+          "PSIR2-2021-Q4b",
+          "PSIR2-2021-Q4c",
+          "PSIR2-2020-Q4b",
+          "PSIR2-2019-Q1d",
+          "PSIR2-2018-Q3c",
+          "PSIR2-2017-Q1d",
+          "PSIR2-2017-Q4b",
+          "PSIR2-2016-Q3c"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-regionalisation-of-world-politics.html"
+        }
+       ]
+      },
+      {
+       "title": "K. Contemporary Global Concerns",
+       "topics": [
+        {
+         "id": "psir2-contemporary-global-concerns",
+         "title": "Contemporary Global Concerns",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q2b",
+          "PSIR2-2026-Q4c",
+          "PSIR2-2025-Q1c",
+          "PSIR2-2025-Q2b",
+          "PSIR2-2024-Q1e",
+          "PSIR2-2023-Q2c",
+          "PSIR2-2023-Q3c",
+          "PSIR2-2022-Q3c",
+          "PSIR2-2022-Q4c",
+          "PSIR2-2021-Q1e",
+          "PSIR2-2020-Q4c",
+          "PSIR2-2019-Q1e",
+          "PSIR2-2019-Q3c",
+          "PSIR2-2018-Q3b",
+          "PSIR2-2018-Q4a",
+          "PSIR2-2017-Q4a",
+          "PSIR2-2016-Q2a",
+          "PSIR2-2016-Q7a",
+          "PSIR2-2016-Q8a"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-contemporary-global-concerns.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India and the World",
+     "units": [],
+     "about": "150 PYQs, 2016-2026, about 13.6 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Indian Foreign Policy",
+       "topics": [
+        {
+         "id": "psir2-indian-foreign-policy",
+         "title": "Indian Foreign Policy",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2025-Q5b",
+          "PSIR2-2025-Q6a",
+          "PSIR2-2024-Q6a",
+          "PSIR2-2023-Q5a",
+          "PSIR2-2023-Q8a",
+          "PSIR2-2022-Q5a",
+          "PSIR2-2022-Q5e",
+          "PSIR2-2022-Q8c",
+          "PSIR2-2021-Q5b",
+          "PSIR2-2021-Q7b",
+          "PSIR2-2020-Q5a",
+          "PSIR2-2020-Q8c",
+          "PSIR2-2019-Q5a",
+          "PSIR2-2019-Q8a",
+          "PSIR2-2018-Q5a",
+          "PSIR2-2018-Q5b",
+          "PSIR2-2018-Q7a",
+          "PSIR2-2017-Q5a",
+          "PSIR2-2016-Q5a"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-indian-foreign-policy.html"
+        }
+       ]
+      },
+      {
+       "title": "B. India & the Non-Alignment Movement",
+       "topics": [
+        {
+         "id": "psir2-india-and-the-non-alignment-movement",
+         "title": "India & the Non-Alignment Movement",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q7c",
+          "PSIR2-2025-Q5d",
+          "PSIR2-2025-Q7c",
+          "PSIR2-2024-Q8c",
+          "PSIR2-2021-Q6a",
+          "PSIR2-2019-Q5b",
+          "PSIR2-2016-Q5b"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-india-and-the-non-alignment-movement.html"
+        }
+       ]
+      },
+      {
+       "title": "C. India & South Asia",
+       "topics": [
+        {
+         "id": "psir2-india-and-south-asia",
+         "title": "India & South Asia",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q5b",
+          "PSIR2-2026-Q5d",
+          "PSIR2-2026-Q6a",
+          "PSIR2-2026-Q6b",
+          "PSIR2-2026-Q7a",
+          "PSIR2-2026-Q7b",
+          "PSIR2-2025-Q5a",
+          "PSIR2-2025-Q8c",
+          "PSIR2-2024-Q5b",
+          "PSIR2-2024-Q5e",
+          "PSIR2-2024-Q7a",
+          "PSIR2-2024-Q8b",
+          "PSIR2-2023-Q5b",
+          "PSIR2-2023-Q5d",
+          "PSIR2-2023-Q7b",
+          "PSIR2-2022-Q5b",
+          "PSIR2-2022-Q5c",
+          "PSIR2-2022-Q8b",
+          "PSIR2-2021-Q5e",
+          "PSIR2-2021-Q6c",
+          "PSIR2-2021-Q7a",
+          "PSIR2-2020-Q5b",
+          "PSIR2-2020-Q5c",
+          "PSIR2-2020-Q5d",
+          "PSIR2-2020-Q5e",
+          "PSIR2-2020-Q8a",
+          "PSIR2-2018-Q5c",
+          "PSIR2-2018-Q8a",
+          "PSIR2-2017-Q5b",
+          "PSIR2-2017-Q5c",
+          "PSIR2-2017-Q6b",
+          "PSIR2-2016-Q5e",
+          "PSIR2-2016-Q8c"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-india-and-south-asia.html"
+        }
+       ]
+      },
+      {
+       "title": "D. India & the Global South",
+       "topics": [
+        {
+         "id": "psir2-india-and-the-global-south",
+         "title": "India & the Global South",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q5a",
+          "PSIR2-2026-Q5e",
+          "PSIR2-2026-Q8c",
+          "PSIR2-2025-Q7b",
+          "PSIR2-2025-Q8b",
+          "PSIR2-2024-Q5c",
+          "PSIR2-2024-Q6c",
+          "PSIR2-2023-Q5c",
+          "PSIR2-2023-Q5e",
+          "PSIR2-2023-Q8c",
+          "PSIR2-2022-Q6a",
+          "PSIR2-2021-Q5c",
+          "PSIR2-2021-Q8c",
+          "PSIR2-2020-Q6a",
+          "PSIR2-2019-Q5c",
+          "PSIR2-2018-Q6a",
+          "PSIR2-2018-Q6b",
+          "PSIR2-2018-Q6c",
+          "PSIR2-2017-Q6a",
+          "PSIR2-2017-Q6c"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-india-and-the-global-south.html"
+        }
+       ]
+      },
+      {
+       "title": "E. India & Global Centres of Power",
+       "topics": [
+        {
+         "id": "psir2-india-and-global-centres-of-power",
+         "title": "India & Global Centres of Power",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q6c",
+          "PSIR2-2026-Q8a",
+          "PSIR2-2025-Q5c",
+          "PSIR2-2025-Q5e",
+          "PSIR2-2025-Q6c",
+          "PSIR2-2025-Q7a",
+          "PSIR2-2024-Q6b",
+          "PSIR2-2024-Q7c",
+          "PSIR2-2023-Q6a",
+          "PSIR2-2022-Q5d",
+          "PSIR2-2022-Q7a",
+          "PSIR2-2021-Q6b",
+          "PSIR2-2021-Q8a",
+          "PSIR2-2020-Q6b",
+          "PSIR2-2020-Q6c",
+          "PSIR2-2020-Q7a",
+          "PSIR2-2019-Q6a",
+          "PSIR2-2019-Q6b",
+          "PSIR2-2018-Q7b",
+          "PSIR2-2018-Q8b",
+          "PSIR2-2018-Q8c",
+          "PSIR2-2017-Q7a",
+          "PSIR2-2017-Q7b",
+          "PSIR2-2017-Q8a",
+          "PSIR2-2017-Q8b",
+          "PSIR2-2016-Q5c",
+          "PSIR2-2016-Q6b"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-india-and-global-centres-of-power.html"
+        }
+       ]
+      },
+      {
+       "title": "F. India & the UN System",
+       "topics": [
+        {
+         "id": "psir2-india-and-the-un-system",
+         "title": "India & the UN System",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2024-Q5a",
+          "PSIR2-2023-Q6b",
+          "PSIR2-2022-Q7c",
+          "PSIR2-2021-Q8b",
+          "PSIR2-2020-Q7b",
+          "PSIR2-2019-Q6c",
+          "PSIR2-2018-Q7c",
+          "PSIR2-2017-Q5d",
+          "PSIR2-2017-Q7c",
+          "PSIR2-2016-Q6c"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-india-and-the-un-system.html"
+        }
+       ]
+      },
+      {
+       "title": "G. India & the Nuclear Question",
+       "topics": [
+        {
+         "id": "psir2-india-and-the-nuclear-question",
+         "title": "India & the Nuclear Question",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2025-Q8a",
+          "PSIR2-2024-Q7b",
+          "PSIR2-2023-Q7a",
+          "PSIR2-2022-Q6c",
+          "PSIR2-2021-Q7c",
+          "PSIR2-2020-Q7c",
+          "PSIR2-2019-Q8c",
+          "PSIR2-2017-Q8c",
+          "PSIR2-2016-Q5d"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-india-and-the-nuclear-question.html"
+        }
+       ]
+      },
+      {
+       "title": "H. Recent Developments in Indian Foreign Policy",
+       "topics": [
+        {
+         "id": "psir2-recent-developments-in-indian-foreign-policy",
+         "title": "Recent Developments in Indian Foreign Policy",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "PSIR2-2026-Q5c",
+          "PSIR2-2026-Q8b",
+          "PSIR2-2025-Q6b",
+          "PSIR2-2024-Q5d",
+          "PSIR2-2024-Q8a",
+          "PSIR2-2023-Q6c",
+          "PSIR2-2023-Q7c",
+          "PSIR2-2023-Q8b",
+          "PSIR2-2022-Q6b",
+          "PSIR2-2022-Q7b",
+          "PSIR2-2022-Q8a",
+          "PSIR2-2021-Q5a",
+          "PSIR2-2021-Q5d",
+          "PSIR2-2020-Q8b",
+          "PSIR2-2019-Q5d",
+          "PSIR2-2019-Q5e",
+          "PSIR2-2019-Q7a",
+          "PSIR2-2019-Q7b",
+          "PSIR2-2019-Q7c",
+          "PSIR2-2019-Q8b",
+          "PSIR2-2018-Q5d",
+          "PSIR2-2018-Q5e",
+          "PSIR2-2017-Q5e",
+          "PSIR2-2016-Q6a",
+          "PSIR2-2016-Q8b"
+         ],
+         "rel": [],
+         "file": "notes/psir2/psir2-recent-developments-in-indian-foreign-policy.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "ESSAY",
+   "subjects": [
+    {
+     "name": "Philosophical & abstract",
+     "units": [],
+     "about": "44 PYQs, 2016-2026, about 4.0 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Life, Self & Happiness",
+       "topics": [
+        {
+         "id": "essay-life-self-and-happiness",
+         "title": "Life, Self & Happiness",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2026-Q1",
+          "ESSAY-2026-Q3",
+          "ESSAY-2025-Q4",
+          "ESSAY-2025-Q5",
+          "ESSAY-2025-Q6",
+          "ESSAY-2025-Q7",
+          "ESSAY-2024-Q3",
+          "ESSAY-2023-Q3",
+          "ESSAY-2022-Q4",
+          "ESSAY-2022-Q6",
+          "ESSAY-2022-Q7",
+          "ESSAY-2021-Q2",
+          "ESSAY-2021-Q3",
+          "ESSAY-2021-Q4",
+          "ESSAY-2020-Q1",
+          "ESSAY-2020-Q2",
+          "ESSAY-2020-Q3",
+          "ESSAY-2020-Q4",
+          "ESSAY-2019-Q4",
+          "ESSAY-2018-Q2",
+          "ESSAY-2018-Q8",
+          "ESSAY-2017-Q5"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-life-self-and-happiness.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Ethics, Values & Character",
+       "topics": [
+        {
+         "id": "essay-ethics-values-and-character",
+         "title": "Ethics, Values & Character",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2026-Q2",
+          "ESSAY-2026-Q7",
+          "ESSAY-2025-Q1",
+          "ESSAY-2025-Q8",
+          "ESSAY-2024-Q6",
+          "ESSAY-2022-Q8",
+          "ESSAY-2019-Q2",
+          "ESSAY-2018-Q5",
+          "ESSAY-2018-Q7",
+          "ESSAY-2016-Q2"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-ethics-values-and-character.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Knowledge, Education, Science & Creativity",
+       "topics": [
+        {
+         "id": "essay-knowledge-education-science-and-creativity",
+         "title": "Knowledge, Education, Science & Creativity",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2026-Q6",
+          "ESSAY-2025-Q3",
+          "ESSAY-2024-Q2",
+          "ESSAY-2024-Q4",
+          "ESSAY-2024-Q7",
+          "ESSAY-2023-Q1",
+          "ESSAY-2023-Q4",
+          "ESSAY-2023-Q6",
+          "ESSAY-2023-Q8",
+          "ESSAY-2021-Q6",
+          "ESSAY-2019-Q1",
+          "ESSAY-2017-Q3"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-knowledge-education-science-and-creativity.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Society & polity",
+     "units": [],
+     "about": "18 PYQs, 2016-2026, about 1.6 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Society, Gender & Social Justice",
+       "topics": [
+        {
+         "id": "essay-society-gender-and-social-justice",
+         "title": "Society, Gender & Social Justice",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2023-Q5",
+          "ESSAY-2023-Q7",
+          "ESSAY-2021-Q5",
+          "ESSAY-2020-Q6",
+          "ESSAY-2020-Q7",
+          "ESSAY-2019-Q3",
+          "ESSAY-2019-Q6",
+          "ESSAY-2017-Q6",
+          "ESSAY-2016-Q1"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-society-gender-and-social-justice.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Polity, Governance & Leadership",
+       "topics": [
+        {
+         "id": "essay-polity-governance-and-leadership",
+         "title": "Polity, Governance & Leadership",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2026-Q8",
+          "ESSAY-2024-Q8",
+          "ESSAY-2023-Q2",
+          "ESSAY-2022-Q5",
+          "ESSAY-2021-Q8",
+          "ESSAY-2019-Q7",
+          "ESSAY-2017-Q2",
+          "ESSAY-2016-Q3",
+          "ESSAY-2016-Q5"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-polity-governance-and-leadership.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Economy, environment & technology",
+     "units": [],
+     "about": "15 PYQs, 2016-2026, about 1.4 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. Economy & Development",
+       "topics": [
+        {
+         "id": "essay-economy-and-development",
+         "title": "Economy & Development",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2018-Q3",
+          "ESSAY-2017-Q1",
+          "ESSAY-2016-Q4",
+          "ESSAY-2016-Q7",
+          "ESSAY-2016-Q8"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-economy-and-development.html"
+        }
+       ]
+      },
+      {
+       "title": "B. Environment & Nature",
+       "topics": [
+        {
+         "id": "essay-environment-and-nature",
+         "title": "Environment & Nature",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2026-Q5",
+          "ESSAY-2024-Q1",
+          "ESSAY-2022-Q1",
+          "ESSAY-2018-Q1",
+          "ESSAY-2017-Q7"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-environment-and-nature.html"
+        }
+       ]
+      },
+      {
+       "title": "C. Technology, Media & the Digital World",
+       "topics": [
+        {
+         "id": "essay-technology-media-and-the-digital-world",
+         "title": "Technology, Media & the Digital World",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2024-Q5",
+          "ESSAY-2021-Q1",
+          "ESSAY-2019-Q8",
+          "ESSAY-2017-Q8",
+          "ESSAY-2016-Q6"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-technology-media-and-the-digital-world.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "World, history & culture",
+     "units": [],
+     "about": "11 PYQs, 2016-2026, about 1.0 questions per paper. Notes planned.",
+     "themes": [
+      {
+       "title": "A. International Relations, War & Peace",
+       "topics": [
+        {
+         "id": "essay-international-relations-war-and-peace",
+         "title": "International Relations, War & Peace",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2026-Q4",
+          "ESSAY-2025-Q2",
+          "ESSAY-2020-Q8",
+          "ESSAY-2018-Q4",
+          "ESSAY-2017-Q4"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-international-relations-war-and-peace.html"
+        }
+       ]
+      },
+      {
+       "title": "B. History, Culture & Civilisation",
+       "topics": [
+        {
+         "id": "essay-history-culture-and-civilisation",
+         "title": "History, Culture & Civilisation",
+         "units": [],
+         "status": "done",
+         "pyqs": [
+          "ESSAY-2022-Q2",
+          "ESSAY-2022-Q3",
+          "ESSAY-2021-Q7",
+          "ESSAY-2020-Q5",
+          "ESSAY-2019-Q5",
+          "ESSAY-2018-Q6"
+         ],
+         "rel": [],
+         "file": "notes/essay/essay-history-culture-and-civilisation.html"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

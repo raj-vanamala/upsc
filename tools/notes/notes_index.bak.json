@@ -1,0 +1,67 @@
+{
+ "updated": "2026-11-27",
+ "papers": [
+  {
+   "paper": "GS3",
+   "subjects": [
+    {
+     "name": "Agriculture & Food",
+     "units": ["GS3-U07", "GS3-U08", "GS3-U09", "GS3-U10"],
+     "about": "56 PYQs, 2013-2026: about 3-4 questions (about 45 marks) every GS3 paper. 2026 asked 4 agriculture questions.",
+     "themes": [
+      {
+       "title": "A. Production, cropping and transformation",
+       "topics": [
+        {"id": "agri-transformation", "title": "Agricultural transformation: revolutions, scarcity to surplus, technology missions", "units": ["GS3-U07"], "status": "planned", "pyqs": ["GS3-2026-Q13", "GS3-2026-Q3", "GS3-2017-Q5"], "rel": ["GS1-2014-Q23"]},
+        {"id": "cropping-diversification", "title": "Cropping patterns and crop diversification (rice-wheat trap, high-value crops)", "units": ["GS3-U07"], "status": "planned", "pyqs": ["GS3-2025-Q5", "GS3-2023-Q7", "GS3-2021-Q4", "GS3-2020-Q5", "GS3-2018-Q7", "GS3-2017-Q4"], "rel": ["GS3-2017-Q6"]},
+        {"id": "millets", "title": "Millets and nutritional security", "units": ["GS3-U07", "GS3-U08"], "status": "planned", "pyqs": ["GS3-2024-Q3", "GS3-2018-Q5"], "rel": []},
+        {"id": "ifs-sustainable", "title": "Integrated Farming System and sustainable / natural farming", "units": ["GS3-U07"], "status": "planned", "pyqs": ["GS3-2022-Q3", "GS3-2019-Q5", "GS3-2016-Q7"], "rel": []}
+       ]
+      },
+      {
+       "title": "B. Inputs: water and technology",
+       "topics": [
+        {"id": "irrigation", "title": "Irrigation, water-use efficiency, micro-irrigation and watersheds", "units": ["GS3-U07"], "status": "done", "file": "notes/gs3/irrigation.html", "pyqs": ["GS3-2024-Q5", "GS3-2021-Q5", "GS3-2020-Q6", "GS3-2019-Q6", "GS3-2016-Q6"], "rel": ["GS3-2025-Q14", "GS3-2020-Q13", "GS1-2024-Q20", "GS1-2019-Q14", "GS1-2018-Q14", "GS1-2017-Q14", "GS1-2016-Q15", "GS1-2015-Q18"]},
+        {"id": "digital-agri", "title": "Digital agriculture and e-technology (AgriStack, drones, e-NAM)", "units": ["GS3-U07"], "status": "planned", "pyqs": ["GS3-2023-Q5", "GS3-2015-Q5"], "rel": []}
+       ]
+      },
+      {
+       "title": "C. Marketing, credit and risk",
+       "topics": [
+        {"id": "agri-marketing", "title": "Agricultural marketing: APMC, e-NAM, transport and marketing constraints", "units": ["GS3-U07", "GS3-U09"], "status": "planned", "pyqs": ["GS3-2026-Q4", "GS3-2022-Q6", "GS3-2020-Q4", "GS3-2014-Q3"], "rel": []},
+        {"id": "credit-insurance", "title": "Agricultural credit, cooperatives and crop insurance", "units": ["GS3-U07", "GS3-U08"], "status": "planned", "pyqs": ["GS3-2016-Q8", "GS3-2014-Q4"], "rel": ["GS3-2017-Q6"]}
+       ]
+      },
+      {
+       "title": "D. Price support, subsidies and food security",
+       "topics": [
+        {"id": "msp-buffer", "title": "MSP, procurement, buffer stocks and storage", "units": ["GS3-U08"], "status": "done", "file": "notes/gs3/msp-buffer.html", "pyqs": ["GS3-2024-Q4", "GS3-2018-Q6", "GS3-2017-Q6"], "rel": ["GS3-2026-Q14", "GS3-2023-Q6", "GS3-2020-Q5", "GS3-2014-Q3", "GS3-2026-Q13"]},
+        {"id": "subsidies-dbt-wto", "title": "Farm subsidies, DBT and WTO issues", "units": ["GS3-U08"], "status": "planned", "pyqs": ["GS3-2026-Q14", "GS3-2023-Q6", "GS3-2015-Q6", "GS3-2013-Q5"], "rel": ["GS2-2014-Q19"]},
+        {"id": "pds-nfsa", "title": "PDS, NFSA and food security", "units": ["GS3-U08"], "status": "planned", "pyqs": ["GS3-2022-Q4", "GS3-2021-Q6", "GS3-2019-Q7", "GS3-2013-Q4"], "rel": []}
+       ]
+      },
+      {
+       "title": "E. Food processing and supply chain",
+       "topics": [
+        {"id": "food-processing", "title": "Food processing industry: scope, bottlenecks and policy", "units": ["GS3-U09"], "status": "planned", "pyqs": ["GS3-2025-Q7", "GS3-2022-Q5", "GS3-2020-Q7", "GS3-2019-Q8", "GS3-2017-Q7"], "rel": []},
+        {"id": "supply-chain", "title": "Agri supply chain, cold chain and biotech for perishables", "units": ["GS3-U09"], "status": "planned", "pyqs": ["GS3-2026-Q5", "GS3-2025-Q6", "GS3-2018-Q8", "GS3-2015-Q19"], "rel": []}
+       ]
+      },
+      {
+       "title": "F. Allied sectors",
+       "topics": [
+        {"id": "livestock-allied", "title": "Livestock, dairy and fisheries", "units": ["GS3-U08"], "status": "planned", "pyqs": ["GS3-2015-Q4", "GS3-2013-Q6"], "rel": []}
+       ]
+      },
+      {
+       "title": "G. Land",
+       "topics": [
+        {"id": "land-reforms", "title": "Land reforms, holdings, leasing and land acquisition", "units": ["GS3-U10"], "status": "planned", "pyqs": ["GS3-2024-Q6", "GS3-2023-Q8", "GS3-2021-Q7", "GS3-2016-Q9", "GS3-2015-Q3", "GS3-2014-Q5", "GS3-2013-Q8"], "rel": []}
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+"ECO-U4-001": {
+ "fix": {"theme": "Animal Husbandry, Fisheries & Allied", "stem": "Consider the following statements about the Rashtriya Gokul Mission:\nI. It is important for the upliftment of rural poor as majority of low producing indigenous animals are with small and marginal farmers and landless labourers.\nII. It was initiated to promote indigenous cattle and buffalo rearing and conservation in a scientific and holistic manner.\nWhich of the statements given above is/are correct?", "options": {"a": "I only", "b": "II only", "c": "Both I and II", "d": "Neither I nor II"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement I reads like a justification rather than a fact, so some doubt it. It is the scheme's stated rationale. Statement II includes buffalo, and the original 2014 RGM was 'indigenous bovine' (cattle and buffalo).",
+  "concept": "RGM (2014, extended 2021-26): conservation and genetic upgrade of indigenous breeds, Gokul Grams, sex-sorted semen, IVF.",
+  "approach": "Scheme-objective statements quoting official text are usually true. Look for wrong ministries, years or targets.",
+  "tip": "Allied-sector schemes: RGM, NAIP, PMMSY (fisheries), NLM (livestock)."}
+},
+"ECO-U4-002": {
+ "fix": {"theme": "Infrastructure, Energy & Transport", "stem": "Consider the following statements about 'PM Surya Ghar Muft Bijli Yojana':\nI. It targets installation of one crore solar rooftop panels in the residential sector.\nII. The Ministry of New and Renewable Energy aims to impart training on installation, operation, maintenance and repairs of solar rooftop systems at grassroot levels.\nIII. It aims to create more than three lakhs skilled manpower through fresh skilling, and upskilling, under scheme component of capacity building.\nWhich of the statements given above are correct?", "options": {"a": "I and II only", "b": "I and III only", "c": "II and III only", "d": "I, II and III"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Precise numbers ('one crore', 'three lakhs') make statements look like traps. Here every number is official.",
+  "concept": "PM Surya Ghar (Feb 2024): 1 crore households, up to 300 units free a month, ₹75,021 crore outlay, Suryamitra skilling.",
+  "approach": "For a new flagship scheme, headline numbers from the launch press release are usually quoted correctly.",
+  "tip": "Specific ≠ false. Check against the PIB release."}
+},
+"ECO-U4-003": {
+ "fix": {"theme": "Planning, NITI Aayog & Growth Models", "stem": "Consider the following statements:\nStatement I: Circular economy reduces the emissions of greenhouse gases.\nStatement II: Circular economy reduces the use of raw materials as inputs.\nStatement III: Circular economy reduces wastage in the production process.\nWhich one of the following is correct in respect of the above statements?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Option (b) tempts careful readers who think only one mechanism (less raw material extraction) really reduces emissions. Both less virgin input and less waste cut GHG emissions.",
+  "concept": "Circular economy: reduce, reuse, recycle, refurbish. Material efficiency means less extraction and less waste.",
+  "approach": "Test each explainer independently. Each one alone causes lower emissions.",
+  "tip": "Three-statement format (see ECO-U3-004). Both explainers can be valid."}
+},
+"ECO-U4-004": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1 adds 'six months post-delivery'. PMSMA guarantees antenatal care in the 2nd and 3rd trimesters on the 9th of every month, not postnatal care.",
+  "concept": "PMSMA (2016): free ANC by specialists on the 9th of each month, with private doctors volunteering.",
+  "approach": "Spot the add-on clause. The true core plus an extra element makes the statement false.",
+  "tip": "Health schemes are often confused: JSY (cash for institutional delivery), JSSK (free entitlements), PMSMA (ANC), PMMVY (maternity benefit)."}
+},
+"ECO-U4-005": {
+ "fix": {"theme": "Insurance & Pension", "stem": "With reference to the Pradhan Mantri Shram Yogi Maan-Dhan (PM-SYM) Yojana, consider the following statements:\n1. The entry age group for enrolment in the scheme is 21 to 40 years.\n2. Age specific contribution shall be made by the beneficiary.\n3. Each subscriber under the scheme shall receive a minimum pension of Rs. 3,000 per month after attaining the age of 60 years.\n4. Family pension is applicable to the spouse and unmarried daughters.\nWhich of the statements given above is/are correct?", "options": {"a": "1, 3 and 4", "b": "2 and 3 only", "c": "2 only", "d": "1, 2 and 4"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "21-40 (1) is a near-miss of the actual 18-40. Statement 4 extends family pension to unmarried daughters; only the spouse gets 50%.",
+  "concept": "PM-SYM (2019): unorganised workers earning up to ₹15,000 a month, age 18-40, matching central contribution, ₹3,000 a month pension at 60.",
+  "approach": "Watch boundary numbers (18 vs 21) and beneficiary extensions.",
+  "tip": "Pension schemes: APY (18-40, ₹1,000-5,000), PM-SYM (18-40, ₹3,000), PM-KMY (farmers)."}
+},
+"ECO-U4-006": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) defines the crude birth rate and (c) natural growth. (b) 'per couple' is a near-miss: TFR is per woman.",
+  "concept": "TFR = average children per woman over her reproductive life at current age-specific rates. Replacement level is 2.1. India's TFR is 2.0 (NFHS-5).",
+  "approach": "Definitions: CBR (per 1000 people), TFR (per woman).",
+  "tip": "India fell below replacement TFR in NFHS-5 (2019-21)."}
+},
+"ECO-U4-007": {
+ "fix": {"stem": "Consider the following statements in relation to Janani Suraksha Yojana:\n1. It is a safe motherhood intervention of the State Health Departments.\n2. Its objective is to reduce maternal and neonatal mortality among poor pregnant women.\n3. It aims to promote institutional delivery among poor pregnant women.\n4. Its objective includes providing public health facilities to sick infants up to one year of age.\nHow many of the statements given above are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1 attributes JSY to States. It's a centrally sponsored intervention under NHM (MoHFW). Statement 4 borrows JSSK's coverage of sick infants.",
+  "concept": "JSY (2005): cash incentive for institutional delivery, with ASHA as link worker. JSSK (2011): free delivery, C-section, and care of sick newborns and infants up to one year.",
+  "approach": "Separate the JSY and JSSK features.",
+  "tip": "Same scheme-confusion family as ECO-U4-004."}
+},
+"ECO-U4-008": {
+ "fix": {"theme": "Human Development, Demography & Indices", "stem": "Consider the following statements in the context of interventions being undertaken under Anaemia Mukt Bharat Strategy:\n1. It provides prophylactic calcium supplementation for pre-school children, adolescents and pregnant women.\n2. It runs a campaign for delayed cord clamping at the time of child-birth.\n3. It provides for periodic deworming to children and adolescents.\n4. It addresses non-nutritional causes of anaemia in endemic pockets with special focus on malaria, hemoglobinopathies and fluorosis.\nHow many of the statements given above are correct?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 1 swaps one supplement for another: anaemia is treated with iron-folic acid, not calcium. The intervention's structure (prophylactic, target groups) is correct, which hides the swap.",
+  "concept": "AMB 6×6×6: IFA prophylaxis, deworming, behaviour change (including delayed cord clamping), testing and treatment, fortified foods, addressing non-nutritional causes.",
+  "approach": "Ask what nutrient fixes anaemia: iron. Calcium is the giveaway.",
+  "tip": "Single-word substitution in otherwise accurate statements is a hallmark of 2023 'how many' questions."}
+},
+"ECO-U4-009": {
+ "fix": {"theme": "Financial Inclusion & Digital Payments", "stem": "Consider the following statements:\n1. The Self-Help Group (SHG) programme was originally initiated by the State Bank of India by providing microcredit to the financially deprived.\n2. In an SHG, all members of a group take responsibility for a loan that an individual member takes.\n3. The Regional Rural Banks and Scheduled Commercial Banks support SHGs.\nHow many of the above statements are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "SBI is India's largest bank, so it seems a natural originator. The SHG-Bank Linkage Programme was initiated by NABARD (1992 pilot).",
+  "concept": "SHG-BLP: NABARD (1992). Joint liability is the core principle. Banks (SCBs, RRBs, co-ops) lend.",
+  "approach": "Originator questions: NABARD for rural credit innovations.",
+  "tip": "DAY-NRLM (2011) scaled SHGs nationally."}
+},
+"ECO-U4-010": {
+ "fix": {"theme": "Human Development, Demography & Indices"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Both statements are true and sound related (health system + States). The curative focus isn't caused by State responsibility, so II doesn't explain I.",
+  "concept": "Health is a State subject (List II, Entry 6). The NHP 2017 critiques the curative bias of the public system.",
+  "approach": "Ask whether II is a reason for I. Federal division of responsibility doesn't make care curative.",
+  "tip": "Most 2023 Statement I-II items were 'both true, not explanation' or 'both true, explanation'. Test causality, not topic overlap."}
+},
+"ECO-U4-011": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statements 1 and 2 use 'All casual workers', an absolute for a group defined by its lack of benefits. Statement 3 is true under the Code on Wages 2019 (s.43) / Payment of Wages Act.",
+  "concept": "Casual workers usually lack EPF, fixed hours and overtime protection. The government can mandate bank payment of wages by notification.",
+  "approach": "Strike out 'All…entitled' for informal labour.",
+  "tip": "Labour codes (2019-20): Wages, Industrial Relations, Social Security, OSH."}
+},
+"ECO-U4-012": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statements 1 and 2 turn a voluntary digital health ID into a mandate ('must adopt', 'every citizen should be part'). ABDM participation is voluntary.",
+  "concept": "ABDM (2021): ABHA ID, health facility and professional registries, interoperable records, portability.",
+  "approach": "'Must' or 'every' with a voluntary scheme is false.",
+  "tip": "Voluntariness is the key privacy safeguard in ABDM (linked to Puttaswamy)."}
+},
+"ECO-U4-013": {
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 2's 'steadily increased' is a trend claim, and statement 1 invents a rural productivity decline.",
+  "concept": "Post-1991: rural non-farm employment grew, but rural employment growth slowed (jobless growth debates), and productivity rose in both rural and urban areas.",
+  "approach": "Distrust 'steadily' and 'decreased in rural' claims without data.",
+  "tip": "Trend-absolutes again (ECO-U2-015, U2-020)."}
+},
+"ECO-U4-014": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) is circular: poverty rates come from poverty lines, not the other way round.",
+  "concept": "State-specific poverty lines are adjusted for State price levels (Tendulkar, Rangarajan methods).",
+  "approach": "Lines are thresholds in rupees, and they differ because prices differ.",
+  "tip": "Poverty line = cost of a consumption basket at local prices."}
+},
+"ECO-U4-015": {
+ "fix": {"stem": "Consider the following statements:\nHuman capital formation as a concept is better explained in terms of a process which enables\n1. individuals of a country to accumulate more capital.\n2. increasing the knowledge, skill levels and capacities of the people of the country.\n3. accumulation of tangible wealth.\n4. accumulation of intangible wealth.\nWhich of the statements given above is/are correct?", "options": {"a": "1 and 2 only", "b": "2 only", "c": "2 and 4 only", "d": "1, 3 and 4 only"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Accumulate more capital' (1) sounds right because of the word 'capital', but human capital means skills, not financial capital.",
+  "concept": "Human capital: education, health, skills. These are intangible.",
+  "approach": "Human = embodied in people, so intangible.",
+  "tip": "Same tangible/intangible theme as ECO-U1-003."}
+},
+"ECO-U4-016": {"fix": {"drop": true}},
+"ECO-U4-017": {
+ "fix": {"theme": "Infrastructure, Energy & Transport"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) describes Saubhagya or DDUGJY, and (c) energy transition.",
+  "concept": "UDAY (2015): States take over 75% of DISCOM debt, with operational efficiency targets.",
+  "approach": "UDAY = Ujwal DISCOM Assurance Yojana. The name gives it away.",
+  "tip": "Successor: RDSS (2021)."}
+},
+"ECO-U4-018": {
+ "fix": {"theme": "Financial Inclusion & Digital Payments"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) 'financial help' is a vague welfare reading.",
+  "concept": "PMJDY (2014): a bank account per household, RuPay card, overdraft, insurance.",
+  "approach": "Jan-Dhan = financial inclusion.",
+  "tip": "JAM trinity: Jan-Dhan, Aadhaar, Mobile."}
+},
+"ECO-U4-019": {
+ "fix": {"options": {"d": "productivity of workers is low"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) low productivity is close but not exact. Disguised unemployment means zero marginal productivity: removing workers doesn't reduce output.",
+  "concept": "Common in family farms, where more people are employed than needed.",
+  "approach": "Look for 'zero'.",
+  "tip": "Types: disguised, seasonal, structural, frictional, cyclical."}
+},
+"ECO-U4-020": {
+ "fix": {"year": 2013, "examTag": "UPSC CSE Pre. 2013", "theme": "Employment & Labour", "stem": "To obtain full benefits of demographic dividend, what should India do?", "options": {"a": "Promoting skill development", "b": "Introducing more social security schemes", "c": "Reducing infant mortality rate", "d": "Privatization of higher education"}, "answer": "a", "explanation": "A demographic dividend arises when the working-age share of the population rises. India can reap it only if this working-age population is productively employed, which requires skill development so that young workers are employable. Social security, lower infant mortality and privatisation of higher education do not directly convert the bulge in working-age population into higher output."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(c) reducing infant mortality is a demographic-transition measure, but it adds to future population. It doesn't help capitalise on today's working-age bulge.",
+  "concept": "Dividend = productive employment of the working-age bulge, which needs skills and jobs.",
+  "approach": "Ask what converts people into productivity. Skills.",
+  "tip": "India's dividend window runs roughly 2005-2055."}
+},
+"ECO-U4-021": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(2) and (3) are macro indicators. MPI measures household deprivations.",
+  "concept": "Global MPI: 10 indicators across health, education and standard of living. India's NITI MPI adds maternal health and bank accounts.",
+  "approach": "'Multi-dimensional' = non-income deprivations at household level.",
+  "tip": "NITI MPI 2023: 13.5 crore people exited poverty (2015-16 to 2019-21)."}
+},
+"ECO-U4-022": {
+ "fix": {"theme": "Land Reforms & Land Holdings"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1's 'only… and not' exclusion is false: NRRP 2007 also covers other involuntary displacement. Statement 2 names the wrong ministry (it was the Ministry of Rural Development, Department of Land Resources).",
+  "concept": "NRRP 2007 was followed by the LARR Act 2013.",
+  "approach": "Exclusion plus ministry-swap make both false.",
+  "tip": "Land-related matters are usually the Ministry of Rural Development (DoLR)."}
+},
+"ECO-U4-023": {
+ "fix": {"theme": "International Institutions & Groupings"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "UNDP publishes the Human Development Report, which tempts by name similarity.",
+  "concept": "World Development Report: World Bank (IBRD). HDR: UNDP. WEO and GFSR: IMF. World Trade Report: WTO.",
+  "approach": "Report → publisher mapping.",
+  "tip": "A frequently asked mapping table."}
+},
+"ECO-U4-024": {
+ "fix": {"theme": "Human Development, Demography & Indices"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Unemployment seems like a core development indicator, so it 'must' be included.",
+  "concept": "The India Human Development Report (NCAER, 1999) gave village-level indices for infrastructure, education and health.",
+  "approach": "Old-paper factual item. Eliminate the three standard HDI-like dimensions.",
+  "tip": "HDI components are health, education and income, not unemployment."}
+},
+"ECO-U4-025": {
+ "fix": {"answer": "d", "explanation": "Rural incomes are lower mainly because of structural factors: prices of primary products have tended to be lower relative to manufactured goods (adverse terms of trade for agriculture), and investment in agriculture has been low compared with industry. Illiteracy of farmers is a contributing social factor but is not usually counted among the principal economic reasons in this question."},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 1 (farmer illiteracy) is plausible and emotionally appealing, which is why (a) tempts. The structural economic explanations (terms of trade, low investment) are the textbook answer. This is an older (1996) question, and the key is not fully certain.",
+  "concept": "Rural-urban income gap: lower productivity, adverse terms of trade, low capital formation in agriculture.",
+  "approach": "Prefer structural economic causes over individual characteristics.",
+  "tip": "Treat as low-confidence. The source book carries no printed key."}
+},
+"ECO-U4-026": {
+ "fix": {"theme": "Poverty, Inequality & Welfare Schemes"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(c) 'different sets… at a point of time' is a cross-section, which can't show change over time.",
+  "concept": "To track the same income recipients over time, use panel data.",
+  "approach": "'Getting richer' needs the same people at two time points.",
+  "tip": "Panel vs cross-section is a recurring stats concept."}
+},
+"ECO-U4-027": {
+ "fix": {"options": {"d": "Mixed Farming"}},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Financial services feel low-employment-intensive, so (c) tempts modern readers. The key gives (d), mixed farming, because agriculture already has surplus (disguised) labour: growth there adds little new employment.",
+  "concept": "Employment elasticity = % change in employment / % change in output. In agriculture it's close to zero or negative.",
+  "approach": "Where labour is already in surplus, growth doesn't need more workers.",
+  "tip": "1993 question. Today financial services also show low elasticity. Answer per the key."}
+}
+}

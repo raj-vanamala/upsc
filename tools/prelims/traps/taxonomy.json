@@ -1,0 +1,51 @@
+{
+ "note": "Trap and archetype vocabulary for hand-tagging UPSC prelims questions (2011-2026). Codes are used in tags_<subject>.json.",
+ "trapGroups": {
+  "fact": "Fact misplaced",
+  "scope": "Scope distorted",
+  "logic": "Logic / meaning bent",
+  "lure": "Distractor design (single-answer options)"
+ },
+ "traps": {
+  "body":       {"g": "fact",  "label": "Wrong ministry / body / authority", "desc": "Right feature, wrong owner: scheme under the wrong ministry, power given to the wrong office, licence issued by the wrong agency."},
+  "year":       {"g": "fact",  "label": "Wrong year / date / sequence", "desc": "Year shifted, launch vs enforcement date confused, wrong chronological order."},
+  "number":     {"g": "fact",  "label": "Wrong number / limit / %", "desc": "Inflated or deflated count, threshold, age band, percentage, corpus."},
+  "place":      {"g": "fact",  "label": "Wrong place / country / state", "desc": "Real place in the wrong country, region or state; wrong river or hill range."},
+  "person":     {"g": "fact",  "label": "Wrong person / founder / author", "desc": "Achievement credited to a related person (e.g. Arthur vs Richard Wellesley)."},
+  "swap":       {"g": "fact",  "label": "Swapped / rotated pairs", "desc": "Two items' attributes exchanged, or every pair shifted by one."},
+  "sibling":    {"g": "fact",  "label": "Feature of a sibling item", "desc": "Statement true of a closely related item (UNCAC vs UNTOC, 73rd vs 74th Amendment, blue vs green hydrogen)."},
+  "absolute":   {"g": "scope", "label": "Absolute word", "desc": "only / all / never / no / always / entire / exclusively / completely / impossible."},
+  "overreach":  {"g": "scope", "label": "Scope stretched", "desc": "A partial truth generalised: some becomes all, can becomes must, a region becomes the whole country."},
+  "legal":      {"g": "scope", "label": "Wrong legal status / force", "desc": "Constitutional vs statutory vs executive; binding vs non-binding; mandatory vs voluntary; justiciable vs not."},
+  "reverse":    {"g": "logic", "label": "Reversed direction / cause", "desc": "Effect inverted (raises vs lowers), cause and effect flipped, larger/smaller swapped."},
+  "invented":   {"g": "logic", "label": "Plausible invented feature", "desc": "A feature that sounds official but does not exist (extra objective, fake provision, fake collaborator)."},
+  "stale":      {"g": "logic", "label": "Outdated / anachronistic", "desc": "Was true earlier or describes a body that did not exist then; rule since changed."},
+  "word":       {"g": "logic", "label": "Near-word swap", "desc": "One word changed in an otherwise exact official line (Planet to Planning, multilateralism to multiculturalism, defines vs mentions)."},
+  "concept":    {"g": "logic", "label": "Concept confusion", "desc": "Two technical concepts conflated (porosity vs permeability, prorogation vs dissolution, appointment vs removal)."},
+  "half":       {"g": "logic", "label": "Half-true compound", "desc": "First clause true, second clause false (or vice versa) joined by and/while/but."},
+  "irrelevant": {"g": "logic", "label": "True but irrelevant", "desc": "In explains/supports/reason questions: true statement that does not explain or support."},
+  "famous":     {"g": "lure",  "label": "Famous-but-wrong option", "desc": "The best-known name/item in the category, but not the answer."},
+  "category":   {"g": "lure",  "label": "Same-category decoy", "desc": "Another member of the same class (other ministry, other river, other Article)."},
+  "mirror":     {"g": "lure",  "label": "Mirror / opposite option", "desc": "Option is the inverse or the paired opposite of the correct one."},
+  "filler":     {"g": "lure",  "label": "Obviously absurd filler", "desc": "An option few would pick; reduces the effective choice to three."}
+ },
+ "archetypes": {
+  "scheme": "Government scheme / mission / programme",
+  "body": "Constitutional / statutory / executive body or office",
+  "provision": "Constitutional article / schedule / amendment",
+  "law": "Act / law / rule / code",
+  "procedure": "Parliamentary or legal procedure",
+  "concept": "Concept / definition / principle",
+  "intl": "International organisation / grouping / treaty",
+  "place": "Place / map / region in news",
+  "species": "Species / biodiversity / protected area",
+  "index": "Index / report / ranking",
+  "econ": "Economic mechanism / policy instrument",
+  "tech": "Science or technology mechanism",
+  "event": "Historical event / movement",
+  "person": "Personality / founder / author",
+  "culture": "Art, monument, text or tradition",
+  "data": "Statistic / fact-figure / superlative",
+  "current": "Current event / award / summit"
+ }
+}

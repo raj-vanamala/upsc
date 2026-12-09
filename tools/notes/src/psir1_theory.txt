@@ -1,0 +1,393 @@
+@@ psir1-political-theory-meaning-and-approaches | Political Theory: Meaning and Approaches | PSIR Paper I · Section A
+syl: Political Theory: meaning and approaches.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Decline and resurgence | 2026, 2023 | Easton, Cobban, Strauss; Rawls revival |
+| Approaches | 2025, 2024, 2023, 2022 | Thinker, method, critique |
+| Meaning of "political" | 2024 | Public/private, power, conflict |
+## 2 Core concepts
+[Approaches]
+- **Philosophical/normative:** Plato to Strauss; what ought to be
+- **Historical** (Sabine), **institutional** (Bryce, Finer)
+- **Behavioural:** Easton's 8 "intellectual foundations": regularities, verification, techniques, quantification, values, systematisation, pure science, integration
+- **Post-behavioural (1969):** relevance and action
+- **Systems:** Easton's input → conversion → output → feedback
+## 3 Quote bank
+| Thinker | Line or idea |
+| Leo Strauss | political theory is the attempt to know the right and good order |
+| Cobban, Laslett | decline; "political philosophy is dead" (Laslett 1956) |
+| Rawls | *A Theory of Justice* (1971) revived it |
+| Arendt | the political as action in the public realm; Schmitt: friend-enemy |
+| Feminists | "the personal is political" |
+## 4 Diagram
+flow: Classical normative -> Positivist-behavioural turn -> Decline debate -> Post-behaviouralism -> Resurgence (Rawls, Nozick) -> Diverse critical theories :: The arc most answers can use.
+## 5 Multidimensional analysis
+[Behaviouralism: gains]
+- Rigour, empirical data
+[Limits]
+- Trivial research, hidden conservatism
+[Institutional vs behavioural]
+- Formal structures vs actual behaviour; new institutionalism joins both (March and Olsen)
+## 6 The core debate: is political theory dead?
+| Dead | Alive |
+| Positivism, no great works | Rawls, Habermas, feminism, multiculturalism, ecology |
+## 7 Exam tip
+- Always: define, name 2 thinkers, critique, then contemporary relevance (AI, climate)
+## 8 Key texts
+- Easton, *The Political System* (1953); Germino, *Beyond Ideology* (1967)
+## 9 Global view
+- Non-Western theory: comparative political theory (Dallmayr)
+## 10 Indian link
+- Kautilya, Gandhi, Ambedkar as sources of theory
+src: Standard PSIR texts (Heywood; Bhargava and Acharya).
+
+@@ psir1-theories-of-the-state | Theories of the State | PSIR Paper I · Section A
+syl: Theories of state: Liberal, Neo-liberal, Marxist, Pluralist, Post-colonial and Feminist.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Post-colonial | 2026, 2023, 2020 |
+| Liberal, neo-liberal, Marxist | 2025, 2022, 2018 |
+| Pluralist | 2024, 2019 |
+| Feminist | 2021 |
+## 2 Core concepts
+[Liberal]
+- Neutral arbiter: Locke (trustee), Mill, Green (positive state)
+[Neo-liberal]
+- Minimal: Hayek, Friedman, Nozick (night-watchman)
+[Marxist]
+- Instrument of class (Miliband) vs relative autonomy (Poulantzas); Gramsci's hegemony
+[Pluralist]
+- Power dispersed: Laski, MacIver, Dahl (polyarchy)
+[Post-colonial]
+- Hamza Alavi: **overdeveloped state**; Chatterjee: political society; Chakrabarty: provincialising Europe
+[Feminist]
+- MacKinnon: state is male; Pateman: sexual contract
+## 3 Quote bank
+| Thinker | Idea |
+| Marx and Engels | executive is a committee for managing the common affairs of the bourgeoisie |
+| Kaviraj, Bardhan | Indian state and dominant proprietary classes |
+## 4 Diagram
+flow: Who holds power? -> Individuals (liberal) -> Groups (pluralist) -> Classes (Marxist) -> Gender and empire (critical) :: Comparison spine.
+## 5 Multidimensional analysis
+[Economy]
+- Welfare vs market state
+[Society]
+- Patriarchy, caste
+[Global]
+- Globalisation limits sovereignty
+## 6 The core debate: is the state withering under globalisation?
+| Retreat | Return |
+| Markets, global rules | Pandemic, security, industrial policy |
+## 7 Exam tip
+- Use a short comparison table and apply to India
+## 8 Key texts
+- Miliband, *The State in Capitalist Society*; Skocpol, "Bringing the state back in"
+## 9 Global view
+- Developmental states of East Asia
+## 10 Indian link
+- Welfare, regulatory and developmental state
+src: Standard PSIR texts.
+
+@@ psir1-justice | Justice | PSIR Paper I · Section A
+syl: Justice: conceptions of justice with special reference to Rawls and communitarian critiques.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Rawls | 2025, 2023, 2021, 2018 |
+| Entitlement, communitarian, distributive | 2022, 2019, 2018 |
+| Ambedkar, Greek view | 2022, 2020 |
+## 2 Core concepts
+- **Rawls:** original position, veil of ignorance, maximin; (1) equal basic liberties (2) fair equality of opportunity and **difference principle**
+- **Nozick:** entitlement: justice in acquisition, transfer, rectification
+- **Communitarians:** Sandel (unencumbered self), MacIntyre, Walzer (spheres), Taylor
+- **Capability:** Sen, Nussbaum
+- **Greek:** Plato: each doing one's own; Aristotle: distributive and corrective
+## 3 Quote bank
+| Thinker | Line |
+| Rawls | justice is the first virtue of social institutions |
+| Ambedkar | liberty, equality, fraternity as a union of trinity |
+## 4 Diagram
+flow: Veil of ignorance -> Choose principles -> Equal liberty -> Fair opportunity -> Benefit the least advantaged :: Rawls in one line.
+## 5 Multidimensional analysis
+[Critiques of Rawls]
+- Communitarian, libertarian, feminist (Okin), Marxist, Sen's comparative justice
+## 6 The core debate: is the liberal self too individualist?
+| Yes (Sandel) | Defence |
+| Self is embedded | *Political Liberalism*: only a political, not metaphysical, self |
+## 7 Exam tip
+- Apply to affirmative action in India
+## 8 Key texts
+- *A Theory of Justice*; *Anarchy, State and Utopia*; Sen, *The Idea of Justice*
+## 9 Global view
+- Global justice: Pogge, Singer
+## 10 Indian link
+- Preamble: social, economic, political justice; Art 38
+src: Standard PSIR texts.
+
+@@ psir1-equality | Equality | PSIR Paper I · Section A
+syl: Equality: social, political and economic; relationship between equality and freedom; affirmative action.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Capability approach | 2026 |
+| Liberty and equality | 2025, 2024, 2022 |
+| Affirmative action | 2023, 2021 |
+| Opportunity and outcome | 2021, 2020, 2018 |
+## 2 Core concepts
+- Formal → opportunity → outcome equality; Dworkin's equality of resources; Sen's "equality of what?"
+- **Capability:** functionings and real freedoms; Nussbaum's list of central capabilities
+- Liberty vs equality: conflict (Tocqueville, Acton, Hayek) vs complement (Rousseau, Tawney, Laski)
+## 3 Quote bank
+| Thinker | Line |
+| Tawney | freedom for the pike is death for the minnows |
+| Aristotle | equals equally, unequals unequally |
+## 4 Diagram
+flow: Formal equality -> Equal opportunity -> Fair starting point -> Resources and capabilities -> Substantive equality :: Ladder of equality.
+## 5 Multidimensional analysis
+[For affirmative action]
+- Historic injustice, diversity
+[Against]
+- Merit, creamy layer capture, stigma
+## 6 The core debate
+| Equal treatment | Fair treatment |
+| Same rules | Differentiated rules for the disadvantaged |
+## 7 Exam tip
+- Cite Indian cases: Indra Sawhney (1992), Janhit Abhiyan (2022, EWS), Davinder Singh (2024, sub-classification)
+## 8 Key texts
+- Tawney, *Equality*; Sen, *Development as Freedom*
+## 9 Global view
+- US ended race-conscious college admissions (2023)
+## 10 Indian link
+- Art 14-18, 39, 46
+src: Standard texts; Supreme Court judgments.
+
+@@ psir1-rights | Rights and Human Rights | PSIR Paper I · Section A
+syl: Rights: meaning and theories; different kinds of rights; concept of human rights.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Universality vs relativism | 2024, 2022, 2021, 2023 |
+| Marx's critique, property | 2026, 2020 |
+| Liberty | 2019, 2026 |
+## 2 Core concepts
+- Theories: natural (Locke), legal (Bentham: "nonsense upon stilts"), historical (Burke), idealist (Green), social welfare (Laski)
+- Three generations (Vasak): civil-political, socio-economic, solidarity
+- Berlin: negative and positive liberty
+- Multicultural rights: Kymlicka's group-differentiated rights
+## 3 Quote bank
+| Thinker | Line |
+| Laski | rights are conditions of social life without which no one can be at their best |
+| Marx | "rights of man" are of egoistic man, separated from community |
+## 4 Diagram
+flow: Claim -> Social recognition -> Legal protection -> Duty on others -> Enjoyment :: When a claim becomes a right.
+## 5 Multidimensional analysis
+[Universalism]
+- Dignity, UDHR 1948
+[Relativism]
+- Asian values, culture
+[Middle path]
+- Donnelly: relative universality
+## 6 The core debate: universal human rights possible?
+| Yes | Doubt |
+| Overlapping consensus | Western origin, selective enforcement |
+## 7 Exam tip
+- Add Indian rights expansion: Puttaswamy (privacy), Art 21
+## 8 Key texts
+- Donnelly, *Universal Human Rights*; Berlin, "Two Concepts of Liberty"
+## 9 Global view
+- ICCPR, ICESCR (1966)
+## 10 Indian link
+- Part III; 44th Amendment moved property to Art 300A
+src: Standard texts.
+
+@@ psir1-democracy | Democracy | PSIR Paper I · Section A
+syl: Democracy: classical and contemporary theories; representative, participatory and deliberative models.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Representative | 2026, 2020 |
+| Elite theory | 2025, 2022 |
+| Deliberative | 2024, 2021, 2019 |
+| Substantive, participatory | 2023, 2018 |
+## 2 Core concepts
+- Classical: direct, Athens, Rousseau
+- **Elite:** Pareto, Mosca, Michels (iron law), Schumpeter (competition for votes)
+- **Pluralist:** Dahl · **Participatory:** Pateman, Macpherson
+- **Deliberative:** Habermas, Cohen, Rawls' public reason
+## 3 Quote bank
+| Thinker | Line |
+| Schumpeter | institutional arrangement where individuals acquire power by competitive struggle for the vote |
+| Michels | who says organisation says oligarchy |
+## 4 Diagram
+flow: Direct -> Representative -> Elite and pluralist -> Participatory -> Deliberative :: Evolution of models.
+## 5 Multidimensional analysis
+[Deliberative strength]
+- Reasoned consensus, legitimacy
+[Limits]
+- Unequal voice (Young, Fraser), scale
+## 6 The core debate: does elite theory deny democracy?
+| Denies | Reconciles |
+| Few always rule | Competition and circulation of elites keep accountability |
+## 7 Exam tip
+- Indian example: Gram Sabha, social audit
+## 8 Key texts
+- Held, *Models of Democracy*
+## 9 Global view
+- Citizens' assemblies (Ireland); democratic backsliding (V-Dem)
+## 10 Indian link
+- Art 326; 73rd/74th Amendments
+src: Standard texts.
+
+@@ psir1-power-hegemony-ideology-and-legitimacy | Power, Hegemony, Ideology and Legitimacy | PSIR Paper I · Section A
+syl: Concept of power, hegemony, ideology and legitimacy.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Legitimacy | 2026, 2025, 2024, 2021 |
+| Power (Macpherson, Foucault) | 2025, 2023, 2022 |
+| Hegemony and ideology | 2024, 2021 |
+## 2 Core concepts
+- Power: Weber (despite resistance); Lukes' three faces; Arendt (acting in concert); **Foucault:** capillary, power/knowledge
+- **Macpherson:** developmental vs extractive power
+- **Gramsci:** hegemony = consent + coercion; organic intellectuals
+- **Legitimacy (Weber):** traditional, charismatic, legal-rational; Habermas: legitimation crisis
+## 3 Quote bank
+| Thinker | Line |
+| Marx | ruling ideas are the ideas of the ruling class |
+| Bell, Fukuyama | end of ideology, end of history |
+## 4 Diagram
+flow: Power -> Consent (hegemony) -> Justifying ideas (ideology) -> Accepted authority (legitimacy) -> Stability :: How the four concepts link.
+## 5 Multidimensional analysis
+[Tools of legitimation]
+- Elections, welfare, nationalism, media, education
+## 6 The core debate: manufactured consent or genuine?
+| Social construct | Normative |
+| Weber, Gramsci | Needs justifiable procedures (Beetham, Habermas) |
+## 7 Exam tip
+- One contemporary example: social media and consent
+## 8 Key texts
+- Lukes, *Power: A Radical View*; Beetham, *The Legitimation of Power*
+## 9 Global view
+- US soft power (Nye)
+## 10 Indian link
+- Constitutional morality as basis of legitimacy
+src: Standard texts.
+
+@@ psir1-political-ideologies | Political Ideologies | PSIR Paper I · Section A
+syl: Liberalism, Socialism, Marxism, Fascism, Gandhism and Feminism.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Liberalism (Mill, Popper, decline) | 2026, 2025, 2024 |
+| Feminism | 2026, 2025 |
+| Marxism | 2024 |
+| Fascism | 2025, 2023 |
+## 2 Core concepts
+- Liberalism: classical → positive (Green) → neo-liberal; Mill's harm principle
+- Marxism: dialectical and historical materialism, alienation, class struggle
+- Socialism: Fabian, democratic, evolutionary (Bernstein)
+- Fascism: Italy (state supreme, corporatism) vs Nazism (race)
+- Gandhism: truth, non-violence, swaraj, trusteeship
+- Feminism: liberal (Wollstonecraft), Marxist, radical (Millett), intersectional; "personal is political"
+## 3 Quote bank
+| Thinker | Line |
+| Mill | over body and mind, the individual is sovereign |
+| Marx | philosophers have interpreted; the point is to change |
+| Popper | open society vs historicism (Plato, Hegel, Marx) |
+## 4 Diagram
+flow: Liberalism (liberty) -> Socialism (equality) -> Marxism (revolution) -> Fascism (nation-state) -> Gandhism (self-rule) -> Feminism (gender) :: Core value of each.
+## 5 Multidimensional analysis
+[Challenges to liberalism]
+- Populism, inequality, community and nation
+## 6 The core debate: decline of liberalism?
+| Decline | Resilience |
+| Deneen, populist rise | Rights culture, adaptability |
+## 7 Exam tip
+- Answer by value → thinker → critique → today
+## 8 Key texts
+- *On Liberty*; *Vindication of the Rights of Woman*; *Hind Swaraj*
+## 9 Global view
+- Neo-fascist and far-right currents
+## 10 Indian link
+- Constitution blends liberal, socialist and Gandhian values
+src: Standard texts.
+
+@@ psir1-indian-political-thought | Indian Political Thought | PSIR Paper I · Section A
+syl: Dharmashastra, Arthashastra, Buddhist traditions; Sir Syed, Sri Aurobindo, Gandhi, Ambedkar, M.N. Roy.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Ambedkar | 2026, 2023 |
+| Gandhi | 2026, 2025, 2022 |
+| Kautilya | 2026 |
+| Dharmashastra, Buddhism | 2024, 2023 |
+| Aurobindo, Roy | 2024, 2023 |
+## 2 Core concepts
+- **Dharmashastra:** duty-based order, rajadharma
+- **Kautilya:** Saptanga: swami, amatya, janapada, durga, kosha, danda, mitra; mandala
+- **Buddhism:** Dhamma, sangha deliberation, welfare king
+- **Sir Syed:** modern education, Muslim interests
+- **Aurobindo:** spiritual nationalism, passive resistance
+- **Gandhi:** swaraj, oceanic circles, trusteeship
+- **Ambedkar:** social democracy before political; constitutional morality; state socialism
+- **M.N. Roy:** radical humanism, partyless democracy
+## 3 Quote bank
+| Thinker | Line |
+| Kautilya | in the happiness of subjects lies the king's happiness |
+| Gandhi | that state governs best which governs least (close paraphrase) |
+| Ambedkar | democracy is a form of social organisation, associated living |
+## 4 Diagram
+flow: Individual self-rule -> Village republic -> District -> Nation -> World :: Gandhi's oceanic circles.
+## 5 Multidimensional analysis
+[Gandhi vs Ambedkar]
+- Village, caste, state role
+[Kautilya today]
+- Statecraft, intelligence, economy
+## 6 The core debate: is Indian thought political theory?
+| Doubt | Defence |
+| Embedded in dharma | Systematic ideas on state, power, justice |
+## 7 Exam tip
+- Compare with a Western thinker for extra credit
+## 8 Key texts
+- *Arthashastra*; *Hind Swaraj*; *Annihilation of Caste*; *New Humanism*
+## 9 Global view
+- Gandhi in global non-violence movements
+## 10 Indian link
+- DPSPs (Art 40, Gandhian); Art 17
+src: Standard texts.
+
+@@ psir1-western-political-thought | Western Political Thought | PSIR Paper I · Section A
+syl: Plato, Aristotle, Machiavelli, Hobbes, Locke, J.S. Mill, Marx, Gramsci, Hannah Arendt.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Plato | 2024 and often |
+| Machiavelli | 2026 |
+| Hobbes, Locke | 2024, 2023 |
+| Mill, Marx | 2023 |
+| Arendt, Marcuse | 2026, 2025 |
+## 2 Core concepts
+- **Plato:** theory of Forms, philosopher king, justice as harmony
+- **Aristotle:** political animal, polity, golden mean
+- **Machiavelli:** virtù and fortuna, autonomy of politics
+- **Hobbes:** state of nature, Leviathan · **Locke:** natural rights, right to resist
+- **Mill:** liberty, representative government, subjection of women
+- **Marx:** alienation, "revolution in permanence"
+- **Gramsci:** hegemony, war of position
+- **Arendt:** labour, work, action; banality of evil
+## 3 Quote bank
+| Thinker | Line |
+| Aristotle | man is by nature a political animal |
+| Hobbes | life is solitary, poor, nasty, brutish and short |
+| Mill | legal subordination of one sex to another is wrong in itself |
+## 4 Diagram
+flow: Virtue (Greeks) -> Power (Machiavelli) -> Contract (Hobbes, Locke) -> Liberty (Mill) -> Class (Marx) -> Action (Arendt) :: Shift in central question.
+## 5 Multidimensional analysis
+[Method]
+- Context, argument, critique, relevance
+[Critiques]
+- Popper on Plato; feminists on contract
+## 6 The core debate: ends and means (Machiavelli)
+| Realism | Morality |
+| State survival | Limits of power |
+## 7 Exam tip
+- Open with the thinker's core problem, not biography
+## 8 Key texts
+- *Republic*, *Politics*, *The Prince*, *Leviathan*, *Two Treatises*, *The Human Condition*
+## 9 Global view
+- Frankfurt School (Marcuse: *Eros and Civilization*)
+## 10 Indian link
+- Locke and Mill in Part III
+src: Standard texts (Sabine; Mukherjee and Ramaswamy).

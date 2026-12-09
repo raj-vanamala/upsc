@@ -1,0 +1,290 @@
+{
+"GEO-U1-001": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "Consider the following countries:\nI. United Kingdom\nII. Denmark\nIII. New Zealand\nIV. Australia\nV. Brazil\nHow many of the above countries have more than four time zones?", "options": {"a": "All the five", "b": "Only four", "c": "Only three", "d": "Only two"}},
+ "analysis": {"difficulty": "Hard",
+  "trap": "You picture the mainland only. The UK and Denmark look like one-zone countries, but overseas territories count. The UK has 9 zones (Falklands, BIOT, Pitcairn and others) and Denmark 5 (Greenland, Faroe). Brazil, though huge, has exactly 4, so it is the odd one out.",
+  "concept": "A country's time-zone count includes overseas territories. France has the most (12), then the US and Russia (11 each), the UK and Australia (9 each), New Zealand (5: Chatham, Tokelau, Cook Islands, Niue) and Denmark (5). Brazil has 4 (UTC−2 to −5).",
+  "approach": "Ask which countries still hold scattered island territories. The ex-colonial powers (UK, Denmark) and the island nations of the Pacific realm (NZ, Australia) qualify. Brazil is large but contiguous, and its zones run only UTC−2 to −5.",
+  "tip": "2025 trend: 'How many' questions test the exception you forget. For time zones, think of overseas territories first and land width second."}
+},
+"GEO-U1-002": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "Consider the following statements:\nI. Anadyr in Siberia and Nome in Alaska are a few kilometers from each other, but when people are waking up and getting set for breakfast in these cities, it would be different days.\nII. When it is Monday in Anadyr, it is Tuesday in Nome.\nWhich of the statements given above is/are correct?", "options": {"a": "I only", "b": "II only", "c": "Both I and II", "d": "Neither I nor II"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement II reverses the direction. Anadyr lies west of the Date Line (Asian side) and is a day ahead, so when it is Monday in Anadyr it is Sunday in Nome, not Tuesday.",
+  "concept": "The International Date Line runs roughly along 180° and bends through the Bering Strait between Russia's Chukotka and Alaska. West of the line is one calendar day ahead of east.",
+  "approach": "Remember that Asia is 'tomorrow' and America is 'yesterday' across the IDL. Statement I is the general fact, true. Statement II needs a direction check, and it fails.",
+  "tip": "Paired Date Line places: Big and Little Diomede, Samoa vs American Samoa, Kiribati (it moved the line in 1995)."}
+},
+"GEO-U1-003": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "You might expect the equator to get the most daylight on 21 June because it is the 'hottest' place. Day length at the equator is about 12 hours all year. The Arctic Circle gets 24 hours that day, which counts as 'more than 12'.",
+  "concept": "On the June solstice the Northern Hemisphere tilts towards the Sun. Days are longer than 12 h everywhere north of the equator and shorter than 12 h everywhere south of it. Day length at the equator stays near 12 h all year.",
+  "approach": "Sort the latitudes by hemisphere. North means more than 12 h (Tropic of Cancer, Arctic Circle). Equator means about 12 h. South means less than 12 h (Tropic of Capricorn).",
+  "tip": "Solstice and equinox day lengths come up again and again. On the December solstice the answer flips to the Capricorn and Antarctic Circle."}
+},
+"GEO-U1-004": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "In the northern hemisphere, the longest day of the year normally occurs in the:"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Options in July play on the hottest month. Peak heat lags behind peak insolation, but the longest day itself comes at the solstice, 20-22 June.",
+  "concept": "The summer solstice (about 21 June) is when the Sun is overhead at the Tropic of Cancer, so day length peaks in the Northern Hemisphere.",
+  "approach": "21 June falls in the second half of June. Don't confuse the longest day with the hottest day.",
+  "tip": "Seasonal lag: the hottest month comes after the solstice (July inland, May in pre-monsoon India)."}
+},
+"GEO-U1-005": {
+ "fix": {"theme": "Humidity, Clouds & Precipitation"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "The two statements swap cloud heights. Each sounds plausible because it states a real effect, but tied to the wrong cloud type.",
+  "concept": "Low, thick clouds (stratocumulus) mainly reflect sunlight and cool the surface. High, thin clouds (cirrus) let sunlight through but trap outgoing infrared and warm the surface.",
+  "approach": "Lock in one pair: 'low clouds cool, high clouds warm'. Both statements give the reverse, so the answer is neither.",
+  "tip": "A swap of attributes between two categories is a classic UPSC trap. Fix one anchor pair and test both statements against it."}
+},
+"GEO-U1-006": {
+ "fix": {"theme": "Solar System & Planets", "stem": "What is the difference between asteroids and comets?\n1. Asteroids are small rocky planetoids, while comets are formed of frozen gases held together by rocky and metallic material.\n2. Asteroids are found mostly between the orbits of Jupiter and Mars, while comets are found mostly between Venus and Mercury.\n3. Comets show a perceptible glowing tail, while asteroids do not.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 2 starts with a true clause (asteroid belt between Mars and Jupiter) and slips in a false one (comets between Venus and Mercury). Half-true statements are false.",
+  "concept": "Comets come from the Kuiper Belt and the Oort Cloud, far beyond Neptune. Near the Sun their ice sublimates and forms a coma and tail. Asteroids are rocky or metallic, mostly in the main belt.",
+  "approach": "Read both halves of each compound statement. Once 2 fails, only (b) remains, so you never need to confirm 1 and 3 independently.",
+  "tip": "For 'X while Y' statements, check the second clause hardest. That is where the error usually sits."}
+},
+"GEO-U1-007": {
+ "fix": {"theme": "Solar System & Planets", "options": {"d": "Saturn and Neptune"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Neptune comes after Uranus, and Earth comes before Mars, so options that include them fall outside the range.",
+  "concept": "Planet order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+  "approach": "Write out the sequence and read off what lies between Mars and Uranus: Jupiter and Saturn.",
+  "tip": "Mnemonic: 'My Very Educated Mother Just Served Us Noodles'."}
+},
+"GEO-U1-008": {
+ "fix": {"theme": "Universe, Stars & Galaxies"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Hawking is the famous name linked with black holes and stellar death, which can pull you towards (c).",
+  "concept": "The Chandrasekhar limit (about 1.44 solar masses) is the maximum mass of a stable white dwarf. Above it the star collapses further into a neutron star or black hole. Chandrasekhar won the 1983 Nobel Prize for it.",
+  "approach": "The number 1.44 is the Chandrasekhar limit, a direct recall.",
+  "tip": "Indian-origin scientists in astronomy: Chandrasekhar (white dwarfs; NASA's Chandra X-ray Observatory is named after him), Meghnad Saha (ionisation equation)."}
+},
+"GEO-U1-009": {
+ "fix": {"theme": "Solar System & Planets"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Mercury is close to the Sun and looks bright, so you may assume a high albedo. In fact it is a dark, airless rock with an albedo of about 0.12, far below Earth's 0.30.",
+  "concept": "Albedo is the fraction of incident light reflected. Clouds, ice and atmospheres raise it (Venus about 0.75). Airless rocky bodies such as Mercury and the Moon are dark.",
+  "approach": "Statement 1 is the definition, true. For statement 2, ask what makes a planet reflective: clouds and ice, which Mercury lacks. So 1 only.",
+  "tip": "Albedo also appears in climate questions: fresh snow is about 0.8-0.9, forests and the ocean are low."}
+},
+"GEO-U1-010": {
+ "fix": {"theme": "Solar System & Planets"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Mars is smaller than Earth, and you may assume smaller means faster. Orbital period depends on distance from the Sun (Kepler's third law), not on size.",
+  "concept": "Mars lies at about 1.52 AU and takes 687 days to go around the Sun, longer than Earth. Its diameter is about half of Earth's.",
+  "approach": "Test each part on its own. A: outer planet, longer year, so A is false. R: Mars is smaller, so R is true. Answer (d).",
+  "tip": "In assertion-reason questions, judge truth first and the 'explains' link second. Size never explains orbital period."}
+},
+"GEO-U1-011": {
+ "fix": {"theme": "Solar System & Planets"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "You might think the real reason for no life is heat, not CO2, and pick (b). The heat itself comes from the CO2: a runaway greenhouse effect makes Venus about 465 °C.",
+  "concept": "Venus's atmosphere is about 96% CO2 with sulphuric-acid clouds and about 92 times Earth's surface pressure. It is the hottest planet despite being second from the Sun.",
+  "approach": "Follow the chain: CO2 leads to a runaway greenhouse, which leads to extreme heat and pressure, so no life. R causes A, answer (a).",
+  "tip": "Venus is also Earth's 'twin' in size, has retrograde rotation, and its day is longer than its year."}
+},
+"GEO-U1-012": {
+ "fix": {"theme": "Earth's Interior & Magnetism", "stem": "Consider the following statements:\n1. The axis of the earth's magnetic field is inclined at 23 and a half degrees to the geographic axis of the earth.\n2. The earth's magnetic pole in the northern hemisphere is located on a peninsula in northern Canada.\n3. Earth's magnetic equator passes through Thumba in South India.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "23½° is the tilt of Earth's spin axis to its orbital plane, a number every aspirant knows. The setter attaches it to the magnetic axis, which is tilted only about 11° from the spin axis.",
+  "concept": "The geomagnetic axis is about 11° from the rotation axis. In 2005 the north magnetic pole was in the Canadian Arctic (it has historically been near Boothia Peninsula and is now drifting towards Siberia). Thumba (TERLS) was chosen for rocket launches because the magnetic equator passes through it.",
+  "approach": "Spot the borrowed number in statement 1 and eliminate (a). Recall Thumba and the magnetic equator, which is why ISRO's first rocket launch site is there. That leaves (b).",
+  "tip": "A famous number attached to the wrong concept is a common trap. Ask 'where does 23½° really belong?'"}
+},
+"GEO-U1-013": {
+ "fix": {"theme": "Solar System & Planets", "stem": "Consider the following statements:\nAssertion (A): The same face of the Moon always faces the Earth.\nReason (R): The Moon completes one rotation around its own axis in 23 and half days which is about the same time that it takes to orbit the Earth."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "The mechanism in R is right (rotation equals revolution), so you may pick (a). The number is wrong: the period is about 27.3 days, not 23½. A wrong number makes R false.",
+  "concept": "Tidal locking: the Moon's rotation and revolution periods are equal (sidereal month about 27.3 days), so one hemisphere always faces Earth.",
+  "approach": "Check every number in R. A correct idea with a wrong figure is a false statement.",
+  "tip": "Sidereal month about 27.3 days, synodic month (new moon to new moon) about 29.5 days."}
+},
+"GEO-U1-014": {
+ "fix": {"theme": "Earth's Interior & Magnetism"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "R is true and sounds like it should 'explain' something. But the effect it causes is the opposite of A: towards the poles you are closer to Earth's centre, so gravity and weight increase.",
+  "concept": "Earth is an oblate spheroid: the polar radius is about 21 km less than the equatorial. Gravity is about 9.83 m/s² at the poles and 9.78 m/s² at the equator. Centrifugal effect is also least at the poles.",
+  "approach": "Apply R to get the right direction. Closer to the centre means more weight, so A is false. Answer (d).",
+  "tip": "Weight is highest at the poles and lowest at the equator. The same logic makes the equatorial bulge good for rocket launches."}
+},
+"GEO-U1-015": {
+ "fix": {"theme": "Solar System & Planets"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "None really. Just pick the farthest planet in the list.",
+  "concept": "The farther from the Sun, the longer the year: Venus 225 d, Earth 365 d, Mars 687 d, Jupiter about 11.9 years.",
+  "approach": "Jupiter is the outermost of the four, so it has the longest revolution.",
+  "tip": "Saturn about 29.5 years, Uranus about 84, Neptune about 165."}
+},
+"GEO-U1-016": {
+ "fix": {"theme": "Solar System & Planets"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(b) is close. Silicon dominates the crust after oxygen, but the whole Earth's predominant element by mass is iron (about 32%). (c) and (d) carry wrong numbers: the Sun holds about 99.86% of the solar system's mass and is about 109 times Earth's diameter.",
+  "concept": "Earth's mean density is 5.51 g/cm³, the highest of any planet. Its composition by mass is roughly Fe > O > Si > Mg.",
+  "approach": "Pull apart the number-carrying options: 75% and 190 are both off. Separate 'crust' from 'whole Earth' for (b).",
+  "tip": "Crust: O > Si > Al > Fe. Whole Earth: Fe > O > Si > Mg. UPSC often swaps the two."}
+},
+"GEO-U1-017": {
+ "fix": {"theme": "Humidity, Clouds & Precipitation"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Cirrocumulus also has ice crystals, so (b) is close. The classic 22° halo needs thin, sheet-like ice-crystal cloud: cirrus or cirrostratus. Stratus clouds are low water-droplet clouds and give no halo.",
+  "concept": "Hexagonal ice crystals refract light at 22°, producing a ring. A halo often signals an approaching warm front and rain within a day or two.",
+  "approach": "Halo means refraction through ice, which means high cloud. That removes the stratus options. Between the two high clouds, the thin veil (cirrus) is the textbook answer.",
+  "tip": "Halo comes from ice refraction, a corona from water-droplet diffraction, a rainbow from refraction plus reflection in raindrops."}
+},
+"GEO-U1-018": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Always' in A. Most satellites go east to use Earth's spin, but polar and sun-synchronous satellites (ISRO's PSLV from Sriharikota) go south, and Israel launches westward. R's rotation fact is true, though spin only helps; it doesn't 'attain' escape velocity.",
+  "concept": "Eastward launches gain up to about 465 m/s at the equator from Earth's rotation, which is why launch sites sit near the equator and on east coasts.",
+  "approach": "One counter-example (a polar orbit) kills 'always'. A is false and R is broadly true, so (d).",
+  "tip": "Absolute words ('always', 'never') in A are usually the error. Find one exception."}
+},
+"GEO-U1-019": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "At the poles stars don't rise at all; they circle parallel to the horizon. You may pick a pole thinking of a 'vertical' view of the sky.",
+  "concept": "Stars rise at an angle of (90° − latitude) to the horizon. At the equator the celestial equator is perpendicular to the horizon, so stars rise vertically.",
+  "approach": "Picture the two extremes. At a pole stars move parallel to the horizon; at the equator they rise straight up.",
+  "tip": "The pole star's altitude equals your latitude, so at the equator Polaris sits on the horizon."}
+},
+"GEO-U1-020": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "The book's key (b) just adds one hour and rolls into the next day, ignoring the Date Line. Disputed: Dutch Harbour (Unalaska, about 166°W) lies east of 180°. A ship heading there crosses the Date Line west to east and should set its calendar back a day, giving January 1, 00:30 (option a). If you read the ship as heading west, it gains a day and you get option (c).",
+  "concept": "Crossing the IDL westward (America to Asia) adds a day. Crossing eastward (Asia to America) repeats a day. Clock time itself is unchanged by the crossing.",
+  "approach": "Fix the direction first, then apply ±1 day, then add the hour. In this app the book key (b) is kept, but know the date-line logic, because it is what newer questions test.",
+  "tip": "Westward: lose a date (skip ahead). Eastward: repeat a date."}
+},
+"GEO-U1-021": {
+ "fix": {"theme": "Universe, Stars & Galaxies"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "James Jeans is famous for the tidal hypothesis (a passing star pulled material from the Sun), which is not gas and dust. Hoyle is linked with the steady-state universe.",
+  "concept": "Otto Schmidt (1943) proposed the inter-stellar dust hypothesis: the Sun captured a cloud of dust and gas from which planets accreted. Related ideas: Kant and Laplace's nebular hypothesis, and Chamberlin and Moulton's planetesimal hypothesis.",
+  "approach": "Pair each name with its theory: Jeans with tidal, Hoyle with steady-state, Alfvén with electromagnetic, Schmidt with dust.",
+  "tip": "Origin-of-Earth theories are a NCERT Class 11 list. Learn them as name-theory pairs."}
+},
+"GEO-U1-022": {
+ "fix": {"theme": "Solar System & Planets"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "None. It is a definition.",
+  "concept": "1 AU = the mean Earth-Sun distance, about 149.6 million km, or about 8.3 light-minutes.",
+  "approach": "Direct recall.",
+  "tip": "AU is for distances within the solar system. Light-years and parsecs (1 pc ≈ 3.26 ly) are for distances to stars."}
+},
+"GEO-U1-023": {
+ "fix": {"theme": "Solar System & Planets", "stem": "Consider the following statements regarding asteroids:\n1. Asteroids are rocky debris of varying sizes orbiting the sun.\n2. Most of the asteroids are small but some have diameters as large as 1000 km.\n3. The orbit of asteroids lies between the orbits of Jupiter and Saturn.\nOf these statements:"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Statement 3 moves the belt one planet outward: Jupiter-Saturn instead of Mars-Jupiter.",
+  "concept": "The main belt lies between Mars and Jupiter. Ceres (about 940 km, now a dwarf planet) is the largest, which makes '1000 km' a fair approximation.",
+  "approach": "Spot the wrong location in 3, eliminate (a), (b) and (d). Answer (c).",
+  "tip": "Same trap as GEO-U1-006: a correct object with the wrong orbital neighbourhood."}
+},
+"GEO-U1-024": {
+ "fix": {"theme": "Universe, Stars & Galaxies"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Alpha Centauri (Proxima) is the textbook 'nearest star', but the Sun is a star too and is far closer.",
+  "concept": "Sun: about 8.3 light-minutes. Proxima Centauri: about 4.24 light-years. Sirius: the brightest night-sky star, about 8.6 ly.",
+  "approach": "Read the question literally: 'nearest star to the Earth' includes the Sun.",
+  "tip": "UPSC likes to test whether you remember that the Sun counts as a star."}
+},
+"GEO-U1-025": {
+ "fix": {"theme": "Solar System & Planets"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Atmospheric composition sounds scientific, but Mars's thin CO2 atmosphere actually counts against life. Mars has almost no ozone.",
+  "concept": "Water is the key condition for life as we know it. Mars has polar ice caps of water ice and CO2 ice, subsurface ice, and evidence of ancient rivers.",
+  "approach": "Pick the option that is both true and favourable to life: water ice.",
+  "tip": "'Follow the water' is NASA's guiding approach for Mars missions."}
+},
+"GEO-U1-026": {
+ "fix": {"theme": "Solar System & Planets", "options": {"a": "Meteors", "b": "Comets", "c": "Meteroid", "d": "Asteroids"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Meteoroids are also small rocks, but they are not defined by the Mars-Jupiter location.",
+  "concept": "The asteroid belt lies between Mars and Jupiter. A meteoroid is a small body in space; it becomes a meteor (a streak of light) in the atmosphere and a meteorite if it lands.",
+  "approach": "The location 'between Mars and Jupiter' gives it away.",
+  "tip": "Meteoroid (in space), meteor (burning in the air), meteorite (on the ground)."}
+},
+"GEO-U1-027": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 1997", "year": 1997, "theme": "Solar System & Planets", "stem": "The tail of comet is directed away from the Sun, because-", "options": {"a": "As the Comet rotates around the Sun, the lighter mass of Comet is pushed away due to centrifugal force alone.", "b": "As the Comet rotates, the lighter mass of the Comet is attracted by some star situated in the direction of its tail.", "c": "The radiation emitted by the Sun exerts radial pressure on the comet throwing its tail away from the Sun.", "d": "The Tail of the Comet always exists in the same orientation."}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Centrifugal force alone' sounds like physics. Note 'alone', an absolute word, and centrifugal force would not make the tail point away from the Sun.",
+  "concept": "Solar radiation pressure pushes the dust tail, and the solar wind pushes the ion tail, so both point away from the Sun whichever way the comet travels.",
+  "approach": "(d) is false because the tail's orientation changes with position. The only Sun-linked cause is (c).",
+  "tip": "Comets have two tails: the ion tail (straight, bluish) and the dust tail (curved, yellowish)."}
+},
+"GEO-U1-028": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 1997", "year": 1997, "theme": "Earth's Motions, Latitudes & Time", "stem": "If the earth's direction of rotation is reversed, what should be the IST when it is noon at the International Date Line?", "options": {"a": "06.30 hrs", "b": "05.30 hrs", "c": "18.30 hrs", "d": "17.30 hrs"}},
+ "analysis": {"difficulty": "Hard",
+  "trap": "(b) 05:30 is the correct answer under today's normal rotation, so it catches anyone who forgets to reverse. (a) and (d) are off-by-one-hour distractors.",
+  "concept": "Time difference = longitude difference ÷ 15° per hour. 180° − 82.5° = 97.5°, which is 6.5 h. Normally the IDL is 6.5 h ahead of IST, so IST is 05:30. If Earth spun east to west, places to the west would be ahead, so IST = 12:00 + 6:30 = 18:30.",
+  "approach": "Work out the normal case, then reverse the sign of the offset.",
+  "tip": "IST meridian 82°30′E (near Mirzapur). 15° = 1 hour, 1° = 4 minutes."}
+},
+"GEO-U1-029": {
+ "fix": {"theme": "Universe, Stars & Galaxies", "stem": "Consider the following Statements:\nA person in spacecraft situated at the mid of earth and Sun will see that-\n1. Sky is black\n2. Stars do not twinkle\n3. The temperature outside the spacecraft is more than that of the earth surface\nWhich of the following is true?", "options": {"d": "1, 2 and 3"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3: being closer to the Sun seems to mean hotter. Space is a near-vacuum, so 'temperature' outside is not higher in any everyday sense; there is no air to hold heat.",
+  "concept": "The sky is blue because air scatters light (Rayleigh scattering); with no atmosphere it is black. Twinkling is caused by atmospheric turbulence refracting starlight, so no air means no twinkling.",
+  "approach": "Statements 1 and 2 both follow from 'no atmosphere'. Statement 3 doesn't, so (b).",
+  "tip": "Atmosphere-dependent phenomena: blue sky, twinkling, red sunsets, mirages."}
+},
+"GEO-U1-030": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 1995", "year": 1995, "theme": "Solar System & Planets", "options": {"a": "Fast moving star.", "b": "A piece of matter which has entered earth's atmosphere from outer space.", "c": "Part of the stellar system.", "d": "Tailless Comet."}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Shooting star' wording pushes you towards (a).",
+  "concept": "A meteor is the visible streak when a meteoroid burns in the atmosphere.",
+  "approach": "Direct definition.",
+  "tip": "Meteor showers (Perseids, Geminids) happen when Earth crosses a comet's debris trail."}
+},
+"GEO-U1-031": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "The standard time of the following countries is ahead of or behind Greenwich Mean Time depending on whether they are East or West of the longitude passing through Greenwich.\n1. Cuba\n2. Greece\n3. Iraq\n4. Costa Rica\n5. Japan\nWhich one of the following sequential orders gives the correct arrangement of the countries according to their standard time from ahead to behind GMT?", "options": {"a": "5, 3, 2, 1, 4", "b": "2, 4, 1, 3, 5", "c": "4, 1, 3, 2, 5", "d": "3, 5, 4, 1, 2"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Cuba and Costa Rica are both 'west', so you need their relative order. Costa Rica (about 84°W) is further west than Cuba (about 80°W) and so further behind.",
+  "concept": "East of Greenwich is ahead of GMT, west is behind. Japan +9, Iraq +3, Greece +2, Cuba −5, Costa Rica −6.",
+  "approach": "The farthest east comes first. Japan (5) must be first, and only (a) starts with 5.",
+  "tip": "In sequence questions, fix the first or last element. That usually leaves one option."}
+},
+"GEO-U1-032": {
+ "fix": {"theme": "Universe, Stars & Galaxies", "options": {"a": "Distance from Sun", "b": "Lighting or glow", "c": "Distance from earth", "d": "Temperature"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Colour does relate to 'glow', so (b) tempts. The physical property colour indicates is surface temperature.",
+  "concept": "Wien's law: hotter stars peak at shorter wavelengths. Blue stars are above 10,000 K, the Sun (yellow) about 5,800 K, red stars below 3,500 K.",
+  "approach": "Recall the spectral sequence O B A F G K M, ordered from hot to cool.",
+  "tip": "Red-hot is cooler than white-hot. Star colour runs the same way."}
+},
+"GEO-U1-033": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "A plane starts flying from 30° northern latitude and 50° eastern longitude and lands at the opposite end of the earth, where will it land-", "options": {"a": "30° Northern latitude, 50° Western longitude", "b": "30° Southern latitude, 50° Western longitude", "c": "50° Northern latitude, 30° Western longitude", "d": "30° Southern latitude, 130° Western longitude"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(b) flips both hemispheres but keeps 50°. An antipode's longitude is 180° away, not the mirror image.",
+  "concept": "Antipode: latitude changes hemisphere (same value). Longitude = 180° − λ in the opposite hemisphere. 180 − 50 = 130°W.",
+  "approach": "Apply the formula: 30°N becomes 30°S, and 50°E becomes 130°W.",
+  "tip": "India's antipode lies in the Pacific, west of South America."}
+},
+"GEO-U1-034": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "When it is noon along 82° 30' E longitude along what degree of longitude it will be 6.30 a.m.?", "options": {"a": "At 165° East", "b": "At 67° 30' West", "c": "At 0° East or West", "d": "At 82° 30' west"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(d) mirrors the longitude, which is a reflex, not a calculation.",
+  "concept": "IST is GMT + 5:30. When it is noon at IST, it is 06:30 at Greenwich.",
+  "approach": "The difference is 5.5 h × 15° = 82.5°. It is earlier, so go west by 82.5° from 82.5°E, which gives 0°.",
+  "tip": "Memorise IST = GMT + 5:30. It turns many time questions into one step."}
+},
+"GEO-U1-035": {
+ "fix": {"theme": "Universe, Stars & Galaxies", "options": {"d": "Quasar"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Star' in the name. A brittle star is a marine echinoderm, a relative of starfish.",
+  "concept": "Pulsar: a rotating neutron star emitting beams. Quasar: a very luminous active galactic nucleus powered by a supermassive black hole.",
+  "approach": "Spot the biological term.",
+  "tip": "Odd-one-out by category: name traps like starfish, sea lily, 'Star' tortoise."}
+},
+"GEO-U1-036": {
+ "fix": {"theme": "Earth's Motions, Latitudes & Time", "stem": "The Solar Eclipse achieves totality only in limited geographical regions because-", "options": {"b": "The Earth is not a smooth flat surface but has elevations and depressions."}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(c) is a true fact (elliptical orbits cause annular eclipses) but doesn't explain the limited totality zone.",
+  "concept": "The Moon's umbra (full shadow) on Earth is only about 100-270 km wide. The penumbra, a partial eclipse, covers a much wider area.",
+  "approach": "Ask which option explains 'limited area'. A small shadow does.",
+  "tip": "Total, annular and partial eclipses depend on the Moon's distance and the umbra versus the antumbra."}
+}
+}

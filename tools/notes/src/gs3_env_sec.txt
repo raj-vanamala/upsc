@@ -1,0 +1,465 @@
+@@ gs3-climate-change-and-global-agreements | Climate Change and Global Agreements | Environment · Data checked Dec 2026
+syl: Conservation, environmental pollution and degradation.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| India's commitments | 2025, 2021 | Targets and progress |
+| Technology fixes | 2025 (CCUS), 2023 (EVs), 2021 (Green Grids) | How it works + limits |
+| Science and impacts | 2023, 2022, 2017 | Regional impacts (coasts, Himalaya) |
+| Instruments | 2014 | CDM, carbon markets |
+## 2 Core concepts
+- **Paris (2015):** well below 2°C, pursue 1.5°C; NDCs; CBDR-RC
+- **Panchamrit (COP26):** 500 GW non-fossil, 50% energy from renewables, 1 bn t emissions cut, 45% intensity cut, net zero 2070
+- **CCUS:** capture CO2 at source, use it or store it underground
+- Photochemical smog: NOx + VOCs + sunlight → ozone, PAN. Gothenburg Protocol 1999: ceilings on SO2, NOx, VOCs, ammonia
+## 3 Latest data box
+| Indicator | Value |
+| Non-fossil capacity share | over 54% (Jul 2026) |
+| NDC 2022 | emissions intensity down 45% from 2005 by 2030 |
+| Article 6 | carbon market rules finalised at COP29 (2024) |
+## 4 Diagram
+flow: Emissions -> Warming -> Glacier melt and sea level rise -> Floods, heat, salinity -> Food and livelihood stress :: The impact chain for India.
+## 5 Multidimensional analysis
+[Himalayan states]
+- Glacial lake outburst floods, landslides, springs drying
+[Coastal states]
+- Erosion, saline intrusion, cyclones, loss of land
+[EVs]
+- Less tailpipe emission and oil import; grid coal and battery minerals limit gains
+[Equity]
+- India's low per-capita emissions; finance and technology demand
+## 6 The core debate: carbon markets
+| Pro | Con |
+| Cheaper cuts, finance flows | Weak additionality, greenwashing |
+## 7 Reforms and way forward
+- NAPCC (2008, 8 missions) and State plans; Mission LiFE; Carbon Credit Trading Scheme (2023); Green Credit
+- Initiatives: ISA, CDRI, Green Grids Initiative (One Sun One World One Grid)
+- Way forward: adaptation finance, just transition, storage, nature-based solutions
+## 8 Reports
+- IPCC AR6; UNEP Emissions Gap Report
+## 9 Global view
+- Loss and Damage Fund (COP27-28); COP29 finance goal of USD 300 bn a year by 2035
+## 10 National framework
+- Art 48A, 51A(g); M.K. Ranjitsinh (2024): right against adverse effects of climate change
+src: MNRE (2026); UNFCCC decisions.
+
+@@ gs3-water-and-river-management | Water Resources and River Management | Environment · Data checked Dec 2026
+syl: Conservation, pollution; water resources.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Groundwater and salinity | 2025 (twice) | Causes then steps |
+| River pollution and Ganga | 2024, 2015, 2013 | Programme assessment |
+| Water scarcity and technology | 2024, 2020 | Alternatives |
+| River linking | 2017 | Both sides |
+## 2 Core concepts
+- Seawater intrusion: over-pumping lowers freshwater head, saline wedge moves inland; also sea level rise
+- Technologies: desalination, wastewater recycling, rainwater harvesting, atmospheric water generation
+## 3 Latest data box
+| Indicator | Value |
+| Groundwater | India is the largest user, about a quarter of global extraction |
+| Irrigation | groundwater serves over 60% of irrigated area |
+| Ken-Betwa link | first project under the National Perspective Plan; work begun Dec 2024 |
+## 4 Diagram
+flow: Over-extraction -> Falling water table -> Saline intrusion -> Crop and drinking water loss -> Migration :: Groundwater stress chain.
+## 5 Multidimensional analysis
+[Causes of depletion]
+- Free power, paddy and sugarcane, borewells, urbanisation, poor recharge
+[Pollution]
+- Untreated sewage and effluents; weak enforcement; low flows
+[River linking: gains]
+- Irrigation, flood moderation, power
+[River linking: risks]
+- Forest loss (Panna), displacement, inter-state disputes, cost
+## 6 Why Namami Gange has mixed results
+| Gains | Gaps |
+| New sewage treatment capacity, better water quality in stretches | Under-used plants, low e-flows, drains untapped, local body capacity |
+## 7 Reforms and way forward
+- National Water Policy 2012: water as economic good, aquifer management, user associations
+- Atal Bhujal Yojana (2019), Jal Shakti Abhiyan: Catch the Rain, Amrit Sarovar, Jal Jeevan Mission
+- Zero Liquid Discharge for polluting industry; coastal recharge barriers, regulate pumping
+## 8 Committees
+- **Mihir Shah (2016):** merge CWC and CGWB into a National Water Commission
+## 9 Global view
+- SDG 6; Israel's recycling; Singapore NEWater
+## 10 National framework
+- State List 17, Union List 56, Art 262; Water Act 1974; Model Groundwater Bill
+src: CGWB assessments; Jal Shakti Ministry.
+
+@@ gs3-eia-mining-and-development-impact | EIA, Mining and Development Impact | Environment · Data checked Dec 2026
+syl: Environmental impact assessment.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| EIA process and draft 2020 | 2024, 2020, 2014 | Stages, changes, critique |
+| Mining and sand | 2025, 2019, 2013 | Impacts and regulation |
+| Rehabilitation | 2016 | Social impact |
+## 2 Core concepts
+- **EIA Notification 2006** (under EPA 1986): screening → scoping → public consultation → appraisal
+- Categories A (Centre) and B (State)
+- **GO / NO-GO** (2010): forest areas closed to coal mining vs open
+## 3 Key facts
+| Draft EIA 2020 change | Concern |
+| Post-facto clearance | Rewards violation |
+| Shorter public consultation (20 days) | Weak participation |
+| Expanded exemptions | Less scrutiny |
+- Supreme Court in **Vanashakti (May 2025)** struck down ex post facto clearances, then recalled that judgment in Nov 2025; matter reopened
+## 4 Diagram
+flow: Project proposal -> Screening -> Scoping (ToR) -> Public hearing -> Expert appraisal -> Clearance and monitoring :: EIA cycle; monitoring is the weakest stage.
+## 5 Multidimensional analysis
+[Mining: why conflict]
+- Minerals lie under forests and tribal land
+[Impacts]
+- Deforestation, water and air pollution, displacement
+[Sand mining]
+- Coastal erosion, salinity, river bed lowering, mafia
+[NGOs and activists]
+- Information, local voice, litigation; accused of delaying projects
+## 6 The core debate: environment vs development
+| Development need | Safeguard |
+| Jobs, energy, infrastructure | Cumulative and strategic EIA, FPIC, restoration |
+## 7 Reforms and way forward
+- District Mineral Foundation (2015), auction regime, Sustainable Sand Mining Guidelines 2016
+- Way forward: independent EIA regulator (Lafarge, 2011), cumulative assessment, credible consultants
+## 8 Cases
+- **Samatha (1997):** tribal land and mining; **Niyamgiri (2013):** gram sabha consent
+## 9 Global view
+- Rio Principle 17; Espoo Convention
+## 10 National framework
+- Art 21, 48A; PESA, Forest Rights Act 2006, MMDR Act 1957
+src: MoEFCC notifications; Supreme Court judgments.
+
+@@ gs3-pollution-waste-and-air-quality | Pollution, Waste and Air Quality | Environment · Data checked Dec 2026
+syl: Environmental pollution and degradation.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Solid waste | 2026, 2018 | Challenges and policy framework |
+| Air quality | 2021 (WHO AQG), 2020 (NCAP) | Numbers and features |
+| Marine oil pollution | 2023 | Impacts |
+| Carrying capacity | 2019 | Definition and use in planning |
+## 2 Core concepts
+- **Carrying capacity:** maximum use an ecosystem sustains without damage
+- **WHO AQG 2021:** PM2.5 annual 5 µg/m³ (earlier 10), 24-hour 15
+- Waste hierarchy: reduce, reuse, recycle, recover, dispose
+## 3 Latest data box
+| Indicator | Value |
+| NCAP (2019) | up to 40% cut in PM levels by 2025-26 in non-attainment cities |
+| SWM Rules 2026 | replace 2016 rules from April 2026; four-stream segregation, polluter pays |
+| Waste generated | over 1.5 lakh tonnes a day (CPCB) |
+## 4 Diagram
+flow: Segregation at source -> Collection -> Material recovery -> Composting or biomethanation -> Scientific landfill :: Failure at step one breaks the chain.
+## 5 Multidimensional analysis
+[Impediments]
+- Mixed waste, weak municipal finance, legacy dumps, informal workers ignored
+[Oil pollution]
+- Smothers marine life, harms mangroves and corals, fisheries; especially severe in tropical seas
+[Air]
+- Vehicles, industry, dust, stubble, cooking fuels
+## 6 The core debate: technology or behaviour?
+| Plants and monitors | Behaviour and governance |
+| Waste-to-energy, smog towers | Segregation, airshed planning, enforcement |
+## 7 Reforms and way forward
+- EPR for plastic, e-waste, batteries; Swachh Bharat 2.0; GOBARdhan
+- CAQM for NCR (2021); way forward: airshed approach, empower ULBs, integrate ragpickers
+## 8 Reports
+- NITI Aayog and CPCB waste reports
+## 9 Global view
+- MARPOL; UN Global Plastics Treaty talks (not yet agreed)
+## 10 National framework
+- Art 21, 48A; Air Act 1981, Water Act 1974, EPA 1986; NGT Act 2010
+src: CPCB; MoEFCC; WHO AQG 2021.
+
+@@ gs3-wetlands-biodiversity-and-conservation | Wetlands, Biodiversity and Conservation | Environment · Data checked Dec 2026
+syl: Conservation of biodiversity.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Global framework | 2026 | KMGBF goals and India's targets |
+| Wetlands and Ramsar | 2023, 2018 | Wise use + two examples |
+| Biodiversity law | 2018 | BD Act tools |
+| Organic farming state | 2018 | Ecological and economic gains |
+## 2 Core concepts
+- **KMGBF (2022):** 4 goals for 2050, 23 targets for 2030 including **30×30**
+- **Wise use:** maintaining ecological character through ecosystem approaches within sustainable development
+- BD Act 2002 (amended 2023): NBA, State Boards, Biodiversity Management Committees, People's Biodiversity Registers
+## 3 Key facts
+| Item | Fact |
+| Ramsar Convention | 1971; India party since 1982 |
+| India's Ramsar sites | more than 90 (check the latest count before the exam) |
+| NBSAP | updated 2024-30 with 23 national targets |
+| Hotspots | four touch India: Himalaya, Indo-Burma, Western Ghats-Sri Lanka, Sundaland |
+## 4 Diagram
+flow: Wetland services: water, flood buffer -> Livelihoods -> Threats: encroachment, pollution -> Wise use plan -> Community management :: Wetland conservation logic. Examples: Chilika (restoration), East Kolkata Wetlands (sewage-fed fisheries).
+## 5 Multidimensional analysis
+[Variation in biodiversity]
+- Climate, altitude, rainfall, coasts, islands
+[Organic Sikkim]
+- Soil health, premium price, tourism; lower yields in transition, certification cost
+[Threats]
+- Habitat loss, invasives, climate change
+## 6 The core debate: protected areas or community conservation?
+| Fortress | Community |
+| Strict protection | FRA rights, sacred groves, OECMs |
+## 7 Reforms and way forward
+- National Plan for Conservation of Aquatic Ecosystems; Amrit Dharohar; Wetland Rules 2017
+- Way forward: notify wetlands, fund BMCs, mainstream into land planning
+## 8 Reports
+- IPBES Global Assessment (2019)
+## 9 Global view
+- CBD, Cartagena and Nagoya Protocols; CITES
+## 10 National framework
+- Art 48A, 51A(g); Wildlife (Protection) Act 1972
+src: CBD KMGBF; Ramsar; MoEFCC NBSAP 2024.
+
+@@ gs3-disaster-management | Disaster Management | Disaster Management · Data checked Dec 2026
+syl: Disaster and disaster management.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Hazards | cloudburst 2022, landslides 2021, earthquakes 2021/2015, tsunami 2017, coastal erosion 2022, dam failure 2023, drought 2014 | Mechanism, vulnerability, measures |
+| Urban floods | 2024, 2016 | Causes and solutions |
+| Frameworks | Sendai 2018, resilience 2024, community 2026 | Elements and examples |
+| Planning | vulnerability and risk 2019, 2013 | Pre-disaster tools |
+> **Most-asked GS3 topic:** keep one generic frame: cause → vulnerability → mitigation → preparedness → response → recovery.
+## 2 Core concepts
+- **Risk = Hazard × Vulnerability ÷ Capacity**
+- **Resilience:** ability to resist, absorb, adapt and recover
+- **Sendai (2015-30):** 4 priorities: understand risk, strengthen governance, invest, build back better
+- Cloudburst: 100 mm or more per hour over a small area, usually orographic
+## 3 Latest data box
+| Indicator | Value |
+| Earthquake zones | BIS revised the zonation map in 2025; verify its status before quoting |
+| Landslide-prone | about 12.6% of land area (GSI) |
+| Flood-prone | about 40 million hectares |
+| 15th/16th FC | disaster risk management funds include mitigation windows |
+## 4 Diagram
+flow: Mitigation -> Preparedness -> Warning -> Response -> Relief -> Recovery (build back better) :: Disaster management cycle.
+## 5 Multidimensional analysis
+[Urban flooding]
+- Concretisation, lost lakes, encroached drains, intense rain
+- Fixes: sponge city, drain mapping, early warning, zoning
+[Himalaya: infrastructure vs risk]
+- Slope cutting, dams, tunnels; Joshimath subsidence (2023), Wayanad (2024) for ecologically sensitive areas
+[Community]
+- First responders; Aapda Mitra, Odisha cyclone shelters
+## 6 The core debate: relief-centric to risk reduction
+| Old | New |
+| Post-disaster relief | DM Act 2005, mitigation funds, early warning for all |
+## 7 Reforms and way forward
+- NDMP (2016, revised 2019); National Landslide Risk Management Strategy 2019; Dam Safety Act 2021; DM (Amendment) Act 2025
+- Hazard zonation mapping guides land use and building codes
+## 8 Reports
+- J.C. Pant High-Powered Committee (1999); 2nd ARC 3rd report (crisis management)
+## 9 Global view
+- Sendai, CDRI (India-led), UN Early Warnings for All
+## 10 National framework
+- DM Act 2005: NDMA, SDMA, DDMA, NDRF; Concurrent List entry 23 used
+src: NDMA guidelines; GSI; DM Act.
+
+@@ gs3-development-and-spread-of-extremism | Development and Spread of Extremism | Internal Security · Data checked Dec 2026
+syl: Linkages between development and spread of extremism.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| LWE | 2025, 2022, 2020, 2018 | Causes, strategy, trend |
+| North-East, J&K | 2026, 2017 | Historical and political roots |
+| Development-induced unrest, tribal areas | 2015, 2013 | Art 244, PESA |
+| Mob violence | 2017 | Causes and cure |
+## 2 Core concepts
+- Fifth Schedule (tribal areas in states) and Sixth Schedule (Assam, Meghalaya, Tripura, Mizoram)
+- SAMADHAN strategy for LWE
+## 3 Latest data box
+| Indicator | Value |
+| LWE | Government declared India free of LWE on **31 Mar 2026**; PIB (Aug 2026): no district remains affected |
+| Peak | described as the gravest internal security threat around 2009-10 |
+| J&K | Art 370 abrogated 2019 |
+## 4 Diagram
+flow: Land and forest alienation -> Weak state presence -> Extremist entry -> Violence -> Development stalls :: The vicious circle; break it with rights, services and security together.
+## 5 Multidimensional analysis
+[Causes]
+- Displacement, poor governance, FRA/PESA gaps, ideology
+[Strategy]
+- Security + development + rights + perception
+[North-East]
+- Ethnic identity, migration, borders, AFSPA, neglect
+[Mob violence]
+- Rumours, weak trust, slow justice (Tehseen Poonawalla, 2018 guidelines)
+## 6 The core debate: is LWE over?
+| Gains | Cautions |
+| Area control, surrenders, roads and banks | Root causes remain; do not leave a governance vacuum after forces withdraw |
+## 7 Reforms and way forward
+- Aspirational Districts, road and mobile connectivity, accords in NE (Bodo 2020, Karbi 2021, ULFA 2023)
+- Way forward: implement PESA and FRA, fill posts, rehabilitation for cadres
+## 8 Committees
+- **Bandyopadhyay (2008)** Planning Commission expert group · 2nd ARC on public order
+## 9 Global view
+- UN sustaining-peace approach
+## 10 National framework
+- Art 244, 355; UAPA; BNS provisions on mob lynching
+src: PIB (31 Mar and 1 Aug 2026).
+
+@@ gs3-external-actors-and-internal-security | External State and Non-state Actors | Internal Security · Data checked Dec 2026
+syl: Role of external state and non-state actors in creating challenges to internal security.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Terrorism: nature and response | 2025, 2021, 2016 | Examples + strategy |
+| Radicalisation, ISIS, OGWs | 2019, 2015, 2014 | Drivers and de-radicalisation |
+| China-Pakistan and CPEC | 2018, 2014 | Sovereignty concern |
+| Law and operations | 2019 (UAPA), 2016 (hot pursuit) | Legal basis |
+| Hearts and minds, maritime | 2023, 2022 | Soft power measures |
+## 2 Core concepts
+- **UAPA 2019:** individuals can be designated terrorists; NIA powers widened
+- **Hot pursuit:** chasing across border; **surgical strike:** planned precise action (2016, Balakot 2019)
+## 3 Key facts
+| Event | Fact |
+| Pahalgam attack (Apr 2025) | followed by **Operation Sindoor** (May 2025) |
+| CPEC | passes through Pakistan-occupied territory |
+| Jamaat-e-Islami J&K | banned under UAPA (2019, extended 2024) |
+## 4 Diagram
+flow: Handlers abroad -> Funding (hawala, drones) -> Over-ground workers -> Recruitment -> Attack :: Break the support network, not only the attacker.
+## 5 Multidimensional analysis
+[State actors]
+- Proxy war, cyber attacks, border pressure
+[Non-state]
+- Terror groups, radicalisation online
+[CPEC threats]
+- Sovereignty, Chinese presence, two-front risk, Gwadar
+[Hearts and minds]
+- Justice, jobs, education, dialogue, humane policing
+## 6 The core debate: tough law vs liberty
+| Need | Safeguard |
+| Prevent attacks | Judicial review, timely trial, low conviction concerns |
+## 7 Reforms and way forward
+- NIA (2008), NATGRID, MAC; PRAHAAR counter-terrorism policy (2026)
+- Maritime: coastal police, radar chain, IFC-IOR
+- Way forward: intelligence sharing, FATF pressure, community engagement
+## 8 Committees
+- **Ram Pradhan** (26/11) · **Group of Ministers (2001)**
+## 9 Global view
+- UNSC 1267 list; FATF; Comprehensive Convention on International Terrorism pending
+## 10 National framework
+- Art 355; UAPA 1967; NIA Act 2008
+src: MHA statements; UAPA amendments.
+
+@@ gs3-cyber-security-and-money-laundering | Cyber Security, Social Media and Money Laundering | Internal Security · Data checked Dec 2026
+syl: Challenges through communication networks, social media; cyber security; money laundering.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Money laundering and terror funding | 2026, 2023, 2021, 2013 | Stages, sources, agencies |
+| Fake news, social media, encrypted apps | 2026, 2024, 2016, 2013 | Threat + measures |
+| Cyber security, attacks, warfare | 2022, 2021, 2020, 2017, 2015, 2013 | Elements and framework |
+| Data protection, CyberDome | 2019, 2018 | Facts |
+> The most repeated security area.
+## 2 Core concepts
+- **Laundering stages:** placement → layering → integration
+- **Cyber security elements:** network, application, information, operational security, recovery, user education
+- **CyberDome:** Kerala Police public-private cyber centre (technology research, monitoring, training)
+## 3 Key facts
+| Agency / law | Role |
+| CERT-In | incident response (IT Act Sec 70B) |
+| NCIIPC | critical information infrastructure |
+| I4C | cybercrime coordination; helpline 1930 |
+| PMLA 2002, FIU-IND, ED | anti-laundering |
+| IT Rules 2021 | intermediary duties; traceability clause under challenge |
+## 4 Diagram
+flow: Placement (cash enters) -> Layering (shell firms, crypto) -> Integration (property, business) -> Terror and crime funding :: Follow the money.
+## 5 Multidimensional analysis
+[Threats]
+- Ransomware, phishing, state-backed intrusions, deepfakes
+[Emerging tech and laundering]
+- Crypto, mixers, online gaming, trade mis-invoicing
+[Fake news]
+- Riots, election influence, distrust
+[Counterfeit currency]
+- Cross-border printing; NIA's terror funding cell
+## 6 The core debate: security vs privacy
+| Security | Liberty |
+| Traceability, takedowns | End-to-end encryption, free speech (Shreya Singhal 2015) |
+## 7 Reforms and way forward
+- National Cyber Security Policy 2013 (update pending), Defence Cyber Agency, Telecom Act 2023, DPDP Act 2023; VDAs brought under PMLA (2023)
+- Way forward: new cyber strategy, skilled workforce, fact-checking and digital literacy
+## 8 Committees
+- **Justice Srikrishna** · **Vijay Madanlal (2022)** upheld PMLA powers
+## 9 Global view
+- Budapest Convention (India not party); UN Cybercrime Convention (2024); FATF (India placed in regular follow-up, 2024)
+## 10 National framework
+- IT Act 2000 (Sec 66F cyber terrorism); PMLA; UAPA
+src: MeitY, MHA, FATF 2024 evaluation.
+
+@@ gs3-border-security-and-organized-crime | Border Management and Organised Crime | Internal Security · Data checked Dec 2026
+syl: Security challenges and their management in border areas; linkages of organised crime with terrorism.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Specific borders | 2026 (Ladakh), 2025, 2024, 2020, 2013 | Map, issues per country |
+| Organised crime and drugs | 2024, 2022, 2018 | Nexus and measures |
+| Drones, migration | 2023, 2014, 2019 | Tech and policy |
+| Maritime and airspace | 2025, 2014 | Coastal security layers |
+## 2 Core concepts
+- **One border, one force:** BSF (Pak, Bangladesh), ITBP (China), SSB (Nepal, Bhutan), Assam Rifles (Myanmar)
+- **Golden Crescent** and **Golden Triangle** flank India
+- ADIZ vs sovereign airspace; Chicago Convention 1944
+## 3 Latest data box
+| Indicator | Value |
+| Land border | about 15,100 km |
+| Coastline | about 11,000 km after 2024-25 recalculation (earlier 7,516 km) |
+| Myanmar | Free Movement Regime restricted and fencing announced (2024) |
+## 4 Diagram
+flow: Drug source -> Cross-border smuggling (drones, sea) -> Local networks -> Money laundering -> Terror finance :: Narco-terror chain.
+## 5 Multidimensional analysis
+[Challenges]
+- Terrain, porous borders, hostile neighbours, ethnic ties across borders
+[People]
+- Deny support to militants through development and trust
+[Maritime]
+- Piracy, 26/11-type infiltration, IUU fishing
+[Drones]
+- Arms and drug drops; counter-drone systems, forensics
+## 6 The core debate: fence or integrate?
+| Secure | Connect |
+| Fencing, surveillance | Vibrant Villages, border haats, trade |
+## 7 Reforms and way forward
+- CIBMS smart fencing, Vibrant Villages Programme, Coastal Security Scheme, NCB and NCORD
+- Ladakh: local safeguards on jobs, land and representation, with infrastructure
+- Way forward: integrated check posts, coordination, cooperation with neighbours
+## 8 Committees
+- **Kargil Review Committee** and GoM (2001); **Madhukar Gupta** (border protection, 2016)
+## 9 Global view
+- UNTOC (Palermo); UN drug conventions
+## 10 National framework
+- NDPS Act 1985; MCOCA-type state laws; BNS section on organised crime
+src: MHA annual reports.
+
+@@ gs3-security-forces-and-agencies | Security Forces, Agencies and AFSPA | Internal Security · Data checked Dec 2026
+syl: Various security forces and agencies and their mandate.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Intelligence and investigative agencies | 2023 | Agency-wise roles |
+| AFSPA and human rights | 2015 | Balance, committee views |
+## 2 Core concepts
+[Intelligence]
+- IB (internal), R&AW (external), DIA, NTRO
+[Investigation]
+- CBI (DSPE Act), NIA, ED, NCB
+[Forces]
+- CAPFs: CRPF, BSF, CISF, ITBP, SSB; plus Assam Rifles, NSG
+[AFSPA 1958]
+- In a "disturbed area": powers to use force, arrest and search without warrant; sanction needed to prosecute
+## 3 Key facts
+| Item | Fact |
+| AFSPA | withdrawn from Tripura, Meghalaya and large parts of Assam, Nagaland, Manipur in recent years |
+| SC (2016, EEVFAM) | no blanket immunity; encounter deaths to be probed |
+## 4 Diagram
+flow: Intelligence input -> MAC sharing -> Operation by forces -> Investigation (NIA) -> Prosecution :: Coordination chain; failures happen at hand-offs.
+## 5 Multidimensional analysis
+[For AFSPA]
+- Legal cover in insurgency areas
+[Against]
+- Abuses, impunity, alienation
+[Agency issues]
+- Overlap, no statutory oversight of intelligence agencies, state police gaps
+## 6 The core debate: repeal or reform?
+| Jeevan Reddy (2005) | Army view |
+| Repeal and move provisions into UAPA | Needed where civil police cannot function |
+## 7 Reforms and way forward
+- Parliamentary oversight of intelligence, better coordination, police reforms (Prakash Singh, 2006)
+## 8 Committees
+- **Jeevan Reddy** · **Santosh Hegde** (2013) · 2nd ARC · **Kargil Review**
+## 9 Global view
+- UK and US legislative oversight committees
+## 10 National framework
+- Union List 1, 2A, 8; State List 1, 2; Art 355
+src: AFSPA 1958; Supreme Court judgments.

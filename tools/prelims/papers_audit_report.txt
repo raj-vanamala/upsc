@@ -1,0 +1,45 @@
+Prelims year-count audit against the official GS-1 papers (2011-2025), 2026-11-25.
+Questions missing from the subject books were added as data/prelims/papers.json (qid PYQ-<year>-Q<n>), built by tools/prelims/build_papers.py from tools/prelims/curated/papers_<year>.json.
+Remaining items for the owners of the subject files:
+
+== Same question stored twice (same year, different subject files):
+2025: GEO-U6-002 == SCI-U2-009 (1.00) Consider the following statements: Statement I: Some rare ea
+2024: GEO-U5-001 == SCI-U5-006 (1.00) Consider the following: 1. Cashew 2. Papaya 3. Red sanders H
+2023: ECO-U6-008 == GEO-U6-010 (1.00) Consider the following statements: Statement-I: Switzerland 
+2022: ECO-U1-004 == SCI-U2-036 (1.00) With reference to Non-Fungible Tokens (NFTs), consider the f
+2022: GEO-U1-005 == SCI-U6-010 (1.00) Consider the following statements: 1. High clouds primarily 
+2020: ANC-U4-009 == MOD-U1-004 (1.00) With reference to the history of India, consider the followi
+2020: ECO-U2-013 == POL-U9-014 (1.00) Along with the Budget, the Finance Minister also places othe
+2020: ECO-U7-016 == GEO-U6-015 (1.00) "The crop is subtropical in nature. A hard frost is injuriou
+2018: GEO-U2-010 == SCI-U2-092 (1.00) Consider the following statements: 1. The Earth's magnetic f
+2018: GEO-U3-003 == SCI-U3-009 (1.00) Consider the following statements: 1. Most of the world's co
+2015: GEO-U6-019 == SCI-U2-111 (1.00) In which of the following activities are Indian Remote Sensi
+2014: ECO-U7-041 == GEO-U6-024 (1.00) What are the benefits of implementing the 'Integrated Waters
+2014: ECO-U7-042 == GEO-U6-020 (1.00) Consider the following pairs: Region — Well-known for the pr
+2013: GEO-U4-022 == SCI-U3-017 (1.00) On the planet earth, most of the freshwater exists as ice ca
+2012: ECO-U7-046 == GEO-U6-028 (1.00) Which of the following is the chief characteristic of 'mixed
+2012: GEO-U2-014 == SCI-U1-042 (0.93) Which one of the following sets of elements was primarily re
+2011: ECO-U7-047 == GEO-U5-050 (1.00) Among the following States, which one has the most suitable 
+2011: ECO-U7-050 == GEO-U5-048 (1.00) A state in India has the following characteristics: 1. Its n
+2011: GEO-U4-029 == SCI-U2-145 (1.00) The jet aircrafts fly very easily and smoothly in the lower 
+
+== Wrong year (question found in the official paper of a different year):
+SCI-U4-010 tagged 2024 -> appears as 2023 Q59 (score 1.0)
+POL-U4-009 tagged 2020 -> appears as 2019 Q46 (score 1.0)
+ECO-U1-006 tagged 2021 -> appears as 2019 Q90 (score 1.0)
+POL-U6-018 tagged 2017 -> appears as 2018 Q1 (score 1.0)
+POL-U6-018 tagged 2017 -> appears as 2018 Q2 (score 1.0)
+POL-U5-007 tagged 2023 -> appears as 2018 Q32 (score 0.6)
+POL-U6-005 tagged 2024 -> appears as 2016 Q1 (score 0.86)
+ECO-U2-025 tagged 2015 -> appears as 2016 Q3 (score 0.91)
+ECO-U3-086 tagged 2010 -> appears as 2015 Q29 (score 1.0)
+ANC-U7-016 tagged 2014 -> appears as 2015 Q39 (score 1.0)
+ECO-U6-045 tagged 2009 -> appears as 2015 Q57 (score 0.64)
+POL-U1-017 tagged 2017 -> appears as 2015 Q83 (score 0.77)
+POL-U2-034 tagged 2002 -> appears as 2014 Q55 (score 0.8)
+SCI-U2-077 tagged 2019 -> appears as 2014 Q72 (score 1.0)
+POL-U4-027 tagged 2003 -> appears as 2014 Q75 (score 0.64)
+SCI-U4-014 tagged 2022 -> appears as 2013 Q30 (score 0.83)
+POL-U1-017 tagged 2017 -> appears as 2013 Q38 (score 0.69)
+POL-U6-033 tagged 2011 -> appears as 2012 Q57 (score 0.88)
+POL-U6-032 tagged 2012 -> appears as 2011 Q43 (score 0.86)

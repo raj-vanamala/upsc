@@ -1,0 +1,282 @@
+{
+  "Parliament: Functioning & Committees": {
+    "mn": "D-A-L-E",
+    "mnFull": "Debate · Accountability · Legislation · Erosion",
+    "pat": "Asked in 12 of 14 years, the most consistent Polity theme. UPSC rotates through presiding officers (Speaker, VP, state POs), committees (PAC, Estimates, DRSCs, financial committees) and the 'decline of Parliament' (anti-defection, cabinet dominance, individual MP). Expect one question every year.",
+    "angles": [["Debate", "Sittings fell from 120+ days a year in the 1950s to about 55-70 now; bills are passed with little debate, and sessions are disrupted"], ["Accountability", "Question Hour, Zero Hour, motions, committees (PAC, Estimates, COPU, DRSCs) and CAG reports"], ["Legislation", "Fewer bills go to committees; Ordinance use; Money Bill route (Aadhaar)"], ["Erosion", "Anti-defection whips gag MPs; cabinet dominance; no Deputy Speaker in the 17th Lok Sabha"]],
+    "arts": ["Art 79-122 (Parliament)", "Art 93-96 (Speaker, Deputy Speaker)", "Art 89 (VP as RS Chairman)", "Art 105 (privileges)", "Art 108 (joint sitting)", "Art 110 (Money Bill)", "Art 169, 171 (Legislative Councils)", "Art 75(1A): Council of Ministers capped at 15% (91st Amendment, 2003)", "10th Schedule (52nd Amendment 1985; 91st 2003)", "Art 330A, 332A, 334A (106th Amendment 2023, women's reservation)"],
+    "cases": ["Kihoto Hollohan (1992): Speaker's 10th Schedule decision is open to judicial review", "Keisham Meghachandra (2020): decide disqualification petitions within about 3 months; suggested an independent tribunal", "Subhash Desai (2023): the Speaker cannot decide on the whip of a split group by headcount alone", "Sita Soren (2024): no Art 105 immunity for bribery, overruling P.V. Narasimha Rao (1998)", "Raja Ram Pal (2007): expulsion of MPs (cash-for-query) upheld, subject to review"],
+    "comm": ["NCRWC (2002): at least 100 sittings a year for LS and 50 for RS (90 days was a different proposal)", "Dinesh Goswami Committee (1990): anti-defection reforms", "Law Commission 170th Report (1999): ending pre-poll alliance distortions, 10th Schedule", "2nd ARC: ethics committee and code of conduct"],
+    "data": ["17th LS (2019-24): about 16% of bills referred to committees, vs about 60% in the 14th (PRS)", "PAC: since 1967 chaired by an opposition member; 22 members (15 LS + 7 RS)", "Estimates Committee: 30 LS members, called a 'continuous economy committee'", "DRSCs since 1993: 24 committees", "Joint sittings held 3 times: Dowry Prohibition (1961), Banking Service Commission Repeal (1978), POTA (2002)"],
+    "intro": ["Parliament is the 'grand inquest of the nation'. Its strength lies less in legislating than in holding the executive to account through debate and committees.", "Use a PRS data point: 'Only about 16% of bills in the 17th Lok Sabha went to committees, against about 60% in the 14th.'"],
+    "wf": ["A minimum number of sitting days (NCRWC: 100/50)", "Mandatory referral of bills to committees; give DRSCs a research staff", "Make the Speaker neutral: 'once a Speaker, always a Speaker' (UK convention); an independent tribunal for disqualifications", "Limit the anti-defection whip to confidence and money votes"],
+    "concl": ["A deliberative Parliament, not just a legislative factory, is the heart of the Westminster model the framers chose.", "Reviving committees and the individual MP restores the chain of accountability: people to Parliament to executive."],
+    "model": {
+      "qid": "GS2-2021-Q6",
+      "intro": "Under Art 75(3) the Council of Ministers is collectively responsible to the Lok Sabha. Parliament enforces this through debate, questions, motions and committees.",
+      "body": [["Tools that ensure accountability", ["Question Hour and Zero Hour: daily scrutiny of ministers", "No-confidence, adjournment and calling-attention motions", "Financial control: Budget, cut motions, PAC and Estimates Committee scrutiny of CAG reports", "DRSCs: scrutiny of bills and demands for grants"]], ["Where it falls short", ["Fewer sittings and frequent disruptions", "Only about 16% of bills referred to committees (17th LS)", "Anti-defection whip turns MPs into party delegates", "Money Bill route avoids Rajya Sabha scrutiny; ordinances", "Cabinet dominance and a weak opposition; Deputy Speaker post vacant"]], ["Assessment", ["Formally strong, but in practice depends on opposition strength and the Speaker's neutrality"]]],
+      "wf": ["Fixed minimum sittings; mandatory committee referral", "A neutral Speaker; a narrower anti-defection law", "PM's Question Time (UK model)"],
+      "concl": "Parliament ensures accountability on paper. Making it real needs stronger committees and freer MPs."
+    }
+  },
+  "Constitutional, Statutory & Regulatory Bodies": {
+    "mn": "C-P-I-R",
+    "mnFull": "Constitutional position · Powers · Issues · Reforms",
+    "pat": "This topic is tied with Parliament as the most asked in GS2 (19 PYQs). The rotation covers CAG (3 times), AG (2), NCW (2), NCSC (2), NHRC (2), NCBC, Information Commission, CCI, Lokpal and regulators. A single body is named in the question, so prepare a C-P-I-R card for each of about 15 bodies.",
+    "angles": [["Constitutional position", "Article or Act, appointment, tenure, removal, salary (each of these is an independence safeguard)"], ["Powers", "Advisory, investigative or quasi-judicial; recommendatory vs binding"], ["Issues", "Recommendations not binding; vacancies; staff and fund dependence on ministries; retired-officer capture"], ["Reforms", "Binding powers for some findings; collegium-style appointment; fixed tenure; own cadre; report to Parliament"]],
+    "arts": ["CAG: Art 148-151; DPC Act 1971", "Attorney General: Art 76, 88 (can speak in Parliament but not vote)", "NCSC: Art 338; NCST: Art 338A (89th Amendment 2003)", "NCBC: Art 338B (102nd Amendment 2018)", "Finance Commission: Art 280", "ECI: Art 324", "NHRC: Protection of Human Rights Act 1993", "NCW: NCW Act 1990 (statutory)", "CIC: RTI Act 2005, amended 2019 (Centre sets tenure and salary)", "Lokpal: Lokpal and Lokayuktas Act 2013", "CCI: Competition Act 2002, amended 2023 (deal-value threshold)"],
+    "cases": ["Arun Kumar Agrawal (2013): CAG can conduct performance audit", "CAG 2G (2010) and Coal (2012) reports: the debate over 'presumptive loss'", "Indra Sawhney (1992): led to a permanent backward classes commission", "Jaishri Laxmanrao Patil (2021): 102nd Amendment reading, later undone by the 105th Amendment"],
+    "comm": ["2nd ARC: Lokpal, ethics, regulators' independence", "Financial Sector Legislative Reforms Commission (2013): unified financial regulator (for SEBI-IRDA type questions)", "Paris Principles (1993): benchmark for national human rights institutions"],
+    "data": ["NHRC: in 2023 its 'A' status accreditation by GANHRI was deferred over concerns about independence and diversity (verify the latest status)", "CIC: tens of thousands of appeals pending; vacancies flagged by the SC in Anjali Bhardwaj (2019)"],
+    "intro": ["Constitutional and statutory bodies are the 'fourth branch' of the state. Their legitimacy rests on independence from the government they scrutinise.", "Open with the founder's line: Ambedkar called the CAG 'the most important officer under the Constitution of India'."],
+    "wf": ["Collegium-type appointment (PM, LoP, CJI) for watchdog bodies", "Fixed tenure and charged expenditure; their own staff cadre", "Binding powers for some findings, and a time-bound government response (Action Taken Reports tabled in Parliament)", "Fill vacancies on time; appoint people beyond retired bureaucrats"],
+    "concl": ["Institutions are only as strong as the autonomy guaranteed to them. Independence must be both de jure and de facto.", "Strengthening these bodies operationalises constitutional morality in everyday governance."],
+    "model": {
+      "qid": "GS2-2024-Q9",
+      "intro": "Under Art 148-151 and the DPC Act 1971, the CAG audits the receipts and spending of the Union and the States. Ambedkar called it the most important office under the Constitution.",
+      "body": [["Legality audit (the traditional role)", ["Was spending authorised by law and by appropriation?", "Compliance audit and financial audit", "Reports go to the President or Governor, then to Parliament, then the PAC"]], ["Propriety audit (beyond legality)", ["Wisdom, faithfulness and economy of spending: is it wasteful even if legal?", "Performance audit, upheld by the SC in Arun Kumar Agrawal (2013)", "Examples: 2G, Coal, CWG reports showed impropriety beyond mere legality"]], ["Concerns", ["'Presumptive loss' figures were seen as overreach (2G)", "Delay in tabling; the PAC examines only a fraction of reports", "No audit of some PPPs and private partners"]]],
+      "wf": ["Statutory backing for performance audit through an amended DPC Act", "Time-bound PAC follow-up", "A multi-member audit board (suggested in debates)"],
+      "concl": "Propriety audit makes the CAG a guardian of public trust, not just an accountant. That is the essence of fiscal accountability."
+    }
+  },
+  "Union-State Relations & Federalism": {
+    "mn": "L-A-F-I",
+    "mnFull": "Legislative · Administrative · Financial · Institutional",
+    "pat": "16 PYQs, asked in 12 of 14 years, including 2020, 2021, 2022, 2024, 2025 (twice) and 2026. Most are statement-based ('centralising tendencies', 'cooperation, competition, confrontation'). Frequent and steady. This is GS2's single most important Polity theme for 2027.",
+    "angles": [["Legislative", "7th Schedule; Art 249, 250, 252, 253; Concurrent List encroachment (farm laws 2020); Governor withholding assent"], ["Administrative", "Art 256, 257; All India Services; CBI consent (DSPE Act s.6); Governor's role; Lt Governor vs Delhi"], ["Financial", "Art 268-293; Finance Commission share (41% under the 15th FC); cesses and surcharges outside the divisible pool; GST compensation"], ["Institutional", "Inter-State Council (Art 263) rarely meets; NITI Aayog; GST Council (Art 279A) as a model; zonal councils"]],
+    "arts": ["Art 1: 'Union of States'", "Art 245-255 (legislative relations)", "Art 256-263 (administrative relations)", "Art 263 (Inter-State Council, set up 1990)", "Art 268-293 (financial relations)", "Art 279A (GST Council)", "Art 356, 365", "Art 131 (original jurisdiction)", "Art 239AA (Delhi)", "Art 262 + Inter-State River Water Disputes Act 1956"],
+    "cases": ["S.R. Bommai (1994): federalism is basic structure; floor test", "State of WB v UoI (1962): Indian federalism leans to a strong Centre", "GNCTD v UoI (2018, 2023): LG bound by aid and advice except reserved subjects; services with the elected govt (2023), then the GNCTD Amendment Act 2023", "State of WB v UoI (2024): suit over CBI consent maintainable under Art 131", "Union of India v Mohit Minerals (2022): GST Council recommendations are persuasive, not binding", "State of Punjab v Governor (2023) and State of TN v Governor (2025): limits on delaying assent"],
+    "comm": ["Rajamannar Committee (TN, 1969)", "Sarkaria Commission (1988): 247 recommendations; Art 356 as a last resort; consult CMs on Governors", "Punchhi Commission (2010): fixed 5-year Governor tenure; localised emergency", "NCRWC (2002)"],
+    "data": ["15th FC: 41% vertical devolution (after J&K became a UT)", "Cesses and surcharges are a rising share of gross tax revenue (roughly 15-20% in recent years), so not shared with States", "Inter-State Council met only about 11 times since 1990 (last in 2016)"],
+    "intro": ["K.C. Wheare called India 'quasi-federal'. Granville Austin called it 'cooperative federalism'. The Constitution builds in a strong Centre but also gives the States autonomy.", "Hook with a recent flashpoint: Governor-assent disputes (TN 2025), CBI consent withdrawals, or GST compensation."],
+    "wf": ["Activate the Inter-State Council: regular meetings, permanent secretariat (Sarkaria)", "Bring cesses and surcharges into the divisible pool or cap them", "Codify Governor conventions and a time limit for assent (Punchhi)", "Use the GST Council as a template of shared sovereignty for other areas"],
+    "concl": ["Indian federalism is a 'flexible federation': cooperative by design, competitive by policy, and confrontational only when trust breaks down.", "A 'Team India' spirit (cooperative + competitive federalism) is essential for Viksit Bharat 2047."],
+    "model": {
+      "qid": "GS2-2020-Q2",
+      "intro": "India is an 'indestructible Union of destructible States'. Its federation shifts between cooperation, competition and confrontation depending on the issue and the politics.",
+      "body": [["Cooperation", ["GST Council (Art 279A): pooled fiscal sovereignty", "COVID-19 response under the Disaster Management Act 2005: joint action", "NITI Aayog Governing Council; Aspirational Districts programme"]], ["Competition", ["Ease of Doing Business and State rankings, Good Governance Index", "15th FC performance incentives", "States competing for investment (investor summits)"]], ["Confrontation", ["Governor vs State over assent to Bills (TN, Kerala, Punjab)", "CBI consent withdrawn by about 10 States", "LG vs elected government in Delhi (2018, 2023 cases)", "Farm laws 2020 on a State subject; GST compensation dispute"]]],
+      "wf": ["Activate the Inter-State Council", "Fair fiscal transfers, capped cesses", "Codify Governor conventions"],
+      "concl": "Cooperation is the norm, competition the engine and confrontation the exception. Institutional trust tips the balance."
+    }
+  },
+  "Judiciary, Tribunals & Dispute Redressal": {
+    "mn": "A-I-A-R",
+    "mnFull": "Appointment · Independence · Activism · Reach (access)",
+    "pat": "15 PYQs, and asked every single year from 2017 to 2026. The four repeating clusters are: collegium/NJAC (2017, 2025), PIL and judicial legislation (2020, 2024, 2026), tribunals (2018, 2019, 2025) and access to justice (NALSA, Lok Adalat, arbitration, women judges).",
+    "angles": [["Appointment", "Collegium (Second and Third Judges cases), NJAC struck down (2015), Memorandum of Procedure, diversity (women about 13-15% of HC judges)"], ["Independence", "Security of tenure, salary charged to the Consolidated Fund, contempt powers, removal only by Parliament (Art 124(4))"], ["Activism", "PIL (S.P. Gupta 1981), environmental jurisprudence, guidelines (Vishaka); worry about overreach and separation of powers"], ["Reach", "Pendency of about 5 crore cases; NALSA (Art 39A); Lok Adalats; tribunals; e-Courts; ADR"]],
+    "arts": ["Art 50 (separation of judiciary from executive)", "Art 124, 217 (appointment)", "Art 124(4), 217 (removal)", "Art 32, 226 (writs)", "Art 39A (free legal aid)", "Art 142 (complete justice)", "Art 323A, 323B (tribunals, 42nd Amendment)", "Legal Services Authorities Act 1987 (s.12 eligibility; s.19-22 Lok Adalats)", "Arbitration and Conciliation Act 1996 (amended 2015, 2019, 2021)"],
+    "cases": ["S.P. Gupta (1981, First Judges): executive primacy", "SC AoR Assn (1993, Second Judges): collegium", "In re Special Reference (1998, Third Judges): 5-member collegium", "SC AoR Assn (2015): NJAC struck down for violating judicial independence", "L. Chandra Kumar (1997): judicial review by HCs over tribunals is basic structure", "Madras Bar Association (2020, 2021): tribunal tenure and independence", "Hussainara Khatoon (1979): speedy trial, the start of legal aid PILs", "M.C. Mehta (Oleum 1987): absolute liability", "Common Cause (2018, refined 2023): passive euthanasia and living wills"],
+    "comm": ["Law Commission 230th Report (2009): judicial reforms", "Malimath Committee (2003): criminal justice reform", "2nd ARC 'Public Order': fast-track courts", "Venkatachaliah (NCRWC): National Judicial Commission"],
+    "data": ["About 5 crore cases pending across courts (NJDG, 2025)", "About 21 judges per million people (Law Commission recommended 50)", "Women: only 1-2 of 34 Supreme Court judges in 2025, and about 14% of HC judges (verify the current figures)"],
+    "intro": ["The judiciary is the 'guardian of the Constitution' and the 'sentinel on the qui vive'. Its legitimacy depends on independence and on being accessible.", "Open with the pendency figure (about 5 crore cases) for access-to-justice questions."],
+    "wf": ["A transparent Memorandum of Procedure; a collegium secretariat; diversity criteria", "An All India Judicial Service (Art 312), a long-pending idea", "Tribunal independence: a National Tribunals Commission (SC suggestion)", "Expand e-Courts Phase III; ADR and mediation (Mediation Act 2023)"],
+    "concl": ["An independent but accountable judiciary, active but restrained, is the balance that constitutional morality requires.", "Justice delayed is justice denied. Access is the true test of the rule of law."],
+    "model": {
+      "qid": "GS2-2024-Q6",
+      "intro": "PIL relaxed locus standi from S.P. Gupta (1981) onwards, making the Supreme Court the 'last resort for the oppressed'. It has grown into one of the world's most powerful courts.",
+      "body": [["Why PIL grew", ["Post-Emergency legitimacy crisis; the court reaching out to the poor (Bhagwati, Krishna Iyer)", "Executive and legislative failure: environment, prisons, bonded labour", "Epistolary jurisdiction; a wide reading of Art 21", "A media-active civil society"]], ["Has the SC become the most powerful?", ["Yes: basic structure review of amendments; collegium controls appointments; Art 142 complete justice; continuing mandamus (Vineet Narain); sets policy (Vishaka, Right to Food)", "Limits: depends on executive compliance; pendency; criticism of overreach (2G licence cancellation, liquor ban near highways)"]]],
+      "wf": ["Screen frivolous PILs (State of Uttaranchal v Balwant Singh, 2010)", "Judicial restraint where the executive is competent"],
+      "concl": "PIL made the SC powerful, but its power rests on legitimacy, which needs restraint and accountability."
+    }
+  },
+  "Fundamental Rights, DPSP & Article 21": {
+    "mn": "M-E-L-T",
+    "mnFull": "Meaning · Evolution (cases) · Limits (reasonable restrictions) · Today (new frontiers)",
+    "pat": "11 PYQs, almost always 'concept + case law'. Article 21 and privacy (2017, 2023, 2024, 2026), Art 19 (2013, 2014, 2022), gender justice (2023), UCC (2015). Questions name an Article and expect a case-law timeline.",
+    "angles": [["Meaning", "The right in one line, plus the Article"], ["Evolution", "Timeline: A.K. Gopalan to Maneka to Puttaswamy, and so on"], ["Limits", "Art 19(2)-(6) reasonable restrictions; proportionality test (Puttaswamy, Modern Dental)"], ["Today", "Digital privacy (DPDP Act 2023), climate rights (M.K. Ranjitsinh 2024), dignity in death, LGBTQ+"]],
+    "arts": ["Art 14, 15, 16, 19, 21, 21A, 25-28, 32", "Art 19(2): restrictions on speech", "Art 44 (UCC), Art 39(a), 39A, 47", "Art 51A (fundamental duties)", "Art 15(3): special provisions for women and children"],
+    "cases": ["A.K. Gopalan (1950) to Maneka Gandhi (1978): 'procedure established by law' must be just, fair and reasonable", "K.S. Puttaswamy (2017): privacy is a fundamental right; proportionality test", "Shreya Singhal (2015): s.66A IT Act struck down", "Navtej Johar (2018), Joseph Shine (2018)", "Common Cause (2018): right to die with dignity", "Olga Tellis (1985): livelihood", "Subhash Kumar (1991) and M.C. Mehta cases: right to a clean environment", "Arjun Gopal (2017, 2018): firecracker restrictions", "Vishaka (1997), Shayara Bano (2017), Babita Puniya (2020): gender justice", "Shah Bano (1985), Sarla Mudgal (1995): UCC call", "S. Rangarajan (1989): films and free speech; Amish Devgan (2020): hate speech", "M.K. Ranjitsinh (2024): right against adverse effects of climate change"],
+    "comm": ["Law Commission (2018) consultation paper: UCC 'neither necessary nor desirable at this stage'; 22nd Law Commission reopened consultation (2023)", "Justice B.N. Srikrishna Committee (2018): data protection"],
+    "data": ["Uttarakhand UCC Act 2024: first State UCC after Independence (Goa has the Portuguese-era code)", "DPDP Act 2023 and the DPDP Rules 2025"],
+    "intro": ["Part III is the 'Magna Carta' of India. Through Art 21 the SC has turned 'life' from mere animal existence into a life of dignity (Francis Coralie Mullin 1981).", "For Art 19 questions: 'Liberty of thought and expression' is in the Preamble itself."],
+    "wf": ["Apply the proportionality test consistently", "Legislate to codify judge-made rights (e.g. euthanasia law)", "Build awareness and legal aid so rights reach the last citizen"],
+    "concl": ["Through transformative constitutionalism, Art 21 has become the 'heart and soul' of Part III, a living right for a progressive society.", "Rights and reasonable restrictions together sustain a free yet ordered society."],
+    "model": {
+      "qid": "GS2-2023-Q2",
+      "intro": "The SC has read Art 21 ('no person shall be deprived of life or personal liberty except by procedure established by law') expansively, making the Constitution a 'living document' (Justice Bhagwati).",
+      "body": [["Evolution: procedural to substantive", ["A.K. Gopalan (1950): narrow, procedural reading", "Maneka Gandhi (1978): golden triangle of Art 14-19-21; due process", "Francis Coralie Mullin (1981): life with dignity"]], ["Expanding horizons", ["Livelihood (Olga Tellis 1985); environment (Subhash Kumar 1991)", "Speedy trial and legal aid (Hussainara Khatoon 1979)", "Education, which became Art 21A (Unnikrishnan 1993)", "Privacy (Puttaswamy 2017); sexual autonomy (Navtej 2018)", "Dignity in death (Common Cause 2018); climate (Ranjitsinh 2024)"]], ["Concerns", ["Judicial overreach; rights without enforcement capacity", "Positive rights depend on resources"]]],
+      "wf": ["Legislative codification", "Proportionality as the standard test"],
+      "concl": "Art 21's journey shows the Constitution as 'a vehicle of life' (Ambedkar), dynamic and made for a progressive society."
+    }
+  },
+  "Elections & RPA 1951": {
+    "mn": "F-I-R-E",
+    "mnFull": "Framework (Art 324 + RPA) · Integrity (money, crime, EVMs) · Rules (MCC, disqualification) · Electoral reforms",
+    "pat": "10 PYQs. Two kinds: (a) legal-procedural RPA questions such as grounds for disqualification, election disputes and corrupt practices (2019, 2020, 2022, 2025), where precise section numbers are needed; (b) ECI role, MCC, EVMs, ONOE, SIR (2017, 2018, 2022, 2024, 2026).",
+    "angles": [["Framework", "Art 324-329; RPA 1950 (electoral rolls) and 1951 (conduct, disqualification)"], ["Integrity", "Money power (electoral bonds struck down in 2024), criminalisation (about 46% of LS 2024 MPs declared criminal cases, ADR), EVM-VVPAT trust"], ["Rules", "MCC (not statutory); s.8 disqualification on conviction; s.123 corrupt practices; s.100 grounds for void election"], ["Electoral reforms", "ONOE (Kovind Committee 2024); state funding (Indrajit Gupta 1998); a statutory MCC; ECI appointments (Anoop Baranwal 2023, CEC Act 2023)"]],
+    "arts": ["Art 324 (ECI), 325 (single roll), 326 (adult suffrage), 327-329", "RPA 1951: s.8 (conviction disqualification, 2+ years), s.8A (corrupt practice disqualification by the President), s.9A, s.10A (accounts), s.29A (party registration), s.33A (affidavits), s.77 (expenditure), s.80-81 (election petition in HC within 45 days), s.100 (grounds void), s.116A (appeal to SC), s.123 (corrupt practices: bribery, undue influence, appeal on religion, booth capturing)", "129th Constitution Amendment Bill 2024 (simultaneous elections) sent to a JPC"],
+    "cases": ["N.P. Ponnuswami (1952): no interference mid-election; remedy is an election petition", "Lily Thomas (2013): s.8(4) struck down, immediate disqualification", "PUCL (2013): NOTA", "ADR (2002): disclosure of criminal and asset records", "Abhiram Singh (2017): appeal on religion, caste or language is a corrupt practice", "ADR v UoI (2024): electoral bonds unconstitutional", "Anoop Baranwal (2023): CEC appointment panel (followed by the CEC Act 2023)", "Lal Babu Hussein (1995): ECI may verify citizenship of those on rolls, with due process", "Krishnamoorthy (2015): non-disclosure of criminal antecedents can be 'undue influence'"],
+    "comm": ["Dinesh Goswami (1990)", "Indrajit Gupta (1998): state funding", "Law Commission 170th (1999) and 255th (2015) Reports", "Kovind High-Level Committee (2024): simultaneous elections in 2 phases", "ECI Proposed Electoral Reforms (2016)"],
+    "data": ["LS 2024: 46% of winners declared criminal cases, 31% serious (ADR)", "LS 2024: about 64.2 crore people voted; VVPAT verification of 5 EVMs per assembly segment (SC 2019)"],
+    "intro": ["Free and fair elections are part of the basic structure (Indira Gandhi v Raj Narain 1975). The ECI under Art 324 has 'plenary' superintendence.", "For RPA questions, open with what the law is: 'The RPA 1951 governs the conduct of elections, disqualification and disputes.'"],
+    "wf": ["Give the MCC statutory backing with limited ECI enforcement", "Fast-track trials of MPs and MLAs (Ashwini Upadhyay case); lifetime ban debate", "Transparent party funding; state funding of elections", "Phased ONOE with safeguards for no-confidence situations"],
+    "concl": ["Electoral integrity is the first link in democratic legitimacy. Reforms must protect both the voter's choice and the voter's trust.", "The ECI's credibility rests on being independent and also being seen as independent."],
+    "model": {
+      "qid": "GS2-2019-Q8",
+      "intro": "The RPA 1951 lays down disqualifications, alongside Art 102 (MPs) and Art 191 (MLAs), to keep legislatures clean.",
+      "body": [["Grounds under RPA 1951", ["s.8: conviction for specified offences, or any offence with a sentence of 2+ years. Disqualified from conviction until 6 years after release (Lily Thomas 2013 struck down s.8(4))", "s.8A: corrupt practices (s.123), on the President's decision after ECI opinion", "s.9: dismissal for corruption or disloyalty", "s.9A: subsisting government contracts", "s.10A: failure to lodge election expense accounts (ECI order, 3 years)", "Also: 10th Schedule defection (constitutional ground)"]], ["Remedies available", ["Appeal against conviction: a stay of conviction by an appellate court revives membership (Lok Prahari 2018; Rahul Gandhi 2023)", "s.11: ECI may remove or reduce the period of disqualification", "Election petition in the HC (s.80-81), appeal to the SC (s.116A)", "Writ jurisdiction (Art 226, 32) for procedural violations"]]],
+      "wf": ["Fast-track MP/MLA courts", "Simplify the s.8A route (Law Commission 244th Report)"],
+      "concl": "Disqualification law balances clean politics with due process. Faster trials would make it bite."
+    }
+  },
+  "Local Governance (Panchayats/ULBs)": {
+    "mn": "3F + C",
+    "mnFull": "Funds · Functions · Functionaries + Capacity (functionality)",
+    "pat": "9 PYQs, recurring every 1-2 years (2013, 2015, 2017, 2018, 2019, 2020, 2022, 2023, 2024). UPSC's own phrase was '3Fs to Functionality' (2020). Most questions are critical: 'not effective', 'states reluctant', 'limited impact of women's reservation'.",
+    "angles": [["Funds", "Panchayats raise only about 1% of their revenue from their own taxes; State Finance Commissions are delayed; property tax is under-collected"], ["Functions", "11th Schedule (29 subjects) and 12th Schedule (18 subjects) devolved only on paper; parallel bodies (DRDAs, MPLADS)"], ["Functionaries", "Staff shortage; bureaucratic control through CEO and BDO; 'sarpanch-pati' proxy rule"], ["Capacity", "Training (RGSA), e-GramSwaraj, Gram Sabha participation, social audit"]],
+    "arts": ["73rd Amendment (Part IX, Art 243-243O) and 74th (Part IXA, Art 243P-243ZG), 1992", "Art 243D, 243T: one-third women (about 21 States provide 50%)", "Art 243I, 243Y: State Finance Commission every 5 years", "Art 243K, 243ZA: State Election Commission", "Art 243ZD, 243ZE: DPC and MPC", "Art 40 (DPSP)", "PESA 1996 (5th Schedule areas)"],
+    "cases": ["K. Krishna Murthy (2010): reservation in local bodies valid; political backwardness differs from social backwardness", "Vikas Kishanrao Gawali (2021): triple test for OBC reservation in local bodies", "Kishansing Tomar (2006): State Election Commission must hold elections on time"],
+    "comm": ["Balwant Rai Mehta (1957): 3-tier", "Ashok Mehta (1977): 2-tier", "G.V.K. Rao (1985), L.M. Singhvi (1986): constitutional status", "2nd ARC 6th Report 'Local Governance' (2007)", "13th FC: performance grants, 'local body grants as a share of divisible pool'; 15th FC: grants tied to audited accounts", "MoPR Advisory Committee (Sushil Kumar, 2023-24): on proxy representation by husbands"],
+    "data": ["About 2.5 lakh Panchayats; about 31 lakh elected representatives, about 46% women (MoPR)", "Municipal revenue is about 0.6% of GDP, vs 7%+ in Brazil (RBI Report on Municipal Finances 2024)"],
+    "intro": ["Gandhi's Gram Swaraj became a constitutional mandate through the 73rd and 74th Amendments (1992), the 'third tier' of Indian federalism.", "For urban questions: 'ULBs govern about 36% of Indians, but raise under 1% of GDP in revenue (RBI 2024).'"],
+    "wf": ["Activity mapping to devolve the 3Fs (2nd ARC)", "Timely SFCs; property tax reform; municipal bonds (Indore, Pune)", "Cadre of local-body staff; capacity building under RGSA", "Action against proxy representation; strengthen Gram Sabhas and social audit"],
+    "concl": ["Democracy is strongest at the doorstep. Moving from the 3Fs to 'functionality' fulfils Art 40 and the subsidiarity principle.", "Empowered local bodies are the delivery arm of Viksit Bharat."],
+    "model": {
+      "qid": "GS2-2023-Q7",
+      "intro": "The 74th Amendment (1992) mandated urban self-government. Three decades later, ULBs remain 'agents' of States rather than self-governments.",
+      "body": [["Functional reluctance", ["12th Schedule subjects not fully devolved; parastatals (development authorities, water boards) run urban services", "Mayor indirectly elected with a short (1-year in some States) tenure; the commissioner holds executive power", "Elections delayed (supersession of ULBs)"]], ["Financial reluctance", ["Municipal revenue about 0.6% of GDP (RBI 2024)", "SFCs delayed or their recommendations ignored", "Property tax under-assessed; GST subsumed octroi and entry tax", "Grants are tied, so ULBs have little discretion"]], ["Why States hold back", ["Political: MLAs see local leaders as rivals", "Administrative: bureaucratic control", "Capacity concerns (largely a self-fulfilling argument)"]]],
+      "wf": ["Directly elected mayor with a 5-year term", "Property tax reform; municipal bonds (Ahmedabad, Indore)", "Statutory devolution index; implement SFC recommendations"],
+      "concl": "Cities are engines of growth, but without the 3Fs they cannot become self-governing. Empowering ULBs is key to the urban future."
+    }
+  },
+  "Executive Powers (President, Governor, Ordinances, Emergency)": {
+    "mn": "S-L-D-C",
+    "mnFull": "Source (Article) · Limits (aid and advice) · Discretion · Checks (courts)",
+    "pat": "6 PYQs, all legal-constitutional: ordinances (2015, 2022), Art 356 decline (2023), Financial Emergency (2018), mercy delay (2014), Governor's assent (2026). The Governor's role also appears under Federalism, so prepare them together.",
+    "angles": [["Source", "Art 72, 123, 213, 200, 356, 360, 163"], ["Limits", "Bound by the aid and advice of the Council of Ministers (Art 74 as amended by the 42nd and 44th Amendments; Art 163)"], ["Discretion", "Governor: reserving Bills (Art 200), appointing a CM in a hung assembly, Art 356 reports"], ["Checks", "Judicial review: Bommai, Krishna Kumar Singh, Nabam Rebia, TN Governor case"]],
+    "arts": ["Art 72, 161 (pardon)", "Art 74, 163 (aid and advice)", "Art 123, 213 (ordinances: lapse 6 weeks after reassembly)", "Art 200, 201 (assent: assent / withhold / return / reserve)", "Art 352, 356, 360 (emergencies)", "44th Amendment (1978): 'armed rebellion', written cabinet advice, safeguards"],
+    "cases": ["Shamsher Singh (1974): President and Governor are constitutional heads bound by advice", "S.R. Bommai (1994): Art 356 is judicially reviewable; floor test", "Rameshwar Prasad (2006): Bihar dissolution was unconstitutional", "Nabam Rebia (2016): Governor's discretion is limited", "D.C. Wadhwa (1987) and Krishna Kumar Singh (2017): re-promulgating ordinances is a 'fraud on the Constitution'", "R.C. Cooper (1970): satisfaction for ordinances is justiciable", "Kehar Singh (1989), Epuru Sudhakar (2006): pardon is reviewable on limited grounds", "Shatrughan Chauhan (2014): undue delay in mercy petitions is grounds for commutation", "State of Punjab v Governor (2023); State of TN v Governor (2025): Governor cannot sit on Bills indefinitely", "Presidential Reference (Art 143) opinion, Nov 2025: no court-fixed timelines or 'deemed assent', but prolonged unexplained inaction is open to limited review"],
+    "comm": ["Sarkaria (1988): Art 356 as a last resort; Governor to be a detached outsider", "Punchhi (2010): 5-year tenure; impeachment-like removal; time limit for assent", "NCRWC (2002)"],
+    "data": ["Art 356 was used over 100 times by 1994, and rarely after Bommai", "Ordinances: about 6-10 a year in recent years (PRS)"],
+    "intro": ["The President and the Governor are constitutional heads bound by advice (Shamsher Singh 1974). Their limited discretion is a 'safety valve', not a parallel power centre.", "For ordinances: 'An ordinance is an emergency power, not an alternative to legislation' (Krishna Kumar Singh 2017)."],
+    "wf": ["Codify conventions on discretion (Punchhi)", "Time limit for assent and for mercy petitions", "Lay ordinances before the House promptly; cap re-promulgation by law"],
+    "concl": ["Executive power under the Constitution is constitutionally tamed power: discretion within accountability.", "Constitutional morality, not only text, must guide high constitutional functionaries."],
+    "model": {
+      "qid": "GS2-2023-Q4",
+      "intro": "Art 356 was used over 100 times before 1994. After the mid-1990s its use fell sharply, for legal and political reasons.",
+      "body": [["Legal factors", ["S.R. Bommai (1994): proclamation is judicially reviewable; floor test is the only test of majority; secularism is basic structure", "Rameshwar Prasad (2006): Bihar dissolution struck down", "Nabam Rebia (2016) and Harish Rawat (Uttarakhand 2016): governments restored", "44th Amendment safeguards: parliamentary approval, time limits"]], ["Political factors", ["Coalition era (1989-2014): the Centre needed regional allies", "Rise of regional parties; Rajya Sabha approval needed", "Media and judicial scrutiny raised the political cost", "Sarkaria and Punchhi norms became part of public debate"]]],
+      "wf": ["Codify the Bommai guidelines", "Punchhi's 'localised emergency' idea for limited disturbances"],
+      "concl": "Art 356 has moved from a political weapon to what Ambedkar intended: a 'dead letter' to be used only as a last resort."
+    }
+  },
+  "Basic Structure & Amendment": {
+    "mn": "P-S-C",
+    "mnFull": "Procedure (Art 368) · Substantive limit (basic structure) · Cases",
+    "pat": "7 PYQs, every 2-3 years. Two shapes: (a) limits on the amending power, basic structure, Coelho (2013, 2016, 2019, 2025); (b) a specific amendment's significance, the 101st GST amendment (2017, 2023). Have the case timeline ready.",
+    "angles": [["Procedure", "Art 368: simple majority / special majority / special majority + half the States' ratification"], ["Substantive", "Basic structure: supremacy of the Constitution, judicial review, federalism, secularism, free and fair elections, rule of law"], ["Cases", "Shankari Prasad, Golaknath, Kesavananda, Indira Gandhi, Minerva Mills, Waman Rao, Coelho, NJAC, Janhit Abhiyan"]],
+    "arts": ["Art 13(2), Art 368", "24th Amendment (1971), 42nd (1976: Art 368(4) and (5)), 44th (1978)", "101st Amendment (2016): Art 246A, 269A, 279A (GST Council)", "9th Schedule (Art 31B)"],
+    "cases": ["Shankari Prasad (1951): amendments are not 'law' under Art 13", "Golaknath (1967): Parliament cannot amend Fundamental Rights", "Kesavananda Bharati (1973): basic structure doctrine", "Indira Gandhi v Raj Narain (1975): free and fair elections", "Minerva Mills (1980): limited amending power is itself basic structure; harmony of FR and DPSP", "Waman Rao (1981): 24 April 1973 cut-off", "I.R. Coelho (2007): 9th Schedule laws after 24.4.1973 are reviewable for basic structure", "SC AoR Assn (2015): NJAC struck down", "Janhit Abhiyan (2022): 103rd EWS Amendment upheld 3:2"],
+    "comm": ["NCRWC (2002): retain the basic structure doctrine"],
+    "data": ["106 amendments as of 2023 (the 106th: women's reservation)"],
+    "intro": ["Art 368 gives Parliament 'constituent power', but Kesavananda (1973) held that this power cannot destroy the Constitution's identity: the basic structure.", "Granville Austin: the Constitution is 'a seamless web'. Amendment keeps it alive; the basic structure keeps it itself."],
+    "wf": ["Clarify the content of the basic structure through larger-bench consistency", "Use the doctrine with restraint to avoid a 'judicial supremacy' charge"],
+    "concl": ["The basic structure doctrine is India's constitutional immune system. It allows change without losing identity.", "Limited amending power is itself basic structure (Minerva Mills): a balance between parliamentary and judicial supremacy."],
+    "model": {
+      "qid": "GS2-2025-Q6",
+      "intro": "Art 368 lets Parliament amend most of the Constitution by special majority, a 'flexible-rigid' design. Courts have added substantive limits.",
+      "body": [["Procedural limitations", ["Bill only in Parliament, not State legislatures; no joint sitting", "Special majority: majority of total membership plus two-thirds present and voting", "Federal provisions (Art 54, 55, 73, 162, 241, 279A, Ch IV Part V, 7th Schedule, Art 368 itself) also need ratification by half the States", "President must assent (24th Amendment)"]], ["Substantive limitations", ["Basic structure (Kesavananda 1973)", "Judicial review cannot be excluded: Minerva Mills (1980) struck down Art 368(4) and (5)", "Coelho (2007): 9th Schedule is no shield", "NJAC (2015): judicial independence"]], ["Assessment", ["The 'few hurdles' claim is only half true: procedurally easy, substantively bounded"]]],
+      "wf": ["Consistent tests for identifying basic features"],
+      "concl": "Parliament can amend the Constitution but not rewrite it. That balance keeps the Constitution both living and stable."
+    }
+  },
+  "Comparative Constitutions": {
+    "mn": "TABLE",
+    "mnFull": "Basis · India · Other country · Why different · Lesson",
+    "pat": "8 PYQs, and asked in every year from 2019 to 2026. This is now a fixed annual question. The usual pairs are India vs USA (equality, secularism, pardon, separation of powers, judges' appointment), UK (parliamentary sovereignty, judiciary) and France (secularism, presidential election). A table answer is expected.",
+    "angles": [["Basis", "Written / unwritten; federal / unitary; parliamentary / presidential"], ["India", "Indian provision + Article + key case"], ["Other", "Equivalent provision (US Amendment / UK convention / French law of 1905)"], ["Lesson", "What each can learn; India's 'borrowed but adapted' design"]],
+    "arts": ["Art 14 vs US 14th Amendment (Equal Protection)", "Art 25-28 vs US 1st Amendment (Establishment Clause) vs French laïcité (1905 law)", "Art 72 vs US Art II s.2 (pardon; no pre-emptive pardon in India)", "Art 368 and judicial review vs UK parliamentary sovereignty (Dicey)", "Art 54-55 (indirect, proportional representation by single transferable vote) vs France (direct, two-round)", "Art 74-75 (PM: real executive) vs US President (separate, fixed term)"],
+    "cases": ["Kesavananda (1973) vs UK: no basic-structure limit on Parliament (although the HRA 1998 allows declarations of incompatibility)", "S.R. Bommai (1994): positive secularism vs US 'wall of separation' (Everson 1947)", "E.P. Royappa (1974): arbitrariness under Art 14 vs US 'strict scrutiny' tiers", "Maru Ram (1980): pardon on cabinet advice vs US presidential personal power (e.g. Ford's pardon of Nixon, 1974)", "UK Supreme Court (2009, Constitutional Reform Act 2005) vs India's collegium"],
+    "comm": [],
+    "data": ["US: 27 amendments in 235+ years; India: 106 in about 75 years"],
+    "intro": ["The Indian Constitution is a 'bag of borrowings', but each borrowing was adapted to Indian conditions (Ambedkar).", "For secularism: Indian secularism is 'principled distance' (Rajeev Bhargava), not a wall of separation."],
+    "wf": [],
+    "concl": ["India's model shows that constitutional ideas travel best when they are translated, not transplanted.", "Comparison shows India's distinct path: parliamentary form, judicial review and positive secularism together."],
+    "model": {
+      "qid": "GS2-2025-Q5",
+      "intro": "Both constitutions vest clemency in the head of state, India under Art 72 and the US under Art II s.2, but the nature and limits differ sharply.",
+      "body": [["Comparison table", ["Source: Art 72 (and Art 161 for Governors) | Art II s.2", "Exercised: on Council of Ministers' advice (Maru Ram 1980) | personal discretion of the President", "Scope: Union laws, court-martial, death sentences | federal offences only, not impeachment", "Forms: pardon, commutation, remission, respite, reprieve | pardon, commutation, reprieve, amnesty", "Judicial review: limited (Kehar Singh 1989; Epuru Sudhakar 2006: mala fides, arbitrariness) | practically none", "Timing: only after conviction | can be pre-emptive"]], ["Limits", ["India: advice, review, delay jurisprudence (Shatrughan Chauhan 2014)", "US: not for impeachment or State crimes; political cost only"]], ["Pre-emptive pardons", ["A pardon before charges or conviction (Ford-Nixon 1974; Biden's January 2025 pardons)", "Not available in India"]]],
+      "wf": [],
+      "concl": "India's clemency is a constitutional duty exercised on advice. In the US it is close to a personal prerogative, and the contrast shows the depth of Indian parliamentary accountability."
+    }
+  },
+  "Pressure Groups & Parties": {
+    "mn": "T-M-I-E",
+    "mnFull": "Types · Methods · Influence (examples) · Evaluation (pluralism vs capture)",
+    "pat": "7 PYQs, every 2-4 years. Lately they focus on specific groups: business (2021), farmers (2019), environmental (2025), corporate-politics convergence (2026). Have one example per group type.",
+    "angles": [["Types", "Business (FICCI, CII, ASSOCHAM), labour (BMS, AITUC), farmers (BKU, SKM), professional (IMA, Bar Councils), caste and religious groups, environmental (NBA, Chipko), anomic (spontaneous) groups"], ["Methods", "Lobbying, petitions, media campaigns, litigation (PIL), protests, electoral mobilisation"], ["Influence", "Farm laws repealed in 2021 (SKM); RTI Act (MKSS); Silent Valley; GST rates lobbied by industry bodies"], ["Evaluation", "They deepen pluralism, but there are risks of capture, rent-seeking, caste polarisation and opacity (no lobbying law)"]],
+    "arts": ["Art 19(1)(c): right to form associations", "Art 19(1)(a), (b): speech and assembly", "No lobbying regulation law in India (unlike the US Lobbying Disclosure Act 1995)"],
+    "cases": ["Kameshwar Prasad (1962): right to demonstrate, but not to strike", "Mazdoor Kisan Shakti Sangathan (2018): protest at Jantar Mantar regulated, not banned", "Amit Sahni (Shaheen Bagh, 2020): public spaces cannot be occupied indefinitely"],
+    "comm": ["2nd ARC: social capital and civil society"],
+    "data": ["SKM farm protests (2020-21): about one year, ending in the repeal of the 3 farm laws"],
+    "intro": ["Pressure groups are the 'informal face of politics'. Unlike parties they seek influence, not power (V.O. Key).", "Pluralist theory (Dahl): democracy works through competing groups."],
+    "wf": ["A lobbying disclosure law", "Transparency in party funding (after the electoral bonds verdict)", "Consultative policymaking (pre-legislative consultation policy, 2014)"],
+    "concl": ["Pressure groups give voice to the voiceless, but without transparency the loudest voice is the richest one.", "Regulated pluralism deepens democracy; unregulated pluralism can capture it."],
+    "model": {
+      "qid": "GS2-2017-Q7",
+      "intro": "Pressure groups influence policy without seeking office. In India, informal and anomic groups have grown sharply alongside formal associations.",
+      "body": [["How they influence the political process", ["Lobbying ministries and committees (FICCI, CII on GST and the IBC)", "Litigation: PILs by environmental groups", "Media and mass mobilisation (Anna movement, 2011)", "Electoral pressure: caste and farmer vote banks"]], ["Are informal groups now more powerful? Yes", ["Social-media mobilisation (#MeToo, Nirbhaya 2012 led to the Criminal Law Amendment 2013)", "SKM's farm-law protests led to repeal in 2021", "Jallikattu protests (2017) led to an ordinance"]], ["But", ["Formal groups have continuous, institutional access (consultations, boards)", "Informal surges are episodic and can be anomic or violent"]]],
+      "wf": ["A lobbying regulation law", "Structured consultation forums"],
+      "concl": "Informal groups win dramatic victories. Formal groups win quiet, lasting ones. Both make Indian democracy more responsive."
+    }
+  },
+  "Special Provisions (Art 370/371, J&K)": {
+    "mn": "P-R-I",
+    "mnFull": "Provision · Rationale (asymmetry) · Impact / present status",
+    "pat": "3 PYQs (2013, 2016, 2025). Low frequency, but J&K after 2019 is a live issue. Know Art 370 abrogation (2019), the In re Article 370 verdict (Dec 2023) and the J&K Reorganisation Act 2019 structure.",
+    "angles": [["Provision", "Art 370 (abrogated 2019), Art 371A-371J (special provisions for NE and other States), 5th and 6th Schedules"], ["Rationale", "Asymmetric federalism: accommodating identity and history (Naga customary law under 371A)"], ["Impact", "J&K UT assembly: limited powers; LG controls police and public order; statehood restoration pending"]],
+    "arts": ["Art 370, 35A (removed 2019)", "Art 371A: Nagaland (no Act of Parliament on Naga religious and social practices, customary law or ownership of land and resources without the Assembly's resolution)", "Art 371 to 371J", "J&K Reorganisation Act 2019: UT with legislature (like Puducherry); Ladakh UT without legislature"],
+    "cases": ["In re Article 370 (Dec 2023): abrogation upheld; Art 370 was temporary; statehood to be restored 'at the earliest'; elections by Sept 2024", "Prem Nath Kaul (1959); Sampat Prakash (1969)"],
+    "comm": ["J&K Delimitation Commission (2022): 90 assembly seats"],
+    "data": ["J&K Assembly elections held in Sept-Oct 2024 (first since 2014)"],
+    "intro": ["Asymmetric federalism lets India accommodate diverse histories. Art 370 and Art 371 are its clearest instruments."],
+    "wf": ["Restore statehood in a time-bound way (SC observation)", "Respect Art 371 safeguards through consultation with State assemblies"],
+    "concl": ["Unity in India has always been built through accommodation, not uniformity."],
+    "model": {
+      "qid": "GS2-2025-Q2",
+      "intro": "The J&K Reorganisation Act 2019 turned J&K into a Union Territory with a legislature, along the lines of Art 239A (Puducherry).",
+      "body": [["Nature of the Assembly", ["90 elected seats (after the 2022 delimitation) plus nominated members (including Kashmiri migrants and PoK refugees)", "5-year term (formerly 6)", "A UT legislature, subordinate to Parliament"]], ["Powers and functions", ["Can legislate on State and Concurrent List subjects, except public order and police", "LG's discretion is wide, and Business Rules amendments (2024) expanded it further (police, AIS, ACB, AG appointment)", "Financial bills need the LG's recommendation", "Council of Ministers: up to 10% of strength"]], ["Concerns", ["Dual power centre", "Statehood restoration pending (In re Art 370, 2023)"]]],
+      "wf": ["Time-bound restoration of statehood"],
+      "concl": "The Assembly restores elected representation, but full democratic empowerment awaits statehood."
+    }
+  },
+  "Finance Commission & Fiscal Federalism": {
+    "mn": "V-H-G",
+    "mnFull": "Vertical devolution · Horizontal criteria · Grants (and issues)",
+    "pat": "Only 2 direct PYQs (2018, 2021), but fiscal federalism also appears in Federalism questions (2025 Q3). Know the 15th FC (2021-26) and 16th FC (2026-31, chaired by Arvind Panagariya) basics.",
+    "angles": [["Vertical", "Share of the divisible pool: 32% (13th FC) to 42% (14th) to 41% (15th)"], ["Horizontal", "Criteria: population, area, income distance, forest, demographic performance, tax effort"], ["Grants", "Revenue deficit grants, local body grants, disaster grants, sector-specific grants"]],
+    "arts": ["Art 270 (tax sharing), 275 (grants-in-aid), 280 (Finance Commission), 282 (discretionary grants)", "FC (Miscellaneous Provisions) Act 1951"],
+    "cases": [],
+    "comm": ["14th FC (Y.V. Reddy): 42%, untied funds", "15th FC (N.K. Singh): 41%, 2011 population, demographic performance criterion", "16th FC (Arvind Panagariya): award period 2026-31"],
+    "data": ["15th FC weights: income distance 45%, population (2011) 15%, area 15%, forest and ecology 10%, demographic performance 12.5%, tax effort 2.5%"],
+    "intro": ["The Finance Commission (Art 280) is the 'balancing wheel of fiscal federalism'. It corrects the mismatch between States' spending duties and the Centre's revenue power."],
+    "wf": ["Include cesses and surcharges in the divisible pool", "A permanent FC secretariat", "Incentives for States' own revenue effort"],
+    "concl": ["Predictable, formula-based transfers build trust, and trust is the currency of cooperative federalism."],
+    "model": {
+      "qid": "GS2-2021-Q9",
+      "intro": "The 14th FC (2015-20) raised the States' share to 42%, the largest jump ever, and changed how grants were designed.",
+      "body": [["How it improved States' fiscal position", ["42% vertical devolution, up from 32%: more untied funds", "Fewer centrally sponsored schemes; more fiscal autonomy", "Revenue deficit grants for 11 States", "Local body grants: about Rs 2.87 lakh crore (rural plus urban)", "Forest cover criterion (7.5%) rewarded ecological services"]], ["Limits", ["Cesses and surcharges increased, shrinking the divisible pool", "The Centre's share in centrally sponsored schemes was cut (60:40)", "Southern States lost because of the 2011 population weight (debated under the 15th FC)"]]],
+      "wf": ["Cap cesses; consider a predictable formula for centrally sponsored schemes"],
+      "concl": "The 14th FC moved India toward fiscal decentralisation, but its gains depend on the Centre not shrinking the pool."
+    }
+  },
+  "Constitutional Morality, Preamble & Secularism": {
+    "mn": "O-M-C-A",
+    "mnFull": "Origin (Ambedkar / Grote) · Meaning · Cases · Application",
+    "pat": "3 PYQs (2016, 2021, 2025). It is also the best intro and conclusion line for almost any Polity answer. Learn it once, use it everywhere.",
+    "angles": [["Origin", "Ambedkar (Nov 1948) citing George Grote: constitutional morality 'is not a natural sentiment; it has to be cultivated'"], ["Meaning", "Adherence to the Constitution's core values (liberty, equality, dignity, fraternity) beyond its literal text"], ["Cases", "Manoj Narula (2014), NCT Delhi (2018), Navtej Johar (2018), Sabarimala (2018), Joseph Shine (2018)"], ["Application", "A check on majoritarianism and high functionaries; governs the Governor, Speaker and judiciary"]],
+    "arts": ["Preamble: Sovereign, Socialist, Secular, Democratic, Republic (Socialist and Secular added by the 42nd Amendment, 1976)", "Art 25-28 (secularism)", "Art 51A (fundamental duties)"],
+    "cases": ["Manoj Narula (2014): PM should not appoint tainted ministers, as a matter of constitutional morality", "GNCTD (2018): constitutional morality as a balance of power", "Navtej Johar (2018): constitutional morality over social morality", "IYLA / Sabarimala (2018)", "Kesavananda (1973) and Berubari (1960): status of the Preamble", "Dr. Balram Singh (2024): SC upheld 'socialist' and 'secular' in the Preamble"],
+    "comm": [],
+    "data": [],
+    "intro": ["Constitutional morality means adhering to the spirit of the Constitution, not merely its letter. Ambedkar warned it 'has to be cultivated'."],
+    "wf": ["Constitutional literacy (e.g. Constitution Day); judicial restraint in applying a vague standard"],
+    "concl": ["Constitutional morality is the soul that animates the constitutional text.", "Institutions survive not by rules alone but by the morality of those who run them."],
+    "model": {
+      "qid": "GS2-2021-Q1",
+      "intro": "Constitutional morality is faithfulness to the Constitution's core values and processes. In Ambedkar's words, it is something that 'has to be cultivated'.",
+      "body": [["Facets", ["Rule of law and constitutionalism", "Limits on high functionaries", "Individual dignity over majoritarian or social morality", "Checks and balances"]], ["Judicial decisions", ["Manoj Narula (2014): appointing ministers with criminal antecedents", "GNCTD (2018): cooperative federalism, the LG's role", "Navtej Johar (2018): Sec 377 read down", "Joseph Shine (2018): adultery decriminalised", "Sabarimala (2018): women's entry"]], ["Critique", ["Vague, and can enable 'judicial subjectivity' (an argument the Centre made in Sabarimala review)"]]],
+      "wf": ["Principled and consistent use"],
+      "concl": "Constitutional morality keeps the Constitution transformative, provided judges apply it with restraint."
+    }
+  }
+}

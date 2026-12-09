@@ -1,0 +1,378 @@
+@@ gs3-indian-economy-and-planning | Indian Economy: Growth, Jobs, Inflation and Planning | Economy · Data checked Dec 2026
+syl: Indian economy and issues relating to planning, mobilisation of resources, growth, development and employment.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Growth and its quality | 2022, 2020, 2019, 2017 | Potential GDP, productivity, savings, investment |
+| Jobs | 2023, 2016, 2015, 2014 | Measurement + structural causes |
+| Inflation and monetary policy | 2024 | Supply vs demand causes |
+| New economy | 2026 (Digital Rupee), 2023 (digitalisation) | Mechanism, progress, problems |
+| Global shocks, planning | 2025, 2018 | Protectionism; NITI vs Planning Commission |
+## 2 Core concepts
+[Growth]
+- **Potential GDP:** output at full, non-inflationary use of resources
+- Determinants: capital, labour, productivity, institutions
+- GDP method (2015): base 2011-12, GVA at basic prices, MCA21 data; a newer 2022-23 base series was introduced in 2026
+[Unemployment measures (PLFS)]
+- **Usual status**, **current weekly status**, current daily status
+- Structural: skills and jobs mismatch; also disguised, seasonal, frictional
+[Inflation]
+- Flexible inflation targeting: **4% ± 2%** (CPI), decided by the 6-member MPC
+[Digital Rupee]
+- RBI's CBDC: wholesale pilot Nov 2022, retail pilot Dec 2022; sovereign liability, not a cryptocurrency
+## 3 Latest data box
+| Indicator | Value |
+| Fiscal deficit, BE 2026-27 | **4.3% of GDP**; debt about 55.6% |
+| Effective capex, BE 2026-27 | **4.4% of GDP** |
+| Planning Commission → NITI Aayog | 1 January 2015 |
+## 4 Diagram
+flow: Savings -> Investment -> Capital and skills -> Productivity -> Potential growth -> Jobs and incomes :: The growth chain; a weak link anywhere lowers potential growth.
+## 5 Multidimensional analysis
+[Why jobless growth]
+- Capital-intensive and services-led growth, rigid and informal firms, skill gaps
+[Food inflation]
+- Weather shocks, supply chain gaps, vegetables and pulses; rate hikes work weakly on food
+[Care economy]
+- Unpaid care mostly by women (Time Use Survey); invest in crèches, elder care, social security
+[External]
+- Tariff wars, supply chain shifts, currency volatility
+## 6 The core debate: is steady growth with low inflation enough?
+| Good shape | Not enough |
+| Macro stability, digital public infrastructure | Weak private investment, low female participation, informality |
+| Falling deficit | Employability and nutrition gaps |
+## 7 Reforms and way forward
+- GST, IBC (2016), corporate tax cut (2019), labour codes, public capex push
+- Way forward: labour-intensive manufacturing, skilling linked to industry, women's work participation, R&D, FTAs with diversified markets
+## 8 Committees
+- **Urjit Patel** (inflation targeting) · **Rangarajan** (poverty, 2014) · **Kelkar** (PPP, 2015)
+## 9 Global view
+- IMF and World Bank outlooks; ILO on employment; China+1 shift
+## 10 National framework
+- Art 38, 39, 41, 43; RBI Act (amended 2016 for MPC); FRBM Act 2003
+src: Union Budget 2026-27 (press coverage); RBI; PLFS concepts.
+
+@@ gs3-inclusive-growth | Inclusive Growth | Economy · Data checked Dec 2026
+syl: Inclusive growth and issues arising from it.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Meaning, features, has India achieved it | 2017, 2019, 2020 | Definition + evidence + verdict |
+| Financial inclusion, PMJDY | 2026, 2022, 2016 | Access, usage, quality |
+| Human development and social spending | 2025, 2024 | HDI vs IHDI, expenditure trends |
+| Market economy, capitalism, companies law | 2022, 2014, 2013 | Balanced view, CSR |
+## 2 Core concepts
+- **Inclusive growth:** broad-based, creates jobs, shares benefits, protects the vulnerable
+- **Sustainable:** adds inter-generational equity; intra-generational is equity today
+- **HDI:** health, education, income · **IHDI:** HDI discounted for inequality; the gap is the "loss"
+- Financial inclusion: JAM (Jan Dhan, Aadhaar, Mobile)
+## 3 Latest data box
+| Indicator | Value |
+| PMJDY | launched 2014; over 50 crore accounts, majority held by women |
+| HDI (UNDP report 2025) | 0.685, rank 130; IHDI loss about 30% |
+| MPI (NITI) | about 25 crore people left multidimensional poverty between 2013-14 and 2022-23 (estimate) |
+## 4 Diagram
+flow: Access to bank and credit -> Savings and insurance -> Investment in skills and assets -> Higher income -> Social inclusion :: Financial inclusion as an entry point, not the end.
+## 5 Multidimensional analysis
+[Economic]
+- Regional and wealth gaps; informal jobs
+[Social]
+- Health and education spending low; caste and gender barriers
+[Environmental]
+- Inter-generational equity: resource and climate costs
+[Governance]
+- DBT cuts leakage; digital divide excludes
+## 6 The core debate: can markets deliver inclusion?
+| Yes | Needs the state |
+| Growth creates revenue and jobs | Public goods, regulation, redistribution |
+| Competition lowers prices | Short-termism ignores externalities (2014 question) |
+## 7 Reforms and way forward
+- MGNREGA's successor law **VB-G RAM G (2025)**, PM-JAY, NFSA, PMAY, Aspirational Districts and Blocks
+- Companies Act 2013 **Sec 135 CSR**: 2% of average net profit for qualifying firms
+- Way forward: raise health (2.5% of GDP target, NHP 2017) and education (6%, NEP 2020) spending
+## 8 Committees
+- **Rangarajan (2008)** Financial Inclusion · **Nachiket Mor (2014)**
+## 9 Global view
+- SDG 1, 8, 10; UNDP HDR; World Bank Findex
+## 10 National framework
+- Art 38(2), 39, 41, 46; DPSPs
+src: UNDP HDR 2025; NITI Aayog MPI paper; PMJDY dashboard.
+
+@@ gs3-government-budgeting | Government Budgeting and Taxation | Economy · Data checked Dec 2026
+syl: Government budgeting.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| GST: rationale, subsumed taxes, compensation | 2013, 2019, 2020 | Precise lists, federal angle |
+| Budget structure, expenditure, FRBM | 2021, 2019, 2013 | Components, targets |
+| Gender budgeting, tax expenditure | 2016, 2013 | Concept + status |
+| State fiscal health | 2025 | Index parameters |
+| Budget-year analysis | 2017, 2018 | Themes and tax changes |
+## 2 Core concepts
+[Budget]
+- Art 112 Annual Financial Statement · **Revenue** (no asset change) vs **Capital**
+- Deficits: revenue, effective revenue, fiscal, primary
+[GST]
+- 101st Amendment 2016; from 1 July 2017; GST Council Art 279A
+- Subsumed: excise duty, service tax, VAT, entry tax, CVD, SAD, luxury and entertainment taxes
+- **GST 2.0 (Sep 2025):** mainly 5% and 18% slabs plus a 40% rate for sin and luxury goods
+[Tax expenditure]
+- Revenue forgone through exemptions and deductions
+[Fiscal Health Index]
+- NITI Aayog (2025): expenditure quality, revenue mobilisation, fiscal prudence, debt index, debt sustainability
+## 3 Latest data box
+| Indicator | Value |
+| Fiscal deficit BE 2026-27 | 4.3% of GDP |
+| Debt-to-GDP | 55.6% (BE 2026-27) |
+| Interest payments | about ₹14 lakh crore, near a fifth of spending |
+| 16th Finance Commission | award period 2026-31 |
+## 4 Diagram
+flow: Budget presented -> General discussion -> Committee scrutiny of demands -> Voting and Appropriation Bill -> Finance Bill -> Audit by CAG :: Parliamentary budget cycle.
+## 5 Multidimensional analysis
+[Challenges in expenditure management]
+- Committed spending (interest, salaries, pensions), subsidies, off-budget borrowing, year-end rush
+[Federal]
+- GST pooled sovereignty; compensation cess ended; states seek fiscal space
+[Gender]
+- Gender Budget Statement since 2005-06; Part A and B
+## 6 The core debate: fiscal consolidation or growth spending?
+| Consolidate | Spend |
+| Lowers interest and crowding out | Capex has high multiplier |
+## 7 Reforms and way forward
+- FRBM review (**N.K. Singh, 2017**): debt anchor of 60% general government; shift to debt-to-GDP target from FY27
+- Way forward: outcome budgeting, Fiscal Council, rationalise exemptions, quality of expenditure
+## 8 Committees
+- **Kelkar** (tax reform) · **Rangarajan** (expenditure classification) · **N.K. Singh** (FRBM)
+## 9 Global view
+- IMF fiscal rules; OECD gender budgeting
+## 10 National framework
+- Art 110, 112-117, 265, 266, 267, 280; FRBM Act 2003
+src: Union Budget 2026-27; GST Council; NITI Aayog FHI 2025.
+
+@@ gs3-liberalization-and-industrial-policy | Liberalisation, Industrial Policy and Manufacturing | Economy · Data checked Dec 2026
+syl: Effects of liberalisation on the economy, changes in industrial policy and their effects on industrial growth.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Manufacturing and MSME lag | 2023, 2017, 2014 | Why India skipped industry |
+| New policy tools | 2025 (PLI, semiconductors), 2026 (startups) | Achievements and gaps |
+| Labour reforms and skills | 2024, 2015 | Codes: merits and demerits |
+| FDI, SEZ, Indian firms vs MNCs | 2016, 2015, 2013 | Evidence-based verdict |
+## 2 Core concepts
+- 1991: delicensing, trade and FDI opening, public sector reform
+- **PLI:** incentive on incremental sales; 14 sectors, about ₹1.97 lakh crore
+- **Four Labour Codes** (wages 2019; industrial relations, social security, OSH 2020); in force from **21 Nov 2025**
+- Semiconductor: India Semiconductor Mission (₹76,000 crore, 2021)
+## 3 Latest data box
+| Indicator | Value |
+| Manufacturing share of GDP | stuck around 14-17% against a 25% target |
+| MSME | about 30% of GDP, over 45% of exports |
+| Startups | over 1.5 lakh DPIIT-recognised (2025) |
+## 4 Diagram
+flow: Agriculture -> Industry (skipped) -> Services leap -> Low-skill surplus stuck -> Need labour-intensive manufacturing :: India's unusual structural change.
+## 5 Multidimensional analysis
+[Why manufacturing lags]
+- Land, power, logistics costs; small firm size; compliance; skill gaps; low R&D
+[PLI]
+- Gains in mobile phones and pharma; slow disbursal, import of components
+[Startups]
+- Jobs and innovation; funding winters, regulation, deep-tech gap
+[Semiconductors]
+- Capital, water, power, talent, global supply chain control
+## 6 The core debate: industrial policy is back, will it work?
+| For | Against |
+| Strategic autonomy, jobs | Picking winners, fiscal cost, protectionism |
+## 7 Reforms and way forward
+- Make in India (2014), Startup India (2016), PM Gati Shakti, National Logistics Policy, National Manufacturing Mission (Budget 2025-26)
+- Way forward: scale up firms, plug-and-play parks, apprenticeships, lower input tariffs, ease exports
+- **Labour codes:** merits are simplification and gig-worker social security; demerits are a higher layoff threshold (300) and curbs on strikes
+## 8 Committees
+- **U.K. Sinha** (MSME, 2019) · **Baba Kalyani** (SEZ, 2018) · Second National Commission on Labour (2002)
+## 9 Global view
+- East Asian export-led model; US CHIPS Act; China+1
+## 10 National framework
+- Industrial Policy Resolutions 1956 and 1991; Art 19(1)(g), 43, 43A
+src: PIB; DPIIT; labour code notifications 2025.
+
+@@ gs3-infrastructure | Infrastructure: Energy, Transport and Cities | Economy · Data checked Dec 2026
+syl: Infrastructure: energy, ports, roads, airports, railways.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Energy security and renewables | 2026, 2022, 2020, 2018, 2016, 2015, 2013 | Data and targets; the most repeated theme |
+| Nuclear | 2018 | Pros, risks |
+| Transport and air connectivity | 2024, 2014 | UDAN, NUTP |
+| Infrastructure and growth, smart cities | 2021, 2016 | Linkages |
+## 2 Core concepts
+- Energy security: availability, affordability, access, sustainability
+- **NDC:** 50% non-fossil installed capacity (met June 2025), 500 GW non-fossil by 2030; **net zero 2070**
+- Green Energy Corridor: transmission for renewables (2013 onwards)
+## 3 Latest data box
+| Indicator | Value |
+| Non-fossil capacity (31 Jul 2026) | **300.5 GW**, over 54% of about 552 GW |
+| Solar / wind / hydro / nuclear | 164.6 / 58.1 / 57.2 / 8.8 GW |
+| Added in FY 2025-26 | record 55.3 GW non-fossil |
+| Nuclear target | 100 GW by 2047 (Nuclear Energy Mission) |
+## 4 Diagram
+flow: Resource -> Generation -> Transmission -> Storage -> Distribution (DISCOMs) -> Consumer :: Storage and DISCOM finances are the weak links.
+## 5 Multidimensional analysis
+[Energy risks]
+- Over 85% crude import dependence; geopolitics; critical minerals
+[Solar cost fall]
+- Cheaper modules, scale, reverse auctions, policy support
+[Share vs generation]
+- Capacity share above 50% is not generation share; coal still supplies most electricity
+[Cities and mobility]
+- NUTP 2006: move people, not vehicles; transit-oriented development
+## 6 The core debate: expand nuclear power?
+| Yes | Caution |
+| Firm, low carbon baseload; thorium | Cost, delays, safety, waste, land protests |
+## 7 Reforms and way forward
+- PM Surya Ghar, PM-KUSUM, National Green Hydrogen Mission (5 MMT by 2030), SHANTI Act 2025 (private entry in nuclear)
+- Transport: UDAN (2016), Bharatmala, Sagarmala, Gati Shakti, dedicated freight corridors
+- Smart Cities Mission (2015): area-based and pan-city solutions
+- Way forward: storage, DISCOM reform, domestic manufacturing, multimodal logistics
+## 8 Committees
+- **Kakodkar** (rail safety) · **Rakesh Mohan** (transport policy, 2014)
+## 9 Global view
+- SDG 7; International Solar Alliance; IEA outlooks
+## 10 National framework
+- Electricity Act 2003; Energy Conservation (Amendment) Act 2022 (carbon market)
+src: MNRE via Mercom (Aug 2026); PIB.
+
+@@ gs3-investment-models | Investment Models: PPP and FDI | Economy · Data checked Dec 2026
+syl: Investment models.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| PPP: need, criticism, airports | 2022, 2017, 2014, 2013 | Model types, risk allocation, examples |
+| Investment and capital formation | 2020 | Concepts, factors |
+| Sectoral FDI (defence, retail) | 2014, 2013 | Gains and risks |
+## 2 Core concepts
+[PPP types]
+- **BOT toll / annuity**, **HAM** (40% government, 60% developer), EPC (not PPP), TOT, InvITs
+[Capital formation]
+- Gross fixed capital formation about 30% of GDP; determinants: savings, interest rate, demand, policy certainty
+## 3 Latest data box
+| Indicator | Value |
+| FDI in defence | up to 74% automatic route (2020), 100% via government route |
+| National Monetisation Pipeline | NMP 2.0 announced for FY26-30 |
+| Multi-brand retail FDI | up to 51% via government route, with conditions |
+## 4 Diagram
+flow: Government: land, clearances -> Private: capital and build -> Operate and maintain -> User fee or annuity -> Transfer back :: A BOT concession cycle.
+## 5 Multidimensional analysis
+[Why PPP]
+- Fiscal limits, efficiency, technology, risk sharing
+[Criticisms]
+- Land delays, aggressive bidding, renegotiation, banks' NPAs, user charges, weak regulators
+[Airports]
+- Delhi and Mumbai JVs improved quality; concerns over charges and concentration
+[Defence FDI]
+- Technology and self-reliance; security and control risks
+## 6 The core debate: who should bear risk?
+| Principle | Reality |
+| Risk to the party best able to manage it | Private players over-bid, state bails out |
+## 7 Reforms and way forward
+- **Kelkar Committee (2015):** 3P India, flexible renegotiation, independent regulators, avoid over-leveraged bids
+- Viability Gap Funding; National Infrastructure Pipeline
+## 8 Committees
+- Kelkar (PPP) · Arvind Mayaram (FDI/FII definition)
+## 9 Global view
+- UK Private Finance Initiative ended in 2018 over value concerns; World Bank PPP guidelines
+## 10 National framework
+- FEMA 1999; Public Premises and concession agreements; DEA PPP cell
+src: DPIIT FDI policy; Kelkar report 2015.
+
+@@ gs3-science-and-technology | Science and Technology: Energy, Space, Health | Science & Tech · Data checked Dec 2026
+syl: Science and technology: developments and applications in everyday life; achievements of Indians.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Nuclear and fusion | 2026, 2025, 2017 | FBR basics, ITER |
+| Space and defence | 2024, 2023, 2021, 2016 | Mission facts |
+| Biology and health | 2023, 2022, 2017, 2014, 2013 | Mechanism + ethics |
+| Indian scientists | 2020, 2019, 2018 | Contribution + impact |
+## 2 Core concepts
+[Fast breeder]
+- Uses fast neutrons, no moderator, liquid sodium coolant; breeds more fissile fuel than it uses
+- **PFBR Kalpakkam (500 MWe) attained first criticality in April 2026**: start of stage 2 of Bhabha's programme
+[Fusion]
+- ITER (India is a member); SST-1 and ADITYA at IPR
+[Asteroids]
+- Rocky bodies mostly between Mars and Jupiter; NASA DART (2022) deflection test
+[Chandrayaan-3 (Aug 2023)]
+- Soft landing and roving near the south pole region
+## 3 Key facts box
+| Item | Fact |
+| LED Nobel 2014 | Akasaki, Amano, Nakamura: efficient blue LEDs, enabling white light |
+| FASTag | passive RFID electronic toll collection |
+| S.N. Bose | statistics of indistinguishable particles (1924), basis of bosons and BEC |
+| S-400 | long-range multi-target air defence from Russia |
+## 4 Diagram
+flow: PHWR (natural uranium) -> Plutonium -> Fast breeder -> U-233 from thorium -> Thorium reactors :: India's three-stage nuclear programme.
+## 5 Multidimensional analysis
+[Benefits]
+- Energy, health, food, security
+[Risks]
+- Safety, ethics (stem cells, gene editing), cost
+[Antimicrobial resistance]
+- Over-the-counter sales, livestock use; Schedule H1, National Action Plan on AMR
+[Research gap]
+- GERD about 0.6-0.7% of GDP; brain drain
+## 6 The core debate: why is science losing talent?
+| Causes | Fixes |
+| Low pay, insecure posts, weak infrastructure | PM Research Fellowship, ANRF, industry links |
+## 7 Reforms and way forward
+- **Anusandhan National Research Foundation** (2023); private participation in space (2023 policy)
+- Stem cells: ICMR guidelines allow only approved therapies (blood disorders); others are research
+- FDCs: improve adherence, but irrational ones fuel resistance; bans under Drugs and Cosmetics Act
+## 8 Reports
+- ICMR guidelines on stem cell research; DAE and ISRO annual reports
+## 9 Global view
+- WHO on AMR; ITER; Artemis Accords (India signed 2023)
+## 10 National framework
+- Art 51A(h): scientific temper; Science, Technology and Innovation policies
+src: DAE (PFBR criticality, 2026); ISRO; NASA.
+
+@@ gs3-it-space-biotech-and-ipr | IT, AI, Space, Biotech, Nanotech and IPR | Science & Tech · Data checked Dec 2026
+syl: Awareness in IT, space, computers, robotics, nanotechnology, biotechnology and intellectual property rights.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| AI and robotics | 2026, 2023, 2015 | Definition, working, applications, risks |
+| Biotech and vaccines | 2025, 2022, 2021, 2019, 2018 | Mechanism + farmer or health link |
+| Space | 2026, 2022, 2019, 2017, 2015 | Facts and benefits |
+| IPR | 2024, 2019, 2015, 2014, 2013 | Sec 3(d), TKDL |
+| Data protection, cloud, digital signature | 2024, 2015, 2013 | Provisions |
+## 2 Core concepts
+[Agentic AI]
+- Systems that plan, call tools and act toward a goal with limited supervision (perceive → reason → act → learn)
+[DPDP Act 2023]
+- Consent-based processing, Data Principal rights, Data Fiduciary duties, Data Protection Board; Rules notified Nov 2025 with phased rollout
+[IPR]
+- Sec 3(d), Patents Act: no patent for new forms without enhanced efficacy (Novartis v UoI, 2013)
+- TKDL stops biopiracy (turmeric, neem)
+[Nanotech]
+- 1-100 nm; drug delivery, nano-urea
+## 3 Key facts box
+| Item | Fact |
+| JWST | launched 25 Dec 2021; infrared telescope at Sun-Earth L2 |
+| Space station | Bharatiya Antariksh Station: first module by 2028, full by 2035 |
+| IndiaAI Mission | ₹10,372 crore (2024) |
+| BioE3 | biomanufacturing policy (2024) |
+## 4 Diagram
+flow: Vaccine antigen -> Immune recognition -> Antibodies and T cells -> Memory cells -> Fast response on exposure :: How vaccines work (live, inactivated, subunit, mRNA, viral vector platforms).
+## 5 Multidimensional analysis
+[Opportunities]
+- Diagnosis, precision farming, governance
+[Risks]
+- Privacy, bias, job loss, deepfakes
+[Cloud]
+- Cost and scale vs data sovereignty and breach risk
+[Life-material patents]
+- Microorganisms patentable; plants and animals are not in India (Sec 3(j))
+## 6 The core debate: does AI in health threaten privacy?
+| Benefit | Safeguard |
+| Early detection, access | Consent, anonymisation, audit, human oversight |
+## 7 Reforms and way forward
+- Space: IN-SPACe, FDI liberalisation (2024); NavIC for positioning (SPS for civilians, restricted service for security)
+- Digital signature: asymmetric key pair; authentication under IT Act 2000
+- Way forward: AI governance guidelines, R&D funding, indigenous compute, TKDL expansion
+## 8 Committees
+- **Justice Srikrishna** (data protection, 2018)
+## 9 Global view
+- EU AI Act, GDPR; TRIPS; WIPO Treaty on genetic resources and traditional knowledge (2024)
+## 10 National framework
+- Art 21 privacy (Puttaswamy, 2017); IT Act 2000; Patents Act 1970 (amended 2005)
+src: MeitY (DPDP Rules 2025); ISRO; DBT.

@@ -1,0 +1,345 @@
+{
+"POL-U1-001": {
+ "fix": {"theme": "Political Parties & Pressure Groups", "stem": "Consider the following pairs:\nParty — Its Leader\n1. Bharatiya Jana Sangh — Dr. Shyama Prasad Mukherjee\n2. Socialist Party — C. Rajagopalachari\n3. Congress for Democracy — Jagjivan Ram\n4. Swatantra Party — Acharya Narendra Dev\nHow many of the above are correctly matched?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The setter swapped two leaders between parties, not four. Rajagopalachari actually founded the Swatantra Party and Acharya Narendra Dev the Socialist Party. Because both swapped names are genuine founders of a party on this same list, each wrong pair 'feels' familiar. Partial recall ('Rajaji had something to do with a party') makes you tick a wrong pair.",
+  "concept": "Jana Sangh 1951: S.P. Mookerjee. Congress for Democracy 1977: Jagjivan Ram (broke away before the 1977 polls). Swatantra 1959: C. Rajagopalachari, a pro-market critique of Nehruvian planning. Socialist Party: Acharya Narendra Dev and J.P. Narayan.",
+  "approach": "In pairs questions, check whether a wrong-looking item is the correct answer for another row in the same list. When two rows swap, you get exactly 'Only two'. A single swap between two rows always produces an even number of errors.",
+  "tip": "UPSC has started building pairs out of post-1947 party history (2024). Keep a one-line table of founder → party → year for the Jana Sangh, Swatantra, the Socialist parties, CFD, the Janata Party and the Communist splits."
+ }
+},
+"POL-U1-002": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Every option is a famous Constituent Assembly figure, and Ambedkar is the most-remembered name, so a hurried reader picks (b). 'Provisional President' tests the opening session on 9 Dec 1946, not the drafting process.",
+  "concept": "Dr Sachchidananda Sinha, the oldest member, chaired the first session as temporary President, following the French practice of giving the chair to the eldest member. Rajendra Prasad was elected President on 11 Dec 1946. H.C. Mukherjee and V.T. Krishnamachari were Vice-Presidents.",
+  "approach": "Separate the three 'chairs': temporary President (Sinha), President (Prasad), Drafting Committee chair (Ambedkar). Options (b) and (c) are drafting-era names and can be dropped at once.",
+  "tip": "Expect variants about 'Vice-President of the Constituent Assembly' (H.C. Mukherjee), 'Constitutional Advisor' (B.N. Rau) and 'Chairman of the Steering Committee' (Rajendra Prasad)."
+ }
+},
+"POL-U1-003": {
+ "fix": {"theme": "Political Theory & Concepts"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "All four statements are true things a constitution does. The question asks for the 'chief purpose', so the test is ranking, not truth. Options (b) and (d) are attractive because they sound comprehensive or noble, and (d) echoes the Indian Preamble specifically.",
+  "concept": "Constitutionalism means limited government. The defining function of any constitution is to define and limit the powers of government. Creating offices (b) or pursuing social justice (d) are functions some constitutions add.",
+  "approach": "For 'best reflects', ask which option is true of every constitution in the world. Social justice (d) is specific to welfare constitutions and law-making objectives (a) to some, but limitation of power is universal.",
+  "tip": "This is the same idea UPSC tested in 2020 ('constitutional government by definition is a limited government') and 2021 ('Constitutional government means a government limited by the terms of the constitution'). One concept, asked three times in four years."
+ }
+},
+"POL-U1-004": {
+ "fix": {"theme": "Historical Background & Making", "stem": "Consider the following statements in respect of the Constitution Day:\nStatement-I: The Constitution Day is celebrated on 26th November every year to promote constitutional values among citizens.\nStatement-II: On 26th November, 1949, the Constituent Assembly of India set up a Drafting Committee under the Chairmanship of Dr. B. R. Ambedkar to prepare a Draft Constitution of India.\nWhich one of the following is correct in respect of the above statements?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement-II gets the date right (26 Nov 1949 is a real milestone) but pins the wrong event to it. 26 Nov 1949 is when the Constitution was adopted. The Drafting Committee was set up on 29 Aug 1947. Mixing a correct date with a wrong event is UPSC's favourite way to make a false statement feel true.",
+  "concept": "Constitution Day has been observed on 26 November since 2015 (Ambedkar's 125th birth anniversary year). It marks the adoption and enactment of the Constitution. Some provisions (citizenship, elections, provisional Parliament) came into force that very day, and the rest on 26 Jan 1950.",
+  "approach": "In Statement-I/II questions, first mark each statement T/F on its own. Only if both are true do you ask whether II explains I. Here II is false, so options (a) and (b) are gone without any 'explanation' analysis.",
+  "tip": "Make a date-event matrix for the Constituent Assembly: 9 Dec 1946 first sitting; 13 Dec 1946 Objectives Resolution; 22 Jan 1947 it was adopted; 29 Aug 1947 Drafting Committee; 26 Nov 1949 adoption; 24 Jan 1950 final session (anthem, song, President elected)."
+ }
+},
+"POL-U1-005": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'Committed judiciary' sounds like a safeguard, but it is a loaded political term from the 1970s for a judiciary committed to the government's ideology, which is the opposite of a safeguard. 'Elected government' is the democracy reflex. Democracy alone does not secure liberty: a majority can still be tyrannical.",
+  "concept": "Liberal constitutionalism (Montesquieu, Madison) holds that liberty is safest when power is divided so that each organ checks the others. Separation of powers is the structural guarantee. Centralisation (b) is its antithesis.",
+  "approach": "Eliminate by asking what each option guards against. Only separation of powers guards against the state itself. An elected government is the state, and a committed judiciary is captured by it.",
+  "tip": "Watch for loaded phrases with a specific historical meaning (committed judiciary, committed bureaucracy, basic structure, due process). UPSC uses them precisely, and their literal meaning is a trap."
+ }
+},
+"POL-U1-006": {
+ "fix": {"stem": "With reference to India, consider the following statements:\n1. There is only one citizenship and one domicile.\n2. A citizen by birth only can become the Head of State.\n3. A foreigner once granted the citizenship cannot be deprived of it under any circumstance.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 1 is the controversial one. Its 'only' and 'one domicile' make it look like a falsifiable absolute, and many aspirants mark it false because states run domicile-based quotas. UPSC's key treats it as correct: India has single citizenship and, constitutionally, one domicile (Art. 5 speaks of 'domicile in the territory of India'). Statements 2 and 3 carry the real absolutes ('only', 'under any circumstance') and are both false.",
+  "concept": "Naturalised citizens can become President, because Art. 58 requires only being a citizen. The Citizenship Act, s.10, allows deprivation of citizenship acquired by registration or naturalisation (fraud, disloyalty, trading with the enemy in war, etc.).",
+  "approach": "Elimination does the work: statements 2 and 3 are clearly false, and every option except (a) contains 2 or 3. You never need to settle the 'one domicile' debate.",
+  "tip": "When a statement is debatable, look for the other statements that are clearly false. In 3-statement code questions, two clear falsehoods usually leave only one surviving option."
+ }
+},
+"POL-U1-007": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The present Preamble (option d) is what everyone memorises, and the question asks about 1950. Option (c) is a decoy with a missing word ('Republic'), which shows the setter is testing careful reading too.",
+  "concept": "The original Preamble read 'Sovereign Democratic Republic'. The 42nd Amendment (1976) inserted 'Socialist', 'Secular' and 'and integrity'. It is the only amendment to the Preamble so far.",
+  "approach": "Spot the date anchor ('26th January, 1950'). Any time a question fixes a date before 1976, drop the 42nd Amendment words.",
+  "tip": "Know exactly the three words added in 1976. Variants ask 'which words were added later' or 'which word was NOT in the original Preamble'."
+ }
+},
+"POL-U1-008": {
+ "fix": {"theme": "Political Theory & Concepts"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(b) and (c) bring in the nominal-versus-real executive distinction, which belongs to parliamentary versus presidential systems, not to constitutionalism. Students who know Indian polity mechanics are pulled towards (b) because India has a nominal head.",
+  "concept": "A constitutional government is one whose powers are limited by a higher law. It can be parliamentary or presidential, federal or unitary.",
+  "approach": "Ask whether the option holds for every constitutional government. Federal structure, nominal head and real head all describe only some of them. Only limitation is universal.",
+  "tip": "Asked in 2020 ('limited government'), 2021 (this one) and 2023 ('chief purpose of a constitution'). Repetition of a concept in a short window is a signal to master it."
+ }
+},
+"POL-U1-009": {
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "(a) and (d) differ by one word: 'independently'. (a) says the Preamble has no legal effect at all. It does have effect as an aid to interpreting other provisions, which is why it matters in basic-structure jurisprudence. (c) tempts students who remember Kesavananda's 'Preamble is part of the Constitution' and stretch it to 'same legal effect'.",
+  "concept": "Berubari (1960) said the Preamble is not part of the Constitution. Kesavananda (1973) held it is a part and amendable, subject to the basic structure. It is non-justiciable: you cannot enforce it in court on its own, but it guides interpretation.",
+  "approach": "When two options differ by one qualifier ('independently', 'only', 'directly'), the qualifier is the question. Decide whether the Preamble has zero effect or derivative effect. It has derivative effect, so (d).",
+  "tip": "Learn the three-part status of the Preamble (part of the Constitution, amendable, non-justiciable). Each part has been the hinge of an MCQ."
+ }
+},
+"POL-U1-010": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Most aspirants link the UDHR only to Fundamental Rights and DPSP and drop the Preamble or Fundamental Duties. The question already removed FRs to push you towards the 'only DPSP' option (b).",
+  "concept": "The UDHR covers civil-political rights (mirrored in FRs), socio-economic rights (DPSP: work, education, social security) and dignity and duties to the community (Art. 29 UDHR → Fundamental Duties; 'dignity of the individual' → Preamble).",
+  "approach": "Look for the 'all-inclusive' signal. Each listed part has an obvious hook to the UDHR (dignity, socio-economic rights, duties). When every item has a plausible link and nothing is clearly unrelated, the broad option is likely.",
+  "tip": "UPSC regularly asks about the international roots of Indian provisions: the UDHR, the Irish Constitution (DPSP), the USSR (Fundamental Duties), the US Bill of Rights (FRs)."
+ }
+},
+"POL-U1-011": {
+ "fix": {"theme": "Political Theory & Concepts"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Options (a)-(c) are desirable outcomes a bureaucracy may contribute to. They are aspirational, while the question asks for the defining characteristic. 'Political stability and economic growth' is a classic attractive-but-broad distractor.",
+  "concept": "Bureaucracy is the permanent executive. Its defining role is to implement public policy made by the political executive and the legislature, under the politics–administration dichotomy.",
+  "approach": "Pick the functional definition over the normative benefit. Ask what the institution does, not what good it might cause.",
+  "tip": "The same move works for 'characteristic of judiciary/legislature/Election Commission': choose the core function that no other organ performs."
+ }
+},
+"POL-U1-012": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'Popular government' and 'government by legislature' describe democracy and parliamentary supremacy. Students conflate constitutionalism with democracy, but a constitutional monarchy can be constitutional without being popular.",
+  "concept": "Constitutionalism means limited government. The constitution restrains every organ, including a popularly elected majority.",
+  "approach": "The words 'by definition' tell you to choose the essential feature, not the usual accompaniments.",
+  "tip": "Group with POL-U1-003 and U1-008 and revise them together as a single concept."
+ }
+},
+"POL-U1-013": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Indira Gandhi is associated with constitutional amendments that curtailed judicial review (24th, 25th, 39th, 42nd), so memory points to her. The Ninth Schedule, however, was the First Amendment in 1951.",
+  "concept": "The First Amendment (1951) added Arts. 31A, 31B and the Ninth Schedule to protect land-reform laws (zamindari abolition) from FR challenges after Kameshwar Singh and other cases. Prime Minister: Nehru.",
+  "approach": "Anchor on the amendment number. 'Introduced' means the year it was created, and anything created in 1951 was under Nehru.",
+  "tip": "Memorise 'firsts' with the PM: 1st Amendment (Nehru), 42nd (Indira), 44th (Morarji Desai), 52nd/anti-defection (Rajiv), 73rd/74th (Narasimha Rao), 101st/GST (Modi)."
+ }
+},
+"POL-U1-014": {
+ "fix": {"theme": "Political Theory & Concepts"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 3 ('People's responsibility to the Government') inverts the real idea. Rule of law makes the government accountable to people and law, not the reverse. The inversion is subtle because 'responsibility' sounds like civic virtue.",
+  "concept": "Dicey's rule of law: supremacy of law (no arbitrary power, i.e. limitation of powers), equality before law, and rights as the outcome of ordinary law. Liberty and civil rights follow from this.",
+  "approach": "When a statement pairs 'people' and 'government', check the direction of accountability. Rule-of-law and constitutional-government questions always run state → law → people.",
+  "tip": "Direction-inversion is a high-frequency UPSC trap (who is responsible to whom; who appoints whom; who consults whom). Read every relational statement as an arrow."
+ }
+},
+"POL-U1-015": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 2 mixes a true premise with a false absolute. The Ninth Schedule was designed to shield laws from FR challenges, but 'cannot be examined by any court and no judgement can be made' is absolute. I.R. Coelho (2007) held that laws added after 24 April 1973 can be tested against the basic structure.",
+  "concept": "Parliament adds laws to the Ninth Schedule by constitutional amendment (Art. 31B). After Kesavananda, those additions are open to basic-structure review (Waman Rao 1981, Coelho 2007).",
+  "approach": "The phrases 'cannot be examined by any court' and 'no judgement' are a double absolute. In Indian constitutional law, judicial review is itself basic structure, so almost nothing is wholly immune.",
+  "tip": "Remember the cut-off date: 24 April 1973 (the Kesavananda judgement). It is the key fact for any Ninth Schedule question."
+ }
+},
+"POL-U1-016": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(c) 'a superior individual with dynamism and vision' describes charismatic leadership, the thing democracy is meant to reduce reliance on. (b) and (d) describe elites, executives or cadres. All three are anti-democratic in spirit but phrased positively.",
+  "concept": "This is the classic liberal-democratic argument (J.S. Mill, Lord Bryce): democracy's virtue is that it draws on the intelligence and character of ordinary citizens through participation.",
+  "approach": "For political-theory questions, pick the option that empowers the many over the few.",
+  "tip": "Such questions come almost word for word from standard political theory texts. If one option is about ordinary people, it is usually right."
+ }
+},
+"POL-U1-017": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "DPSP is often called the 'conscience' of the Constitution (Granville Austin), so aspirants who remember a metaphor for DPSP pick (c). The setter relies on this metaphor confusion.",
+  "concept": "The Preamble is described as the key to the minds of the makers (Kesavananda). Other metaphors: FRs are the 'Magna Carta', Art. 32 the 'heart and soul' (Ambedkar), DPSP the 'conscience' or 'novel features'.",
+  "approach": "Match the metaphor exactly: 'mind of the makers' → Preamble; 'conscience' → FR+DPSP (Austin) or DPSP.",
+  "tip": "Make a metaphor sheet. UPSC and state PCS ask 'X is called Y' repeatedly (identity card of the Constitution = Preamble per N.A. Palkhivala; political horoscope = Preamble per K.M. Munshi)."
+ }
+},
+"POL-U1-018": {
+ "fix": {"theme": "Preamble", "stem": "Which one of the following objectives is not embodied in the Preamble to the Constitution of India?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'Economic liberty' sounds like it belongs, because the Preamble mentions economic justice. The Preamble's liberty clause lists thought, expression, belief, faith and worship. The adjective 'economic' is attached to justice, not liberty.",
+  "concept": "Preamble: JUSTICE (social, economic, political); LIBERTY (thought, expression, belief, faith, worship); EQUALITY (status, opportunity); FRATERNITY (dignity of the individual; unity and integrity).",
+  "approach": "Recite the Preamble clause by clause and check which noun each adjective attaches to. The trap is shifting an adjective from one clause to another.",
+  "tip": "Adjective-shifting is a recurring Preamble trap: 'political equality', 'economic liberty', 'social liberty' are not in the text."
+ }
+},
+"POL-U1-019": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'Restraints' tempts students who equate equality with freedom. Equality needs restraints, such as anti-discrimination laws. 'Competition' and 'ideology' are distractors from economics and political science vocabulary.",
+  "concept": "Negative equality is the absence of special privileges (Laski). Positive equality is adequate opportunity for all.",
+  "approach": "Ask what equality removes: special privileges for a few.",
+  "tip": "Know Laski's twin definitions of liberty (absence of restraint on conditions of happiness) and equality (absence of special privileges; adequate opportunities)."
+ }
+},
+"POL-U1-020": {
+ "fix": {"theme": "Scheduled & Tribal Areas"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(d) 'border States' tempts because the Sixth Schedule states (Assam, Meghalaya, Tripura, Mizoram) are all border states. That is a geographical coincidence, not the purpose. (c) pulls in the PESA-Panchayat link.",
+  "concept": "The Fifth Schedule covers Scheduled Areas in states other than the four NE states (Tribes Advisory Council, Governor's powers). The Sixth Schedule covers Autonomous District Councils in Assam, Meghalaya, Tripura and Mizoram. Both protect Scheduled Tribes.",
+  "approach": "Separate purpose from correlation. The schedules are about tribes. Border location is a correlated feature.",
+  "tip": "Remember the four Sixth Schedule states as 'AMTM' and that Fifth Schedule areas are declared by Presidential order."
+ }
+},
+"POL-U1-021": {
+ "fix": {"theme": "Anti-defection"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "No real trap: a direct schedule-number question. The Eighth Schedule (languages) and Fifth (tribal areas) are common confusions only for unprepared candidates.",
+  "concept": "The Tenth Schedule was added by the 52nd Amendment (1985). The 91st Amendment (2003) deleted the 'split' exception (one-third) and capped the size of the Council of Ministers.",
+  "approach": "Memorise schedule numbers in one sweep (1 States/UTs, 2 Emoluments, 3 Oaths, 4 Rajya Sabha seats, 5 Scheduled Areas, 6 Tribal NE, 7 Lists, 8 Languages, 9 Validated laws, 10 Anti-defection, 11 Panchayats, 12 Municipalities).",
+  "tip": "The modern version of this question asks about the Tenth Schedule's details: the Speaker as deciding authority, the merger exception (two-thirds), and Kihoto Hollohan (1992) making the Speaker's decision subject to judicial review."
+ }
+},
+"POL-U1-022": {
+ "fix": {"theme": "Scheduled & Tribal Areas", "options": {"a": "To provide self-governance"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'Autonomous regions' sounds like it belongs to any tribal-welfare law. It is actually the Sixth Schedule model (Autonomous District Councils). PESA works through Gram Sabhas in Fifth Schedule areas and does not carve out autonomous regions.",
+  "concept": "PESA 1996 extends Part IX (Panchayats) to Fifth Schedule areas. It empowers Gram Sabhas over minor forest produce, land alienation, money-lending and the consent to mining and leases, and it recognises customary law and traditional rights.",
+  "approach": "Map the word to the model. 'Autonomous' points to the Sixth Schedule and 'Gram Sabha' to PESA. A NOT question swaps in a feature of the neighbouring regime.",
+  "tip": "Keep a three-way comparison: Fifth Schedule, Sixth Schedule, PESA. UPSC moves features between them."
+ }
+},
+"POL-U1-023": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "(a) tempts because FRs include equality provisions. Fundamental Rights secure social and political justice, while economic justice is pursued through DPSP (Arts. 38, 39). (c) leaves out the Preamble, where 'economic' is explicitly mentioned.",
+  "concept": "The Preamble names social, economic and political justice. DPSP operationalise economic justice (equitable distribution, equal pay, preventing concentration of wealth). FRs are mainly civil and political.",
+  "approach": "Ask which part could deliver economic redistribution. That is DPSP, not justiciable FRs.",
+  "tip": "Common distinction: political justice → FRs + universal adult franchise (Art. 326); social → FRs (Arts. 15, 17) + DPSP; economic → DPSP."
+ }
+},
+"POL-U1-024": {
+ "fix": {"theme": "Parliamentary System", "stem": "In the context of India, which of the following principles is/are implied institutionally in the parliamentary government?\n1. Members of the Cabinet are Members of the Parliament.\n2. Ministers hold the office till they enjoy confidence in the Parliament.\n3. Cabinet is headed by the Head of the State."},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 3 confuses Head of State with Head of Government. In a parliamentary system the cabinet is headed by the Prime Minister. A cabinet headed by the Head of State describes a presidential system.",
+  "concept": "Parliamentary features: a dual executive (nominal head vs real head), majority-party rule, collective responsibility to the lower house, membership of the legislature, PM leadership, and the possibility of dissolution.",
+  "approach": "'Implied institutionally' asks what follows from the structure itself. Statements 1 and 2 define the fusion of executive and legislature, and 3 contradicts it.",
+  "tip": "Contrast tables between the parliamentary and presidential systems are recurring material. Know at least 6 distinguishing features each."
+ }
+},
+"POL-U1-025": {
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "The Fifth and Sixth Schedules look irrelevant to education. The Sixth Schedule explicitly lets District Councils manage primary schools, and the Fifth Schedule's Governor regulations cover tribal welfare, including education. Most aspirants drop (d) out of a habit of distrusting 'all of the above'.",
+  "concept": "Education is in DPSP (Arts. 45, 46), the 11th Schedule (Panchayats: education incl. primary and secondary), the 12th Schedule (municipalities: educational aspects), the Seventh Schedule (Entry 25 List III, Entries 63-66 List I), and the Sixth Schedule para 3 (District Councils: primary schools).",
+  "approach": "With a broad phrase like 'have a bearing on', ask whether each item could plausibly touch education. A low bar means the inclusive option is likely.",
+  "tip": "'Bearing on', 'related to' and 'reflects' are low-bar verbs that favour inclusive answers. 'Exclusively', 'only' and 'directly' are high-bar verbs that favour narrow ones."
+ }
+},
+"POL-U1-026": {
+ "fix": {"stem": "Consider the following statements:\n1. The discussions in the Third Round Table Conference eventually led to the passing of the Government of India Act, 1935.\n2. The Government of India Act, 1935 provided for the establishment of an All-India Federation to be based on a Union of the Provinces of British India and the Princely States.\nWhich of the statement(s) given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 1 tempts doubt because the Third RTC (1932) was a low-key affair that Congress skipped. People assume something so minor cannot have 'led to' the 1935 Act. It did: the White Paper of 1933 came out of it.",
+  "concept": "Three RTCs (1930-32) → White Paper (1933) → Joint Select Committee → GoI Act 1935. The Act proposed an All-India Federation of provinces and willing princely states (never formed, because princes did not accede), provincial autonomy and dyarchy at the centre.",
+  "approach": "Don't use 'importance' to judge truth. Check the chain of causation. Statement 2 is plain text of the Act.",
+  "tip": "Historical-background questions reward knowing what was proposed versus what was implemented (the federation was proposed but not implemented; dyarchy at the centre likewise)."
+ }
+},
+"POL-U1-027": {
+ "fix": {"theme": "Federalism & Centre-State Relations", "options": {"d": "XI Schedule"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "Not much of a trap: taxation entries are distributed via the Seventh Schedule lists. The Ninth (validation) and Eleventh (Panchayats) Schedules are decoys for weak schedule recall.",
+  "concept": "Taxing powers are listed separately in the Union and State Lists (Union: Entries 82-92B; State: Entries 45-63). No tax entries in the Concurrent List except stamp duties (fees can be). Art. 265: no tax without the authority of law.",
+  "approach": "'Which List' points straight to the Seventh Schedule, the only one with Lists.",
+  "tip": "Know that residuary taxation lies with Parliament (Entry 97 List I) and that GST is under Art. 246A, outside the List scheme."
+ }
+},
+"POL-U1-028": {
+ "fix": {"theme": "Scheduled & Tribal Areas"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "'Several states' is the clue that separates the Fifth Schedule (many states) from the Sixth (four NE states). Students who know both can still mix them up under time pressure.",
+  "concept": "The Fifth Schedule covers administration and control of Scheduled Areas and Scheduled Tribes in states other than Assam, Meghalaya, Tripura and Mizoram.",
+  "approach": "Use the scope words: 'several states' → Fifth; 'Assam, Meghalaya, Tripura, Mizoram' → Sixth.",
+  "tip": "Pair with POL-U1-020 and U1-022: the Fifth/Sixth/PESA trio is UPSC's most reused tribal-polity theme."
+ }
+},
+"POL-U1-029": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "R sounds like a plausible motive: parity as a compromise to keep India united. Wavell's parity proposal (Simla Conference 1945) was about Indianising the Executive Council with caste-Hindu and Muslim parity, not a plan to prevent partition. Attributing motives to historical actors is a classic false-R construction.",
+  "concept": "The Wavell Plan (June 1945) proposed an all-Indian Executive Council except the Viceroy and the Commander-in-Chief, with equal caste-Hindu and Muslim members. The Simla Conference failed over Jinnah's insistence that the League nominate all Muslim members.",
+  "approach": "In Assertion-Reason, an R that states someone's intention ('X thought that…') is often unverifiable or invented. Test it against what the documents say.",
+  "tip": "When R contains a motive, belief or 'aimed to', be suspicious. UPSC writes false Rs by attributing goals."
+ }
+},
+"POL-U1-030": {
+ "fix": {"theme": "UTs & Special Provisions", "stem": "Consider the following statements:\n1. Article 371-A to 371-I were inserted in the Constitution of India to meet regional demands of Nagaland, Assam, Manipur, Andhra Pradesh, Sikkim, Mizoram, Arunachal Pradesh and Goa.\n2. Constitution of India and the United States of America envisage a dual polity (The Union and the States) but a single citizenship.\n3. A naturalized citizen of India can never be deprived of his citizenship.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 2 starts correctly ('dual polity') and smuggles the error in at the end: the USA has dual citizenship (federal and state), and India has single citizenship. Bundling a true clause with a false one is UPSC's standard compound-statement trap.",
+  "concept": "Articles 371A-371I give special provisions to Nagaland, Assam, Manipur, Andhra/Telangana, Sikkim, Mizoram, Arunachal and Goa. Deprivation (Citizenship Act s.10) applies to registered and naturalised citizens.",
+  "approach": "Split compound statements at 'but' or 'and', and test each half separately. One false half makes the whole statement false.",
+  "tip": "'Can never' (statement 3) is an absolute. Citizenship law has explicit deprivation grounds, so it is false."
+ }
+},
+"POL-U1-031": {
+ "fix": {"theme": "Union & its Territory"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The Fourth Schedule (Rajya Sabha seat allocation) also changes when a new state is formed, so a well-read aspirant may hesitate. The question asks which 'must' be amended to create the state, which is the First Schedule (names and territories).",
+  "concept": "Under Art. 4, laws made under Arts. 2/3 amend the First and Fourth Schedules and are not Art. 368 amendments. A new state amends the First Schedule (territory) and usually the Fourth (seats).",
+  "approach": "With 'must be amended', choose the indispensable change. A state can't exist without being listed in the First Schedule.",
+  "tip": "Art. 3 bills need the President's recommendation and a reference to the affected state legislature for its views. Those views are not binding."
+ }
+},
+"POL-U1-032": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "26 January 1950 is the more famous date (commencement), and (c) is a plausible-looking hybrid. The Preamble's own words, 'this twenty-sixth day of November, 1949', record adoption, not commencement.",
+  "concept": "Adoption: 26 Nov 1949. Commencement: 26 Jan 1950 (chosen to honour the 1930 Purna Swaraj declaration).",
+  "approach": "'Adopt, enact and give to ourselves' is the act of adoption, and adoption happened in November 1949.",
+  "tip": "Several provisions (citizenship, elections, provisional Parliament, Art. 324, Arts. 366-367, 379-380, 388, 391-393) came into force on 26 Nov 1949 itself. That is a frequent statement in multi-statement questions."
+ }
+},
+"POL-U1-033": {
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "The key word is 'firstly'. M.N. Roy first put the idea of a Constituent Assembly forward in 1934, and the Swaraj Party resolution of May 1934 was the first party demand. Congress officially demanded it in 1935-36 (Faizpur), which is why (b) feels right.",
+  "concept": "Timeline: M.N. Roy (1934), Swaraj Party resolution (1934), INC official demand (1935; Faizpur session Dec 1936), August Offer 1940 (British accept in principle), Cripps 1942, Cabinet Mission 1946.",
+  "approach": "With 'first' questions, the answer is usually the earliest and least-remembered actor. Sort the options by year and favour the earliest plausible one.",
+  "tip": "Distinguish 'idea first given by' (M.N. Roy) from 'first party demand' (Swaraj Party/INC) and 'first accepted by the British' (August Offer 1940)."
+ }
+},
+"POL-U1-034": {
+ "fix": {"options": {"a": "Jawaharlal Nehru"}, "stem": "In the Interim Government in 1946, the Vice-President of the Executive Council was"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "In the Interim Government the Viceroy remained President of the Executive Council, so Nehru's title was 'Vice-President'. Students who think 'Nehru = PM' look for a different Vice-President, such as Rajendra Prasad (who was the Constituent Assembly President).",
+  "concept": "The Interim Government (2 Sep 1946) was the Viceroy's Executive Council with Indian members. Nehru was Vice-President (external affairs), Patel had home, and the League joined in Oct 1946 (Liaquat Ali Khan, finance).",
+  "approach": "Separate institutions: Executive Council (Viceroy president, Nehru VP) versus Constituent Assembly (Prasad president).",
+  "tip": "Portfolio questions on the Interim Government recur in state PCS and occasionally in UPSC. Know Patel's home, Liaquat's finance and Rajagopalachari's education."
+ }
+},
+"POL-U1-035": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statements 1 and 2 describe how we imagine a democratic founding: adult suffrage, direct election. The Assembly was indirectly elected by provincial assemblies, which were themselves elected on a limited franchise (about 15% of adults), with princely-state members nominated.",
+  "concept": "The Cabinet Mission scheme allotted seats roughly 1 per million population, elected by provincial assembly members through STV-PR. It was a multi-party body (Congress, League, others) and worked through committees (Drafting, Union Powers, Provincial Constitution, Advisory on FRs and Minorities, etc.).",
+  "approach": "Statements 1 and 2 stand or fall together: if direct election is false, so is adult suffrage. Codes (a) and (d) both need 1 and 2 true, and (b) contains 2. Knowing just that the Assembly was indirectly elected leaves only (c).",
+  "tip": "Linked statements (where one logically implies the other) let you eliminate in pairs."
+ }
+},
+"POL-U1-036": {
+ "fix": {"theme": "Federalism & Centre-State Relations", "options": {"d": "A Federal Supreme Court for interpretation of the Constitution"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Each wrong option is a real feature of exactly one of the two countries: India has single citizenship and three Lists, and the USA has a dual judicial system. The trap is recognising a feature as 'federal' without checking it exists in both.",
+  "concept": "India has an integrated judiciary, single citizenship and three Lists. The US has dual courts, dual citizenship and enumerated federal powers with residual powers to states. Both have a supreme federal court that interprets the constitution.",
+  "approach": "For 'common between X and Y', verify each option in both countries. A two-column check removes three options quickly.",
+  "tip": "Know the India-US-UK comparison grid (citizenship, judiciary, residuary powers, amendment process, head of state, upper house). UPSC uses it for 'common features' and 'borrowed from' questions."
+ }
+}
+}

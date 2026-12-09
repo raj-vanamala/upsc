@@ -1,0 +1,282 @@
+@@ gs1-atmosphere-climate-and-oceans | Atmosphere, Climate and Oceans | Geography · Data checked Dec 2026
+syl: Salient features of world's physical geography; geophysical phenomena.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Winds and storms | 2026, 2024, 2023 | Mechanism + diagram |
+| Ocean currents, salinity, dead zones | 2022, 2019, 2018, 2017 | Forces and effects |
+| Upper atmosphere | 2024, 2022 | Layers, aurora |
+| Climate impacts | 2023, 2020 | Food, desertification |
+## 2 Core concepts
+- **Local warm winds:** Loo (north Indian plains, summer, hot dry), Chinook (Rockies), Foehn (Alps): last two are adiabatic downslope warming
+- **Fujiwhara effect:** two cyclones within about 1,400 km rotate around a common centre
+- **Currents:** wind, Coriolis, temperature and salinity differences, gravity, landmass shape
+- **Aurora:** solar wind particles guided to poles excite atmospheric gases
+- **Twister:** violent rotating column from supercells; "Tornado Alley" in central US where cold, dry and warm, moist air meet
+- Purvaiya: Bay of Bengal branch turns west along the Gangetic plain, so winds reach Bhojpur from the east
+## 3 Fact box
+| Item | Value |
+| Troposphere | about 8 km at poles to 18 km at equator; weather happens here |
+| Average salinity | 35 parts per thousand; highest in subtropics |
+## 4 Diagram
+flow: Heating difference -> Pressure gradient -> Wind -> Coriolis deflection -> Ocean current gyres :: Base logic for wind and current answers.
+## 5 Multidimensional analysis
+[Salinity effects]
+- Density, circulation, fisheries
+[Dead zones]
+- Nutrient runoff → algal bloom → hypoxia
+[Food security]
+- Heat, erratic rain, pests in tropics
+[Desertification]
+- Occurs in cold and humid margins too (land degradation)
+## 6 The core debate
+| Natural | Human |
+| Monsoon variability | Emissions intensify extremes |
+## 7 How to end the answer
+- Add one adaptation measure (early warning, resilient crops)
+## 8 Reports
+- IPCC AR6; UNCCD
+## 9 Global view
+- Juno (NASA, Jupiter since 2016) probes origin of the solar system
+## 10 National framework
+- Mission Mausam (2024), IMD early warning
+src: NCERT physical geography; IMD; NASA.
+
+@@ gs1-landforms-rocks-and-tectonics | Landforms, Rocks and Plate Tectonics | Geography · Data checked Dec 2026
+syl: Salient features of world's physical geography.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Plate tectonics and drift | 2025, 2020, 2014, 2013 | Boundary types + map |
+| Specific landforms | 2026 (aeolian), 2023 (fjords) | Process diagrams |
+| Mountains, rocks, subcontinent | 2022, 2021 | Classification |
+## 2 Core concepts
+- **Boundaries:** divergent, convergent (OC, CC, OO), transform
+- **Continental drift:** Wegener (1912): Pangaea; evidence jigsaw fit, fossils, glacial deposits
+- **Circum-Pacific belt:** trenches, volcanoes, earthquakes
+- **Fjords:** glacial U-valleys drowned by sea-level rise
+- **Primary (igneous):** intrusive (granite) and extrusive (basalt)
+- Aeolian: deflation, abrasion, attrition; dunes, loess
+## 3 Fact box
+| Item | Point |
+| Hot deserts 20-30°N, west margins | subtropical high, trade winds, cold currents |
+| Fold mountains | along convergent margins (Himalaya, Andes) |
+| Indonesia, Philippines | island arcs from ocean-ocean convergence |
+## 4 Diagram
+flow: Mantle convection -> Plate motion -> Boundary interaction -> Mountains, trenches, volcanoes -> Changing ocean basins :: Tectonic chain.
+## 5 Multidimensional analysis
+[India as subcontinent]
+- Natural barriers, distinct plate, climate unity
+[Heat islands]
+- Concrete, less vegetation, waste heat
+[Climate effects of drift]
+- Opening of ocean gateways changes currents
+## 6 The core debate
+| Drift (Wegener) | Plate tectonics |
+| No convincing force | Ridge push and slab pull |
+## 7 How to end the answer
+- Relate to hazards or resources
+## 8 Names
+- Wegener, Holmes, Hess (sea floor spreading)
+## 9 Global view
+- Ring of Fire, Alpine-Himalayan belt
+## 10 National framework
+- GSI; UNCCD commitments on land restoration
+src: NCERT; physical geography texts.
+
+@@ gs1-water-resources-and-rivers | Water Resources, Rivers and Linked Industry | Geography · Data checked Dec 2026
+syl: Distribution of key natural resources; changes in water bodies.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Water stress and groundwater | 2024, 2023, 2019, 2018, 2015 | Regional variation, solutions |
+| Interlinking, floods, treaties | 2026, 2020, 2017, 2016 | Both sides, map |
+| Watersheds, inland transport | 2016 | Benefits |
+| Industry and satellite items | 2021, 2020, 2018 | Location factors |
+## 2 Core concepts
+- Water stress: per capita availability below 1,700 m³; scarcity below 1,000
+- **Indus Waters Treaty (1960):** eastern rivers to India, western to Pakistan; **held in abeyance by India since April 2025**
+## 3 Fact box
+| Item | Point |
+| India | about 18% of population, 4% of fresh water |
+| National Waterways | 111 declared (2016) |
+| Coal in India | mainly Gondwana; mining small share of GDP |
+## 4 Diagram
+flow: Monsoon concentration -> Runoff loss -> Groundwater dependence -> Depletion -> Conflict :: Why a well-endowed country is stressed.
+## 5 Multidimensional analysis
+[Interlinking]
+- Irrigation and flood relief vs ecology and displacement
+[Floods into irrigation]
+- Storage, recharge, flood canals
+[Iron and steel away from raw material]
+- Imported coking coal, ports, scrap-based mini mills
+[South Asia]
+- Shared basins: Indus, Ganga, Brahmaputra
+## 6 The core debate: water harvesting as ideal solution?
+| Strength | Limit |
+| Local recharge | Needs demand control too |
+## 7 How to end the answer
+- Basin-level management and demand-side reform
+## 8 Committees
+- Mihir Shah (2016)
+## 9 Global view
+- UN Water Convention; SDG 6
+## 10 National framework
+- Art 262; Inter-State River Water Disputes Act 1956
+src: CWC; CGWB; MEA.
+
+@@ gs1-minerals-energy-and-industry | Minerals, Energy and Industrial Location | Geography · Data checked Dec 2026
+syl: Distribution of key natural resources; factors for location of industries.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Solar and wind | 2025, 2022, 2020 | Potential + regional variation |
+| Oil, coal, nuclear, shale | 2025, 2017, 2013 | Distribution with reasons |
+| Industrial location | 2022, 2019, 2017 | Weber-type factors |
+| World resources | 2021, 2015 | Map-based |
+## 2 Core concepts
+- Offshore oil: sedimentary basins on continental shelves with source, reservoir and cap rock
+- Deccan Trap: basalt, black cotton soil, building stone, groundwater in fractures
+- Rubber: equatorial belt; Thailand, Indonesia, Vietnam, India (Kerala)
+## 3 Fact box
+| Item | Value |
+| Solar capacity (Jul 2026) | 164.6 GW |
+| Wind | 58.1 GW; Gujarat, Tamil Nadu, Karnataka lead |
+| Refineries | often near markets and ports, since crude is cheaper to move than products |
+## 4 Diagram
+flow: Raw material -> Transport -> Power and water -> Labour -> Market -> Policy :: Industrial location factors.
+## 5 Multidimensional analysis
+[Mineral unevenness]
+- Trade dependence, conflict, regional disparity
+[Coal: still inevitable]
+- Baseload and jobs vs emissions
+[Arctic oil]
+- Economic gain, fragile ecology
+[Shale]
+- Water use, contamination risk
+## 6 The core debate: resource-based manufacturing and jobs
+| For | Limits |
+| Local value addition | Enclave industry, few jobs |
+## 7 How to end the answer
+- Energy transition with just transition for coal districts
+## 8 Reports
+- NITI energy reports
+## 9 Global view
+- Critical minerals competition
+## 10 National framework
+- MMDR Act; National Critical Mineral Mission (2025)
+src: MNRE via Mercom; NCERT.
+
+@@ gs1-oceans-arctic-and-strategic-geography | Oceans, Arctic and Strategic Geography | Geography · Data checked Dec 2026
+syl: Distribution of key resources; changes in critical geographical features.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Ocean and coast resources | 2023, 2014 | Living, mineral, energy |
+| Arctic and tundra | 2026, 2018 | Opportunity and fragility |
+| Trade geography | 2026, 2022 | Straits, shift to Indo-Pacific |
+| Technology on borders | 2025 | AI and drone uses and limits |
+## 2 Core concepts
+- Straits: Hormuz, Malacca, Bab-el-Mandeb; isthmus canals: Suez, Panama
+- Blue economy
+## 3 Fact box
+| Item | Point |
+| India's Arctic Policy | 2022; Himadri station (2008) |
+| EEZ | about 2.37 million km² |
+| Deep Ocean Mission | 2021; Samudrayaan |
+## 4 Diagram
+flow: Atlantic dominance -> Asian manufacturing rise -> Indo-Pacific shipping -> New routes (Arctic, IMEC) -> Strategic contest :: Shift in trade gravity.
+## 5 Multidimensional analysis
+[Why India cares about the Arctic]
+- Monsoon link, resources, shipping, geopolitics
+[AI and drones on borders]
+- Surveillance, speed; weather, jamming, ethics
+[Rising demand for resources]
+- Africa, Central Asia, ocean beds
+## 6 The core debate: exploit or conserve?
+| Use | Caution |
+| Resources and routes | Irreversible damage to fragile ecology |
+## 7 How to end the answer
+- Sustainable, rules-based use
+## 8 Bodies
+- Arctic Council (India observer since 2013); ISA
+## 9 Global view
+- UNCLOS; BBNJ Agreement (in force Jan 2026)
+## 10 National framework
+- SAGAR / MAHASAGAR vision
+src: India's Arctic Policy; MoES.
+
+@@ gs1-agriculture-food-and-forests | Agriculture, Food and Forest Geography | Geography · Data checked Dec 2026
+syl: Distribution of natural resources; vegetation.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Vegetation and forests | 2023, 2020 | Factors, climate link |
+| Food production and technology | 2026, 2023, 2017 | Data and satellite use |
+| Other primary activities | 2025, 2018, 2014 | Fisheries, plantations |
+## 2 Core concepts
+- Vegetation factors: rainfall, temperature, altitude, soil, sunlight
+- Non-farm primary: fishing, forestry, mining, pastoralism
+- Tea: acid soil, high rain, well-drained slopes: Assam, Darjeeling, Nilgiris; western Himalaya is less suited
+## 3 Fact box
+| Item | Value |
+| Forest and tree cover | about 25% of area (ISFR 2023) |
+| Foodgrain | 3,577 lakh tonnes (2024-25) |
+## 4 Diagram
+flow: Satellite data -> Soil moisture and crop health -> Advisory -> Efficient inputs -> Resilient yields :: Climate-smart agriculture.
+## 5 Multidimensional analysis
+[Forests and climate]
+- Carbon sink, water, hazards control
+[Pulses]
+- Nitrogen fixing, low water, protein (International Year of Pulses 2016)
+[Blue revolution]
+- Production gain; pollution, disease, overfishing
+## 6 The core debate
+| Growth | Sustainability |
+| Output | Soil, water, biodiversity |
+## 7 How to end the answer
+- Agro-ecological planning
+## 8 Reports
+- ISFR 2023
+## 9 Global view
+- FAO
+## 10 National framework
+- National Forest Policy 1988 (33% target)
+src: ISFR 2023; Economic Survey 2025-26.
+
+@@ gs1-geophysical-phenomena-and-geography-features | Geophysical Phenomena and Changing Geography | Geography · Data checked Dec 2026
+syl: Earthquakes, tsunami, volcanic activity, cyclones; changes in water bodies and ice caps, flora and fauna.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Tsunami, volcano, plume, cyclone | 2025, 2022, 2021, 2018 | Mechanism with diagram |
+| Cryosphere and sea level | 2025, 2021, 2020, 2017 | Chain of effects |
+| Coasts and ecosystems | 2019, 2021 | Mangroves, corals, water bodies |
+| Floods, landslides, land use | 2026, 2021, 2020 | Compare regions |
+> Highest-yield GS1 geography theme.
+## 2 Core concepts
+- Cyclones need sea surface temperature about 26.5°C+, Coriolis, low shear; warming raises intensity
+- IMD colours: green (no action), yellow (watch), orange (alert), red (warning)
+- Mantle plume: hot upwelling creating hotspots (Hawaii, Réunion/Deccan)
+- Himalaya landslides: young, seismic, steep; Western Ghats: old rock, deep soil, heavy rain, human change
+## 3 Fact box
+| Item | Value |
+| 2021 eruptions | La Palma (Canary), Fagradalsfjall (Iceland), St Vincent |
+| Coral | 1.5°C warming threatens most reefs (IPCC) |
+| Arctic melt | sea ice melt hardly raises sea level; land ice (Antarctica, Greenland) does |
+## 4 Diagram
+flow: Undersea quake -> Seafloor displacement -> Long waves in open ocean -> Shoaling near coast -> Inundation :: Tsunami formation.
+## 5 Multidimensional analysis
+[Island nations]
+- Submergence, salinity, migration
+[Urban floods]
+- Concretisation, lost wetlands
+[Mangroves]
+- Storm barrier, nursery; aquaculture and ports deplete them
+[Mountain restoration]
+- Afforestation, slope control, carrying capacity
+## 6 The core debate: natural or human-made disasters?
+| Natural trigger | Human amplification |
+| Rain, quakes | Construction, deforestation |
+## 7 How to end the answer
+- Hazard zonation, early warning, nature-based solutions
+## 8 Reports
+- IPCC SROCC; Gadgil (2011) and Kasturirangan (2013) on Western Ghats
+## 9 Global view
+- Sendai Framework
+## 10 National framework
+- DM Act 2005; CRZ Notification 2019; Wetland Rules 2017
+src: IMD; IPCC; INCOIS.

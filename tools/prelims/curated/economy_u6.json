@@ -1,0 +1,471 @@
+{
+"ECO-U6-001": {
+ "fix": {"stem": "Consider the following statements in respect of the International Bank for Reconstruction and Development (IBRD):\nI. It provides loans and guarantees to middle income countries.\nII. It works single-handedly to help developing countries to reduce poverty.\nIII. It was established to help Europe rebuild after the World War II.\nWhich of the statements given above are correct?", "options": {"a": "I and II only", "b": "II and III only", "c": "I and III only", "d": "I, II and III"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Single-handedly' (II) is the overclaim. The IBRD works with IDA, IFC and others in the World Bank Group, and with partners.",
+  "concept": "IBRD (1944, Bretton Woods): post-war European reconstruction, now lending to middle-income and creditworthy low-income countries. IDA serves the poorest.",
+  "approach": "Spot the intensifier.",
+  "tip": "IBRD vs IDA: market-rate vs concessional; middle-income vs poorest."}
+},
+"ECO-U6-002": {
+ "fix": {"theme": "Agricultural Policy & Green Revolution", "options": {"a": "Both Statement I and Statement II are correct and Statement II explains Statement I", "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I", "c": "Statement I is correct but Statement II is not correct", "d": "Statement I is not correct but Statement II is correct"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Brazil is the iconic ethanol economy (flex-fuel cars), so I sounds true. The USA produces more (about 55% of world output, from corn); Brazil is second (about 27%, from sugarcane).",
+  "concept": "Ethanol feedstocks: US corn, Brazil sugarcane, India sugarcane/molasses, grains and rice (E20 target 2025).",
+  "approach": "Separate fame from volume.",
+  "tip": "India hit E20 blending in 2025 and is the third-largest producer."}
+},
+"ECO-U6-003": {
+ "fix": {"theme": "Financial Inclusion & Digital Payments", "stem": "Consider the following countries:\nI. United Arab Emirates\nII. France\nIII. Germany\nIV. Singapore\nV. Bangladesh\nHow many countries amongst the above are there other than India where international merchant payments are accepted under UPI?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Bangladesh is a neighbour (Nepal, Bhutan and Sri Lanka accept UPI), so it feels likely. Germany is a big Indian-diaspora economy. Neither had merchant UPI acceptance; only UAE, France and Singapore of the list did.",
+  "concept": "UPI international merchant acceptance (2024-25): UAE, Singapore, France, Mauritius, Sri Lanka, Bhutan, Nepal, Qatar.",
+  "approach": "Rely on announced launches (the Eiffel Tower launch for France, the PayNow linkage for Singapore).",
+  "tip": "Current-affairs-linked 'how many'. Keep a running list."}
+},
+"ECO-U6-004": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement I mirrors news of the US apple tariff dispute (retaliatory duties 2019-2023). India imposed extra duty but never banned US apples. Statement II is true (FSSAI / EPA rules on GM food).",
+  "concept": "In 2023 India removed retaliatory duties on US apples after a WTO settlement.",
+  "approach": "Tariff ≠ ban.",
+  "tip": "'Does not import' claims are rarely true for major traded goods."}
+},
+"ECO-U6-005": {
+ "fix": {"theme": "Government Borrowing & Public Debt", "options": {"a": "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I", "b": "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I"}},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Sovereign bonds feel 'risk-free', so statement I seems absurd. In a hypothetical default, holders have no collateral to seize because US debt is backed only by the government's faith and credit (II), which explains I.",
+  "concept": "Sovereign debt is unsecured and relies on taxing power and credibility.",
+  "approach": "Ask what backs the debt. Nothing physical, so no claim on assets.",
+  "tip": "US debt-ceiling standoffs (2011, 2023) are the news hook."}
+},
+"ECO-U6-006": {
+ "fix": {"theme": "International Institutions & Groupings", "stem": "Consider the following statements:\n1. India is a member of the International Grains Council.\n2. A country needs to be a member of the International Grains Council for exporting or importing rice and wheat.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 makes membership a precondition for trade. The IGC is an information and cooperation body (Grains Trade Convention 1995), not a licensing gatekeeper.",
+  "concept": "IGC (London): market intelligence and cooperation. India is a member.",
+  "approach": "Membership-as-precondition claims for trade bodies are false.",
+  "tip": "Same logic for the International Coffee Organisation and others."}
+},
+"ECO-U6-007": {
+ "fix": {"theme": "Infrastructure, Energy & Transport", "stem": "Consider the following airports:\n1. Donyi Polo Airport\n2. Kushinagar International Airport\n3. Vijayawada International Airport\nIn the recent past, which of the above have been constructed as Greenfield projects?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Vijayawada got a new terminal and international status, which sounds 'new'. It is an expansion of an existing airport (brownfield).",
+  "concept": "Greenfield = built on new land. Donyi Polo (Itanagar, 2022), Kushinagar (2021), Mopa (Goa), Shivamogga, Deoghar.",
+  "approach": "Ask whether the airport existed before.",
+  "tip": "UDAN and the Greenfield Airport Policy 2008 are the context."}
+},
+"ECO-U6-008": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "II sounds plausible (Swiss banks, gold vaults). The ranking: USA, Germany, Italy, France, Russia, China, then Switzerland at about 7th. Switzerland exports gold because it refines it (about 70% of world refining).",
+  "concept": "Swiss refineries (Valcambi, PAMP) handle trade flows, which is why exports are high despite modest reserves.",
+  "approach": "Separate trade flows (refining) from stocks (reserves).",
+  "tip": "India imports much of its gold from Switzerland."}
+},
+"ECO-U6-009": {
+ "fix": {"stem": "Consider the following statements about G-20:\n1. The G-20 group was originally established as a platform for the Finance Ministers and Central Bank Governors to discuss the international economic and financial issues.\n2. Digital public infrastructure is one of India's G-20 priorities.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap. Some forget the G20 began at ministerial level (1999), with leaders' summits only from 2008.",
+  "concept": "G20 (1999, after the Asian crisis); leaders' summit since 2008. India's 2023 presidency: DPI, LiFE, the African Union's inclusion.",
+  "approach": "Recall the origin.",
+  "tip": "The African Union became a permanent member at New Delhi (2023)."}
+},
+"ECO-U6-010": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "II's 'bring technological progress and physical productivity under their control' is a hostile paraphrase. The TTC aims at coordinating trade and technology standards, not controlling global productivity.",
+  "concept": "EU-US TTC (2021): supply chains, tech standards, export controls, AI.",
+  "approach": "Check whether the stated objective is how they describe it, or a distortion.",
+  "tip": "India-EU TTC (2023) is India's own version."}
+},
+"ECO-U6-011": {
+ "fix": {"theme": "International Institutions & Groupings", "stem": "Consider the following statements:\nThe Stability and Growth Pact of the European Union is a treaty that\n1. limits the levels of the budgetary deficit of the countries of the European Union\n2. makes the countries of the European Union to share their infrastructure facilities\n3. enables the countries of the European Union to share their technologies\nHow many of the above statements are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Growth' in the name suggests cooperation on infrastructure and technology. The SGP is purely fiscal rules.",
+  "concept": "SGP: deficit ≤ 3% of GDP and debt ≤ 60% (Maastricht criteria). Reformed in 2024.",
+  "approach": "Name ≠ content. Recall the 3%/60% rule.",
+  "tip": "India's FRBM is the domestic analogue."}
+},
+"ECO-U6-012": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Rapid' and 'credit' sound like ADB or World Bank emergency loans.",
+  "concept": "IMF emergency facilities: RFI (all members), RCF (low-income, concessional, via PRGT). Used widely in COVID.",
+  "approach": "BoP emergency support = IMF.",
+  "tip": "IMF facilities: SBA, EFF, RFI, RCF, FCL, RSF (Resilience and Sustainability)."}
+},
+"ECO-U6-013": {
+ "fix": {"stem": "With reference to the Indian economy, consider the following statements:\n1. An increase in Nominal Effective Exchange Rate (NEER) indicates the appreciation of rupee.\n2. An increase in the Real Effective Exchange Rate (REER) indicates an improvement in trade competitiveness.\n3. An increasing trend in domestic inflation relative to inflation in other countries is likely to cause an increasing divergence between NEER and REER.\nWhich of the above statements are correct?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 2 reverses the meaning. A rising REER means real appreciation: exports get dearer and competitiveness worsens.",
+  "concept": "NEER = trade-weighted nominal rate. REER = NEER adjusted for relative inflation. Higher domestic inflation makes REER diverge upward from NEER.",
+  "approach": "Index up = rupee stronger. A stronger rupee hurts exporters.",
+  "tip": "RBI's 40-currency REER is watched for overvaluation."}
+},
+"ECO-U6-014": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1's Paris Club link might seem odd for a G20 initiative, but the Common Framework (2020) was endorsed by the G20 and Paris Club, extending DSSI.",
+  "concept": "Common Framework: debt treatment for DSSI-eligible low-income countries (Zambia, Ghana, Ethiopia, Chad).",
+  "approach": "Recall the COVID-era debt architecture.",
+  "tip": "Paris Club = official bilateral creditors (mostly Western). China isn't a member."}
+},
+"ECO-U6-015": {
+ "fix": {"stem": "Consider the following statements:\nThe effect of devaluation of a currency is that it necessarily\n1. improves the competitiveness of the domestic exports in the foreign markets\n2. increases the foreign value of domestic currency\n3. improves the trade balance\nWhich of the above statements is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Necessarily' is the key word. Trade balance may worsen in the short run (J-curve) or if demand is inelastic (Marshall-Lerner), so 3 is not necessarily true. Statement 2 is the opposite of devaluation.",
+  "concept": "Devaluation makes exports cheaper and imports dearer. The trade balance improves only if elasticities are high enough.",
+  "approach": "'Necessarily' requires the effect to hold always. Only price competitiveness does.",
+  "tip": "J-curve: the trade balance first worsens, then improves."}
+},
+"ECO-U6-016": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) 'central bank operation' is partly true (it's counted in RBI reserves), but the facility belongs to the IMF.",
+  "concept": "Reserve tranche: 25% of the IMF quota paid in hard currency, which a member can draw without conditions. It is part of India's forex reserves.",
+  "approach": "Tranche = slice of the IMF quota.",
+  "tip": "India's reserves: FCA, gold, SDR, RTP (see ECO-U6-032)."}
+},
+"ECO-U6-017": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 extends TRIMs to services. TRIMs cover trade in goods only (services are under GATS). Statement 3 sounds wrong but is true: TRIMs regulate trade-distorting investment measures, not foreign investment itself.",
+  "concept": "TRIMs (Uruguay Round): bans local-content and trade-balancing requirements.",
+  "approach": "WTO agreements map: GATT (goods), GATS (services), TRIPS (IP), TRIMs (investment measures in goods).",
+  "tip": "India's PLI and local-content rules face TRIMs scrutiny."}
+},
+"ECO-U6-018": {"fix": {"drop": true}},
+"ECO-U6-019": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2019", "year": 2019, "theme": "Balance of Payments & Forex Reserves", "stem": "Consider the following statements:\n1. Most of India's external debt is owed by governmental entities.\n2. All of India's external debt is denominated in US dollars.\nWhich of the statements given above is/are correct?", "options": {"c": "Both 1 and 2"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1 assumes 'external debt = government debt'. Most of India's external debt is non-sovereign (commercial borrowings, NRI deposits, trade credit). Statement 2 has the absolute 'All': there is debt in yen, SDR, euro and rupee (masala bonds).",
+  "concept": "India's external debt is about $700 billion, about 80% non-sovereign, and about 55% USD-denominated.",
+  "approach": "Absolute 'All' falsifies 2. Sovereign share is the trap in 1.",
+  "tip": "RBI's quarterly external debt release gives the currency composition."}
+},
+"ECO-U6-020": {
+ "fix": {"stem": "In the context of India, which of the following factors is/are contributor/contributors to reducing the risk of a currency crisis?\n1. The foreign currency earnings of India's IT sector\n2. Increasing the government expenditure\n3. Remittances from Indians abroad\nSelect the correct answer using the code given below."},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Government spending (2) doesn't bring in foreign currency and may widen deficits.",
+  "concept": "Currency crisis risk falls with dollar inflows: IT exports and remittances (India is the top remittance recipient at about $125 billion).",
+  "approach": "Ask whether each brings dollars in.",
+  "tip": "Same logic as ECO-U3-044."}
+},
+"ECO-U6-021": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "UNCTAD (trade and development) is plausible.",
+  "concept": "The GI Act 1999 complied with TRIPS (WTO). The first GI was Darjeeling tea (2004).",
+  "approach": "IP obligations come from TRIPS, i.e. the WTO.",
+  "tip": "Same as ECO-U6-041."}
+},
+"ECO-U6-022": {
+ "fix": {"stem": "With reference to the 'National Intellectual Property Rights Policy', consider the following statements:\n1. It reiterates India's commitment to the Doha Development Agenda and the TRIPS Agreement.\n2. Department of Industrial Policy and Promotion is the nodal agency for regulating intellectual property rights in India.\nWhich of the above statements is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Copyrights were with the Ministry of HRD and others, so 'DIPP is the nodal agency' (2) sounds incomplete. The 2016 policy made DIPP (now DPIIT) the nodal department for all IPR.",
+  "concept": "NIPR Policy 2016: 'Creative India; Innovative India'. Copyright and semiconductor designs moved to DIPP.",
+  "approach": "Recall the policy's consolidation.",
+  "tip": "CGPDTM (patents, designs, trademarks, GI) is under DPIIT."}
+},
+"ECO-U6-023": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "UNFCCC uses 'Annex' terminology, which tempts.",
+  "concept": "WTO Agreement on Agriculture: amber (trade-distorting, capped), blue (production-limiting), green (minimal distortion).",
+  "approach": "Box = WTO subsidy classification.",
+  "tip": "India's MSP-procurement 'peace clause' (Bali 2013) relates to amber box limits."}
+},
+"ECO-U6-024": {
+ "fix": {"stem": "With reference to the International Monetary and Financial Committee (IMFC), consider the following statements:\n1. IMFC discusses matters of concern affecting the global economy, and advises the International Monetary Fund (IMF) on the direction of its work.\n2. The World Bank participates as observer in IMFC's meetings.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 seems odd (why would the World Bank sit in an IMF committee?), but Bretton Woods twins attend each other's committees as observers.",
+  "concept": "IMFC: 24 governors, an advisory committee of the IMF Board of Governors.",
+  "approach": "Institutional observers are common in multilateral bodies.",
+  "tip": "The Development Committee is the joint World Bank-IMF counterpart."}
+},
+"ECO-U6-025": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a)-(c) are other trade ratios.",
+  "concept": "Import cover = forex reserves ÷ monthly imports. India's is about 10-11 months. Three months is the conventional minimum.",
+  "approach": "'Cover' = how long reserves cover imports.",
+  "tip": "In 1991 India's import cover was only about 2-3 weeks."}
+},
+"ECO-U6-026": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) describes a floating exchange rate, which is different from convertibility. (a) gold convertibility belongs to the gold standard.",
+  "concept": "Convertibility = freedom to convert rupees to foreign currency and back. India has current account convertibility (1994), and the capital account is partial.",
+  "approach": "Convertibility = convert.",
+  "tip": "Tarapore Committees (1997, 2006) dealt with capital account convertibility."}
+},
+"ECO-U6-027": {
+ "fix": {"theme": "Balance of Payments & Forex Reserves"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Gold and silver (b) were historical liquidity. Today it means hard currencies.",
+  "concept": "International liquidity: reserves usable to settle BoP deficits (USD, euro, SDR).",
+  "approach": "Modern answer = hard currency.",
+  "tip": "SDRs were created (1969) to ease liquidity shortages."}
+},
+"ECO-U6-028": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "The World Economic Forum (c) shares the 'World Economic' words.",
+  "concept": "IMF: WEO, GFSR, Fiscal Monitor. WEF: Global Competitiveness Report, Global Gender Gap Report.",
+  "approach": "Report → publisher.",
+  "tip": "Same mapping family as ECO-U4-023."}
+},
+"ECO-U6-029": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Foreign assets and SDRs are capital account and reserve items.",
+  "concept": "Current account = trade balance + invisibles (services, income, transfers).",
+  "approach": "Current = flows of goods, services, income, transfers. Capital = assets.",
+  "tip": "Remittances are part of invisibles (current account)."}
+},
+"ECO-U6-030": {
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre. 2013", "year": 2013, "stem": "The balance of payments of a country is a systematic record of"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b), (c) and (d) each cover only a part of the BoP. The key's (a) is the broad 'all transactions' choice, though strictly the BoP covers all economic transactions, not only trade.",
+  "concept": "BoP: a record of all economic transactions between residents and the rest of the world in a period.",
+  "approach": "Choose the most comprehensive option.",
+  "tip": "BoP always balances in accounting terms. 'Deficit' refers to the overall balance before reserve changes."}
+},
+"ECO-U6-031": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Private remittances (3) are current transfers, not capital account.",
+  "concept": "Capital account: FDI, FPI, loans (ECB, external assistance), banking capital.",
+  "approach": "Remittances are current account.",
+  "tip": "Same split as ECO-U6-029."}
+},
+"ECO-U6-032": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Loans from foreign countries and the World Bank are liabilities, not reserves.",
+  "concept": "Reserves: FCA, gold, SDR, RTP.",
+  "approach": "Reserves are assets the RBI owns.",
+  "tip": "FCA is about 85-90% of reserves."}
+},
+"ECO-U6-033": {
+ "fix": {"stem": "Which of the following would include Foreign Direct Investment in India?\n1. Subsidiaries of foreign companies in India\n2. Majority foreign equity holding in Indian companies\n3. Companies exclusively financed by foreign companies\n4. Portfolio investment\nSelect the correct answer using the codes given below:"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Portfolio investment (4) is FPI, not FDI.",
+  "concept": "FDI implies a lasting interest or control (10%+ equity).",
+  "approach": "Control/long-term = FDI. Financial stake = FPI.",
+  "tip": "Same as ECO-U3-032."}
+},
+"ECO-U6-034": {
+ "fix": {"theme": "Exchange Rate & Rupee", "stem": "Consider the following statements:\nThe price of any currency in international market is decided by the\n1. World Bank.\n2. Demand for goods/services provided by the country concerned.\n3. Stability of the government of the concerned country.\n4. Economic potential of the country in question.\nWhich of the statements given above are correct?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Economic potential (4) seems as relevant as stability. The book's key (b) excludes it, while some argue (a) minus the World Bank. Statement 1 is certainly false.",
+  "concept": "Exchange rates depend on demand for exports, capital flows, interest rates, inflation and political stability.",
+  "approach": "Eliminate the World Bank. Then 2 and 3 are the direct demand-side factors.",
+  "tip": "Older question with a debatable key."}
+},
+"ECO-U6-035": {
+ "fix": {"theme": "Services Sector & Tourism"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Foreign visitors consume in India, so (d) 'consumption' feels right. In BoP terms, services sold to non-residents are exports (tourism receipts).",
+  "concept": "Tourism receipts from foreigners = export of services (invisibles).",
+  "approach": "Ask who pays and who sells. Foreigners pay Indians, so it is an export.",
+  "tip": "Indians travelling abroad = import of services."}
+},
+"ECO-U6-036": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "(a) swaps FDI and FII. (d) reverses stability: FDI is the more stable one.",
+  "concept": "FDI: long-term, specific sectors, brings technology. FII: market-wide capital, volatile.",
+  "approach": "Spot the swaps.",
+  "tip": "FII outflows triggered rupee falls (2013, 2022)."}
+},
+"ECO-U6-037": {
+ "fix": {"stem": "Consider the following actions which the Government can take:\n1. Devaluing the domestic currency.\n2. Reduction in the export subsidy.\n3. Adopting suitable policies which attract greater FDI and more funds from FIIs.\nWhich of the above action/actions can help in reducing the current account deficit?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Reducing export subsidies (2) reduces exports and widens the CAD. FDI and FII (3) are capital account flows; they finance the CAD rather than reduce it. The key accepts 3 anyway, so this is a known imprecise key.",
+  "concept": "CAD falls with higher exports or lower imports (devaluation helps). Capital inflows finance a CAD.",
+  "approach": "Statement 1 is certainly right, statement 2 certainly wrong, and the key includes 3.",
+  "tip": "Separate financing a deficit from reducing it. UPSC's 2011 key blurred them."}
+},
+"ECO-U6-038": {
+ "fix": {"options": {"b": "International Federation of Standards Users", "c": "International Organization for Standardization", "d": "World Standards Cooperation"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "ISO (c) is the famous standards body, but food safety under the SPS Agreement refers to Codex.",
+  "concept": "SPS Agreement 'three sisters': Codex (food safety), OIE/WOAH (animal health), IPPC (plant health).",
+  "approach": "Food = Codex.",
+  "tip": "Codex is a joint FAO/WHO body (1963)."}
+},
+"ECO-U6-039": {
+ "fix": {"theme": "International Institutions & Groupings"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "IFAD sounds like a development lender too.",
+  "concept": "IDA (1960) shares staff and HQ with the IBRD. Together they are 'the World Bank'.",
+  "approach": "IDA is the World Bank's concessional arm.",
+  "tip": "World Bank = IBRD + IDA. World Bank Group adds IFC, MIGA, ICSID."}
+},
+"ECO-U6-040": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Safeguard' also appears in nuclear (IAEA) and FTA contexts.",
+  "concept": "SSM: a developing-country tool to raise farm tariffs on import surges. Its collapse ended the Doha talks in 2008.",
+  "approach": "Agricultural tariffs = WTO.",
+  "tip": "SSM vs SSG (special safeguard for developed countries)."}
+},
+"ECO-U6-041": {
+ "fix": {"stem": "In order to comply with TRIPS Agreement, India enacted the Geographical Indications of Goods (Registration and Protection) Act, 1999. The difference/differences between a 'Trade Mark' and a 'Geographical Indication' is/are:\n1. A Trade Mark is an individual or a company's right whereas a Geographical Indication is a community's right.\n2. A Trade Mark can be licensed whereas a Geographical Indication cannot be licensed.\n3. A Trade Mark is assigned to the manufactured goods whereas the Geographical Indication is assigned to the agricultural goods/products and handicraft only.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3's 'only' excludes manufactured and food goods. GIs cover manufactured goods too (e.g. Mysore Agarbathi) and foodstuffs.",
+  "concept": "GI: collective, non-transferable, non-licensable (only authorised users). Trademark: individual, licensable.",
+  "approach": "Spot 'only'.",
+  "tip": "India has 600+ GIs."}
+},
+"ECO-U6-042": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "ADR and GDR are depository receipts, not currencies.",
+  "concept": "SDR (IMF 1969): a basket of USD, EUR, CNY, JPY, GBP. 'Paper gold'.",
+  "approach": "Artificial currency = SDR.",
+  "tip": "The yuan joined the SDR basket in 2016."}
+},
+"ECO-U6-043": {
+ "fix": {"stem": "Which one of the following is not related to United Nations?", "options": {"a": "Multilateral Investment Guarantee Agency"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "World Bank Group bodies (MIGA, IFC, ICSID) are UN specialised agencies or related organisations. The BIS (Basel) is independent, owned by central banks.",
+  "concept": "BIS (1930): 'central bank of central banks'. Hosts the Basel Committee.",
+  "approach": "Identify the one not founded by the UN-Bretton Woods system.",
+  "tip": "The RBI is a BIS member."}
+},
+"ECO-U6-044": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "APEC (a) also holds leaders' meetings.",
+  "concept": "WEF Crystal Award honours artists who improve the state of the world, given at Davos.",
+  "approach": "Davos = WEF.",
+  "tip": "Shah Rukh Khan received it in 2018."}
+},
+"ECO-U6-045": {
+ "fix": {"stem": "Consider the following pairs:\nOrganization — Location of Headquarters\n1. Asian Development Bank — Tokyo\n2. Asia-Pacific Economic Cooperation — Singapore\n3. Association of South-East Asian Nations — Bangkok\nWhich of the above pair(s) is/are correctly matched?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "ADB's president is traditionally Japanese, so Tokyo feels right. HQ is Manila. ASEAN was founded in Bangkok (1967), but its secretariat is in Jakarta.",
+  "concept": "HQs: ADB Manila, APEC Singapore, ASEAN Jakarta, AIIB Beijing, NDB Shanghai.",
+  "approach": "Separate founding city from HQ.",
+  "tip": "Founding-place vs HQ is a recurring trap."}
+},
+"ECO-U6-046": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "India applied to APEC but isn't a member, and it is an OECD partner but not a member.",
+  "concept": "India: ADB (founding member, 1966), Colombo Plan (1950).",
+  "approach": "Remember India's non-memberships: APEC, OECD, NSG, RCEP (withdrew 2019).",
+  "tip": "Non-membership lists are frequently tested."}
+},
+"ECO-U6-047": {
+ "fix": {"theme": "Industry, Manufacturing & MSMEs"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Leather (b) is the other TN export cluster (Vellore/Ambur).",
+  "concept": "Tirupur: knitwear capital, about 90% of India's cotton knitwear exports.",
+  "approach": "Cluster recall.",
+  "tip": "Clusters: Surat (diamonds), Kanpur and Agra (leather), Ludhiana (hosiery), Panipat (handloom)."}
+},
+"ECO-U6-048": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Maldives uses the rufiyaa, Bhutan the ngultrum, Malaysia the ringgit.",
+  "concept": "Rupee currencies: India, Pakistan, Nepal, Sri Lanka, Mauritius, Seychelles.",
+  "approach": "Recall.",
+  "tip": "Indonesia's is the rupiah, a common confusion."}
+},
+"ECO-U6-049": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (d) describe IMF and World Bank stress, not a debt trap.",
+  "concept": "Debt trap: borrowing to service existing debt, spiralling (e.g. Sri Lanka 2022).",
+  "approach": "Look for 'borrow to pay interest'.",
+  "tip": "'Debt-trap diplomacy' is linked to China's BRI."}
+},
+"ECO-U6-050": {
+ "fix": {"theme": "Exchange Rate & Rupee"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3 ('acts just like any other international currency') overstates. Full convertibility doesn't make the rupee a reserve currency.",
+  "concept": "Full convertibility: free float plus free exchange for current and capital transactions.",
+  "approach": "Strike out overstatement.",
+  "tip": "Rupee internationalisation (2023 RBI steps, vostro accounts)."}
+},
+"ECO-U6-051": {
+ "fix": {"theme": "International Institutions & Groupings"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Switzerland (4) is in Europe and EFTA, but not in the EU. 'Dual citizenship' (3) is loosely true (national plus EU citizenship).",
+  "concept": "EU: EEC (1957) to EC, then EU (Maastricht 1992). The Single European Act was in 1986.",
+  "approach": "Know the non-EU European states: Switzerland, Norway, Iceland, UK (since 2020).",
+  "tip": "EU citizenship is in addition to national citizenship."}
+},
+"ECO-U6-052": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "No trap. A and R are causally linked.",
+  "concept": "Devaluation makes export prices in foreign currency fall and exports rise.",
+  "approach": "Direct causation.",
+  "tip": "'May' in both statements keeps them safely true."}
+},
+"ECO-U6-053": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "(b) describes current account convertibility (trade in goods and services).",
+  "concept": "Capital account convertibility = freedom to trade financial assets across borders.",
+  "approach": "Capital = financial assets.",
+  "tip": "Same distinction as ECO-U6-026."}
+},
+"ECO-U6-054": {
+ "fix": {"stem": "Which of the following were the aims behind the setting up of the World Trade Organization (WTO)?\n1. Promotion of free trade and resource flows across countries\n2. Protection of intellectual property rights\n3. Managing balanced trade between different countries\n4. Promotion of trade between the former East Bloc countries and the western world\nSelect the correct answer using the codes given below:"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 4 sounds historically specific and odd. The book key (a) accepts all four. This is a 1996 question with a generous key.",
+  "concept": "WTO (1995): free trade, dispute settlement, TRIPS, integration of transition economies.",
+  "approach": "With an inclusive key, every plausible aim counts.",
+  "tip": "Older question. Answer per the key."}
+},
+"ECO-U6-055": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b)-(d) describe other illegal financial activity.",
+  "concept": "Hawala: informal value transfer outside banking, linked to money laundering (PMLA).",
+  "approach": "Recall.",
+  "tip": "FATF focuses on hawala risks."}
+},
+"ECO-U6-056": {
+ "fix": {"stem": "Consider the following statements:\nMost international agencies which fund development programmes in India on intergovernmental bilateral agreements, mainly provide:\n1. Technical assistance\n2. Soft loans which are required to be paid back with interest\n3. Grants, not required to be paid back\n4. Food assistance to alleviate poverty\nWhich of these statements are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Food aid (4) was prominent in the 1950s-60s (PL-480) but wasn't 'mainly' provided by the 1990s.",
+  "concept": "Development aid: technical assistance, soft loans, grants.",
+  "approach": "'Mainly' means drop the marginal item.",
+  "tip": "India stopped accepting most small bilateral aid in 2003."}
+},
+"ECO-U6-057": {
+ "fix": {"stem": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R).\nAssertion (A): An important policy instrument of economic liberalization is reduction in import duties on capital goods.\nReason (R): Reduction in import duties would help the local entrepreneurs to improve technology to face the global markets.\nIn the context of the above two statements, which one of the following is correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No trap. A clean causal link.",
+  "concept": "Cheaper capital goods imports bring technology upgrades and competitiveness.",
+  "approach": "Direct causation.",
+  "tip": "1991 reforms cut peak tariffs from 300%+."}
+},
+"ECO-U6-058": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "The IMF (4) is the 'Bretton Woods twin' but not part of the World Bank Group.",
+  "concept": "WBG: IBRD, IDA, IFC, MIGA, ICSID.",
+  "approach": "Recall the five.",
+  "tip": "India isn't an ICSID member."}
+},
+"ECO-U6-059": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) describes the World Bank and (c) the IFC.",
+  "concept": "IMF: BoP support, surveillance, exchange rate stability.",
+  "approach": "IMF = BoP.",
+  "tip": "World Bank = development, IMF = stability."}
+},
+"ECO-U6-060": {
+ "fix": {"theme": "Exchange Rate & Rupee"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) describes floating (depreciation by market), and (c) a basket peg.",
+  "concept": "Devaluation: a deliberate official reduction under a fixed or managed regime. Depreciation: a market-driven fall.",
+  "approach": "Devaluation = official act.",
+  "tip": "India devalued in 1949, 1966 and 1991."}
+},
+"ECO-U6-061": {
+ "fix": {"options": {"a": "Pre-independence stockpiling of diamonds in the country which are now exported", "b": "Large production of industrial diamonds in the country"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "(d) invokes India's Golconda past. India mines few diamonds today.",
+  "concept": "India (Surat) cuts and polishes about 90% of the world's rough diamonds by volume, as value-added re-export.",
+  "approach": "Ask where the value addition is. Processing.",
+  "tip": "Gems and jewellery are a top export category."}
+},
+"ECO-U6-062": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (b) invent new currencies.",
+  "concept": "Eurodollars are USD deposits held outside the US (offshore dollars).",
+  "approach": "'Euro' = offshore, not the euro.",
+  "tip": "Eurodollar markets predate the euro (1950s)."}
+},
+"ECO-U6-063": {
+ "fix": {"theme": "Macro Concepts & Business Cycles"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "CRR is a general (quantitative) credit control, not selective. Rationing is physical, not fiscal.",
+  "concept": "Physical controls: quotas, rationing, licensing. Fiscal: taxes and spending. Monetary: CRR, rates.",
+  "approach": "Classify each instrument.",
+  "tip": "Same classification as ECO-U3-111."}
+}
+}

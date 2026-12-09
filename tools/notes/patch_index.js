@@ -1,0 +1,14 @@
+const fs=require("fs"),f=__dirname+"/../../public/index.html";let s=fs.readFileSync(f,"utf8");
+const rep=(a,b)=>{if(!s.includes(a))throw new Error("missing: "+a.slice(0,60));s=s.split(a).join(b)};
+rep(`<section id="kw" class="hide"></section>`,`<section id="kw" class="hide"></section><section id="notes" class="hide"></section>`);
+rep(`<script src="keywords.js" defer></script>`,`<script src="keywords.js" defer></script>\n<script src="notes.js" defer></script>`);
+rep(`const SECTIONS=["syl","dash","prio","bank","prac","over","kw"];`,`const SECTIONS=["syl","dash","prio","bank","prac","over","kw","notes"];`);
+rep(`if(location.hash.startsWith("#keywords")){if(P==="PRE")P="GS2";TAB="kw"}`,`if(location.hash.startsWith("#keywords")){if(P==="PRE")P="GS2";TAB="kw"}\nif(location.hash.startsWith("#notes")){if(P==="PRE")P="GS3";TAB="notes"}`);
+rep(`TAB!=="over"&&TAB!=="kw"?"on":""}" onclick="setPaper(`,`TAB!=="over"&&TAB!=="kw"&&TAB!=="notes"?"on":""}" onclick="setPaper(`);
+rep(`<span>GS, Essay, PSIR · year / subject / syllabus</span></button>\``,`<span>GS, Essay, PSIR · year / subject / syllabus</span></button>\`+\n \`<div class="grp">Mains · Notes</div><button class="nav \${TAB==="notes"?"on":""}" onclick="show('notes')"><b>Notes</b><span>Topic notes · multidimensional</span></button>\``);
+rep(`P==="PRE"&&TAB!=="over"&&TAB!=="kw"?"on":""}" onclick="openPrelims()"`,`P==="PRE"&&TAB!=="over"&&TAB!=="kw"&&TAB!=="notes"?"on":""}" onclick="openPrelims()"`);
+rep(`function head(){if(TAB==="kw"){`,`function head(){if(TAB==="notes"){$("#ttl").textContent="Mains Notes · topic-wise, multidimensional";$("#sub").textContent="Built from the PYQ pattern: what UPSC asks, latest verified data, dimensions, diagrams and ready answer lines";$("#tabs").classList.add("hide");return}if(TAB==="kw"){`);
+rep(`function show(t){if(P==="PRE"&&t!=="over"&&t!=="kw"){`,`function show(t){if(P==="PRE"&&t!=="over"&&t!=="kw"&&t!=="notes"){`);
+rep(`if(t==="kw")kwView()}`,`if(t==="kw")kwView();if(t==="notes")notesView()}`);
+rep(`if(TAB==="over"||TAB==="kw")TAB="syl";await load()`,`if(TAB==="over"||TAB==="kw"||TAB==="notes")TAB="syl";await load()`);
+fs.writeFileSync(f,s);console.log("ok");

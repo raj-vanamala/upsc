@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPSC PYQ Lab · Mains GS &amp; PSIR</title>
+<style>
+:root{--bg:#f4f5f8;--card:#fff;--text:#1b2230;--mut:#667089;--line:#e3e6ed;--soft:#f0f2f7;--acc:#2f5fd0;--accb:rgba(47,95,208,.12);--ok:#13a05a;--bad:#d44;--warn:#d98a00;
+ --c0:#2f5fd0;--c1:#13a05a;--c2:#d98a00;--c3:#8a4fd0;--c4:#d4442a;--c5:#0f9aa8;--r:12px;--side:248px}
+@media(prefers-color-scheme:dark){:root{--bg:#10131a;--card:#1a1f29;--text:#e8ebf2;--mut:#8f98ae;--line:#2a3140;--soft:#222937;--acc:#6b93f5;--accb:rgba(107,147,245,.16)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
+button,select,input,textarea{font:inherit;color:inherit}
+/* shell */
+.app{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh}
+aside{background:var(--card);border-right:1px solid var(--line);padding:16px 12px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.brand{font-weight:700;font-size:1.05rem;padding:2px 8px 14px}.brand small{display:block;font-weight:400;color:var(--mut);font-size:.75rem}
+.grp{font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:14px 8px 6px}
+.nav{display:grid;grid-template-columns:62px 1fr;gap:2px 8px;align-items:center;width:100%;text-align:left;border:0;background:none;border-radius:9px;padding:7px 8px;cursor:pointer}
+.nav:hover{background:var(--soft)}.nav.on{background:var(--accb);color:var(--acc)}
+.nav b{font-size:.85rem}.nav span{font-size:.8rem;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nav.on span{color:inherit;opacity:.85}
+#db{font-size:.75rem;color:var(--mut);padding:14px 8px 0}
+main{padding:22px 28px 70px;max-width:1240px;width:100%}
+.top h2{margin:0;font-size:1.35rem}.top p{margin:2px 0 14px;color:var(--mut);font-size:.9rem}
+.ov-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.ov-k>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.ov-k b{display:block;font-size:1.5rem;line-height:1.2}.ov-k span{color:var(--mut);font-size:.82rem}
+.ov-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}.ov-h h3{margin:0}
+.ov-mt{width:100%;margin-top:12px;border-collapse:collapse;font-size:.88rem}.ov-mt th{text-align:left;font-size:.74rem;text-transform:uppercase;letter-spacing:.03em;color:var(--mut);padding:8px 10px;border-bottom:1px solid var(--line)}.ov-mt td{padding:10px;border-bottom:1px solid var(--line)}.ov-mt tr:last-child td{border-bottom:0}.ov-mt td:first-child i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}.ov-mt .shr{min-width:180px}
+.ov-sub{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 18px;margin-top:12px}
+.ov-sub>div{display:flex;align-items:center;gap:8px;font-size:.86rem}.ov-sub>div>i{width:10px;height:10px;border-radius:3px;flex:none}.ov-sub b{flex:1}
+.ov-g td{background:var(--soft);border-left:4px solid var(--c);padding:9px 12px!important;text-align:left!important}.ov-g b{color:var(--c);font-size:.95rem;margin-right:12px}.ov-g span{color:var(--mut);font-size:.8rem}
+.ov-hm{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px}.ov-hm th{font-size:.72rem;text-align:center;color:var(--mut);font-weight:600}.ov-hm th:first-child,.ov-hm td:first-child{width:170px;text-align:left;font-size:.82rem}
+.ov-hm .hm{width:100%;min-width:0;height:28px;line-height:28px;border-radius:6px;font-size:.8rem;text-align:center}
+.ov-dir{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 28px}
+.ov-t td{vertical-align:middle}.ov-t td:nth-child(2),.ov-t th:nth-child(2){text-align:left}.ov-t select{min-width:92px}.ov-t td[class^=tr-]{white-space:nowrap}#syl .tr-up{color:var(--acc);font-weight:600}#syl .tr-down{color:var(--mut)}#syl .tr-flat{color:var(--mut)}.ov-go{white-space:nowrap}.ov-go .btn{padding:4px 9px;font-size:.78rem;margin:2px 4px 2px 0}
+.tr-up{color:var(--ok)}.tr-down{color:var(--bad)}.tr-flat{color:var(--mut)}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:20px;overflow-x:auto;overflow-y:hidden}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:9px 14px;color:var(--mut);cursor:pointer;white-space:nowrap;margin-bottom:-1px}
+.tabs button.on{color:var(--acc);border-color:var(--acc);font-weight:600}
+@media(max-width:860px){.app{grid-template-columns:1fr}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px}
+ .brand,.grp,#db{display:none}.nav{grid-template-columns:auto;width:auto;white-space:nowrap;border:1px solid var(--line)}.nav span{display:none}main{padding:16px 14px 60px}}
+/* building blocks */
+.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+.sp{margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}.card>h3{margin:0 0 12px;font-size:.95rem}
+.stat b{font-size:1.7rem;line-height:1.2;display:block}.stat span,.mut{color:var(--mut);font-size:.85rem}
+.bar{display:grid;grid-template-columns:minmax(110px,190px) 1fr 52px;gap:10px;align-items:center;margin:6px 0;font-size:.85rem}
+.bar .l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar .t{background:var(--soft);border-radius:5px;height:12px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--acc);border-radius:5px}
+.bar .n{text-align:right;color:var(--mut);font-variant-numeric:tabular-nums}.bar+.sub{margin:-3px 0 8px;padding-left:200px;font-size:.78rem;color:var(--mut)}
+.prog{height:7px;background:var(--soft);border-radius:4px;overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;background:var(--ok)}
+table{border-collapse:collapse;width:100%;font-size:.84rem;font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--mut);font-size:.75rem;text-transform:uppercase;letter-spacing:.03em}
+th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}.wrap{overflow-x:auto}.hm{border-radius:5px;color:#fff;min-width:26px;padding:1px 0;text-align:center}
+.pill{display:inline-block;padding:1px 9px;border-radius:99px;font-size:.75rem;border:1px solid var(--line);color:var(--mut);margin:0 4px 4px 0}
+.A{background:#d4442a;color:#fff;border-color:transparent}.B{background:#d98a00;color:#fff;border-color:transparent}.C{background:#6f7a90;color:#fff;border-color:transparent}
+.filters{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:14px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:3}
+.filters .wide{grid-column:span 2}
+select,input[type=text],input[type=number],textarea{padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--card);min-width:0;width:100%}
+textarea{min-height:240px;resize:vertical}
+.btn{border:0;border-radius:9px;padding:8px 14px;background:var(--acc);color:#fff;cursor:pointer}.btn.g{background:none;border:1px solid var(--line);color:var(--text)}
+.chk{display:flex;gap:6px;align-items:center;color:var(--mut);font-size:.9rem}.chk input{width:auto}
+.q{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:14px 16px;margin-bottom:10px}.q .meta{font-size:.8rem;color:var(--mut);margin-bottom:6px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}.acts select{width:auto;max-width:210px}.q textarea{min-height:64px;margin-top:8px}
+.timer{font-size:2rem;font-weight:700;font-variant-numeric:tabular-nums}.over{color:var(--bad)}
+.tp{border:1px solid var(--line);border-radius:var(--r);background:var(--card);margin-bottom:8px}.tp summary{cursor:pointer;padding:11px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tp .in{padding:0 14px 12px}.sc{margin-left:auto;font-weight:700}
+.hide{display:none!important}.note{background:rgba(217,138,0,.12);border-radius:9px;padding:9px 12px;font-size:.85rem;margin:12px 0 0}
+.pc{cursor:pointer}.pc:hover{border-color:var(--acc)}
+.empty{text-align:center;padding:40px 20px}.empty h3{margin:0 0 6px}
+/* syllabus */
+.sub-head{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:12px}.sub-head h3{margin:0;font-size:1.05rem}
+.kpis{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto;font-size:.82rem;color:var(--mut)}.kpis b{color:var(--text);font-size:.95rem}
+.syl{table-layout:fixed;min-width:900px}.syl th:nth-child(1){width:27%}.syl th:nth-child(6){width:16%}.syl th:nth-child(7){width:96px}.syl th:nth-child(8){width:70px}.syl th:nth-child(9){width:108px}.syl td{white-space:nowrap}.syl td:first-child{white-space:normal}.syl td select{width:100%}
+.syl tr.u{cursor:pointer}.syl tr.u:hover td{background:var(--soft)}.official{white-space:pre-line;border-left:3px solid var(--acc);padding:2px 0 2px 12px;margin-bottom:6px}.syl tr.det td{background:var(--soft);text-align:left;padding:12px 14px}
+.shr{display:flex;align-items:center;gap:8px;justify-content:flex-end}.shr .t{flex:1;background:var(--soft);height:9px;border-radius:5px;overflow:hidden;min-width:34px}.shr .t i{display:block;height:100%;border-radius:5px}
+.tr-up{color:#d4442a}.tr-down{color:var(--ok)}.tr-flat,.tr-na{color:var(--mut)}
+.stack{display:flex;height:22px;border-radius:7px;overflow:hidden;margin-bottom:10px}.stack i{display:block;height:100%}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:var(--mut)}.leg span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px}
+.yrs{display:flex;gap:3px;flex-wrap:wrap;margin:8px 0}.yrs span{display:flex;flex-direction:column;align-items:center;font-size:.7rem;color:var(--mut);min-width:30px}.yrs b{display:block;width:100%;text-align:center;border-radius:5px;color:#fff;padding:1px 0;font-size:.8rem}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}.seg button{background:none;border:0;padding:6px 12px;cursor:pointer;color:var(--mut)}.seg button.on{background:var(--accb);color:var(--acc);font-weight:600}
+</style></head><body>
+<div class="app">
+<aside><div class="brand">UPSC PYQ Lab<small>Mains GS · Optional</small></div><div id="side"></div><div id="db">…</div></aside>
+<main>
+ <div class="top"><h2 id="ttl"></h2><p id="sub"></p></div>
+ <div class="tabs" id="tabs"></div>
+ <section id="syl"></section><section id="dash" class="hide"></section><section id="prio" class="hide"></section><section id="bank" class="hide"></section><section id="prac" class="hide"></section><section id="over" class="hide"></section><section id="pre" class="hide"></section><section id="kw" class="hide"></section><section id="qs" class="hide"></section><section id="notes" class="hide"></section><section id="plan" class="hide"></section><section id="ans" class="hide"></section>
+</main></div>
+<script src="prelims.js" defer></script>
+<script src="traps.js" defer></script>
+<script src="groups.js" defer></script>
+<script src="orgs_visual.js" defer></script>
+<script src="orgs_tree.js" defer></script>
+<script src="orgs.js" defer></script>
+<script src="keywords.js" defer></script>
+<script src="notes.js" defer></script>
+<script src="answers.js" defer></script>
+<script src="think.js" defer></script>
+<script src="plan.js" defer></script>
+<script src="patterns.js" defer></script>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const api=async(u,o={})=>{const r=await fetch(u,{headers:{"Content-Type":"application/json"},...o});const d=await r.json();if(!r.ok)throw new Error(d.error||"Error");return d};
+const COL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)"];
+const TABS=[["syl","Overview"],["plan","Plan"],["notes","Notes"],["bank","PYQs"],["kw","Keywords"],["qs","Eco & Agri Qs"]];
+const NOTE_PAPERS=["GS1","GS2","GS3","GS4","PSIR1","PSIR2","ESSAY"];/* papers that have topic notes */
+const SECTIONS=["plan","syl","dash","prio","bank","prac","over","kw","qs","notes","ans"];
+let PREMETA=null,OV=[],P="GS2",TAB="syl",A,META,SY,CUR=null,tick=null,CI={},SORT="weight",BANKF={};
+try{P=localStorage.getItem("paper")||P;TAB=localStorage.getItem("tab")||TAB}catch(e){}
+if(location.hash.startsWith("#prelims")){P="PRE";const h=(location.hash.split("/")[1]||"").split("?")[0];TAB=h&&h.startsWith("p_")?h:"p_tree"}
+if(location.hash.startsWith("#keywords")){if(P==="PRE")P="GS2";TAB="kw"}
+{const hp=location.hash.match(/^#paper=(\w+)(?:&tab=(\w+))?/);if(hp){P=hp[1];TAB=hp[2]||"syl"}}
+if(location.hash.startsWith("#notes")){if(P==="PRE"||!NOTE_PAPERS.includes(P))P="GS2";TAB="notes"}
+if(location.hash.startsWith("#structure")){P="GS2";TAB="notes";try{history.replaceState(null,"","#notes")}catch(e){}}
+const bc=b=>COL[(CI[b]??(CI[b]=Object.keys(CI).length))%COL.length];
+const f1=v=>v==null?"–":(+v).toFixed(1), f2=v=>v==null?"–":(+v).toFixed(2);
+const bars=(rows,max,fmt=v=>v)=>{max=max||Math.max(1,...rows.map(r=>r.v));return rows.map(r=>`<div class="bar"><span class="l" title="${esc(r.k)}">${esc(r.k)}</span><span class="t"><i style="width:${100*r.v/max}%"></i></span><span class="n">${fmt(r.v)}</span></div>`).join("")};
+const hasQ=()=>A&&A.totals&&A.totals.questions>0;
+const empty=()=>`<div class="card empty"><h3>No PYQs loaded for ${P} yet</h3><p class="mut">The syllabus tab already works. Once the ${P} question paper PDFs are uploaded, this tab fills in automatically.</p></div>`;
+
+/* ---------- shell ---------- */
+function side(){const groups=[...new Set(OV.map(o=>o.group))];
+ $("#side").innerHTML=groups.map(g=>`<div class="grp">${g==="Optional"?"Optional · PSIR":g}</div>`+OV.filter(o=>o.group===g).map(o=>`<button class="nav ${o.paper===P&&TAB!=="over"?"on":""}" onclick="setPaper('${o.paper}')"><b>${o.paper==="ESSAY"?"Essay":o.paper.replace("PSIR","PSIR-")}</b><span>${o.questions?o.questions+" PYQs":"no PYQs yet"} · ${o.units} units</span></button>`).join("")).join("")+
+ 
+ 
+ 
+ `<div class="grp">Prelims · GS Paper I</div><button class="nav ${P==="PRE"&&TAB!=="over"&&TAB!=="kw"&&TAB!=="notes"&&TAB!=="ans"?"on":""}" onclick="openPrelims()"><b>Prelims</b><span>${PREMETA?PREMETA.total+" MCQs · "+PREMETA.subjects.join(", "):"MCQ practice & tests"}</span></button>`}
+function head(){if(P==="PRE"&&TAB!=="over")return preHead();const o=OV.find(x=>x.paper===P)||{};$("#ttl").textContent=TAB==="over"?"All papers":`${o.title||P}`;$("#sub").textContent=TAB==="over"?"Compare weightage and progress across papers":(o.theme||"");
+ $("#tabs").classList.toggle("hide",TAB==="over");
+ $("#tabs").innerHTML=TABS.filter(([k])=>(k!=="notes"||NOTE_PAPERS.includes(P))&&(k!=="ans"||P==="GS2")&&(k!=="qs"||P==="GS3")).map(([k,l])=>`<button class="${k===TAB?"on":""}" onclick="show('${k}')">${l}</button>`).join("")}
+function show(t){if(t==="prac"||t==="prio"||t==="dash")t="syl";/* Priority plan removed *//* Practice tab removed for all Mains papers */if(t==="over")t=P==="PRE"?"p_tree":"syl";/* Overall section removed */if(P==="PRE"&&t!=="over"&&t!=="kw"&&t!=="notes"&&t!=="ans"){TAB=t;SECTIONS.forEach(s=>$("#"+s).classList.add("hide"));$("#pre").classList.remove("hide");head();side();window.scrollTo(0,0);return preShow(t)}$("#pre").classList.add("hide");TAB=t;try{localStorage.setItem("tab",t)}catch(e){}
+ SECTIONS.forEach(s=>$("#"+s).classList.toggle("hide",s!==t));head();side();window.scrollTo(0,0);
+ if(t==="syl")sylView();if(t==="dash")dash();if(t==="prio")prio();if(t==="bank")bankUI();if(t==="prac")pracUI();if(t==="over")overview();if(t==="kw")kwView();if(t==="qs")window.TH&&TH.qsView();if(t==="notes")notesView();if(t==="plan")planView();if(t==="ans")ansView()}
+async function setPaper(p){if(TAB.startsWith("p_"))TAB="syl";P=p;CI={};BANKF={};try{localStorage.setItem("paper",p)}catch(e){}if(TAB==="over"||(TAB==="ans"&&p!=="GS2")||(TAB==="notes"&&!NOTE_PAPERS.includes(p))||(TAB==="qs"&&p!=="GS3"))TAB="syl";if(TAB==="notes"&&window.nbTopicPaper){const tp=window.nbTopicPaper();if(tp&&tp!==p)try{history.replaceState(null,"","#notes")}catch(e){}}await load();show(TAB)}
+async function load(){[A,META,SY]=await Promise.all([api("/api/analysis?paper="+P),api("/api/meta?paper="+P),api("/api/syllabus?paper="+P)])}
+async function init(){try{OV=await api("/api/overview");try{PREMETA=await api("/api/prelims/meta?exam=")}catch(e){}if(P==="PRE"){$("#db").textContent="● MongoDB connected";return openPrelims()}if(TAB.startsWith("p_"))TAB="syl";await load();$("#db").textContent="● MongoDB connected";show(TAB==="over"?"over":TAB)}catch(e){$("#db").textContent="● Server error: "+e.message}}
+async function reload(){OV=await api("/api/overview");await load();show(TAB)}
+
+/* ---------- Syllabus weightage ---------- */
+const TR={up:["▲ rising","tr-up"],down:["▼ falling","tr-down"],flat:["● steady","tr-flat"],"–":["–","tr-na"]};
+/* ---------- Overview: one screen for "what matters, in what order" (replaces Syllabus weightage + Dashboard) ---------- */
+let NMAP={};/* paper -> {section: [{id,title}]} links syllabus units to note topics */
+async function noteMap(){if(NMAP[P])return NMAP[P];NMAP[P]={};
+ try{const ix=await (await fetch("/data/notes_index.json?v="+Date.now())).json();const pp=ix.papers.find(x=>x.paper===P);if(!pp)return NMAP[P];
+  if(!BANKALL||BANKP!==P)await fetchBank();const sec=Object.fromEntries(BANKALL.map(q=>[q.qid,q.section]));
+  pp.subjects.forEach(s=>s.themes.forEach(t=>t.topics.forEach(x=>{if(x.status!=="done")return;const c={};x.pyqs.forEach(id=>{const k=sec[id];if(k)c[k]=(c[k]||0)+1});
+   Object.entries(c).forEach(([k,n])=>{(NMAP[P][k]=NMAP[P][k]||[]).push({id:x.id,title:x.title,n})})})));
+  const tot={};BANKALL.forEach(q=>{tot[q.section]=(tot[q.section]||0)+1});Object.keys(NMAP[P]).forEach(k=>{NMAP[P][k]=NMAP[P][k].filter(x=>x.n>=2||x.n/(tot[k]||1)>=0.3).sort((x,y)=>y.n-x.n)})}catch(e){}
+ return NMAP[P]}
+const nshort=t=>{const s=t.split(/[:,(]/)[0].trim();return s.length>24?s.slice(0,23)+"…":s};
+function goNote(id){try{history.replaceState(null,"","#notes?topic="+id)}catch(e){}show("notes")}
+const ARW={up:"▲",down:"▼",flat:"●","–":"–"};
+async function sylView(){const S=SY,T=S.totals,have=T.questions>0;
+ if(SORT==="syllabus"||SORT==="weight"){}else SORT="weight";
+ const NM=have?await noteMap():{};
+ const units=S.subjects.flatMap(s=>s.units.map(u=>({...u,subj:s.name})));
+ const done=units.filter(u=>u.status==="done"||u.status==="revised").length;
+ const prog=A&&A.progress?Object.fromEntries(A.progress.map(p=>[p.s,p.n])):{};
+ const mx=Math.max(1,...units.map(u=>u.sharePct||0));
+ let h=`<div class="ov-k">
+  <div><b>${have?f1(T.perYear):"–"}</b><span>questions per paper</span></div>
+  <div><b>${have?f1(T.marks/T.years):"–"}</b><span>marks per paper (of ${S.maxMarks})</span></div>
+  <div><b>${have?T.questions:"–"}</b><span>PYQs · ${have?T.from+"–"+T.to:"none yet"}</span></div>
+  <div><b>${done}/${units.length}</b><span>syllabus units done${have?` · ${prog.done||0} PYQs done`:""}</span><div class="prog"><i style="width:${100*done/units.length}%"></i></div></div></div>`;
+ if(!have){h+=`<div class="note">No PYQs for ${P} yet. The syllabus units below are ready to track.</div>`}
+ else h+=`<div class="card sp"><div class="ov-h"><h3>Where the marks are</h3><span class="mut">share of marks, ${T.from}–${T.to}</span></div>
+  <div class="stack">${S.subjects.map(s=>`<i title="${esc(s.name)} ${s.sharePct}%" style="width:${s.sharePct}%;background:${bc(s.name)}"></i>`).join("")}</div>
+  <table class="ov-mt"><thead><tr><th>Subject</th><th>Share of marks</th><th>Qs / paper</th><th>Marks / paper</th><th>Qs / paper (5 yrs)</th><th>Trend</th><th>Units</th></tr></thead><tbody>${S.subjects.slice().sort((a,b)=>b.marks-a.marks).map(s=>{const r=s.recentPerYear,a=s.perYear,tr=r>a*1.15?"up":r<a*0.85?"down":"flat";const ud=s.units.filter(u=>u.status==="done"||u.status==="revised").length;return `<tr><td><i style="background:${bc(s.name)}"></i><b>${esc(s.name)}</b></td><td><div class="shr"><span class="t"><i style="width:${s.sharePct}%;background:${bc(s.name)}"></i></span><span><b>${s.sharePct}%</b></span></div></td><td>${f1(s.perYear)}</td><td>${f1(s.marksPerYear)}</td><td>${f1(r)}</td><td class="tr-${tr}">${ARW[tr]} ${tr==="up"?"rising":tr==="down"?"falling":"steady"}</td><td>${ud}/${s.units.length} done</td></tr>`}).join("")}</tbody></table></div></div>`;
+ /* study order */
+ const groups=(have?S.subjects.slice().sort((a,b)=>b.marks-a.marks):S.subjects).map(s=>({s,us:SORT==="weight"?units.filter(u=>u.subj===s.name).sort((a,b)=>(b.marks||0)-(a.marks||0)):units.filter(u=>u.subj===s.name)}));
+ h+=`<div class="card sp"><div class="ov-h"><h3>Study order</h3><span class="seg"><button class="${SORT==="weight"?"on":""}" onclick="SORT='weight';sylView()">Highest weight first (within subject)</button><button class="${SORT==="syllabus"?"on":""}" onclick="SORT='syllabus';sylView()">Syllabus order</button></span></div>
+  <p class="mut" style="margin:2px 0 10px;font-size:.84rem">Click a unit for its official syllabus text and year-by-year hits. Jump straight to its notes or its PYQs.</p>
+  <div class="wrap"><table class="ov-t"><thead><tr><th>#</th><th>Syllabus unit</th><th>Weight</th><th title="average questions per paper in the last 5 years">Qs/paper<br>(5 yrs)</th><th>Trend</th><th>Last asked</th><th>Status</th><th>Go to</th></tr></thead><tbody>
+  ${groups.map(({s,us})=>`<tr class="ov-g"><td colspan="8" style="--c:${bc(s.name)}"><b>${esc(s.name)}</b><span>${have?s.sharePct+"% of marks · "+f1(s.perYear)+" Qs/paper · ":""}${us.length} unit${us.length>1?"s":""} · ${us.filter(u=>u.status==="done"||u.status==="revised").length} done</span></td></tr>`+us.map((u,i)=>{const tr=TR[u.trend]||TR["–"],nt=NM[u.section]||[],id=u.id;
+   return `<tr class="u" onclick="det('${id}')"><td class="mut">${i+1}</td><td><b>${esc(u.title)}</b></td>
+   <td>${have?`<div class="shr"><span class="t"><i style="width:${100*(u.sharePct||0)/mx}%;background:${bc(u.subj)}"></i></span><span>${f1(u.sharePct)}%</span></div>`:"–"}</td>
+   <td>${have?f1(u.recentPerYear):"–"}</td><td class="${tr[1]}">${have?tr[0]:"–"}</td><td>${u.lastAsked||"–"}</td>
+   <td onclick="event.stopPropagation()"><select onchange="setUnit('${id}',{status:this.value})">${["todo","reading","done","revised"].map(s=>`<option ${u.status===s?"selected":""}>${s}</option>`).join("")}</select></td>
+   <td onclick="event.stopPropagation()" class="ov-go">${nt.slice(0,2).map(x=>`<button class="btn g" title="Open notes: ${esc(x.title)}" onclick="goNote('${x.id}')">📘 ${esc(nshort(x.title))}</button>`).join("")}${have&&u.questions?`<button class="btn g" onclick="openBank('${esc(u.section)}')">PYQs (${u.questions})</button>`:""}</td></tr>
+   <tr class="det hide" id="d-${id}"><td colspan="8"><div class="mut" style="font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px">Official syllabus text${u.ref?" · "+esc(u.ref):""}</div><div class="official">${esc(u.syllabus)}</div>
+   ${have&&SY.totals.from?`<div class="yrs">${yearStrip(u)}</div>`:""}
+   <div class="acts"><input type="text" style="flex:1;min-width:200px" placeholder="Your note for this unit (sources, revision plan)…" value="${esc(u.note)}" onchange="setUnit('${id}',{note:this.value})"></div></td></tr>`}).join("")).join("")}</tbody></table></div></div>`;
+ /* when and how it is asked */
+ if(have&&A&&A.byYear){const bmx=Math.max(1,...A.byYear.flatMap(r=>Object.values(r.blocks)));
+  h+=`<div class="card sp"><div class="ov-h"><h3>When it is asked</h3><span class="mut">questions per subject per year</span></div><table class="ov-hm"><tr><th></th>${A.byYear.map(r=>`<th>${r.year}</th>`).join("")}</tr>
+   ${A.blockSummary.map(b=>`<tr><td style="color:${bc(b.block)};white-space:nowrap">${esc(b.block)}</td>${A.byYear.map(r=>{const v=r.blocks[b.block]||0;return`<td style="text-align:center"><div class="hm" style="background:rgba(47,95,208,${.08+.92*v/bmx});color:${v/bmx>.55?"#fff":"var(--text)"}">${v||""}</div></td>`}).join("")}</tr>`).join("")}</table></div>
+   <div class="card sp"><div class="ov-h"><h3>How it is asked</h3><span class="mut">task words across all PYQs</span></div><div class="ov-dir">${bars(A.directives.slice(0,8))}</div></div>`}
+ if(S.unmapped.length)h+=`<div class="note">${S.unmapped.map(u=>esc(u.section)+" ("+u.questions+")").join(", ")} not mapped to a syllabus unit.</div>`;
+ $("#syl").innerHTML=h;
+ if(P==="GS2"&&window.patView)patView($("#syl"))}
+
+function unitRow(u,have,mx,col){const tr=TR[u.trend]||TR["–"],id=u.id;
+ return `<tr class="u" onclick="det('${id}')"><td><b>${esc(u.title)}</b></td><td>${have?u.questions:"–"}</td><td>${have?f1(u.perYear):"–"}</td><td>${have?f1(u.marksPerYear):"–"}</td><td>${have?f1(u.recentPerYear):"–"}</td>
+ <td>${have?`<div class="shr"><span class="t"><i style="width:${100*(u.sharePct||0)/mx}%;background:${col}"></i></span><span>${f1(u.sharePct)}%</span></div>`:"–"}</td>
+ <td class="${tr[1]}">${have?tr[0]:"–"}</td><td>${u.lastAsked||"–"}</td>
+ <td onclick="event.stopPropagation()"><select onchange="setUnit('${id}',{status:this.value})">${["todo","reading","done","revised"].map(s=>`<option ${u.status===s?"selected":""}>${s}</option>`).join("")}</select></td></tr>
+ <tr class="det hide" id="d-${id}"><td colspan="9"><div class="mut" style="font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px">Official syllabus text${u.ref?" · "+esc(u.ref):""}</div><div class="official">${esc(u.syllabus)}</div>
+ ${have?`<div class="yrs">${SY.totals.from?yearStrip(u):""}</div>`:""}
+ <div class="acts"><button class="btn g" onclick="openBank('${esc(u.section)}')">View ${u.questions} PYQs</button><input type="text" style="flex:1;min-width:200px" placeholder="Notes for this unit (sources, revision plan)…" value="${esc(u.note)}" onchange="setUnit('${id}',{note:this.value})"></div></td></tr>`}
+function yearStrip(u){const ys=[];for(let y=SY.totals.from;y<=SY.totals.to;y++)ys.push(y);
+ return ys.map(y=>{const v=u.yearCounts[y]||0;return `<span><b style="background:${v?`rgba(47,95,208,${.35+.2*Math.min(v,3)})`:"var(--line)"};${v?"":"color:var(--mut)"}">${v}</b>${String(y).slice(2)}</span>`}).join("")}
+function allDet(e){e.preventDefault();const rows=[...document.querySelectorAll("#syl tr.det")],open=rows.some(r=>r.classList.contains("hide"));rows.forEach(r=>r.classList.toggle("hide",!open));$("#alld").textContent=open?"Hide all syllabus text":"Show all syllabus text"}
+function det(id){$("#d-"+id).classList.toggle("hide")}
+async function setUnit(id,body){try{await api("/api/syllabus/"+id,{method:"PATCH",body:JSON.stringify(body)});if(body.status){OV=await api("/api/overview");side();const u=SY.subjects.flatMap(s=>s.units).find(x=>x.id===id);u.status=body.status;SY.subjects.forEach(s=>s.unitsDone=s.units.filter(x=>x.status==="done").length)}}catch(e){alert(e.message)}}
+function openBank(section){BANKF={section};show("bank")}
+
+/* ---------- Dashboard ---------- */
+function dash(){if(!hasQ())return $("#dash").innerHTML=empty();
+ const t=A.totals,prog=Object.fromEntries(A.progress.map(p=>[p.s,p.n]));
+ const mx=Math.max(...A.byYear.flatMap(r=>Object.values(r.blocks)));const top=A.topics.slice(0,14);const ty=Math.max(...top.flatMap(x=>Object.values(x.yearCounts)));
+ $("#dash").innerHTML=`<div class="grid g4">
+ <div class="card stat"><b>${t.questions}</b><span>questions · ${t.from}–${t.to}</span></div>
+ <div class="card stat"><b>${(t.questions/t.years).toFixed(1)}</b><span>questions per paper (avg)</span></div>
+ <div class="card stat"><b>${A.topics.length}</b><span>topic clusters</span></div>
+ <div class="card stat"><b>${prog.done||0}/${t.questions}</b><span>done · ${prog.attempted||0} attempted · ${prog.revise||0} revise</span><div class="prog"><i style="width:${100*(prog.done||0)/t.questions}%"></i></div></div></div>
+ <div class="sp">
+ <div class="card"><h3>How the paper is divided (share of marks)</h3>${A.blockSummary.map(b=>`<div class="bar"><span class="l" style="color:${bc(b.block)}" title="${esc(b.block)}">${esc(b.block)}</span><span class="t"><i style="width:${b.shareMarks}%;background:${bc(b.block)}"></i></span><span class="n">${b.shareMarks}%</span></div><div class="sub">${b.count} Qs · ~${b.perYear}/yr (last 5 yrs: ${b.recentPerYear})</div>`).join("")}</div>
+ </div>
+ <div class="card sp"><h3>Year × block heatmap (questions)</h3><div class="wrap"><table><tr><th></th>${A.byYear.map(r=>`<th style="text-align:center">${r.year}</th>`).join("")}</tr>
+ ${A.blockSummary.map(b=>`<tr><td style="color:${bc(b.block)}">${esc(b.block)}</td>${A.byYear.map(r=>{const v=r.blocks[b.block]||0;return`<td style="text-align:center"><div class="hm" style="background:rgba(47,95,208,${.1+.9*v/mx})">${v}</div></td>`}).join("")}</tr>`).join("")}</table></div></div>
+ <div class="card sp"><h3>Top topics × year (when each topic was asked)</h3><div class="wrap"><table><tr><th></th>${A.byYear.map(r=>`<th style="text-align:center">${String(r.year).slice(2)}</th>`).join("")}<th>Σ</th></tr>
+ ${top.map(x=>`<tr><td title="${esc(x.topic)}">${esc(x.topic)}</td>${A.byYear.map(r=>{const v=x.yearCounts[r.year]||0;return`<td style="text-align:center">${v?`<div class="hm" style="background:rgba(19,160,90,${.35+.65*v/ty})">${v}</div>`:'<span class="mut">·</span>'}</td>`}).join("")}<td><b>${x.count}</b></td></tr>`).join("")}</table></div></div>
+ <div class="grid g2 sp">
+ <div class="card"><h3>Directive words (what you're asked to do)</h3>${bars(A.directives)}</div>
+ <div class="card"><h3>Question styles (auto-detected)</h3>${bars(A.tags)}<p class="mut">Keyword-based estimates. Current-linked: ${A.currentLinkedByYear.map(c=>String(c.year).slice(2)+":"+c.pct+"%").join(" ")}</p></div>
+ <div class="card"><h3>Setter vocabulary: all years</h3>${A.keywords.all.slice(0,24).map(k=>`<span class="pill">${esc(k.k)} · ${k.v}</span>`).join("")}</div>
+ <div class="card"><h3>Setter vocabulary: last 5 years</h3>${A.keywords.recent.slice(0,24).map(k=>`<span class="pill">${esc(k.k)} · ${k.v}</span>`).join("")}</div></div>`}
+
+/* ---------- Priority plan ---------- */
+function prio(){if(!hasQ())return $("#prio").innerHTML=empty();
+ $("#prio").innerHTML=`<p class="mut">Score = marks-weighted frequency with recency decay (each year back counts ×0.85). Tier A ≈ top quarter. These are patterns from past papers, not predictions.</p>`+
+ A.topics.map(t=>`<details class="tp"><summary><span class="pill ${t.tier}">Tier ${t.tier}</span><b>${esc(t.topic)}</b><span class="pill" style="color:${bc(t.block)}">${esc(t.block)}</span><span class="mut">${t.count} Qs · ${t.yearsHit}/${A.totals.years} yrs · last ${t.last}</span>${t.flag?`<span class="pill">${esc(t.flag)}</span>`:""}<span class="sc">${t.score}</span></summary>
+ <div class="in" data-topic="${esc(t.topic)}"><button class="btn g" onclick="topicQs(this)">Load questions</button></div></details>`).join("")}
+async function topicQs(btn){const box=btn.parentElement;const qs=await api(`/api/questions?paper=${P}&topic=`+encodeURIComponent(box.dataset.topic));box.innerHTML=qs.map(qCard).join("")}
+
+/* ---------- PYQ Bank ---------- */
+const opts=(arr,ph)=>`<option value="">${ph}</option>`+arr.map(a=>`<option>${esc(a)}</option>`).join("");
+// Each filter lists only values present in questions that match the other selected filters.
+const BF=[["fb","block","All blocks"],["fsec","section","All syllabus units"],["ft","topic","All topics"],["fy","year","Year"],["fm","marks","Marks"],["fd","directive","Directive"],["fg","tags","Style"],["fs","status","Status"]];
+let BANKALL=null,BANKP=null;
+async function bankUI(){if(!hasQ())return $("#bank").innerHTML=empty();
+ $("#bank").innerHTML=`<div class="filters"><input type="text" id="fq" class="wide" placeholder="Search ${P} question text…">
+ ${BF.map(([id])=>`<select id="${id}"></select>`).join("")}<label class="chk"><input type="checkbox" id="fk"> Bookmarked</label><button class="btn g" onclick="clearBank()">Clear filters</button></div><div id="bl"></div>`;
+ await fetchBank();if(BANKF.section)$("#fsec").innerHTML=`<option>${esc(BANKF.section)}</option>`,$("#fsec").value=BANKF.section;BANKF={};
+ $("#fq").addEventListener("input",loadBank);$("#fk").addEventListener("change",loadBank);BF.forEach(([id])=>$("#"+id).addEventListener("change",loadBank));loadBank()}
+async function fetchBank(){BANKALL=await api("/api/questions?paper="+P);BANKP=P}
+function clearBank(){$("#fq").value="";$("#fk").checked=false;BF.forEach(([id])=>$("#"+id).value="");loadBank()}
+const bval=(q,f)=>f==="tags"?(q.tags||[]):[q[f]];
+function bankMatch(q,sel,skip){const t=$("#fq").value.trim().toLowerCase();if(t&&!q.text.toLowerCase().includes(t))return false;if($("#fk").checked&&!q.bookmarked)return false;
+ return BF.every(([id,f])=>id===skip||!sel[id]||bval(q,f).some(v=>String(v)===sel[id]))}
+async function loadBank(){if(!$("#fq"))return;if(!BANKALL||BANKP!==P)await fetchBank();
+ const sel=Object.fromEntries(BF.map(([id])=>[id,$("#"+id).value]));
+ BF.forEach(([id,f,ph])=>{const cnt={};BANKALL.filter(q=>bankMatch(q,sel,id)).forEach(q=>bval(q,f).forEach(v=>{if(v!=null&&v!=="")cnt[v]=(cnt[v]||0)+1}));
+  let keys=Object.keys(cnt);keys=f==="year"?keys.sort((a,b)=>b-a):f==="marks"?keys.sort((a,b)=>a-b):f==="status"?["todo","attempted","revise","done"].filter(k=>cnt[k]):keys.sort();
+  if(sel[id]&&!cnt[sel[id]])keys.unshift(sel[id]);
+  $("#"+id).innerHTML=`<option value="">${ph}</option>`+keys.map(k=>`<option value="${esc(k)}" ${k===sel[id]?"selected":""}>${esc(f==="marks"?k+"M":k)} (${cnt[k]||0})</option>`).join("")});
+ const qs=BANKALL.filter(q=>bankMatch(q,sel,null));
+ $("#bl").innerHTML=`<p class="mut">${qs.length} questions</p>`+qs.map(qCard).join("")}
+function qCard(q){const no=q.part==="B"?"Case "+q.qno:"Q"+((q.qid||"").split("-Q")[1]||q.qno);return`<div class="q" id="c-${q.qid}"><div class="meta"><b>${q.year} · ${no}</b> · ${q.marks}M · ${q.words}W · <span style="color:${bc(q.block)}">${esc(q.block)}</span> · ${esc(q.topic)} · <i>${esc(q.directive)}</i></div>
+ <div>${esc(q.text)}</div><div style="margin-top:6px">${(q.tags||[]).map(t=>`<span class="pill">${esc(t)}</span>`).join("")}</div>
+ <div class="acts"><button class="btn g" onclick="patch('${q.qid}',{bookmarked:${!q.bookmarked}})">${q.bookmarked?"★ Bookmarked":"☆ Bookmark"}</button>
+ <select onchange="patch('${q.qid}',{status:this.value})">${["todo","attempted","revise","done"].map(s=>`<option ${q.status===s?"selected":""}>${s}</option>`).join("")}</select>
+ <select onchange="patch('${q.qid}',{topic:this.value})" title="Fix the topic tag">${META.topics.map(t=>`<option ${q.topic===t?"selected":""}>${esc(t)}</option>`).join("")}</select>
+</div>
+ <textarea placeholder="Your notes / keywords / case laws…" onchange="patch('${q.qid}',{note:this.value},true)">${esc(q.note)}</textarea></div>`}
+async function patch(id,body,quiet){try{await api("/api/questions/"+encodeURIComponent(id),{method:"PATCH",body:JSON.stringify(body)});
+ if(TAB==="bank"){await fetchBank();if(!quiet)loadBank()}if(body.topic||body.status){A=await api("/api/analysis?paper="+P);OV=await api("/api/overview");side()}}catch(e){alert(e.message)}}
+
+/* ---------- Practice ---------- */
+function pracUI(){if(!hasQ())return $("#prac").innerHTML=empty();if(CUR&&CUR.paper===P&&$("#pq"))return;
+ $("#prac").innerHTML=`<div class="filters"><select id="pb">${opts(META.blocks,"Any block")}</select><select id="pw"><option value="">Any word limit</option>${[...new Set(A.wordsDist.map(w=>w.k.replace("W","")))].sort((a,b)=>a-b).map(w=>`<option>${w}</option>`).join("")}</select>
+ <select id="pt"><option value="">Any tier</option><option>A</option><option>B</option><option>C</option></select><button class="btn" onclick="randomQ()">Random ${P} question</button></div><div id="pq" class="mut">Pick a random question, or press “Practise” on any question in the PYQ bank.</div>`}
+async function randomQ(){const p=new URLSearchParams({paper:P});if($("#pb").value)p.set("block",$("#pb").value);if($("#pw").value)p.set("words",$("#pw").value);
+ let qs=await api("/api/questions?"+p);const tier=$("#pt").value;if(tier){const set=new Set(A.topics.filter(t=>t.tier===tier).map(t=>t.topic));qs=qs.filter(q=>set.has(q.topic))}
+ const pend=qs.filter(q=>q.status!=="done");const pool=pend.length?pend:qs;if(!pool.length)return $("#pq").textContent="No matching questions.";practise(pool[Math.floor(Math.random()*pool.length)].qid)}
+async function practise(id){if(TAB!=="prac"){CUR=null;show("prac")}CUR=await api("/api/questions/"+encodeURIComponent(id));
+ const mins=CUR.part==="B"?20:Math.max(6,Math.round(CUR.words/22));let left=mins*60,start=Date.now();clearInterval(tick);
+ $("#pq").innerHTML=`<div class="card"><div class="meta mut">${CUR.paper} · ${CUR.year} · ${CUR.marks}M · ${CUR.words} words · ${mins} min · ${esc(CUR.topic)}</div><p style="font-size:1.05rem">${esc(CUR.text)}</p>
+ <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><div class="timer" id="tm"></div><div id="wc" class="mut"></div></div>
+ <textarea id="ans" style="margin-top:10px" placeholder="${CUR.part==="B"?"Case study: ethical issues, stakeholders, options (merits/demerits), best option, long-term measures…":"Intro, body (headings/points), conclusion…"}"></textarea>
+ <div class="acts"><button class="btn" onclick="saveAns()">Save attempt</button><button class="btn g" onclick="randomQ()">Next random</button><span id="sv" class="mut"></span></div>
+ <h3 style="margin-top:18px">Previous attempts</h3><div id="hist" class="mut"></div></div>`;
+ const wc=()=>{const n=($("#ans").value.trim().match(/\S+/g)||[]).length;$("#wc").innerHTML=`${n} / ${CUR.words} words`+(n>CUR.words*1.1?' <span class="over">· over limit</span>':"")};
+ $("#ans").oninput=wc;wc();const draw=()=>{const s=Math.abs(left);$("#tm").className="timer"+(left<0?" over":"");$("#tm").textContent=(left<0?"+":"")+String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};draw();
+ tick=setInterval(()=>{left=mins*60-Math.floor((Date.now()-start)/1000);draw()},1000);CUR._start=start;hist()}
+async function hist(){const h=await api(`/api/questions/${encodeURIComponent(CUR.qid)}/answers`);$("#hist").innerHTML=h.length?h.map(a=>`<details><summary>${new Date(a.at).toLocaleString()} · ${a.words} words · ${Math.round(a.seconds/60)} min</summary><pre style="white-space:pre-wrap;font:inherit">${esc(a.text)}</pre></details>`).join(""):"None yet."}
+async function saveAns(){const text=$("#ans").value;if(!text.trim())return;await api(`/api/questions/${encodeURIComponent(CUR.qid)}/answers`,{method:"POST",body:JSON.stringify({text,seconds:Math.round((Date.now()-CUR._start)/1000)})});$("#sv").textContent="Saved ✓";hist()}
+
+/* ---------- All papers ---------- */
+async function overview(){OV=await api("/api/overview");side();
+ $("#over").innerHTML=[...new Set(OV.map(o=>o.group))].map(g=>`<div class="grp" style="padding-left:0">${g==="Optional"?"Optional · PSIR":g}</div><div class="grid g4">${OV.filter(o=>o.group===g).map(r=>`<div class="card pc" onclick="setPaper('${r.paper}')"><h3>${r.paper.replace("PSIR","PSIR-")} <span class="mut" style="font-weight:400">· ${esc(r.title)}</span></h3>
+ <div class="mut" style="min-height:2.6em">${esc(r.theme)}</div>
+ <p style="margin:10px 0 0">${r.questions?`<b style="font-size:1.4rem">${r.questions}</b> PYQs · ${r.perYear}/paper<br><span class="mut">${r.topics} topic clusters · ${r.marks} marks</span>`:`<b>Awaiting PYQs</b><br><span class="mut">${r.units} syllabus units ready</span>`}</p>
+ <div class="prog"><i style="width:${100*r.unitsDone/r.units}%"></i></div><div class="mut">${r.unitsDone}/${r.units} syllabus units done${r.questions?` · ${r.done} PYQs done`:""}</div></div>`).join("")}</div>`).join("")}
+window.addEventListener("DOMContentLoaded",init);
+</script></body></html>

@@ -1,0 +1,313 @@
+@@ psir2-comparative-politics | Comparative Politics: Nature and Approaches | PSIR Paper II · Section A
+syl: Comparative politics: nature and major approaches; political economy and political sociology; limitations of the comparative method.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Approaches (institutional, psychological, interpretive, political economy) | 2026, 2025, 2024, 2021 |
+| Method and its limits | 2022, 2019 |
+| Empirical theory, subject matter | 2023, 2020 |
+## 2 Core concepts
+- Traditional (institutions) → behavioural (Almond: functions; culture) → political economy (dependency) → new institutionalism
+- Method: most similar and most different systems (Mill; Przeworski and Teune)
+- Limits: many variables, few cases; conceptual stretching (Sartori)
+- Interpretive: Geertz, meaning · Psychological: personality, attitudes
+## 4 Diagram
+flow: Question -> Case selection -> Concepts that travel -> Comparison -> Explanation :: Comparative method.
+## 5 Multidimensional analysis
+[Strengths]
+- Tests generalisations
+[Weaknesses]
+- Eurocentrism, culture-bound concepts
+## 6 The core debate
+| Universal theory | Contextual understanding |
+| Behaviouralists | Interpretivists |
+## 7 Exam tip
+- Criticise each approach with a Global South example
+## 8 Key texts
+- Almond and Coleman (1960); Almond and Verba, *The Civic Culture*; Lijphart (1971)
+## 10 Indian link
+- India as a deviant case of democracy (Lijphart, consociational reading)
+src: Standard PSIR texts.
+
+@@ psir2-state-in-comparative-perspective | State in Comparative Perspective | PSIR Paper II · Section A
+syl: Characteristics and changing nature of the state in capitalist, socialist, advanced industrial and developing societies.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Developing and post-colonial state | 2021, 2018 |
+| Changing nature, extractive capitalism | 2026 |
+| Post-modern state, crises | 2025, 2024 |
+| Democracy and affluence | 2021, 2019 |
+## 2 Core concepts
+- Capitalist (liberal, welfare, neo-liberal) · socialist (party-state) · developing (post-colonial, developmental)
+- Post-modern state (Robert Cooper): pooled sovereignty, EU
+- Lipset: modernisation → democracy; Przeworski: wealth sustains rather than creates it
+- Extractivism: resource-based accumulation, rentier state
+## 5 Multidimensional analysis
+[Forces of change]
+- Globalisation, technology, security, populism
+## 6 The core debate: is democracy promotion feasible?
+| For | Against |
+| Rights, peace | Iraq, Afghanistan: imposed institutions fail |
+## 7 Exam tip
+- Use contrasting country pairs
+## 8 Key texts
+- Alavi; Evans, *Embedded Autonomy*; Migdal, strong societies and weak states
+## 9 Global view
+- China's state capitalism
+## 10 Indian link
+- From developmental to regulatory and welfare state
+src: Standard texts.
+
+@@ psir2-politics-of-representation-and-participation | Representation and Participation | PSIR Paper II · Section A
+syl: Political parties, pressure groups and social movements in advanced industrial and developing societies.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Social movements | 2025, 2024, 2022 |
+| Parties and their shifts | 2025, 2024 |
+| Citizenship, socialisation, clientelism | 2026, 2025, 2023 |
+## 2 Core concepts
+- Party types: cadre, mass (Duverger), catch-all (Kirchheimer), cartel (Katz and Mair)
+- Clientelism: material benefits for political support
+- Socialisation: open (plural agents) vs closed (state-controlled)
+- New social movements; Marshall's civil, political, social citizenship
+## 5 Multidimensional analysis
+[Party decline]
+- Falling membership, populism, social media
+[Movements]
+- Climate strikes, Me Too, Iran's "Woman, Life, Freedom"
+- Red Lipstick movement: women's protest symbol (Nicaragua, Chile, Belarus contexts)
+## 6 The core debate: are centre parties losing?
+| Evidence | Counter |
+| Rise of right and left populists | Centre wins in some states |
+## 7 Exam tip
+- Compare one advanced and one developing case
+## 8 Key texts
+- Michels; Tarrow, *Power in Movement*
+## 9 Global view
+- Gen Z protests in Nepal (Sep 2025)
+## 10 Indian link
+- Farmers' movement; RTI
+src: Standard texts.
+
+@@ psir2-globalisation | Globalisation | PSIR Paper II · Section A
+syl: Responses from developed and developing societies.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Impact on developing states | 2023, 2022, 2020 |
+| Deglobalisation, Global South model | 2025, 2024 |
+| Debate, 25 years review, internal functioning | 2021, 2017, 2016 |
+## 2 Core concepts
+- Hyperglobalists, sceptics, transformationalists (Held)
+- Stiglitz's critique; Rodrik's trilemma: hyperglobalisation, national sovereignty, democracy
+- Slowbalisation, friend-shoring
+## 5 Multidimensional analysis
+[Developed]
+- Job loss, backlash, tariffs
+[Developing]
+- Growth in Asia; debt, inequality, policy space
+## 6 The core debate: deglobalisation?
+| Yes | No |
+| Tariffs, sanctions | Services and data flows still grow |
+## 7 Exam tip
+- Mention US tariffs of 2025-26
+## 8 Key texts
+- Held et al., *Global Transformations*; Rodrik, *The Globalization Paradox*
+## 9 Global view
+- WTO appellate crisis since 2019
+## 10 Indian link
+- FTAs with UK (2025), EU (talks concluded Jan 2026)
+src: Standard texts.
+
+@@ psir2-approaches-to-the-study-of-ir | Approaches to International Relations | PSIR Paper II · Section A
+syl: Idealist, Realist, Marxist, Functionalist and Systems theory.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Realism and neo-realism | 2025, 2023, 2022 |
+| Idealism, functionalism, neo-liberalism | 2025, 2024, 2023 |
+| Marxist, world-systems | 2024, 2022 |
+| Identity, technology, objectivity claims | 2026 |
+## 2 Core concepts
+- **Realism:** Morgenthau's six principles; **neo-realism:** Waltz (structure); defensive (Waltz) vs offensive (Mearsheimer)
+- **Neo-liberalism:** Keohane and Nye: institutions, complex interdependence
+- **Functionalism:** Mitrany, ramification; neo-functionalism: Haas
+- **World-systems:** Wallerstein: core, semi-periphery, periphery
+- **Systems:** Kaplan · **Constructivism:** Wendt: "anarchy is what states make of it"
+## 5 Multidimensional analysis
+[Common ground: Marxism and realism]
+- Conflict and material power, not morality
+## 6 The core debate: can IR theory be objective?
+| Positivism | Critical |
+| Explain | Cox: theory is always for someone and for some purpose |
+## 7 Exam tip
+- Apply each to Ukraine or US-China
+## 8 Key texts
+- *Politics Among Nations*; *Theory of International Politics*; *After Hegemony*
+## 10 Indian link
+- Kautilya as early realist
+src: Standard IR texts.
+
+@@ psir2-key-concepts-in-ir | Key Concepts in IR | PSIR Paper II · Section A
+syl: National interest, security and power; balance of power and deterrence; transnational actors and collective security; world capitalist economy and globalisation.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Balance of power, diplomacy | 2026 |
+| Collective security, R2P | 2025, 2022 |
+| Transnational actors, interdependence | 2025, 2021 |
+| Hegemony, national interest | 2024, 2022 |
+## 2 Core concepts
+- Balance of power methods: alliances, armaments, compensation, divide and rule, buffers
+- Collective security: all against the aggressor (UN Ch VII); R2P (2005)
+- Complex interdependence: multiple channels, no hierarchy of issues, less use of force
+- National interest: Morgenthau (power) vs constructivist (shaped by identity)
+## 5 Multidimensional analysis
+[Transnational actors]
+- MNCs, tech firms, NGOs, terror groups
+## 6 The core debate: collective security vs R2P
+| Collective security | R2P |
+| Inter-state aggression | Protects people from their own state; selective use (Libya) |
+## 7 Exam tip
+- Define, theorise, example, verdict
+## 8 Key texts
+- Keohane and Nye, *Power and Interdependence*
+## 9 Global view
+- Soft, hard, smart power (Nye)
+## 10 Indian link
+- Strategic autonomy
+src: Standard IR texts.
+
+@@ psir2-changing-international-political-order | Changing International Political Order | PSIR Paper II · Section A
+syl: Rise of superpowers; Cold War; NAM; collapse of the Soviet Union; unipolarity and American hegemony; rise of new powers.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| NATO, Russia, power transition | 2026, 2024 |
+| NAM | 2023 (twice) |
+| US hegemony, polarity | 2023, 2022 |
+| China's rise | 2022 |
+## 2 Core concepts
+- Waltz: bipolarity more stable; Deutsch and Singer: multipolarity
+- Krauthammer's unipolar moment
+- Organski: power transition; Allison: Thucydides trap
+## 3 Fact box
+| Item | Point |
+| NATO | founded 1949; 32 members (Finland 2023, Sweden 2024) |
+| Russia | full-scale war on Ukraine from Feb 2022 |
+## 5 Multidimensional analysis
+[Constraints on US]
+- China, debt, alliances strain, domestic polarisation
+## 6 The core debate: is NATO a US tool?
+| Yes | No |
+| Leadership and arms | Members join voluntarily for security |
+## 7 Exam tip
+- Say "multiplex" or "emerging multipolarity" (Acharya)
+## 8 Key texts
+- Kennedy, *Rise and Fall of the Great Powers*
+## 10 Indian link
+- NAM to multi-alignment
+src: NATO; standard texts.
+
+@@ psir2-evolution-of-the-international-economic-system | International Economic System | PSIR Paper II · Section A
+syl: Bretton Woods to WTO; Socialist economies and CMEA; Third World demand for NIEO; globalisation.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| CMEA, sanctions and barriers | 2026, 2024 |
+| WTO deadlock, NIEO, North-South | 2022, 2020, 2016 |
+| US role, rising powers, MNCs | 2020, 2019, 2018 |
+## 2 Core concepts
+- Bretton Woods (1944): IMF, IBRD; GATT 1947 → WTO 1995
+- CMEA (1949-91): socialist division of labour
+- NIEO (UNGA 1974): sovereignty over resources, better terms of trade, aid, technology
+- Dollar-gold link ended 1971
+## 5 Multidimensional analysis
+[Doha deadlock]
+- Agriculture subsidies, NAMA, development, single undertaking
+## 6 The core debate: IFIs serve the rich?
+| Critics | Defenders |
+| Weighted voting, conditionality | Stability, lender of last resort |
+## 7 Exam tip
+- Link to BRICS New Development Bank
+## 8 Key texts
+- Prebisch-Singer thesis
+## 9 Global view
+- WTO MC13 (2024), MC14 (Mar 2026, Yaoundé)
+## 10 Indian link
+- Food security and public stockholding stand
+src: Standard texts.
+
+@@ psir2-united-nations | United Nations | PSIR Paper II · Section A
+syl: Envisaged role and actual record; specialised UN agencies; need for reforms.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Organs: UNSC, ICJ, ECOSOC | 2023, 2022, 2019 |
+| Reform and US dominance | 2020, 2019 |
+| Peace and principles | 2021, 2020 |
+## 2 Core concepts
+- UNSC: 5 permanent (veto) + 10 elected; Art 24, 25
+- ICJ: 15 judges, 9-year terms; contentious and advisory
+- Reform models: G4, Uniting for Consensus, L69, African Ezulwini consensus
+## 5 Multidimensional analysis
+[Record]
+- Decolonisation, peacekeeping, SDGs; paralysis in Ukraine, Gaza
+## 6 The core debate: veto
+| Keeps great powers in | Blocks action |
+| Realism | Legitimacy deficit |
+## 7 Exam tip
+- Mention Pact for the Future (2024) and UN80 initiative
+## 8 Key texts
+- Claude, *Swords into Plowshares*
+## 10 Indian link
+- Art 51
+src: UN Charter.
+
+@@ psir2-regionalisation-of-world-politics | Regionalisation of World Politics | PSIR Paper II · Section A
+syl: EU, ASEAN, APEC, SAARC, NAFTA.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| EU | 2024, 2023, 2021 |
+| ASEAN, ASEAN+3 | 2025, 2021 |
+| NAFTA/USMCA, Latin America | 2025, 2024 |
+| QUAD, Trump effect | 2026, 2025 |
+## 2 Core concepts
+- Old vs new (open) regionalism
+- EU: Maastricht 1992, euro; Brexit 2020
+- ASEAN Way: consensus, non-interference; RCEP (2020)
+- USMCA (2020): stricter rules of origin, labour clauses; review in 2026
+## 5 Multidimensional analysis
+[Why SAARC lags]
+- India-Pakistan, asymmetry, low trade
+## 6 The core debate: is regionalism in retreat?
+| Retreat | Reinvention |
+| Brexit, tariffs | Minilaterals: QUAD, I2U2 |
+## 7 Exam tip
+- Compare institutions: supranational vs intergovernmental
+## 8 Key texts
+- Haas; Acharya on ASEAN norms
+## 10 Indian link
+- Act East; BIMSTEC
+src: Standard texts.
+
+@@ psir2-contemporary-global-concerns | Contemporary Global Concerns | PSIR Paper II · Section A
+syl: Democracy, human rights, environment, gender justice, terrorism, nuclear proliferation.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years |
+| Human rights, UNCLOS | 2026 |
+| Environment and climate exit | 2025, 2023 |
+| Non-traditional security, terrorism | 2025, 2022 |
+| Regional crises | 2024, 2023, 2022 |
+## 2 Core concepts
+- UNCLOS (1982): territorial sea 12 nm, EEZ 200 nm, continental shelf, High Seas, ITLOS
+- Human security (UNDP 1994)
+- US withdrawal from Paris Agreement announced January 2025
+## 5 Multidimensional analysis
+[Non-traditional threats]
+- Climate, pandemics, cyber, migration, food and energy
+## 6 The core debate: are rights hostage to politics?
+| Yes | Partly |
+| Selectivity, veto | Courts, civil society, treaty bodies still matter |
+## 7 Exam tip
+- Give theory lens plus case
+## 8 Key texts
+- Ulrich Beck, risk society
+## 9 Global view
+- BBNJ Agreement in force (2026)
+## 10 Indian link
+- LiFE, CBDR-RC
+src: UNCLOS; UN.

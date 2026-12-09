@@ -1,0 +1,376 @@
+@@ agri-transformation | Agricultural Transformation: Revolutions and Technology Missions | Economy · Agriculture · Data checked Dec 2026
+syl: Major crops and cropping patterns; e-technology in the aid of farmers; technology missions.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Scarcity to surplus + diversification policies | 2026 | Before/after data, a policy list tied to diversification |
+| Technology Missions and food security | 2026 | Name missions with year, crop and outcome |
+| Revolutions, poverty and food security | 2017 | A table of revolutions plus a balanced "gains and gaps" |
+> **Trend:** moved from listing revolutions (2017) to judging what comes after surplus: pulses, oilseeds, nutrition, sustainability (2026).
+## 2 Core concepts
+[From ship-to-mouth to surplus]
+- 1950s-60s: food imports under US PL-480
+- Green Revolution (mid-1960s): **HYV seeds + irrigation + fertiliser + MSP + procurement**
+- Led by M.S. Swaminathan with Norman Borlaug's dwarf wheat
+[Revolutions]
+- **Green:** wheat, rice · **White:** milk (Operation Flood, 1970, Kurien)
+- **Yellow:** oilseeds · **Blue:** fish · **Golden:** horticulture, honey
+- **Pink:** meat processing · **Silver:** eggs · **Rainbow:** all-round growth (NAP 2000)
+[Technology Mission]
+- Time-bound, single-goal programme joining research, inputs, processing and markets
+- Oilseeds (1986), Cotton (2000), Horticulture (NHM 2005-06)
+## 3 Latest data box
+| Indicator | Value |
+| Foodgrain output, 2024-25 | **3,577 lakh tonnes**, +254 lakh tonnes in a year (Economic Survey 2025-26) |
+| Foodgrain output, 1950-51 | about 51 million tonnes |
+| Horticulture, 2024-25 | over **360 million tonnes**, more than foodgrains; about a third of agri GVA |
+| Milk, 2024-25 | **247.9 million tonnes**, world's largest (about a quarter of world output) |
+| Fish, 2024-25 | **19.8 million tonnes**, world's second largest |
+## 4 Diagram
+flow: Scarcity (imports) -> Green Revolution package -> Buffer stocks, PDS -> Allied revolutions -> Surplus -> Next: nutrition, income, ecology :: The arc from scarcity to surplus; end every answer on the "next" box.
+## 5 Multidimensional analysis
+[Economic]
+- Higher farm incomes and rural demand; India a major rice exporter
+- Cost of cultivation up; subsidy burden
+[Social]
+- Famines ended; poverty fell
+- Gains first went to larger farmers in Punjab, Haryana, western UP
+[Ecological]
+- Groundwater depletion, soil degradation, stubble burning
+- Loss of crop diversity
+## 6 The core debate: surplus but not secure?
+| Achieved | Still missing |
+| Cereal self-sufficiency | Import dependence in **edible oils** (over half of demand) |
+| Large buffer stocks | Hidden hunger: anaemia, stunting (NFHS-5: 35.5% under-5 stunted) |
+| Allied sector growth | Low farm productivity against world levels |
+## 7 Reforms and way forward
+- **National Mission on Edible Oils:** Oil Palm (2021) and Oilseeds (2024)
+- **Mission for Aatmanirbharta in Pulses** (2025-31, about ₹11,440 crore)
+- **PM Dhan-Dhaanya Krishi Yojana** (2025): 100 low-productivity districts
+- **MIDH**, National Livestock Mission, PM Matsya Sampada Yojana
+- Way forward: shift from output to income, nutrition and water productivity; reward diversification in procurement; invest in farm R&D
+## 8 Committees, reports and people
+- **National Commission on Farmers (Swaminathan, 2004-06):** "ever-green revolution", productivity without ecological harm
+- **Dalwai Committee (2016-18):** doubling farmers' income through seven sources of growth
+## 9 Global view
+- FAO: agrifood-system transformation; SDG 2 (zero hunger)
+- China raised yields through research and decollectivisation; Israel through water efficiency
+## 10 National framework
+- Art 48: organise agriculture and animal husbandry on modern and scientific lines
+- Agriculture is a State subject (List II, entry 14); ICAR leads research
+- National Policy for Farmers 2007
+src: Economic Survey 2025-26; PIB factsheets on dairy and fisheries (2026); NFHS-5.
+
+@@ cropping-diversification | Cropping Patterns and Crop Diversification | Economy · Agriculture · Data checked Dec 2026
+syl: Major crops and cropping patterns in various parts of the country.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Why farmers choose high-value crops | 2025 | Economic, agro-climatic, institutional factors |
+| Changing pattern vs consumption and markets | 2023 | Link demand shift to area shift |
+| Challenges of diversification, role of technology | 2021 | Challenge → technology matching |
+| Rice-wheat success turned bane | 2020, 2017 | Both sides, yield stagnation, fix |
+| National Horticulture Mission | 2018 | Output data plus income limits |
+> **Trend:** asked in most years since 2017; the favourite frame is "why do farmers not diversify even though they should?"
+## 2 Core concepts
+[Cropping pattern vs system]
+- **Pattern:** share of area under crops at a time
+- **System:** pattern plus how it uses resources and technology (e.g. rice-wheat)
+[Diversification]
+- Horizontal: more crops or a shift to high-value crops
+- Vertical: adding processing and allied activities
+[Determinants]
+- Agro-climate, soil, water · prices and MSP procurement · market access and risk · holding size, credit · diets and demand
+## 3 Latest data box
+| Indicator | Value |
+| Horticulture, 2024-25 | over 360 million tonnes; about a third of agri GVA |
+| Small and marginal holdings | **86%** of holdings (Agriculture Census 2015-16) |
+| Net irrigated area | little over half of net sown area |
+| Edible oil | imports meet over half of demand |
+## 4 Diagram
+flow: Assured MSP procurement -> Free or cheap power -> Rice-wheat lock-in -> Falling water table, soil stress -> Yield stagnation -> Diversify :: The rice-wheat trap, strongest in Punjab and Haryana.
+## 5 Multidimensional analysis
+[Why rice-wheat succeeded]
+- HYV seeds, canals and tubewells
+- Assured procurement, low risk
+- Mechanisation and research support
+[Why it is now a bane]
+- Over-exploited groundwater (Punjab extraction above 150% of recharge)
+- Stubble burning, air pollution
+- Micronutrient depletion, pest build-up
+[Barriers to diversification]
+- Price risk in fruit and vegetables
+- Weak cold chain and markets
+- Small holdings, high upfront cost
+[Why farmers shift to high-value crops]
+- Higher returns per hectare and per drop
+- Urban incomes, protein and vitamin demand
+- Contract farming, FPOs, exports
+## 6 The core debate: does MSP block diversification?
+| Yes | No, more is involved |
+| Effective procurement is mainly rice and wheat | Water, power policy and market risk matter too |
+| Reduces incentive to grow pulses, oilseeds | MSP covers 22 crops on paper; the problem is uneven procurement |
+## 7 Reforms and way forward
+- **Crop Diversification Programme** in original Green Revolution states (under RKVY)
+- **Haryana Mera Pani Meri Virasat:** incentive to leave paddy; Punjab Preservation of Subsoil Water Act 2009 delays transplanting
+- **MIDH / NHM** (2005-06): area, nurseries, cold storage; income gains limited by weak marketing
+- Emerging technology: protected cultivation, micro-irrigation, remote sensing advisories, biotech seeds, e-NAM
+- Way forward: assured procurement or price-deficiency support for pulses and oilseeds, metered power, agro-climatic planning, FPOs
+## 8 Committees and reports
+- **Johl Committee (1986, 2002):** move Punjab away from wheat-paddy
+- **Shanta Kumar HLC (2015):** only about 6% of farmers sell to government at MSP
+- **CGWB** assessments of over-exploited blocks
+## 9 Global view
+- FAO: diversification builds climate resilience and dietary diversity
+- Vietnam allowed rice land to shift to higher-value uses
+## 10 National framework
+- Art 39(b)(c), 47 (nutrition), 48
+- National Policy for Farmers 2007; ICAR agro-climatic zoning (15 zones by Planning Commission)
+src: Economic Survey 2025-26; Agriculture Census 2015-16; CGWB; HLC on FCI 2015.
+
+@@ millets | Millets and Nutritional Security | Economy · Agriculture · Data checked Dec 2026
+syl: Major crops and cropping patterns; food security.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Millets for health and nutrition | 2024 | Nutrient facts, programmes, barriers |
+| Changing pattern, emphasis on millets | 2018 | Why area fell, why revival |
+> **Next likely:** why consumption stays low despite the International Year of Millets.
+## 2 Core concepts
+[What they are]
+- "Nutri-cereals": jowar, bajra, ragi and small millets (foxtail, little, kodo, barnyard, proso)
+- Mostly rainfed, C4, short duration
+[Why they matter]
+- Iron, calcium (ragi), fibre; low glycaemic index; gluten-free
+- Low water need, heat tolerant
+## 3 Latest data box
+| Indicator | Value |
+| India's rank | largest producer of millets in the world |
+| Production | about 17-18 million tonnes a year |
+| Main states | Rajasthan, Karnataka, Maharashtra, UP, MP |
+| Global recognition | **International Year of Millets 2023** (UN, India's proposal) |
+## 4 Diagram
+flow: Production: rainfed farmers -> Processing: dehulling units -> PDS, ICDS, mid-day meal -> Consumer demand -> Nutrition security :: The value chain; the weakest links are processing and demand.
+## 5 Multidimensional analysis
+[Health]
+- Fights anaemia, diabetes, obesity
+[Ecology]
+- Suits drylands, climate resilience
+[Economy]
+- Income for dryland and tribal farmers; export and processed foods
+[Constraints]
+- Low yields, short shelf life of flour
+- Rice-wheat bias in PDS and tastes
+- Price premium in cities
+## 6 The core debate: superfood or niche food?
+| For scale-up | Cautions |
+| Nutrition plus climate resilience | Yields far below rice-wheat |
+| Public procurement can build demand | Procured millets must be consumed locally and quickly |
+## 7 Reforms and way forward
+- Millets notified as **Nutri-Cereals** (2018); sub-mission under the National Food Security Mission
+- **PLI for millet-based food products**; **Shree Anna** branding and ICAR-IIMR Hyderabad as a global centre
+- **Odisha Millets Mission**: procurement and local consumption model
+- Way forward: MSP-linked local procurement, millets in ICDS and PM POSHAN, better seed, decentralised processing
+## 8 Reports
+- NITI Aayog report on promoting millets (2023): best practices for production and consumption
+## 9 Global view
+- FAO as lead agency for IYM 2023; links to SDG 2, 3, 13
+## 10 National framework
+- Art 47: duty to raise nutrition levels
+- NFSA 2013 includes coarse grains for PDS; POSHAN Abhiyaan
+src: PIB on International Year of Millets; NITI Aayog; Ministry of Agriculture.
+
+@@ ifs-sustainable | Integrated Farming System, Allelopathy and Natural Farming | Economy · Agriculture · Data checked Dec 2026
+syl: Cropping systems; sustainable agriculture.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| IFS for small and marginal farmers | 2022 | Components, recycling, income and risk |
+| IFS and sustained production | 2019 | Evidence plus limits ("how far") |
+| Allelopathy in irrigated cropping | 2016 | Precise definition and crop examples |
+## 2 Core concepts
+[IFS]
+- Crops combined with dairy, poultry, fish, horticulture, bees, biogas
+- Waste of one is input of another
+[Allelopathy]
+- One plant releases chemicals that affect another's germination or growth (positive or negative)
+- Examples: sorghum, sunflower and mustard residues suppress weeds; Parthenium harms crops
+- Use: rotation, mulching, bio-herbicides; risk: autotoxicity in continuous rice
+[Natural / organic]
+- Natural farming: no external chemical inputs, uses cow-based preparations and mulch
+## 3 Latest data box
+| Indicator | Value |
+| Small and marginal holdings | 86% (2015-16); average holding **1.08 ha** |
+| National Mission on Natural Farming | approved Nov 2024, outlay about ₹2,481 crore, target 1 crore farmers |
+| Sikkim | first fully organic state (2016) |
+## 4 Diagram
+flow: Crops give fodder -> Livestock gives dung -> Biogas and compost -> Soil fertility, fish pond -> Year-round income :: The IFS nutrient and income loop.
+## 5 Multidimensional analysis
+[Economic]
+- Daily and seasonal income, lower input cost
+[Social]
+- Family labour, household nutrition, role of women
+[Ecological]
+- Nutrient recycling, less chemical use, water reuse
+[Limits]
+- Skill and capital need, disease risk in livestock
+- Weak extension and markets
+## 6 The core debate: can sustainable farming feed India?
+| For | Against |
+| Cuts cost and ecological damage | Possible yield drop in transition |
+| Resilience to climate shocks | Scientific evidence on natural farming still being built |
+## 7 Reforms and way forward
+- Rainfed Area Development under NMSA; **Paramparagat Krishi Vikas Yojana** (organic clusters)
+- ICAR **IFS models** for agro-climatic zones
+- Way forward: region-specific models, bundled credit and insurance, FPOs, soil health card advice
+## 8 Reports
+- ICAR All India Coordinated Research Project on IFS
+- Economic Survey (2019-20 and later) on zero-budget natural farming
+## 9 Global view
+- FAO agroecology principles; rice-fish culture in China and Southeast Asia
+## 10 National framework
+- Art 48, 48A; National Mission for Sustainable Agriculture under NAPCC
+src: PIB on National Mission on Natural Farming (2024); Agriculture Census 2015-16; ICAR.
+
+@@ digital-agri | Digital Agriculture and e-Technology for Farmers | Economy · Agriculture · Data checked Dec 2026
+syl: E-technology in the aid of farmers.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| e-Technology in production and marketing | 2023 | Split production / marketing, name tools |
+| Digital India for productivity and income | 2015 | Tools plus government steps and gaps |
+> **Next likely:** AI, drones, AgriStack and data protection.
+## 2 Core concepts
+[Production tools]
+- Soil health cards, remote sensing, weather advisories, drones, IoT sensors, AI pest alerts
+[Marketing tools]
+- e-NAM, price apps, e-commerce, e-negotiable warehouse receipts
+[Finance and delivery]
+- DBT (PM-KISAN), digital KCC, satellite-based crop-loss assessment
+## 3 Latest data box
+| Indicator | Value |
+| e-NAM (Mar 2026) | **1,656 mandis**, 23 states and 4 UTs; **1.80 crore farmers**; trade about ₹4.8 lakh crore since 2016 |
+| Digital Agriculture Mission | approved Sep 2024, about ₹2,817 crore; **AgriStack** farmer IDs, crop survey, Krishi DSS |
+## 4 Diagram
+flow: Data: soil, weather, crop -> Advisory to phone -> Better input decisions -> e-NAM sale, e-payment -> Higher net income :: Digital value chain from field to bank account.
+## 5 Multidimensional analysis
+[Benefits]
+- Lower input cost, price discovery, targeted subsidy, faster insurance claims
+[Barriers]
+- Digital divide, literacy, patchy connectivity
+- Fragmented holdings; cost of tools
+[Governance risks]
+- Data privacy and consent (DPDP Act 2023)
+- Exclusion of tenants without land records
+## 6 The core debate: technology or institutions first?
+| Technology helps | Technology alone fails |
+| Cuts information gaps | Assaying, logistics and warehouses still needed |
+| Scales cheaply | Inter-state trade on e-NAM remains small |
+## 7 Reforms and way forward
+- Kisan Call Centres, mKisan, Kisan Suvidha, **Namo Drone Didi** (women SHG drones)
+- Way forward: local-language voice advisories, include tenants and women, FPO-run tech services, interoperable open standards
+## 8 Reports
+- Inter-ministerial committee on doubling farmers' income (Dalwai): technology and market reform
+## 9 Global view
+- FAO and World Bank on digital agriculture; Kenya's mobile-money based farm services
+## 10 National framework
+- Digital India (2015), Digital Agriculture Mission, DPDP Act 2023
+src: PIB e-NAM releases (Mar 2026); PIB on Digital Agriculture Mission (Sep 2024).
+
+@@ agri-marketing | Agricultural Marketing: APMC, e-NAM and Logistics | Economy · Agriculture · Data checked Dec 2026
+syl: Transport and marketing of agricultural produce and issues and related constraints.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Inefficiency and e-commerce | 2026 | Causes, then how e-commerce cuts each |
+| Upstream and downstream bottlenecks | 2022 | Clear two-way split |
+| Transport and marketing constraints | 2020 | Infrastructure plus institutional |
+| APMC and food inflation | 2014 | Critical verdict, not one side |
+## 2 Core concepts
+[APMC]
+- State-regulated mandis, licensed traders, market fees
+[Upstream / downstream]
+- Upstream: inputs, credit, aggregation up to farm gate
+- Downstream: grading, storage, transport, processing, retail
+[Alternatives]
+- e-NAM, direct purchase, contract farming, FPOs, private markets
+## 3 Latest data box
+| Indicator | Value |
+| e-NAM (Mar 2026) | 1,656 mandis; 1.80 crore farmers; 2.72 lakh traders |
+| FPO scheme | target of 10,000 new FPOs (2020) reached in 2025 |
+| Agriculture Infrastructure Fund | ₹1 lakh crore financing facility (2020) |
+## 4 Diagram
+flow: Farmer -> Village trader -> Commission agent at mandi -> Wholesaler -> Retailer -> Consumer pays high, farmer gets low :: A long chain is the root of inefficiency.
+## 5 Multidimensional analysis
+[Institutional]
+- Few mandis per area, cartelisation, high levies, delayed payment
+[Infrastructure]
+- Poor rural roads, storage and cold chain; post-harvest losses
+[Farmer-side]
+- Tiny marketable surplus, distress sale, interlinked credit
+[How e-commerce helps]
+- Wider buyer base, price transparency, direct sale, e-payment
+## 6 The core debate: reform or retain APMC?
+| Case against APMC | Case for |
+| Restricts competition, adds fees, raises food prices | Gives regulated price discovery and payment security |
+| Trader cartels | Without mandis (Bihar repealed in 2006) farmers did not clearly gain |
+> **Verdict line:** the problem is not regulation itself but thin, uncompetitive regulation.
+## 7 Reforms and way forward
+- Model APMC Act 2003, Model APLM Act 2017, Model Contract Farming Act 2018
+- Three farm laws (2020) repealed in 2021
+- National Policy Framework on Agricultural Marketing (draft, 2024)
+- Way forward: more regulated markets, unified licence, assaying, GrAMs (rural haats), FPOs, warehouse receipts
+## 8 Committees
+- **Dalwai** (market reforms) · **Shanta Kumar** (procurement) · **Standing Committee on Agriculture** (2018-19): one regulated market within reach of farmers
+- NCF: a regulated market within about 5 km radius
+## 9 Global view
+- China's Taobao villages; Kenya's e-extension and mobile payments
+## 10 National framework
+- Markets: State List entries 14, 26-28; Concurrent entry 33 (foodstuffs trade); Art 301
+- Essential Commodities Act 1955
+src: PIB (Mar 2026); Model Acts of Ministry of Agriculture.
+
+@@ credit-insurance | Agricultural Credit, Cooperatives and Crop Insurance | Economy · Agriculture · Data checked Dec 2026
+syl: Issues related to farm credit and insurance; e-technology in the aid of farmers.
+## 1 How UPSC asks it (pattern)
+| Angle | Years | What it rewards |
+| Crop insurance and PMFBY | 2016 | Need, features, limits |
+| Cooperatives, constraints of lenders, technology | 2014 | Three-part answer, each part headed |
+> Likely again: cooperative revival after the new Ministry of Cooperation.
+## 2 Core concepts
+[Credit structure]
+- Institutional: commercial banks, RRBs, cooperatives (PACS → DCCB → StCB)
+- Non-institutional: moneylenders, traders
+[KCC]
+- 1998; short-term revolving credit, extended to animal husbandry and fisheries (2018-19)
+[PMFBY (2016)]
+- Premium: **2% kharif, 1.5% rabi, 5% commercial/horticulture**; rest shared by governments
+- Voluntary for all farmers since 2020
+## 3 Latest data box
+| Indicator | Value |
+| Interest subvention | short-term crop loans at effective 4% with prompt repayment |
+| PACS computerisation | national programme since 2022 |
+| Ministry of Cooperation | created 2021; National Cooperation Policy 2025 |
+## 4 Diagram
+flow: Weather and price risk -> Income shock -> Default -> Loss of bank credit -> Moneylender debt :: Insurance and institutional credit break this chain.
+## 5 Multidimensional analysis
+[Cooperatives: strengths]
+- Local knowledge, member ownership, last-mile reach
+[Weaknesses]
+- Politicisation, poor governance, high NPAs, dual control
+[Lender constraints]
+- No collateral for tenants, high transaction cost, loan waivers hurt repayment culture
+[PMFBY problems]
+- Delayed claims and state premium, some states exited, crop-cutting disputes
+## 6 The core debate: is "only cooperatives" still valid?
+| Valid | Not valid |
+| Closest to the village | Commercial banks, RRBs, SHGs and FPOs now matter |
+| Can be multipurpose | Cooperatives need professional management first |
+## 7 Reforms and way forward
+- 97th Amendment (2011): right to form cooperatives (Art 19(1)(c)), Art 43B
+- Multi-State Cooperative Societies (Amendment) Act 2023; model bye-laws for multipurpose PACS
+- Technology: Aadhaar-linked KCC, satellite and drone loss assessment (YES-TECH), digital claims
+- Way forward: licensed tenant lending, parametric insurance, timely premium, professional PACS
+## 8 Committees
+- **All India Rural Credit Survey (1954, Gorwala):** "cooperation has failed, but cooperation must succeed"
+- **Vaidyanathan (2004):** revival package for short-term cooperative credit
+## 9 Global view
+- Index insurance pilots (World Bank); Rabobank grew from farm cooperatives
+## 10 National framework
+- NABARD (1982); priority sector lending target for agriculture 18%
+- Part IXB (cooperatives; Supreme Court in 2021 struck it down for state cooperatives for want of ratification)
+src: PMFBY guidelines; RBI priority sector rules; NABARD.

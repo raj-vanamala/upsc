@@ -1,0 +1,75 @@
+/* The answer-writing material now lives inside the Notes tab. This file supplies building blocks to notes.js. */
+window.ansView = async function () { try { history.replaceState(null, "", "#notes"); } catch (e) {} if (typeof show === "function") show("notes"); };
+const _show = window.show;
+if (typeof _show === "function") window.show = function (t) { if (t !== "notes") clearInterval(TMR); return _show.apply(this, arguments); };
+window.asGo = go;
+window.asPractise = async qid => { await setPaper("GS2"); practise(qid); };
+const NID = {}; /* structure topic name -> notes topic id */
+const noteLink = k => "#notes?topic=" + encodeURIComponent(NID[k] || k);
+
+function route() {
+  clearInterval(TMR);
+  const t = hashArg("topic"), s = hashArg("shape"), d = hashArg("drill");
+  if (s && D.archetypes[s]) return shapeView(s);
+  if (d) return drillView();
+  if (typeof nbOpen === "function") return nbOpen(t ? (NID[t] || t) : null);
+}
+
+window.AS = {
+  ready: async () => { if (!D) D = await (await fetch("/data/gs2_structure.json?v=" + Date.now())).json(); return D; },
+  setIds: m => Object.assign(NID, m),
+  wants: () => !!(hashArg("shape") || hashArg("drill")),
+  route: () => route(),
+  topic: k => D && D.topics[k],
+  method: () => methodHTML(),
+  framework: k => frameworkHTML(k),
+  pyqs: k => D.topics[k].qids.map(id => D.questions.find(q => q.qid === id)).filter(Boolean).map(q => qCard(q)).join(""),
+  arrow: t => arrow(t)
+};
+
+/* ---------------- the answer method (shown at the top of GS2 notes) ---------------- */
+function methodHTML() {
+  const m = D.meta, N = m.total, ac = Object.fromEntries(m.arch);
+  return `
+  <div class="as-tiles" style="margin-top:4px">
+    <div class="as-tile"><b>${pct(m.multi, N)}%</b><span>multi-part questions. Answer every part, in order</span></div>
+    <div class="as-tile"><b>${pct(m.quote, N)}%</b><span>start from a quote or statement. Take a stance</span></div>
+    <div class="as-tile"><b>${m.cases}</b><span>need case law</span></div>
+    <div class="as-tile"><b>${m.measures}</b><span>ask for measures or suggestions</span></div>
+    <div class="as-tile"><b>11</b><span>question shapes cover all ${N} PYQs</span></div>
+  </div>
+  <h4 class="as-h">The 4-step routine <small>the first 60–90 seconds, before you write</small></h4>
+  <div class="as-steps">
+   <div class="as-step"><b>1 · Read</b>Underline the task word and <u>count the parts</u>. A missed part costs about 40% of the marks.</div>
+   <div class="as-step"><b>2 · Match the shape</b>Which of the 11 shapes is it? The shape gives your <u>headings</u>.</div>
+   <div class="as-step"><b>3 · Fill</b>Under each heading, run the topic's mnemonic (shown on every topic page, part D). Every 2nd–3rd point: an Article, case, committee or data point.</div>
+   <div class="as-step"><b>4 · Finish</b>3 way-forward points (cite a committee) + a 1-line conclusion tied to a constitutional value.</div>
+  </div>
+  <h4 class="as-h">Word and time budget</h4>
+  <table class="as-t"><tr><th>Marks</th><th>Words</th><th>Time</th><th>Intro</th><th>Body</th><th>Way forward + conclusion</th><th>Headings</th></tr>
+   <tr><td>10</td><td>150</td><td>7 min</td><td>15–20 (1 hook)</td><td>~100 · 8–10 points</td><td>~30</td><td>2–3</td></tr>
+   <tr><td>15</td><td>250</td><td>11 min</td><td>25–30</td><td>~170 · 12–15 points</td><td>~50</td><td>3–4</td></tr></table>
+  <h4 class="as-h">The 11 question shapes <small>click a shape to see every PYQ of that shape</small></h4>
+  <div class="as-grid">${SHAPE_ORDER.map(k => shapeCard(k, ac[k] || 0)).join("")}</div>
+  <h4 class="as-h">Task words: what each one demands</h4>
+  <table class="as-t"><tr><th>Directive</th><th>PYQs</th><th>What the examiner wants</th></tr>
+   ${m.dir.map(([d, n]) => `<tr><td><b>${esc(d)}</b></td><td>${n}</td><td>${esc(D.directives[d] || "")}</td></tr>`).join("")}</table>`;
+}
+
+/* ---------------- per-topic framework + model skeleton (part D of a topic note) ---------------- */
+function frameworkHTML(k) {
+  const v = D.topics[k]; if (!v) return "";
+  const md = v.model, mq = md && D.questions.find(q => q.qid === md.qid);
+  return `
+  <h4>Shapes UPSC uses for this topic</h4>
+  <div class="chips">${v.arch.map(([a, n]) => `<span class="chip sh">${esc(D.archetypes[a].name)} · ${n}</span>`).join("")}${v.dir.map(([d, n]) => `<span class="chip">${esc(d)} · ${n}</span>`).join("")}</div>
+  <h4>Points generator: <span style="color:var(--acc)">${esc(v.mn)}</span> <small class="mut" style="font-weight:400">(${esc(v.mnFull)})</small></h4>
+  <div class="as-ang">${v.angles.map(([h, p]) => `<div><b>${esc(h)}</b>${esc(p)}</div>`).join("")}</div>
+  <p class="mut" style="font-size:.85rem;margin:8px 0 0">The question's <b>shape</b> gives the headings; <b>${esc(v.mn)}</b> gives the points under them.</p>
+  ${mq ? `<h4>Model skeleton on a real PYQ <small class="mut" style="font-weight:400">copy the structure, not the words</small></h4>
+  <div class="as-model"><div class="qq">${mq.year} · ${mq.marks} marks: ${esc(mq.text)}</div>
+   <div class="lab">Intro</div>${esc(md.intro)}
+   ${md.body.map(([h, pts]) => `<div class="lab">${esc(h)}</div><ul>${pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul>`).join("")}
+   ${md.wf && md.wf.length ? `<div class="lab">Way forward</div><ul>${md.wf.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+   <div class="lab">Conclusion</div>${esc(md.concl)}</div>` : ""}`;
+}

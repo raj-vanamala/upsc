@@ -1,0 +1,335 @@
+{
+ "ECO-U5-001": {
+  "fix": {
+   "stem": "Consider the following statements:\nI. Indian Railways have prepared a National Rail Plan (NRP) to create a future ready railway system by 2028.\nII. 'Kavach' is an Automatic Train Protection system, developed in collaboration with Germany.\nIII. 'Kavach' system consists of RFID tags fitted on track in station section.\nWhich of the statements given above are not correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "A NOT stem with two subtle date or origin errors. The NRP's horizon is 2030 (not 2028), and Kavach is indigenous (RDSO with Indian firms), not German. Statement III is a true technical detail, and its specificity makes people think it's the fabricated one.",
+   "concept": "NRP 2030: a future-ready system and higher modal share of freight. Kavach: indigenous ATP, SIL-4, RFID tags on tracks.",
+   "approach": "'Developed with [foreign country]' about a celebrated indigenous system is a classic falsifier.",
+   "tip": "Indigenous flagships often attributed to foreign partners in traps: Kavach, UPI, Tejas, Vande Bharat."
+  }
+ },
+ "ECO-U5-002": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 denies the 2% rule. Companies Act s.135 mandates 2% of average net profit (last three years) for qualifying companies.",
+   "concept": "CSR applies to net worth ≥ ₹500 crore, turnover ≥ ₹1000 crore or net profit ≥ ₹5 crore. Activities that benefit only employees or the company are excluded.",
+   "approach": "Recall the headline 2%.",
+   "tip": "Unspent CSR must go to an Unspent CSR Account or Schedule VII funds (2019 amendment)."
+  }
+ },
+ "ECO-U5-003": {
+  "fix": {
+   "theme": "Foreign Trade, FDI & Trade Policy",
+   "options": {
+    "b": "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I."
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "3.2% sounds plausible. India's share of world merchandise exports is about 1.8%, while services is about 4%. Mixing the two shares creates a believable number.",
+   "concept": "India: merchandise about 1.8% of world exports, services about 4.3%. PLI: 14 sectors.",
+   "approach": "Remember the two shares separately.",
+   "tip": "Statement-I false, II true is a common 2023 pattern."
+  }
+ },
+ "ECO-U5-004": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 uses old-sounding thresholds. The 2020 revision defines medium as investment up to ₹50 crore and turnover up to ₹250 crore (2025: ₹125 crore / ₹500 crore).",
+   "concept": "MSME classification uses composite investment and turnover criteria (2020). All MSME loans qualify as PSL.",
+   "approach": "Update to the latest thresholds.",
+   "tip": "Budget 2025 raised the limits again. Know the current ones."
+  }
+ },
+ "ECO-U5-005": {
+  "fix": {
+   "stem": "With reference to foreign-owned e-commerce firms operating in India, which of the following statements is/are correct?\n1. They can sell their own goods in addition to offering their platforms as marketplaces.\n2. The degree to which they can own big sellers on their platforms is limited.\nSelect the correct answer using the code given below:",
+   "answer": "b"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 1 looks true because Amazon and Flipkart seem to sell everything. Foreign-owned platforms may only run marketplaces; the inventory model (selling their own goods) is barred for FDI. Statement 2 is true: Press Note 2 (2018) stops vendors in which the platform or its group holds equity from selling on it, which limits how far platforms can own big sellers. The source book printed (d); this app uses (b), which matches the policy.",
+   "concept": "FDI in e-commerce: 100% in the marketplace model, inventory model not allowed. Press Note 2 (2018) bars sellers in which the marketplace holds equity.",
+   "approach": "Statement 1 is certainly false (no inventory model). For statement 2, remember that the 2018 rules restrict a platform's stake in its sellers.",
+   "tip": "FDI e-commerce rules: marketplace 100% automatic, inventory model not allowed, no exclusive sales, cap on sales through group-linked vendors."
+  }
+ },
+ "ECO-U5-006": {
+  "fix": {
+   "theme": "Basic Concepts & Sectors of Economy"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Bank lending (3) and bond issuance (4) are economic activity but belong to the financial sector, not the real sector.",
+   "concept": "Real sector: production of goods and services (agriculture, industry). Financial sector: intermediation.",
+   "approach": "Real = physical output. Finance = money flows.",
+   "tip": "The 'Twin Balance Sheet' problem was a real-sector (corporate) and financial-sector (banks) link."
+  }
+ },
+ "ECO-U5-007": {
+  "fix": {
+   "theme": "Employment & Labour",
+   "options": {
+    "c": "Labour Bureau",
+    "d": "National Technical Manpower Information System"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "DPIIT handles industrial policy and CSO compiles IIP, so both are tempting. Labour statistics (disputes, closures, lay-offs) come from the Labour Bureau.",
+   "concept": "Labour Bureau (Shimla/Chandigarh): CPI-IW, industrial disputes, labour statistics.",
+   "approach": "Labour data = Labour Bureau.",
+   "tip": "Same agency as ECO-U3-086."
+  }
+ },
+ "ECO-U5-008": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 2 (lottery) is invented; allocation is by auction (since 2014-15, after the SC cancelled 204 blocks). Statement 3 claims self-sufficiency, but India still imports coking and thermal coal.",
+   "concept": "Coal nationalisation: 1971-73 under Indira Gandhi. Commercial mining has been open since 2020.",
+   "approach": "Two specific false claims are easy to verify.",
+   "tip": "Coalgate (2014) led to transparent auctions."
+  }
+ },
+ "ECO-U5-009": {
+  "fix": {
+   "stem": "What is/are the purpose/purposes of 'District Mineral Foundations' in India?\n1. Promoting mineral exploration activities in mineral-rich districts.\n2. Protecting the interests of the persons affected by mining operations.\n3. Authorizing State Governments to issue licenses for mineral exploration.\nSelect the correct answer using the code given below."
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "'Mineral' in the name suggests promoting mining (1) or licensing (3). DMFs are welfare trusts for mining-affected people.",
+   "concept": "DMF (MMDR Amendment 2015): miners contribute a share of royalty. PMKKKY guides spending on drinking water, health and education.",
+   "approach": "Purpose = welfare of affected communities.",
+   "tip": "National Mineral Exploration Trust (NMET) does exploration. Don't confuse it with DMF."
+  }
+ },
+ "ECO-U5-010": {
+  "fix": {
+   "stem": "Which of the following has/have occurred in India after its liberalization of economic policies in 1991?\n1. Share of agriculture in GDP increased enormously.\n2. Share of India's exports in world trade increased.\n3. FDI inflows increased.\n4. India's foreign exchange reserves increased enormously.\nSelect the correct answer using the codes given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Statement 1 reverses the trend: agriculture's share fell (about 30% → 15-18%). 'Enormously' appears twice; for reserves (1991: about $1 billion → now $600+ billion) it is actually true.",
+   "concept": "Post-1991: services boom, rising exports and FDI, reserve accumulation.",
+   "approach": "Don't reject 'enormously' blindly. Check the magnitude.",
+   "tip": "Intensifier heuristics have exceptions. Reserves really did grow over 500 times."
+  }
+ },
+ "ECO-U5-011": {
+  "fix": {
+   "theme": "Industry, Manufacturing & MSMEs"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Coal and steel are big industries, but refinery products (28%) and electricity (about 20%) carry the highest weights. In 2015, refinery wasn't among the options, so electricity is the answer.",
+   "concept": "ICI weights (2011-12 base): refinery 28.0%, electricity 19.9%, steel 17.9%, coal 10.3%, crude 9.0%, gas 6.9%, cement 5.4%, fertiliser 2.6%.",
+   "approach": "Know the top three.",
+   "tip": "The eight core industries make up about 40% of IIP."
+  }
+ },
+ "ECO-U5-012": {
+  "fix": {
+   "theme": "Industry, Manufacturing & MSMEs",
+   "stem": "In India, in the overall Index of Industrial Production, the Indices of Eight Core Industries have a combined weight of 37.90%. Which of the following are among those Eight Core Industries?\n1. Cement\n2. Fertilizers\n3. Natural gas\n4. Refinery products\n5. Textiles\nSelect the correct answer using the codes given below:"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "Textiles is a major traditional industry but not 'core'.",
+   "concept": "Eight core industries: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity.",
+   "approach": "Use the mnemonic 'CCNRFSCE'.",
+   "tip": "Weight is now about 40% with base 2011-12."
+  }
+ },
+ "ECO-U5-013": {
+  "fix": {
+   "theme": "Foreign Trade, FDI & Trade Policy",
+   "stem": "The SEZ Act, 2005 which came into effect in February 2006 has certain objectives. In this context, consider the following:\n1. Development of infrastructure facilities.\n2. Promotion of investment from foreign sources.\n3. Promotion of exports of services only.\nWhich of the above are the objectives of this Act?"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "'Services only' (3) is an exclusionary qualifier. SEZs promote exports of goods and services.",
+   "concept": "SEZ Act objectives: economic activity, exports of goods and services, investment, employment, infrastructure.",
+   "approach": "Spot 'only'.",
+   "tip": "The DESH Bill (2022) proposed to replace SEZs."
+  }
+ },
+ "ECO-U5-014": {
+  "fix": {
+   "theme": "Budget, Deficits & Fiscal Policy"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 2 sounds safe-and-sound, but the NIF was kept in the Public Account, outside the CFI. Statement 1: professional AMCs managed it, not the ministry.",
+   "concept": "NIF (2005): disinvestment proceeds managed by public sector AMCs; 75% of income for social sector schemes. Restructured later (2013, then merged into the CFI).",
+   "approach": "Lock statement 3 (AMCs as managers). Then 1 must be false, which leaves (c) or (d).",
+   "tip": "Linked-statement elimination."
+  }
+ },
+ "ECO-U5-015": {
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Obscure PSU facts. Both statements are true (as of 2009). NINL was privatised in 2022 to Tata Steel.",
+   "concept": "MMTC: largest PSU trading company. NINL: MMTC + Odisha (IPICOL, OMC) joint venture.",
+   "approach": "If you're unsure, think of the PSU ecosystem. Joint ventures with State corporations were common.",
+   "tip": "NINL strategic sale (2022) to Tata Steel Long Products."
+  }
+ },
+ "ECO-U5-016": {
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Balmer Lawrie sounds like a private British firm, but it is a PSU (under IOCL/Ministry of Petroleum).",
+   "concept": "Balmer Lawrie (MoPNG), Dredging Corporation (Ports, now owned by four port trusts), EdCIL (Ministry of Education).",
+   "approach": "Colonial-era names don't mean private.",
+   "tip": "Similar: Andrew Yule, Bridge & Roof, Braithwaite are all PSUs."
+  }
+ },
+ "ECO-U5-017": {
+  "fix": {
+   "options": {
+    "a": "Rourkela Steel Plant, the first integrated steel plant in the Public Sector of India, was set up with the Soviet Union collaboration."
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Bhilai (Soviet) is the famous collaboration, so Rourkela with the Soviets sounds natural. Rourkela was German, Durgapur British, Bhilai Soviet.",
+   "concept": "First-generation SAIL plants: Rourkela (West Germany, 1959), Bhilai (USSR, 1959), Durgapur (UK, 1962). Bokaro (USSR, 1972).",
+   "approach": "Collaboration-country mapping.",
+   "tip": "Mnemonic: 'R-G, B-S, D-B' (Rourkela-German, Bhilai-Soviet, Durgapur-British)."
+  }
+ },
+ "ECO-U5-018": {
+  "fix": {
+   "theme": "Industry, Manufacturing & MSMEs"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Raw material (bauxite) proximity (a) is the default for heavy industry. Aluminium smelting is extremely power-intensive, so Renukoot sits near Rihand's hydro and thermal power.",
+   "concept": "Aluminium industry is power-oriented. HINDALCO Renukoot was set up in 1962.",
+   "approach": "Ask which input dominates the cost. For aluminium, electricity.",
+   "tip": "Industrial location factors: iron and steel (raw material), aluminium (power), sugar (raw material), cotton textiles (market)."
+  }
+ },
+ "ECO-U5-019": {
+  "fix": {
+   "options": {
+    "a": "Abid Hussain Committee"
+   }
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Narasimham (banking) and Rakesh Mohan (infrastructure) are famous committees of the same era. Nayak was about SSI credit.",
+   "concept": "Abid Hussain (1997): de-reservation of SSI items. Dereservation was completed in 2015.",
+   "approach": "Committee → domain mapping.",
+   "tip": "Committees: Narasimham (banks 1991, 1998), Chelliah (tax), Malhotra (insurance), Rangarajan (BoP, disinvestment)."
+  }
+ },
+ "ECO-U5-020": {
+  "fix": {
+   "theme": "Industry, Manufacturing & MSMEs"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Turnover (2) seems like a size measure, but the classical (pre-2020) criteria for industry size were investment, workforce and power use. The 2020 MSME change introduced turnover.",
+   "concept": "Factories Act and old SSI definitions used capital, labour and power.",
+   "approach": "Answer for 2001.",
+   "tip": "Today MSMEs use investment and turnover (ECO-U5-004)."
+  }
+ },
+ "ECO-U5-021": {
+  "fix": {
+   "theme": "Industry, Manufacturing & MSMEs",
+   "stem": "Small-scale industries are, in most cases, not as efficient and competitive as the large-scale ones. Yet the Government provides preferential treatment and reservations in a range of products to the small firms because small-scale industries:\n1. provide higher employment on a per unit capital deployment basis.\n2. promote a regional dispersion of industries and economic activities.\n3. have performed better in export of manufactured products than the large scale ones.\n4. provide jobs to low-skill workers, who otherwise may not find employment avenues elsewhere.\nWhich of the above statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "Statement 4 sounds equally valid, and many argue (a) or a combination. The key (b) rests on the two textbook justifications: labour intensity and dispersion. Statement 3 (better exports than large firms) is false.",
+   "concept": "SSI rationale: employment per unit capital, decentralisation, equitable distribution.",
+   "approach": "Pick the standard textbook justifications.",
+   "tip": "1999 question with debatable options. Statement 3 is definitely out."
+  }
+ },
+ "ECO-U5-022": {
+  "fix": {
+   "theme": "Services Sector & Tourism"
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a)-(c) are partly true but exaggerated generalisations. 'Inadequate infrastructure' is the standard explanation.",
+   "concept": "Tourism constraints: infrastructure, connectivity, hygiene, safety perception.",
+   "approach": "Choose the systemic, non-exaggerated reason.",
+   "tip": "India's travel and tourism competitiveness rank is about 39 (WEF 2024)."
+  }
+ },
+ "ECO-U5-023": {
+  "fix": {
+   "theme": "Industry, Manufacturing & MSMEs",
+   "stem": "Industrial development in India, to an extent, is constrained by\n1. lack of adequate entrepreneurship and leadership in business.\n2. lack of savings to invest.\n3. lack of technology, skills and infrastructure.\n4. limited purchasing power among the larger masses.\nWhich of the above statements are correct?"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Statement 1 sounds like an old development-economics claim, but India has had a strong entrepreneurial class (business communities). The key excludes it.",
+   "concept": "Constraints: capital scarcity, technology and infrastructure gaps, weak demand.",
+   "approach": "Pick the structural constraints.",
+   "tip": "Older paper. Judge by standard textbook lists."
+  }
+ },
+ "ECO-U5-024": {
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(a) describes Agmark or FSSAI-type purity labels.",
+   "concept": "Ecomark (1991, BIS) certifies environment-friendly products.",
+   "approach": "'Eco' = ecology.",
+   "tip": "Marks: ISI (industrial), Agmark (agri), Hallmark (gold), BEE stars (energy)."
+  }
+ },
+ "ECO-U5-025": {
+  "fix": {
+   "options": {
+    "b": "milk and milk products",
+    "c": "items purchased for conspicuous consumption"
+   }
+  },
+  "analysis": {
+   "difficulty": "Hard",
+   "trap": "'White goods' sounds like dairy or white-coloured items (b). It means consumer durables (refrigerators, washing machines), historically white, which the key frames as conspicuous consumption items.",
+   "concept": "White goods: large home appliances. Brown goods: TVs and audio.",
+   "approach": "Know the term from industry policy (delicensed in 1990s reforms).",
+   "tip": "The PLI scheme for white goods (ACs, LEDs) started in 2021."
+  }
+ },
+ "ECO-U5-026": {
+  "fix": {
+   "stem": "Which of the following places are known for paper manufacturing industry?\n1. Yamunanagar\n2. Guwahati\n3. Shahabad\n4. Ballarpur\nChoose the correct answer using the codes given below:"
+  },
+  "analysis": {
+   "difficulty": "Medium",
+   "trap": "Guwahati is a major NE city, but its paper industry is minor compared with Yamunanagar (Haryana), Shahabad (Karnataka) and Ballarpur (Maharashtra).",
+   "concept": "Paper industry locations depend on bamboo and wood availability: Ballarpur (bamboo), Yamunanagar, Shahabad, Nepanagar (newsprint).",
+   "approach": "Eliminate the city least associated with paper.",
+   "tip": "Nepanagar (MP) is India's first newsprint mill."
+  }
+ },
+ "ECO-U5-027": {
+  "fix": {
+   "options": {
+    "d": "Transferring ownership and management to the private sector."
+   }
+  },
+  "analysis": {
+   "difficulty": "Easy",
+   "trap": "(c) workers' ownership is a form of disinvestment but not to the private market.",
+   "concept": "Privatisation spectrum: management contract < partial disinvestment < strategic sale (full ownership and management).",
+   "approach": "'Most comprehensive' = full transfer.",
+   "tip": "Same distinction as ECO-U2-030."
+  }
+ }
+}

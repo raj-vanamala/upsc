@@ -1,0 +1,575 @@
+{
+"ECO-U7-001": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds", "stem": "Consider the following pairs:\nPlant — Description\nI. Cassava — Woody shrub\nII. Ginger — Herb with pseudostem\nIII. Malabar spinach — Herbaceous climber\nIV. Mint — Annual shrub\nV. Papaya — Woody shrub\nHow many of the above pairs are correctly matched?"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Papaya looks like a small tree, so 'woody shrub' sounds right, but its stem is soft and herbaceous (a giant herb). Mint is a perennial herb, not an annual shrub. Botanical-form pairs reward exact habit knowledge.",
+  "concept": "Cassava: woody shrub (tuberous root). Ginger: herb with a pseudostem of leaf sheaths. Basella (Malabar spinach): herbaceous climber.",
+  "approach": "Ask whether the stem is woody. Papaya and mint aren't.",
+  "tip": "Plant habit (herb, shrub, climber, tree) appeared in 2025. Expect more botany-flavoured agriculture."}
+},
+"ECO-U7-002": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds", "stem": "Consider the following statements about turmeric during the year 2022-23:\nI. India is the largest producer and exporter of turmeric in the world.\nII. More than 30 varieties of turmeric are grown in India.\nIII. Maharashtra, Telangana, Karnataka and Tamil Nadu are major turmeric producing States in India.\nWhich of the statements given above are correct?", "options": {"a": "I and II only", "b": "II and III only", "c": "I and III only", "d": "I, II and III"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Largest producer and exporter' is a double superlative, which looks risky. Both hold: India makes about 75% of world turmeric and over 62% of trade.",
+  "concept": "National Turmeric Board (2023, Nizamabad). Major States: Maharashtra, Telangana, Karnataka, Tamil Nadu. GI varieties include Erode, Lakadong, Kandhamal.",
+  "approach": "For spices where India dominates (turmeric, chilli, ginger), superlatives are usually true.",
+  "tip": "Lakadong (Meghalaya) has the highest curcumin, a frequent fact."}
+},
+"ECO-U7-003": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Groundnut grows underground and is called a 'nut', so it doesn't look like a pea. It is a legume (Fabaceae).",
+  "concept": "Fabaceae: groundnut, soybean, horse gram, all pulses, guar, beans. They fix nitrogen.",
+  "approach": "Names mislead (peanut ≠ nut). Think botanically.",
+  "tip": "Legumes play a key role in nitrogen fixation and crop rotation."}
+},
+"ECO-U7-004": {
+ "fix": {"theme": "International Institutions & Groupings"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "(d) FPOs and global markets sounds like an Indian farmer initiative with a big number. '100 Million Farmers' is a WEF platform on net-zero, nature-positive food systems.",
+  "concept": "WEF 100 Million Farmers (2021): climate-resilient agriculture coalitions.",
+  "approach": "Big-number global initiatives are often WEF or UN platforms.",
+  "tip": "Match initiatives to bodies: WEF (100 Million Farmers), FAO (GIAHS), IFAD (smallholder finance)."}
+},
+"ECO-U7-005": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "(c) contract farming and (d) company-led outgrower schemes involve 'small farmers, large scale' but transfer control. SFLF keeps ownership with farmers and synchronises operations.",
+  "concept": "Small Farmer Large Field (Vietnam model): collective operations (sowing, inputs, marketing) for scale economies without consolidating land.",
+  "approach": "The name says it: farms stay small, operations act large.",
+  "tip": "Linked to FPOs in India (10,000 FPO scheme)."}
+},
+"ECO-U7-006": {
+ "analysis": {"difficulty": "Hard",
+  "trap": "Niger seed is obscure, so all three statements feel uncertain. Statement 3 (tribal cooking oil use) sounds anecdotal, but it is true in Odisha, MP and Chhattisgarh tribal belts.",
+  "concept": "Niger: a minor oilseed, kharif, rainfed. It's on the MSP list (among 22 mandated crops).",
+  "approach": "Know the MSP list: 14 kharif, 6 rabi, 2 commercial (copra, jute). Niger is a kharif oilseed.",
+  "tip": "The 22 MSP crops are a frequent question source."}
+},
+"ECO-U7-007": {
+ "fix": {"theme": "Irrigation, Soil & Water Management", "stem": "'System of Rice Intensification' of cultivation, in which alternate wetting and drying of rice fields is practiced, results in:\n1. Reduced seed requirement\n2. Reduced methane production\n3. Reduced electricity consumption\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Electricity savings (3) seem unrelated, but less irrigation means less pumping. Seed savings come from single young seedlings with wide spacing.",
+  "concept": "SRI: young seedlings, wide spacing, alternate wetting and drying, so less seed, water, methane and power.",
+  "approach": "Follow the causal chain from less water.",
+  "tip": "AWD is a key climate-smart practice (methane cut 30-70%)."}
+},
+"ECO-U7-008": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Andhra Pradesh doesn't look like tea country, but the Araku Valley has small tea and coffee estates. The Tea Board lists all four.",
+  "concept": "Tea States: Assam, West Bengal, Tamil Nadu, Kerala, Karnataka, Himachal (Kangra), Tripura, plus smaller ones.",
+  "approach": "With 'generally known' per the official list, include minor producers.",
+  "tip": "Kangra tea has a GI. Tripura is a notable NE tea State."}
+},
+"ECO-U7-009": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap. Sugarcane is the classic water guzzler.",
+  "concept": "Water need: sugarcane (1800-2500 mm), rice. Millets and pulses are water-efficient.",
+  "approach": "Rank crops by water need.",
+  "tip": "Water footprint debates focus on sugarcane in Maharashtra."}
+},
+"ECO-U7-010": {
+ "fix": {"stem": "How is permaculture farming different from conventional chemical farming?\n1. Permaculture farming discourages monocultural practices but in conventional chemical farming, monoculture practices are pre-dominant.\n2. Conventional chemical farming can cause increase in soil salinity but the occurrence of such phenomenon is not observed in permaculture farming.\n3. Conventional chemical farming is easily possible in semi-arid regions but permaculture farming is not so easily possible in such regions.\n4. Practice of mulching is very important in permaculture farming but not necessarily so in conventional chemical farming.\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3 reverses reality. Permaculture is especially suited to semi-arid, degraded land (water harvesting, mulching).",
+  "concept": "Permaculture: polyculture, closed nutrient cycles, mulching, water harvesting.",
+  "approach": "Ask where permaculture is promoted. Drylands.",
+  "tip": "Same family: zero budget natural farming, conservation agriculture."}
+},
+"ECO-U7-011": {
+ "fix": {"stem": "What is/are the advantage/advantages of zero tillage in agriculture?\n1. Sowing of wheat is possible without burning the residue of previous crop.\n2. Without the need for nursery of rice saplings, direct planting of paddy seeds in the wet soil is possible.\n3. Carbon sequestration in the soil is possible.\nSelect the correct answer using the code given below:", "theme": "Irrigation, Soil & Water Management"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 (direct seeded rice) seems a different technique, but zero tillage enables DSR without a nursery.",
+  "concept": "Zero tillage (Happy Seeder): sowing into residue, less stubble burning, soil carbon, moisture.",
+  "approach": "Link to the stubble-burning context in Punjab.",
+  "tip": "Happy Seeder and Super SMS are key machines."}
+},
+"ECO-U7-012": {
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 2 tempts because fertigation sounds universal. Rock phosphate is insoluble, so it can't be applied through drip water.",
+  "concept": "Fertigation: soluble fertilisers through irrigation. Precise, less leaching, and pH control possible.",
+  "approach": "Solubility test: anything insoluble can't be fertigated.",
+  "tip": "Water-soluble fertilisers (NPK 19:19:19) are used for fertigation."}
+},
+"ECO-U7-013": {
+ "fix": {"stem": "In the context of India, which of the following is/are considered to be practice(s) of eco-friendly agriculture?\n1. Crop diversification\n2. Legume intensification\n3. Tensiometer use\n4. Vertical farming\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Vertical farming (4) sounds very green, but it's energy-intensive (artificial light, climate control) and not counted among eco-friendly practices in the key. Tensiometers (3) are obscure but help optimise irrigation.",
+  "concept": "Eco-friendly: diversification, legumes (nitrogen fixation), precision water use.",
+  "approach": "Don't assume 'modern = eco'. Check resource use.",
+  "tip": "A designed counter-intuitive item."}
+},
+"ECO-U7-014": {
+ "fix": {"theme": "Irrigation, Soil & Water Management"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1: P&K fertilisers are decontrolled (NBS, 2010), so 'market-driven' feels partly true. Urea MRP is still fixed by government, and NBS also influences prices, so 'not administered' is false.",
+  "concept": "Urea MRP is fixed (₹242/45 kg bag). Ammonia comes from natural gas, and sulphur from refineries.",
+  "approach": "One administered product (urea) falsifies 'not administered'.",
+  "tip": "Neem-coated urea and nano-urea are recent policy hooks."}
+},
+"ECO-U7-015": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Gram (chickpea) accounts for nearly half of pulse production, not green gram (2). Rabi pulses grew faster (chickpea expansion), so 3 is reversed.",
+  "concept": "Pulses: chickpea about 45-50%, tur, urad, moong, lentil. Urad is grown in both seasons.",
+  "approach": "Know the leading pulse: chana.",
+  "tip": "India is the largest producer, consumer and importer of pulses."}
+},
+"ECO-U7-016": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds", "options": {"d": "Tea"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Sugarcane is also subtropical and frost-sensitive. '210 frost-free days' and '50-100 cm rainfall' are cotton's textbook conditions.",
+  "concept": "Cotton: 21-30°C, 210 frost-free days, 50-100 cm rain, black soil.",
+  "approach": "Match the exact numbers from NCERT.",
+  "tip": "Learn the crop-climate cards (rice, wheat, cotton, jute, tea, coffee, sugarcane)."}
+},
+"ECO-U7-017": {
+ "fix": {"stem": "In India, which of the following can be considered as public investment in agriculture?\n1. Fixing Minimum Support Price for agricultural produce of all crops\n2. Computerization of Primary Agricultural Credit Societies\n3. Social Capital development\n4. Free electricity supply to farmers\n5. Waiver of agricultural loans by the banking system\n6. Setting up of cold storage facilities by the governments\nSelect the correct answer using the code given below."},
+ "analysis": {"difficulty": "Medium",
+  "trap": "MSP, free power and loan waivers are public expenditure on farmers, but they're subsidies or transfers, not investment (asset creation).",
+  "concept": "Investment builds capital: infrastructure (cold storage), institutions (PACS computerisation), social capital.",
+  "approach": "Ask whether it creates a durable asset.",
+  "tip": "Subsidy vs investment is a key Economic Survey theme."}
+},
+"ECO-U7-018": {"fix": {"drop": true}},
+"ECO-U7-019": {
+ "fix": {"theme": "Agri Credit, Insurance & Schemes", "stem": "Under the Kisan Credit Card scheme, short-term credit support is given to farmers for which of the following purposes?\n1. Working capital for maintenance of farm assets\n2. Purchase of combine harvesters, tractors and mini trucks\n3. Consumption requirements of farm households\n4. Post-harvest expenses\n5. Construction of family house and setting up of village cold storage facility\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Tractors and cold storage (2, 5) are farm-related but are investment credit (term loans), not short-term KCC credit.",
+  "concept": "KCC short-term: crop cultivation, post-harvest, consumption, working capital. Since 2018 it also covers animal husbandry and fisheries.",
+  "approach": "Short-term = seasonal and recurring.",
+  "tip": "KCC interest subvention gives an effective 4% with prompt repayment."}
+},
+"ECO-U7-020": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Both statements use absolutes ('unlimited', 'never rise'). Procurement is limited (wheat and rice mostly, a 25% cap for pulses and oilseeds under PM-AASHA), and market prices often exceed MSP.",
+  "concept": "MSP is a floor, not a ceiling. Effective procurement covers a few crops in a few States.",
+  "approach": "Strike out the absolutes.",
+  "tip": "MSP legal-guarantee debates (2020-21 farm protests)."}
+},
+"ECO-U7-021": {
+ "fix": {"theme": "Food Security, PDS & Food Processing"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(d) 'godown charges' is a subset of distribution costs. The full formula includes distribution costs (freight, storage, handling).",
+  "concept": "Economic cost = acquisition cost (MSP + bonus + procurement incidentals) + distribution cost.",
+  "approach": "Choose the comprehensive option.",
+  "tip": "FCI's economic cost for wheat is about ₹2,700/qtl, versus the central issue price (free under PMGKAY)."}
+},
+"ECO-U7-022": {
+ "fix": {"theme": "Foreign Trade, FDI & Trade Policy"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Pulses imports are big and newsworthy, but edible oil (palm, soy, sunflower) is the largest agri import.",
+  "concept": "India imports about 60% of its edible oil, a $15-20 billion bill. National Mission on Edible Oils (2021).",
+  "approach": "Recall the import bill ranking.",
+  "tip": "Same theme as ECO-U7-026."}
+},
+"ECO-U7-023": {
+ "fix": {"theme": "Foreign Trade, FDI & Trade Policy"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Vietnam and Thailand are known rice exporters. India has been number one since 2012 (about 40% of world trade).",
+  "concept": "India: the largest rice exporter, especially basmati and non-basmati.",
+  "approach": "Recall.",
+  "tip": "The 2023 export ban on non-basmati white rice shook world markets."}
+},
+"ECO-U7-024": {
+ "fix": {"stem": "With reference to the cultivation of Kharif crops in India in the last five years, consider the following statements:\n1. Area under rice cultivation is the highest.\n2. Area under the cultivation of jowar is more than that of oilseeds.\n3. Area of cotton cultivation is more than that of sugarcane.\n4. Area under sugarcane cultivation has steadily decreased.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Jowar was historically a big kharif crop, but oilseeds (soybean, groundnut) now cover far more area. 'Steadily decreased' (4) is a trend absolute.",
+  "concept": "Kharif area: rice about 40 Mha, oilseeds about 18 Mha, cotton about 12 Mha, jowar about 2-3 Mha, sugarcane about 5 Mha.",
+  "approach": "Know the rough area magnitudes.",
+  "tip": "Trend absolutes again."}
+},
+"ECO-U7-025": {
+ "fix": {"stem": "Consider the following:\n1. Areca nut\n2. Barley\n3. Coffee\n4. Finger millet\n5. Groundnut\n6. Sesamum\n7. Turmeric\nThe Cabinet Committee on Economic Affairs has announced the Minimum Support Price for which of the above?", "options": {"c": "1, 3, 4, 5 and 6 only"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Coffee, areca nut and turmeric are major commercial crops, so they seem MSP-worthy. None is on the 22-crop MSP list.",
+  "concept": "MSP: cereals, pulses, oilseeds, copra, jute, cotton. Not spices, plantation crops or horticulture.",
+  "approach": "Plantation and spice crops aren't on the MSP list.",
+  "tip": "Same list as ECO-U7-006."}
+},
+"ECO-U7-026": {
+ "fix": {"theme": "Foreign Trade, FDI & Trade Policy"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2's 'does not impose any customs duty on all' is a double absolute. Duties are varied often to manage prices.",
+  "concept": "Edible oil imports (about 14-15 MT) exceed domestic production (about 10-11 MT).",
+  "approach": "Strike out the absolute.",
+  "tip": "Duty swings on palm oil are a frequent current affair."}
+},
+"ECO-U7-027": {
+ "fix": {"stem": "With reference to organic farming in India, consider the following statements:\n1. 'The National Programme for Organic Production' (NPOP) is operated under the guidelines and directions of the Union Ministry of Rural Development.\n2. 'The Agricultural and Processed Food Products Export Development Authority' (APEDA) functions as the Secretariat for the implementation of NPOP.\n3. Sikkim has become India's first fully organic State.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 1 names the wrong ministry. NPOP is under the Ministry of Commerce (export-oriented certification), consistent with APEDA's role.",
+  "concept": "NPOP (2001): organic certification for exports. PGS-India: domestic participatory certification. Sikkim went fully organic in 2016.",
+  "approach": "If APEDA (Commerce) is the secretariat, the parent ministry must be Commerce.",
+  "tip": "Linked statements: one's truth fixes the other."}
+},
+"ECO-U7-028": {
+ "fix": {"stem": "In the context of the circumstances in Indian agriculture, the concept of 'Conservation Agriculture' assumes significance. Which of the following fall under the Conservation Agriculture?\n1. Avoiding the monoculture practices\n2. Adopting minimum tillage\n3. Avoiding the cultivation of plantation crops\n4. Using crop residues to cover soil surface\n5. Adopting spatial and temporal crop sequencing/crop rotations\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "'Avoiding monoculture' (1) sounds core to conservation agriculture, but the three FAO principles are minimal soil disturbance, permanent soil cover and crop rotation. 'Avoiding plantation crops' (3) is invented.",
+  "concept": "FAO CA principles: minimum tillage, residue cover, rotation or diversification.",
+  "approach": "Map each item to the three principles.",
+  "tip": "Rotation (5) covers diversity, so 'avoid monoculture' isn't separately listed."}
+},
+"ECO-U7-029": {
+ "fix": {"theme": "Irrigation, Soil & Water Management"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Gypsum (2) seems like a soil chemistry fix unrelated to water. In sodic soils it improves infiltration, so it does conserve water.",
+  "concept": "Water conservation: zero tillage, mulching and residue retention, gypsum for sodic soils.",
+  "approach": "Ask whether it improves infiltration or reduces evaporation.",
+  "tip": "Gypsum reclaims alkaline (sodic) soils."}
+},
+"ECO-U7-030": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap. Both describe e-NAM.",
+  "concept": "e-NAM (2016): an electronic trading portal linking APMCs. 1,400+ mandis.",
+  "approach": "Recall.",
+  "tip": "e-NAM needs State APMC reforms to work well."}
+},
+"ECO-U7-031": {
+ "fix": {"theme": "Agri Credit, Insurance & Schemes", "stem": "With reference to 'Initiative for Nutritional Security through Intensive Millets Promotion', which of the following statements is/are correct?\n1. This initiative aims to demonstrate the improved production and post-harvest technologies, and to demonstrate value addition techniques, in an integrated manner, with cluster approach.\n2. Poor, small, marginal and tribal farmers have larger stake in this scheme.\n3. An important objective of the scheme is to encourage farmers of commercial crops to shift to millet cultivation by offering them free kits of critical inputs of nutrients and micro-irrigation equipment.\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3 invents a crop-switching inducement with free kits. INSIMP focuses on millet growers.",
+  "concept": "INSIMP (2011, RKVY): technology demonstration, value addition, clusters.",
+  "approach": "Watch inducement claims ('free kits to shift') not in the scheme's objectives.",
+  "tip": "2023 was the International Year of Millets (India-led)."}
+},
+"ECO-U7-032": {
+ "options": {},
+ "fix": {"options": {"a": "labour-augmenting technological progress", "b": "capital-augmenting technological progress", "c": "capital-reducing technological progress"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "A better plough makes the farmer more productive, so 'labour-augmenting' tempts. The improvement is in the capital good itself (a steel plough lasts longer and works better).",
+  "concept": "Capital-augmenting progress raises the productivity of capital. Labour-augmenting progress raises the productivity of labour.",
+  "approach": "Ask what was improved: the tool (capital).",
+  "tip": "Theory question from the growth-models chapter."}
+},
+"ECO-U7-033": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "CACP (b) recommends; the CCEA approves. Approval vs recommendation is the trap.",
+  "concept": "FRP (since 2009) under the Sugarcane (Control) Order. States may set a higher SAP.",
+  "approach": "Separate recommend from approve.",
+  "tip": "Same distinction for MSP: CACP recommends, CCEA approves."}
+},
+"ECO-U7-034": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "The Essential Commodities Act regulates stocks and prices, not markets.",
+  "concept": "Agricultural marketing is a State subject: State APMC Acts.",
+  "approach": "Markets = State APMC.",
+  "tip": "The Model APLM Act 2017 and the repealed 2020 farm laws are the context."}
+},
+"ECO-U7-035": {
+ "fix": {"stem": "Consider the following statements:\n1. The Accelerated Irrigation Benefits Programme was launched during 1996-97 to provide loan assistance to poor farmers.\n2. The Command Area Development Programme was launched in 1974-75 for the development of water-use efficiency.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "AIBP's year is right but the beneficiary is wrong: it gave central loan assistance to States for irrigation projects, not to farmers.",
+  "concept": "AIBP (1996-97) is now under PMKSY. CADP (1974-75) closes the gap between irrigation potential created and utilised.",
+  "approach": "Check the beneficiary.",
+  "tip": "PMKSY (2015): 'Har Khet Ko Pani', 'More crop per drop'."}
+},
+"ECO-U7-036": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(a) and (c) are restrictive or exclusive versions.",
+  "concept": "Seed Village: training farmers to produce quality seed locally, which raises the seed replacement rate.",
+  "approach": "Choose the participatory and quality option.",
+  "tip": "Related: ECO-U7-040 (seed replacement rate)."}
+},
+"ECO-U7-037": {
+ "fix": {"stem": "What are the significances of a practical approach to sugarcane production known as 'Sustainable Sugarcane Initiative'?\n1. Seed cost is very low in this compared to the conventional method of cultivation.\n2. Drip irrigation can be practised very effectively in this.\n3. There is no application of chemical/inorganic fertilizers at all in this.\n4. The scope for intercropping is more in this compared to the conventional method of cultivation.\nSelect the correct answer using the code given below:"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 3's 'no… at all' absolute. SSI optimises fertiliser use; it doesn't ban it.",
+  "concept": "SSI: single-bud chips, nursery raising, wide spacing, drip, intercropping.",
+  "approach": "Strike out the absolute.",
+  "tip": "SSI is analogous to SRI for rice."}
+},
+"ECO-U7-038": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "No trap. All are real maize uses.",
+  "concept": "Maize: food, feed, starch, ethanol, oil, liquor.",
+  "approach": "With 'can be used', broad uses count.",
+  "tip": "Maize ethanol demand rose with E20."}
+},
+"ECO-U7-039": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds", "options": {"c": "The leaf extract of this plant has the properties of antihistamines"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Biodiesel and bioplastics (a, d) sound like modern uses. Guar gum's boom came from US shale fracking demand (2012).",
+  "concept": "Guar: Rajasthan produces about 80%. Guar gum is a thickener (fracking fluids, food).",
+  "approach": "Recall the 2012 'guar boom' news.",
+  "tip": "Example of a demand-shock crop."}
+},
+"ECO-U7-040": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds"},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Statement 1 ('no National Seeds Policy') is false (Seeds Policy 2002). Statement 2 is an absolute ('no private participation'), while private firms dominate vegetable seeds.",
+  "concept": "The constraint is a demand-supply gap in quality seeds for low-value, high-volume crops (cereals, pulses).",
+  "approach": "Absolutes 1 and 2 fall, which leaves 3.",
+  "tip": "SRR targets: 33% for self-pollinated, 100% for hybrids."}
+},
+"ECO-U7-041": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Linking perennial and seasonal rivers (2) describes the inter-linking of rivers, not watershed development.",
+  "concept": "IWDP: soil and water conservation, groundwater recharge, vegetation regeneration (now WDC-PMKSY).",
+  "approach": "Watershed = local scale, so river-linking is out.",
+  "tip": "Ridge-to-valley approach."}
+},
+"ECO-U7-042": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds", "stem": "Consider the following pairs:\nRegion — Well-known for the production of\n1. Kinnaur — Areca nut\n2. Mewat — Mango\n3. Coromandel — Soya bean\nWhich of the above pairs is/are correctly matched?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Every pair puts a real crop with a real region, just the wrong ones. Kinnaur is apples, Mewat mustard and pulses, Coromandel rice and coconut.",
+  "concept": "Areca: Karnataka and Kerala. Soybean: MP and Maharashtra (Malwa). Mango: UP, AP.",
+  "approach": "Know each region's signature crop.",
+  "tip": "'None' is correct when all pairs are shuffled."}
+},
+"ECO-U7-043": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Wheat (4) is rabi.",
+  "concept": "Kharif: rice, cotton, groundnut, maize, soybean. Rabi: wheat, gram, mustard, barley.",
+  "approach": "Recall the seasons.",
+  "tip": "Zaid: watermelon, cucumber, moong."}
+},
+"ECO-U7-044": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Groundnut might seem irrigated, but about 80% is rainfed kharif.",
+  "concept": "Rainfed: millets, pulses, oilseeds (groundnut, sesamum).",
+  "approach": "Dryland crops = rainfed.",
+  "tip": "About 50% of India's net sown area is rainfed."}
+},
+"ECO-U7-045": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Pigeon pea (tur) is a long-duration woody pulse, poorly suited to green manure or fodder.",
+  "concept": "Cowpea and moong: pulse, fodder and green manure (short-duration).",
+  "approach": "Short-duration legumes suit green manuring.",
+  "tip": "Dhaincha and sunhemp are classic green manures."}
+},
+"ECO-U7-046": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "(b) describes mixed cropping or intercropping. Mixed farming = crops + livestock.",
+  "concept": "Mixed farming integrates crops and animals.",
+  "approach": "Separate mixed farming from mixed cropping.",
+  "tip": "A classic terminology confusion."}
+},
+"ECO-U7-047": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Other options are drier and hotter plains.",
+  "concept": "Arunachal: about 600 orchid species, a humid subtropical climate. Orchid centre at Tipi.",
+  "approach": "Orchids need humidity and moderate temperature, which means NE hills.",
+  "tip": "Sikkim and Arunachal are orchid hotspots."}
+},
+"ECO-U7-048": {
+ "fix": {"theme": "Irrigation, Soil & Water Management"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(c) and (d) describe waterlogging, often linked to salinisation but a different process.",
+  "concept": "Salt accumulation destroys soil structure (sodicity), making soils impermeable and less productive.",
+  "approach": "Salt → soil structure → impermeability.",
+  "tip": "Reclamation: gypsum (see ECO-U7-029)."}
+},
+"ECO-U7-049": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Cotton and wheat prefer drier or cooler conditions.",
+  "concept": "Lower Gangetic plain (West Bengal): rice and jute.",
+  "approach": "Humid + hot = rice and jute.",
+  "tip": "West Bengal is the top jute producer."}
+},
+"ECO-U7-050": {
+ "fix": {"stem": "A state in India has the following characteristics:\n1. Its northern part is arid and semi-arid.\n2. Its central part produces cotton.\n3. Cultivation of cash crops is predominant over food crops.\nWhich one of the following states has all of the above characteristics?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Karnataka and AP also grow cotton. Only Gujarat has the arid north (Kutch and Thar fringes) and cash-crop dominance.",
+  "concept": "Gujarat: cotton, groundnut, castor. The north is arid.",
+  "approach": "Use all three clues together.",
+  "tip": "Multi-clue identification questions."}
+},
+"ECO-U7-051": {
+ "fix": {"theme": "Land Reforms & Land Holdings", "stem": "The approximate representation of land use classification in India is—", "options": {"a": "Net area sown 25%; forests 33%; other areas 42%", "b": "Net area sown 58%; forests 17%; other areas 25%", "c": "Net area sown 43%; forests 29%; other areas 28%", "d": "Net area sown 47%; forests 23%; other areas 30%"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "(a) uses the 33% forest target of the National Forest Policy, which is a goal, not reality.",
+  "concept": "Land use: net sown area about 43-47%, forests about 22-23% (recorded).",
+  "approach": "Know the net sown area is under half and forests about 23%.",
+  "tip": "The 33% forest target confusion is common."}
+},
+"ECO-U7-052": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Cotton and tobacco need drier conditions. Mustard is a rabi crop of cooler plains.",
+  "concept": "Black pepper: Western Ghats, hot and humid, 150-250 cm rain, hill slopes.",
+  "approach": "Match the climate card.",
+  "tip": "Kerala is the pepper leader."}
+},
+"ECO-U7-053": {
+ "fix": {"stem": "Though coffee and tea both are cultivated on hill slopes, there is some difference between them regarding their cultivation. In this context, consider the following statements:\n1. Coffee plant requires a hot and humid climate of tropical areas whereas tea can be cultivated in both tropical and subtropical areas.\n2. Coffee is propagated by seeds but tea is propagated by stem cuttings only.\nWhich of the statements given above is/are correct?"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "'Only' in statement 2. Tea is propagated by both seeds and cuttings (clonal).",
+  "concept": "Tea: tropical and subtropical. Coffee: tropical.",
+  "approach": "Spot 'only'.",
+  "tip": "Darjeeling uses both seed and clonal bushes."}
+},
+"ECO-U7-054": {
+ "fix": {"theme": "Irrigation, Soil & Water Management"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Alaknanda is the other Ganga headstream.",
+  "concept": "Tehri Dam is on the Bhagirathi (Uttarakhand).",
+  "approach": "Recall.",
+  "tip": "Bhagirathi + Alaknanda meet at Devprayag to form the Ganga."}
+},
+"ECO-U7-055": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "A swap: Chikmagalur is coffee and Mandya is sugar.",
+  "concept": "Chikmagalur is the birthplace of Indian coffee (Baba Budan). Mandya is the 'Sugar City'.",
+  "approach": "Spot the swap.",
+  "tip": "Same swap pattern as ECO-U7-042."}
+},
+"ECO-U7-056": {
+ "fix": {"theme": "Irrigation, Soil & Water Management"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Tapi and Chambal are nearby MP rivers.",
+  "concept": "Omkareshwar is on the Narmada (MP), with a floating solar plant now.",
+  "approach": "Recall.",
+  "tip": "Narmada projects: Sardar Sarovar, Indira Sagar, Omkareshwar."}
+},
+"ECO-U7-057": {
+ "fix": {"theme": "Infrastructure, Energy & Transport"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap.",
+  "concept": "Tapovan-Vishnugad is on the Dhauliganga, Chamoli (damaged in the 2021 flood).",
+  "approach": "Recall.",
+  "tip": "The 2021 Chamoli disaster is the news link."}
+},
+"ECO-U7-058": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Mexico (b) is where Borlaug developed HYV wheat (CIMMYT).",
+  "concept": "Borlaug: American, Nobel Peace Prize 1970.",
+  "approach": "Separate nationality from work location.",
+  "tip": "M.S. Swaminathan was India's Green Revolution leader."}
+},
+"ECO-U7-059": {
+ "fix": {"stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:\nList-I (Board)\nA. Coffee Board\nB. Rubber Board\nC. Tea Board\nD. Tobacco Board\nList-II (Headquarters)\n1. Bengaluru\n2. Guntur\n3. Kottayam\n4. Kolkata\nCode: A B C D", "options": {"a": "2 4 3 1", "b": "1 3 4 2", "c": "2 3 4 1", "d": "1 4 3 2"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No major trap. Each board sits in its main growing State.",
+  "concept": "Coffee: Bengaluru. Rubber: Kottayam. Tea: Kolkata. Tobacco: Guntur. Spices: Kochi.",
+  "approach": "Lock Coffee = Bengaluru (1), which leaves (b) or (d).",
+  "tip": "Same HQ facts as ECO-U8-005 (Tea Board)."}
+},
+"ECO-U7-060": {
+ "fix": {"theme": "Irrigation, Soil & Water Management"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap.",
+  "concept": "Chambal project: Gandhi Sagar, Rana Pratap Sagar, Jawahar Sagar, Kota barrage.",
+  "approach": "Recall.",
+  "tip": "MP-Rajasthan joint project."}
+},
+"ECO-U7-061": {
+ "fix": {"stem": "Consider the following statements:\n1. Molasses is a by-product of the sugar production process.\n2. Bagasse obtained from sugar mills is used as a fuel in the boilers to generate steam in sugar factories.\n3. Sugar can only be produced from sugarcane as the raw material.\nWhich of these statements is/are correct?"},
+ "analysis": {"difficulty": "Easy",
+  "trap": "'Only from sugarcane' (3). Sugar beet produces about 20% of world sugar.",
+  "concept": "Sugar by-products: molasses (ethanol), bagasse (fuel, paper), press mud.",
+  "approach": "Spot 'only'.",
+  "tip": "B-heavy molasses for ethanol is a current policy topic."}
+},
+"ECO-U7-062": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Statement 2 sounds like an exaggerated national claim, but it's true: India developed the first cotton hybrid (H-4, 1970, C.T. Patel).",
+  "concept": "India is the home of cotton (Mohenjo-daro finds). First commercial hybrid: H-4.",
+  "approach": "Recall.",
+  "tip": "Bt cotton (2002) is India's only approved GM crop."}
+},
+"ECO-U7-063": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "R is false: the west coast gets more rainfall (Western Ghats orographic rain). The east produces more rice because of large deltas and irrigation.",
+  "concept": "East coast rice comes from the Godavari, Krishna, Kaveri and Mahanadi deltas.",
+  "approach": "Rainfall comparison: west coast > east coast.",
+  "tip": "The Tamil Nadu coast gets NE monsoon rain (Oct-Dec)."}
+},
+"ECO-U7-064": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "Maharashtra (a) sometimes leads in sugar output, but UP leads in cane production.",
+  "concept": "Cane: UP > Maharashtra > Karnataka > TN (TN was 3rd in 2000).",
+  "approach": "Cane vs sugar distinction.",
+  "tip": "Maharashtra has higher recovery (sugar per tonne of cane)."}
+},
+"ECO-U7-065": {
+ "fix": {"stem": "Which one of the following organisms can serve as a biofertilizer for rice crops?", "options": {"a": "Blue-green algae"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Rhizobium (b) is the famous biofertiliser, but for legumes, not rice.",
+  "concept": "Rice: BGA/cyanobacteria and Azolla-Anabaena. Legumes: Rhizobium.",
+  "approach": "Match the biofertiliser to the crop.",
+  "tip": "Azolla is a rice paddy companion."}
+},
+"ECO-U7-066": {
+ "fix": {"stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:\nList-I (Crops)\nA. Cotton\nB. Flax\nC. Sugarbeet\nD. Jute\nList-II (Geographical condition)\n1. Rainfall 1000-1500 mm; Temperature 40°-60°C\n2. Rainfall 1500-2000 mm; Temperature 25°-35°C\n3. Rainfall 600-800 mm; Temperature 5°-18°C\n4. Rainfall 500-1000 mm; Temperature 18°-22°C\n5. Rainfall 500-600 mm; Temperature 18°-22°C\nCode: A B C D", "options": {"a": "1 3 4 2", "b": "2 3 5 4", "c": "4 5 2 1", "d": "4 3 5 2"}},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Option 1 (40-60°C) is impossible for any crop, a decoy. Jute needs the wettest conditions (2).",
+  "concept": "Jute: hot and very wet. Flax: cool (temperate). Cotton: moderate rain, warm.",
+  "approach": "Lock Jute = 2 (wettest). That leaves (a) or (d). Cotton needs warmth (4), so (d).",
+  "tip": "Start with the extreme crop."}
+},
+"ECO-U7-067": {
+ "fix": {"theme": "Animal Husbandry, Fisheries & Allied"},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Assam (muga, eri) is the famous NE silk State. Oak tasar is Manipur's.",
+  "concept": "Silk types: mulberry (Karnataka), tasar (Jharkhand), oak tasar (Manipur), muga (Assam), eri (Assam/NE).",
+  "approach": "Silk-type → State map.",
+  "tip": "Muga silk is unique to Assam (GI)."}
+},
+"ECO-U7-068": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Maize, sorghum and soybean are direct-sown.",
+  "concept": "Transplanted crops: rice, onion, tomato, chilli, brinjal.",
+  "approach": "Nursery-raised vegetables are transplanted.",
+  "tip": "DSR (direct seeded rice) avoids transplanting."}
+},
+"ECO-U7-069": {
+ "fix": {"stem": "Match List-I with List-II and select the correct answer using the codes given below the lists:\nList-I (Crops)\nA. Barley\nB. Rice\nC. Millets\nD. Tea\nList-II (Geographical condition)\n1. Hot and dry climate with poor soil\n2. Cool climate with poorer soil\n3. Warm and moist climate with high altitude\n4. Hot and moist climate with rich soil\nCode: A B C D", "options": {"a": "2 4 1 3", "b": "3 4 1 2", "c": "2 1 4 3", "d": "3 2 4 1"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "No deep trap. Climate cards.",
+  "concept": "Barley: cool and poor soils. Rice: hot and wet, rich soil. Millets: hot and dry. Tea: warm, moist, hilly.",
+  "approach": "Tea = high altitude (3), which leaves (a) or (c). Rice = hot and moist (4), so (a).",
+  "tip": "Same card set as ECO-U7-016."}
+},
+"ECO-U7-070": {"fix": {"drop": true}},
+"ECO-U7-071": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap.",
+  "concept": "Wheat: 10-25°C, 50-75 cm rain, a cool growing season.",
+  "approach": "Wheat = moderate.",
+  "tip": "Terminal heat stress threatens wheat (March heatwaves)."}
+},
+"ECO-U7-072": {
+ "fix": {"options": {"a": "North-Western India and Gangetic West Bengal", "b": "North-Western and Western India", "c": "Western and Southern India", "d": "Plains of Northern India"}},
+ "analysis": {"difficulty": "Easy",
+  "trap": "Southern India (c) has some cotton, but the bulk is Gujarat, Maharashtra and Punjab-Haryana.",
+  "concept": "Cotton belts: Gujarat, Maharashtra, Telangana, Punjab-Haryana-Rajasthan.",
+  "approach": "Recall the leaders.",
+  "tip": "Gujarat and Maharashtra together make up about 50%."}
+},
+"ECO-U7-073": {"fix": {"drop": true}},
+"ECO-U7-074": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "No real trap.",
+  "concept": "Rice: above 25°C, above 100 cm rain.",
+  "approach": "Climate card.",
+  "tip": "Same card as ECO-U7-049."}
+},
+"ECO-U7-075": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds", "stem": "Correctly match List-I with List-II and select the correct answer using the codes given below the lists:\nList-I (Crops)\nA. Rice\nB. Wheat\nC. Sugarcane\nD. Gram\nList-II (Crop destroying creatures)\n1. Aphid\n2. Ghundi Bug\n3. Oily Shearing Grasshopper\n4. Top shoot borer moth\n5. Bollworm\nCode: A B C D", "options": {"a": "2 3 4 5", "b": "3 1 2 4", "c": "2 1 4 5", "d": "5 4 1 3"}},
+ "analysis": {"difficulty": "Hard",
+  "trap": "Bollworm sounds cotton-specific, but the gram pod borer is Helicoverpa armigera, a bollworm.",
+  "concept": "Rice: gundhi bug. Wheat: aphid. Sugarcane: top shoot borer. Gram: pod borer (bollworm).",
+  "approach": "Lock Sugarcane = top shoot borer (4), which leaves (a) or (c). Wheat = aphid (1), so (c).",
+  "tip": "Helicoverpa is the main pest in both gram and cotton."}
+},
+"ECO-U7-076": {
+ "analysis": {"difficulty": "Easy",
+  "trap": "Beetal (d) is also a high-milk breed (Punjab).",
+  "concept": "Jamunapari (UP): the highest milk yield and the 'Queen of goats'.",
+  "approach": "Recall.",
+  "tip": "Black Bengal is a meat and skin breed."}
+},
+"ECO-U7-077": {
+ "analysis": {"difficulty": "Medium",
+  "trap": "High temperature (d) seems harmful, but cool, dry weather during ripening increases sucrose. Frost damages cane and cuts sucrose.",
+  "concept": "Sucrose accumulation needs cool, dry ripening. Frost inverts sucrose.",
+  "approach": "Frost is the main enemy of ripening cane.",
+  "tip": "North Indian cane has lower recovery partly because of frost."}
+},
+"ECO-U7-078": {
+ "fix": {"theme": "Crops, Cropping Patterns & Seeds", "options": {"d": "Five plant family"}},
+ "analysis": {"difficulty": "Medium",
+  "trap": "Six different crops seem to need many families. Sweet pea, gram, arhar and French bean are all Fabaceae, so there are three families.",
+  "concept": "Sugarcane: Poaceae. Beetroot: Amaranthaceae. Four legumes: Fabaceae.",
+  "approach": "Group the legumes first.",
+  "tip": "Same family logic as ECO-U7-003."}
+}
+}

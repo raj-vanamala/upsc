@@ -1,0 +1,401 @@
+{
+  "_note": "GS2 question shapes. 'rx' = regexes (case-insensitive) tried on question text in 'order'; first hit wins unless a topic default applies. Headings are the body skeleton. Split = % of words for intro/body/way-forward+conclusion.",
+  "order": [
+    "compare",
+    "legal",
+    "concept",
+    "institution",
+    "evaluate",
+    "measures",
+    "bilateral",
+    "grouping",
+    "impact",
+    "federal",
+    "statement"
+  ],
+  "list": {
+    "compare": {
+      "name": "Compare two systems",
+      "spot": "compare, contrast, distinguish, convergence/divergence, India vs USA/UK/France, 'what can X learn'",
+      "rx": [
+        "compar",
+        "contrast",
+        "distinguish",
+        "converg",
+        "diverg",
+        "can france learn",
+        "india and (the )?(usa|uk|france)",
+        "(usa|uk|france|united states) and india",
+        "how will the role of the two",
+        "two political systems",
+        "(and|with) (that of )?the usa",
+        "over indo-russian"
+      ],
+      "headings": [
+        "Basis of the provision in each system (one line each)",
+        "Comparison TABLE: 4-6 rows (basis | India | other)",
+        "Similarities / convergence",
+        "Why India differs (context: diversity, parliamentary form, history)",
+        "Lessons each can take"
+      ],
+      "tip": "Draw a table. It saves 60-80 words and examiners read it in seconds. End with a lesson, not a verdict on which is better.",
+      "split": [
+        10,
+        75,
+        15
+      ]
+    },
+    "legal": {
+      "name": "Legal provision / procedure",
+      "spot": "grounds, procedure, conditions, 'under what circumstances', 'what remedy', salient features of an Act or Amendment",
+      "rx": [
+        "grounds",
+        "procedure",
+        "under what circumstances",
+        "remed",
+        "salient features",
+        "essential conditions",
+        "enumerate the occasions",
+        "how is the finance commission",
+        "constitutional provisions under which",
+        "aims and objects",
+        "legality of",
+        "what was held in",
+        "steps are required",
+        "major changes brought",
+        "who are entitled",
+        "whether they entertain",
+        "corrupt practices",
+        "procedural",
+        "powers and functions",
+        "nature of .* assembly",
+        "recent changes in the rule"
+      ],
+      "headings": [
+        "Provision: Article / section in one line",
+        "Conditions / procedure / grounds: numbered list",
+        "Consequences or remedy (who decides, appeal path)",
+        "Key case law (2-3 judgments with the one-line holding)",
+        "Issues seen in practice + reform (commission / court suggestion)"
+      ],
+      "tip": "Accuracy is the whole score here. Number the grounds exactly, cite section numbers, and never pad with opinion. Cases carry the marks.",
+      "split": [
+        10,
+        75,
+        15
+      ]
+    },
+    "concept": {
+      "name": "Concept / doctrine + case law",
+      "spot": "'what is meant by', 'explain the concept/doctrine', 'with the help of judicial decisions', 'what do you understand by'",
+      "rx": [
+        "what is meant by",
+        "concept of",
+        "doctrine",
+        "what do you understand",
+        "judicial decisions",
+        "with the help of relevant",
+        "what is a quasi",
+        "case laws",
+        "relevant judgement",
+        "living instrument",
+        "constitutional perspectives"
+      ],
+      "headings": [
+        "Meaning (one crisp definition, ideally a judge's line)",
+        "Constitutional basis (Articles)",
+        "Evolution through cases: a short TIMELINE of 3-5 judgments",
+        "Application today (2-3 recent uses)",
+        "Concerns / criticism (vagueness, overreach)"
+      ],
+      "tip": "A case timeline (year - case - holding) is the best value-add. Close by linking to 'transformative constitutionalism' or 'living document'.",
+      "split": [
+        10,
+        75,
+        15
+      ]
+    },
+    "institution": {
+      "name": "Institution / office role",
+      "spot": "role/position of CAG, AG, Speaker, Governor, VP, ECI, NCW, NHRC, NCBC, NCSC, CCI, Lokpal, Information Commission, PAC, committees",
+      "rx": [
+        "role of the (comptroller|attorney|vice|national commission|election commission|competition|presiding|public accounts|estimates)",
+        "attorney.?general",
+        "comptroller",
+        "\\bcag\\b",
+        "speaker",
+        "governor",
+        "vice.?president",
+        "national commission for",
+        "human rights commission",
+        "\\bnhrc\\b",
+        "information commission",
+        "lokpal",
+        "competition commission",
+        "election commission",
+        "public accounts committee",
+        "estimates committee",
+        "standing committees",
+        "legislative councils",
+        "\\bnalsa\\b",
+        "rajya sabha",
+        "regulatory institutions",
+        "commission for protection of child",
+        "presiding officers",
+        "committee system",
+        "financial committees",
+        "collegium",
+        "tribunals?\b",
+        "cabinet system"
+      ],
+      "headings": [
+        "Constitutional / legal position (Article, appointment, tenure, removal)",
+        "Powers & functions: what it is meant to do",
+        "Contribution: 2-3 concrete examples",
+        "Issues: independence, enforcement, capacity, politicisation",
+        "Reforms: commission / court recommendations"
+      ],
+      "tip": "Use C-P-I-R (Constitutional position, Powers, Issues, Reforms). The independence safeguards (tenure, removal, salary) are a ready mini-list for every body.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    },
+    "evaluate": {
+      "name": "Evaluate a policy / scheme / body",
+      "spot": "evaluate, assess, appraise, 'how far successful', 'success', 'effectiveness of', 'performance'",
+      "rx": [
+        "assess",
+        "apprais",
+        "success",
+        "how far .* (enabled|ensure|improve)",
+        "status of its implementation",
+        "has .* changed the governance",
+        "has the indian governmental system responded",
+        "(?<!critically )evaluat"
+      ],
+      "headings": [
+        "Objectives (what it promised)",
+        "Achievements: 3-4 points, at least 2 with data",
+        "Gaps: design, implementation, exclusion, funding, accountability",
+        "Verdict: partial success, and why"
+      ],
+      "tip": "The examiner wants a judgement. Write 'largely successful in X, but fell short on Y' in the conclusion. Data in the achievements section makes the evaluation credible.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    },
+    "measures": {
+      "name": "Challenges + measures",
+      "spot": "'identify the factors... suggest measures', 'what steps/interventions', 'how can X be strengthened', 'how should India respond'",
+      "rx": [
+        "suggest",
+        "measures",
+        "what steps",
+        "what interventions",
+        "how can",
+        "how should",
+        "remedial",
+        "what can the government do",
+        "hinder",
+        "inadequacies",
+        "constraints",
+        "challenges",
+        "impediments",
+        "factors"
+      ],
+      "headings": [
+        "Context: why it matters (1 data point)",
+        "Challenges / factors grouped into 3 heads (e.g. structural, financial, social)",
+        "Measures mapped 1-to-1 to each challenge",
+        "Good practice / model (state or country)"
+      ],
+      "tip": "Map each measure to its challenge (same order, same heads). Examiners reward that symmetry. Cite one committee for the measures.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    },
+    "bilateral": {
+      "name": "Bilateral / regional relationship",
+      "spot": "India-X relations, importance of a country/region for India, India's role in a neighbour's crisis",
+      "rx": [
+        "india.?s? (relations|ties|influence|role)",
+        "importance of (maldives|.* for india)",
+        "sri lanka",
+        "maldives",
+        "pakistan",
+        "bangladesh",
+        "japan",
+        "israel",
+        "africa",
+        "central asia",
+        "west asia",
+        "middle east",
+        "look east",
+        "gujral",
+        "afghanistan",
+        "diaspora",
+        "south.?east asia",
+        "mausam",
+        "india and china",
+        "bilateral issues",
+        "ties between india and",
+        "india-?\\s?(us|usa|japan|china|russia)\b"
+      ],
+      "headings": [
+        "Significance for India: Political-strategic, Economic, Security, Tech/energy/connectivity, Diaspora/culture",
+        "Recent initiatives (2-3 named projects / agreements)",
+        "Irritants / challenges (incl. China factor)",
+        "Way forward"
+      ],
+      "tip": "Use PESTD for significance. Name projects and agreements (Chabahar, IMEC, Hanimaadhoo). Vague 'cooperation' lines score nothing.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    },
+    "grouping": {
+      "name": "Grouping / international institution",
+      "spot": "UN, UNSC, WTO, WHO, IMF-WB, SCO, BRICS, BIMSTEC, SAARC, Quad, AUKUS, I2U2, NDB-AIIB, IMO, UNESCO, ECOSOC",
+      "rx": [
+        "\\bun\\b",
+        "united nations",
+        "security council",
+        "\\bwto\\b",
+        "\\bwho\\b",
+        "unesco",
+        "ecosoc",
+        "\\bsco\\b",
+        "brics",
+        "bimstec",
+        "saarc",
+        "quad",
+        "aukus",
+        "i2u2",
+        "\\bndb\\b",
+        "aiib",
+        "\\bimo\\b",
+        "world bank",
+        "\\bimf\\b",
+        "nato",
+        "ipmda",
+        "information technology agreements",
+        "doha",
+        "mcbride"
+      ],
+      "headings": [
+        "Mandate & structure (one line)",
+        "Achievements / relevance today",
+        "Limitations: politics, funding, great-power rivalry, consensus deficit",
+        "India's interest & role (what India gains, what India has done)",
+        "Reform agenda"
+      ],
+      "tip": "Always keep an 'India's stand / role' heading even when the question doesn't name India. That is GS2's lens.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    },
+    "impact": {
+      "name": "Global development's impact on India",
+      "spot": "'how will X affect India', 'implications for India', 'transform India's position', BRI/String of Pearls, US-China rivalry",
+      "rx": [
+        "affect",
+        "impact on india",
+        "implications",
+        "transform india",
+        "what difference",
+        "significance for india",
+        "how does it impact",
+        "works well for india",
+        "string of pearls",
+        "belt and road",
+        "existential threat",
+        "waning of globalization",
+        "global order",
+        "oppressed"
+      ],
+      "headings": [
+        "What the development is (2 lines)",
+        "Opportunities for India (PESTD)",
+        "Risks / constraints for India",
+        "India's response: strategic autonomy / multi-alignment, with examples"
+      ],
+      "tip": "Balance gains and risks. Conclude with India's principle: strategic autonomy, multi-alignment, Vasudhaiva Kutumbakam.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    },
+    "federal": {
+      "name": "Centre-State / federal tension",
+      "spot": "federalism, Centre-State, LG vs Delhi govt, CBI consent, centralising tendencies, cooperative/competitive federalism, Art 356",
+      "rx": [
+        "federal",
+        "centre.?state",
+        "union.?state",
+        "lieutenant governor",
+        "lt\\. governor",
+        "\\bcbi\\b",
+        "centralis",
+        "article 356",
+        "state autonomy",
+        "smaller states",
+        "inter.?state water",
+        "decentrali"
+      ],
+      "headings": [
+        "Constitutional design: 'Union of States', strong Centre by design (why)",
+        "Friction areas: Legislative / Administrative / Financial / Institutional with one example each",
+        "Judicial position (Bommai, NCT Delhi, etc.)",
+        "Reform: Sarkaria, Punchhi, ISC, GST Council model"
+      ],
+      "tip": "The L-A-F-I split (Legislative, Administrative, Financial, Institutional) works for almost every federalism question. End with 'cooperative and competitive federalism'.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    },
+    "statement": {
+      "name": "Statement / quote to discuss",
+      "spot": "a quoted claim followed by Discuss / Comment / Do you agree / Critically examine / To what extent",
+      "rx": [
+        ".*"
+      ],
+      "headings": [
+        "Decode the statement: what it claims (1-2 lines)",
+        "Arguments supporting it (4-5 points with examples)",
+        "Arguments against / limits (3-4 points)",
+        "Balanced view: your stance + way forward"
+      ],
+      "tip": "Take a clear position ('largely agree', 'partly true'). Both sides are mandatory. Your stance goes in the conclusion, not the intro.",
+      "split": [
+        10,
+        70,
+        20
+      ]
+    }
+  },
+  "directives": {
+    "Discuss": "Cover several dimensions and both sides. Breadth matters more than depth.",
+    "Explain/Elucidate/Elaborate": "Clarify how and why, with examples. Little criticism needed. Depth over breadth.",
+    "Evaluate/Analyse/Assess": "Judge against objectives. Data plus a clear verdict.",
+    "Critically Examine/Evaluate": "Give positives and negatives, then YOUR balanced judgement. Keep roughly 40 / 40 / 20.",
+    "Examine": "Probe causes, implications and facts in depth. Minimal opinion.",
+    "Comment": "Give a short reasoned opinion. 4-5 strong points plus your stance.",
+    "Justify/Do you agree": "Take a position up front and defend it. Acknowledge the other side briefly.",
+    "Suggest/Highlight": "Spend about half the words on measures or highlights. Keep the background short.",
+    "Define/What is": "Start with an exact definition, then features, then significance.",
+    "Compare/Distinguish": "Use a table, then similarities, differences and a lesson.",
+    "Other": "Read the question's own verbs and answer each part in order."
+  }
+}

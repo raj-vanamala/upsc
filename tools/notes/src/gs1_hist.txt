@@ -1,0 +1,224 @@
+@@ gs1-indian-art-culture-and-heritage | Indian Art, Culture and Heritage | History · Data checked Dec 2026
+syl: Salient aspects of art forms, literature and architecture from ancient to modern times.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Architecture and sculpture | 2026, 2025, 2022, 2020, 2019 | Named monuments, features, influences |
+| Dynasty contributions | 2024 (Pallava, Chola), 2022 (Gupta) | Art, literature, administration |
+| Literature, religion, philosophy | 2021, 2020, 2025 | Texts and ideas |
+| Sources for history | 2026 (Ashoka), 2020 | What they tell and their limits |
+> The most-asked GS1 theme. Always name 4-6 sites or texts.
+## 2 Core concepts
+[Architecture styles]
+- **Nagara** (curvilinear shikhara), **Dravida** (pyramidal vimana, gopuram), **Vesara** (mix)
+- Rock-cut: Barabar → Ajanta → Ellora (Kailasa) → Mamallapuram
+[Sculpture schools]
+- **Gandhara:** Greco-Roman style, grey schist · **Mathura:** indigenous, red sandstone · **Amaravati:** narrative, limestone
+[Harappan]
+- Grid plan, drainage, baked bricks, Great Bath, granaries
+[Medieval]
+- Vijayanagara: tall raya gopurams, kalyana mandapas, yali pillars (Hampi)
+- Akbar: Ibadat Khana, **Sulh-i-kul**, abolition of jizya (1564)
+## 3 Dynasty fact box
+| Dynasty | Quote this |
+| Maurya | Ashokan edicts in Brahmi, Kharosthi, Greek, Aramaic; Sarnath capital |
+| Gupta | Ajanta paintings, Dashavatara temple Deogarh, Kalidasa, Aryabhata |
+| Pallava | Shore Temple, Mamallapuram rathas |
+| Chola | Brihadisvara (Thanjavur), bronze Nataraja, village self-government (Uttaramerur) |
+| Chandella | Khajuraho temples |
+| Pala | Nalanda, Vikramashila, bronzes |
+## 4 Diagram
+flow: Mauryan pillars -> Post-Mauryan schools -> Gupta classicism -> Regional temple styles -> Indo-Islamic synthesis -> Colonial and modern :: Timeline spine for any art answer.
+## 5 Multidimensional analysis
+[Religious]
+- Buddhism, Jainism, Hinduism and Sufi-Bhakti patronage
+[Social]
+- Daily life in sculptures; guilds and craftsmen
+[Political]
+- Temples as statements of royal power
+[Cultural exchange]
+- Central Asian, Persian, Southeast Asian links
+## 6 The core debate: sources as history
+| Value | Limits |
+| Inscriptions give dated, contemporary evidence | Royal self-image |
+| Persian chronicles reflect court spirit | Elite bias |
+## 7 How to end the answer
+- Link to continuity: living traditions, UNESCO sites, conservation (ASI, Adopt a Heritage)
+## 8 Texts to quote
+- Rajatarangini, Megasthenes' Indica, Silappadikaram, Ain-i-Akbari
+## 9 Global view
+- Gandhara and Southeast Asian temples (Angkor, Borobudur)
+## 10 National framework
+- Art 29, 49, 51A(f); AMASR Act 1958
+src: Standard art and culture references; ASI.
+
+@@ gs1-modern-indian-history | Modern Indian History: Colonial Rule and Reform | History · Data checked Dec 2026
+syl: Modern Indian history from about the middle of the eighteenth century.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Socio-religious reform | 2025 (Phule), 2021, 2019, 2017 | Reformer, idea, impact, limits |
+| Colonial economy | 2024, 2022, 2018 | Causal chain with data |
+| Revolts and tribals | 2023, 2019 | Causes and nature |
+| Conquest and 18th century | 2022, 2017 | Why the British won |
+| Education | 2026 (Macaulay) | Intent and effects |
+## 2 Core concepts
+- 18th century: Mughal decline, regional states (Bengal, Awadh, Hyderabad, Maratha, Mysore)
+- **Deindustrialisation:** Lancashire imports, one-way free trade
+- **Drain of wealth:** Naoroji
+- **Macaulay's Minute (1835):** English education, "downward filtration"
+## 3 Fact box
+| Event | Date and point |
+| Plassey, Buxar | 1757, 1764; Diwani 1765 |
+| Sati abolished | 1829 (Bentinck, Rammohun Roy) |
+| Widow Remarriage Act | 1856 (Vidyasagar) |
+| Satyashodhak Samaj | 1873 (Phule) |
+| 1857 | Preceded by Santhal (1855), Kol (1831), Sannyasi revolts |
+## 4 Diagram
+flow: Conquest -> Land revenue systems -> Commercialisation -> Famine and debt -> Revolt and reform -> National consciousness :: Chain of colonial impact.
+## 5 Multidimensional analysis
+[Why Company armies won]
+- Discipline, regular pay, artillery, finance, sepoy recruitment, disunited rivals
+[Famines]
+- Revenue demand, export of grain, laissez-faire, weak relief
+[Tribals]
+- Forest laws, moneylenders, missionaries; Birsa Munda ulgulan (1899-1900)
+[Indentured labour]
+- After abolition of slavery (1833), plantations needed workers
+## 6 The core debate: was reform modernising or colonial?
+| Gains | Limits |
+| Women's rights, reason, education | Urban, upper caste, reliance on colonial law |
+## 7 How to end the answer
+- Link reform to the freedom struggle and constitutional values (equality, dignity)
+## 8 Historians
+- R.C. Dutt, Naoroji (economic critique); Bipan Chandra
+## 9 Global view
+- Industrial Revolution and imperialism as linked processes
+## 10 National framework
+- Legacy in Art 17, 45, 46
+src: NCERT; Bipan Chandra.
+
+@@ gs1-the-freedom-struggle | The Freedom Struggle | History · Data checked Dec 2026
+syl: The Freedom Struggle: its various stages and important contributors from different parts of the country.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Gandhi and mass movements | 2026, 2021, 2018, 2015 | Methods, constructive programme |
+| Moderates and Extremists | 2021, 2017, 2020 | Contribution and limits |
+| Leaders compared | 2016, 2015 | Clear table of differences |
+| Quit India, naval mutiny, partition | 2024, 2019, 2014 | Causes and results |
+| Women and ideologies | 2016, 2020 | Names and roles |
+## 2 Core concepts
+- Phases: Moderate (1885-1905) → Extremist/Swadeshi → Gandhian (1915-47) with revolutionary, socialist, peasant and worker streams
+- Constructive programme: khadi, communal unity, removal of untouchability, basic education
+## 3 Fact box
+| Event | Point |
+| Curzon | Partition of Bengal 1905; Universities Act 1904 |
+| NCM, CDM, QIM | 1920-22, 1930-34, 1942 |
+| Poona Pact | 1932 |
+| RIN revolt | Feb 1946 |
+## 4 Diagram
+flow: Petitions -> Boycott and Swadeshi -> Mass non-cooperation -> Civil disobedience -> Quit India -> Transfer of power :: Widening base and rising demand.
+## 5 Multidimensional analysis
+[Gandhi vs Ambedkar]
+- Both for ending untouchability; differed on caste, electorates, village
+[Gandhi vs Bose]
+- Non-violence vs any means; both wanted freedom
+[Women]
+- Sarojini Naidu, Aruna Asaf Ali, Usha Mehta, Kamaladevi
+[Relevance of Gandhi]
+- Non-violence, trusteeship, decentralisation, ecology
+## 6 The core debate: did the Moderates fail?
+| Failure | Foundation |
+| Narrow base, "mendicancy" | Economic critique, institutions, national identity |
+## 7 How to end the answer
+- Mass participation was the lasting gift: it made universal franchise natural
+## 8 Historians
+- Bipan Chandra, Sumit Sarkar
+## 9 Global view
+- Impact of World Wars; decolonisation; Gandhi's influence on King and Mandela
+## 10 National framework
+- Preamble values from the Karachi Resolution (1931)
+src: NCERT; Bipan Chandra, India's Struggle for Independence.
+
+@@ gs1-post-independence-consolidation | Post-independence Consolidation and Reorganisation | History · Data checked Dec 2026
+syl: Post-independence consolidation and reorganisation within the country.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Linguistic reorganisation | 2026, 2022, 2018, 2016 | History and effect on unity |
+| Integration and early problems | 2025, 2021 | Princely states, refugees |
+| Economy and land | 2026 (planning), 2013 (Bhoodan, Jai Jawan) | Aims and outcomes |
+| 1966, 1971 events | 2013 | Causes and consequences |
+## 2 Core concepts
+- Integration: Patel and V.P. Menon; Instrument of Accession
+- Linguistic States: Potti Sriramulu → Andhra (1953); States Reorganisation Act 1956 (Fazl Ali Commission)
+- Bhoodan (1951, Vinoba Bhave), Gramdan
+## 3 Fact box
+| Item | Point |
+| New states | Maharashtra and Gujarat 1960; Punjab and Haryana 1966; Chhattisgarh, Uttarakhand, Jharkhand 2000; Telangana 2014 |
+| Tashkent | Jan 1966 after 1965 war |
+| 1971 | India's role in creation of Bangladesh: refugees, genocide, security |
+## 4 Diagram
+flow: Partition -> Integration of states -> Constitution -> Linguistic reorganisation -> Planning -> Regional demands :: Sequence of consolidation.
+## 5 Multidimensional analysis
+[Language states: gains]
+- Administration in mother tongue, defused separatism
+[Costs]
+- Border and water disputes, sub-nationalism
+[New states]
+- Better governance vs more fragmentation
+[Planning]
+- Heavy industry; regional imbalance persisted
+## 6 The core debate: did linguistic states strengthen unity?
+| Yes | Concerns |
+| Accommodation made India stable | Nativism, inter-state disputes |
+## 7 How to end the answer
+- Unity through accommodation; Art 3 gives flexibility
+## 8 Committees
+- Dhar Commission, JVP Committee (1948-49), Fazl Ali (1953-55)
+## 9 Global view
+- Compare Sri Lanka (language imposition) and former Yugoslavia
+## 10 National framework
+- Art 1-4, 350A, 371
+src: NCERT; States Reorganisation Commission report.
+
+@@ gs1-world-history | World History from the 18th Century | History · Data checked Dec 2026
+syl: Industrial revolution, world wars, redrawal of national boundaries, colonisation, decolonisation, political philosophies.
+## 1 How UPSC asks it (pattern)
+| Cluster | Years | What it rewards |
+| Revolutions | 2025, 2019, 2013 | Causes and lasting ideas |
+| World wars and Depression | 2024, 2021, 2015, 2013 | Verdict on causation |
+| Industrialisation | 2023, 2015, 2013 | Why England, Japan; railways |
+| Colonisation and decolonisation | 2017, 2016, 2013 | Regional specifics |
+| Cold War era | 2014 | Suez, NEP |
+## 2 Core concepts
+- French Revolution: liberty, equality, fraternity; popular sovereignty
+- American Revolution: "no taxation without representation", anti-mercantilism
+- WWI causes: militarism, alliances, imperialism, nationalism; also balance of power
+- NEP (1921): limited markets in a socialist economy
+## 3 Fact box
+| Event | Date |
+| American, French revolutions | 1776, 1789 |
+| Berlin Conference (Africa) | 1884-85 |
+| Great Depression, New Deal | 1929, 1933 |
+| Suez Crisis | 1956 |
+## 4 Diagram
+flow: Versailles humiliation -> Depression -> Fascism and Nazism -> Appeasement -> World War II :: Challenge to democracy between the wars.
+## 5 Multidimensional analysis
+[England first]
+- Capital, coal and iron, colonies, stable politics, inventions
+[Japan]
+- Meiji state direction, education, late-comer advantage
+[Germany's responsibility]
+- Aggression matters, but treaty, appeasement and rivalry also
+[Africa]
+- Artificial borders, ethnic conflicts
+## 6 The core debate: balance of power and WWI
+| For | Against |
+| Rival alliances, arms race | Imperialism and nationalism were deeper |
+## 7 How to end the answer
+- Draw one present-day link (rights, trade wars, borders)
+## 8 Historians
+- Hobsbawm, A.J.P. Taylor
+## 9 Global view
+- League of Nations → UN
+## 10 National framework
+- Influence on India: Preamble (French ideals), planning (USSR)
+src: Standard world history texts.

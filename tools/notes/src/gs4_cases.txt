@@ -1,0 +1,117 @@
+@@ gs4-case-corruption-conflict-of-interest-and-integrity | Case Studies: Corruption, Conflict of Interest, Integrity | GS4 · Section B
+syl: Case studies on probity.
+## 1 Pattern
+- The largest case family (30 PYQs): bribe pressure, political pressure, relatives' interest, procurement fraud
+## 2 Frame for every case
+| Step | Write |
+| 1 Facts and issues | 2-3 lines |
+| 2 Stakeholders | list |
+| 3 Ethical dilemmas | "X vs Y" |
+| 4 Options | 3, each with merit and demerit |
+| 5 Chosen course | steps in order, immediate and long term |
+| 6 Values upheld | integrity, impartiality, courage |
+## 3 Legal anchors
+- PC Act 1988 (2018), Conduct Rules, GFR, CVC, Whistle Blowers Act
+## 4 Diagram
+flow: Verify facts -> Record in writing -> Recuse if conflicted -> Inform superior -> Act by law -> Fix the system :: Safe action sequence.
+## 7 Avoid
+- Resigning, ignoring, or dramatic action without evidence
+src: 2nd ARC 4th report.
+
+@@ gs4-case-gender-harassment-and-social-issues | Case Studies: Gender, Harassment and Social Issues | GS4 · Section B
+syl: Case studies on social justice and workplace ethics.
+## 1 Pattern
+- Workplace harassment, women's safety, migrant and vulnerable groups, social evils
+## 2 Frame
+| Step | Write |
+| Protect | safety and dignity of the affected first |
+| Process | POSH Internal Committee, confidentiality |
+| Fairness | hear both sides |
+| Prevent | training, culture, monitoring |
+## 3 Legal anchors
+- POSH 2013 (Vishaka 1997), DV Act 2005, POCSO 2012, SC/ST (PoA) Act, BNS
+## 4 Diagram
+flow: Immediate safety -> Complaint registered -> Inquiry -> Action -> Support and prevention :: Response sequence.
+## 7 Avoid
+- Suggesting private compromise; victim blaming
+src: POSH Act.
+
+@@ gs4-case-crisis-law-and-order-and-public-safety | Case Studies: Crisis, Law and Order, Public Safety | GS4 · Section B
+syl: Case studies on crisis management.
+## 1 Pattern
+- Communal or border tension, industrial safety, prohibition, unrest
+## 2 Frame
+| Phase | Action |
+| Immediate | save lives, restore order, communicate |
+| Short term | relief, inquiry, dialogue |
+| Long term | root causes, institutions |
+## 3 Legal anchors
+- DM Act 2005; BNSS Sec 163 (prohibitory orders); Factories law and labour codes
+## 4 Diagram
+flow: Assess -> Command -> Communicate -> Act proportionately -> Review :: Crisis loop.
+## 7 Avoid
+- Excess force; silence that feeds rumour
+src: NDMA guidance.
+
+@@ gs4-case-technology-media-and-data-ethics | Case Studies: Technology, Media and Data | GS4 · Section B
+syl: Case studies on emerging technology ethics.
+## 1 Pattern
+- Research data, company secrets, banking systems, social media posts, whistle-blowing
+## 2 Frame
+- Test: consent, necessity, proportionality, accountability
+## 3 Legal anchors
+- DPDP Act 2023, IT Act 2000, Official Secrets Act, conduct rules on media
+## 4 Diagram
+flow: Identify data and harm -> Check consent and law -> Escalate -> Fix system -> Disclose responsibly :: Data ethics sequence.
+## 6 The core debate
+| Public interest disclosure | Confidentiality |
+| When internal channels fail | Duty to employer and privacy |
+## 7 Avoid
+- Leaking before using lawful channels
+src: DPDP Act.
+
+@@ gs4-case-public-service-delivery-and-welfare | Case Studies: Public Service Delivery and Welfare | GS4 · Section B
+syl: Case studies on delivery of schemes.
+## 1 Pattern
+- MGNREGA-type implementation, RTI requests, rescue work, product safety, migration
+## 2 Frame
+- Beneficiary first; verify leakage; transparency; redress; convergence
+## 3 Legal anchors
+- RTI Act; social audit; Consumer Protection Act 2019; food safety law
+## 4 Diagram
+flow: Ground check -> Find the bottleneck -> Immediate relief -> Process fix -> Social audit :: Delivery repair.
+## 7 Avoid
+- Only punitive answers with no system fix
+src: 2nd ARC 12th report (citizen-centric administration).
+
+@@ gs4-case-personal-and-professional-dilemmas | Case Studies: Personal vs Professional Dilemmas | GS4 · Section B
+syl: Case studies on conflicting duties.
+## 1 Pattern
+- Family health vs duty, promotion pressure, honesty vs loyalty
+## 2 Frame
+| Weigh | Question |
+| Duty | What does the role require now? |
+| Care | Who depends on me and can others help? |
+| Options | leave, delegation, flexible working, counselling |
+## 4 Diagram
+flow: Name both duties -> Seek legitimate support -> Delegate -> Communicate honestly -> Review :: Balancing method.
+## 7 Avoid
+- All-or-nothing choices
+src: Standard ethics texts.
+
+@@ gs4-case-environment-development-and-displacement | Case Studies: Environment, Development and Displacement | GS4 · Section B
+syl: Case studies on sustainable development.
+## 1 Pattern
+- Project vs environment or tribals; economic thrust vs ecology
+## 2 Frame
+- EIA, free and informed consent, alternatives, rehabilitation, monitoring
+## 3 Legal anchors
+- EPA 1986, FRA 2006, PESA, LARR 2013
+## 4 Diagram
+flow: Assess impact -> Consult affected -> Examine alternatives -> Mitigate and compensate -> Monitor :: Sustainable decision.
+## 6 The core debate
+| Development | Ecology and rights |
+| Jobs, growth | Intergenerational equity |
+## 7 Avoid
+- Concealing information to speed clearance
+src: Statutes cited.

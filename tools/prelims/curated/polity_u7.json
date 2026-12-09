@@ -1,0 +1,120 @@
+{
+"POL-U7-001": {
+ "fix": {"stem": "Consider the following statements:\nI. Panchayats at the intermediate level exist in all States.\nII. To be eligible to be a Member of a Panchayat at the intermediate level, a person should attain the age of thirty years.\nIII. The Chief Minister of a State constitutes a commission to review the financial position of Panchayats at the intermediate levels and to make recommendations regarding the distribution of net proceeds of taxes and duties, leviable by the State, between the State and Panchayats at the intermediate level.\nWhich of the statements given above are not correct?", "options": {"a": "I and II only", "b": "II and III only", "c": "I and III only", "d": "I, II and III"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "A 'not correct' stem with three false statements. Each one borrows a rule from somewhere else: I ignores the exemption for States under 20 lakh population (Art. 243B(2)); II imports the 30-year age of other offices (it's 21); III swaps the Governor for the CM in constituting the State Finance Commission (Art. 243I). Most aspirants find one or two errors and stop.",
+  "concept": "73rd Amendment: three tiers, but no intermediate tier for States with population under 20 lakh. Minimum age 21 (Art. 243F). SFC constituted by the Governor every five years.",
+  "approach": "Rewrite the negative stem as 'mark the false ones', and check every statement. Don't stop at two.",
+  "tip": "Constitutional bodies in Part IX/IXA are all constituted by the Governor: SFC (243I), SEC (243K), District Planning Committee rules (243ZD)."
+ }
+},
+"POL-U7-002": {
+ "fix": {"stem": "With reference to the Constitution of India, if an area in a State is declared as Scheduled Area under the Fifth Schedule, consider the following statements:\nI. The State Government loses its executive power in such areas and a local body assumes total administration.\nII. The Union Government can take over the total administration of such areas under certain circumstances on the recommendations of the Governor.\nWhich of the statements given above is/are correct?", "options": {"a": "I only", "b": "II only", "c": "Both I and II", "d": "Neither I nor II"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Both statements exaggerate. I sounds like the Sixth Schedule's autonomous councils. II sounds like Art. 356. In Fifth Schedule areas, the State's executive power continues; the Union can only give directions (para 3) and the Governor reports to the President.",
+  "concept": "Fifth Schedule: the State's executive power extends to Scheduled Areas; the Governor can modify laws by regulation after consulting the Tribes Advisory Council; the Union can give directions.",
+  "approach": "Ask whether this is Fifth or Sixth Schedule. 'Total administration by a local body' is Sixth-Schedule-like autonomy.",
+  "tip": "Fifth = State-administered with protection. Sixth = autonomy through district councils. 'Takeover by the Union' is in neither."
+ }
+},
+"POL-U7-003": {
+ "fix": {"stem": "Consider the following statements:\n1. It is the Governor of the State who recognizes and declares any community of that State as a Scheduled Tribe.\n2. A community declared as a Scheduled Tribe in a State need not be so in another State.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The Governor is consulted, which makes statement 1 feel right. The President specifies STs (Art. 342), and only Parliament can modify the list.",
+  "concept": "Art. 342: the President notifies STs State-wise after consulting the Governor, and Parliament includes or excludes by law. ST status is State-specific.",
+  "approach": "Separate the 'consults' actor from the 'declares' actor.",
+  "tip": "Same for SCs (Art. 341). The consult-vs-decide swap is a very common trap."
+ }
+},
+"POL-U7-004": {
+ "fix": {"stem": "With reference to 'Scheduled Areas' in India, consider the following statements:\n1. Within a State, the notification of an area as Scheduled Area takes place through an Order of the President.\n2. The largest administrative unit forming the Scheduled Area is the District and the lowest is the cluster of villages in the Block.\n3. The Chief Ministers of the concerned States are required to submit annual reports to the Union Home Ministry on the administration of Scheduled Areas in the States.\nHow many of the above statements are correct?"},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "Statement 3 swaps two actors: the Governor (not the CM) reports, and to the President (not the Home Ministry), under Fifth Schedule para 3. It's the same consult/decide/report actor-swap UPSC used in 2024 (POL-U7-003).",
+  "concept": "Scheduled Areas are declared by Presidential order after consulting the Governor. Units range from the district down to village clusters. The Governor reports annually to the President.",
+  "approach": "For every reporting statement, check who reports and to whom.",
+  "tip": "Fifth Schedule actors: President (declares), Governor (regulations, reports), TAC (advises), Union (directions)."
+ }
+},
+"POL-U7-005": {
+ "fix": {"options": {"d": "The State having such areas would be declared a Special Category State."}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(b) creating a local self-governing body describes the Sixth Schedule (district councils) or PESA, not the Fifth Schedule itself. (d) mixes in Finance Commission jargon.",
+  "concept": "The core protective consequence is land: Governor's regulations prohibit or restrict land transfers by or among STs (para 5(2)), and the Samatha judgement (1997) followed.",
+  "approach": "'Best reflects the consequence' asks for the direct legal effect, which is land protection.",
+  "tip": "Fifth Schedule ↔ land-transfer protection is tested repeatedly (2019 POL-U7-007, 2022)."
+ }
+},
+"POL-U7-006": {"fix": {"drop": true}},
+"POL-U7-007": {
+ "fix": {"stem": "Under which Schedule of the Constitution of India can the transfer of tribal land to private parties for mining be declared null and void?"},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "The Ninth Schedule tempts because it is about protecting land laws (land reform), and the Twelfth (municipal) is a random decoy.",
+  "concept": "Samatha v State of AP (1997): under the Fifth Schedule, transfers of tribal land in Scheduled Areas to non-tribals, including private mining firms, are void.",
+  "approach": "Tribal land is the Fifth Schedule.",
+  "tip": "Know the three tribal land cases: Samatha (1997), Niyamgiri/Orissa Mining (2013, Gram Sabha consent), and the Forest Rights Act."
+ }
+},
+"POL-U7-008": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "(c) Administrative delegation sounds similar, but delegation keeps power with the centre. Decentralisation transfers it to elected bodies. (d) Direct democracy applies only to the Gram Sabha, not to all local government.",
+  "concept": "Local self-government = democratic decentralisation (Balwant Rai Mehta, 1957).",
+  "approach": "'Self-government' means elected autonomy, so democratic decentralisation.",
+  "tip": "Deconcentration (administrative) vs delegation vs devolution (democratic). Know the three-way distinction."
+ }
+},
+"POL-U7-009": {
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "25 is the age for the LS and Assemblies, which makes statement 1 feel right. For Panchayats it is 21 (Art. 243F). Statement 2 is true, though counter-intuitive: a reconstituted Panchayat serves only the remainder of the term.",
+  "concept": "Art. 243E: five-year term; elections within six months of dissolution; the new body serves the remaining period (unless less than six months remain).",
+  "approach": "Know the age hierarchy: 21 (Panchayat/Municipality), 25 (LS/Assembly), 30 (RS/Council), 35 (President/VP/Governor).",
+  "tip": "The 'remainder of term' rule also applies to Municipalities (Art. 243U)."
+ }
+},
+"POL-U7-010": {
+ "fix": {"options": {"d": "1, 2, 3 and 4"}},
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "'Political accountability' and 'financial mobilisation' are desirable side effects. The fundamental objects are participation and decentralisation. Inclusive options (a)/(d) pull those who think 'all good things'.",
+  "concept": "Panchayati Raj aims at democratic decentralisation and people's participation in rural development (Balwant Rai Mehta, Ashok Mehta).",
+  "approach": "'Fundamental object' means pick the core purposes, not the side benefits.",
+  "tip": "Same logic as POL-U7-008 (2017): decentralisation is the keyword."
+ }
+},
+"POL-U7-011": {
+ "analysis": {
+  "difficulty": "Medium",
+  "trap": "The officials in (a)-(c) feel like the natural initiators of a legal process. FRA deliberately starts at the Gram Sabha, which is a bottom-up design.",
+  "concept": "FRA 2006 s.6: the Gram Sabha initiates; Sub-Divisional Level Committee, District Level Committee (final), State Level Monitoring Committee.",
+  "approach": "Tribal-rights laws (PESA, FRA) empower the Gram Sabha. Default to it for 'who initiates/consents'.",
+  "tip": "Niyamgiri (2013): Gram Sabhas decided on Vedanta's bauxite mining under FRA."
+ }
+},
+"POL-U7-012": {
+ "fix": {"stem": "In the areas covered under the Panchayat (Extension to the Scheduled Areas) Act, 1996, what is the role/power of Gram Sabha?\n1. Gram Sabha has the power to prevent alienation of land in the Scheduled Areas.\n2. Gram Sabha has the ownership of minor forest produce.\n3. Recommendation of Gram Sabha is required for granting prospecting licence or mining lease for any mineral in the Scheduled Areas.\nWhich of the statements given above is/are correct?"},
+ "analysis": {
+  "difficulty": "Hard",
+  "trap": "Statement 3 tempts because PESA requires recommendations for mining leases. The text says 'the Gram Sabha or the Panchayats at the appropriate level', so Gram Sabha recommendation alone is not mandatory. 'Or' in the source law falsifies the exclusive 'Gram Sabha' claim.",
+  "concept": "PESA s.4: Gram Sabha/Panchayats have powers over land alienation, ownership of minor forest produce, money-lending, village markets, and mining recommendations (with the Gram Sabha or Panchayat at the appropriate level).",
+  "approach": "When the law says 'A or B' and the statement says 'A required', the statement overstates.",
+  "tip": "PESA powers list: liquor prohibition, MFP ownership, land alienation, village markets, money-lending, control of institutions, approval of plans."
+ }
+},
+"POL-U7-013": {
+ "fix": {"options": {"d": "Panchayati Raj Ministry of that State"}},
+ "analysis": {
+  "difficulty": "Easy",
+  "trap": "District Planning Committees and the State Finance Ministry sound plausible. The constitutional body for Panchayat finances is the State Finance Commission (Art. 243I).",
+  "concept": "SFC: constituted by the Governor every five years. It recommends distribution of State taxes, taxes assignable to Panchayats, and grants-in-aid.",
+  "approach": "Finances of local bodies → SFC. Mirrors the Union Finance Commission.",
+  "tip": "Same SFC fact appears in 2025 (POL-U7-001, with the CM swapped in)."
+ }
+}
+}
