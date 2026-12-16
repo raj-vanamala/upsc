@@ -1,0 +1,46 @@
+{
+"month":"2027-12","coverage":"high",
+"note":"24 items; strong in 1927 centenaries (Kakori, Mahad, Madras Congress), constitutional milestones (1992, 2002), and treaties (UNCLOS, Kyoto, Ottawa, INF); present-day follow-ups for 2026-27 were not all checkable and some are marked unverified.",
+"idx":{
+"GS1":["1219-kakori-executions","1225-manusmriti-dahan","1226-inc-madras-1927","1215-potti-sriramulu","1206-babri-liberhan","1216-nirbhaya-2012","1223-charan-singh-125","1211-koyna-earthquake"],
+"GS2":["1222-74th-amendment-passage","1212-86th-amendment-art21a","1206-babri-liberhan","1215-potti-sriramulu","1210-unclos-1982","1208-inf-treaty","1213-lisbon-treaty","1227-benazir-bhutto-assassination","1229-irish-constitution","1231-fra-commencement","1216-nirbhaya-2012","1230-uapa-1967"],
+"GS3":["1230-uapa-1967","1211-koyna-earthquake","1211-kyoto-protocol","1208-doha-amendment","1218-kmgbf-2022","1215-unep-1972","1224-delhi-metro","1203-first-heart-transplant","1223-charan-singh-125","1231-fra-commencement"],
+"GS4":["1216-nirbhaya-2012","1203-first-heart-transplant","1225-manusmriti-dahan"],
+"ESSAY":["1225-manusmriti-dahan","1226-inc-madras-1927","1206-babri-liberhan","1215-potti-sriramulu","1223-charan-singh-125"],
+"PSIR":["1210-unclos-1982","1208-inf-treaty","1203-ottawa-mine-ban","1213-lisbon-treaty","1222-74th-amendment-passage","1225-manusmriti-dahan","1226-inc-madras-1927","1229-irish-constitution","1227-benazir-bhutto-assassination","1211-kyoto-protocol"],
+"PRELIMS":["1219-kakori-executions","1225-manusmriti-dahan","1226-inc-madras-1927","1229-irish-constitution","1230-uapa-1967","1222-74th-amendment-passage","1212-86th-amendment-art21a","1210-unclos-1982","1211-kyoto-protocol","1231-fra-commencement","1215-potti-sriramulu","1218-kmgbf-2022","1215-unep-1972","1208-doha-amendment","1203-ottawa-mine-ban","1224-delhi-metro"]
+},
+"banks":[
+{"body":"Ministry of Tribal Affairs","year":2025,"title":"FRA implementation progress (titles as on 31 May 2025)","findings":"Over 25.11 lakh titles (23.89 lakh individual, 1.21 lakh community) covering about 2.32 crore acres; claims still pending in several states.","status":"Monthly progress reports continue; state-level gaps remain","src":"https://pib.gov.in/PressReleasePage.aspx?PRID=2202395"},
+{"body":"Liberhan Ayodhya Commission of Inquiry","year":2009,"title":"Report on the Babri Masjid demolition","findings":"Submitted June 2009 after 17 years; tabled 24 Nov 2009 with Action Taken Memorandum.","status":"No criminal follow-up from the report; title dispute settled by SC on 9 Nov 2019","src":"https://eparlib.sansad.in/bitstream/123456789/734619/1/1518.pdf"},
+{"body":"Justice J. S. Verma Committee","year":2013,"title":"Report on amendments to criminal law (sexual offences)","findings":"Reported in 30 days (23 Jan 2013); many recommendations adopted in the Criminal Law (Amendment) Act 2013.","status":"Law enacted 2 April 2013; implementation and conviction gaps persist","src":"https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary"},
+{"body":"UN Commission of Inquiry on Bhutto assassination","year":2010,"title":"Report S/2010/191","findings":"Killing was preventable; security failures by federal, Punjab and police authorities; intelligence obstruction.","status":"Pakistani trial outcomes disputed","src":"https://digitallibrary.un.org/record/681517/files/S_2010_191-EN.pdf"},
+{"body":"UNFCCC Secretariat","year":2020,"title":"Doha Amendment entry into force","findings":"147 acceptances against the 144 threshold; in force 31 Dec 2020.","status":"Second period ended 2020; Paris Agreement now governs","src":"https://unfccc.int/kyoto_protocol"},
+{"body":"Library of Parliament (Canada)","year":2025,"title":"The Future of the Ottawa Treaty","findings":"Five European states initiated withdrawal in 2025 and Ukraine suspended participation.","status":"Baltic exits effective Dec 2025; Finland and Poland due early 2026","src":"https://lop.parl.ca/en/researchpublications/202520e"}
+],
+"revision":{
+"facts":["Kakori: 9 Aug 1925; hangings 17 Dec (Lahiri) and 19 Dec 1927 (Bismil, Ashfaqulla, Roshan Singh).","Manusmriti burnt at Mahad on 25 Dec 1927; Mahad Satyagraha was for water at Chavdar tank.","INC Madras 1927: Ansari, Simon boycott; Purna Swaraj at Lahore 1929 (Nehru).","Irish Constitution in operation 29 Dec 1937; source of DPSP.","UAPA Act 37 of 1967 (assent 30 Dec 1967).","Potti Sriramulu died 15 Dec 1952; Andhra State 1 Oct 1953.","UNEP: UNGA resolution 2997 (15 Dec 1972), Nairobi.","UNCLOS signed 10 Dec 1982; in force 16 Nov 1994; ITLOS Hamburg, ISA Kingston.","INF Treaty: 8 Dec 1987; in force 1 June 1988; US exit 2 Aug 2019.","73rd Amendment in force 24 Apr 1993; 74th on 1 June 1993; both passed Dec 1992.","Kyoto adopted 11 Dec 1997; in force 16 Feb 2005; Doha Amendment in force 31 Dec 2020.","86th Amendment inserted Article 21A; RTE Act effective 1 Apr 2010.","FRA 2006 commenced 31 Dec 2007; cut-off 13 Dec 2005; 4 ha cap.","Lisbon Treaty signed 13 Dec 2007; in force 1 Dec 2009; Article 50.","Verma Committee report 23 Jan 2013; Act assent 2 Apr 2013.","KMGBF: 4 goals, 23 targets, 30 by 30."],
+"traps":["Madras 1927 (Ansari, independence resolution) versus Lahore 1929 (Nehru, Purna Swaraj declaration).","Mahad (water) versus Kalaram (temple entry) versus Vaikom (roads).","Kakori was HRA, not HSRA; HSRA formed in 1928.","UAPA is not AFSPA or NSA.","73rd = Part IX; 74th = Part IXA.","Article 21A is a Fundamental Right; Article 45 is a DPSP for under-six care.","Kyoto concerns GHGs; Montreal Protocol concerns ozone.","Doha Amendment (Kyoto) is not the WTO Doha Round.","INF covers ground-launched missiles only; it is bilateral.","Koyna is reservoir-induced, not tectonic."]
+},
+"themes":[
+{"theme":"Radical turn in the national movement (1927 centenary)","qs":["How did the Simon Commission boycott and the Madras Congress change the course of the freedom struggle?","Evaluate the contribution of revolutionary nationalists after the 1922 withdrawal of Non-Cooperation."]},
+{"theme":"Caste, dignity and social democracy","qs":["Discuss the significance of the Mahad Satyagraha and Manusmriti burning in Ambedkar's strategy.","Political democracy cannot last without social democracy; comment."]},
+{"theme":"Local government and constitutional design","qs":["Examine the 73rd and 74th Amendments: constitutional promise versus ground reality.","Evaluate sources of the Indian Constitution with reference to the Irish model."]},
+{"theme":"Security law and civil liberties","qs":["Examine the UAPA 1967 and its amendments in balancing national security with liberty."]},
+{"theme":"Global commons and treaties","qs":["What is UNCLOS and how does it shape India's maritime policy?","Is the global arms control order collapsing? Analyse using INF, New START and the Ottawa withdrawals.","From Kyoto to Paris: how has climate governance evolved?"]},
+{"theme":"Rights, welfare and inclusion","qs":["Assess implementation of the Forest Rights Act after two decades.","Has the Right to Education moved from access to quality?","Criminal law reform after Nirbhaya: evaluate effectiveness."]}
+],
+"essay":["Social democracy as the foundation of political democracy","Constitution-making without the people invites resistance","Unity in diversity: language, identity and the Indian state","The sea, the commons and the law: who governs shared resources?"],
+"top":[
+{"id":"1222-74th-amendment-passage","why":"Direct PSIR/GS2 repeat topic (2017-2023 PYQs) and anniversary of a constitutional milestone"},
+{"id":"1210-unclos-1982","why":"Asked directly in Prelims 2022 and PSIR2 2026; high IR relevance"},
+{"id":"1226-inc-madras-1927","why":"Centenary; Simon boycott and independence resolution are Prelims staples"},
+{"id":"1225-manusmriti-dahan","why":"Centenary; fits GS1, PSIR1 Ambedkar and Essay"},
+{"id":"1231-fra-commencement","why":"Three Prelims PYQs and ongoing tribal-rights issues"},
+{"id":"1212-86th-amendment-art21a","why":"Prelims 2002 and GS2 2022 PYQs; Fundamental Rights"},
+{"id":"1215-potti-sriramulu","why":"GS1 2016 and 2026 PYQs on linguistic states"},
+{"id":"1230-uapa-1967","why":"GS3 2019 direct PYQ; internal security"},
+{"id":"1211-kyoto-protocol","why":"Climate regime staple with Prelims repeat"},
+{"id":"1219-kakori-executions","why":"Centenary; revolutionary movements PSIR1 2020"}
+]
+}

@@ -1,0 +1,1074 @@
+[
+ {
+  "id": "1215-unep-1972",
+  "date": "1972-12-15",
+  "year": 1972,
+  "title": "UN General Assembly establishes UNEP (Resolution 2997)",
+  "cat": "Environment",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Following the Stockholm Conference on the Human Environment (June 1972), the UNGA by resolution 2997 (XXVII) of 15 December 1972 created the United Nations Environment Programme with a 58-member Governing Council, a secretariat and an Environment Fund. UNEP is headquartered at Nairobi.",
+  "facts": [
+   "UNGA resolution 2997 (XXVII) of 15 December 1972 established UNEP and its Governing Council of 58 elected members.",
+   "The resolution also created an environment secretariat headed by an Executive Director and a voluntary Environment Fund.",
+   "It followed the UN Conference on the Human Environment at Stockholm, 5-16 June 1972, which gave World Environment Day (5 June).",
+   "UNEP is the first UN body headquartered in a developing country (Nairobi).",
+   "UNEP's Governing Council was replaced by the universal-membership UN Environment Assembly (UNEA) from 2012-2014."
+  ],
+  "present": "UNEA resolutions, plastics treaty talks and the Global Environment Outlook cycle make UNEP recurrently relevant; India's environmental duties (Articles 48A, 51A(g)) trace to the Stockholm spirit.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "International environmental institutions",
+    "Stockholm to Rio",
+    "UN bodies"
+   ],
+   "psir": [
+    "IR: UN system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "Prelims",
+    "theme": "TRAFFIC as a bureau under UNEP",
+    "kind": "thematic",
+    "note": "UNEP-linked bodies asked in Prelims"
+   },
+   {
+    "y": 2021,
+    "paper": "Prelims",
+    "theme": "Common Carbon Metric supported by UNEP",
+    "kind": "thematic",
+    "note": "UNEP initiatives"
+   },
+   {
+    "y": 2014,
+    "paper": "Prelims",
+    "theme": "Earth Hour initiative of UNEP and UNESCO",
+    "kind": "thematic",
+    "note": "Statement-based UNEP test"
+   },
+   {
+    "y": 2010,
+    "paper": "Prelims",
+    "theme": "UNFCCC drawn at: Stockholm 1972 versus Rio 1992 options",
+    "kind": "thematic",
+    "note": "Stockholm-Rio confusion trap"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UNEP established 1972; HQ Nairobi.",
+    "Stockholm Conference 1972 was the first major UN conference on environment.",
+    "World Environment Day is 5 June; UNEP coordinates it."
+   ],
+   "traps": [
+    "UNEP is a programme under the UNGA, not a specialised agency like WHO.",
+    "UNFCCC came from the 1992 Rio Earth Summit, not Stockholm."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Development versus environment framing at Stockholm (Indira Gandhi's poverty argument)",
+    "Weak funding and voluntary contributions",
+    "UNEP's role as norm-setter versus implementer"
+   ],
+   "way": [
+    "Strengthen UNEP's assessed funding and science-policy role",
+    "Align national environment law with UNEA decisions"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNEP was established by the UN General Assembly in:",
+    "opts": [
+     "1945",
+     "1972",
+     "1992",
+     "2002"
+    ],
+    "ans": "B",
+    "exp": "Resolution 2997 (XXVII), 15 December 1972."
+   },
+   {
+    "q": "UNEP is headquartered in:",
+    "opts": [
+     "Geneva",
+     "Nairobi",
+     "New York",
+     "Bonn"
+    ],
+    "ans": "B",
+    "exp": "UNEP HQ is Nairobi, Kenya."
+   }
+  ],
+  "angles": [
+   "From Stockholm to Rio and beyond: has global environmental governance worked?"
+  ],
+  "examples": [
+   "Montreal Protocol 1987 negotiated under UNEP",
+   "UNEP Emissions Gap Report"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Establishment of UNEP - UNEP",
+    "u": "https://www.unep.org/environmentassembly/assembly"
+   },
+   {
+    "t": "Looking back 50 years of UNEP",
+    "u": "https://www.unep.org/news-and-stories/story/looking-back-50-years-unep"
+   }
+  ]
+ },
+ {
+  "id": "1210-unclos-1982",
+  "date": "1982-12-10",
+  "year": 1982,
+  "title": "UNCLOS opened for signature at Montego Bay",
+  "cat": "IR",
+  "age": 45,
+  "label": "45th anniversary",
+  "bg": "The UN Convention on the Law of the Sea was opened for signature on 10 December 1982 at Montego Bay, Jamaica, and entered into force on 16 November 1994. It sets territorial sea, EEZ, continental shelf and deep seabed regimes and underpins India's Indian Ocean and South China Sea positions.",
+  "facts": [
+   "UNCLOS opened for signature 10 December 1982, Montego Bay; in force 16 November 1994, twelve months after the 60th ratification.",
+   "UN lists about 170 parties (171 as of January 2026 per another count); counts vary by snapshot.",
+   "Key zones: 12 nm territorial sea, 24 nm contiguous zone, 200 nm EEZ, continental shelf, and the Area beyond national jurisdiction.",
+   "It created ITLOS (Hamburg) and the International Seabed Authority (Kingston, Jamaica).",
+   "The 2016 South China Sea arbitral award under Annex VII and the 2014 India-Bangladesh maritime award rely on UNCLOS dispute settlement."
+  ],
+  "present": "BBNJ (high seas) agreement, deep-seabed mining rules at the ISA and South China Sea disputes keep UNCLOS central; India's blue economy and maritime strategy depend on it.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Maritime law",
+    "Indian Ocean",
+    "South China Sea"
+   ],
+   "psir": [
+    "IR: India's foreign policy, international law"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "Prelims",
+    "theme": "Statements on UNCLOS: breadth of territorial sea, EEZ, rights",
+    "kind": "direct",
+    "note": "Exact convention tested"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "What is UNCLOS and its salient features",
+    "kind": "direct",
+    "note": "Exact topic"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India's position on South China Sea dispute",
+    "kind": "thematic",
+    "note": "UNCLOS arbitration link"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Geopolitical significance of South China Sea",
+    "kind": "thematic",
+    "note": "UNCLOS 2016 award"
+   },
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Maritime territorial disputes and freedom of navigation in the South China Sea",
+    "kind": "thematic",
+    "note": "Freedom of navigation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Territorial sea: up to 12 nautical miles; EEZ: up to 200 nm from baselines.",
+    "ITLOS at Hamburg; ISA at Kingston.",
+    "UNCLOS in force 1994."
+   ],
+   "traps": [
+    "The USA has signed but not ratified UNCLOS.",
+    "EEZ gives sovereign rights over resources, not full sovereignty; innocent passage applies in territorial sea, not EEZ."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Balance of coastal-state rights and navigation freedoms",
+    "EEZ claims and island-building disputes",
+    "Deep-sea mining and common heritage",
+    "India's maritime boundary settlements"
+   ],
+   "way": [
+    "Support rules-based order via UNCLOS-based diplomacy",
+    "Enhance maritime domain awareness and blue-economy investment"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under UNCLOS, the maximum breadth of the territorial sea is:",
+    "opts": [
+     "3 nm",
+     "12 nm",
+     "24 nm",
+     "200 nm"
+    ],
+    "ans": "B",
+    "exp": "Up to 12 nautical miles from baselines."
+   },
+   {
+    "q": "The International Seabed Authority is located at:",
+    "opts": [
+     "Hamburg",
+     "Kingston",
+     "The Hague",
+     "Geneva"
+    ],
+    "ans": "B",
+    "exp": "ISA is at Kingston, Jamaica; ITLOS at Hamburg."
+   }
+  ],
+  "angles": [
+   "UNCLOS and India's Indo-Pacific maritime strategy"
+  ],
+  "examples": [
+   "India-Bangladesh 2014 PCA maritime boundary award",
+   "Philippines v China 2016 arbitration"
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "UNCLOS parties",
+    "body": "UN Treaty Section and DOALOS list about 170 parties; check the latest count before using.",
+    "src": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-6.en.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "UNCLOS overview - UN",
+    "u": "https://unoceans.un.org/www.un.org/depts/los/convention_agreements/convention_overview_convention.html"
+   },
+   {
+    "t": "UNCLOS - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/UNCLOS"
+   }
+  ]
+ },
+ {
+  "id": "1208-inf-treaty",
+  "date": "1987-12-08",
+  "year": 1987,
+  "title": "INF Treaty signed by Reagan and Gorbachev",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby",
+  "bg": "On 8 December 1987 in Washington, the US and USSR signed the Intermediate-Range Nuclear Forces Treaty, eliminating ground-launched ballistic and cruise missiles of 500-5,500 km range. It entered into force on 1 June 1988 and lapsed with the US withdrawal on 2 August 2019.",
+  "facts": [
+   "INF Treaty signed 8 December 1987 by Ronald Reagan and Mikhail Gorbachev in Washington.",
+   "US Senate approved it on 27 May 1988; it entered into force 1 June 1988.",
+   "It banned ground-launched missiles with ranges of 500-5,500 km and included on-site inspection.",
+   "Trump announced withdrawal on 20 October 2018, citing Russian violations; the US withdrawal took effect on 2 August 2019.",
+   "Russia denied violation and treated the treaty as ended; the vacuum affected New START and the arms-control architecture."
+  ],
+  "present": "With New START due to lapse in February 2026 and renewed missile deployments in Europe and Asia, INF's legacy frames arms-control debates; India is not a party but is affected by Chinese intermediate-range forces.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Arms control",
+    "Cold War end",
+    "Nuclear order"
+   ],
+   "psir": [
+    "IR: disarmament, nuclear politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Socio-economic impacts of the arms race and obstacles to disarmament",
+    "kind": "thematic",
+    "note": "INF as a success case"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Regional conflicts jeopardise progress towards disarmament",
+    "kind": "thematic",
+    "note": "INF collapse is a prime example"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Non-proliferation in the post-Cold War period",
+    "kind": "thematic",
+    "note": "Arms-control chronology"
+   },
+   {
+    "y": 2011,
+    "paper": "Prelims",
+    "theme": "New START Treaty",
+    "kind": "thematic",
+    "note": "US-Russia treaty tradition"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "INF covered 500-5,500 km ground-launched missiles.",
+    "Signed 1987; in force 1988; US exit 2019.",
+    "INF is bilateral (US-USSR), not multilateral."
+   ],
+   "traps": [
+    "INF covered only ground-launched missiles, not sea or air-launched ones.",
+    "INF is different from START (strategic arms) and NPT (multilateral)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "End-of-Cold-War cooperation",
+    "Verification as trust-building",
+    "China's non-membership and multipolar arms race",
+    "Collapse of the arms-control order"
+   ],
+   "way": [
+    "Multilateralise arms control involving China",
+    "Revive risk-reduction and verification mechanisms"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The INF Treaty of 1987 eliminated:",
+    "opts": [
+     "All nuclear weapons",
+     "Ground-launched missiles of 500-5,500 km range",
+     "Chemical weapons",
+     "Anti-ballistic missiles"
+    ],
+    "ans": "B",
+    "exp": "INF banned ground-launched ballistic and cruise missiles of that range."
+   },
+   {
+    "q": "The US withdrawal from the INF Treaty took effect in:",
+    "opts": [
+     "2015",
+     "2017",
+     "2019",
+     "2021"
+    ],
+    "ans": "C",
+    "exp": "2 August 2019, after the October 2018 announcement."
+   }
+  ],
+  "angles": [
+   "Can the arms-control architecture survive multipolarity?"
+  ],
+  "examples": [
+   "Soviet SS-20 and US Pershing II crisis of the 1980s",
+   "Russia's 9M729 missile dispute"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "INF Treaty at a Glance - Arms Control Association",
+    "u": "https://www.armscontrol.org/factsheets/inftreaty"
+   },
+   {
+    "t": "NATO and the INF Treaty",
+    "u": "https://www.nato.int/en/what-we-do/wider-activities/nato-and-the-inf-treaty"
+   }
+  ]
+ },
+ {
+  "id": "1206-babri-liberhan",
+  "date": "1992-12-06",
+  "year": 1992,
+  "title": "Babri Masjid demolition and the Liberhan Commission",
+  "cat": "Polity",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "The Babri Masjid at Ayodhya was demolished on 6 December 1992. The Centre appointed the one-man Liberhan Commission about ten days later; its report was submitted in 2009 and tabled on 24 November 2009. The title dispute was settled by the Supreme Court in 2019.",
+  "facts": [
+   "Babri Masjid demolished on 6 December 1992; riots followed across the country and four BJP state governments were dismissed under Article 356.",
+   "Liberhan Ayodhya Commission was set up in December 1992, ten days after the demolition, as a one-member inquiry.",
+   "Report submitted on 30 June 2009 (some accounts say July); tabled with an Action Taken Memorandum in both Houses on 24 November 2009.",
+   "Supreme Court's unanimous Ayodhya verdict of 9 November 2019 gave the disputed site to the deity and 5 acres elsewhere for a mosque.",
+   "Places of Worship (Special Provisions) Act 1991 freezes the religious character of shrines as on 15 August 1947 (except Ayodhya); challenges are before the Supreme Court."
+  ],
+  "present": "Disputes over other shrines and challenges to the 1991 Act keep communal-harmony law in the news; the 35th anniversary revives debate on secularism and justice delay.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "ESSAY"
+   ],
+   "micro": [
+    "Communalism",
+    "Secularism",
+    "Commissions of inquiry"
+   ],
+   "psir": [
+    "Indian politics: religion and politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Indian concept of secularism versus the Western model",
+    "kind": "thematic",
+    "note": "Babri and communal politics are standard examples"
+   },
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Communalism arises from power struggle or relative deprivation",
+    "kind": "thematic",
+    "note": "Case example"
+   },
+   {
+    "y": 2022,
+    "paper": "GS1",
+    "theme": "Tolerance, assimilation, pluralism as key elements of Indian secularism",
+    "kind": "thematic",
+    "note": "Pluralism debate"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "What France can learn from Indian secularism",
+    "kind": "thematic",
+    "note": "Secularism comparison"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Liberhan Commission was a one-person commission on the Babri demolition.",
+    "Places of Worship Act 1991 uses the 15 August 1947 cut-off.",
+    "Ayodhya verdict: 9 November 2019, five-judge Constitution Bench."
+   ],
+   "traps": [
+    "Commissions of Inquiry Act 1952 reports are not binding; Action Taken Report must be tabled.",
+    "The 1991 Act excludes the Ayodhya dispute, not Gyanvapi or Mathura."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rule of law and failure to protect heritage structure",
+    "Justice delay: 17 years for the commission, 27 for the title verdict",
+    "Secularism and judicial accommodation",
+    "Article 356 misuse debate and S R Bommai 1994"
+   ],
+   "way": [
+    "Time-bound inquiries and mandatory action on commission findings",
+    "Uphold the 1991 Act to preserve communal peace"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Liberhan Commission inquired into:",
+    "opts": [
+     "Gujarat riots 2002",
+     "Demolition of the Babri Masjid",
+     "Emergency excesses",
+     "Mumbai blasts"
+    ],
+    "ans": "B",
+    "exp": "Liberhan Ayodhya Commission of Inquiry, 1992-2009."
+   },
+   {
+    "q": "The Places of Worship (Special Provisions) Act 1991 freezes the status of shrines as on:",
+    "opts": [
+     "26 January 1950",
+     "15 August 1947",
+     "6 December 1992",
+     "1 January 1991"
+    ],
+    "ans": "B",
+    "exp": "15 August 1947 is the cut-off, with an exception for Ayodhya."
+   }
+  ],
+  "angles": [
+   "Role of commissions of inquiry in India",
+   "Secularism and communal harmony after Ayodhya"
+  ],
+  "examples": [
+   "S R Bommai v Union of India 1994",
+   "M Siddiq v Mahant Suresh Das 2019"
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Liberhan Ayodhya Commission report",
+    "body": "One-man commission, constituted December 1992; report submitted June 2009; tabled in Parliament 24 Nov 2009 with Memorandum of Action Taken; no criminal outcome followed from it.",
+    "src": "https://eparlib.sansad.in/bitstream/123456789/734619/1/1518.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "Liberhan Commission - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Liberhan_Commission"
+   },
+   {
+    "t": "Lok Sabha answer on Liberhan report tabling",
+    "u": "https://eparlib.sansad.in/bitstream/123456789/734619/1/1518.pdf"
+   },
+   {
+    "t": "Al Jazeera on report tabling",
+    "u": "https://www.aljazeera.com/news/2009/11/24/uproar-over-india-mosque-report"
+   }
+  ]
+ },
+ {
+  "id": "1222-74th-amendment-passage",
+  "date": "1992-12-22",
+  "year": 1992,
+  "title": "Parliament passes the 73rd and 74th Amendment Bills (Panchayats and Municipalities)",
+  "cat": "Polity",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Both amendments passed Parliament in December 1992; the 74th Bill cleared Lok Sabha on 22 December and Rajya Sabha on 23 December. After assent on 20 April 1993, the 73rd came into force on 24 April 1993 and the 74th on 1 June 1993, giving constitutional status to local governments.",
+  "facts": [
+   "Joint Parliamentary Committee-reported 74th Amendment Bill passed Lok Sabha 22 December 1992 and Rajya Sabha 23 December 1992.",
+   "Presidential assent: 20 April 1993; 73rd in force 24 April 1993 (now National Panchayati Raj Day); 74th in force 1 June 1993.",
+   "73rd added Part IX (Articles 243-243O) and the Eleventh Schedule; 74th added Part IXA (243P-243ZG) and the Twelfth Schedule.",
+   "Provisions: three-tier panchayats, direct elections, reservation for SC/ST and not less than one-third for women, five-year terms, State Election and State Finance Commissions.",
+   "District Planning Committee (Art 243ZD) and Metropolitan Planning Committee (Art 243ZE) were created for planning."
+  ],
+  "present": "Devolution lags, with state-wise gaps in functions, funds and functionaries; 15th Finance Commission grants and 'proxy' women leadership remain current concerns. 2027 sees new Census and delimitation discussions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Local self-government",
+    "Decentralisation",
+    "Federalism"
+   ],
+   "psir": [
+    "Indian govt and politics: panchayati raj"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Major provisions of the 74th Amendment; an unfulfilled dream?",
+    "kind": "direct",
+    "note": "Exact topic"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Unique features of the 73rd Amendment and empowerment of marginalised",
+    "kind": "direct",
+    "note": "Exact topic"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "73rd and 74th Amendments and women's empowerment",
+    "kind": "direct",
+    "note": "Exact topic"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Has the 73rd Amendment empowered women in panchayats",
+    "kind": "direct",
+    "note": "Exact topic"
+   },
+   {
+    "y": 2024,
+    "paper": "Prelims",
+    "theme": "Municipalities in Part IXA and other constitutional parts",
+    "kind": "direct",
+    "note": "Part IXA tested"
+   },
+   {
+    "y": 2011,
+    "paper": "Prelims",
+    "theme": "Provisions of the 73rd Amendment Act",
+    "kind": "direct",
+    "note": "Exact topic"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Part IX: Panchayats; Part IXA: Municipalities.",
+    "Eleventh Schedule: 29 subjects; Twelfth Schedule: 18 functions.",
+    "National Panchayati Raj Day is 24 April."
+   ],
+   "traps": [
+    "The 73rd Amendment is Part IX and the 74th is Part IXA; they are often swapped.",
+    "Article 243ZE is the Metropolitan Planning Committee; 243ZD is the District Planning Committee."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutional status versus actual devolution",
+    "Women's reservation and proxy leadership",
+    "Fiscal dependence and weak state finance commissions",
+    "Urban governance fragmentation"
+   ],
+   "way": [
+    "Activity mapping and transfer of funds, functions and functionaries",
+    "Empower municipal bodies with own-source revenue and strong mayors"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Part IXA of the Constitution deals with:",
+    "opts": [
+     "Panchayats",
+     "Municipalities",
+     "Cooperative societies",
+     "Tribunals"
+    ],
+    "ans": "B",
+    "exp": "Added by the 74th Amendment, Articles 243P-243ZG."
+   },
+   {
+    "q": "The 73rd Amendment Act came into force on:",
+    "opts": [
+     "26 January 1993",
+     "24 April 1993",
+     "1 June 1993",
+     "2 October 1992"
+    ],
+    "ans": "B",
+    "exp": "24 April 1993; 74th came into force 1 June 1993."
+   }
+  ],
+  "angles": [
+   "Local governance after three decades: constitutional promise and ground reality"
+  ],
+  "examples": [
+   "Kerala People's Plan Campaign",
+   "Gram Sabha role under PESA 1996"
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "74th Amendment passage record",
+    "body": "MoHUA record notes Lok Sabha passage on 22 Dec and Rajya Sabha on 23 Dec 1992; assent 20 April 1993.",
+    "src": "https://mohua.gov.in/upload/uploadfiles/files/74th_CAA13.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "74th CAA - MoHUA",
+    "u": "https://mohua.gov.in/upload/uploadfiles/files/74th_CAA13.pdf"
+   },
+   {
+    "t": "73rd Amendment - Panchayat ministry",
+    "u": "https://panchayat.gov.in/?p=8713"
+   }
+  ]
+ },
+ {
+  "id": "1211-kyoto-protocol",
+  "date": "1997-12-11",
+  "year": 1997,
+  "title": "Kyoto Protocol adopted",
+  "cat": "Environment",
+  "age": 30,
+  "label": "Pearl",
+  "bg": "The Kyoto Protocol was adopted on 11 December 1997 under the UNFCCC, setting legally binding emission targets for developed (Annex I) countries on the principle of common but differentiated responsibilities. It entered into force on 16 February 2005 and gave rise to the carbon market (CDM).",
+  "facts": [
+   "Adopted 11 December 1997 in Kyoto, Japan; in force 16 February 2005 after Russia's ratification.",
+   "Binding targets applied only to Annex I (developed) parties; developing countries including India and China had no binding targets.",
+   "Flexibility mechanisms: emissions trading, Joint Implementation and the Clean Development Mechanism (CDM).",
+   "First commitment period 2008-2012; Doha Amendment (8 December 2012) set a second period to 2020.",
+   "UNFCCC reports 192 parties to the Protocol; the USA never ratified."
+  ],
+  "present": "Kyoto's CBDR logic persists in Paris Agreement debates; Article 6 carbon markets and CBAM relate to Kyoto-era mechanisms; the 30th anniversary arrives near COP32 talks.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Climate change conventions",
+    "Carbon markets",
+    "CBDR"
+   ],
+   "psir": [
+    "IR: environment and climate"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "Carbon credits and clean development mechanism under UNFCCC",
+    "kind": "direct",
+    "note": "CDM is a Kyoto mechanism"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "India's climate commitments under the Paris Agreement",
+    "kind": "thematic",
+    "note": "Kyoto to Paris transition"
+   },
+   {
+    "y": 2005,
+    "paper": "Prelims",
+    "theme": "Kyoto Protocol came into force in 2005; deals with GHGs",
+    "kind": "direct",
+    "note": "Exact topic"
+   },
+   {
+    "y": 2011,
+    "paper": "Prelims",
+    "theme": "Carbon credits ratified with Kyoto Protocol",
+    "kind": "direct",
+    "note": "Carbon credit mechanism"
+   },
+   {
+    "y": 2016,
+    "paper": "Prelims",
+    "theme": "Annex-I countries and Certified Emission Reductions origin pairs",
+    "kind": "direct",
+    "note": "Annex-I and CER linked to Kyoto, not Cartagena or Nagoya"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kyoto Protocol: adopted 1997, in force 2005.",
+    "Mechanisms: ET, JI, CDM.",
+    "Doha Amendment 2012 extended commitments to 2020."
+   ],
+   "traps": [
+    "Kyoto deals with GHGs, not ozone depletion (Montreal Protocol).",
+    "Annex I and Certified Emission Reductions belong to UNFCCC/Kyoto, not Cartagena or Nagoya Protocols."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "CBDR and historical responsibility",
+    "Effectiveness of top-down binding targets",
+    "CDM benefits to India and integrity issues",
+    "Transition to bottom-up NDCs in Paris"
+   ],
+   "way": [
+    "Strengthen Article 6 market integrity",
+    "Ensure climate finance and technology transfer commitments"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Kyoto Protocol came into force in:",
+    "opts": [
+     "1997",
+     "2002",
+     "2005",
+     "2015"
+    ],
+    "ans": "C",
+    "exp": "16 February 2005, after Russia's ratification; adopted 1997."
+   },
+   {
+    "q": "Which is NOT a Kyoto flexibility mechanism?",
+    "opts": [
+     "Clean Development Mechanism",
+     "Emissions Trading",
+     "Joint Implementation",
+     "REDD+"
+    ],
+    "ans": "D",
+    "exp": "REDD+ was developed under the UNFCCC, not a Kyoto mechanism."
+   }
+  ],
+  "angles": [
+   "From Kyoto to Paris: has the climate regime become fairer?"
+  ],
+  "examples": [
+   "CDM projects in India: wind and biogas",
+   "EU ETS as a post-Kyoto carbon market"
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Kyoto Protocol status",
+    "body": "UNFCCC: adopted 11 Dec 1997; in force 16 Feb 2005; 192 parties; Doha Amendment in force 31 Dec 2020.",
+    "src": "https://unfccc.int/kyoto_protocol"
+   }
+  ],
+  "src": [
+   {
+    "t": "The Kyoto Protocol - UNFCCC",
+    "u": "https://unfccc.int/kyoto_protocol"
+   }
+  ]
+ },
+ {
+  "id": "1203-ottawa-mine-ban",
+  "date": "1997-12-03",
+  "year": 1997,
+  "title": "Ottawa Convention (Mine Ban Treaty) opened for signature",
+  "cat": "IR",
+  "age": 30,
+  "label": "Pearl",
+  "bg": "The Convention on the Prohibition of Anti-Personnel Mines was opened for signature at Ottawa on 3 December 1997 (entered into force 1 March 1999). India has not joined. Since 2025 Poland, Finland and the three Baltic states have moved to withdraw citing the Russian threat, testing the treaty.",
+  "facts": [
+   "Opened for signature in Ottawa on 3 December 1997; entered into force on 1 March 1999.",
+   "The International Campaign to Ban Landmines and Jody Williams received the 1997 Nobel Peace Prize.",
+   "Estonia, Latvia, Lithuania, Finland and Poland deposited withdrawal notices between 27 June and 20 August 2025; the Baltic exits took effect in December 2025.",
+   "Finland and Poland were due to follow in early 2026; Ukraine announced suspension, contested by states parties.",
+   "India, the USA, Russia and China are not parties; India cites border security needs."
+  ],
+  "present": "Withdrawals are the first significant erosion of a humanitarian disarmament treaty and a theme for IR answers on norms versus security; the 30th anniversary will draw attention.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "International treaties",
+    "Humanitarian disarmament",
+    "India's non-membership"
+   ],
+   "psir": [
+    "IR: disarmament, India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Socio-economic impacts of the arms race and obstacles to disarmament",
+    "kind": "thematic",
+    "note": "Disarmament treaties context"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Conflicts jeopardising progress towards disarmament",
+    "kind": "thematic",
+    "note": "2025 withdrawals fit directly"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Ottawa treaty bans use, stockpiling, production and transfer of anti-personnel mines.",
+    "India, USA, Russia and China are non-parties.",
+    "ICBL got the 1997 Nobel Peace Prize."
+   ],
+   "traps": [
+    "Ottawa covers anti-personnel mines; cluster munitions are covered by the 2008 Dublin Convention.",
+    "The Ottawa Convention is separate from CCW Amended Protocol II, to which India is party."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Norm erosion due to Russia-Ukraine war",
+    "Humanitarian cost versus frontline security",
+    "India's CCW-based approach",
+    "Legitimacy of withdrawal clauses"
+   ],
+   "way": [
+    "Pair demining aid with security guarantees to retain parties",
+    "India can support humanitarian demining while staying outside the treaty"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Ottawa Convention prohibits:",
+    "opts": [
+     "Cluster munitions",
+     "Anti-personnel mines",
+     "Chemical weapons",
+     "Nuclear tests"
+    ],
+    "ans": "B",
+    "exp": "Mine Ban Treaty; cluster munitions fall under the Dublin Convention."
+   },
+   {
+    "q": "Which is NOT a party to the Ottawa Convention?",
+    "opts": [
+     "India",
+     "Canada",
+     "Japan",
+     "Germany"
+    ],
+    "ans": "A",
+    "exp": "India has not joined; Canada, Japan and Germany are parties."
+   }
+  ],
+  "angles": [
+   "Is humanitarian disarmament sustainable amid great-power competition?"
+  ],
+  "examples": [
+   "Poland and Baltic withdrawals 2025",
+   "ICBL and Nobel Peace Prize 1997"
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "The Future of the Ottawa Treaty",
+    "body": "Library of Parliament (Canada), 2025: five states parties initiated withdrawal and a sixth suspended participation.",
+    "src": "https://lop.parl.ca/en/researchpublications/202520e"
+   }
+  ],
+  "src": [
+   {
+    "t": "Countries Leave Mine Ban Treaty - Arms Control Association",
+    "u": "https://armscontrol.org/act/2026-01/news/countries-leave-mine-ban-treaty"
+   },
+   {
+    "t": "The Future of the Ottawa Treaty",
+    "u": "https://lop.parl.ca/en/researchpublications/202520e"
+   }
+  ]
+ },
+ {
+  "id": "1212-86th-amendment-art21a",
+  "date": "2002-12-12",
+  "year": 2002,
+  "title": "86th Constitution Amendment: Article 21A, right to education",
+  "cat": "Polity",
+  "age": 25,
+  "label": "Silver",
+  "bg": "The Constitution (Eighty-sixth Amendment) Act, 2002 inserted Article 21A making free and compulsory education a Fundamental Right for children aged six to fourteen, replaced Article 45 and added Article 51A(k). The RTE Act 2009 operationalised it from 1 April 2010.",
+  "facts": [
+   "Act text is dated 12 December 2002; one government listing gives 13 December; verify with the Gazette before quoting a single date.",
+   "Article 21A: State shall provide free and compulsory education to children aged 6-14 as the State may by law determine.",
+   "Article 45 was redirected to early childhood care and education for children below six; Article 51A(k) made it a parental duty.",
+   "RTE Act 2009 came into effect on 1 April 2010 and included 25 percent reservation in private schools.",
+   "Unni Krishnan (1993) read the right to education into Article 21 up to age 14."
+  ],
+  "present": "NEP 2020 extends the discussion to age 3-18; enrolment is high but learning outcomes (ASER), teacher vacancies and 25 percent quota compliance remain concerns.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Fundamental rights",
+    "Education policy",
+    "RTE Act"
+   ],
+   "psir": [
+    "Indian govt and politics: rights"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "RTE Act 2009 inadequate in incentive-based education system and awareness",
+    "kind": "direct",
+    "note": "RTE/Art 21A tested"
+   },
+   {
+    "y": 2002,
+    "paper": "Prelims",
+    "theme": "93rd Constitution Amendment Bill: free and compulsory education for children",
+    "kind": "direct",
+    "note": "Bill later enacted as the 86th Amendment"
+   },
+   {
+    "y": 2018,
+    "paper": "Prelims",
+    "theme": "RTE Act eligibility of teachers",
+    "kind": "thematic",
+    "note": "RTE implementation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 21A: free and compulsory education for ages 6-14.",
+    "Article 51A(k) added by the 86th Amendment.",
+    "RTE Act effective 1 April 2010."
+   ],
+   "traps": [
+    "The Bill was numbered 93rd originally; it became the 86th Amendment Act.",
+    "Article 45 (DPSP) now covers early childhood care below six, not ages 6-14."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Right versus quality of learning",
+    "25 percent EWS quota in private schools",
+    "Teacher shortage and funding",
+    "Non-detention and learning outcomes"
+   ],
+   "way": [
+    "Link RTE with outcome-based assessment and foundational literacy",
+    "Fund Samagra Shiksha adequately and fill teacher posts"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 21A guarantees free and compulsory education to children of age:",
+    "opts": [
+     "3-14",
+     "5-14",
+     "6-14",
+     "6-18"
+    ],
+    "ans": "C",
+    "exp": "Inserted by the 86th Amendment, ages 6-14."
+   },
+   {
+    "q": "Article 51A(k) imposes a duty on:",
+    "opts": [
+     "States to open schools",
+     "Parents or guardians to provide education opportunities to children 6-14",
+     "Teachers to be trained",
+     "Students to attend school"
+    ],
+    "ans": "B",
+    "exp": "Fundamental duty added by the 86th Amendment."
+   }
+  ],
+  "angles": [
+   "Has the RTE moved from access to quality?",
+   "Right to education: Article 21A and DPSP interplay"
+  ],
+  "examples": [
+   "Unni Krishnan v State of AP 1993",
+   "Pramati Educational Trust 2014 upholding RTE for private unaided schools"
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "RTE implementation record",
+    "body": "Ministry of Education: Article 21A and RTE Act effective 1 April 2010; see the ministry RTE page for the notified provisions.",
+    "src": "https://education.gov.in/rte"
+   }
+  ],
+  "unverified": true,
+  "src": [
+   {
+    "t": "RTE - Ministry of Education",
+    "u": "https://education.gov.in/rte"
+   },
+   {
+    "t": "Eighty-sixth Amendment - Wikipedia",
+    "u": "https://en.wikipedia.com/wiki/Eighty-sixth_Amendment_of_the_Constitution_of_India"
+   }
+  ]
+ }
+]

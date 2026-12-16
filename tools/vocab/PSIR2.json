@@ -1,0 +1,1818 @@
+{
+"paper": "PSIR2",
+"terms": [
+{
+"u": "PSIR2-U01",
+"t": "Comparative method",
+"k": "concept",
+"m": "Systematic comparison of cases to test hypotheses about political phenomena.",
+"e": "Most similar and most different systems designs"
+},
+{
+"u": "PSIR2-U01",
+"t": "Traditional institutional approach",
+"k": "concept",
+"m": "Study of formal institutions such as constitutions, legislatures and executives.",
+"e": "Compare Westminster and presidential systems"
+},
+{
+"u": "PSIR2-U01",
+"t": "Behavioural approach",
+"k": "concept",
+"m": "Focus on observable political behaviour using empirical, scientific methods.",
+"e": "David Easton, Robert Dahl; voting studies"
+},
+{
+"u": "PSIR2-U01",
+"t": "Structural-functional approach",
+"k": "concept",
+"m": "Analyses political systems through the functions performed by their structures.",
+"e": "Gabriel Almond and Powell"
+},
+{
+"u": "PSIR2-U01",
+"t": "Political culture",
+"k": "concept",
+"m": "Shared attitudes, beliefs and values that shape political behaviour.",
+"e": "Almond and Verba, The Civic Culture"
+},
+{
+"u": "PSIR2-U01",
+"t": "Political economy approach",
+"k": "concept",
+"m": "Explains politics through interaction of economic structures and power.",
+"e": "Dependency, world-systems and rational choice"
+},
+{
+"u": "PSIR2-U01",
+"t": "Political sociology",
+"k": "concept",
+"m": "Study of the social bases of power, class, ethnicity and political change.",
+"e": "Lipset's social requisites of democracy"
+},
+{
+"u": "PSIR2-U01",
+"t": "Neo-institutionalism",
+"k": "concept",
+"m": "Stresses how rules and institutions shape actors' choices and outcomes.",
+"e": "Historical, rational choice and sociological variants"
+},
+{
+"u": "PSIR2-U01",
+"t": "Rational choice theory",
+"k": "concept",
+"m": "Assumes actors rationally maximise their interests in political decisions.",
+"e": "Anthony Downs, economic theory of democracy"
+},
+{
+"u": "PSIR2-U01",
+"t": "Limits of comparative method",
+"k": "concept",
+"m": "Problems of too many variables, few cases and cultural bias in comparison.",
+"e": "Galton's problem; Lijphart on small-N"
+},
+{
+"u": "PSIR2-U01",
+"t": "Systems theory",
+"k": "concept",
+"m": "Treats politics as a system with inputs, outputs and feedback.",
+"e": "David Easton"
+},
+{
+"u": "PSIR2-U01",
+"t": "Political development",
+"k": "concept",
+"m": "Process of institution building, participation and capacity growth in new states.",
+"e": "Samuel Huntington, Political Order in Changing Societies"
+},
+{
+"u": "PSIR2-U01",
+"t": "Modernisation theory",
+"k": "concept",
+"m": "Holds that economic growth leads to democratic and social change along Western lines.",
+"e": "W. W. Rostow, Lipset"
+},
+{
+"u": "PSIR2-U02",
+"t": "Capitalist state",
+"k": "concept",
+"m": "State whose structure and policies support private property and capital accumulation.",
+"e": "Marxist reading of liberal democracies"
+},
+{
+"u": "PSIR2-U02",
+"t": "Welfare state",
+"k": "concept",
+"m": "State that provides social security and public services to citizens.",
+"e": "Beveridge Report, 1942; Nordic model"
+},
+{
+"u": "PSIR2-U02",
+"t": "Relative autonomy of the state",
+"k": "concept",
+"m": "State acts with some independence from the dominant class to preserve the system.",
+"e": "Nicos Poulantzas"
+},
+{
+"u": "PSIR2-U02",
+"t": "Instrumentalist theory of state",
+"k": "concept",
+"m": "State is a tool directly controlled by the capitalist class.",
+"e": "Ralph Miliband"
+},
+{
+"u": "PSIR2-U02",
+"t": "Socialist state",
+"k": "concept",
+"m": "State where means of production are publicly owned and guided by a party.",
+"e": "Soviet Union, China"
+},
+{
+"u": "PSIR2-U02",
+"t": "Post-colonial state",
+"k": "concept",
+"m": "State shaped by colonial legacies, weak institutions and developmental tasks.",
+"e": "Hamza Alavi's overdeveloped state"
+},
+{
+"u": "PSIR2-U02",
+"t": "Developmental state",
+"k": "concept",
+"m": "State that leads economic growth through planning and industrial policy.",
+"e": "South Korea, Japan, Chalmers Johnson"
+},
+{
+"u": "PSIR2-U02",
+"t": "Neo-liberal state",
+"k": "concept",
+"m": "State that rolls back welfare and regulation in favour of markets.",
+"e": "Thatcher and Reagan reforms"
+},
+{
+"u": "PSIR2-U02",
+"t": "Hegemony",
+"k": "concept",
+"m": "Rule through consent and cultural leadership alongside coercion.",
+"e": "Antonio Gramsci"
+},
+{
+"u": "PSIR2-U02",
+"t": "Corporatism",
+"k": "concept",
+"m": "System where state integrates organised interest groups into policy-making.",
+"e": "Philippe Schmitter; Scandinavian countries"
+},
+{
+"u": "PSIR2-U02",
+"t": "Authoritarian bureaucratic state",
+"k": "concept",
+"m": "Military-technocratic regime excluding popular sectors to promote growth.",
+"e": "Guillermo O'Donnell; Latin America"
+},
+{
+"u": "PSIR2-U02",
+"t": "Advanced industrial societies",
+"k": "concept",
+"m": "Wealthy economies with large service sectors and post-material values.",
+"e": "Ronald Inglehart"
+},
+{
+"u": "PSIR2-U02",
+"t": "Failed state",
+"k": "concept",
+"m": "State unable to maintain order, provide services or control territory.",
+"e": "Somalia; Fragile States Index"
+},
+{
+"u": "PSIR2-U03",
+"t": "Party systems",
+"k": "concept",
+"m": "Pattern of competition among parties: one-party, two-party or multi-party.",
+"e": "Duverger's law on plurality rule and two parties"
+},
+{
+"u": "PSIR2-U03",
+"t": "Catch-all party",
+"k": "concept",
+"m": "Party that broadens its appeal beyond a single class or ideology.",
+"e": "Otto Kirchheimer"
+},
+{
+"u": "PSIR2-U03",
+"t": "Cadre party",
+"k": "concept",
+"m": "Party of small disciplined elite activists rather than mass membership.",
+"e": "Maurice Duverger; Communist parties"
+},
+{
+"u": "PSIR2-U03",
+"t": "Iron law of oligarchy",
+"k": "concept",
+"m": "Every organisation, even democratic, tends to be ruled by a small elite.",
+"e": "Robert Michels"
+},
+{
+"u": "PSIR2-U03",
+"t": "Pressure groups",
+"k": "concept",
+"m": "Organisations influencing policy without contesting elections.",
+"e": "Interest and promotional groups"
+},
+{
+"u": "PSIR2-U03",
+"t": "Pluralism",
+"k": "concept",
+"m": "View that power is dispersed among many competing groups.",
+"e": "Robert Dahl, Who Governs?"
+},
+{
+"u": "PSIR2-U03",
+"t": "Neo-corporatism",
+"k": "concept",
+"m": "Tripartite bargaining among state, labour and business.",
+"e": "Austria, Sweden"
+},
+{
+"u": "PSIR2-U03",
+"t": "New social movements",
+"k": "concept",
+"m": "Movements around identity, environment, peace and gender rather than class.",
+"e": "Chipko, women's movement"
+},
+{
+"u": "PSIR2-U03",
+"t": "Electoral systems",
+"k": "concept",
+"m": "Rules converting votes into seats, such as first-past-the-post and proportional representation.",
+"e": "Germany's mixed-member system"
+},
+{
+"u": "PSIR2-U03",
+"t": "Resource mobilisation theory",
+"k": "concept",
+"m": "Movements succeed by organising resources and leadership.",
+"e": "McCarthy and Zald"
+},
+{
+"u": "PSIR2-U03",
+"t": "Cleavage theory",
+"k": "concept",
+"m": "Parties form around deep social cleavages such as class, religion and centre-periphery.",
+"e": "Lipset and Rokkan"
+},
+{
+"u": "PSIR2-U03",
+"t": "Voter turnout and participation",
+"k": "concept",
+"m": "Extent of citizens' involvement in elections and politics.",
+"e": "Compulsory voting in Australia"
+},
+{
+"u": "PSIR2-U03",
+"t": "Populism",
+"k": "concept",
+"m": "Politics pitting a pure people against a corrupt elite.",
+"e": "Latin American and contemporary European populists"
+},
+{
+"u": "PSIR2-U03",
+"t": "Anti-establishment party",
+"k": "concept",
+"m": "Party rising against mainstream politics on a protest platform.",
+"e": "Aam Aadmi Party after 2011 anti-corruption movement"
+},
+{
+"u": "PSIR2-U04",
+"t": "Globalisation",
+"k": "concept",
+"m": "Growing worldwide integration of economies, cultures and politics.",
+"e": "Post-1990s capital and technology flows"
+},
+{
+"u": "PSIR2-U04",
+"t": "Hyperglobalism",
+"k": "concept",
+"m": "View that globalisation is eroding state sovereignty and creating a borderless economy.",
+"e": "Kenichi Ohmae"
+},
+{
+"u": "PSIR2-U04",
+"t": "Washington Consensus",
+"k": "concept",
+"m": "Market-oriented reform package promoted by IMF, World Bank and US Treasury.",
+"e": "John Williamson, 1989"
+},
+{
+"u": "PSIR2-U04",
+"t": "Structural adjustment",
+"k": "concept",
+"m": "Conditional loan policies requiring liberalisation, privatisation and fiscal discipline.",
+"e": "IMF programmes in Africa and Latin America"
+},
+{
+"u": "PSIR2-U04",
+"t": "Economic liberalisation in India",
+"k": "event",
+"m": "1991 reforms opening the Indian economy to trade and investment.",
+"e": "Narasimha Rao and Manmohan Singh"
+},
+{
+"u": "PSIR2-U04",
+"t": "Anti-globalisation movement",
+"k": "event",
+"m": "Protests against corporate globalisation and trade rules.",
+"e": "Seattle WTO protests, 1999; World Social Forum"
+},
+{
+"u": "PSIR2-U04",
+"t": "Glocalisation",
+"k": "concept",
+"m": "Interaction of global forces with local cultures and practices.",
+"e": "Roland Robertson"
+},
+{
+"u": "PSIR2-U04",
+"t": "Global village",
+"k": "concept",
+"m": "World shrunk by communication technology into one interconnected community.",
+"e": "Marshall McLuhan"
+},
+{
+"u": "PSIR2-U04",
+"t": "Multinational corporations",
+"k": "body",
+"m": "Firms operating across countries with significant economic and political influence.",
+"e": "Bhopal gas disaster, Union Carbide"
+},
+{
+"u": "PSIR2-U04",
+"t": "Dependency theory",
+"k": "concept",
+"m": "Underdevelopment results from the periphery's subordinate position to the core.",
+"e": "Andre Gunder Frank, Samir Amin"
+},
+{
+"u": "PSIR2-U04",
+"t": "Deglobalisation",
+"k": "concept",
+"m": "Retreat from global integration through protectionism and reshoring.",
+"e": "Brexit, US-China trade war"
+},
+{
+"u": "PSIR2-U04",
+"t": "East Asian miracle",
+"k": "event",
+"m": "Rapid state-led growth in East Asian economies using export-oriented strategy.",
+"e": "South Korea, Taiwan, Singapore"
+},
+{
+"u": "PSIR2-U04",
+"t": "Digital divide",
+"k": "concept",
+"m": "Unequal access to information technology between and within countries.",
+"e": "Rural-urban gap in India"
+},
+{
+"u": "PSIR2-U05",
+"t": "Idealism",
+"k": "concept",
+"m": "View that cooperation, law and institutions can build peace in international relations.",
+"e": "Woodrow Wilson's Fourteen Points, 1918"
+},
+{
+"u": "PSIR2-U05",
+"t": "Classical realism",
+"k": "concept",
+"m": "Politics governed by human nature and the struggle for power.",
+"e": "Hans Morgenthau, Politics Among Nations"
+},
+{
+"u": "PSIR2-U05",
+"t": "Neorealism",
+"k": "concept",
+"m": "International structure of anarchy, not human nature, drives state behaviour.",
+"e": "Kenneth Waltz, Theory of International Politics"
+},
+{
+"u": "PSIR2-U05",
+"t": "Marxist approach to IR",
+"k": "concept",
+"m": "Sees international relations as shaped by capitalism and class exploitation.",
+"e": "Lenin's Imperialism; world-systems of Wallerstein"
+},
+{
+"u": "PSIR2-U05",
+"t": "Functionalism",
+"k": "concept",
+"m": "Cooperation in technical areas gradually builds peace beyond the nation-state.",
+"e": "David Mitrany; WHO, ILO"
+},
+{
+"u": "PSIR2-U05",
+"t": "Neofunctionalism",
+"k": "concept",
+"m": "Integration spills over from one sector to others.",
+"e": "Ernst Haas; European Coal and Steel Community"
+},
+{
+"u": "PSIR2-U05",
+"t": "Systems theory in IR",
+"k": "concept",
+"m": "Treats international politics as a system of interacting units and structure.",
+"e": "Morton Kaplan, six models"
+},
+{
+"u": "PSIR2-U05",
+"t": "Neoliberal institutionalism",
+"k": "concept",
+"m": "Institutions help states cooperate under anarchy.",
+"e": "Keohane and Nye, Power and Interdependence"
+},
+{
+"u": "PSIR2-U05",
+"t": "Constructivism",
+"k": "concept",
+"m": "Identities, norms and ideas shape international politics.",
+"e": "Alexander Wendt, anarchy is what states make of it"
+},
+{
+"u": "PSIR2-U05",
+"t": "Security dilemma",
+"k": "concept",
+"m": "One state's defensive measures make others feel insecure, spiralling to arms races.",
+"e": "John Herz; India-Pakistan"
+},
+{
+"u": "PSIR2-U05",
+"t": "Anarchy",
+"k": "concept",
+"m": "Absence of a world government above states.",
+"e": "Basis of realist thinking"
+},
+{
+"u": "PSIR2-U05",
+"t": "Feminist approach to IR",
+"k": "concept",
+"m": "Highlights gendered nature of power, war and security.",
+"e": "Cynthia Enloe; UNSCR 1325"
+},
+{
+"u": "PSIR2-U05",
+"t": "Peace through law",
+"k": "concept",
+"m": "Belief that international law and organisations can restrain war.",
+"e": "League of Nations, 1920"
+},
+{
+"u": "PSIR2-U05",
+"t": "Twenty Years' Crisis",
+"k": "concept",
+"m": "E. H. Carr's critique of utopian idealism after the League's failure.",
+"e": "Book published 1939"
+},
+{
+"u": "PSIR2-U06",
+"t": "National interest",
+"k": "concept",
+"m": "Core goals of a state such as security, economy and values guiding policy.",
+"e": "Morgenthau: interest defined as power"
+},
+{
+"u": "PSIR2-U06",
+"t": "Hard power and soft power",
+"k": "concept",
+"m": "Coercive and attractive means of influence respectively.",
+"e": "Joseph Nye; India's cultural diplomacy"
+},
+{
+"u": "PSIR2-U06",
+"t": "Balance of power",
+"k": "concept",
+"m": "Distribution of power preventing any one state from dominating.",
+"e": "Concert of Europe; Cold War"
+},
+{
+"u": "PSIR2-U06",
+"t": "Deterrence",
+"k": "concept",
+"m": "Preventing attack by threat of unacceptable retaliation.",
+"e": "Mutual assured destruction; India's no first use"
+},
+{
+"u": "PSIR2-U06",
+"t": "Collective security",
+"k": "concept",
+"m": "System where all states commit to act against any aggressor.",
+"e": "UN Charter Chapter VII"
+},
+{
+"u": "PSIR2-U06",
+"t": "Non-state actors",
+"k": "concept",
+"m": "Entities such as NGOs, multinationals and terror groups that act across borders.",
+"e": "Greenpeace, Al-Qaeda"
+},
+{
+"u": "PSIR2-U06",
+"t": "Human security",
+"k": "concept",
+"m": "Security centred on people covering hunger, health and freedom from fear.",
+"e": "UNDP Human Development Report, 1994"
+},
+{
+"u": "PSIR2-U06",
+"t": "World-systems theory",
+"k": "concept",
+"m": "World divided into core, semi-periphery and periphery in a capitalist system.",
+"e": "Immanuel Wallerstein"
+},
+{
+"u": "PSIR2-U06",
+"t": "Power",
+"k": "concept",
+"m": "Capacity of a state to influence others' behaviour and outcomes.",
+"e": "Elements of national power in Morgenthau"
+},
+{
+"u": "PSIR2-U06",
+"t": "Complex interdependence",
+"k": "concept",
+"m": "Multiple channels and declining use of force among interdependent states.",
+"e": "Keohane and Nye"
+},
+{
+"u": "PSIR2-U06",
+"t": "Collective defence alliances",
+"k": "concept",
+"m": "Alliances committing members to defend each other.",
+"e": "NATO Article 5"
+},
+{
+"u": "PSIR2-U06",
+"t": "Hegemonic stability theory",
+"k": "concept",
+"m": "Open world economy needs a dominant power to provide order.",
+"e": "Charles Kindleberger; US after 1945"
+},
+{
+"u": "PSIR2-U06",
+"t": "Smart power",
+"k": "concept",
+"m": "Combining hard and soft power effectively.",
+"e": "Hillary Clinton's usage"
+},
+{
+"u": "PSIR2-U07",
+"t": "Cold War",
+"k": "event",
+"m": "Post-1945 rivalry between US-led and Soviet-led blocs without direct war.",
+"e": "1947-1991"
+},
+{
+"u": "PSIR2-U07",
+"t": "Truman Doctrine",
+"k": "concept",
+"m": "US pledge to support free peoples resisting subjugation, to contain communism.",
+"e": "1947, aid to Greece and Turkey"
+},
+{
+"u": "PSIR2-U07",
+"t": "Marshall Plan",
+"k": "scheme",
+"m": "US aid programme for rebuilding Western Europe.",
+"e": "1948"
+},
+{
+"u": "PSIR2-U07",
+"t": "Cuban Missile Crisis",
+"k": "event",
+"m": "1962 standoff over Soviet missiles in Cuba, closest to nuclear war.",
+"e": "Led to hotline and Test Ban Treaty"
+},
+{
+"u": "PSIR2-U07",
+"t": "Détente",
+"k": "concept",
+"m": "Easing of Cold War tensions in the 1970s.",
+"e": "SALT I, 1972; Helsinki Accords"
+},
+{
+"u": "PSIR2-U07",
+"t": "Non-Aligned Movement",
+"k": "body",
+"m": "Grouping of states refusing to join either Cold War bloc.",
+"e": "Belgrade Summit, 1961"
+},
+{
+"u": "PSIR2-U07",
+"t": "NATO",
+"k": "body",
+"m": "Western military alliance formed in 1949.",
+"e": "Expansion eastwards after Cold War"
+},
+{
+"u": "PSIR2-U07",
+"t": "Warsaw Pact",
+"k": "body",
+"m": "Soviet-led military alliance formed in 1955 and dissolved in 1991.",
+"e": "Counter to NATO"
+},
+{
+"u": "PSIR2-U07",
+"t": "Unipolar moment",
+"k": "concept",
+"m": "Period of US dominance after the Soviet collapse.",
+"e": "Charles Krauthammer, 1990"
+},
+{
+"u": "PSIR2-U07",
+"t": "End of History",
+"k": "concept",
+"m": "Thesis that liberal democracy is the final form of government.",
+"e": "Francis Fukuyama, 1989"
+},
+{
+"u": "PSIR2-U07",
+"t": "Clash of Civilizations",
+"k": "concept",
+"m": "Thesis that post-Cold War conflicts follow cultural and civilisational lines.",
+"e": "Samuel Huntington, 1993"
+},
+{
+"u": "PSIR2-U07",
+"t": "Multipolarity",
+"k": "concept",
+"m": "International order with several major power centres.",
+"e": "Rise of China, India, Russia"
+},
+{
+"u": "PSIR2-U07",
+"t": "Disintegration of the Soviet Union",
+"k": "event",
+"m": "Collapse of the USSR in 1991 ending the bipolar order.",
+"e": "Glasnost and perestroika under Gorbachev"
+},
+{
+"u": "PSIR2-U07",
+"t": "Arms race",
+"k": "concept",
+"m": "Competitive build-up of weapons between rival powers.",
+"e": "US-USSR nuclear arsenals"
+},
+{
+"u": "PSIR2-U07",
+"t": "Thucydides trap",
+"k": "concept",
+"m": "Risk of war when a rising power challenges an established one.",
+"e": "Graham Allison; US-China"
+},
+{
+"u": "PSIR2-U08",
+"t": "Bretton Woods system",
+"k": "event",
+"m": "1944 order creating IMF, World Bank and fixed exchange rates tied to the dollar.",
+"e": "Collapsed in 1971"
+},
+{
+"u": "PSIR2-U08",
+"t": "GATT",
+"k": "law",
+"m": "General Agreement on Tariffs and Trade, 1947, precursor of the WTO.",
+"e": "Uruguay Round led to WTO"
+},
+{
+"u": "PSIR2-U08",
+"t": "World Trade Organization",
+"k": "body",
+"m": "Body administering trade rules and dispute settlement since 1995.",
+"e": "Doha Round stalled"
+},
+{
+"u": "PSIR2-U08",
+"t": "CMEA",
+"k": "body",
+"m": "Soviet-led economic bloc of socialist states, also called Comecon.",
+"e": "1949-1991"
+},
+{
+"u": "PSIR2-U08",
+"t": "New International Economic Order",
+"k": "concept",
+"m": "1974 demand by developing countries for fairer trade and resource terms.",
+"e": "UN General Assembly declaration"
+},
+{
+"u": "PSIR2-U08",
+"t": "G77",
+"k": "body",
+"m": "Coalition of developing countries in the UN promoting collective economic interests.",
+"e": "Formed 1964"
+},
+{
+"u": "PSIR2-U08",
+"t": "UNCTAD",
+"k": "body",
+"m": "UN body for trade and development issues of developing countries.",
+"e": "Established 1964"
+},
+{
+"u": "PSIR2-U08",
+"t": "Marshall Plan and OEEC",
+"k": "scheme",
+"m": "US aid coordinated through a European body in post-war recovery.",
+"e": "Forerunner of OECD"
+},
+{
+"u": "PSIR2-U08",
+"t": "Nixon shock",
+"k": "event",
+"m": "1971 US end of dollar convertibility into gold.",
+"e": "Ended Bretton Woods fixed rates"
+},
+{
+"u": "PSIR2-U08",
+"t": "Trade-Related Intellectual Property Rights",
+"k": "law",
+"m": "WTO agreement setting minimum standards for intellectual property protection.",
+"e": "Compulsory licensing and India's patent law"
+},
+{
+"u": "PSIR2-U08",
+"t": "Special and differential treatment",
+"k": "concept",
+"m": "WTO provisions giving developing countries longer time and flexibilities.",
+"e": "India invokes in agriculture talks"
+},
+{
+"u": "PSIR2-U08",
+"t": "Public stockholding",
+"k": "concept",
+"m": "Government buying and storing food grains for food security, contested at WTO.",
+"e": "India's peace clause demand, Bali 2013"
+},
+{
+"u": "PSIR2-U08",
+"t": "Group of Seven",
+"k": "body",
+"m": "Grouping of advanced economies coordinating economic policy.",
+"e": "Formed 1970s"
+},
+{
+"u": "PSIR2-U08",
+"t": "Transition economies",
+"k": "concept",
+"m": "Former socialist states shifting to market systems.",
+"e": "Shock therapy in Russia"
+},
+{
+"u": "PSIR2-U09",
+"t": "UN Charter",
+"k": "law",
+"m": "Founding document of the UN adopted in 1945.",
+"e": "Chapters VI and VII on peaceful settlement and enforcement"
+},
+{
+"u": "PSIR2-U09",
+"t": "Veto power",
+"k": "concept",
+"m": "Right of five permanent members to block substantive Security Council resolutions.",
+"e": "US, UK, France, Russia, China"
+},
+{
+"u": "PSIR2-U09",
+"t": "Uniting for Peace resolution",
+"k": "law",
+"m": "1950 General Assembly mechanism to act when the Security Council is deadlocked.",
+"e": "Korean War"
+},
+{
+"u": "PSIR2-U09",
+"t": "UN peacekeeping",
+"k": "concept",
+"m": "Deployment of neutral forces with consent of parties to monitor peace.",
+"e": "Dag Hammarskjold, UNEF 1956"
+},
+{
+"u": "PSIR2-U09",
+"t": "Responsibility to protect",
+"k": "concept",
+"m": "Norm that the international community must act when a state fails to protect its people from mass atrocities.",
+"e": "2005 World Summit; Libya 2011"
+},
+{
+"u": "PSIR2-U09",
+"t": "ECOSOC",
+"k": "body",
+"m": "UN organ coordinating economic and social work and specialised agencies.",
+"e": "54 members"
+},
+{
+"u": "PSIR2-U09",
+"t": "UNESCO",
+"k": "body",
+"m": "UN agency for education, science and culture.",
+"e": "World Heritage List"
+},
+{
+"u": "PSIR2-U09",
+"t": "International Labour Organization",
+"k": "body",
+"m": "Tripartite UN agency setting labour standards.",
+"e": "Founded 1919"
+},
+{
+"u": "PSIR2-U09",
+"t": "Food and Agriculture Organization",
+"k": "body",
+"m": "UN agency leading efforts to defeat hunger.",
+"e": "Rome-based"
+},
+{
+"u": "PSIR2-U09",
+"t": "UNICEF",
+"k": "body",
+"m": "UN agency for children's rights and welfare.",
+"e": "Immunisation drives"
+},
+{
+"u": "PSIR2-U09",
+"t": "UN Security Council reform",
+"k": "concept",
+"m": "Proposals to expand membership and curb the veto.",
+"e": "G4 and Uniting for Consensus groups"
+},
+{
+"u": "PSIR2-U09",
+"t": "UN Trusteeship Council",
+"k": "body",
+"m": "Organ that supervised trust territories, now suspended.",
+"e": "Task completed with Palau, 1994"
+},
+{
+"u": "PSIR2-U09",
+"t": "UN Human Rights Council",
+"k": "body",
+"m": "Body of 47 states promoting and protecting human rights.",
+"e": "Universal Periodic Review"
+},
+{
+"u": "PSIR2-U09",
+"t": "Peacebuilding Commission",
+"k": "body",
+"m": "UN advisory body supporting post-conflict recovery.",
+"e": "Created 2005"
+},
+{
+"u": "PSIR2-U10",
+"t": "European Union",
+"k": "body",
+"m": "Supranational union of European states with single market and common policies.",
+"e": "Maastricht Treaty, 1992"
+},
+{
+"u": "PSIR2-U10",
+"t": "Maastricht Treaty",
+"k": "law",
+"m": "Treaty creating the EU and paving the way to the euro.",
+"e": "Signed 1992"
+},
+{
+"u": "PSIR2-U10",
+"t": "Eurozone",
+"k": "concept",
+"m": "Countries using the euro, tied by a common currency and central bank.",
+"e": "Greek debt crisis"
+},
+{
+"u": "PSIR2-U10",
+"t": "Brexit",
+"k": "event",
+"m": "United Kingdom's exit from the EU after 2016 referendum.",
+"e": "Left in 2020"
+},
+{
+"u": "PSIR2-U10",
+"t": "Schengen area",
+"k": "concept",
+"m": "Zone of border-free travel among many European states.",
+"e": "Schengen Agreement, 1985"
+},
+{
+"u": "PSIR2-U10",
+"t": "ASEAN",
+"k": "body",
+"m": "Southeast Asian grouping founded in 1967 emphasising consensus and non-interference.",
+"e": "ASEAN Way; ASEAN Charter 2008"
+},
+{
+"u": "PSIR2-U10",
+"t": "APEC",
+"k": "body",
+"m": "Forum promoting free trade among Asia-Pacific economies.",
+"e": "Established 1989"
+},
+{
+"u": "PSIR2-U10",
+"t": "SAARC",
+"k": "body",
+"m": "South Asian regional organisation set up in 1985.",
+"e": "Stalled after 2016 Islamabad summit"
+},
+{
+"u": "PSIR2-U10",
+"t": "NAFTA",
+"k": "law",
+"m": "North American free trade agreement among US, Canada and Mexico.",
+"e": "Replaced by USMCA, 2020"
+},
+{
+"u": "PSIR2-U10",
+"t": "Regionalism",
+"k": "concept",
+"m": "Cooperation among geographically proximate states in economic and political domains.",
+"e": "Open and closed regionalism"
+},
+{
+"u": "PSIR2-U10",
+"t": "Supranationalism",
+"k": "concept",
+"m": "Authority above states through transfer of sovereignty to common institutions.",
+"e": "European Commission and Court of Justice"
+},
+{
+"u": "PSIR2-U10",
+"t": "ASEAN Regional Forum",
+"k": "body",
+"m": "Dialogue forum on Asia-Pacific security in which India participates.",
+"e": "Formed 1994"
+},
+{
+"u": "PSIR2-U10",
+"t": "Mercosur",
+"k": "body",
+"m": "South American trade bloc led by Brazil and Argentina.",
+"e": "Treaty of Asuncion, 1991"
+},
+{
+"u": "PSIR2-U10",
+"t": "African Union",
+"k": "body",
+"m": "Continental union of African states promoting unity and development.",
+"e": "Replaced OAU in 2002"
+},
+{
+"u": "PSIR2-U11",
+"t": "Universal Declaration of Human Rights",
+"k": "law",
+"m": "1948 UN declaration setting out basic civil, political, economic and social rights.",
+"e": "Drafted under Eleanor Roosevelt"
+},
+{
+"u": "PSIR2-U11",
+"t": "Generations of rights",
+"k": "concept",
+"m": "Classification of civil-political, socio-economic and solidarity rights.",
+"e": "Karel Vasak"
+},
+{
+"u": "PSIR2-U11",
+"t": "Humanitarian intervention",
+"k": "concept",
+"m": "Use of force by outsiders to stop grave abuses within a state.",
+"e": "Kosovo 1999"
+},
+{
+"u": "PSIR2-U11",
+"t": "Democracy promotion",
+"k": "concept",
+"m": "External efforts to spread democratic institutions.",
+"e": "US Iraq war rationale"
+},
+{
+"u": "PSIR2-U11",
+"t": "Sustainable development",
+"k": "concept",
+"m": "Meeting present needs without compromising future generations.",
+"e": "Brundtland Report, 1987"
+},
+{
+"u": "PSIR2-U11",
+"t": "Common but differentiated responsibilities",
+"k": "concept",
+"m": "All states share responsibility on climate but with different duties by capacity.",
+"e": "Rio Declaration, 1992; India's stand"
+},
+{
+"u": "PSIR2-U11",
+"t": "Paris Agreement",
+"k": "law",
+"m": "2015 climate accord limiting warming through nationally determined contributions.",
+"e": "India's net-zero by 2070 pledge"
+},
+{
+"u": "PSIR2-U11",
+"t": "Gender justice",
+"k": "concept",
+"m": "Fair treatment and equal outcomes regardless of gender.",
+"e": "CEDAW, 1979; Beijing Declaration, 1995"
+},
+{
+"u": "PSIR2-U11",
+"t": "State terrorism and cross-border terrorism",
+"k": "concept",
+"m": "Use of terror groups as instruments of state policy across borders.",
+"e": "26/11 Mumbai attack"
+},
+{
+"u": "PSIR2-U11",
+"t": "Comprehensive Convention on International Terrorism",
+"k": "law",
+"m": "India-proposed draft treaty to define and criminalise terrorism, still stalled.",
+"e": "Proposed 1996"
+},
+{
+"u": "PSIR2-U11",
+"t": "Nuclear Non-Proliferation Treaty",
+"k": "law",
+"m": "1968 treaty restricting nuclear weapons to five recognised states.",
+"e": "India refused to sign as discriminatory"
+},
+{
+"u": "PSIR2-U11",
+"t": "Comprehensive Test Ban Treaty",
+"k": "law",
+"m": "Treaty banning all nuclear test explosions.",
+"e": "India has not signed"
+},
+{
+"u": "PSIR2-U11",
+"t": "Environmental refugees",
+"k": "concept",
+"m": "People displaced by environmental degradation and climate change.",
+"e": "Sundarbans, small island states"
+},
+{
+"u": "PSIR2-U11",
+"t": "Cultural relativism versus universalism",
+"k": "concept",
+"m": "Debate over whether human rights are universal or culturally specific.",
+"e": "Asian values debate"
+},
+{
+"u": "PSIR2-U11",
+"t": "Treaty on the Prohibition of Nuclear Weapons",
+"k": "law",
+"m": "2017 treaty banning nuclear weapons, opposed by nuclear states.",
+"e": "India did not join"
+},
+{
+"u": "PSIR2-U12",
+"t": "Determinants of foreign policy",
+"k": "concept",
+"m": "Geography, history, economy, leadership and domestic politics shaping external policy.",
+"e": "Kautilya's mandala and Nehru's vision"
+},
+{
+"u": "PSIR2-U12",
+"t": "Panchsheel",
+"k": "law",
+"m": "Five principles of peaceful coexistence agreed with China.",
+"e": "1954 Tibet agreement"
+},
+{
+"u": "PSIR2-U12",
+"t": "Ministry of External Affairs",
+"k": "body",
+"m": "Nodal ministry for India's foreign policy and diplomacy.",
+"e": "Foreign Secretary and Indian Foreign Service"
+},
+{
+"u": "PSIR2-U12",
+"t": "National Security Council",
+"k": "body",
+"m": "Apex body advising the Prime Minister on security and strategic issues.",
+"e": "Set up 1998; National Security Adviser"
+},
+{
+"u": "PSIR2-U12",
+"t": "Strategic autonomy",
+"k": "concept",
+"m": "India's ability to take independent foreign policy decisions.",
+"e": "Multi-alignment"
+},
+{
+"u": "PSIR2-U12",
+"t": "Multi-alignment",
+"k": "concept",
+"m": "Engaging multiple powers on issue basis instead of formal alliances.",
+"e": "India in Quad and BRICS"
+},
+{
+"u": "PSIR2-U12",
+"t": "Nehruvian idealism",
+"k": "concept",
+"m": "Foreign policy based on non-alignment, anti-colonialism and peace.",
+"e": "Asian Relations Conference, 1947"
+},
+{
+"u": "PSIR2-U12",
+"t": "Gujral Doctrine",
+"k": "concept",
+"m": "Policy of non-reciprocal accommodation toward small neighbours.",
+"e": "1996-97"
+},
+{
+"u": "PSIR2-U12",
+"t": "Indian Technical and Economic Cooperation",
+"k": "scheme",
+"m": "Programme providing technical training to developing countries.",
+"e": "Launched 1964"
+},
+{
+"u": "PSIR2-U12",
+"t": "Parliament and foreign policy",
+"k": "concept",
+"m": "Limited legislative role in treaty making, with executive power under Article 253.",
+"e": "Treaties need legislation for domestic effect"
+},
+{
+"u": "PSIR2-U12",
+"t": "Vasudhaiva Kutumbakam",
+"k": "concept",
+"m": "Ancient idea of the world as one family used in India's diplomacy.",
+"e": "G20 theme, 2023"
+},
+{
+"u": "PSIR2-U12",
+"t": "Realpolitik in Indian foreign policy",
+"k": "concept",
+"m": "Shift toward pragmatism and power considerations after the Cold War.",
+"e": "1971 Indo-Soviet Treaty"
+},
+{
+"u": "PSIR2-U12",
+"t": "Look West policy",
+"k": "scheme",
+"m": "Policy of deeper engagement with West Asia and Gulf.",
+"e": "Think West and Link West"
+},
+{
+"u": "PSIR2-U13",
+"t": "Non-alignment",
+"k": "concept",
+"m": "Policy of staying out of power blocs and retaining independent judgement.",
+"e": "Nehru, Nasser and Tito"
+},
+{
+"u": "PSIR2-U13",
+"t": "Bandung Conference",
+"k": "event",
+"m": "1955 Afro-Asian conference that anticipated the non-aligned movement.",
+"e": "Ten principles of Bandung"
+},
+{
+"u": "PSIR2-U13",
+"t": "Belgrade Summit",
+"k": "event",
+"m": "First NAM summit held in 1961.",
+"e": "25 members attended"
+},
+{
+"u": "PSIR2-U13",
+"t": "Indo-Soviet Treaty of 1971",
+"k": "law",
+"m": "Treaty of peace and friendship seen as a tilt from strict non-alignment.",
+"e": "Signed during Bangladesh crisis"
+},
+{
+"u": "PSIR2-U13",
+"t": "NAM after Cold War",
+"k": "concept",
+"m": "Debate on relevance of NAM after bipolarity ended.",
+"e": "Focus on economic issues and South-South cooperation"
+},
+{
+"u": "PSIR2-U13",
+"t": "Harare Declaration",
+"k": "event",
+"m": "1989 NAM stance on ending apartheid in South Africa.",
+"e": "India's anti-apartheid role"
+},
+{
+"u": "PSIR2-U13",
+"t": "Anti-colonialism",
+"k": "concept",
+"m": "Opposition to colonial rule and support for decolonisation.",
+"e": "India backed Indonesia and Namibia"
+},
+{
+"u": "PSIR2-U13",
+"t": "South-South cooperation",
+"k": "concept",
+"m": "Cooperation among developing countries.",
+"e": "IBSA; BRICS"
+},
+{
+"u": "PSIR2-U13",
+"t": "Delhi NAM Summit 1983",
+"k": "event",
+"m": "Seventh NAM summit hosted by India with Indira Gandhi as chair.",
+"e": "Focus on disarmament and economic order"
+},
+{
+"u": "PSIR2-U13",
+"t": "Suez Crisis",
+"k": "event",
+"m": "1956 crisis over Suez Canal where India backed Egypt and opposed intervention.",
+"e": "Nehru's stand on Hungary also debated"
+},
+{
+"u": "PSIR2-U13",
+"t": "Disarmament advocacy",
+"k": "concept",
+"m": "India's push for global nuclear disarmament within NAM.",
+"e": "Rajiv Gandhi Action Plan, 1988"
+},
+{
+"u": "PSIR2-U14",
+"t": "South Asian Free Trade Area",
+"k": "law",
+"m": "Agreement to reduce tariffs among SAARC members.",
+"e": "SAFTA in force 2006"
+},
+{
+"u": "PSIR2-U14",
+"t": "Look East Policy",
+"k": "scheme",
+"m": "Policy launched in 1991 to engage Southeast Asia economically and strategically.",
+"e": "Narasimha Rao"
+},
+{
+"u": "PSIR2-U14",
+"t": "BBIN initiative",
+"k": "scheme",
+"m": "Sub-regional connectivity effort of Bangladesh, Bhutan, India and Nepal.",
+"e": "Motor Vehicles Agreement"
+},
+{
+"u": "PSIR2-U14",
+"t": "South Asia Satellite",
+"k": "scheme",
+"m": "Communication satellite gifted by India to neighbours.",
+"e": "Launched 2017"
+},
+{
+"u": "PSIR2-U14",
+"t": "India-Bangladesh relations",
+"k": "event",
+"m": "Ties shaped by 1971 liberation, water sharing and border settlement.",
+"e": "Teesta water dispute"
+},
+{
+"u": "PSIR2-U14",
+"t": "Simla Agreement",
+"k": "law",
+"m": "1972 India-Pakistan accord to settle disputes bilaterally.",
+"e": "Line of Control"
+},
+{
+"u": "PSIR2-U14",
+"t": "Kartarpur Corridor",
+"k": "scheme",
+"m": "Visa-free pilgrim corridor to Gurdwara in Pakistan opened in 2019.",
+"e": "Example of people-to-people links"
+},
+{
+"u": "PSIR2-U14",
+"t": "Sri Lanka's 13th Amendment",
+"k": "law",
+"m": "Provision for devolution to Tamil areas, a focus of India's diplomacy.",
+"e": "Following 1987 accord"
+},
+{
+"u": "PSIR2-U14",
+"t": "Indian Ocean Region",
+"k": "concept",
+"m": "India's maritime neighbourhood vital for trade and security.",
+"e": "SAGAR, MAHASAGAR vision"
+},
+{
+"u": "PSIR2-U14",
+"t": "Big brother syndrome",
+"k": "concept",
+"m": "Smaller neighbours' perception of India as dominant and intrusive.",
+"e": "Nepal blockade 2015"
+},
+{
+"u": "PSIR2-U14",
+"t": "Connectivity projects",
+"k": "concept",
+"m": "Road, rail and energy links with neighbours to boost integration.",
+"e": "Kaladan project; Agartala-Akhaura rail"
+},
+{
+"u": "PSIR2-U14",
+"t": "Act East Policy",
+"k": "scheme",
+"m": "2014 upgrade of Look East with greater strategic and cultural content.",
+"e": "Northeast as gateway"
+},
+{
+"u": "PSIR2-U14",
+"t": "Mekong-Ganga Cooperation",
+"k": "body",
+"m": "Forum of India and five Mekong countries for cultural and economic cooperation.",
+"e": "Launched 2000"
+},
+{
+"u": "PSIR2-U15",
+"t": "IBSA Dialogue Forum",
+"k": "body",
+"m": "Cooperation among India, Brazil and South Africa as democracies of the South.",
+"e": "Formed 2003"
+},
+{
+"u": "PSIR2-U15",
+"t": "India-Africa Forum Summit",
+"k": "event",
+"m": "Periodic summit forum for India-Africa partnership.",
+"e": "First held in 2008"
+},
+{
+"u": "PSIR2-U15",
+"t": "Pan-African e-Network",
+"k": "scheme",
+"m": "India-funded satellite and fibre network for tele-education and telemedicine in Africa.",
+"e": "Launched 2009"
+},
+{
+"u": "PSIR2-U15",
+"t": "Africa and the African Union at G20",
+"k": "event",
+"m": "Permanent membership of African Union at G20 backed by India.",
+"e": "2023 New Delhi summit"
+},
+{
+"u": "PSIR2-U15",
+"t": "Voice of Global South Summit",
+"k": "event",
+"m": "India-hosted virtual summit giving developing states a platform.",
+"e": "First held 2023"
+},
+{
+"u": "PSIR2-U15",
+"t": "NIEO",
+"k": "concept",
+"m": "New International Economic Order demand for equitable global economic rules.",
+"e": "India leader with G77"
+},
+{
+"u": "PSIR2-U15",
+"t": "Group of 33",
+"k": "body",
+"m": "Developing country coalition at the WTO defending special products in agriculture.",
+"e": "India a key member"
+},
+{
+"u": "PSIR2-U15",
+"t": "Cancun WTO Ministerial",
+"k": "event",
+"m": "2003 meeting where developing countries led by India, Brazil and China resisted rich-country positions.",
+"e": "G20 trade coalition formed"
+},
+{
+"u": "PSIR2-U15",
+"t": "Special safeguard mechanism",
+"k": "concept",
+"m": "Instrument letting developing countries raise tariffs temporarily against import surges.",
+"e": "India's WTO agriculture demand"
+},
+{
+"u": "PSIR2-U15",
+"t": "Lines of Credit",
+"k": "scheme",
+"m": "Concessional credit extended by India for infrastructure in developing states.",
+"e": "EXIM Bank lines to Africa"
+},
+{
+"u": "PSIR2-U15",
+"t": "Latin America outreach",
+"k": "concept",
+"m": "India's growing engagement with the region on energy, pharmaceuticals and trade.",
+"e": "Lithium in Argentina and Chile"
+},
+{
+"u": "PSIR2-U15",
+"t": "Development partnership",
+"k": "concept",
+"m": "India's demand-driven, non-conditional assistance model.",
+"e": "Development Partnership Administration"
+},
+{
+"u": "PSIR2-U15",
+"t": "Doha Development Agenda",
+"k": "concept",
+"m": "WTO round launched in 2001 to focus on development needs of poorer countries.",
+"e": "Stalled over agriculture subsidies"
+},
+{
+"u": "PSIR2-U15",
+"t": "Bali Package",
+"k": "law",
+"m": "2013 WTO deal including trade facilitation and public stockholding relief.",
+"e": "Peace clause"
+},
+{
+"u": "PSIR2-U16",
+"t": "India-US civil nuclear deal",
+"k": "law",
+"m": "Agreement ending India's nuclear isolation while recognising its status.",
+"e": "123 Agreement, 2008; NSG waiver"
+},
+{
+"u": "PSIR2-U16",
+"t": "Major defence partner",
+"k": "concept",
+"m": "US designation for India enabling advanced defence cooperation.",
+"e": "2016"
+},
+{
+"u": "PSIR2-U16",
+"t": "LEMOA, COMCASA, BECA",
+"k": "law",
+"m": "Foundational defence agreements between India and the US on logistics, communications and geospatial data.",
+"e": "Signed 2016, 2018 and 2020"
+},
+{
+"u": "PSIR2-U16",
+"t": "India-EU Free Trade Agreement",
+"k": "law",
+"m": "Long-negotiated trade pact between India and the EU.",
+"e": "Talks since 2007, resumed 2022"
+},
+{
+"u": "PSIR2-U16",
+"t": "India-Japan Special Strategic and Global Partnership",
+"k": "concept",
+"m": "Close partnership covering defence, infrastructure and technology.",
+"e": "Mumbai-Ahmedabad bullet train"
+},
+{
+"u": "PSIR2-U16",
+"t": "Asia-Africa Growth Corridor",
+"k": "scheme",
+"m": "India-Japan initiative for connectivity between Asia and Africa.",
+"e": "Announced 2017"
+},
+{
+"u": "PSIR2-U16",
+"t": "Doklam standoff",
+"k": "event",
+"m": "2017 India-China military face-off over road building near Bhutan border.",
+"e": "73 days"
+},
+{
+"u": "PSIR2-U16",
+"t": "Galwan clash",
+"k": "event",
+"m": "2020 deadly India-China clash in Ladakh straining relations.",
+"e": "Border disengagement talks since"
+},
+{
+"u": "PSIR2-U16",
+"t": "Special and Privileged Strategic Partnership",
+"k": "concept",
+"m": "Status of India-Russia relationship.",
+"e": "S-400, oil and defence ties"
+},
+{
+"u": "PSIR2-U16",
+"t": "Treaty of Peace, Friendship and Cooperation 1971",
+"k": "law",
+"m": "Indo-Soviet treaty providing security assurance during the Bangladesh war.",
+"e": "Signed August 1971"
+},
+{
+"u": "PSIR2-U16",
+"t": "Wuhan and Mamallapuram summits",
+"k": "event",
+"m": "Informal summits between Modi and Xi to manage ties.",
+"e": "2018 and 2019"
+},
+{
+"u": "PSIR2-U16",
+"t": "Brexit and India-UK relations",
+"k": "event",
+"m": "Post-Brexit trade and strategic engagement between India and the UK.",
+"e": "India-UK trade agreement, 2025"
+},
+{
+"u": "PSIR2-U16",
+"t": "Sino-Indian War",
+"k": "event",
+"m": "1962 border war leading to long mistrust.",
+"e": "Aksai Chin and NEFA"
+},
+{
+"u": "PSIR2-U16",
+"t": "Indo-Pacific vision",
+"k": "concept",
+"m": "India's inclusive Indo-Pacific approach centred on ASEAN.",
+"e": "Shangri-La Dialogue speech, 2018"
+},
+{
+"u": "PSIR2-U17",
+"t": "UN peacekeeping contribution",
+"k": "concept",
+"m": "India's long troop and police contributions to UN missions.",
+"e": "Congo, Korea, Lebanon"
+},
+{
+"u": "PSIR2-U17",
+"t": "Korean War custodian role",
+"k": "event",
+"m": "India chaired the repatriation commission after Korean War.",
+"e": "Neutral Nations Repatriation Commission, 1953"
+},
+{
+"u": "PSIR2-U17",
+"t": "All-women police unit in Liberia",
+"k": "event",
+"m": "First all-female formed police unit in UN peacekeeping from India.",
+"e": "2007"
+},
+{
+"u": "PSIR2-U17",
+"t": "Permanent seat claim",
+"k": "concept",
+"m": "India's argument for a seat on population, economy, democracy and peacekeeping record.",
+"e": "G4 with Brazil, Germany and Japan"
+},
+{
+"u": "PSIR2-U17",
+"t": "Intergovernmental negotiations",
+"k": "event",
+"m": "UN process on Security Council reform that has seen slow progress.",
+"e": "Launched 2009"
+},
+{
+"u": "PSIR2-U17",
+"t": "Uniting for Consensus",
+"k": "body",
+"m": "Group opposing new permanent members, led by Italy, Pakistan and others.",
+"e": "Coffee Club"
+},
+{
+"u": "PSIR2-U17",
+"t": "Ezulwini Consensus",
+"k": "concept",
+"m": "African Union position seeking two permanent seats with veto for Africa.",
+"e": "2005"
+},
+{
+"u": "PSIR2-U17",
+"t": "Non-permanent membership of UNSC",
+"k": "event",
+"m": "India has been elected to the council eight times.",
+"e": "Latest term 2021-22"
+},
+{
+"u": "PSIR2-U17",
+"t": "Troops contributing countries consultation",
+"k": "concept",
+"m": "India's demand for TCCs to have a say in mandates of missions.",
+"e": "UNSC resolution 1353"
+},
+{
+"u": "PSIR2-U17",
+"t": "UN Convention on the Law of the Sea",
+"k": "law",
+"m": "1982 treaty governing maritime zones, ratified by India in 1995.",
+"e": "EEZ and continental shelf"
+},
+{
+"u": "PSIR2-U17",
+"t": "India at UNHRC and UNGA",
+"k": "concept",
+"m": "India's role on rights, development and Global South issues in UN bodies.",
+"e": "Kashmir debates"
+},
+{
+"u": "PSIR2-U17",
+"t": "Mission Lifestyle for Environment",
+"k": "scheme",
+"m": "India's UN-linked initiative on sustainable consumption.",
+"e": "Launched at COP26, 2021"
+},
+{
+"u": "PSIR2-U17",
+"t": "Peacekeeper safety",
+"k": "concept",
+"m": "India's emphasis on protection and technology for UN peacekeepers.",
+"e": "Group of friends on safety, 2021"
+},
+{
+"u": "PSIR2-U18",
+"t": "Pokhran-I",
+"k": "event",
+"m": "India's 1974 peaceful nuclear explosion.",
+"e": "Smiling Buddha"
+},
+{
+"u": "PSIR2-U18",
+"t": "Pokhran-II",
+"k": "event",
+"m": "May 1998 nuclear tests establishing India as a nuclear weapon state.",
+"e": "Followed by Pakistan's tests"
+},
+{
+"u": "PSIR2-U18",
+"t": "Credible minimum deterrence",
+"k": "concept",
+"m": "Doctrine of maintaining enough capability to deter without arms race.",
+"e": "Draft Nuclear Doctrine, 1999"
+},
+{
+"u": "PSIR2-U18",
+"t": "No first use",
+"k": "concept",
+"m": "Pledge not to use nuclear weapons first, with retaliation massive.",
+"e": "2003 doctrine adds chemical biological caveat"
+},
+{
+"u": "PSIR2-U18",
+"t": "Nuclear discrimination",
+"k": "concept",
+"m": "India's argument that NPT and CTBT create a nuclear apartheid.",
+"e": "Rejection of NPT"
+},
+{
+"u": "PSIR2-U18",
+"t": "Nuclear Command Authority",
+"k": "body",
+"m": "Body controlling India's nuclear arsenal with political and executive councils.",
+"e": "Constituted 2003"
+},
+{
+"u": "PSIR2-U18",
+"t": "Missile Technology Control Regime",
+"k": "body",
+"m": "Export control group India joined in 2016.",
+"e": "Opened missile technology access"
+},
+{
+"u": "PSIR2-U18",
+"t": "Separation Plan",
+"k": "concept",
+"m": "Plan to separate India's civil and military nuclear facilities.",
+"e": "2006, in context of the nuclear deal"
+},
+{
+"u": "PSIR2-U18",
+"t": "IAEA safeguards",
+"k": "law",
+"m": "Inspections applied to India's civilian nuclear facilities under agreement.",
+"e": "Additional Protocol 2014"
+},
+{
+"u": "PSIR2-U18",
+"t": "Nuclear Suppliers Group waiver",
+"k": "event",
+"m": "2008 exemption allowing nuclear trade with India.",
+"e": "India's NSG membership still blocked"
+},
+{
+"u": "PSIR2-U18",
+"t": "Agni and K-series missiles",
+"k": "concept",
+"m": "Indian missile programme underpinning nuclear triad.",
+"e": "INS Arihant submarine, 2016"
+},
+{
+"u": "PSIR2-U18",
+"t": "Rajiv Gandhi Action Plan",
+"k": "concept",
+"m": "1988 proposal for time-bound global nuclear disarmament.",
+"e": "Presented at UN"
+},
+{
+"u": "PSIR2-U18",
+"t": "Nuclear liability law",
+"k": "law",
+"m": "Civil Liability for Nuclear Damage Act holding suppliers liable, a hurdle for foreign firms.",
+"e": "2010 Act"
+},
+{
+"u": "PSIR2-U18",
+"t": "Nuclear triad",
+"k": "concept",
+"m": "Capacity to deliver nuclear weapons from land, air and sea.",
+"e": "Operational with Arihant patrol"
+},
+{
+"u": "PSIR2-U19",
+"t": "Afghanistan crisis",
+"k": "event",
+"m": "Taliban's return to power in 2021 changing India's security calculations.",
+"e": "India reopened embassy presence in Kabul later"
+},
+{
+"u": "PSIR2-U19",
+"t": "Chabahar Port",
+"k": "scheme",
+"m": "Indian-developed Iranian port giving access to Afghanistan and Central Asia.",
+"e": "Bypasses Pakistan"
+},
+{
+"u": "PSIR2-U19",
+"t": "Iraq War 2003",
+"k": "event",
+"m": "US-led invasion of Iraq, with India not endorsing it.",
+"e": "Parliament resolution against it"
+},
+{
+"u": "PSIR2-U19",
+"t": "Abraham Accords",
+"k": "law",
+"m": "2020 normalisation agreements between Israel and Gulf states.",
+"e": "India's I2U2"
+},
+{
+"u": "PSIR2-U19",
+"t": "India-Israel ties",
+"k": "event",
+"m": "Full diplomatic ties since 1992 with defence and technology cooperation.",
+"e": "Palestine policy remains two-state"
+},
+{
+"u": "PSIR2-U19",
+"t": "Two-state solution",
+"k": "concept",
+"m": "Israel and Palestine living side by side, India's long-held position.",
+"e": "Oslo Accords"
+},
+{
+"u": "PSIR2-U19",
+"t": "Energy diplomacy",
+"k": "concept",
+"m": "Using foreign policy to secure oil, gas and critical minerals.",
+"e": "Gulf, Russia, Africa"
+},
+{
+"u": "PSIR2-U19",
+"t": "Russia-Ukraine war",
+"k": "event",
+"m": "2022 conflict where India followed neutral, dialogue-based stance.",
+"e": "Abstentions at UN; oil purchases"
+},
+{
+"u": "PSIR2-U19",
+"t": "India-China border talks",
+"k": "event",
+"m": "Disengagement process and normalisation after 2020 clashes.",
+"e": "Patrolling agreement, October 2024"
+},
+{
+"u": "PSIR2-U19",
+"t": "Taliban government engagement",
+"k": "concept",
+"m": "India's cautious contact with the Taliban without recognition.",
+"e": "Humanitarian aid"
+},
+{
+"u": "PSIR2-U19",
+"t": "Iran nuclear deal",
+"k": "law",
+"m": "JCPOA 2015 limiting Iran's programme, US withdrew in 2018.",
+"e": "India's Iranian oil imports affected"
+},
+{
+"u": "PSIR2-U19",
+"t": "Gulf diaspora",
+"k": "concept",
+"m": "Large Indian workforce in Gulf, shaping India's West Asia policy.",
+"e": "Evacuations from Gulf crises"
+},
+{
+"u": "PSIR2-U19",
+"t": "Gaza conflict",
+"k": "event",
+"m": "War from October 2023 testing India's balance between Israel and Arab world.",
+"e": "Humanitarian aid with condemnation of terror"
+},
+{
+"u": "PSIR2-U19",
+"t": "Critical and emerging technology partnership",
+"k": "scheme",
+"m": "US-India cooperation on semiconductors, AI and defence.",
+"e": "iCET, 2023"
+},
+{
+"u": "PSIR2-U19",
+"t": "Digital Public Infrastructure diplomacy",
+"k": "concept",
+"m": "India exporting UPI and Aadhaar-like systems abroad.",
+"e": "UPI links with Singapore and UAE"
+}
+]
+}

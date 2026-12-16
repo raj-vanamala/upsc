@@ -90,12 +90,11 @@ Keywords (2026-12-02): now a tab inside each Mains paper (GS1-4, Essay, PSIR 1-2
 Planned topic maps (2026-12-02): tools/notes/build_planned_index.js adds GS1 (19), GS4 (15), PSIR1 (21), PSIR2 (19) and GS3 non-agri (19) topics from the PYQ topic tags, grouped subject > syllabus unit, status "planned". NOTE_PAPERS now GS1-GS4, PSIR1, PSIR2. Planned topic pages list their PYQs. Broad single-topic units (e.g. Art & Culture) should be split finer when writing.
 Keywords Prep plan (2026-12-02): default view in keywords.js; 4 tiers (Must know / High value / Current hooks / Revise lightly) from the evergreen/rising/cross/new/dorm signals; Ready ticks in localStorage "kwReady"; each keyword links to its best-matching notes topic (via PYQ overlap with notes_index.json) and its PYQs; "Asked together" pairs. Views now: Prep plan, Patterns, Year-wise, Syllabus-wise, Table.
 
-## Plan tab (public/plan.js)
-Per-paper tab "Plan": KPIs (% of marks studied, revisions due, answers written, streak) + Today in 4 steps:
-1 Revise (units marked done return after 3/10/30/60 days; localStorage `planRev`), 2 Learn next (top-3 not-done units by marks/paper),
-3 Write (2 PYQs/day, 1 for Essay; `revise` questions first; timed modal with 5-check self-score), 4 Keywords link.
-Answer log (localStorage `ansLog`): average score, per-check bars, weakest check + fix tip. Score <6/10 sets PYQ status `revise`, else `attempted`.
-PYQ-bank "Practise" now opens the timed writing panel (`window.practise` overridden).
+## Plan tab (removed)
+The per-paper "Plan" tab was removed (2026-12-13). public/plan.js now holds only the timed answer-writing panel that the PYQ-bank "Practise" buttons open (`window.practise` overridden); answer log still saved in localStorage `ansLog`.
 
 ## Notes complete (2026-12-03)
 All 148 topic notes written. New notes: compact sources in tools/notes/src/*.txt, built with `node tools/notes/build_note.js <file>` (sections 1-10). Newer notes are shorter than the GS2 set; facts outside the web-searched items come from standard knowledge and should be verified before quoting.
+
+## Reports tab (2026-12-16)
+Sidebar "Reports" (Current affairs group): 180 national and international reports, indices, surveys and committees, by paper (Prelims, GS1-4, Essay, PSIR-1/2) and subject (18 subjects). Views: By subject, Syllabus map (syllabus line -> reports), Asked in exam (PYQ evidence), Data bank (one-line figures for Mains/interview), Release calendar. Filters: National/International, search. Source: tools/reports/src_*.py (add a report with R(...)), build with `python -X utf8 tools/reports/build.py` -> public/data/reports.json; UI in public/reports.js. All figures are from memory, not live-checked; items with "verify" in a data point get a verify pill. PYQ evidence was matched against the Prelims bank and the GS Mains banks.

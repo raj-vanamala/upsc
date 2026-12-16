@@ -1,0 +1,210 @@
+# SCHEMES: SUBJECT AND THEME WISE, WITH PYQ ANALYSIS (added 16 Dec 2026)
+
+### How to read this section
+- **Scope:** only the schemes already named in this document (the Schemes section, the list of scheme names after SMILE, and the schemes mentioned in the Agriculture and MSME static points). No new schemes were added.
+- **Add:** facts missing from the notes above. They come from my own knowledge, not from a web check, so every number marked (verify) must be checked on PIB before you quote it.
+- **PYQ link:** what UPSC has asked on this scheme or its predecessor. Prelims evidence comes from the Prelims bank in the PYQ Lab app (UPSC CSE papers, 1993-2026). Mains evidence comes from the GS1-GS4, Essay and PSIR banks.
+- **Priority:** A = asked directly or the scheme has a clear PYQ pattern, B = a related theme is asked, C = no PYQ found, so treat as current affairs only.
+
+### PART A: WHAT THE PYQs SHOW ABOUT SCHEMES
+- **Prelims volume:** about 60 questions on named schemes, missions and initiatives between 2011 and 2026. Peaks: 2012 (NRLM, Janani Suraksha, NRHM-ASHA, DRDA, Lead Bank, National Water Mission), 2016 (MUDRA, Atal Pension, Stand-Up India, PMFBY, Gold Monetisation, UDAY, Green India Mission, Mission Indradhanush, Rashtriya Garima Abhiyaan, SWAYAM, DigiLocker), 2017 (Soil Health Card, e-NAM, National Nutrition Mission, Unnat Bharat Abhiyan, Vidyanjali, Recognition of Prior Learning, National Career Service) and 2026 (RGSA, Sagarmala, NMSA-RAD, ONDC, National Quantum Mission, Deep Ocean Mission, Green Hydrogen, DIR-V, Mission Sudarshan Chakra). In between, 2018-2025 carry only 1 to 4 scheme questions a year.
+- **Prelims pattern 1, the objective:** "What is the aim or purpose of X" (JSY 2012, PMJDY 2015, MUDRA 2016, Mission Indradhanush 2016, Vidyanjali 2017). Know the one-line purpose and the target group.
+- **Prelims pattern 2, hard numbers:** age limits, premium, who can join, funding share (PM-SYM 2024 used a wrong entry age of 21-40 against the real 18-40; PMSMA 2024; MPLADS 2020; DILRMP 2024 asked the funding share). Know eligibility numbers for every scheme in the next sections.
+- **Prelims pattern 3, ministry or nodal body:** match the programme to its ministry (2014 pairs question), PMKVY 2018 (flagship of MSDE, not Labour), Atal Innovation Mission 2019 (under NITI Aayog). Always note the ministry and the implementing agency.
+- **Prelims pattern 4, current-year hook:** the 2026 paper asked the Revamped RGSA (period 1 Apr 2021 to 31 Mar 2026), Sagarmala, Green Hydrogen, critical minerals and rare earths. All of them sit in this document. Schemes that were launched or renewed in the 12 to 18 months before the paper are the best bet.
+- **Prelims traps:** "compulsory", "all", "only one"; wrong ministry; scheme merged into another (PM-DAKSH into PMKVY; AIBP/Blue Revolution into newer missions); colour of hydrogen (Pre 2026 gave blue hydrogen as the definition of green).
+- **Mains volume:** scheme-named questions are a minority; most questions use schemes as evidence for a broader theme. Typical themes: SHGs and microfinance, DBT and subsidy reform, effectiveness of welfare schemes for the vulnerable, skill development, PDS and food security, financial inclusion, smart cities and urban poverty, aspirational districts, renewable energy and clean air programmes.
+- **Mains hot theme 1, SHGs and microfinance (GS2, six times):** 2013 legitimacy and accountability of SHGs; 2014 socio-cultural hurdles to SHG penetration; 2015 SHG-Bank Linkage Programme as poverty and empowerment tool; 2017 SHGs and withdrawal of the state; 2020 microfinance as an anti-poverty vaccine; 2021 can microfinancing of women SHGs break the cycle of gender inequality, poverty and malnutrition. So DAY-NRLM and Lakhpati Didi are priority A.
+- **Mains hot theme 2, welfare delivery (GS2):** 2013 restructuring of Centrally Sponsored Schemes; 2013 electronic cash transfer; 2014 do schemes for backward communities exclude them from urban business; 2017 poverty alleviation programmes as showpieces without political will; 2019 vulnerable sections not aware and not involved; 2022 DBT and its limits; 2022 welfare schemes versus inflation and unemployment; 2023 are welfare schemes for the vulnerable discriminatory by nature.
+- **Mains hot theme 3, named schemes in GS3:** 2015 Gold Monetisation, Digital India for farmers, DBT in subsidies, Make in India with Skill India, Namami Gange; 2016 PMJDY, PMFBY, Smart Cities, LED programme and renewable targets; 2018 National Horticulture Mission; 2020 Jal Shakti Abhiyan, NCAP, solar initiatives; 2023 National Wetland Conservation Programme; 2024 UDAN; 2025 PLI and India Semiconductor Mission; 2026 BADP (border areas), startups, solid waste policy, Mission Drishti. Since 2022 GS3 carries one to three named schemes in every paper.
+- **Mains in GS1 and GS2 (other):** Aspirational Districts (GS1 2018: convergence, collaboration, competition), Smart Cities (GS1 2016, 2025), digital initiatives in education (GS1 2020), Gati-Shakti (GS2 2022), PDS (GS3 2022), Mid-Day Meal (GS2 2013), earn-while-you-learn and skill linkages (GS2 2021, 2023).
+- **Score for this document:** schemes in your notes with a direct PYQ or a clear pattern: PLI, MUDRA, Stand-Up India, PMJDY, DAY-NRLM and SHGs, Atal Pension and PM-SYM, KCC, Sagarmala, Green Hydrogen, PM Surya Ghar and PM-KUSUM, PM-VGSY (as RGSA), PDS and PMGKAY, MIDH, PM-DDKY (as Aspirational Districts), critical minerals. Schemes with no PYQ found: GOBARdhan, E-DRIVE, VGF BESS, Container and CIE schemes, Export Promotion Mission, Postal schemes, SMILE, Agnipath, PM-DevINE, NSAP, PM Vishwakarma, SVANidhi. Treat these as current-affairs and Mains-example material.
+
+### PART B: SCHEMES BY SUBJECT AND THEME
+
+### ECONOMY: Industry and Manufacturing
+- **PLI schemes and PLI for Medical Devices 2.0 (priority A):** Notes above cover the four target segments and investment limits only.
+-- **Add:** PLI was launched in March 2020 (mobile phones and electronic components first) and now covers 14 sectors: mobile and electronics, pharma, medical devices, automobiles and auto components, advanced chemistry cells (ACC battery), white goods, telecom and networking, food processing, textiles, solar PV modules, drones, speciality steel, IT hardware and high-efficiency solar. Incentive is a share of incremental sales over a base year, paid after a gestation period. Original PLI medical devices (2020) had an outlay of about ₹3,420 crore (verify). Total outlay for the 14 sectors is about ₹1.97 lakh crore (verify).
+-- **Add:** common criticisms: concentration in a few firms, import of components still high, slow disbursement, the DPIIT-Commerce-line ministry split.
+-- **PYQ link:** Mains GS3 2025 "Rationale of PLI, achievements, and how to improve it"; Prelims 2023 tagged PLI in the Groups tab. Structure for answers: rationale (cost disadvantage, scale, supply chain shift), achievements (mobile exports), gaps, reforms.
+- **Container Manufacturing Scheme (priority C):** Notes above have three components.
+-- **Add:** the three components in the notes add up to ₹9,900 crore (859 + 8,891 + 150); check the Cabinet total. Why: India imports nearly all containers and China makes most of the world's containers (verify). Link it with Maritime India Vision 2030, Sagarmala 2.0 and the shipbuilding package.
+-- **PYQ link:** none direct. Use in GS3 infrastructure and maritime answers.
+- **Construction and Infrastructure Equipment (CIE) Manufacturing Scheme (priority C):** Ministry of Heavy Industries.
+-- **Add:** link with the National Capital Goods Policy 2016 (target of raising output to about ₹7.5 lakh crore by 2025 and the share of capital goods in manufacturing, verify) and the Capital Goods Scheme Phase II (₹1,207 crore, 2022) already in your static points. Explain the imported categories: tunnel boring machines, off-highway trucks, excavators, cranes, loaders, piling rigs and drilling machines.
+-- **PYQ link:** none. Use for Make in India and infrastructure answers.
+- **National Strategy on Additive Manufacturing (priority C):** MeitY, February 2022.
+-- **Add:** the target year 2025 has passed: report outcomes, not targets. Technology angle (3D printing: layer-by-layer, applications in aerospace, medical implants, construction) is what Prelims asks. Related: National Programme on AI and the semiconductor mission under MeitY.
+- **Critical Minerals Capex Scheme (priority A for Prelims):** the notes cover lithium and nickel plants and the 30% subsidy.
+-- **Add:** National Critical Mineral Mission (NCMM, January 2025), outlay about ₹16,300 crore plus PSU investment of about ₹18,000 crore, 2024-25 to 2030-31 (verify). The MMDR Amendment Act 2023 empowers the Centre to auction critical mineral blocks and lists 24 critical minerals in Part D of the First Schedule. KABIL (Khanij Bidesh India Ltd, 2019) buys mineral assets abroad (Argentina lithium). Ministry of Mines. Recycling incentive scheme for critical minerals (about ₹1,500 crore, verify).
+-- **PYQ link:** Prelims 2026 asked about rare earth elements and critical minerals; GS3 2025 asked about mining and environment. Expect the "list of critical minerals", "rare earths vs critical minerals" and the National Critical Mineral Mission.
+- **Export Promotion Mission (priority B):** Ministry of Commerce, 2025-26 to 2030-31.
+-- **Add:** approved in November 2025 with an outlay of about ₹25,000 crore (verify). Links: the 50 per cent US tariff on Indian goods (August 2025), MSME and labour-intensive sectors, Niryat Protsahan (interest subvention, collateral support) and Niryat Disha (market access, branding, compliance). Also note India's export figures (goods US$437 bn, services US$387 bn in 2024-25, see the Reports tab).
+-- **PYQ link:** none direct; GS3 trade questions often ask the way forward for exports.
+- **BHAVYA Rasayan (priority C):** only the name appears in your notes.
+-- **Gap to fill:** ministry, outlay, objective (chemical parks or clusters, verify). Fill from PIB, then add here. It is also named under Sagarmala 2.0 as a port-linked cluster scheme.
+
+### ECONOMY: MSMEs, Startups and Credit
+- **PM Mudra Yojana (priority A):** the notes give the Shishu, Kishor, Tarun and Tarun Plus bands.
+-- **Add:** launched 8 April 2015. Covers non-corporate, non-farm micro and small enterprises; loans up to ₹10 lakh (₹20 lakh for Tarun Plus). MUDRA is a refinance agency (a subsidiary of SIDBI, MUDRA Ltd), not a direct lender: banks, NBFCs and MFIs lend. No collateral for loans up to ₹10 lakh. MUDRA card (RuPay) for working capital. Share of women and SC/ST/OBC among borrowers is a standard data point (about 68 per cent women, verify).
+-- **PYQ link:** Prelims 2016 "PM MUDRA Yojana is aimed at...". Trap: "refinancing institutions for small business" vs "direct loans to farmers".
+- **Credit Guarantee Fund for Micro Units (CGFMU) and NCGTC (priority B):** notes explain the fund and the trustee company.
+-- **Add:** CGFMU was set up in 2016 to guarantee PMMY loans. Distinguish NCGTC (Department of Financial Services, set up 2014) from CGTMSE (set up 2000 for MSME collateral-free loans, by the MSME Ministry and SIDBI). Other NCGTC funds: Stand-Up India, education loans, Credit Guarantee Scheme for Startups (CGSS, 2022), and Emergency Credit Line Guarantee Scheme (ECLGS, 2020).
+-- **PYQ link:** no direct Prelims question on the guarantee funds (Pre 2026 asked NBFCs, a different topic). Expect "which institution administers" style questions and keep the NCGTC/CGTMSE difference ready.
+- **Stand-Up India (priority A):** notes cover eligibility, guarantee fee and the branch rule.
+-- **Add:** launched 5 April 2016. Composite loan ₹10 lakh to ₹1 crore; repayment up to 7 years with a moratorium of up to 18 months (verify); refinance window with SIDBI. Different from Start-up India (launched 16 January 2016 for DPIIT-recognised startups): one is for SC/ST and women entrepreneurs, the other for innovation startups.
+-- **PYQ link:** Prelims 2016 asked "purpose of Stand-Up India" and refinance statements. Mains link: GS2 2014 (do schemes for backward communities exclude them from urban business).
+- **National SC-ST Hub (NSSH) (priority B):** Ministry of MSME, through NSIC.
+-- **Add:** launched in 2016 to help SC/ST-owned MSEs meet the 4 per cent sub-target within the 25 per cent procurement from MSEs set by the Public Procurement Policy Order 2012 (revised: 25 per cent from MSEs, 4 per cent SC/ST, 3 per cent women-owned). Your notes show the achievement (1.59 per cent in 2025-26) against the 4 per cent target. Also link GeM and Udyam registration (static points).
+-- **PYQ link:** GS2 2014 exclusion question; GS1 2016 on Scheduled Tribes provisions.
+- **PMEGP (priority B):** only the name appears.
+-- **Add:** launched 2008 by the Ministry of MSME; KVIC is the national implementing agency (with State KVIB, DIC). Credit-linked subsidy of 15 to 35 per cent of the project cost (higher in rural areas and for special categories); maximum project cost ₹50 lakh in manufacturing and ₹20 lakh in services (verify). It merged PMRY and REGP.
+- **PM Vishwakarma (priority C):** only the name appears.
+-- **Add:** launched 17 September 2023 with an outlay of ₹13,000 crore for 2023-24 to 2027-28 (verify). Covers 18 traditional trades (carpenter, blacksmith, potter, cobbler, tailor...). Benefits: PM Vishwakarma certificate and ID card, skill training with a stipend of ₹500 a day, toolkit incentive ₹15,000, collateral-free credit ₹1 lakh then ₹2 lakh at 5 per cent concessional interest. Ministry of MSME with MSDE and DFS.
+- **PM SVANidhi (priority C):** only the name appears.
+-- **Add:** launched June 2020 for street vendors (working-capital loan ₹10,000, then ₹20,000 and ₹50,000 on repayment); digital transaction cashback; extended to March 2030 (verify). Ministry of Housing and Urban Affairs, SIDBI as implementing agency. Law: Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act 2014.
+- **Fund of Funds for Startups and Start-up India (priority B):** in the MSME static points, with SIDBI.
+-- **Add:** Fund of Funds for Startups was set up in 2016 with a corpus of ₹10,000 crore, managed by SIDBI; a second fund of about ₹10,000 crore was announced in Budget 2025-26 (verify). Start-up India Action Plan: 16 January 2016, 3-year income-tax exemption, self-certification, a fast track patent process.
+-- **PYQ link:** Mains GS3 2026 "How are startups in India promoting entrepreneurship, innovation and employment? Challenges and way forward" is a direct case. Pre 2019 asked Atal Innovation Mission (under NITI Aayog).
+
+### ECONOMY: Agriculture and Allied Sectors
+- **PM Dhan-Dhaanya Krishi Yojana (priority A as Aspirational Districts pattern):** notes cover 100 districts, 121 indicators.
+-- **Add:** approved in July 2025 for 2025-26 to 2030-31; it converges 36 existing schemes across 11 departments (verify); Aspirational Districts Programme started on 5 January 2018 with 112 districts and 49 indicators (verify), run by NITI Aayog; Aspirational Blocks Programme (2023, 500 blocks) is already in your notes. For the answer, add the Delta ranking idea: monthly public ranking and the three Cs (convergence, collaboration, competition).
+-- **PYQ link:** GS1 2018 "Core strategies for the transformation of aspirational districts; convergence, collaboration, competition". Rewrite that answer with PM-DDKY as the agriculture version.
+- **Viksit Krishi Sankalp Abhiyan and Khet Bachao Abhiyan (priority C):** in the Economy section.
+-- **Add:** the first campaign ran from 29 May to 12 June 2025 with scientists visiting villages (verify). Link with soil health, crop diversification and rice fallows already in your notes.
+- **MIDH (Mission for Integrated Development of Horticulture) (priority A as National Horticulture Mission):** in your Horticulture notes.
+-- **Add:** MIDH started in 2014-15 by merging the National Horticulture Mission (2005-06), the Horticulture Mission for North East and Himalayan States, the National Bamboo Mission, the National Horticulture Board and the Coconut Development Board. A Centrally Sponsored Scheme with funding of 85:15 for States (100 per cent for NE and Himalayan, verify). India is the second-largest fruit and vegetable producer.
+-- **PYQ link:** GS3 2018 "Role of National Horticulture Mission in production, productivity and farmers' income".
+- **PM Matsya Sampada Yojana and PM-MKSSY (priority B):** only the names appear.
+-- **Add:** PMMSY was launched in September 2020 with an outlay of about ₹20,050 crore for 2020-21 to 2024-25 (extended, verify); it merged Blue Revolution. Targets: fish production of 22 million tonnes (about 220 lakh tonnes) by 2024-25 (verify). PM-MKSSY (about ₹6,000 crore, 2024) supports formalisation of fisheries and insurance. Fisheries Infrastructure Development Fund (FIDF, about ₹7,500 crore, verify). India is the second-largest fish and aquaculture producer (FAO).
+-- **PYQ link:** none direct. Pre 2026 asked Matsya-6000 (Deep Ocean Mission), which is a different programme.
+- **Kisan Credit Card (priority A):** only the name appears.
+-- **Add:** started 1998 (RBI and NABARD). Modified Interest Subvention Scheme: 7 per cent on loans up to ₹3 lakh, with a 3 per cent prompt-repayment incentive so that the effective rate is 4 per cent. Budget 2025-26 raised the KCC loan limit to ₹5 lakh (verify). Covers short-term credit for crops, post-harvest, marketing and farm-asset maintenance, and now animal husbandry and fisheries.
+-- **PYQ link:** Prelims 2020 asked the purposes of KCC credit (which of the listed uses are covered).
+- **WINDS and YES-TECH (priority C):** in the Mission Mausam notes.
+-- **Add:** WINDS (July 2023) uses Automatic Weather Stations and rain gauges. Mission Mausam (September 2024): about ₹2,000 crore over two years (in notes). Add the Monsoon Mission (2012) and the Bharat Forecast System (about 6 km resolution, verify). Do not confuse Mission Mausam with Project Mausam (Ministry of Culture, 2014, Indian Ocean maritime routes).
+-- **PYQ link:** GS2 2015 asked "Project Mausam" as a foreign-policy initiative; the 2024 mission is a different programme, a possible trap.
+
+### ECONOMY: Energy, Climate and Mobility
+- **GOBARdhan (priority C):** notes cover the CBG target of about 5 MMSCMD.
+-- **Add:** GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan) began in 2018 under Swachh Bharat Mission (Department of Drinking Water and Sanitation). SATAT (2018, Ministry of Petroleum) set a target of 5,000 CBG plants and 15 million tonnes of CBG by 2023-24 (missed). Compressed Biogas Blending Obligation: 1 per cent of CNG and PNG in 2025-26, rising to 3 per cent, 4 per cent and 5 per cent by 2028-29 (verify). Link with the National Policy on Biofuels 2018, amended 2022, and E20 petrol.
+- **PM E-DRIVE (priority C):** the notes cover outlay and incentive.
+-- **Add:** predecessors FAME-I (2015, about ₹895 crore) and FAME-II (2019, ₹10,000 crore, ended March 2024); Electric Mobility Promotion Scheme (March to September 2024); Scheme to Promote Manufacturing of Electric Passenger Cars (March 2024, import duty of 15 per cent on cars with a ₹4,150 crore investment, verify); PLI for Auto and ACC batteries. Ministry of Heavy Industries.
+- **Green Energy Corridor Phase-III (priority B):** notes have the outlay and 135 GW evacuation.
+-- **Add:** the notes leave the two transmission layers blank: ISTS means Inter-State Transmission System (planned by CTUIL and built by the Power Grid Corporation) and InSTS means Intra-State Transmission System (State Transmission Utilities). GEC-I (2013) and GEC-II (2021, about ₹12,000 crore, verify) were earlier phases.
+-- **PYQ link:** GS3 2016 renewable-energy status and targets; GS3 2020 solar initiatives.
+- **National Green Hydrogen Mission (priority A):** notes have SIGHT and the colours.
+-- **Add:** the outlay of ₹19,744 crore is split about ₹17,490 crore for SIGHT, ₹1,466 crore for pilots, ₹400 crore for R&D and ₹388 crore for other components (verify). Targets by 2030: 5 MMT a year, 125 GW of associated renewable energy, about ₹8 lakh crore of investment, 6 lakh jobs and 50 MMT of CO2 avoided (verify). India's green hydrogen standard (August 2024) sets lifecycle emissions below 2 kg CO2e per kg of hydrogen (verify). Green hydrogen hubs: Kandla, Paradip, Tuticorin.
+-- **PYQ link:** Prelims 2026 asked statements on green hydrogen and gave "natural gas reforming with CCS" (that is blue hydrogen) as a wrong definition. Learn the colour table in your notes.
+- **VGF Scheme for Grid-Scale Energy Storage (priority C):** notes cover 92 GWh.
+-- **Add:** the first VGF for BESS (September 2023) aimed at 4,000 MWh (4 GWh) with about ₹3,760 crore, and a second round of 30 GWh with about ₹5,400 crore from the Power System Development Fund in 2025 (verify). Pumped storage is already supported by the 2023 guidelines. Explain why storage matters: solar peaks and the "duck curve".
+- **PM Surya Ghar Muft Bijli Yojana and PM-KUSUM (priority A):** only the names appear.
+-- **Add:** PM Surya Ghar was launched on 13 February 2024 with an outlay of ₹75,021 crore to install rooftop solar in one crore households by March 2027 (verify); Central Financial Assistance of ₹30,000 per kW up to 2 kW and ₹78,000 for 3 kW or more; 300 units of free electricity a month. PM-KUSUM (2019, MNRE) has three components: A (10,000 MW decentralised solar plants), B (standalone solar pumps) and C (solarisation of grid-connected pumps and feeders); target 34,800 MW by March 2022, extended to March 2026 (verify).
+-- **PYQ link:** Prelims 2025 asked statements on PM Surya Ghar (targets and nodal ministry).
+- **National PNG Drive and PM Ujjwala Yojana (priority B):** National PNG Drive 3.0 only by name.
+-- **Add:** Ujjwala (PMUY) was launched on 1 May 2016 at Ballia for LPG connections to BPL women; the 8-crore target was reached in September 2019; Ujjwala 2.0 (August 2021) targeted a further 1.6 crore. Targeted subsidy of ₹300 per cylinder for PMUY users (verify). Piped natural gas expansion is run by city gas distribution (CGD) companies under PNGRB.
+-- **PYQ link:** none found for Ujjwala itself in the Prelims bank. LPG subsidy and DBT appear in Mains GS3 2015 (DBT replacing price subsidy).
+
+### ECONOMY: Infrastructure, Logistics and Urban Development
+- **Sagarmala 2.0 (priority A):** notes cover the five pillars and the challenge-mode funding.
+-- **Add:** Sagarmala was approved in March 2015. The four original pillars: port modernisation, port connectivity, port-led industrialisation and coastal community development. The National Perspective Plan (2016) listed about 800 projects of about ₹5.8 lakh crore (verify). Sagarmala Development Company Ltd. Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047 are the long-term frames. Related: coastal shipping, RoRo ferries (Ghogha-Dahej).
+-- **PYQ link:** Prelims 2026 asked statements on the Sagarmala Programme (port-led growth, cost-effective logistics). This is the top Prelims scheme in your list.
+- **PMAY-U 2.0 (priority B):** notes cover one crore houses and four verticals.
+-- **Add:** PMAY-U 1.0 (June 2015 to December 2024) sanctioned about 1.18 crore houses (verify). Credit-Linked Subsidy Scheme is the earlier form of the Interest Subsidy Scheme. PMAY-Gramin (April 2016) targets 2.95 crore houses to March 2029 (assistance ₹1.2 lakh in plains and ₹1.3 lakh in hilly and difficult areas, verify). PMAY-U 2.0 income limit of ₹9 lakh (notes). Link with the Affordable Rental Housing Complexes (2020).
+-- **PYQ link:** none direct in Prelims; GS1 and GS3 ask urban housing and slums.
+- **Postal Operations and Estates Management for India Post (priority C):** Ministry of Communications.
+-- **Add:** India Post has about 1.64 lakh post offices, about 90 per cent in rural areas (verify). India Post Payments Bank (1 September 2018) is a 100 per cent government company under the Department of Posts. Use for financial inclusion and e-commerce logistics answers.
+- **National Policy for Heritage Public-Private Partnerships (priority B):** the notes cover 144 to 500 ticketed monuments.
+-- **Add:** Adopt a Heritage ("Apni Dharohar, Apni Pehchaan", September 2017) by the Ministry of Tourism, ASI and State governments, with "Monument Mitras" as private partners. PRASHAD and Swadesh Darshan 2.0 are tourism-infrastructure schemes. ASI is under the Ministry of Culture. Link with UNESCO sites (see the Reports tab: India has 44 World Heritage Sites).
+- **PM-DevINE 2.0 (priority C):** notes cover the amalgamation and ₹20,000 crore outlay.
+-- **Add:** PM-DevINE was announced in the Budget 2022-23 with about ₹6,600 crore for 2022-26 (verify). NESIDS was started in 2017-18. DoNER became a full ministry in 2004. The North Eastern Council (statutory, North Eastern Council Act 1971) plans regional development. Link with Act East and Article 371 provisions.
+-- **PYQ link:** none direct; NE development appears in GS1 and GS2 as a theme.
+
+### ECONOMY: Financial Inclusion and Social Security
+- **PM Jan Dhan Yojana (priority A):** only the name appears in the list.
+-- **Add:** launched 28 August 2014 by the Department of Financial Services. Basic account with zero balance, RuPay debit card with accident insurance (₹1 lakh, ₹2 lakh for accounts opened after 28 August 2018), overdraft of ₹10,000 (verify), DBT, micro-insurance and pension. About 56 crore accounts (see the Reports tab, verify). Combine with the JAM trinity (Jan Dhan, Aadhaar, Mobile).
+-- **PYQ link:** Prelims 2015 "PMJDY has been launched for..." and Mains GS3 2016 "PMJDY is necessary for bringing unbanked into the institutional finance fold. Do you agree?". Also GS3 2015 DBT subsidy question.
+- **PMJJBY, PMSBY and Atal Pension Yojana (priority A):** names only.
+-- **Add:** all three launched on 9 May 2015. PMJJBY: life cover ₹2 lakh, age 18-50, premium ₹436 a year (raised from ₹330 in June 2022). PMSBY: ₹2 lakh for death or full disability, ₹1 lakh for partial, age 18-70, premium ₹20 a year (raised from ₹12 in June 2022) (verify). Atal Pension: age 18-40, guaranteed pension ₹1,000-5,000 a month at 60, run by PFRDA; the Government's 50 per cent co-contribution (up to ₹1,000 a year for five years) stopped for new income-tax payers from October 2022 (verify).
+-- **PYQ link:** Prelims 2016 asked Atal Pension statements; Prelims 2024 asked PM-SYM (age 18-40, ₹3,000 a month at 60, income up to ₹15,000, 50:50 contribution, not for EPFO, ESIC or NPS members). Learn PM-SYM and APY side by side; examiners swap the numbers.
+- **e-Shram (priority B):** MSME static points.
+-- **Add:** launched 26 August 2021 by the Ministry of Labour and Employment: Aadhaar-seeded database of unorganised workers with a Universal Account Number; free accident insurance under PMSBY for registered workers aged 16-59; about 30 crore registrations (verify). The four Labour Codes (Code on Social Security 2020 covers gig and platform workers) were brought into force in November 2025 (verify).
+- **PM Viksit Bharat Rozgar Yojana (priority B):** name only.
+-- **Add:** Employment-Linked Incentive, effective 1 August 2025 to 31 July 2027, outlay about ₹99,446 crore, target 3.5 crore jobs; up to ₹15,000 for first-time employees paid in two instalments; employers get up to ₹3,000 a month per additional employee for two years (four years for manufacturing). From the Budget 2024 ELI package (verify).
+-- **PYQ link:** GS3 employment questions (PLFS data) and Essay themes on youth unemployment.
+- **National Social Assistance Programme (priority B):** notes list pension rates and components.
+-- **Add:** Article 41 (Directive Principle on right to public assistance) is the constitutional base; NSAP started on 15 August 1995. Central pensions are fixed (₹200 and ₹500 under IGNOAPS, unchanged since 2012) so most States top up; point out that they are not linked to inflation. Eligibility is BPL-based. Coverage is about 3 crore beneficiaries (verify). Link with PMGKAY (food) and Annapurna (notes).
+-- **PYQ link:** GS2 2017 "Poverty alleviation programmes remain showpieces without political will"; GS1 2018 poverty programmes; GS2 2023 on discriminatory welfare.
+- **PMGKAY and NFSA (priority A for PDS theme):** one mention in the Rice economy notes.
+-- **Add:** PMGKAY began in March 2020; since 1 January 2023 the NFSA entitlements are given free; in November 2023 the free grain was extended for five years (to December 2028), covering about 81.35 crore people (verify). NFSA 2013: priority households get 5 kg per person a month at ₹3, ₹2 and ₹1 per kg; Antyodaya Anna Yojana households get 35 kg a household. Legal coverage: 75 per cent of rural and 50 per cent of urban population.
+-- **PYQ link:** GS3 2022 "Major challenges of PDS; how to make it effective and transparent". Add the One Nation One Ration Card, Aadhaar seeding and FCI reform points.
+
+### SOCIAL JUSTICE: Women
+- **DAY-NRLM and Lakhpati Didi (priority A, six Mains questions):** notes cover the model and the 6 crore Lakhpati target.
+-- **Add:** the notes repeat DAY-NRLM in two places; keep one. Missing numbers: about 10 crore women in about 90 lakh SHGs (verify). DAY-NULM is the urban twin (2013, replacing SJSRY). Include the SHG-Bank Linkage numbers from NABARD (Status of Microfinance report, see the Reports tab) and the Mahila Kisan Sashaktikaran Pariyojana (MKSP). Provide a risk section: over-indebtedness, SHG default, accountability of federations (the 2013 Mains angle).
+-- **PYQ link:** Prelims 2012 (NRLM), 2023 (SHG statements); Mains GS2 2013, 2014, 2015, 2017, 2020 and 2021. Prepare one flexible SHG answer with the five dimensions: economic, social, political, financial inclusion and limits.
+- **Fast Track Special Courts Scheme (priority B):** notes cover the scheme and POCSO.
+-- **Add:** began in October 2019 (Cabinet August 2019) with 1,023 courts, including about 389 exclusive POCSO courts, funded under the Nirbhaya Fund (2013) (verify). Criminal Law (Amendment) Act 2018 raised punishments for rape of girls under 12 (death penalty), and POCSO was amended in 2019. Related: One Stop Centres (Sakhi, 2015), Mission Shakti (2022). Mention pendency numbers from NJDG (see the Reports tab).
+-- **PYQ link:** GS2 on women's protection and child rights (GS2 2025 NCPCR in the digital era); GS1 2024 on gender concerns in programme design.
+- **Stand-Up India for women entrepreneurs:** see the MSME section.
+- **ULLAS (priority B):** appears twice in the notes with the same facts; merge the two entries.
+-- **Add:** predecessors: National Literacy Mission (1988) and Saakshar Bharat (2009-2018). "Fully literate" in ULLAS means at least 95 per cent literacy (verify). Census 2011 literacy 74.04 per cent (female about 65 per cent). PLFS gives later estimates (about 80 per cent, verify). Constitutional link: Article 21A for children, but adult literacy rests on Article 45 and NEP 2020.
+-- **PYQ link:** none direct; GS2 education and human resource questions.
+
+### SOCIAL JUSTICE: Scheduled Castes, Scheduled Tribes and Particularly Vulnerable Groups
+- **PM-AJAY (priority B):** notes explain the three components and 18,093 Adarsh Grams.
+-- **Add:** other SC schemes to place next to it: Post-Matric Scholarship for SCs, Venture Capital Fund for SCs, NAMASTE (2022, sanitation workers; replaced the Self-Employment Scheme for Rehabilitation of Manual Scavengers), SHREYAS. Constitutional base: Articles 15(4), 16(4), 17, 46 and 335; the SC/ST (Prevention of Atrocities) Act 1989 (amended 2015, 2018). Eligibility for infrastructure assistance: villages with at least 40 per cent SC population and 500 people (notes).
+-- **PYQ link:** GS2 2014 (do schemes for backward communities exclude them?), GS2 2019 (awareness and involvement), GS2 2023 (discriminatory by nature); GS1 2016 and 2017 (Scheduled Tribes constitutional provisions).
+- **PMJVM, Van Dhan Vikas Kendras and MSP for Minor Forest Produce (priority B):** notes cover cluster structure and TRIFED.
+-- **Add:** MSP for MFP started in 2013-14 (Ministry of Tribal Affairs and TRIFED), covering about 87 products (verify). Van Dhan Yojana was launched on 14 April 2018 at Bijapur, Chhattisgarh. Rights: the Forest Rights Act 2006 recognises ownership of MFP (Section 3(1)(c)). Link with the "Tribes India" brand and GI tags.
+-- **PYQ link:** Prelims has asked the Forest Rights Act three times (2013 authority to initiate recognition, 2018 Critical Wildlife Habitat, 2021 nodal ministry). Mains: GS1 2016 and 2017.
+- **PM-JANMAN (priority B):** notes cover launch and ₹24,000 crore.
+-- **Add:** 11 interventions across 9 ministries for 3 years (2023-24 to 2025-26): housing, roads, electricity, water, health and education (verify). The 75 PVTGs are spread over 18 States and one UT (Andaman and Nicobar). The PTG category was created on the Dhebar Commission's suggestion (1960-61) and renamed PVTG in 2006 (verify). Link the Sickle Cell Anaemia Mission (2023).
+-- **PYQ link:** Prelims 2019 asked PVTG statements (they live in 18 States and one Union Territory); Mains GS1 tribal questions.
+- **Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (priority B):** name only.
+-- **Add:** launched in September 2024 with an outlay of about ₹79,156 crore for 63,000 villages and about 5 crore tribal people across 549 districts; 25 interventions of 17 ministries (verify). It is the "saturation" model for tribal-majority villages. Place it next to PM-JANMAN (which targets PVTGs) and the Eklavya Model Residential Schools (EMRS).
+- **PM-DAKSH (priority B):** notes say it merged into PMKVY from 2024-25.
+-- **Add:** target groups: SC, OBC, EWS, DNT, safai karamcharis and waste pickers. Implementing corporations: NSFDC, NBCFDC and NSKFDC. 70 per cent placement rule. Pre 2018 asked that PMKVY is the flagship scheme of the Ministry of Skill Development (not Labour).
+
+### SOCIAL JUSTICE: Elderly, Persons with Disabilities and Marginalised Groups
+- **SMILE (begging) (priority B):** notes mention 100 begging-free cities by 2031.
+-- **Add:** SMILE (Support for Marginalised Individuals for Livelihood and Enterprise, 2022) has two sub-schemes: transgender persons and persons engaged in begging (verify). Legal context: the Bombay Prevention of Begging Act 1959 applies in Delhi and many States; the Delhi High Court (Harsh Mander v Union of India, 2018) struck down provisions that criminalised begging; Census 2011 counted about 4.13 lakh beggars (verify). Transgender Persons (Protection of Rights) Act 2019 and the NALSA judgment 2014.
+-- **PYQ link:** none direct; GS2 vulnerable sections, GS4 compassion cases.
+- **National Social Assistance Programme (disability pension):** see Economy, Financial Inclusion and Social Security.
+
+### SOCIAL JUSTICE: Education, Skilling and Health
+- **DDU-GKY 2.0 (priority A for skilling theme):** notes cover training targets and the skill, placement, retention continuum.
+-- **Add:** DDU-GKY began on 25 September 2014 and absorbed "Aajeevika Skills"; minimum 70 per cent placement; Himayat (J&K) and Roshni (LWE districts) are special projects. Place it in the skill landscape: Skill India Mission (2015), PMKVY (2015, MSDE), the National Apprenticeship Promotion Scheme, SANKALP and Recognition of Prior Learning.
+-- **PYQ link:** Prelims 2017 (RPL, National Career Service), Prelims 2018 (PMKVY); Mains GS3 2015 (Make in India and Skill India), GS2 2021 (earn while you learn), GS2 2023 (skill, education and employment).
+- **PM-SETU (priority B):** notes cover 1,000 ITIs, 5 NSTIs and the SPV with a 51 per cent industry stake.
+-- **Add:** the overall outlay is about ₹60,000 crore, with about ₹30,000 crore from the Centre and the rest from States, industry and multilateral lenders (verify). Cluster hub-and-spoke model (200 hubs, 800 spokes, verify). ITIs are under the Directorate General of Training, MSDE. Use it for the "earn while you learn" and industry-linked vocational education answer.
+- **PM Bhartiya Janaushadhi Pariyojana (priority B):** notes give ministry, PMBI, 2008-2016 history.
+-- **Add:** about 16,000 Kendras by 2025 against a target of 25,000 by 2027 (verify); medicines priced 50 to 80 per cent below the market; basket of about 2,000 medicines and 300 surgicals (verify). PMBI is a society under the Department of Pharmaceuticals. Link with NPPA (static points), PLI for pharmaceuticals and Trade Margin Rationalisation of anti-cancer drugs (in your notes).
+-- **PYQ link:** none direct in Prelims; health access questions in GS2.
+
+### GOVERNANCE, LOCAL BODIES AND STATISTICS
+- **PM-Viksit Gram Swaraj Yojana (priority A as RGSA):** notes cover beneficiaries (32 lakh) and 2.55 lakh Panchayats.
+-- **Add:** it succeeds the Rashtriya Gram Swaraj Abhiyan (started 2018; the revamped RGSA covered 1 April 2021 to 31 March 2026). RGSA features: localisation of SDGs, Gram Panchayat Development Plans, capacity building, e-governance and the Panchayat Advancement Index (PAI 3.0, in your notes). "Non-Part IX areas" are Fifth and Sixth Schedule areas and the States where Part IX does not apply (Nagaland, Meghalaya, Mizoram, parts of Manipur and others). Constitutional anchor: 73rd Amendment, Article 243 and the 11th Schedule.
+-- **PYQ link:** Prelims 2026 asked statements on the Revamped RGSA (period, key components). Mains GS2 2020 "functions, functionaries and funds to functionality"; PSIR-1 local government questions.
+- **SVAMITVA (priority B):** only the name appears.
+-- **Add:** launched 24 April 2020 (National Panchayati Raj Day) by the Ministry of Panchayati Raj; drone mapping of inhabited rural land (abadi) and property cards; Survey of India is the technical partner. Link with the Digital India Land Records Modernisation Programme (asked in Prelims 2024) and rural credit against property.
+- **VISTAR and the Eighth Economic Census (priority C):** notes cover two new indices and the census.
+-- **Add:** the statistical framework changed with the new GDP, CPI and IIP series (in your Prelims notes). Previous Economic Censuses: 1977, 1980, 1990, 1998, 2005, 2013 (sixth) and 2019 (seventh) (verify). Link with MoSPI, the NSO and the Reports tab entries for MoSPI.
+- **Agnipath (priority B, current affairs):** notes cover four years, 25 per cent retention and the Seva Nidhi.
+-- **Add:** the pay package starts at ₹30,000 a month in the first year and rises to ₹40,000 in the fourth, with 30 per cent set aside and matched by the Government (verify). The first batch (enrolled in early 2023) reaches the end of four years in early 2027, so check for the retention and re-employment policy before the exam. Arguments: youthful forces, lower pension burden versus short tenure, training quality and social reintegration.
+-- **PYQ link:** none direct; GS3 internal security and GS2 defence reform. Kargil Review Committee, CDS and the Department of Military Affairs (notes) belong together.
+- **RDI Fund and ANRF (priority B):** notes cover ₹1 lakh crore and the two-level fund structure.
+-- **Add:** the Anusandhan National Research Foundation Act 2023 created the ANRF to replace the Science and Engineering Research Board; the NRF was announced with ₹50,000 crore over five years (verify). India spends about 0.64 per cent of GDP on R&D (see the Reports tab). Pair with the National Quantum Mission, India Semiconductor Mission and IndiaAI Mission for the technology answer.
+-- **PYQ link:** Prelims 2015 (National Innovation Foundation), 2019 (Atal Innovation Mission); Mains GS3 2025 (semiconductor mission).
+- **Assistance to National Sports Federations (priority C):** notes give the ₹7,386.74 crore outlay for 2026-31.
+-- **Add:** the wider frame: Khelo India (2017-18), Target Olympic Podium Scheme (2014), Fit India (2019), the new National Sports Policy and the National Sports Governance Act (2025, verify). Sport is Entry 33 of the State List.
+- **Mission Mausam:** see Agriculture and Allied Sectors.
+
+### PART C: SCHEME FAMILIES WITH PYQs BUT NOT IN THESE NOTES (NAMES ONLY, NOTHING ADDED)
+- **Health and nutrition:** Janani Suraksha Yojana (Pre 2012, 2023), Pradhan Mantri Surakshit Matritva Abhiyan (Pre 2024), Mission Indradhanush (Pre 2016), NRHM and ASHA (Pre 2012), POSHAN and National Nutrition Mission (Pre 2017, 2023), Anaemia Mukt Bharat (Pre 2023), Ayushman Bharat Digital Mission and PM-JAY (Pre 2022).
+- **Agriculture:** PM Fasal Bima Yojana (Pre 2016; Mains GS3 2016), Soil Health Card (Pre 2017), e-NAM (Pre 2017), Rashtriya Gokul Mission (Pre 2025), National Mission for Sustainable Agriculture and Rainfed Area Development (Pre 2026), PM-KISAN, MSP (Mains GS3 2018).
+- **Finance and governance:** Gold Monetisation and Sovereign Gold Bonds (Pre 2016, Mains GS3 2015), UDAY (Pre 2016), DBT (Mains GS2 2013, 2022; GS3 2015), MPLADS (Pre 2020), Digital India and DigiLocker (Pre 2016, 2018; Mains GS3 2015), Unnat Bharat Abhiyan and Vidyanjali (Pre 2017), SWAYAM (Pre 2016).
+- **Environment and water:** Namami Gange (Pre 2014, 2016; Mains GS3 2015), National Water Mission (Pre 2012), Green India Mission and NAPCC missions (Pre 2012, 2016, 2026), Jal Shakti Abhiyan and Jal Jeevan Mission (Mains GS3 2020), NCAP (Mains GS3 2020), National Wetland Conservation Programme (Mains GS3 2023), LED programme (Mains GS3 2016).
+- **Infrastructure and urban:** Smart Cities, AMRUT (Pre 2016, 2017; Mains GS1 2016, 2025; GS3 2016), UDAN (Mains GS3 2024), Gati-Shakti (Mains GS2 2022), Bharatmala, India Semiconductor Mission (Mains GS3 2025), National Quantum Mission and Deep Ocean Mission (Pre 2026).
+- **Why list it:** these have more PYQ weight than many entries above. If you want them in this format, tell me which families to add and I will do it in the same layout.

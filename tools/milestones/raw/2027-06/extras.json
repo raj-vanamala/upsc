@@ -1,0 +1,46 @@
+{
+"month":"2027-06","coverage":"medium",
+"note":"Strong on partition-era 1947 (80th), environment landmarks (1972, 1992, 2012), 2017 security/tech/legal cluster and scheduled 2027 developments (Presidential election, UNSC vote, Census). Web search quota ran out midway, so a few dates (States Department 27 June, Boundary Commission 30 June, SCO Astana exact day, Rio COP details) are flagged unverified; 1927/1957/1997/2002 anniversaries were not researched.",
+"idx":{
+"GS1":["0603-mountbatten-plan","0627-states-department","0630-boundary-commissions","0623-plassey","0630-dadabhai-naoroji","0615-census-2027"],
+"GS2":["0603-mountbatten-plan","0627-states-department","0605-marshall-plan","0605-six-day-war","0608-geneva-additional-protocols","0610-janata-state-polls-1977","0616-doklam","0609-sco-membership-2017","0609-binoy-viswam","0604-operation-poomalai","0609-presidential-election-2027","0617-unsc-election-2028-29","0615-census-2027"],
+"GS3":["0605-stockholm-1972","0603-rio-earth-summit","0620-rio-plus-20","0614-agnipath","0616-doklam","0605-gslv-mk3-d1","0604-operation-poomalai"],
+"GS4":["0627-states-department","0608-geneva-additional-protocols","0609-binoy-viswam"],
+"ESSAY":["0630-dadabhai-naoroji","0603-rio-earth-summit","0605-stockholm-1972","0603-mountbatten-plan","0610-janata-state-polls-1977"],
+"PSIR":["0603-mountbatten-plan","0605-marshall-plan","0605-six-day-war","0608-geneva-additional-protocols","0610-janata-state-polls-1977","0616-doklam","0609-sco-membership-2017","0604-operation-poomalai","0609-presidential-election-2027","0617-unsc-election-2028-29","0615-census-2027","0605-stockholm-1972","0620-rio-plus-20"],
+"PRELIMS":["0603-mountbatten-plan","0630-boundary-commissions","0623-plassey","0630-dadabhai-naoroji","0603-rio-earth-summit","0605-stockholm-1972","0620-rio-plus-20","0605-gslv-mk3-d1","0609-presidential-election-2027","0615-census-2027","0617-unsc-election-2028-29","0609-sco-membership-2017","0614-agnipath"]
+},
+"banks":[
+{"body":"Union Cabinet","year":2026,"title":"Agnipath reforms: two-year extension for first-batch Agniveers","findings":"Cabinet approved on 4 Nov 2026 a two-year additional engagement for first-batch Agniveers not initially retained; about 18,300 exit by Dec 2026; reported pay of 43,500 and 47,500 rupees and a 70 percent government share of Seva Nidhi.","status":"Reported by Drishti IAS citing The Hindu; formal notification not confirmed.","src":"https://www.drishtiias.com/daily-updates/daily-news-analysis/agnipath-scheme-reforms-2-year-extension-and-pathway-for-agniveer-retention"},
+{"body":"Registrar General and Census Commissioner, MHA","year":2026,"title":"Census 2027 population enumeration notification","findings":"Enumeration 25 Jan-28 Feb 2027, reference date 1 March 2027, caste among 40 questions, first fully digital census.","status":"Notified 30 Oct 2026; data release phases expected after enumeration.","src":"https://www.dailypioneer.com/amp/story/india/population-census-from-jan-25-to-feb-28-2027-reference-date-march-1"},
+{"body":"Ministry of External Affairs","year":2026,"title":"India's UNSC 2028-29 candidature","findings":"SHANTI campaign launched 13 July 2026; contest with Tajikistan for the Asia-Pacific seat; election June 2027.","status":"UNGA vote requires two-thirds majority.","src":"https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-bid-for-unsc-non-permanent-seat-for-2028-29"},
+{"body":"Supreme Court of India","year":1977,"title":"State of Rajasthan v. Union of India","findings":"Seven-judge bench on 6 May 1977 refused to interfere with dissolution of nine state assemblies.","status":"Qualified by S.R. Bommai (1994) making Article 356 justiciable.","src":"https://api.sci.gov.in/jonew/judis/5272.pdf"},
+{"body":"Convention on Biological Diversity Secretariat","year":2022,"title":"Kunming-Montreal Global Biodiversity Framework","findings":"Adopted 19 Dec 2022; target to protect at least 30 percent of land and sea by 2030.","status":"National NBSAP updates and implementation ongoing.","src":"https://en.wikipedia.org/wiki/Convention_on_Biological_Diversity"}
+],
+"revision":{
+"facts":["3 June 1947: Mountbatten Plan; referendums in NWFP and Sylhet; independence advanced to August 1947.","Radcliffe Boundary Commissions: award published 17 Aug 1947; Chittagong Hill Tracts to Pakistan.","Marshall speech: 5 June 1947 at Harvard; aid act 3 April 1948; OEEC became OECD in 1961.","Stockholm Conference 5-16 June 1972 created UNEP (Nairobi); 26 principles; World Environment Day 5 June.","Rio Earth Summit 3-14 June 1992; CBD opened 5 June 1992, in force 29 Dec 1993.","Rio+20 (2012): The Future We Want; SDGs process; HLPF replaced CSD in 2013.","Six-Day War 5-10 June 1967; UNSC 242 on 22 Nov 1967.","Geneva Additional Protocols 8 June 1977; in force 7 Dec 1978; India has not signed Protocol I.","Plassey 23 June 1757; Mir Jafar; Diwani 1765 after Buxar.","Naoroji died 30 June 1917; Poverty and Un-British Rule in India (1901).","Janata govt dissolved nine assemblies on 30 April 1977; Rajasthan v UoI 6 May 1977.","Agnipath approved 14 June 2022; Cabinet reforms 4 Nov 2026.","Doklam: 16 June to 28 Aug 2017.","Binoy Viswam (9 June 2017) upheld Section 139AA.","GSLV Mk III D1: 5 June 2017; renamed LVM3.","Operation Poomalai: 4 June 1987.","Murmu's term ends 24 July 2027; ECI announced 2022 schedule on 9 June 2022.","UNSC 2028-29 election in June 2027: India vs Tajikistan.","Census 2027: reference date 1 March 2027; enumeration 25 Jan-28 Feb 2027."],
+"traps":["Stockholm Conference (1972) is not the Stockholm Convention (2001, POPs).","UNFCCC was adopted in New York (9 May 1992); Rio opened it for signature.","Rio+20 mandated the SDGs; it did not adopt them.","Cabinet Mission (1946) proposed a Union; the 3 June Plan accepted partition.","Rajasthan (1977) did not decide Article 356 on merits; Bommai (1994) did.","IAEA Additional Protocol is not the Geneva Additional Protocol.","UNSC non-permanent members have no veto and are elected by the UNGA."]
+},
+"themes":[
+{"theme":"Partition, accession and the making of the Indian Union","qs":["The Mountbatten Plan solved the British problem, not India's. Discuss.","Examine the role of Patel and V.P. Menon in integrating the princely states.","Evaluate the working of the Radcliffe commissions and their present-day legacy."]},
+{"theme":"Global environmental governance from Stockholm to Rio+20","qs":["Trace the evolution of the CBDR principle from Stockholm to Paris.","How far has the CBD achieved its objectives after 35 years?","Examine the Kunming-Montreal framework from India's perspective."]},
+{"theme":"Centre-state relations and Article 356","qs":["Examine the 1977 dissolutions and Bommai's legacy.","Has Governor's discretion undermined federalism?"]},
+{"theme":"India's neighbourhood and border security","qs":["Doklam 2017: assess India's strategy and lessons for LAC management.","Evaluate the IPKF intervention and lessons for neighbourhood policy."]},
+{"theme":"Defence manpower reform","qs":["Evaluate Agnipath after the first cycle."]},
+{"theme":"West Asia and international law","qs":["Relevance of UNSC Resolution 242 sixty years on.","Is international humanitarian law effective in modern asymmetric conflicts?"]},
+{"theme":"Elections, Census and delimitation","qs":["Discuss the electoral college of the President and its federal features.","Census 2027 and delimitation: implications for federalism."]}
+],
+"essay":["Poverty is the worst form of pollution","Partition: lines on maps and lives on both sides","Federalism is a negotiation, not a settlement","Counting people: census, caste and democracy","Hasty settlements leave long shadows"],
+"top":[
+{"id":"0615-census-2027","why":"PSIR1 2025 asked directly twice; live policy and data-release phase."},
+{"id":"0609-presidential-election-2027","why":"Election due by July 2027; multiple direct Prelims PYQs on the electoral college."},
+{"id":"0617-unsc-election-2028-29","why":"Scheduled June 2027 vote; high GS2/PSIR2 relevance."},
+{"id":"0603-mountbatten-plan","why":"Direct Prelims PYQs (2016, 2015, 2009) and 80th anniversary."},
+{"id":"0603-rio-earth-summit","why":"Agenda 21 and CBD are repeat Prelims/GS3 areas."},
+{"id":"0614-agnipath","why":"Fresh Nov 2026 reforms and the first batch cycle; likely GS3 security question."},
+{"id":"0610-janata-state-polls-1977","why":"Article 356 / federalism case linking to GS2 2023 theme."},
+{"id":"0605-six-day-war","why":"West Asia is a recurring PSIR2/GS2 theme; 60th anniversary."},
+{"id":"0616-doklam","why":"India-China-Bhutan border security; PSIR2 2024 thematic."},
+{"id":"0605-stockholm-1972","why":"World Environment Day hook; classic trap with Stockholm Convention."}
+]
+}

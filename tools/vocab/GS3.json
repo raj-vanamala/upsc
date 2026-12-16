@@ -1,0 +1,1804 @@
+{
+ "paper": "GS3",
+ "terms": [
+  {
+   "u": "GS3-U01",
+   "t": "Jobless growth",
+   "k": "concept",
+   "m": "GDP grows without proportionate rise in employment, usually because growth is capital-intensive or services-led.",
+   "e": "Manufacturing share stagnant near 15-17% of GDP; employment elasticity declined after 1990s."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Demographic dividend",
+   "k": "concept",
+   "m": "Growth boost when working-age population share is large relative to dependents.",
+   "e": "India's window to roughly 2040s; needs skilling and jobs to be realised."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Twin balance sheet problem",
+   "k": "concept",
+   "m": "Simultaneous stress on bank balance sheets (NPAs) and over-leveraged corporates, choking investment.",
+   "e": "Economic Survey 2016-17; led to IBC 2016 and bank recapitalisation."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Insolvency and Bankruptcy Code",
+   "k": "law",
+   "m": "Time-bound framework for resolving corporate insolvency through creditor-led process.",
+   "e": "IBC 2016; NCLT adjudicates; Essar Steel case clarified creditor committee primacy."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Fiscal Responsibility and Budget Management Act",
+   "k": "law",
+   "m": "Law setting deficit and debt targets to ensure fiscal discipline.",
+   "e": "FRBM 2003; N.K. Singh Committee 2017 recommended debt-to-GDP anchor."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "NITI Aayog",
+   "k": "body",
+   "m": "Government think tank that replaced Planning Commission, promoting cooperative federalism and policy ideas.",
+   "e": "Set up 2015; Aspirational Districts Programme, SDG India Index."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Informal sector",
+   "k": "concept",
+   "m": "Enterprises and workers outside formal regulation, social security and tax net.",
+   "e": "Over 80% of Indian workforce; hit hard by demonetisation and COVID lockdown."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Periodic Labour Force Survey",
+   "k": "data",
+   "m": "NSO survey measuring employment, unemployment and labour force participation.",
+   "e": "Launched 2017-18; reports LFPR, worker population ratio, female participation."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Production Linked Incentive scheme",
+   "k": "scheme",
+   "m": "Incentives on incremental sales to boost domestic manufacturing in priority sectors.",
+   "e": "Launched 2020 for mobile, pharma, electronics and others; aims at Aatmanirbhar Bharat."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Labour codes",
+   "k": "law",
+   "m": "Four codes consolidating 29 central labour laws on wages, industrial relations, social security and safety.",
+   "e": "Passed 2019-2020; implementation by states and rules remained issue."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Capital formation",
+   "k": "concept",
+   "m": "Addition to physical capital stock through savings and investment, driving growth.",
+   "e": "Harrod-Domar logic; gross fixed capital formation share of GDP around 30%."
+  },
+  {
+   "u": "GS3-U01",
+   "t": "Middle income trap",
+   "k": "concept",
+   "m": "Economy stalls after reaching middle income as cheap-labour advantage fades without innovation.",
+   "e": "Debated for India's aspiration to become developed by 2047."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Inclusive growth",
+   "k": "concept",
+   "m": "Growth whose benefits reach all sections, especially the poor, through opportunity and reduced inequality.",
+   "e": "Theme of the Eleventh Five Year Plan (2007-12)."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Multidimensional Poverty Index",
+   "k": "data",
+   "m": "Measures poverty through overlapping deprivations in health, education and living standards, not income alone.",
+   "e": "NITI Aayog national MPI first released 2021; uses 12 indicators."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Tendulkar Committee",
+   "k": "report",
+   "m": "Expert group that revised the poverty line methodology to a consumption basket including health and education.",
+   "e": "2009; estimated 37.2% poverty in 2004-05."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Gini coefficient",
+   "k": "data",
+   "m": "Statistical measure of inequality from 0 (equality) to 1 (maximum inequality).",
+   "e": "Used for consumption inequality; World Inequality Lab reports show high income concentration."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Mahatma Gandhi NREGA",
+   "k": "scheme",
+   "m": "Demand-driven law guaranteeing 100 days of unskilled wage work to rural households.",
+   "e": "MGNREGA 2005; social audits, role as safety net during COVID."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Direct Benefit Transfer",
+   "k": "scheme",
+   "m": "Transfer of subsidies and benefits directly to beneficiary bank accounts to cut leakages.",
+   "e": "Launched 2013; JAM trinity (Jan Dhan, Aadhaar, Mobile)."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Pradhan Mantri Jan Dhan Yojana",
+   "k": "scheme",
+   "m": "Mission for universal access to bank accounts and financial services.",
+   "e": "Launched 2014; over 50 crore accounts; zero-balance basic accounts."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Financial inclusion",
+   "k": "concept",
+   "m": "Access to affordable formal financial services for all, especially weaker sections.",
+   "e": "Financial Inclusion Index by RBI; microfinance, payments banks, UPI."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Self-help group bank linkage",
+   "k": "scheme",
+   "m": "Model linking informal women's savings groups to banks for credit.",
+   "e": "NABARD programme from 1992; National Rural Livelihoods Mission (DAY-NRLM)."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Trickle-down theory",
+   "k": "concept",
+   "m": "Idea that benefits of growth at the top will eventually reach the poor.",
+   "e": "Contrasted with inclusive growth approach after limited poverty reduction in 1990s."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Kuznets curve",
+   "k": "concept",
+   "m": "Hypothesis that inequality first rises then falls as an economy develops.",
+   "e": "Used to debate India's post-reform rise in inequality."
+  },
+  {
+   "u": "GS3-U02",
+   "t": "Rangarajan Committee",
+   "k": "report",
+   "m": "Expert group that re-estimated poverty line after criticism of the Tendulkar line.",
+   "e": "2014; estimated 29.5% poverty for 2011-12."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Fiscal deficit",
+   "k": "concept",
+   "m": "Excess of total expenditure over total receipts excluding borrowings.",
+   "e": "Union Budget target path towards below 4.5% of GDP by 2025-26."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Revenue deficit",
+   "k": "concept",
+   "m": "Shortfall of revenue receipts against revenue expenditure, showing borrowing for consumption.",
+   "e": "Golden rule says borrow only for capital creation."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Primary deficit",
+   "k": "concept",
+   "m": "Fiscal deficit minus interest payments; shows current-year borrowing need.",
+   "e": "Rising interest burden keeps India's primary deficit lower than fiscal deficit."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Outcome budgeting",
+   "k": "concept",
+   "m": "Linking budget outlays to measurable outputs and outcomes.",
+   "e": "Introduced 2005; Outcome Budget document presented by ministries."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Zero-based budgeting",
+   "k": "concept",
+   "m": "Every item of expenditure justified afresh each year rather than incremental changes.",
+   "e": "Tried in India in 1980s; Dr Singh on Plan expenditure review."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Gender budgeting",
+   "k": "concept",
+   "m": "Analysing budgets for their differential impact on women and allocating for them.",
+   "e": "Gender Budget Statement in Union Budget since 2005-06."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Consolidated Fund of India",
+   "k": "concept",
+   "m": "Main government account in which all revenues and loans are credited; withdrawals need Parliament's approval.",
+   "e": "Article 266; Article 112 annual financial statement."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Goods and Services Tax",
+   "k": "law",
+   "m": "Destination-based indirect tax subsuming most central and state levies.",
+   "e": "101st Amendment 2016, Article 279A; GST Council; rollout 1 July 2017."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Tax buoyancy",
+   "k": "concept",
+   "m": "Responsiveness of tax revenue to changes in GDP.",
+   "e": "Improved after GST stabilisation and digitisation of direct tax."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Finance Commission devolution",
+   "k": "concept",
+   "m": "Share of states in divisible central tax pool recommended by the Finance Commission.",
+   "e": "Fifteenth Finance Commission set 41% share for 2021-26."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Fiscal federalism",
+   "k": "concept",
+   "m": "Division of taxing powers and spending responsibilities between Union and states.",
+   "e": "Vertical imbalance addressed through Finance Commission and GST Council."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Cess and surcharge",
+   "k": "concept",
+   "m": "Additional levies on top of tax that need not be shared with states.",
+   "e": "Their rising share in gross tax revenue is a state grievance."
+  },
+  {
+   "u": "GS3-U03",
+   "t": "Public debt",
+   "k": "data",
+   "m": "Total liabilities of government; sustainability judged by debt-to-GDP and interest burden.",
+   "e": "General government debt about 80-85% of GDP; COVID raised it."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "1991 economic reforms",
+   "k": "event",
+   "m": "Balance of payments crisis response: liberalisation, privatisation and globalisation.",
+   "e": "New Industrial Policy 1991; Narasimha Rao government, Manmohan Singh as Finance Minister."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Industrial licensing",
+   "k": "concept",
+   "m": "Requirement of government permission to start or expand industry; mostly abolished in 1991.",
+   "e": "Industries (Development and Regulation) Act 1951 survives for few sectors."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "MRTP Act",
+   "k": "law",
+   "m": "Law restricting monopolies and concentration of economic power, replaced by competition law.",
+   "e": "1969, replaced by Competition Act 2002 and CCI."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Competition Commission of India",
+   "k": "body",
+   "m": "Regulator preventing anti-competitive agreements, abuse of dominance and regulating mergers.",
+   "e": "Competition Act 2002; penalties on cartels and Big Tech cases."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Disinvestment",
+   "k": "concept",
+   "m": "Government selling its equity in public sector enterprises.",
+   "e": "Air India sold to Tata Group in 2021; strategic sale policy."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Foreign direct investment policy",
+   "k": "concept",
+   "m": "Rules governing foreign equity entry through automatic and approval routes with sectoral caps.",
+   "e": "FIPB abolished 2017; Foreign Exchange Management Act 1999."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Make in India",
+   "k": "scheme",
+   "m": "Campaign to promote manufacturing, investment and ease of doing business.",
+   "e": "Launched 2014; target 25% manufacturing share of GDP."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Ease of doing business",
+   "k": "data",
+   "m": "World Bank ranking of regulatory environment for business, later discontinued after data irregularities.",
+   "e": "India rose to 63rd in 2019; DPIIT state reform ranking continues."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "MSME sector",
+   "k": "concept",
+   "m": "Micro, small and medium enterprises, major employers and exporters.",
+   "e": "MSMED Act 2006; Udyam registration; 2020 revised investment-turnover criteria."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "National Manufacturing Policy",
+   "k": "scheme",
+   "m": "2011 policy targeting 25% manufacturing share and 100 million jobs via NIMZ.",
+   "e": "National Investment and Manufacturing Zones."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Special Economic Zone",
+   "k": "law",
+   "m": "Duty-free enclave treated as foreign territory for trade, to boost exports and investment.",
+   "e": "SEZ Act 2005; Kandla was first in 1965."
+  },
+  {
+   "u": "GS3-U04",
+   "t": "Deindustrialisation (premature)",
+   "k": "concept",
+   "m": "Fall in manufacturing share before economy reaches high income, shifting to services.",
+   "e": "Relevant to India's services-led growth pattern."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Public-private partnership",
+   "k": "concept",
+   "m": "Long-term contract where private partner builds or runs public infrastructure and shares risk.",
+   "e": "Kelkar Committee 2015 on PPP revival; models BOT, HAM."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Hybrid annuity model",
+   "k": "concept",
+   "m": "Road PPP model where government pays 40% of cost during construction and rest as annuity.",
+   "e": "Adopted for NHAI projects since 2016."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Bharatmala Pariyojana",
+   "k": "scheme",
+   "m": "Umbrella national highway programme with economic corridors and feeder routes.",
+   "e": "Launched 2017."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Sagarmala",
+   "k": "scheme",
+   "m": "Port-led development programme with modernisation, connectivity and coastal economic zones.",
+   "e": "Launched 2015; Ministry of Ports, Shipping and Waterways."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Dedicated Freight Corridor",
+   "k": "scheme",
+   "m": "Exclusive high-speed freight railway lines to decongest passenger network.",
+   "e": "Eastern and Western corridors by DFCCIL."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "UDAN scheme",
+   "k": "scheme",
+   "m": "Regional connectivity scheme with subsidised fares to reach unserved airports.",
+   "e": "Launched 2016 (Ude Desh ka Aam Naagrik)."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "National Infrastructure Pipeline",
+   "k": "scheme",
+   "m": "Project pipeline of infrastructure across sectors to attract investment.",
+   "e": "Announced 2019 for 2020-25; Rs 100 lakh crore."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "National Monetisation Pipeline",
+   "k": "scheme",
+   "m": "Leasing brownfield public assets to private players to raise funds for new infrastructure.",
+   "e": "Launched 2021 with roads, rail, power assets."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "PM Gati Shakti",
+   "k": "scheme",
+   "m": "Digital master plan to integrate multimodal infrastructure planning across ministries.",
+   "e": "Launched 2021; GIS-based platform."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "UDAY (Ujwal DISCOM Assurance Yojana)",
+   "k": "scheme",
+   "m": "UDAY restructured discom debt to fix distribution sector losses.",
+   "e": "Launched 2015; AT&C losses of discoms remain a problem."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Renewable energy targets",
+   "k": "data",
+   "m": "India's goal of 500 GW non-fossil capacity by 2030 and net zero by 2070.",
+   "e": "Announced at COP26 Glasgow 2021; International Solar Alliance."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Smart Cities Mission",
+   "k": "scheme",
+   "m": "Programme for area-based and pan-city urban projects using technology.",
+   "e": "Launched 2015; Special Purpose Vehicles for implementation."
+  },
+  {
+   "u": "GS3-U05",
+   "t": "Infrastructure Investment Trust",
+   "k": "concept",
+   "m": "Pooled investment vehicle that owns operational infrastructure and passes income to investors.",
+   "e": "InvITs regulated by SEBI since 2014."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Build-Operate-Transfer",
+   "k": "concept",
+   "m": "Private developer builds and operates asset for a concession period before handing it back.",
+   "e": "Toll roads; criticised for revenue risk in 2010s."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Engineering Procurement Construction",
+   "k": "concept",
+   "m": "Government pays and contractor executes; no private financing.",
+   "e": "Revived for highways when BOT toll projects stalled."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Viability gap funding",
+   "k": "scheme",
+   "m": "Grant to make economically useful but financially unviable PPP projects bankable.",
+   "e": "Scheme started 2004 under Ministry of Finance."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Asset recycling",
+   "k": "concept",
+   "m": "Selling stakes in existing assets to fund new infrastructure.",
+   "e": "National Monetisation Pipeline follows this logic."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Public Private Partnership appraisal committee",
+   "k": "body",
+   "m": "Body in the finance ministry appraising and clearing central PPP projects.",
+   "e": "PPPAC; works with India Infrastructure Finance Company Ltd."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Swiss challenge method",
+   "k": "concept",
+   "m": "Original bidder's proposal is opened to counter-bids, with original proponent able to match.",
+   "e": "Recommended by Kelkar and used in some state PPPs; Supreme Court examined it."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Concession agreement",
+   "k": "concept",
+   "m": "Contract that allocates risk, tariff and obligations between authority and private operator.",
+   "e": "Model Concession Agreements by NHAI; disputes via arbitration."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "National Investment and Infrastructure Fund",
+   "k": "body",
+   "m": "Quasi-sovereign wealth fund to attract long-term domestic and foreign capital into infrastructure.",
+   "e": "Set up 2015 with government stake of 49%."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Foreign portfolio investment",
+   "k": "concept",
+   "m": "Foreign purchase of financial assets without management control; volatile flows.",
+   "e": "Taper tantrum 2013; SEBI regulates FPIs."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Sovereign green bonds",
+   "k": "scheme",
+   "m": "Government debt issued to finance climate and environment projects.",
+   "e": "India's first issuance in 2023-24."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Development finance institution",
+   "k": "body",
+   "m": "Institution giving long-term finance for infrastructure and industry.",
+   "e": "National Bank for Financing Infrastructure and Development (NaBFID) set up 2021."
+  },
+  {
+   "u": "GS3-U06",
+   "t": "Municipal bonds",
+   "k": "concept",
+   "m": "Debt instruments issued by urban local bodies to fund local projects.",
+   "e": "Ghaziabad and Pune examples; SEBI rules 2015."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Kharif and Rabi crops",
+   "k": "concept",
+   "m": "Monsoon-sown crops (rice, cotton) and winter-sown crops (wheat, mustard).",
+   "e": "Zaid is the summer season in between."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Cropping intensity",
+   "k": "concept",
+   "m": "Ratio of gross cropped area to net sown area.",
+   "e": "Around 140-145% nationally; higher in Punjab."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Green Revolution",
+   "k": "event",
+   "m": "High-yielding varieties, irrigation and fertiliser raised foodgrain output from the 1960s.",
+   "e": "M.S. Swaminathan, Norman Borlaug; Punjab-Haryana concentration, regional inequality."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Pradhan Mantri Krishi Sinchayee Yojana",
+   "k": "scheme",
+   "m": "Scheme for irrigation access and water-use efficiency, 'Har Khet Ko Pani' and 'More crop per drop'.",
+   "e": "Launched 2015; micro-irrigation component."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Micro-irrigation",
+   "k": "concept",
+   "m": "Drip and sprinkler systems that deliver water to the root zone, saving water.",
+   "e": "Per Drop More Crop; Israel-style adoption in Maharashtra."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Agricultural Produce Market Committee",
+   "k": "body",
+   "m": "State-regulated mandi system for first sale of produce; criticised for restricting farmers' choice.",
+   "e": "APMC Acts; Model APMC Act 2003; eNAM linking mandis since 2016."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Farm laws 2020 repeal",
+   "k": "event",
+   "m": "Three central farm laws on trade, contract farming and stock limits repealed after protests.",
+   "e": "Passed September 2020, repealed 2021."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Farmer Producer Organisation",
+   "k": "concept",
+   "m": "Collectives of farmers for aggregation, bargaining power and market access.",
+   "e": "10,000 FPO scheme 2020; Sahakar model of Amul."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Agricultural marketing e-NAM",
+   "k": "scheme",
+   "m": "Online pan-India electronic trading platform for agricultural commodities.",
+   "e": "National Agriculture Market, launched 2016, run by SFAC."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Warehousing Development and Regulatory Authority",
+   "k": "body",
+   "m": "Regulator promoting negotiable warehouse receipts to improve storage and credit.",
+   "e": "WDRA Act 2007."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Cold chain",
+   "k": "concept",
+   "m": "Temperature-controlled supply chain reducing post-harvest losses of perishables.",
+   "e": "Post-harvest losses of fruit and vegetables are high; PM Kisan Sampada."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Doubling farmers' income",
+   "k": "report",
+   "m": "Policy goal for farmers' real income by 2022 examined by an inter-ministerial committee.",
+   "e": "Ashok Dalwai Committee, 2017-18."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Kisan Credit Card",
+   "k": "scheme",
+   "m": "Short-term credit instrument giving farmers timely and cheap crop loans.",
+   "e": "Introduced 1998; interest subvention."
+  },
+  {
+   "u": "GS3-U07",
+   "t": "Natural farming",
+   "k": "concept",
+   "m": "Chemical-free agriculture using local inputs and cow-based practices.",
+   "e": "Zero Budget Natural Farming in Andhra Pradesh; National Mission on Natural Farming."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Minimum Support Price",
+   "k": "concept",
+   "m": "Price at which the government buys crops, announced on CACP recommendation.",
+   "e": "Covers 23 crops; cost A2+FL plus 50% formula after 2018."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Commission for Agricultural Costs and Prices",
+   "k": "body",
+   "m": "Expert body that recommends MSPs and price policy for major crops.",
+   "e": "Set up 1965 as Agricultural Prices Commission."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "M.S. Swaminathan Commission",
+   "k": "report",
+   "m": "National Commission on Farmers that proposed MSP at C2 plus 50%.",
+   "e": "2004-06; the C2+50% formula remains a core farmer demand."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "National Food Security Act",
+   "k": "law",
+   "m": "Gives legal entitlement to subsidised foodgrain to up to 75% rural and 50% urban population.",
+   "e": "NFSA 2013; 5 kg per person per month at Rs 1-3, later free under PMGKAY."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Targeted Public Distribution System",
+   "k": "scheme",
+   "m": "PDS focused on poor households, introduced to tighten targeting.",
+   "e": "1997; Antyodaya Anna Yojana for poorest."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Shanta Kumar Committee",
+   "k": "report",
+   "m": "Committee on FCI restructuring that urged reducing coverage of PDS and direct cash transfers.",
+   "e": "2015; found only about 6% of farmers benefit from MSP procurement."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "One Nation One Ration Card",
+   "k": "scheme",
+   "m": "Portability of ration entitlement across states for migrant families.",
+   "e": "Rolled out by 2021 with Mera Ration app."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Food Corporation of India",
+   "k": "body",
+   "m": "Agency that procures, stores and distributes foodgrains and maintains buffer stocks.",
+   "e": "Set up 1965; high carrying costs and storage losses."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Buffer stock",
+   "k": "concept",
+   "m": "Reserve of foodgrain held to stabilise prices and meet emergencies.",
+   "e": "Stocks above norms in Central Pool; open market sale scheme."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Fertiliser subsidy",
+   "k": "concept",
+   "m": "Government support lowering fertiliser prices, skewed towards urea.",
+   "e": "Nutrient Based Subsidy for P and K since 2010; imbalance of NPK."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "PM-KISAN",
+   "k": "scheme",
+   "m": "Income support of Rs 6,000 per year to farmer families in three instalments.",
+   "e": "Launched 2019; DBT."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Price Deficiency Payment",
+   "k": "concept",
+   "m": "Pays farmers difference between MSP and market price instead of procuring.",
+   "e": "Madhya Pradesh Bhavantar Bhugtan Yojana 2017; Haryana variant."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "WTO Agreement on Agriculture",
+   "k": "law",
+   "m": "Trade rules capping trade-distorting domestic support; India's public stockholding costs raise disputes.",
+   "e": "Peace clause, 10% de minimis, Bali 2013."
+  },
+  {
+   "u": "GS3-U08",
+   "t": "Decentralised procurement",
+   "k": "concept",
+   "m": "States procure, store and distribute grain themselves with central reimbursement.",
+   "e": "Used in Chhattisgarh, Odisha; improves local PDS."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Food processing sector",
+   "k": "concept",
+   "m": "Value addition to agricultural produce to reduce wastage and boost farmer income.",
+   "e": "Processing level of perishables is low, about 10% for fruits and vegetables."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "PM Kisan Sampada Yojana",
+   "k": "scheme",
+   "m": "Scheme for modern infrastructure, mega food parks and cold chain.",
+   "e": "Launched 2017 by Ministry of Food Processing Industries."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Mega Food Park",
+   "k": "scheme",
+   "m": "Cluster model with collection centres, primary processing and common facilities.",
+   "e": "Hub and spoke model."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "PLI for food processing",
+   "k": "scheme",
+   "m": "Incentive scheme for ready-to-eat foods, processed fruit and vegetables, and marine products.",
+   "e": "Approved 2021."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "PM Formalisation of Micro Food Processing Enterprises",
+   "k": "scheme",
+   "m": "Scheme to upgrade unorganised micro food units through credit and branding.",
+   "e": "PMFME launched 2020 under Atmanirbhar Bharat; One District One Product."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "FSSAI",
+   "k": "body",
+   "m": "Regulator for food safety standards and licensing.",
+   "e": "Food Safety and Standards Act 2006."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Contract farming",
+   "k": "concept",
+   "m": "Pre-agreed production and purchase between farmers and processors or buyers.",
+   "e": "Model Contract Farming Act 2018; PepsiCo potato in Punjab."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Post-harvest losses",
+   "k": "data",
+   "m": "Quantity and quality lost between harvest and consumption.",
+   "e": "Estimated lakhs of crores a year; cold storage gaps."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Agri-export zones",
+   "k": "scheme",
+   "m": "Clusters for export-oriented production, processing and marketing of specific produce.",
+   "e": "APEDA; Agri Export Policy 2018."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Supply chain management",
+   "k": "concept",
+   "m": "Coordination of procurement, storage, processing, transport and retail to cut waste and costs.",
+   "e": "Amul cooperative model; Operation Flood."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Operation Greens",
+   "k": "scheme",
+   "m": "Programme to stabilise prices and supply of tomato, onion and potato.",
+   "e": "Announced 2018 budget; TOP value chain."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Agriculture Infrastructure Fund",
+   "k": "scheme",
+   "m": "Financing facility of Rs 1 lakh crore for post-harvest and community farming assets.",
+   "e": "Launched 2020."
+  },
+  {
+   "u": "GS3-U09",
+   "t": "Operation Flood",
+   "k": "scheme",
+   "m": "Dairy cooperative movement that made India the largest milk producer.",
+   "e": "Verghese Kurien, NDDB, 1970; Anand pattern."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Abolition of intermediaries",
+   "k": "law",
+   "m": "First phase of land reform that ended zamindari and similar tenures.",
+   "e": "State laws after independence; Ninth Schedule protection by First Amendment 1951."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Tenancy reform",
+   "k": "concept",
+   "m": "Laws regulating rent, giving security of tenure and ownership to tenants.",
+   "e": "Operation Barga in West Bengal; Kerala Land Reforms Act 1963."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Land ceiling",
+   "k": "law",
+   "m": "State laws limiting land a family can hold and redistributing surplus to landless.",
+   "e": "Ceiling legislation from 1960s; loopholes and benami transfers."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Bhoodan movement",
+   "k": "event",
+   "m": "Voluntary land donation drive led by Vinoba Bhave to help the landless.",
+   "e": "Began 1951 at Pochampally, Telangana; Gramdan followed."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Land consolidation",
+   "k": "concept",
+   "m": "Merging fragmented plots into economic holdings.",
+   "e": "Success in Punjab, Haryana, western UP."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Right to Fair Compensation and Transparency in Land Acquisition Act",
+   "k": "law",
+   "m": "Law on compensation, consent, social impact assessment and rehabilitation in acquisition.",
+   "e": "LARR Act 2013 replaced 1894 Act; 2015 ordinance attempt to dilute."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Land records digitisation",
+   "k": "scheme",
+   "m": "Computerising records and moving to conclusive titling.",
+   "e": "Digital India Land Records Modernisation Programme 2008; Bhulekh; SVAMITVA 2020."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Conclusive land titling",
+   "k": "concept",
+   "m": "State guarantees ownership recorded in the land register instead of presumptive title.",
+   "e": "NITI Aayog model land titling act 2020."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Forest Rights Act",
+   "k": "law",
+   "m": "Recognises individual and community forest rights of tribals and forest dwellers.",
+   "e": "2006; Niyamgiri gram sabha decision 2013."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Model Land Leasing Act",
+   "k": "law",
+   "m": "NITI Aayog model law legalising tenant farming to give security to owner and tenant.",
+   "e": "2016 proposal; Andhra Pradesh, Telangana adopted variants."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Operation Barga",
+   "k": "scheme",
+   "m": "Registration of sharecroppers' rights in West Bengal giving them tenure security.",
+   "e": "1978 under the Left Front."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Ninth Schedule",
+   "k": "law",
+   "m": "Schedule shielding listed laws from judicial review; limited by I.R. Coelho case.",
+   "e": "I.R. Coelho 2007: laws after 1973 open to basic structure test."
+  },
+  {
+   "u": "GS3-U10",
+   "t": "Land fragmentation",
+   "k": "concept",
+   "m": "Division of holdings across generations producing small, uneconomic parcels.",
+   "e": "Average holding about 1.08 hectare in 2015-16 census."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Indigenisation of technology",
+   "k": "concept",
+   "m": "Developing domestic capability to reduce import dependence in strategic technology.",
+   "e": "Defence: Tejas, Arjun; iDEX; Atmanirbhar Bharat."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Science, Technology and Innovation Policy",
+   "k": "report",
+   "m": "Policy framework for R&D, innovation ecosystem and funding.",
+   "e": "STIP 2013; draft STIP 2020."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Anusandhan National Research Foundation",
+   "k": "body",
+   "m": "Apex body to seed and fund research and boost private R&D.",
+   "e": "ANRF Act 2023 subsuming SERB."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Vigyan Dhara",
+   "k": "scheme",
+   "m": "Umbrella scheme for science and technology capacity building and research.",
+   "e": "Department of Science and Technology."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "C.V. Raman and Raman effect",
+   "k": "person",
+   "m": "Indian physicist who discovered inelastic scattering of light, first Indian Nobel in science.",
+   "e": "Nobel Prize in Physics 1930; National Science Day 28 February."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Green hydrogen",
+   "k": "concept",
+   "m": "Hydrogen produced by electrolysis using renewable electricity, a clean fuel.",
+   "e": "National Green Hydrogen Mission 2023."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Artificial intelligence",
+   "k": "concept",
+   "m": "Machines performing tasks needing human intelligence through learning from data.",
+   "e": "IndiaAI Mission 2024; risks of bias and job displacement."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Quantum technology",
+   "k": "concept",
+   "m": "Use of quantum effects for computing, communication and sensing.",
+   "e": "National Quantum Mission approved 2023."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Genome sequencing",
+   "k": "concept",
+   "m": "Reading an organism's full DNA sequence for diagnostics and research.",
+   "e": "GenomeIndia project; INSACOG for COVID variants."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Semiconductor Mission",
+   "k": "scheme",
+   "m": "Programme to build chip fabrication and design ecosystem in India.",
+   "e": "India Semiconductor Mission 2021; Rs 76,000 crore."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Vikram Sarabhai",
+   "k": "person",
+   "m": "Father of Indian space programme who founded ISRO's predecessor and institutions.",
+   "e": "INCOSPAR 1962; Thumba."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Homi Bhabha three-stage programme",
+   "k": "concept",
+   "m": "Nuclear plan using uranium, then plutonium, then thorium given India's thorium reserves.",
+   "e": "Pressurised heavy water reactors, fast breeder reactor at Kalpakkam."
+  },
+  {
+   "u": "GS3-U11",
+   "t": "Digital Public Infrastructure",
+   "k": "concept",
+   "m": "Open, interoperable digital platforms for identity, payments and data used by many services.",
+   "e": "Aadhaar, UPI, India Stack, CoWIN; G20 2023 framework."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Chandrayaan-3",
+   "k": "event",
+   "m": "Mission that landed India's Vikram lander near the lunar south pole.",
+   "e": "23 August 2023; India fourth country on Moon."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Gaganyaan",
+   "k": "scheme",
+   "m": "India's human spaceflight programme.",
+   "e": "ISRO crewed orbital mission planned in low earth orbit."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "IN-SPACe",
+   "k": "body",
+   "m": "Regulator and promoter authorising private participation in space activities.",
+   "e": "Created 2020 space reforms; Skyroot, Agnikul."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "NavIC",
+   "k": "scheme",
+   "m": "India's regional satellite navigation system.",
+   "e": "Navigation with Indian Constellation; ISRO."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Space debris",
+   "k": "concept",
+   "m": "Defunct objects in orbit that threaten satellites; Kessler syndrome risk.",
+   "e": "2019 Mission Shakti ASAT test debate."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Digital Personal Data Protection Act",
+   "k": "law",
+   "m": "Law governing processing of digital personal data with consent, fiduciary duties and a Data Protection Board.",
+   "e": "DPDP Act 2023; Puttaswamy privacy judgment 2017."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Information Technology Act",
+   "k": "law",
+   "m": "Primary Indian law on e-commerce, digital signatures, cybercrime and intermediaries.",
+   "e": "IT Act 2000; section 66A struck down in Shreya Singhal 2015."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Nanotechnology",
+   "k": "concept",
+   "m": "Manipulation of matter at 1-100 nanometres for new material properties.",
+   "e": "Nano Mission 2007; uses in medicine and water purification."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "CRISPR gene editing",
+   "k": "concept",
+   "m": "Tool for precise editing of DNA sequences.",
+   "e": "Sickle cell therapy; India's genome-edited rice varieties 2025."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "GM crops",
+   "k": "concept",
+   "m": "Crops with genes inserted from other organisms for traits like pest resistance.",
+   "e": "Bt cotton only approved crop; GEAC; GM mustard debate."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Single biosafety regulator (BRAI)",
+   "k": "concept",
+   "m": "Debate on creating a single biosafety regulator for GM products.",
+   "e": "BRAI Bill lapsed earlier; GEAC under the Environment Ministry now clears GM crops."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "TRIPS Agreement",
+   "k": "law",
+   "m": "WTO agreement setting minimum standards of intellectual property protection.",
+   "e": "Doha Declaration 2001 on public health; compulsory licensing."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Patents Act section 3(d)",
+   "k": "law",
+   "m": "Bars patents for new forms of known substances without enhanced efficacy.",
+   "e": "Novartis v Union of India 2013 (Glivec); prevents evergreening."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Compulsory licensing",
+   "k": "concept",
+   "m": "Government permits a third party to produce a patented product without owner's consent.",
+   "e": "Natco Pharma sorafenib licence 2012 (Bayer)."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Geographical Indication",
+   "k": "law",
+   "m": "IP tag identifying goods whose quality is linked to place of origin.",
+   "e": "GI Act 1999; Darjeeling tea first GI in India."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Traditional Knowledge Digital Library",
+   "k": "scheme",
+   "m": "Database of traditional knowledge to prevent wrong patents.",
+   "e": "Created after turmeric and neem patent disputes; CSIR."
+  },
+  {
+   "u": "GS3-U12",
+   "t": "Artificial intelligence regulation",
+   "k": "concept",
+   "m": "Rules to address AI risks such as deepfakes, bias and accountability.",
+   "e": "EU AI Act; India's advisories under IT Rules."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Environment Impact Assessment",
+   "k": "law",
+   "m": "Process of studying a project's environmental effects before clearance.",
+   "e": "EIA Notification 2006; draft 2020 criticised for post-facto clearance."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Polluter pays principle",
+   "k": "concept",
+   "m": "Those causing pollution bear the cost of remedying it.",
+   "e": "Indian Council for Enviro-Legal Action v UoI 1996; NGT Act 2010."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Precautionary principle",
+   "k": "concept",
+   "m": "Lack of scientific certainty must not delay measures to prevent environmental harm.",
+   "e": "Vellore Citizens Welfare Forum 1996."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Public trust doctrine",
+   "k": "concept",
+   "m": "State holds natural resources as trustee for the public.",
+   "e": "M.C. Mehta v Kamal Nath 1997."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "National Green Tribunal",
+   "k": "body",
+   "m": "Specialised court for speedy disposal of environmental cases.",
+   "e": "NGT Act 2010; Article 21 and sustainable development."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Air (Prevention and Control of Pollution) Act",
+   "k": "law",
+   "m": "Law creating pollution control boards and standards for air quality.",
+   "e": "1981; National Clean Air Programme 2019."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Commission for Air Quality Management",
+   "k": "body",
+   "m": "Statutory body for air quality in Delhi-NCR and adjoining areas.",
+   "e": "2021; stubble burning and GRAP."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Paris Agreement",
+   "k": "law",
+   "m": "Global accord to hold warming well below 2 degrees via nationally determined contributions.",
+   "e": "2015; India's NDCs and net zero 2070."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Common but differentiated responsibilities",
+   "k": "concept",
+   "m": "Climate principle that all states share responsibility but rich countries owe more.",
+   "e": "Rio 1992; India's stand at COP."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Carbon credit market",
+   "k": "concept",
+   "m": "Trading scheme for emission reductions or removals.",
+   "e": "Energy Conservation Amendment Act 2022; Indian Carbon Market."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Wildlife Protection Act",
+   "k": "law",
+   "m": "Law protecting listed species and habitats via parks, sanctuaries and schedules.",
+   "e": "1972; Project Tiger 1973; 2022 amendment."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Compensatory afforestation",
+   "k": "concept",
+   "m": "Planting forest elsewhere when forest land is diverted for projects.",
+   "e": "CAMPA Act 2016; Forest Conservation Amendment Act 2023."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Plastic Waste Management Rules",
+   "k": "law",
+   "m": "Rules with extended producer responsibility and bans on single-use plastic.",
+   "e": "2016, amended 2022; ban from July 2022."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Ecologically sensitive area",
+   "k": "concept",
+   "m": "Zone around protected areas or fragile regions where activities are regulated.",
+   "e": "Gadgil and Kasturirangan reports on Western Ghats."
+  },
+  {
+   "u": "GS3-U13",
+   "t": "Mission LiFE",
+   "k": "scheme",
+   "m": "Global campaign promoting Lifestyle for Environment.",
+   "e": "Launched by India at COP26 / 2022."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Disaster Management Act",
+   "k": "law",
+   "m": "Statute creating NDMA, SDMAs and DDMAs and a framework for disaster management.",
+   "e": "2005, after 2004 tsunami; chaired by PM."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Sendai Framework",
+   "k": "law",
+   "m": "UN framework for disaster risk reduction 2015-2030, shifting focus from response to risk.",
+   "e": "Four priorities; India's 10-point agenda by PM."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "National Disaster Response Force",
+   "k": "body",
+   "m": "Specialised force for disaster response.",
+   "e": "Created under DM Act 2005; battalions of CAPFs."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "National Disaster Management Plan",
+   "k": "scheme",
+   "m": "Plan with a risk-based approach aligned to Sendai priorities.",
+   "e": "2016; first national plan."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Community-based disaster management",
+   "k": "concept",
+   "m": "Involving local communities in preparedness and response.",
+   "e": "Aapda Mitra scheme; Odisha cyclone shelters."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Early warning system",
+   "k": "concept",
+   "m": "Mechanisms to forecast hazards and alert people in time.",
+   "e": "Odisha's cyclone warning lowered deaths in Fani 2019; IMD, INCOIS."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Disaster risk reduction",
+   "k": "concept",
+   "m": "Systematic effort to reduce exposure and vulnerability through mitigation and preparedness.",
+   "e": "Building codes; retrofitting."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Glacial lake outburst flood",
+   "k": "concept",
+   "m": "Sudden release of water from glacial lake causing floods downstream.",
+   "e": "South Lhonak Sikkim 2023; Chamoli 2021."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Urban flooding",
+   "k": "concept",
+   "m": "Inundation of cities due to poor drainage, encroachment and extreme rain.",
+   "e": "Chennai 2015, Mumbai 2005, Bengaluru 2022."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "State Disaster Response Fund",
+   "k": "scheme",
+   "m": "Funds with states for disaster relief, with central contribution.",
+   "e": "Finance Commission allocates; NDRF supplements for severe calamities."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Bhopal gas tragedy",
+   "k": "event",
+   "m": "1984 methyl isocyanate leak from a Union Carbide plant causing mass deaths.",
+   "e": "Led to Environment Protection Act 1986 and Public Liability Insurance Act 1991."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Coalition for Disaster Resilient Infrastructure",
+   "k": "body",
+   "m": "India-led global partnership for resilient infrastructure.",
+   "e": "Launched 2019 at UN Climate Action Summit."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Heatwave action plan",
+   "k": "scheme",
+   "m": "City and state plans to prepare and respond to extreme heat.",
+   "e": "Ahmedabad plan 2013."
+  },
+  {
+   "u": "GS3-U14",
+   "t": "Landslide risk in Himalaya",
+   "k": "concept",
+   "m": "Vulnerability from steep slopes, deforestation and unplanned construction.",
+   "e": "Joshimath subsidence 2023; carrying capacity studies."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Left Wing Extremism",
+   "k": "concept",
+   "m": "Maoist insurgency, strongest in the 'Red Corridor' tribal belt.",
+   "e": "CPI (Maoist) formed 2004; Naxalbari 1967 origin."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Salwa Judum case",
+   "k": "case",
+   "m": "Supreme Court struck down state-backed tribal vigilante force and use of Special Police Officers.",
+   "e": "Nandini Sundar v State of Chhattisgarh, 2011."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Integrated Action Plan",
+   "k": "scheme",
+   "m": "Funding for development in selected LWE-affected tribal districts.",
+   "e": "Started 2010; now Additional Central Assistance."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "SAMADHAN doctrine",
+   "k": "concept",
+   "m": "Multi-pronged strategy against LWE: smart leadership, aggressive strategy, motivation, actionable intelligence and more.",
+   "e": "Announced by MHA 2017."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Panchayats (Extension to Scheduled Areas) Act",
+   "k": "law",
+   "m": "Gives tribal gram sabhas powers over resources and local self-rule.",
+   "e": "PESA 1996; weak implementation fuels discontent."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "D. Bandyopadhyay Committee",
+   "k": "report",
+   "m": "Expert group on agrarian relations and land reforms recommending tribal land protection.",
+   "e": "Planning Commission 2008 on development challenges in extremist areas."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Surrender and rehabilitation policy",
+   "k": "scheme",
+   "m": "Incentives for militants to give up arms and reintegrate.",
+   "e": "MHA scheme for LWE cadres; Assam, Manipur schemes."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Roads Requirement Plan",
+   "k": "scheme",
+   "m": "Plan for road connectivity in LWE-affected areas.",
+   "e": "Phase I 2009, RRP-II 2016."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Aspirational Districts Programme",
+   "k": "scheme",
+   "m": "Convergence-based push to improve indicators in backward districts, many in LWE belt.",
+   "e": "NITI Aayog 2018."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Relative deprivation",
+   "k": "concept",
+   "m": "Perceived gap between expectations and actual conditions that breeds grievance.",
+   "e": "Ted Gurr; applies to tribal displacement from mining."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Land alienation of tribals",
+   "k": "concept",
+   "m": "Loss of tribal land to outsiders and projects, a root cause of extremism.",
+   "e": "Samatha judgment 1997 on tribal land in Scheduled Areas."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Operation Green Hunt",
+   "k": "event",
+   "m": "Name given to coordinated security offensive against Maoists from 2009.",
+   "e": "Later operations like Kagar; CoBRA battalions."
+  },
+  {
+   "u": "GS3-U15",
+   "t": "Forest Rights Act and extremism",
+   "k": "concept",
+   "m": "Recognising forest rights is argued to reduce alienation that Maoists exploit.",
+   "e": "FRA 2006; Dongria Kondh and Niyamgiri."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "State-sponsored terrorism",
+   "k": "concept",
+   "m": "Use of terror groups by a state as instrument of policy.",
+   "e": "Pakistan-backed Lashkar-e-Taiba and Jaish; Mumbai 26/11 2008."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Hybrid warfare",
+   "k": "concept",
+   "m": "Blend of conventional force, irregular tactics, cyber and disinformation.",
+   "e": "Drone-dropped weapons in Punjab and J&K."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Unlawful Activities (Prevention) Act",
+   "k": "law",
+   "m": "Law to curb unlawful associations and terror acts; bail restrictions, designation of individuals.",
+   "e": "UAPA 1967, amended 2019; NIA Act 2008."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "National Investigation Agency",
+   "k": "body",
+   "m": "Central agency to investigate terror and scheduled offences.",
+   "e": "Created after 26/11 in 2009."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Financial Action Task Force",
+   "k": "body",
+   "m": "Global standard-setter against money laundering and terror financing, with grey and black lists.",
+   "e": "Pakistan on grey list 2018-2022."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Cross-border terrorism",
+   "k": "concept",
+   "m": "Terrorist violence planned and supported from across an international border.",
+   "e": "Pulwama 2019 and Balakot response."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Radicalisation",
+   "k": "concept",
+   "m": "Process of adopting extremist views, often online.",
+   "e": "Islamic State online recruitment; Kerala cases."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Armed Forces (Special Powers) Act",
+   "k": "law",
+   "m": "Gives armed forces special powers in disturbed areas; debated for rights violations.",
+   "e": "AFSPA 1958; Naga People's Movement v UoI 1997; Jeevan Reddy Committee 2005."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Insurgency in North East",
+   "k": "concept",
+   "m": "Ethnic and separatist militancy in the region.",
+   "e": "NSCN, ULFA; Naga Framework Agreement 2015; Bodo accord 2020."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Lone wolf terrorism",
+   "k": "concept",
+   "m": "Attack by individual with no organisational command, hard to detect.",
+   "e": "Seen in West; India's concern with online radicals."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Narco-terrorism",
+   "k": "concept",
+   "m": "Drug trafficking used to finance terror and insurgency.",
+   "e": "Golden Crescent and Golden Triangle; Punjab drones."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Comprehensive Convention on International Terrorism",
+   "k": "law",
+   "m": "India-proposed UN convention to define terrorism and bind states; stalled over definition.",
+   "e": "Proposed 1996 by India."
+  },
+  {
+   "u": "GS3-U16",
+   "t": "Indus Waters Treaty abeyance",
+   "k": "event",
+   "m": "India's decision to hold the 1960 treaty in abeyance after the 2025 Pahalgam attack.",
+   "e": "Operation Sindoor 2025."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Cyber security",
+   "k": "concept",
+   "m": "Protection of networks, devices and data from attack and unauthorised access.",
+   "e": "National Cyber Security Policy 2013; CERT-In."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "CERT-In",
+   "k": "body",
+   "m": "National agency for responding to cyber incidents.",
+   "e": "IT Act section 70B; six-hour reporting rule 2022."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "National Critical Information Infrastructure Protection Centre",
+   "k": "body",
+   "m": "Nodal agency protecting critical information infrastructure.",
+   "e": "NCIIPC under NTRO; IT Act section 70A."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Indian Cyber Crime Coordination Centre",
+   "k": "body",
+   "m": "MHA body to coordinate response to cybercrime.",
+   "e": "I4C 2018; cybercrime reporting portal."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Ransomware",
+   "k": "concept",
+   "m": "Malware that locks data and demands payment for access.",
+   "e": "WannaCry 2017; AIIMS Delhi attack 2022."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Deepfake",
+   "k": "concept",
+   "m": "AI-generated synthetic media impersonating real people.",
+   "e": "Used for misinformation and fraud; advisories under IT Rules."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Shreya Singhal case",
+   "k": "case",
+   "m": "Supreme Court struck down section 66A of IT Act for vagueness, upholding free speech online.",
+   "e": "2015; also read down section 79 and blocking rules."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Puttaswamy judgment",
+   "k": "case",
+   "m": "Nine-judge bench held right to privacy is fundamental under Article 21.",
+   "e": "K.S. Puttaswamy v Union of India, 2017."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Prevention of Money Laundering Act",
+   "k": "law",
+   "m": "Law to criminalise laundering and enable attachment of proceeds of crime.",
+   "e": "PMLA 2002; Vijay Madanlal Choudhary 2022 upheld ED powers."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Enforcement Directorate",
+   "k": "body",
+   "m": "Agency enforcing PMLA and FEMA.",
+   "e": "Established 1956."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Hawala",
+   "k": "concept",
+   "m": "Informal money transfer system operating on trust outside banking channels.",
+   "e": "Used in terror financing; Jain Hawala case 1990s."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Shell companies",
+   "k": "concept",
+   "m": "Entities with no real operations used to hide money trails.",
+   "e": "Over 2 lakh companies struck off after 2017."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Social media and security",
+   "k": "concept",
+   "m": "Platforms enabling rumour spread, mob violence and radicalisation.",
+   "e": "WhatsApp lynching rumours 2018; IT Rules 2021 traceability."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Budapest Convention",
+   "k": "law",
+   "m": "Council of Europe treaty on cybercrime; India has not joined.",
+   "e": "2001; India favours UN-level treaty."
+  },
+  {
+   "u": "GS3-U17",
+   "t": "Data localisation",
+   "k": "concept",
+   "m": "Requirement to store certain data within national borders.",
+   "e": "RBI payment data norms 2018; DPDP Act."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Border Area Development Programme",
+   "k": "scheme",
+   "m": "Funds for infrastructure and welfare in border villages.",
+   "e": "MHA; started 1986-87."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Vibrant Villages Programme",
+   "k": "scheme",
+   "m": "Development of villages along northern border to counter outmigration.",
+   "e": "Approved 2023."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Madhukar Gupta Committee",
+   "k": "report",
+   "m": "Task force on border protection that recommended fencing, floodlighting and single-point responsibility.",
+   "e": "2000-01; Comprehensive Integrated Border Management."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Border Security Force",
+   "k": "body",
+   "m": "Central force guarding the Indian borders with Pakistan and Bangladesh.",
+   "e": "Raised 1965."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Line of Actual Control",
+   "k": "concept",
+   "m": "De facto boundary between India and China, undefined in parts.",
+   "e": "Galwan clash 2020."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Free Movement Regime",
+   "k": "concept",
+   "m": "Arrangement allowing border residents to travel a short distance across the India-Myanmar border.",
+   "e": "Scrapped 2024 over security concerns."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Coastal security",
+   "k": "concept",
+   "m": "Safeguarding coastline and waters from infiltration and smuggling.",
+   "e": "Post 26/11: Marine Police, Coastal Security Scheme, NCSMCS."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Golden Crescent",
+   "k": "concept",
+   "m": "Opium-producing region of Afghanistan, Iran and Pakistan that feeds drug trafficking into India.",
+   "e": "Punjab, Gujarat routes; NCB."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Narcotic Drugs and Psychotropic Substances Act",
+   "k": "law",
+   "m": "Law criminalising production, sale and use of narcotics with strict penalties.",
+   "e": "NDPS Act 1985; Narcotics Control Bureau."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Human trafficking",
+   "k": "concept",
+   "m": "Recruitment and movement of persons by coercion for exploitation.",
+   "e": "Article 23; Immoral Traffic Act 1956; Palermo Protocol."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Fake Indian currency notes",
+   "k": "concept",
+   "m": "Counterfeit currency pushed across borders to hurt economy and finance terror.",
+   "e": "NIA's FICN coordination group."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Terror-crime nexus",
+   "k": "concept",
+   "m": "Collaboration between criminal syndicates and terrorists for finance and logistics.",
+   "e": "D-Company and 1993 Mumbai blasts."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Border fencing and Bangladesh",
+   "k": "concept",
+   "m": "Fencing to curb illegal migration and smuggling, complicated by riverine and populated tracts.",
+   "e": "Land Boundary Agreement 2015 exchanged enclaves."
+  },
+  {
+   "u": "GS3-U18",
+   "t": "Maharashtra Control of Organised Crime Act",
+   "k": "law",
+   "m": "State law to tackle organised crime, with special provisions on confessions.",
+   "e": "MCOCA 1999; adopted by Delhi and others."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Central Armed Police Forces",
+   "k": "body",
+   "m": "Seven MHA forces for border guarding and internal security.",
+   "e": "BSF, CRPF, CISF, ITBP, SSB, Assam Rifles, NSG."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Central Reserve Police Force",
+   "k": "body",
+   "m": "Largest CAPF, used for internal security and counter-insurgency.",
+   "e": "COBRA is its jungle warfare unit."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Assam Rifles",
+   "k": "body",
+   "m": "Oldest paramilitary force, guarding the Myanmar border with dual control of MHA and army.",
+   "e": "Raised 1835 as Cachar Levy."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "National Security Guard",
+   "k": "body",
+   "m": "Elite counter-terror and counter-hijack force.",
+   "e": "Raised 1984 after Operation Blue Star; Black Cats."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Research and Analysis Wing",
+   "k": "body",
+   "m": "India's external intelligence agency.",
+   "e": "Formed 1968 after the 1962 and 1965 wars."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Intelligence Bureau",
+   "k": "body",
+   "m": "Domestic intelligence agency under MHA.",
+   "e": "Oldest, set up 1887."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Multi Agency Centre",
+   "k": "body",
+   "m": "Platform to share intelligence among agencies, strengthened after Kargil.",
+   "e": "Upgraded after 26/11 with NATGRID."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "NATGRID",
+   "k": "scheme",
+   "m": "Integrated database for tracking terror suspects across agencies.",
+   "e": "Proposed after 26/11 2008."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Crime and Criminal Tracking Network and Systems",
+   "k": "scheme",
+   "m": "Nationwide network linking police stations for crime data.",
+   "e": "CCTNS 2009."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Prakash Singh case",
+   "k": "case",
+   "m": "Supreme Court directed police reforms including separating investigation and law and order and security of tenure.",
+   "e": "Prakash Singh v Union of India, 2006."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Chief of Defence Staff",
+   "k": "body",
+   "m": "Principal military adviser heading Department of Military Affairs for jointness.",
+   "e": "Created 2019; Kargil Review Committee and Shekatkar recommendations."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Theatre commands",
+   "k": "concept",
+   "m": "Integrating army, navy and air force under unified regional commands.",
+   "e": "Proposed reform after CDS creation."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Kargil Review Committee",
+   "k": "report",
+   "m": "Committee on intelligence and security failures after the 1999 Kargil war.",
+   "e": "K. Subrahmanyam, 1999; led to Group of Ministers reforms."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Central Industrial Security Force",
+   "k": "body",
+   "m": "Force guarding airports, metro, nuclear and industrial installations.",
+   "e": "Raised 1969."
+  },
+  {
+   "u": "GS3-U19",
+   "t": "Agnipath scheme",
+   "k": "scheme",
+   "m": "Short-term recruitment of soldiers for four years with later retention of a quarter.",
+   "e": "Launched 2022; Agniveers."
+  }
+ ]
+}

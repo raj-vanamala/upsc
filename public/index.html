@@ -81,7 +81,7 @@ textarea{min-height:240px;resize:vertical}
 <main>
  <div class="top"><h2 id="ttl"></h2><p id="sub"></p></div>
  <div class="tabs" id="tabs"></div>
- <section id="syl"></section><section id="dash" class="hide"></section><section id="prio" class="hide"></section><section id="bank" class="hide"></section><section id="prac" class="hide"></section><section id="over" class="hide"></section><section id="pre" class="hide"></section><section id="kw" class="hide"></section><section id="qs" class="hide"></section><section id="jk" class="hide"></section><section id="notes" class="hide"></section><section id="plan" class="hide"></section><section id="ans" class="hide"></section>
+ <section id="jr" class="hide"></section><section id="rp" class="hide"></section><section id="syl"></section><section id="dash" class="hide"></section><section id="prio" class="hide"></section><section id="bank" class="hide"></section><section id="prac" class="hide"></section><section id="over" class="hide"></section><section id="pre" class="hide"></section><section id="kw" class="hide"></section><section id="qs" class="hide"></section><section id="voc" class="hide"></section><section id="notes" class="hide"></section><section id="ans" class="hide"></section><section id="dir" class="hide"></section><section id="ms" class="hide"></section>
 </main></div>
 <script src="prelims.js" defer></script>
 <script src="traps.js" defer></script>
@@ -93,21 +93,27 @@ textarea{min-height:240px;resize:vertical}
 <script src="notes.js" defer></script>
 <script src="answers.js" defer></script>
 <script src="think.js" defer></script>
-<script src="judkit.js" defer></script>
 <script src="plan.js" defer></script>
+<script src="vocab.js" defer></script>
 <script src="patterns.js" defer></script>
+<script src="directives.js" defer></script>
+<script src="milestones.js" defer></script>
+<script src="judgments.js" defer></script>
+<script src="reports.js" defer></script>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const api=async(u,o={})=>{const r=await fetch(u,{headers:{"Content-Type":"application/json"},...o});const d=await r.json();if(!r.ok)throw new Error(d.error||"Error");return d};
 const COL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)"];
-const TABS=[["syl","Overview"],["plan","Plan"],["notes","Notes"],["bank","PYQs"],["kw","Keywords"],["qs","Eco & Agri Qs"],["jk","Judiciary Kit"]];
+const TABS=[["syl","Overview"],["notes","Notes"],["bank","PYQs"],["dir","Directives"],["kw","Keywords"],["voc","Vocabulary"],["qs","Eco & Agri Qs"]];
 const NOTE_PAPERS=["GS1","GS2","GS3","GS4","PSIR1","PSIR2","ESSAY"];/* papers that have topic notes */
-const SECTIONS=["plan","syl","dash","prio","bank","prac","over","kw","qs","jk","notes","ans"];
+const SECTIONS=["syl","dash","prio","bank","prac","over","kw","voc","qs","notes","ans","dir","ms","jr","rp"];
 let PREMETA=null,OV=[],P="GS2",TAB="syl",A,META,SY,CUR=null,tick=null,CI={},SORT="weight",BANKF={};
 try{P=localStorage.getItem("paper")||P;TAB=localStorage.getItem("tab")||TAB}catch(e){}
 if(location.hash.startsWith("#prelims")){P="PRE";const h=(location.hash.split("/")[1]||"").split("?")[0];TAB=h&&h.startsWith("p_")?h:"p_tree"}
+if(location.hash.startsWith("#milestones")){P="MS"}if(location.hash.startsWith("#judgments")){P="JR"}if(location.hash.startsWith("#reports")){P="RP"}
 if(location.hash.startsWith("#keywords")){if(P==="PRE")P="GS2";TAB="kw"}
 {const hp=location.hash.match(/^#paper=(\w+)(?:&tab=(\w+))?/);if(hp){P=hp[1];TAB=hp[2]||"syl"}}
+if(location.hash.startsWith("#directives")){if(P==="PRE")P="GS2";TAB="dir"}
 if(location.hash.startsWith("#notes")){if(P==="PRE"||!NOTE_PAPERS.includes(P))P="GS2";TAB="notes"}
 if(location.hash.startsWith("#structure")){P="GS2";TAB="notes";try{history.replaceState(null,"","#notes")}catch(e){}}
 const bc=b=>COL[(CI[b]??(CI[b]=Object.keys(CI).length))%COL.length];
@@ -122,16 +128,22 @@ function side(){const groups=[...new Set(OV.map(o=>o.group))];
  
  
  
- `<div class="grp">Prelims · GS Paper I</div><button class="nav ${P==="PRE"&&TAB!=="over"&&TAB!=="kw"&&TAB!=="notes"&&TAB!=="ans"?"on":""}" onclick="openPrelims()"><b>Prelims</b><span>${PREMETA?PREMETA.total+" MCQs · "+PREMETA.subjects.join(", "):"MCQ practice & tests"}</span></button>`}
-function head(){if(P==="PRE"&&TAB!=="over")return preHead();const o=OV.find(x=>x.paper===P)||{};$("#ttl").textContent=TAB==="over"?"All papers":`${o.title||P}`;$("#sub").textContent=TAB==="over"?"Compare weightage and progress across papers":(o.theme||"");
+ `<div class="grp">Prelims · GS Paper I</div><button class="nav ${P==="PRE"&&TAB!=="over"&&TAB!=="kw"&&TAB!=="notes"&&TAB!=="ans"?"on":""}" onclick="openPrelims()"><b>Prelims</b><span>${PREMETA?PREMETA.total+" MCQs · "+PREMETA.subjects.join(", "):"MCQ practice & tests"}</span></button>`+`<div class="grp">Current affairs</div><button class="nav ${P==="MS"?"on":""}" style="grid-template-columns:84px 1fr" onclick="openMS()"><b>Milestones</b><span>Global milestones · May–Dec 2027</span></button><button class="nav ${P==="JR"?"on":""}" style="grid-template-columns:84px 1fr" onclick="openJR()"><b>Judgments</b><span>SC judgments & reports · monthly</span></button><button class="nav ${P==="RP"?"on":""}" style="grid-template-columns:84px 1fr" onclick="openRP()"><b>Reports</b><span>Subject-wise reports · national & global</span></button>`}
+async function openMS(){const mm=await msInit();P="MS";const first=mm[0]&&mm[0][0];if(!TAB.startsWith("ms_"))TAB=first||"ms_";try{localStorage.setItem("paper","MS");localStorage.setItem("tab",TAB)}catch(e){}show(TAB)}
+async function openRP(){const tt=await rpInit();P="RP";if(!TAB.startsWith("rp_"))TAB="rp_all";try{localStorage.setItem("paper","RP");localStorage.setItem("tab",TAB)}catch(e){}show(TAB)}
+function rpHead(){$("#ttl").textContent="Subject-wise Reports";$("#sub").textContent="National and international reports, indices and committees by paper and subject: what they measure, data points, PYQ evidence, release month";$("#tabs").classList.remove("hide");$("#tabs").innerHTML=rpTabs().map(([k,l])=>`<button class="${k===TAB?"on":""}" onclick="show('${k}')">${l}</button>`).join("")}
+async function openJR(){const mm=await jrInit();P="JR";const last=mm.length&&mm[mm.length-1][0];if(!TAB.startsWith("jr_"))TAB=last||"jr_";try{localStorage.setItem("paper","JR");localStorage.setItem("tab",TAB)}catch(e){}show(TAB)}
+function jrHead(){$("#ttl").textContent="Judgments & Reports";$("#sub").textContent="Month-wise Supreme Court judgments and reports (international, Indian), mapped to Prelims, GS1-4, Essay and PSIR";$("#tabs").classList.remove("hide");$("#tabs").innerHTML=jrMonths().map(([k,l])=>`<button class="${k===TAB?"on":""}" onclick="show('${k}')">${l}</button>`).join("")}
+function msHead(){$("#ttl").textContent="Global Milestones & Current Affairs";$("#sub").textContent="Month-wise anniversaries and developments, May–Dec 2027, mapped to Prelims, GS1-4, Essay and PSIR";$("#tabs").classList.remove("hide");$("#tabs").innerHTML=msMonths().map(([k,l])=>`<button class="${k===TAB?"on":""}" onclick="show('${k}')">${l}</button>`).join("")}
+function head(){if(P==="RP")return rpHead();if(P==="MS")return msHead();if(P==="JR")return jrHead();if(P==="PRE"&&TAB!=="over")return preHead();const o=OV.find(x=>x.paper===P)||{};$("#ttl").textContent=TAB==="over"?"All papers":`${o.title||P}`;$("#sub").textContent=TAB==="over"?"Compare weightage and progress across papers":(o.theme||"");
  $("#tabs").classList.toggle("hide",TAB==="over");
- $("#tabs").innerHTML=TABS.filter(([k])=>(k!=="notes"||NOTE_PAPERS.includes(P))&&(k!=="ans"||P==="GS2")&&(k!=="qs"||P==="GS3")&&(k!=="jk"||P==="GS2")).map(([k,l])=>`<button class="${k===TAB?"on":""}" onclick="show('${k}')">${l}</button>`).join("")}
-function show(t){if(t==="prac"||t==="prio"||t==="dash")t="syl";/* Priority plan removed *//* Practice tab removed for all Mains papers */if(t==="over")t=P==="PRE"?"p_tree":"syl";/* Overall section removed */if(P==="PRE"&&t!=="over"&&t!=="kw"&&t!=="notes"&&t!=="ans"){TAB=t;SECTIONS.forEach(s=>$("#"+s).classList.add("hide"));$("#pre").classList.remove("hide");head();side();window.scrollTo(0,0);return preShow(t)}$("#pre").classList.add("hide");TAB=t;try{localStorage.setItem("tab",t)}catch(e){}
+ $("#tabs").innerHTML=TABS.filter(([k])=>(k!=="notes"||NOTE_PAPERS.includes(P))&&(k!=="ans"||P==="GS2")&&(k!=="qs"||P==="GS3")&&(k!=="voc"||P!=="PRE")).map(([k,l])=>`<button class="${k===TAB?"on":""}" onclick="show('${k}')">${l}</button>`).join("")}
+function show(t){if(P==="RP"){TAB=t;try{localStorage.setItem("tab",t)}catch(e){}SECTIONS.forEach(s=>$("#"+s).classList.toggle("hide",s!=="rp"));$("#pre").classList.add("hide");head();side();window.scrollTo(0,0);return rpView()}if(P==="JR"){TAB=t;try{localStorage.setItem("tab",t)}catch(e){}SECTIONS.forEach(s=>$("#"+s).classList.toggle("hide",s!=="jr"));$("#pre").classList.add("hide");head();side();window.scrollTo(0,0);return jrView()}if(P==="MS"){TAB=t;try{localStorage.setItem("tab",t)}catch(e){}SECTIONS.forEach(s=>$("#"+s).classList.toggle("hide",s!=="ms"));$("#pre").classList.add("hide");head();side();window.scrollTo(0,0);return msView()}if(t==="plan"||t==="jk")t="syl";if(t==="prac"||t==="prio"||t==="dash")t="syl";/* Priority plan removed *//* Practice tab removed for all Mains papers */if(t==="over")t=P==="PRE"?"p_tree":"syl";/* Overall section removed */if(P==="PRE"&&t==="dir")t="p_tree";if(P==="PRE"&&t!=="over"&&t!=="kw"&&t!=="notes"&&t!=="ans"){TAB=t;SECTIONS.forEach(s=>$("#"+s).classList.add("hide"));$("#pre").classList.remove("hide");head();side();window.scrollTo(0,0);return preShow(t)}$("#pre").classList.add("hide");TAB=t;try{localStorage.setItem("tab",t)}catch(e){}
  SECTIONS.forEach(s=>$("#"+s).classList.toggle("hide",s!==t));head();side();window.scrollTo(0,0);
- if(t==="syl")sylView();if(t==="dash")dash();if(t==="prio")prio();if(t==="bank")bankUI();if(t==="prac")pracUI();if(t==="over")overview();if(t==="kw")kwView();if(t==="qs")window.TH&&TH.qsView();if(t==="jk")window.JK&&JK.view();if(t==="notes")notesView();if(t==="plan")planView();if(t==="ans")ansView()}
-async function setPaper(p){if(TAB.startsWith("p_"))TAB="syl";P=p;CI={};BANKF={};try{localStorage.setItem("paper",p)}catch(e){}if(TAB==="over"||(TAB==="ans"&&p!=="GS2")||(TAB==="notes"&&!NOTE_PAPERS.includes(p))||(TAB==="qs"&&p!=="GS3")||(TAB==="jk"&&p!=="GS2"))TAB="syl";if(TAB==="notes"&&window.nbTopicPaper){const tp=window.nbTopicPaper();if(tp&&tp!==p)try{history.replaceState(null,"","#notes")}catch(e){}}await load();show(TAB)}
+ if(t==="syl")sylView();if(t==="dash")dash();if(t==="prio")prio();if(t==="bank")bankUI();if(t==="prac")pracUI();if(t==="over")overview();if(t==="kw")kwView();if(t==="qs")window.TH&&TH.qsView();if(t==="voc")window.VOC&&VOC.view();if(t==="notes")notesView();if(t==="ans")ansView();if(t==="dir")window.dirView&&dirView()}
+async function setPaper(p){if(TAB.startsWith("p_")||TAB.startsWith("ms_")||TAB.startsWith("jr_")||TAB.startsWith("rp_"))TAB="syl";P=p;CI={};BANKF={};try{localStorage.setItem("paper",p)}catch(e){}if(TAB==="over"||(TAB==="ans"&&p!=="GS2")||(TAB==="notes"&&!NOTE_PAPERS.includes(p))||(TAB==="qs"&&p!=="GS3"))TAB="syl";if(TAB==="notes"&&window.nbTopicPaper){const tp=window.nbTopicPaper();if(tp&&tp!==p)try{history.replaceState(null,"","#notes")}catch(e){}}await load();show(TAB)}
 async function load(){[A,META,SY]=await Promise.all([api("/api/analysis?paper="+P),api("/api/meta?paper="+P),api("/api/syllabus?paper="+P)])}
-async function init(){try{OV=await api("/api/overview");try{PREMETA=await api("/api/prelims/meta?exam=")}catch(e){}if(P==="PRE"){$("#db").textContent="● MongoDB connected";return openPrelims()}if(TAB.startsWith("p_"))TAB="syl";await load();$("#db").textContent="● MongoDB connected";show(TAB==="over"?"over":TAB)}catch(e){$("#db").textContent="● Server error: "+e.message}}
+async function init(){try{OV=await api("/api/overview");try{PREMETA=await api("/api/prelims/meta?exam=")}catch(e){}if(P==="MS"){$("#db").textContent="● MongoDB connected";TAB=TAB.startsWith("ms_")?TAB:"ms_";return openMS()}if(P==="JR"){$("#db").textContent="● MongoDB connected";TAB=TAB.startsWith("jr_")?TAB:"jr_";return openJR()}if(P==="RP"){$("#db").textContent="● MongoDB connected";TAB=TAB.startsWith("rp_")?TAB:"rp_all";return openRP()}if(P==="PRE"){$("#db").textContent="● MongoDB connected";return openPrelims()}if(TAB.startsWith("p_"))TAB="syl";await load();$("#db").textContent="● MongoDB connected";show(TAB==="over"?"over":TAB)}catch(e){$("#db").textContent="● Server error: "+e.message}}
 async function reload(){OV=await api("/api/overview");await load();show(TAB)}
 
 /* ---------- Syllabus weightage ---------- */

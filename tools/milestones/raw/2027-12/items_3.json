@@ -1,0 +1,1006 @@
+[
+ {
+  "id": "1224-delhi-metro",
+  "date": "2002-12-24",
+  "year": 2002,
+  "title": "Delhi Metro's first line inaugurated (Shahdara-Tis Hazari)",
+  "cat": "Economy",
+  "age": 25,
+  "label": "Silver",
+  "bg": "Prime Minister Vajpayee flagged off the Delhi Metro on 24 December 2002 on the Shahdara-Tis Hazari stretch of about 8.3 km with six stations; public service began the next day. DMRC became the template for urban rail in India.",
+  "facts": [
+   "Inaugural run on 24 December 2002 between Tis Hazari and Shahdara by PM A. B. Vajpayee; stretch length is reported as 8.2-8.4 km.",
+   "The section had six stations; passenger service for the public began on 25 December 2002.",
+   "Delhi Metro Rail Corporation (DMRC) was set up in 1995 as a joint venture of the Centre and Delhi government.",
+   "Metro Railways (Construction of Works) Act 1978 and the 2009 amendment gave the legal framework.",
+   "Metro Rail Policy 2017 stressed compact urban planning, private participation and PPP viability checks."
+  ],
+  "present": "India now runs metro networks in many cities; ridership, last-mile connectivity and fiscal viability are live issues; use for GS3 infrastructure and urbanisation answers.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Urban transport",
+    "Infrastructure",
+    "Urbanisation"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "National Urban Transport Policy: moving people not vehicles; success of strategies",
+    "kind": "direct",
+    "note": "Urban transport policy"
+   },
+   {
+    "y": 2011,
+    "paper": "Prelims",
+    "theme": "Metropolitan Planning Committee and constitutional provisions",
+    "kind": "thematic",
+    "note": "Urban governance link"
+   },
+   {
+    "y": 2023,
+    "paper": "GS1",
+    "theme": "Does urbanisation lead to segregation and marginalisation of the poor in metropolises",
+    "kind": "thematic",
+    "note": "Urban inclusion"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Delhi Metro first opened 24 December 2002.",
+    "DMRC established 1995.",
+    "Metro Rail Policy 2017 is the national policy."
+   ],
+   "traps": [
+    "Delhi's first line ran Shahdara-Tis Hazari; Kolkata's metro (1984) was India's first.",
+    "DMRC is a 50:50 JV of Centre and Delhi government, not a purely central body."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Public transport and emissions reduction",
+    "Fare-box recovery and fiscal burden",
+    "Last-mile and integrated planning",
+    "Urban sprawl and TOD"
+   ],
+   "way": [
+    "Transit-oriented development and integrated fares",
+    "Metro-neo or bus rapid transit for smaller cities"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first metro rail system in India was in:",
+    "opts": [
+     "Delhi",
+     "Mumbai",
+     "Kolkata",
+     "Chennai"
+    ],
+    "ans": "C",
+    "exp": "Kolkata Metro opened in 1984; Delhi Metro in 2002."
+   },
+   {
+    "q": "The Delhi Metro was inaugurated on:",
+    "opts": [
+     "24 December 2002",
+     "15 August 2002",
+     "26 January 2003",
+     "1 April 2002"
+    ],
+    "ans": "A",
+    "exp": "24 December 2002 by Vajpayee (public service from 25 December)."
+   }
+  ],
+  "angles": [
+   "Metro rail as a driver of sustainable urban mobility"
+  ],
+  "examples": [
+   "DMRC carbon credits under UN scheme",
+   "Namma Metro, Kochi Water Metro"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PIB 24 Dec 2002 release",
+    "u": "https://archive.pib.gov.in/release02/lyr2002/rdec2002/24122002/r241220027.html"
+   },
+   {
+    "t": "Railway Gazette: Delhi opens first metro line",
+    "u": "https://www.railwaygazette.com/news/delhi-opens-first-metro-line/25886.article"
+   }
+  ]
+ },
+ {
+  "id": "1231-fra-commencement",
+  "date": "2007-12-31",
+  "year": 2007,
+  "title": "Forest Rights Act, 2006 comes into force (rules notified 1 January 2008)",
+  "cat": "Society",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 (Act 2 of 2007) was notified into force on 31 December 2007, with rules on 1 January 2008. It recognises individual and community forest rights to correct 'historical injustice'.",
+  "facts": [
+   "Assented 29 December 2006; commenced 31 December 2007; rules notified 1 January 2008 by the Ministry of Tribal Affairs.",
+   "Individual forest rights are capped at 4 hectares for land under cultivation on 13 December 2005.",
+   "Eligibility: Scheduled Tribes residing in forests before 13 Dec 2005 and OTFDs with three generations (75 years) of residence.",
+   "Gram Sabha initiates claims under Section 6, screened by sub-divisional and district committees.",
+   "As of 31 May 2025, over 25.11 lakh titles had been granted (23.89 lakh individual, 1.21 lakh community) over about 2.32 crore acres."
+  ],
+  "present": "Pending and rejected claims, community forest resource rights, tiger reserve relocations and the 2019 eviction-order episode keep FRA in focus; the 2023 Forest Conservation Amendment raised FRA compliance concerns.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Tribal rights",
+    "Forest governance",
+    "Community rights"
+   ],
+   "psir": [
+    "Indian govt and politics: tribal policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "Prelims",
+    "theme": "Nodal ministry for the Forest Rights Act 2006",
+    "kind": "direct",
+    "note": "Exact topic"
+   },
+   {
+    "y": 2013,
+    "paper": "Prelims",
+    "theme": "Authority to initiate process under the Forest Rights Act",
+    "kind": "direct",
+    "note": "Gram Sabha role"
+   },
+   {
+    "y": 2018,
+    "paper": "Prelims",
+    "theme": "Critical Wildlife Habitat in FRA; Baiga habitat rights",
+    "kind": "direct",
+    "note": "FRA provisions"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Provisions of PESA 1996",
+    "kind": "thematic",
+    "note": "Tribal self-governance companion Act"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "FRA 2006 commenced 31 December 2007.",
+    "Individual rights cap is 4 ha; cut-off date 13 December 2005.",
+    "Nodal ministry: Tribal Affairs."
+   ],
+   "traps": [
+    "FRA is not PESA 1996; PESA is the Panchayat extension to Scheduled Areas.",
+    "Gram Sabha initiates; the Forest Department does not grant titles."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Correcting historical injustice",
+    "Livelihood and conservation conflicts",
+    "Community Forest Resource rights",
+    "Claim rejections and procedural barriers"
+   ],
+   "way": [
+    "Fill gaps on CFR rights and conversion of forest villages",
+    "Gram Sabha-led mapping with satellite and tribal-affairs support"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The cut-off date for individual forest rights under FRA 2006 is:",
+    "opts": [
+     "26 January 1950",
+     "13 December 2005",
+     "1 January 2008",
+     "15 August 1947"
+    ],
+    "ans": "B",
+    "exp": "Land under occupation on 13 December 2005."
+   },
+   {
+    "q": "The nodal ministry for FRA is:",
+    "opts": [
+     "Environment and Forests",
+     "Tribal Affairs",
+     "Rural Development",
+     "Panchayati Raj"
+    ],
+    "ans": "B",
+    "exp": "Ministry of Tribal Affairs."
+   }
+  ],
+  "angles": [
+   "Forest Rights Act: achievements and implementation failures"
+  ],
+  "examples": [
+   "Niyamgiri Gram Sabhas 2013 (Orissa Mining Corporation case)",
+   "Community rights in Gadchiroli"
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "FRA titles, MoTA",
+    "body": "Ministry of Tribal Affairs: over 25.11 lakh titles (23.89 lakh individual, 1.21 lakh community) as on 31 May 2025; Lok Sabha data.",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2202395"
+   }
+  ],
+  "src": [
+   {
+    "t": "Forest Rights Act - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Forest_Rights_Act,_2006"
+   },
+   {
+    "t": "PIB on FRA titles",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2202395"
+   }
+  ]
+ },
+ {
+  "id": "1213-lisbon-treaty",
+  "date": "2007-12-13",
+  "year": 2007,
+  "title": "Treaty of Lisbon signed",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "EU member states signed the Treaty of Lisbon on 13 December 2007 after the failed Constitutional Treaty. It entered into force on 1 December 2009 after Irish voters approved it in October 2009, giving the EU legal personality and Article 50, the withdrawal clause used by the UK.",
+  "facts": [
+   "Signed in Lisbon on 13 December 2007; in force 1 December 2009.",
+   "Ireland rejected it in June 2008; a second referendum on 2 October 2009 approved it; the Czech Republic ratified last.",
+   "It introduced Article 50 TEU, the first formal exit procedure from the EU.",
+   "It created the long-term President of the European Council and a High Representative for foreign affairs.",
+   "The Charter of Fundamental Rights became legally binding and the EU acquired a single legal personality."
+  ],
+  "present": "EU strategic autonomy, enlargement and the India-EU partnership make it relevant; PSIR questions repeatedly ask about Brexit, defence and trade. EU-India FTA outcomes should be checked before use.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Regional groupings",
+    "EU",
+    "India-EU relations"
+   ],
+   "psir": [
+    "IR: regionalism, EU, India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit and the regionalisation process of the EU",
+    "kind": "thematic",
+    "note": "Article 50 is a Lisbon provision"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "India's relations with the EU in the context of Brexit",
+    "kind": "thematic",
+    "note": "EU legal personality, trade"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of the EU as an influential regional organisation",
+    "kind": "thematic",
+    "note": "Institutional evolution"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-EU partnership amid tariff threats",
+    "kind": "thematic",
+    "note": "Current EU relationship"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Lisbon Treaty: signed 2007, in force 2009.",
+    "Article 50 TEU is the withdrawal clause.",
+    "EU got legal personality under Lisbon."
+   ],
+   "traps": [
+    "Maastricht (1992) created the EU; Lisbon amended the TEU and TFEU.",
+    "The Constitutional Treaty (2004) failed; Lisbon was its modified successor."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Institutional reform and democratic deficit",
+    "Sovereignty versus integration (Brexit)",
+    "EU as a global actor",
+    "India-EU strategic and trade ties"
+   ],
+   "way": [
+    "India should pursue FTA and tech-trade partnerships with the EU",
+    "Use the EU as a model of regional integration for SAARC revival"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The withdrawal clause of the EU is contained in:",
+    "opts": [
+     "Article 50 of the Treaty on European Union",
+     "Article 5 of the NATO Treaty",
+     "Article 2 of the Maastricht Treaty",
+     "Article 21 of the Rome Treaty"
+    ],
+    "ans": "A",
+    "exp": "Introduced by Lisbon."
+   },
+   {
+    "q": "The Treaty of Lisbon came into force in:",
+    "opts": [
+     "2004",
+     "2007",
+     "2009",
+     "2016"
+    ],
+    "ans": "C",
+    "exp": "1 December 2009; signed 13 December 2007."
+   }
+  ],
+  "angles": [
+   "Will the EU deepen or fragment after Brexit?"
+  ],
+  "examples": [
+   "Brexit: Article 50 invoked 29 March 2017",
+   "Irish second referendum 2009"
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Lisbon Treaty - Council of the EU",
+    "u": "https://www.consilium.europa.eu/en/lisbon-treaty/"
+   }
+  ]
+ },
+ {
+  "id": "1227-benazir-bhutto-assassination",
+  "date": "2007-12-27",
+  "year": 2007,
+  "title": "Assassination of Benazir Bhutto at Rawalpindi",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "Former Pakistan PM Benazir Bhutto was assassinated on 27 December 2007 after a rally at Liaquat Bagh, Rawalpindi, in an attack that killed 24 others. A UN commission found in 2010 the killing could have been prevented, and blamed federal and provincial security failures.",
+  "facts": [
+   "Killed on 27 December 2007 leaving Liaquat Bagh, Rawalpindi; 24 others died and 91 were injured.",
+   "UN Commission of Inquiry commenced 1 July 2009 and reported to the Secretary-General on 30 March 2010 (UN document S/2010/191).",
+   "It concluded the assassination could have been prevented with adequate security and called the police investigation deliberately inadequate.",
+   "It held the federal government, Punjab government and Rawalpindi police responsible for her security.",
+   "The 2008 election followed; PPP formed the government and Asif Ali Zardari became President."
+  ],
+  "present": "Pakistan's civil-military balance, terrorism and political assassination stay relevant to India's neighbourhood policy and PSIR comparative politics of Pakistan.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India's neighbourhood",
+    "Pakistan politics",
+    "Terrorism"
+   ],
+   "psir": [
+    "IR: India's neighbours, Pakistan"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Cross-border terrorism impedes peace in South Asia",
+    "kind": "thematic",
+    "note": "Terror and political violence in Pakistan"
+   },
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Terrorist activities and mistrust clouding India-Pakistan relations",
+    "kind": "thematic",
+    "note": "Bilateral context"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Cross-border terrorism and interference in neighbours' internal affairs",
+    "kind": "thematic",
+    "note": "Neighbourhood security"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Benazir Bhutto: first woman PM of a Muslim-majority country (1988).",
+    "She was killed on 27 December 2007 at Rawalpindi.",
+    "UN Commission reported in 2010."
+   ],
+   "traps": [
+    "Liaquat Bagh is named after Pakistan's first PM, himself assassinated there in 1951.",
+    "The UN commission was fact-finding, not a criminal court."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Fragility of Pakistan's democratisation",
+    "Security failure and accountability",
+    "Terrorism as a political instrument",
+    "Implications for India's neighbourhood policy"
+   ],
+   "way": [
+    "India should hold a calibrated engagement with civilian actors",
+    "Regional counter-terror cooperation despite mistrust"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Benazir Bhutto was assassinated at:",
+    "opts": [
+     "Karachi",
+     "Lahore",
+     "Rawalpindi",
+     "Islamabad"
+    ],
+    "ans": "C",
+    "exp": "Liaquat Bagh, Rawalpindi."
+   },
+   {
+    "q": "The UN Commission on the Bhutto assassination reported in:",
+    "opts": [
+     "2008",
+     "2010",
+     "2012",
+     "2014"
+    ],
+    "ans": "B",
+    "exp": "Report to the UN Secretary-General on 30 March 2010."
+   }
+  ],
+  "angles": [
+   "Political assassinations and democratic consolidation in South Asia"
+  ],
+  "examples": [
+   "Liaquat Ali Khan assassination 1951",
+   "Rajiv Gandhi assassination 1991"
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "UN Commission of Inquiry on Bhutto assassination",
+    "body": "Report S/2010/191: assassination preventable; failures of federal, Punjab and police authorities; intelligence obstruction.",
+    "src": "https://digitallibrary.un.org/record/681517/files/S_2010_191-EN.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "UN report S/2010/191",
+    "u": "https://digitallibrary.un.org/record/681517/files/S_2010_191-EN.pdf"
+   },
+   {
+    "t": "UN press briefing 15 Apr 2010",
+    "u": "https://press.un.org/en/2010/100415_bhutto.doc.htm"
+   }
+  ]
+ },
+ {
+  "id": "1216-nirbhaya-2012",
+  "date": "2012-12-16",
+  "year": 2012,
+  "title": "Delhi gang rape (Nirbhaya) and criminal law reform",
+  "cat": "Society",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "The gang rape of a young woman in Delhi on 16 December 2012 caused nationwide protests. The Justice J. S. Verma Committee reported in 30 days, and the Criminal Law (Amendment) Act 2013 rewrote sexual-offence law. It remains a benchmark for gender-justice reform.",
+  "facts": [
+   "Incident on 16 December 2012 in Delhi; the Verma Committee was constituted on 23 December 2012 and submitted its report on 23 January 2013.",
+   "Criminal Law (Amendment) Ordinance was promulgated on 3 February 2013; Lok Sabha passed the Bill on 19 March and Rajya Sabha on 21 March 2013.",
+   "Presidential assent came on 2 April 2013.",
+   "The Act amended the IPC, CrPC, Evidence Act and POCSO Act 2012, widening the definition of rape and stiffening punishment.",
+   "Later steps: Juvenile Justice Act 2015 allowed trial of 16-18-year-olds as adults for heinous offences; the Bharatiya Nyaya Sanhita replaced the IPC from 2024."
+  ],
+  "present": "Safety of women, conviction rates and delays remain concerns; the Nirbhaya Fund usage and fast-track courts are periodic issues; use for GS1, GS2 and Ethics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Women's issues",
+    "Criminal law reform",
+    "Gender justice"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS4",
+    "theme": "Increasing sexual violence against women: innovative measures",
+    "kind": "direct",
+    "note": "Same issue, 2014 case question"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Constitutional perspectives of gender justice with case laws",
+    "kind": "thematic",
+    "note": "Gender justice answer"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Constitutionalisation of the National Commission for Women",
+    "kind": "thematic",
+    "note": "Institutions for women"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Justice J. S. Verma Committee reported on 23 January 2013.",
+    "Criminal Law (Amendment) Act 2013 received assent on 2 April 2013.",
+    "POCSO Act was enacted in 2012."
+   ],
+   "traps": [
+    "The 2013 Act came after the Verma Committee; the 2018 amendment introduced death penalty for rape of girls below 12.",
+    "The Verma Committee was a three-member committee, not a statutory commission."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal reform versus implementation",
+    "Police sensitisation and forensic capacity",
+    "Social norms and patriarchy",
+    "Public protest and policy response"
+   ],
+   "way": [
+    "Fast-track courts and forensic upgrades",
+    "Gender-sensitive policing and community awareness"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The committee set up after the December 2012 Delhi gang rape was headed by:",
+    "opts": [
+     "Justice Leila Seth",
+     "Justice J. S. Verma",
+     "Justice Malimath",
+     "Justice Fazl Ali"
+    ],
+    "ans": "B",
+    "exp": "Verma Committee reported on 23 January 2013."
+   },
+   {
+    "q": "The Criminal Law (Amendment) Act 2013 received assent on:",
+    "opts": [
+     "3 February 2013",
+     "2 April 2013",
+     "23 January 2013",
+     "26 January 2013"
+    ],
+    "ans": "B",
+    "exp": "3 February was the ordinance; assent 2 April 2013."
+   }
+  ],
+  "angles": [
+   "Has criminal law reform made women safer? Evaluate with data"
+  ],
+  "examples": [
+   "Vishaka guidelines 1997 to POSH Act 2013",
+   "Nirbhaya Fund established in 2013"
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "Justice Verma Committee Report 2013",
+    "body": "Three-member committee; 30-day report on amendments to criminal law on sexual offences; many recommendations were adopted in the 2013 Act (PRS summary).",
+    "src": "https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary"
+   }
+  ],
+  "src": [
+   {
+    "t": "Criminal Law (Amendment) Act 2013 - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Criminal_Law_(Amendment)_Act,_2013"
+   },
+   {
+    "t": "Justice Verma Committee summary - PRS",
+    "u": "https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary"
+   }
+  ]
+ },
+ {
+  "id": "1208-doha-amendment",
+  "date": "2012-12-08",
+  "year": 2012,
+  "title": "Doha Amendment to the Kyoto Protocol adopted",
+  "cat": "Environment",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "At COP18/CMP8 in Doha, Qatar, the Doha Amendment adopted on 8 December 2012 established a second Kyoto commitment period (2013-2020). It entered into force only on 31 December 2020, one day before the period ended, after 147 acceptances against the threshold of 144.",
+  "facts": [
+   "Adopted 8 December 2012 at Doha; covers a second commitment period 2013-2020.",
+   "Entry into force required acceptance by three-fourths of Parties (144); 147 had deposited by 28 October 2020.",
+   "It entered into force on 31 December 2020.",
+   "Major emitters such as the USA, Canada, Japan, Russia and New Zealand stayed out of the second period.",
+   "COP18 also set up the Warsaw-bound work on loss and damage; India accepted the amendment in 2017."
+  ],
+  "present": "The amendment's tardy entry into force shows the weakness of top-down binding targets and informs 2027 debates on NDC credibility and climate finance.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Climate regime",
+    "Kyoto Protocol",
+    "CBDR"
+   ],
+   "psir": [
+    "IR: climate negotiations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "Carbon credits and CDM under UNFCCC",
+    "kind": "thematic",
+    "note": "Kyoto mechanisms survive in the Doha period"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "India's climate commitments under Paris and COP26",
+    "kind": "thematic",
+    "note": "Transition from Kyoto to Paris"
+   },
+   {
+    "y": 2005,
+    "paper": "Prelims",
+    "theme": "Kyoto Protocol facts",
+    "kind": "thematic",
+    "note": "Basic Kyoto tested"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Doha Amendment 8 Dec 2012; in force 31 Dec 2020.",
+    "Second period 2013-2020.",
+    "Needed 144 acceptances."
+   ],
+   "traps": [
+    "The Doha Amendment is under Kyoto, whereas the Doha Round is a WTO negotiation.",
+    "Paris Agreement (2015) is separate from Kyoto's second commitment period."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "CBDR and historical responsibility",
+    "Developed-country non-participation",
+    "Shift to NDCs",
+    "Finance and loss-and-damage"
+   ],
+   "way": [
+    "Ensure enforceable finance commitments",
+    "Strengthen transparency and review under Paris"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Doha Amendment relates to:",
+    "opts": [
+     "WTO negotiations",
+     "Kyoto Protocol second commitment period",
+     "Montreal Protocol",
+     "Ramsar Convention"
+    ],
+    "ans": "B",
+    "exp": "It extended Kyoto targets to 2013-2020."
+   },
+   {
+    "q": "The Doha Amendment entered into force in:",
+    "opts": [
+     "2012",
+     "2015",
+     "2020",
+     "2022"
+    ],
+    "ans": "C",
+    "exp": "31 December 2020."
+   }
+  ],
+  "angles": [
+   "Why did the second Kyoto period fail to cover major emitters?"
+  ],
+  "examples": [
+   "EU and Australia had second-period targets",
+   "Doha COP18 loss and damage decision"
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Doha Amendment acceptances",
+    "body": "UNFCCC: 147 acceptances by 28 Oct 2020 against 144 required; in force 31 Dec 2020.",
+    "src": "https://unfccc.int/kyoto_protocol"
+   }
+  ],
+  "unverified": true,
+  "src": [
+   {
+    "t": "The Kyoto Protocol - UNFCCC",
+    "u": "https://unfccc.int/kyoto_protocol"
+   }
+  ]
+ },
+ {
+  "id": "1223-charan-singh-125",
+  "date": "1902-12-23",
+  "year": 1902,
+  "title": "125th birth anniversary of Chaudhary Charan Singh (Kisan Diwas)",
+  "cat": "Personality",
+  "age": 125,
+  "label": "125th birth anniversary",
+  "bg": "Charan Singh was born on 23 December 1902 at Noorpur in Meerut district. A farmers' leader and UP minister behind land reform, he became India's fifth Prime Minister in 1979. His birthday has been observed as Kisan Diwas since 2001, and he was posthumously awarded the Bharat Ratna in 2024.",
+  "facts": [
+   "Born 23 December 1902; died 29 May 1987.",
+   "As Revenue Minister of UP he was central to the Zamindari Abolition and land reform laws of 1950-52.",
+   "Kisan Diwas (National Farmers' Day) on 23 December was decided in 2001.",
+   "Bharat Ratna announced in February 2024, posthumously.",
+   "He argued for small-farm, village-centred development and criticised Nehruvian heavy-industry bias in his writings."
+  ],
+  "present": "Farmer income, MSP legal guarantee, agricultural reforms and the post-2020 farm laws repeal debate make his ideas relevant to GS3 agriculture and Essay topics.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Land reforms",
+    "Farmers' movement",
+    "Agrarian policy"
+   ],
+   "psir": [
+    "Indian politics: peasant politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Factors for successful land reforms in some parts of India",
+    "kind": "thematic",
+    "note": "Zamindari abolition in UP"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Objectives and measures of land reforms; land ceiling effectiveness",
+    "kind": "thematic",
+    "note": "UP land ceiling legacy"
+   },
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Land reforms improving conditions of small and marginal farmers",
+    "kind": "thematic",
+    "note": "Land reform link"
+   },
+   {
+    "y": 2018,
+    "paper": "GS3",
+    "theme": "MSP and rescuing farmers from the low-income trap",
+    "kind": "thematic",
+    "note": "Farmer-welfare lens"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kisan Diwas is 23 December.",
+    "Charan Singh was the fifth PM (July 1979 to January 1980).",
+    "Zamindari abolition in UP was a key land reform."
+   ],
+   "traps": [
+    "National Farmers' Day (23 Dec) is different from National Agricultural Extension days.",
+    "Charan Singh led a minority government with outside support and never faced Parliament."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Land reform as a social-justice tool",
+    "Peasant politics and Jat/OBC mobilisation",
+    "Small farm versus industrial path",
+    "Relevance of his policy to present farm crisis"
+   ],
+   "way": [
+    "Reform tenancy laws and land records",
+    "Prioritise small farmer credit, markets and irrigation"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Kisan Diwas is observed on the birth anniversary of:",
+    "opts": [
+     "Sardar Patel",
+     "Charan Singh",
+     "Devi Lal",
+     "Swami Sahajanand"
+    ],
+    "ans": "B",
+    "exp": "23 December, Charan Singh."
+   },
+   {
+    "q": "Charan Singh was Prime Minister in:",
+    "opts": [
+     "1977-79",
+     "1979-80",
+     "1980-84",
+     "1989-90"
+    ],
+    "ans": "B",
+    "exp": "July 1979 to January 1980."
+   }
+  ],
+  "angles": [
+   "Charan Singh's agrarian vision and contemporary relevance"
+  ],
+  "examples": [
+   "UP Zamindari Abolition and Land Reforms Act, 1950",
+   "Kisan Diwas 2001 notification"
+  ],
+  "data": [],
+  "unverified": true,
+  "src": [
+   {
+    "t": "Charan Singh - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Charan_Singh"
+   },
+   {
+    "t": "Birth anniversary and National Farmers' Day - Drishti",
+    "u": "https://drishtiias.com/daily-updates/daily-news-analysis/birth-anniversary-of-chaudhary-charan-singh-and-national-farmers-day-2024"
+   }
+  ]
+ },
+ {
+  "id": "1218-kmgbf-2022",
+  "date": "2022-12-18",
+  "year": 2022,
+  "title": "Kunming-Montreal Global Biodiversity Framework adopted at CBD COP15",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "At CBD COP15 in Montreal, the Kunming-Montreal Global Biodiversity Framework was adopted in a late plenary on 18 December 2022 (anniversary often noted on 19 December). It has four goals for 2050 and 23 targets for 2030, including the '30 by 30' protected area goal.",
+  "facts": [
+   "Adopted by CBD COP15 in Montreal on 18 December 2022; presidency by China with hosting in Canada.",
+   "Four overarching goals for 2050 and 23 action-oriented targets for 2030.",
+   "Target 3 aims to conserve 30 percent of land, waters and seas by 2030 (30 by 30).",
+   "COP16 at Cali, Colombia ran 21 October to 1 November 2024; a resumed session was held at Rome in February 2025.",
+   "COP17 at Yerevan, Armenia (Oct 2026) held the first global review of progress."
+  ],
+  "present": "By December 2027, the 2030 target timeline is more than half spent; national NBSAP implementation, biodiversity finance and benefit-sharing from digital sequence information are watch-points.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Biodiversity conventions",
+    "CBD",
+    "Protected areas"
+   ],
+   "psir": [
+    "IR: environmental diplomacy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "Prelims",
+    "theme": "Annex-I, Certified Emission Reductions, Nagoya and Cartagena protocols",
+    "kind": "thematic",
+    "note": "CBD protocol confusion"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "India's climate commitments under Paris and COP26",
+    "kind": "thematic",
+    "note": "Parallel climate-biodiversity treaty approach"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "KMGBF: 4 goals, 23 targets, 30 by 30.",
+    "CBD adopted at the 1992 Rio Earth Summit.",
+    "Cartagena Protocol is on biosafety; Nagoya Protocol on ABS."
+   ],
+   "traps": [
+    "KMGBF replaced the Aichi Targets (2011-2020).",
+    "COP15 had two parts: Kunming (China) and Montreal (Canada)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ambition versus finance gap",
+    "Indigenous peoples and community rights",
+    "Monitoring and national implementation",
+    "India's NBSAP alignment"
+   ],
+   "way": [
+    "Strengthen biodiversity finance and technology transfer",
+    "Community-led conservation integrated with FRA"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The '30 by 30' target is part of:",
+    "opts": [
+     "Paris Agreement",
+     "Kunming-Montreal Global Biodiversity Framework",
+     "Ramsar Convention",
+     "Aichi Targets"
+    ],
+    "ans": "B",
+    "exp": "Target 3 of KMGBF (2022)."
+   },
+   {
+    "q": "Which framework did the KMGBF replace?",
+    "opts": [
+     "Aichi Biodiversity Targets",
+     "Sendai Framework",
+     "SDGs",
+     "Montreal Protocol"
+    ],
+    "ans": "A",
+    "exp": "Aichi Targets 2011-2020."
+   }
+  ],
+  "angles": [
+   "Biodiversity governance: will the 2030 targets be met?"
+  ],
+  "examples": [
+   "India's updated NBSAP presented at COP16",
+   "Aichi Targets largely missed"
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "KMGBF structure",
+    "body": "CBD: 4 goals for 2050, 23 targets for 2030; adopted 18 Dec 2022.",
+    "src": "https://www.cbd.int/article/kmgbf-two-years-2024"
+   }
+  ],
+  "unverified": false,
+  "src": [
+   {
+    "t": "KMGBF two years on - CBD",
+    "u": "https://www.cbd.int/article/kmgbf-two-years-2024"
+   },
+   {
+    "t": "COP17 outcomes - Carbon Brief",
+    "u": "https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan"
+   }
+  ]
+ }
+]
