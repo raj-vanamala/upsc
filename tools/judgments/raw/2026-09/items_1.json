@@ -1,5 +1,164 @@
 [
  {
+  "id": "0109-judgeage",
+  "date": "2026-09-01",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "District judges' retirement age raised from 60 to 62 (seven states directed to amend service rules)",
+  "issuer": "Supreme Court of India",
+  "bench": "CJI Surya Kant, Justices Joymalya Bagchi and V. Mohana",
+  "status": "new",
+  "summary": "SC directed Chhattisgarh, Karnataka, Madhya Pradesh, Maharashtra, Sikkim, Tamil Nadu and West Bengal to amend rules so district judiciary superannuates at 62, subject to High Court suitability assessment at 60; officers retired on/after 31 Mar 2026 may opt to rejoin. Revisits All India Judges' Association (2002).",
+  "figures": [
+   "60 to 62 years",
+   "7 states",
+   "Amendment 'preferably within two months'",
+   "Retired on/after 31 Mar 2026 may rejoin"
+  ],
+  "why": "Addresses the gap between sanctioned and working strength in subordinate courts and retains experienced judges; shows court directing service-rule changes in state subjects.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Judiciary",
+    "All India Judicial Service / subordinate judiciary",
+    "Art 233-235"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "District judiciary is controlled by High Court under Art 235",
+    "Earlier: 58 to 60 (1993 AIJA), 2002 declined Shetty Commission's 62"
+   ],
+   "traps": [
+    "Not a Constitution Bench ruling",
+    "Not applicable to all states automatically; seven states named"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Judicial vacancies and pendency",
+    "Judicial vs executive service rules",
+    "Federal angle: service rules are state matters"
+   ],
+   "way": [
+    "Time-bound rule amendment",
+    "All India Judicial Service",
+    "Judicial impact assessment"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The superintendence over district courts and subordinate courts is vested in the High Court under which Article?",
+    "opts": [
+     "Article 227",
+     "Article 233",
+     "Article 235",
+     "Article 236"
+    ],
+    "ans": "C",
+    "exp": "Article 235 vests control over district judges and subordinate judicial service in the High Court."
+   }
+  ],
+  "angles": [
+   "Should judicial retirement age be uniform nationwide? Discuss with judicial pendency."
+  ],
+  "src": [
+   {
+    "t": "SC Observer: Bridging the yawning gap - retirement age of district judges",
+    "u": "https://www.scobserver.in/journal/bridging-the-yawning-gap-the-retirement-age-of-district-judges/"
+   },
+   {
+    "t": "SC Observer Monthly Review: September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0109-jantarmantar",
+  "date": "2026-09-01",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Jantar Mantar NEET protest FIRs quashed under Article 142; fresh FIRs allowed against 2,873 persons with serious antecedents",
+  "issuer": "Supreme Court of India",
+  "bench": "Three-judge Bench led by CJI Surya Kant",
+  "status": "new",
+  "summary": "Invoking Art 142, SC quashed FIRs over the 20 July 2026 student protests (FIRs of 20-25 July, nationwide) after Union/state assurances; barred new FIRs but allowed fresh FIRs against 2,873 persons Delhi Police says have serious criminal antecedents (bodily harm/property destruction). Union to frame pan-India compensation policy for NEET-UG 2026 suicides.",
+  "figures": [
+   "2,873 individuals",
+   "FIRs of 20-25 July 2026",
+   "Follow-up 16 Sep: plea to reconstitute High-Power Enquiry Committee (formed 18 Aug) dismissed as 'premature'"
+  ],
+  "why": "Test of the limits of Art 142 'complete justice' and of right to protest (Art 19(1)(a),(b)); critics call the order a settlement given judicial stamp.",
+  "link": {
+   "papers": [
+    "GS2",
+    "Essay",
+    "PSIR1"
+   ],
+   "micro": [
+    "Article 142",
+    "Right to assemble and protest",
+    "Police accountability"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 142 allows SC to do 'complete justice' in a pending matter",
+    "Art 19(1)(b): peaceful assembly without arms"
+   ],
+   "traps": [
+    "Art 142 cannot override express statutory prohibitions (Prem Chand Garg line)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Judicial overreach vs complete justice",
+    "Protest rights vs public order",
+    "Exam integrity and student distress"
+   ],
+   "way": [
+    "Statutory limits on Art 142",
+    "Police reforms",
+    "Transparent exam governance"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 142 of the Constitution deals with:",
+    "opts": [
+     "Judicial review of state laws",
+     "Enforcement of decrees and orders of SC to do complete justice",
+     "Advisory jurisdiction",
+     "Appeals in criminal cases"
+    ],
+    "ans": "B",
+    "exp": "Art 142 empowers SC to pass such decree or order as is necessary for doing complete justice in any cause or matter pending before it."
+   }
+  ],
+  "angles": [
+   "Critically examine the use of Article 142 in mass-protest FIR cases."
+  ],
+  "src": [
+   {
+    "t": "SC Observer: SC quashes Jantar Mantar protest FIRs across India",
+    "u": "https://www.scobserver.in/journal/sc-quashes-jantar-mantar-protest-firs-across-india-permits-fresh-fir-against-2873/"
+   },
+   {
+    "t": "SC Observer: HPEC objections premature (16 Sep)",
+    "u": "https://www.scobserver.in/journal/jantar-mantar-protests-objections-to-hpec-premature-says-supreme-court/"
+   },
+   {
+    "t": "SC Observer Monthly Review: September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
+   }
+  ],
+  "unverified": false
+ },
+ {
   "id": "0209-sarfaesi",
   "date": "2026-09-02",
   "cat": "SC judgment",
@@ -67,6 +226,82 @@
    }
   ],
   "unverified": true
+ },
+ {
+  "id": "0209-bci",
+  "date": "2026-09-02",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Challenge to BCI Chairman Manan Kumar Mishra's prolonged tenure: SC directs he serve as 'pro tem' chairperson, orders expedited Bar elections",
+  "issuer": "Supreme Court of India",
+  "bench": "CJI Surya Kant, Justices Joymalya Bagchi and V. Mohana",
+  "status": "new",
+  "summary": "Petition sought a two-year tenure cap for the BCI Chairperson (re-elected for 12 years; also permanent trustee of BCI PEARL-FIRST Trust). Bench made Mishra pro tem chairperson until fresh elections and issued directions to expedite State Bar Council and BCI elections. Issue: five-year tenure vs Rule 12(2) and continuation proviso to s.4(3) Advocates Act, 1961.",
+  "figures": [
+   "12 years of repeated re-election alleged",
+   "Five-year tenure under challenge"
+  ],
+  "why": "Governance of the statutory body regulating the legal profession; tenure limits and accountability of regulators.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Advocates Act 1961",
+    "Statutory regulators",
+    "Legal profession"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Bar Council of India constituted under Advocates Act, 1961",
+    "BCI is a statutory body, regulates standards of legal education and practice"
+   ],
+   "traps": [
+    "Interim directions, not final ruling on tenure (per SCO case page the question was to be decided)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Accountability of professional regulators",
+    "Term limits for office-bearers"
+   ],
+   "way": [
+    "Statutory tenure cap",
+    "Regular elections"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Bar Council of India is constituted under:",
+    "opts": [
+     "Constitution Art 124",
+     "Advocates Act, 1961",
+     "Bar Councils Act, 1926",
+     "Legal Services Authorities Act, 1987"
+    ],
+    "ans": "B",
+    "exp": "BCI is a statutory body under the Advocates Act, 1961."
+   }
+  ],
+  "angles": [
+   "Should regulators' heads have fixed non-renewable tenures?"
+  ],
+  "src": [
+   {
+    "t": "SC Observer: Challenge against prolonged tenure of BCI Chairperson",
+    "u": "https://www.scobserver.in/cases/challenge-against-prolonged-tenure-of-bci-chairperson/"
+   },
+   {
+    "t": "SC Observer: What is the challenge against BCI Chairman",
+    "u": "https://www.scobserver.in/journal/what-is-the-challenge-against-bci-chairman-manan-kumar-mishra/"
+   },
+   {
+    "t": "SC Observer Monthly Review: September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
+   }
+  ],
+  "unverified": false
  },
  {
   "id": "1009-salem",
@@ -139,75 +374,6 @@
    }
   ],
   "unverified": true
- },
- {
-  "id": "1409-cpi",
-  "date": "2026-09-14",
-  "cat": "Indian report",
-  "subject": "Economy",
-  "title": "CPI inflation for August 2026 (new base year 2024)",
-  "issuer": "MoSPI",
-  "bench": "",
-  "status": "new",
-  "summary": "Headline retail inflation 4.82% in August, up from 4.45% in July; food inflation 5.95%; rural 5.23%, urban 4.31%; rising since May (3.93%).",
-  "figures": [
-   "4.82% headline",
-   "5.95% food",
-   "Rural 5.23%, urban 4.31%"
-  ],
-  "why": "Monitored by RBI under flexible inflation targeting (4% +/-2).",
-  "link": {
-   "papers": [
-    "GS3"
-   ],
-   "micro": [
-    "Inflation",
-    "CPI"
-   ]
-  },
-  "pre": {
-   "facts": [
-    "CPI new series base 2024"
-   ],
-   "traps": [
-    "Provisional data"
-   ]
-  },
-  "mains": {
-   "dims": [
-    "Food-price shocks"
-   ],
-   "way": [
-    "Supply-side measures"
-   ]
-  },
-  "mcq": [
-   {
-    "q": "India's CPI new series uses base year",
-    "opts": [
-     "2012",
-     "2022",
-     "2024",
-     "2020"
-    ],
-    "ans": "C",
-    "exp": "Per MoSPI August 2026 release."
-   }
-  ],
-  "angles": [
-   "Food inflation and monetary policy."
-  ],
-  "src": [
-   {
-    "t": "MoSPI press release",
-    "u": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1789382372004-Press%20Release%20of%20CPI%20for%20August%202026.pdf"
-   },
-   {
-    "t": "DD News",
-    "u": "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-4-82-in-august-food-inflation-at-5-95/"
-   }
-  ],
-  "unverified": false
  },
  {
   "id": "1609-repossession",
@@ -283,73 +449,82 @@
   "unverified": true
  },
  {
-  "id": "1609-gender",
-  "date": "2026-09-16",
-  "cat": "International report",
-  "subject": "Society",
-  "title": "WEF Global Gender Gap Report 2026: India 131st of 145",
-  "issuer": "World Economic Forum",
-  "bench": "",
+  "id": "1709-manipur",
+  "date": "2026-09-17",
+  "cat": "SC judgment",
+  "subject": "Security",
+  "title": "Manipur ethnic violence: SC reiterates special courts, directions for internally displaced persons; notice on Delhi SIR challenge",
+  "issuer": "Supreme Court of India",
+  "bench": "Bench led by CJI Surya Kant",
   "status": "new",
-  "summary": "India ranks 131st of 145 (unchanged), 64.5% gap closed vs 69.2% global. Economic participation 41.2%; political empowerment 24.5%, rank 67; Iceland, Finland, Norway top. Release date inferred from Sep 16-17 coverage.",
+  "summary": "SC took note of status reports of committees probing human rights violations in Manipur, reiterated need for special courts to expedite trials and issued directions to safeguard displaced persons. Same day issued notice on petition alleging mechanical SIR notices in Delhi and agreed to list plea on CEC Gyanesh Kumar's alleged unilateral decisions.",
   "figures": [
-   "131/145",
-   "64.5%",
-   "Global 69.2%"
+   "Special courts for trials",
+   "Delhi SIR notice issued 17 Sep"
   ],
-  "why": "Gender parity benchmark for policy.",
+  "why": "Continuing judicial monitoring of ethnic violence; SIR of electoral rolls (Delhi, West Bengal) raises Art 324 and voting-rights issues.",
   "link": {
    "papers": [
-    "GS1",
-    "GS2"
+    "GS2",
+    "GS3",
+    "PSIR1"
    ],
    "micro": [
-    "Women empowerment"
+    "Internal security",
+    "Electoral rolls / SIR",
+    "Rights of IDPs"
    ]
   },
   "pre": {
    "facts": [
-    "Four sub-indices"
+    "SIR = Special Intensive Revision of electoral rolls",
+    "ECI derives powers from Art 324"
    ],
    "traps": [
-    "Do not confuse with GII (UNDP)"
+    "Interim directions, not final verdict"
    ]
   },
   "mains": {
    "dims": [
-    "Economic participation gap"
+    "Rule of law in conflict zones",
+    "Electoral roll integrity vs inclusion"
    ],
    "way": [
-    "Skilling; care economy"
+    "Fast-track special courts",
+    "Clear, reasoned SIR notices"
    ]
   },
   "mcq": [
    {
-    "q": "Which body publishes the Global Gender Gap Index?",
+    "q": "Superintendence, direction and control of preparation of electoral rolls is vested in the ECI under:",
     "opts": [
-     "UNDP",
-     "WEF",
-     "World Bank",
-     "UN Women"
+     "Art 324",
+     "Art 325",
+     "Art 326",
+     "Art 327"
     ],
-    "ans": "B",
-    "exp": "WEF."
+    "ans": "A",
+    "exp": "Art 324 vests superintendence, direction and control of elections and rolls in the ECI."
    }
   ],
   "angles": [
-   "Gender gap in labour force."
+   "Evaluate the SIR exercise against universal adult franchise."
   ],
   "src": [
    {
-    "t": "Daily Pioneer",
-    "u": "https://dailypioneer.com/india/india-global-gender-gap-index-2026-rank-131"
+    "t": "SC Observer: Manipur violence - court reiterates special courts",
+    "u": "https://www.scobserver.in/journal/manipur-violence-court-reiterates-the-need-of-special-courts-to-hear-cases/"
    },
    {
-    "t": "Drishti IAS",
-    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026/print_manually"
+    "t": "SC Observer: Delhi SIR - SC asks ECI to make discrepancy notices clearer",
+    "u": "https://www.scobserver.in/reports/delhi-sir-sc-asks-eci-to-make-logical-discrepancy-notices-clearer/"
+   },
+   {
+    "t": "SC Observer Monthly Review: September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
    }
   ],
-  "unverified": true
+  "unverified": false
  },
  {
   "id": "1809-methanol",
@@ -425,129 +600,5 @@
    }
   ],
   "unverified": false
- },
- {
-  "id": "1809-s147a",
-  "date": "2026-09-18",
-  "cat": "SC judgment",
-  "subject": "Economy",
-  "title": "SC stays Punjab & Haryana HC ruling striking down s.147A, Income Tax Act (Union's plea)",
-  "issuer": "Supreme Court",
-  "bench": "",
-  "status": "new",
-  "summary": "On Union's plea, the Court stayed the P&H High Court judgment that had declared section 147A of the Income Tax Act unconstitutional. Interim order, not a final ruling. Details from press summary only.",
-  "figures": [],
-  "why": "Keeps reassessment provision operative pending final decision.",
-  "link": {
-   "papers": [
-    "GS3"
-   ],
-   "micro": [
-    "Taxation",
-    "Judicial review"
-   ]
-  },
-  "pre": {
-   "facts": [
-    "Interim stay is not a decision on merits"
-   ],
-   "traps": [
-    "Do not state s.147A as upheld"
-   ]
-  },
-  "mains": {
-   "dims": [
-    "Tax administration vs judicial review"
-   ],
-   "way": [
-    "Await final decision"
-   ]
-  },
-  "mcq": [
-   {
-    "q": "An interim stay of a High Court ruling means the provision is",
-    "opts": [
-     "Upheld finally",
-     "Operative pending decision",
-     "Repealed",
-     "Referred to Parliament"
-    ],
-    "ans": "B",
-    "exp": "Stay only suspends the HC ruling."
-   }
-  ],
-  "angles": [
-   "Tax litigation and certainty."
-  ],
-  "src": [
-   {
-    "t": "Verdictum weekly overview",
-    "u": "https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-september-14-september-18-2026-1622405"
-   }
-  ],
-  "unverified": true
- },
- {
-  "id": "2109-nas",
-  "date": "2026-09-21",
-  "cat": "Indian report",
-  "subject": "Economy",
-  "title": "MoSPI: Sources and Methods for National Accounts Statistics (new 2022-23 base series)",
-  "issuer": "MoSPI",
-  "bench": "",
-  "status": "new",
-  "summary": "MoSPI published a document consolidating concepts, definitions, data sources and methods of the new National Accounts Statistics series with base year 2022-23.",
-  "figures": [
-   "Base year 2022-23"
-  ],
-  "why": "Transparency of GDP estimation.",
-  "link": {
-   "papers": [
-    "GS3"
-   ],
-   "micro": [
-    "National income accounting",
-    "GDP base revision"
-   ]
-  },
-  "pre": {
-   "facts": [
-    "Base year 2022-23"
-   ],
-   "traps": [
-    "Release date from a press-note summary"
-   ]
-  },
-  "mains": {
-   "dims": [
-    "Data credibility"
-   ],
-   "way": [
-    "Publish methodology"
-   ]
-  },
-  "mcq": [
-   {
-    "q": "Base year revision of GDP is done by",
-    "opts": [
-     "RBI",
-     "MoSPI",
-     "NITI Aayog",
-     "Finance Ministry"
-    ],
-    "ans": "B",
-    "exp": "MoSPI compiles national accounts."
-   }
-  ],
-  "angles": [
-   "Statistical credibility."
-  ],
-  "src": [
-   {
-    "t": "MoSPI press note",
-    "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1789988911616_c0cfdbfb-61e9-4316-a532-0dd2b52c0997_Press_Note_for_release_of_Sources_and_Methods_for_compilation_of_National_Accounts_Statistics.pdf"
-   }
-  ],
-  "unverified": true
  }
 ]

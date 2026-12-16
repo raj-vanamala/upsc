@@ -1,66 +1,336 @@
 [
  {
-  "id": "2809-collegium",
-  "date": "2026-09-28",
-  "cat": "SC judgment",
-  "subject": "Polity",
-  "title": "SC Collegium recommends three High Court Chief Justices for elevation to Supreme Court",
-  "issuer": "Supreme Court Collegium",
+  "id": "2109-nas",
+  "date": "2026-09-21",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "MoSPI: Sources and Methods for National Accounts Statistics (new 2022-23 base series)",
+  "issuer": "MoSPI",
   "bench": "",
   "status": "new",
-  "summary": "Per the SC Observer September 2026 review (snippet only), the Collegium on 28 Sept recommended three judges for the Supreme Court, which would raise sitting strength to 37. Names and details not verified.",
+  "summary": "MoSPI published a document consolidating concepts, definitions, data sources and methods of the new National Accounts Statistics series with base year 2022-23.",
   "figures": [
-   "3 recommendations",
-   "sanctioned strength 34 plus; review says 37 on elevation (unverified)"
+   "Base year 2022-23"
   ],
-  "why": "Judicial appointments and the collegium system are recurring themes.",
+  "why": "Transparency of GDP estimation.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "National income accounting",
+    "GDP base revision"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Base year 2022-23"
+   ],
+   "traps": [
+    "Release date from a press-note summary"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Data credibility"
+   ],
+   "way": [
+    "Publish methodology"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Base year revision of GDP is done by",
+    "opts": [
+     "RBI",
+     "MoSPI",
+     "NITI Aayog",
+     "Finance Ministry"
+    ],
+    "ans": "B",
+    "exp": "MoSPI compiles national accounts."
+   }
+  ],
+  "angles": [
+   "Statistical credibility."
+  ],
+  "src": [
+   {
+    "t": "MoSPI press note",
+    "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1789988911616_c0cfdbfb-61e9-4316-a532-0dd2b52c0997_Press_Note_for_release_of_Sources_and_Methods_for_compilation_of_National_Accounts_Statistics.pdf"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2309-adb",
+  "date": "2026-09-23",
+  "cat": "International report",
+  "subject": "Economy",
+  "title": "ADB Asian Development Outlook, September 2026: India growth 7.0% for FY2026-27",
+  "issuer": "Asian Development Bank",
+  "bench": "",
+  "status": "new",
+  "summary": "ADB raised India's growth forecast to 7.0% (from 6.6% in July) on strong Q1 growth of 7.8%, investment and services exports; South Asia 6.4%. Risks: West Asia tensions, El Nino. Date from news tag; sources differ on FY labelling.",
+  "figures": [
+   "7.0% (from 6.6%)",
+   "South Asia 6.4%"
+  ],
+  "why": "Multilateral growth outlook.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Growth outlook"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "ADO is published periodically by ADB"
+   ],
+   "traps": [
+    "FY labels differ (FY2026 vs FY27)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "External risks"
+   ],
+   "way": [
+    "Diversify exports"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Asian Development Outlook is published by",
+    "opts": [
+     "IMF",
+     "ADB",
+     "AIIB",
+     "World Bank"
+    ],
+    "ans": "B",
+    "exp": "ADB."
+   }
+  ],
+  "angles": [
+   "Growth outlook and risks."
+  ],
+  "src": [
+   {
+    "t": "ADB ADO Sept 2026",
+    "u": "https://www.adb.org/outlook/editions/september-2026"
+   },
+   {
+    "t": "ADB South Asia chapter",
+    "u": "https://www.adb.org/sites/default/files/publication/1174871/south-asia-ado-september-2026.pdf"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2409-schoolwash",
+  "date": "2026-09-24",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "WHO-UNICEF JMP: sanitation, water and hygiene in schools (India has 50 million children without school sanitation)",
+  "issuer": "WHO and UNICEF",
+  "bench": "",
+  "status": "new",
+  "summary": "Of 244 million children without school sanitation globally in 2025, about 50 million are in India (largest share); 12 million in India lack drinking water in schools. Release date uncertain: Hindu coverage dated 24 Sep, other sources 28 Sep.",
+  "figures": [
+   "50 million of 244 million",
+   "12 million lack water"
+  ],
+  "why": "Tracks SDG 6; Swachh Vidyalaya.",
   "link": {
    "papers": [
     "GS2"
    ],
    "micro": [
-    "Judiciary: appointments, collegium"
+    "SDG 6",
+    "Education infrastructure"
    ]
   },
   "pre": {
    "facts": [
-    "Collegium: CJI plus four senior-most judges"
+    "JMP is joint WHO-UNICEF"
    ],
    "traps": [
-    "Collegium is not mentioned in the Constitution; evolved via Judges Cases"
+    "Release date conflict"
    ]
   },
   "mains": {
    "dims": [
-    "Transparency vs independence in appointments"
+    "School infrastructure"
    ],
    "way": [
-    "Reform of the memorandum of procedure"
+    "Targeted funding"
    ]
   },
   "mcq": [
    {
-    "q": "The collegium system for appointing judges evolved through",
+    "q": "JMP is a joint programme of",
     "opts": [
-     "A constitutional amendment",
-     "The Judges Cases",
-     "An Act of Parliament",
-     "A presidential order"
+     "WHO and UNICEF",
+     "UNDP and FAO",
+     "ILO and WHO",
+     "UNESCO and UNICEF"
     ],
-    "ans": "B",
-    "exp": "First, Second and Third Judges Cases."
+    "ans": "A",
+    "exp": "WHO/UNICEF JMP."
    }
   ],
   "angles": [
-   "Collegium vs NJAC debate."
+   "Sanitation in schools and learning."
   ],
   "src": [
    {
-    "t": "SC Observer monthly review September 2026",
-    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
+    "t": "Vision IAS (The Hindu)",
+    "u": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-09-24/the-hindu/society/five-crore-indian-children-still-lack-access-to-sanitation-service-in-their-schools-says-un-report"
+   },
+   {
+    "t": "The Environment",
+    "u": "https://www.theenvironment.in/2026/09/29/nearly-one-fifth-of-children-without-school-sanitation-services-are-in-india-who-unicef/"
    }
   ],
   "unverified": true
+ },
+ {
+  "id": "2509-ttdi",
+  "date": "2026-09-25",
+  "cat": "International report",
+  "subject": "Economy",
+  "title": "WEF Travel & Tourism Development Index 2026: India 31st of 110",
+  "issuer": "World Economic Forum",
+  "bench": "",
+  "status": "new",
+  "summary": "India rose to 31st of 110 economies (nine places per most sources); Japan first. Strengths: cultural and natural resources, price competitiveness. Date from Business Today piece dated 26 Sep.",
+  "figures": [
+   "31/110",
+   "Score 4.42/7 (one source)"
+  ],
+  "why": "Tourism competitiveness.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Tourism"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Measures enabling conditions, not arrivals"
+   ],
+   "traps": [
+    "Gain count differs (8 or 9)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Infrastructure gaps"
+   ],
+   "way": [
+    "Sustainable tourism"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "TTDI is published by",
+    "opts": [
+     "UNWTO",
+     "WEF",
+     "WTTC",
+     "UNESCO"
+    ],
+    "ans": "B",
+    "exp": "WEF."
+   }
+  ],
+  "angles": [
+   "Tourism competitiveness."
+  ],
+  "src": [
+   {
+    "t": "Business Today",
+    "u": "https://businesstoday.in/latest/world/story/india-jumps-9-spots-to-rank-31st-in-wef-travel-tourism-index-2026-japan-tops-list-557948-2026-09-26"
+   },
+   {
+    "t": "GKToday",
+    "u": "https://www.gktoday.in/india-ranks-31st-in-wef-travel-tourism-development-index-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2909-gii",
+  "date": "2026-09-29",
+  "cat": "International report",
+  "subject": "S&T",
+  "title": "WIPO Global Innovation Index 2026: India 38th of 139",
+  "issuer": "WIPO",
+  "bench": "",
+  "status": "new",
+  "summary": "India 38th of 139 (same as 2025); 1st among lower-middle-income economies and in Central & Southern Asia; 49th on inputs, 25th on outputs. WIPO press release dated 29 Sep 2026.",
+  "figures": [
+   "38/139",
+   "Inputs 49",
+   "Outputs 25"
+  ],
+  "why": "Innovation ecosystem benchmark.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Innovation"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "19th edition"
+   ],
+   "traps": [
+    "Rank unchanged"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "R&D spending"
+   ],
+   "way": [
+    "Raise R&D"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "GII is published by",
+    "opts": [
+     "WEF",
+     "WIPO",
+     "OECD",
+     "UNESCO"
+    ],
+    "ans": "B",
+    "exp": "WIPO."
+   }
+  ],
+  "angles": [
+   "Innovation ecosystem."
+  ],
+  "src": [
+   {
+    "t": "WIPO press release",
+    "u": "https://www.wipo.int/pressroom/en/articles/2026/article_0014.html"
+   },
+   {
+    "t": "WIPO India profile",
+    "u": "https://www.wipo.int/edocs/gii-ranking/2026/in.pdf"
+   }
+  ],
+  "unverified": false
  },
  {
   "id": "3009-the",

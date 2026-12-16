@@ -1,5 +1,139 @@
 [
  {
+  "id": "1809-s147a",
+  "date": "2026-09-18",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "SC stays Punjab & Haryana HC ruling striking down s.147A, Income Tax Act (Union's plea)",
+  "issuer": "Supreme Court",
+  "bench": "",
+  "status": "new",
+  "summary": "On Union's plea, the Court stayed the P&H High Court judgment that had declared section 147A of the Income Tax Act unconstitutional. Interim order, not a final ruling. Details from press summary only.",
+  "figures": [],
+  "why": "Keeps reassessment provision operative pending final decision.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Taxation",
+    "Judicial review"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Interim stay is not a decision on merits"
+   ],
+   "traps": [
+    "Do not state s.147A as upheld"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Tax administration vs judicial review"
+   ],
+   "way": [
+    "Await final decision"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "An interim stay of a High Court ruling means the provision is",
+    "opts": [
+     "Upheld finally",
+     "Operative pending decision",
+     "Repealed",
+     "Referred to Parliament"
+    ],
+    "ans": "B",
+    "exp": "Stay only suspends the HC ruling."
+   }
+  ],
+  "angles": [
+   "Tax litigation and certainty."
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview",
+    "u": "https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-september-14-september-18-2026-1622405"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2209-arjun",
+  "date": "2026-09-22",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "Arjun Floor Mills v State of Orissa: seven-judge Bench reserves judgment on States' power to levy surcharge/additional tax on sales tax",
+  "issuer": "Supreme Court of India",
+  "bench": "Seven-judge Constitution Bench",
+  "status": "new",
+  "summary": "27-year-old reference: whether a State can levy an additional tax/surcharge calculated on existing sales tax (Orissa levy of 10% for turnover Rs 10 lakh-1 crore, 15% above Rs 1 crore) under Entry 54, List II. Orissa argued GST-era change makes it academic. Heard in one day; judgment reserved (no ruling in September).",
+  "figures": [
+   "10% / 15% additional tax",
+   "Reference pending ~27 years",
+   "Entry 54, List II"
+  ],
+  "why": "Will settle fiscal federalism question on nature of taxes and states' legislative competence; pending, so context-only for outcome.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Fiscal federalism",
+    "Seventh Schedule Entry 54 State List",
+    "Surcharge vs cess"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Entry 54 List II: taxes on sale/purchase of goods",
+    "Seven-judge Bench reserved verdict on 22 Sep 2026"
+   ],
+   "traps": [
+    "No judgment delivered yet; only reserved"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "State fiscal autonomy post-GST",
+    "Taxing power classification"
+   ],
+   "way": [
+    "Clarify tax-versus-cess test"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Entry of the State List covers taxes on sale or purchase of goods?",
+    "opts": [
+     "Entry 49",
+     "Entry 54",
+     "Entry 52",
+     "Entry 62"
+    ],
+    "ans": "B",
+    "exp": "Entry 54 List II: taxes on sale/purchase of goods other than newspapers (subject to Entry 92A of List I)."
+   }
+  ],
+  "angles": [
+   "Discuss judicial role in fiscal federalism."
+  ],
+  "src": [
+   {
+    "t": "SC Observer: States' power to impose surcharge on sales tax",
+    "u": "https://www.scobserver.in/reports/states-power-to-impose-surcharge-on-sales-tax-seven-judge-bench-reserves-judgement/"
+   },
+   {
+    "t": "SC Observer Monthly Review: September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
+   }
+  ],
+  "unverified": false
+ },
+ {
   "id": "2309-cec",
   "date": "2026-09-23",
   "cat": "SC judgment",
@@ -66,9 +200,13 @@
    {
     "t": "Bar and Bench",
     "u": "https://www.barandbench.com/news/supreme-court-delivers-split-verdict-on-centres-demand-to-send-election-commissioner-appointment-case-to-larger-bench"
+   },
+   {
+    "t": "SC Observer Monthly Review: September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
    }
   ],
-  "unverified": true
+  "unverified": false
  },
  {
   "id": "2309-pocso",
@@ -139,270 +277,71 @@
   "unverified": true
  },
  {
-  "id": "2309-adb",
-  "date": "2026-09-23",
-  "cat": "International report",
-  "subject": "Economy",
-  "title": "ADB Asian Development Outlook, September 2026: India growth 7.0% for FY2026-27",
-  "issuer": "Asian Development Bank",
+  "id": "2809-collegium",
+  "date": "2026-09-28",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "SC Collegium recommends three High Court Chief Justices for elevation to Supreme Court",
+  "issuer": "Supreme Court Collegium",
   "bench": "",
   "status": "new",
-  "summary": "ADB raised India's growth forecast to 7.0% (from 6.6% in July) on strong Q1 growth of 7.8%, investment and services exports; South Asia 6.4%. Risks: West Asia tensions, El Nino. Date from news tag; sources differ on FY labelling.",
+  "summary": "Per the SC Observer September 2026 review (snippet only), the Collegium on 28 Sept recommended three judges for the Supreme Court, which would raise sitting strength to 37. Names and details not verified.",
   "figures": [
-   "7.0% (from 6.6%)",
-   "South Asia 6.4%"
+   "3 recommendations",
+   "sanctioned strength 34 plus; review says 37 on elevation (unverified)"
   ],
-  "why": "Multilateral growth outlook.",
-  "link": {
-   "papers": [
-    "GS3"
-   ],
-   "micro": [
-    "Growth outlook"
-   ]
-  },
-  "pre": {
-   "facts": [
-    "ADO is published periodically by ADB"
-   ],
-   "traps": [
-    "FY labels differ (FY2026 vs FY27)"
-   ]
-  },
-  "mains": {
-   "dims": [
-    "External risks"
-   ],
-   "way": [
-    "Diversify exports"
-   ]
-  },
-  "mcq": [
-   {
-    "q": "Asian Development Outlook is published by",
-    "opts": [
-     "IMF",
-     "ADB",
-     "AIIB",
-     "World Bank"
-    ],
-    "ans": "B",
-    "exp": "ADB."
-   }
-  ],
-  "angles": [
-   "Growth outlook and risks."
-  ],
-  "src": [
-   {
-    "t": "ADB ADO Sept 2026",
-    "u": "https://www.adb.org/outlook/editions/september-2026"
-   },
-   {
-    "t": "ADB South Asia chapter",
-    "u": "https://www.adb.org/sites/default/files/publication/1174871/south-asia-ado-september-2026.pdf"
-   }
-  ],
-  "unverified": true
- },
- {
-  "id": "2409-schoolwash",
-  "date": "2026-09-24",
-  "cat": "International report",
-  "subject": "Society",
-  "title": "WHO-UNICEF JMP: sanitation, water and hygiene in schools (India has 50 million children without school sanitation)",
-  "issuer": "WHO and UNICEF",
-  "bench": "",
-  "status": "new",
-  "summary": "Of 244 million children without school sanitation globally in 2025, about 50 million are in India (largest share); 12 million in India lack drinking water in schools. Release date uncertain: Hindu coverage dated 24 Sep, other sources 28 Sep.",
-  "figures": [
-   "50 million of 244 million",
-   "12 million lack water"
-  ],
-  "why": "Tracks SDG 6; Swachh Vidyalaya.",
+  "why": "Judicial appointments and the collegium system are recurring themes.",
   "link": {
    "papers": [
     "GS2"
    ],
    "micro": [
-    "SDG 6",
-    "Education infrastructure"
+    "Judiciary: appointments, collegium"
    ]
   },
   "pre": {
    "facts": [
-    "JMP is joint WHO-UNICEF"
+    "Collegium: CJI plus four senior-most judges"
    ],
    "traps": [
-    "Release date conflict"
+    "Collegium is not mentioned in the Constitution; evolved via Judges Cases"
    ]
   },
   "mains": {
    "dims": [
-    "School infrastructure"
+    "Transparency vs independence in appointments"
    ],
    "way": [
-    "Targeted funding"
+    "Reform of the memorandum of procedure"
    ]
   },
   "mcq": [
    {
-    "q": "JMP is a joint programme of",
+    "q": "The collegium system for appointing judges evolved through",
     "opts": [
-     "WHO and UNICEF",
-     "UNDP and FAO",
-     "ILO and WHO",
-     "UNESCO and UNICEF"
-    ],
-    "ans": "A",
-    "exp": "WHO/UNICEF JMP."
-   }
-  ],
-  "angles": [
-   "Sanitation in schools and learning."
-  ],
-  "src": [
-   {
-    "t": "Vision IAS (The Hindu)",
-    "u": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-09-24/the-hindu/society/five-crore-indian-children-still-lack-access-to-sanitation-service-in-their-schools-says-un-report"
-   },
-   {
-    "t": "The Environment",
-    "u": "https://www.theenvironment.in/2026/09/29/nearly-one-fifth-of-children-without-school-sanitation-services-are-in-india-who-unicef/"
-   }
-  ],
-  "unverified": true
- },
- {
-  "id": "2509-rbibulletin",
-  "date": "2026-09-25",
-  "cat": "Indian report",
-  "subject": "Economy",
-  "title": "RBI Bulletin, September 2026",
-  "issuer": "Reserve Bank of India",
-  "bench": "",
-  "status": "new",
-  "summary": "State of the Economy article: GDP grew 7.8% in Q1 2026-27; private corporate capex projected Rs 3.2 lakh crore in 2026-27; articles on credit-deposit divergence and private corporate investment.",
-  "figures": [
-   "7.8% Q1 growth",
-   "Rs 3.2 lakh crore capex"
-  ],
-  "why": "Official read on growth and credit.",
-  "link": {
-   "papers": [
-    "GS3"
-   ],
-   "micro": [
-    "Monetary/credit trends"
-   ]
-  },
-  "pre": {
-   "facts": [
-    "Bulletin is monthly",
-    "Views are authors' not RBI's"
-   ],
-   "traps": [
-    "Not a policy statement"
-   ]
-  },
-  "mains": {
-   "dims": [
-    "Credit-deposit gap"
-   ],
-   "way": [
-    "Deposit mobilisation"
-   ]
-  },
-  "mcq": [
-   {
-    "q": "RBI Bulletin views are",
-    "opts": [
-     "Official policy",
-     "Authors' views",
-     "MPC resolutions",
-     "Ministry views"
+     "A constitutional amendment",
+     "The Judges Cases",
+     "An Act of Parliament",
+     "A presidential order"
     ],
     "ans": "B",
-    "exp": "Articles carry a disclaimer."
+    "exp": "First, Second and Third Judges Cases."
    }
   ],
   "angles": [
-   "Credit-deposit divergence."
+   "Collegium vs NJAC debate."
   ],
   "src": [
    {
-    "t": "RBI Bulletin",
-    "u": "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24516"
-   }
-  ],
-  "unverified": true
- },
- {
-  "id": "2509-ttdi",
-  "date": "2026-09-25",
-  "cat": "International report",
-  "subject": "Economy",
-  "title": "WEF Travel & Tourism Development Index 2026: India 31st of 110",
-  "issuer": "World Economic Forum",
-  "bench": "",
-  "status": "new",
-  "summary": "India rose to 31st of 110 economies (nine places per most sources); Japan first. Strengths: cultural and natural resources, price competitiveness. Date from Business Today piece dated 26 Sep.",
-  "figures": [
-   "31/110",
-   "Score 4.42/7 (one source)"
-  ],
-  "why": "Tourism competitiveness.",
-  "link": {
-   "papers": [
-    "GS3"
-   ],
-   "micro": [
-    "Tourism"
-   ]
-  },
-  "pre": {
-   "facts": [
-    "Measures enabling conditions, not arrivals"
-   ],
-   "traps": [
-    "Gain count differs (8 or 9)"
-   ]
-  },
-  "mains": {
-   "dims": [
-    "Infrastructure gaps"
-   ],
-   "way": [
-    "Sustainable tourism"
-   ]
-  },
-  "mcq": [
-   {
-    "q": "TTDI is published by",
-    "opts": [
-     "UNWTO",
-     "WEF",
-     "WTTC",
-     "UNESCO"
-    ],
-    "ans": "B",
-    "exp": "WEF."
-   }
-  ],
-  "angles": [
-   "Tourism competitiveness."
-  ],
-  "src": [
-   {
-    "t": "Business Today",
-    "u": "https://businesstoday.in/latest/world/story/india-jumps-9-spots-to-rank-31st-in-wef-travel-tourism-index-2026-japan-tops-list-557948-2026-09-26"
+    "t": "SC Observer: Three new judges recommended for the Supreme Court",
+    "u": "https://www.scobserver.in/journal/three-new-judges-recommended-for-the-supreme-court/"
    },
    {
-    "t": "GKToday",
-    "u": "https://www.gktoday.in/india-ranks-31st-in-wef-travel-tourism-development-index-2026/"
+    "t": "SC Observer Monthly Review: September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
    }
   ],
-  "unverified": true
+  "unverified": false
  },
  {
   "id": "2909-nsa",
@@ -472,74 +411,144 @@
     "u": "https://www.livelaw.in/top-stories/suprem-court-quashes-nsa-detention-of-sambhal-violence-accused-imposes-rs-10-lakh-cost-on-up-govt-552197"
    }
   ],
-  "unverified": true
+  "unverified": false
  },
  {
-  "id": "2909-gii",
-  "date": "2026-09-29",
-  "cat": "International report",
-  "subject": "S&T",
-  "title": "WIPO Global Innovation Index 2026: India 38th of 139",
-  "issuer": "WIPO",
+  "id": "1409-cpi",
+  "date": "2026-09-14",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "CPI inflation for August 2026 (new base year 2024)",
+  "issuer": "MoSPI",
   "bench": "",
   "status": "new",
-  "summary": "India 38th of 139 (same as 2025); 1st among lower-middle-income economies and in Central & Southern Asia; 49th on inputs, 25th on outputs. WIPO press release dated 29 Sep 2026.",
+  "summary": "Headline retail inflation 4.82% in August, up from 4.45% in July; food inflation 5.95%; rural 5.23%, urban 4.31%; rising since May (3.93%).",
   "figures": [
-   "38/139",
-   "Inputs 49",
-   "Outputs 25"
+   "4.82% headline",
+   "5.95% food",
+   "Rural 5.23%, urban 4.31%"
   ],
-  "why": "Innovation ecosystem benchmark.",
+  "why": "Monitored by RBI under flexible inflation targeting (4% +/-2).",
   "link": {
    "papers": [
     "GS3"
    ],
    "micro": [
-    "Innovation"
+    "Inflation",
+    "CPI"
    ]
   },
   "pre": {
    "facts": [
-    "19th edition"
+    "CPI new series base 2024"
    ],
    "traps": [
-    "Rank unchanged"
+    "Provisional data"
    ]
   },
   "mains": {
    "dims": [
-    "R&D spending"
+    "Food-price shocks"
    ],
    "way": [
-    "Raise R&D"
+    "Supply-side measures"
    ]
   },
   "mcq": [
    {
-    "q": "GII is published by",
+    "q": "India's CPI new series uses base year",
     "opts": [
-     "WEF",
-     "WIPO",
-     "OECD",
-     "UNESCO"
+     "2012",
+     "2022",
+     "2024",
+     "2020"
     ],
-    "ans": "B",
-    "exp": "WIPO."
+    "ans": "C",
+    "exp": "Per MoSPI August 2026 release."
    }
   ],
   "angles": [
-   "Innovation ecosystem."
+   "Food inflation and monetary policy."
   ],
   "src": [
    {
-    "t": "WIPO press release",
-    "u": "https://www.wipo.int/pressroom/en/articles/2026/article_0014.html"
+    "t": "MoSPI press release",
+    "u": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1789382372004-Press%20Release%20of%20CPI%20for%20August%202026.pdf"
    },
    {
-    "t": "WIPO India profile",
-    "u": "https://www.wipo.int/edocs/gii-ranking/2026/in.pdf"
+    "t": "DD News",
+    "u": "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-4-82-in-august-food-inflation-at-5-95/"
    }
   ],
   "unverified": false
+ },
+ {
+  "id": "1609-gender",
+  "date": "2026-09-16",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "WEF Global Gender Gap Report 2026: India 131st of 145",
+  "issuer": "World Economic Forum",
+  "bench": "",
+  "status": "new",
+  "summary": "India ranks 131st of 145 (unchanged), 64.5% gap closed vs 69.2% global. Economic participation 41.2%; political empowerment 24.5%, rank 67; Iceland, Finland, Norway top. Release date inferred from Sep 16-17 coverage.",
+  "figures": [
+   "131/145",
+   "64.5%",
+   "Global 69.2%"
+  ],
+  "why": "Gender parity benchmark for policy.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Women empowerment"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Four sub-indices"
+   ],
+   "traps": [
+    "Do not confuse with GII (UNDP)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Economic participation gap"
+   ],
+   "way": [
+    "Skilling; care economy"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which body publishes the Global Gender Gap Index?",
+    "opts": [
+     "UNDP",
+     "WEF",
+     "World Bank",
+     "UN Women"
+    ],
+    "ans": "B",
+    "exp": "WEF."
+   }
+  ],
+  "angles": [
+   "Gender gap in labour force."
+  ],
+  "src": [
+   {
+    "t": "Daily Pioneer",
+    "u": "https://dailypioneer.com/india/india-global-gender-gap-index-2026-rank-131"
+   },
+   {
+    "t": "Drishti IAS",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026/print_manually"
+   }
+  ],
+  "unverified": true
  }
 ]
