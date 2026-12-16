@@ -1,0 +1,69 @@
+[
+ {
+  "id": "3009-the",
+  "date": "2026-09-30",
+  "cat": "Other",
+  "subject": "Society",
+  "title": "THE World University Rankings 2027: 143 Indian institutions, IISc best at 254",
+  "issuer": "Times Higher Education",
+  "bench": "",
+  "status": "new",
+  "summary": "India has 143 ranked institutions (128 in 2026); IISc Bengaluru highest at 254th; only three Indian institutions in top 500; 2,297 institutions from 118 countries.",
+  "figures": [
+   "143 institutions",
+   "IISc 254th"
+  ],
+  "why": "Higher education quality.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Higher education"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Private ranking, not governmental"
+   ],
+   "traps": [
+    "Count vs quality"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Research quality"
+   ],
+   "way": [
+    "Funding"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Highest ranked Indian institution in THE WUR 2027 is",
+    "opts": [
+     "IIT Delhi",
+     "IISc Bengaluru",
+     "IIT Bombay",
+     "JNU"
+    ],
+    "ans": "B",
+    "exp": "IISc at 254."
+   }
+  ],
+  "angles": [
+   "Higher education rankings."
+  ],
+  "src": [
+   {
+    "t": "Careers360",
+    "u": "https://news.careers360.com/the-world-university-rankings-2027-iisc-leads-india-iit-indore-patna-gandhinagar-iiser-pune"
+   },
+   {
+    "t": "THE",
+    "u": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-2027-participation-hits-new-heights"
+   }
+  ],
+  "unverified": true
+ }
+]

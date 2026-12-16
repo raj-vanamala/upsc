@@ -1,0 +1,553 @@
+[
+ {
+  "id": "0209-sarfaesi",
+  "date": "2026-09-02",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "Kotak Mahindra Bank v. Trupti Sanjay Mehta (2026 INSC 943): SARFAESI for loans assigned by non-notified NBFC",
+  "issuer": "Supreme Court",
+  "bench": "Justices Sanjay Kumar and Sanjeev Sachdeva (per press reports)",
+  "status": "new",
+  "summary": "A bank that acquires a secured NPA by assignment from an NBFC not covered by SARFAESI at origination can still invoke SARFAESI remedies; status of the lender at recovery matters. Bombay HC set aside; securitisation application restored to DRT.",
+  "figures": [
+   "2026 INSC 943"
+  ],
+  "why": "Widens recovery tools for banks in loan assignments; relevant to NPA resolution.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Banking: NPAs, SARFAESI Act",
+    "Asset reconstruction"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "SARFAESI Act 2002 allows enforcement of security without court intervention",
+    "Section 2(1)(ha) defines 'debt' to include assigned liabilities"
+   ],
+   "traps": [
+    "Ruling is not about NBFCs becoming 'banks'"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "NPA resolution",
+    "Creditor rights vs borrower protections"
+   ],
+   "way": [
+    "Safeguards via DRT review"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Act enables banks to enforce security interest without court intervention?",
+    "opts": [
+     "IBC 2016",
+     "SARFAESI Act 2002",
+     "RDDBFI Act 1993",
+     "Banking Regulation Act 1949"
+    ],
+    "ans": "B",
+    "exp": "SARFAESI 2002 permits secured creditors to enforce security."
+   }
+  ],
+  "angles": [
+   "Does assignment of debt alter the recovery regime? Discuss."
+  ],
+  "src": [
+   {
+    "t": "Verdictum",
+    "u": "https://www.verdictum.in/supreme-court/kotak-mahindra-bank-limited-v-trupti-sanjay-mehta-and-2026-insc-943-sarfaesi-1621223"
+   },
+   {
+    "t": "LiveLaw",
+    "u": "https://www.livelaw.in/supreme-court/banks-can-invoke-sarfaesi-for-loans-acquired-from-nbfcs-not-covered-under-act-supreme-court-548335"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1009-salem",
+  "date": "2026-09-10",
+  "cat": "SC judgment",
+  "subject": "Security",
+  "title": "Abu Salem v. State of Maharashtra: remission cannot shorten 25-year extradition-assurance term",
+  "issuer": "Supreme Court",
+  "bench": "",
+  "status": "new",
+  "summary": "Court dismissed Abu Salem's plea for premature release in the 1993 Mumbai blasts case; jail-earned remission cannot be counted to cut the 25-year period promised to Portugal, computed from 12 Oct 2005 (per 2022 judgment).",
+  "figures": [
+   "25-year assurance",
+   "Counted from 12 Oct 2005",
+   "Release ~Nov 2030 per Bombay HC"
+  ],
+  "why": "Shows courts honouring extradition assurances (sovereign commitments) over domestic remission rules.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Extradition",
+    "Remission and sentencing"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Extradition assurances are binding on India",
+    "Earlier judgment: 11 July 2022"
+   ],
+   "traps": [
+    "Do not equate with Art. 72/161 clemency"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "IR commitments vs domestic law",
+    "Sentence computation"
+   ],
+   "way": [
+    "Honour assurances; clear sentence-calculation rules"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "An extradition assurance limiting punishment is honoured by Indian courts because it is",
+    "opts": [
+     "Merely advisory",
+     "A sovereign commitment",
+     "Void under IPC",
+     "Subject to remission rules"
+    ],
+    "ans": "B",
+    "exp": "Courts treat such assurances as binding commitments."
+   }
+  ],
+  "angles": [
+   "Extradition and sentencing assurances: balancing international commitments and domestic law."
+  ],
+  "src": [
+   {
+    "t": "LiveLaw",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-dismisses-gangster-abu-salems-plea-for-premature-release-in-1993-bombay-blasts-case-549484"
+   },
+   {
+    "t": "Deccan Herald",
+    "u": "https://www.deccanherald.com/india/supreme-court-dismisses-gangster-abu-salems-plea-seeking-release-from-custody-4141398"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1409-cpi",
+  "date": "2026-09-14",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "CPI inflation for August 2026 (new base year 2024)",
+  "issuer": "MoSPI",
+  "bench": "",
+  "status": "new",
+  "summary": "Headline retail inflation 4.82% in August, up from 4.45% in July; food inflation 5.95%; rural 5.23%, urban 4.31%; rising since May (3.93%).",
+  "figures": [
+   "4.82% headline",
+   "5.95% food",
+   "Rural 5.23%, urban 4.31%"
+  ],
+  "why": "Monitored by RBI under flexible inflation targeting (4% +/-2).",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Inflation",
+    "CPI"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "CPI new series base 2024"
+   ],
+   "traps": [
+    "Provisional data"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Food-price shocks"
+   ],
+   "way": [
+    "Supply-side measures"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India's CPI new series uses base year",
+    "opts": [
+     "2012",
+     "2022",
+     "2024",
+     "2020"
+    ],
+    "ans": "C",
+    "exp": "Per MoSPI August 2026 release."
+   }
+  ],
+  "angles": [
+   "Food inflation and monetary policy."
+  ],
+  "src": [
+   {
+    "t": "MoSPI press release",
+    "u": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1789382372004-Press%20Release%20of%20CPI%20for%20August%202026.pdf"
+   },
+   {
+    "t": "DD News",
+    "u": "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-4-82-in-august-food-inflation-at-5-95/"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "1609-repossession",
+  "date": "2026-09-16",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "Hari Dutta Sharma v. State of U.P. (2026 LiveLaw SC 942): forcible vehicle repossession",
+  "issuer": "Supreme Court",
+  "bench": "Justices P.S. Narasimha and Alok Aradhe (per press reports)",
+  "status": "new",
+  "summary": "Financiers cannot repossess hypothecated vehicles by force without due process; Rs 10 lakh compensation (plus Rs 50,000 costs) to truck owner; RBI directed to secure real compliance with its repossession guidelines, which court said existed 'only on paper'. Allahabad HC order set aside.",
+  "figures": [
+   "Rs 10 lakh compensation",
+   "Rs 50,000 costs",
+   "Truck seized at 1 AM"
+  ],
+  "why": "Strengthens borrower rights against coercive recovery by banks/NBFCs.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Consumer/borrower rights",
+    "RBI regulation",
+    "Art. 21"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Judgment authored by Justice Aradhe",
+    "Repossession clause not in conformity with RBI guidelines or Contract Act"
+   ],
+   "traps": [
+    "Costs/compensation amounts differ in headlines"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Regulatory enforcement gap",
+    "Livelihood and dignity"
+   ],
+   "way": [
+    "RBI supervision; grievance redress"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The apex regulator directed to ensure lenders follow repossession norms is",
+    "opts": [
+     "SEBI",
+     "IRDAI",
+     "RBI",
+     "NABARD"
+    ],
+    "ans": "C",
+    "exp": "The court asked RBI to secure compliance."
+   }
+  ],
+  "angles": [
+   "Coercive recovery practices and the rule of law."
+  ],
+  "src": [
+   {
+    "t": "LiveLaw",
+    "u": "https://www.livelaw.in/supreme-court/financiers-cannot-repossess-vehicles-by-force-supreme-court-awards-rs-10-lakh-compensation-to-truck-owner-550357"
+   },
+   {
+    "t": "LiveLaw judgment PDF",
+    "u": "https://www.livelaw.in/pdf_upload/2026/10/12/2026-livelaw-sc-942-hari-dutta-sharma-v-state-of-up-16-sep-2026-705953.pdf"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1609-gender",
+  "date": "2026-09-16",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "WEF Global Gender Gap Report 2026: India 131st of 145",
+  "issuer": "World Economic Forum",
+  "bench": "",
+  "status": "new",
+  "summary": "India ranks 131st of 145 (unchanged), 64.5% gap closed vs 69.2% global. Economic participation 41.2%; political empowerment 24.5%, rank 67; Iceland, Finland, Norway top. Release date inferred from Sep 16-17 coverage.",
+  "figures": [
+   "131/145",
+   "64.5%",
+   "Global 69.2%"
+  ],
+  "why": "Gender parity benchmark for policy.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Women empowerment"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Four sub-indices"
+   ],
+   "traps": [
+    "Do not confuse with GII (UNDP)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Economic participation gap"
+   ],
+   "way": [
+    "Skilling; care economy"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which body publishes the Global Gender Gap Index?",
+    "opts": [
+     "UNDP",
+     "WEF",
+     "World Bank",
+     "UN Women"
+    ],
+    "ans": "B",
+    "exp": "WEF."
+   }
+  ],
+  "angles": [
+   "Gender gap in labour force."
+  ],
+  "src": [
+   {
+    "t": "Daily Pioneer",
+    "u": "https://dailypioneer.com/india/india-global-gender-gap-index-2026-rank-131"
+   },
+   {
+    "t": "Drishti IAS",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026/print_manually"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1809-methanol",
+  "date": "2026-09-18",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Balaji Formalin Pvt Ltd v. Union of India (2026 INSC 1009): Maharashtra methanol rules struck down",
+  "issuer": "Supreme Court",
+  "bench": "",
+  "status": "new",
+  "summary": "Rules 18A and 18B of the Maharashtra Poisons Rules 1972 (mandatory additives in methanol; confiscation) struck down for violating Arts 14 and 19(1)(g): fail proportionality test and are manifestly arbitrary. Court issued directions to prevent hooch tragedies.",
+  "figures": [
+   "Rules inserted 2011",
+   "2026 INSC 1009"
+  ],
+  "why": "Applies proportionality to trade restrictions; hooch-safety policy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Art. 19(1)(g)",
+    "Proportionality",
+    "State regulation of poisons"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art. 19(6) allows reasonable restrictions",
+    "Proportionality test"
+   ],
+   "traps": [
+    "Not a ruling on liquor prohibition"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Public health vs trade freedom"
+   ],
+   "way": [
+    "Better enforcement of existing licensing safeguards"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Rules struck down for failing proportionality violate which Article(s) here?",
+    "opts": [
+     "Art 14 and 19(1)(g)",
+     "Art 21 only",
+     "Art 25",
+     "Art 301"
+    ],
+    "ans": "A",
+    "exp": "Court held violation of Arts 14 and 19(1)(g)."
+   }
+  ],
+  "angles": [
+   "Proportionality doctrine in economic regulation."
+  ],
+  "src": [
+   {
+    "t": "Verdictum",
+    "u": "https://www.verdictum.in/amp/supreme-court/2026-insc-1009-balaji-formalin-pvt-v-union-of-india-1622290"
+   },
+   {
+    "t": "SC judgment PDF",
+    "u": "https://api.sci.gov.in/supremecourt/2019/23599/23599_2019_5_1501_74390_Judgement_18-Sep-2026.pdf"
+   },
+   {
+    "t": "LiveLaw",
+    "u": "https://www.livelaw.in/supreme-court/supreme-court-strikes-down-maharashtra-rules-mandating-additives-in-methanol-issues-directions-to-prevent-hooch-tragedies-550738"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "1809-s147a",
+  "date": "2026-09-18",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "SC stays Punjab & Haryana HC ruling striking down s.147A, Income Tax Act (Union's plea)",
+  "issuer": "Supreme Court",
+  "bench": "",
+  "status": "new",
+  "summary": "On Union's plea, the Court stayed the P&H High Court judgment that had declared section 147A of the Income Tax Act unconstitutional. Interim order, not a final ruling. Details from press summary only.",
+  "figures": [],
+  "why": "Keeps reassessment provision operative pending final decision.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Taxation",
+    "Judicial review"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Interim stay is not a decision on merits"
+   ],
+   "traps": [
+    "Do not state s.147A as upheld"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Tax administration vs judicial review"
+   ],
+   "way": [
+    "Await final decision"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "An interim stay of a High Court ruling means the provision is",
+    "opts": [
+     "Upheld finally",
+     "Operative pending decision",
+     "Repealed",
+     "Referred to Parliament"
+    ],
+    "ans": "B",
+    "exp": "Stay only suspends the HC ruling."
+   }
+  ],
+  "angles": [
+   "Tax litigation and certainty."
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview",
+    "u": "https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-september-14-september-18-2026-1622405"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2109-nas",
+  "date": "2026-09-21",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "MoSPI: Sources and Methods for National Accounts Statistics (new 2022-23 base series)",
+  "issuer": "MoSPI",
+  "bench": "",
+  "status": "new",
+  "summary": "MoSPI published a document consolidating concepts, definitions, data sources and methods of the new National Accounts Statistics series with base year 2022-23.",
+  "figures": [
+   "Base year 2022-23"
+  ],
+  "why": "Transparency of GDP estimation.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "National income accounting",
+    "GDP base revision"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Base year 2022-23"
+   ],
+   "traps": [
+    "Release date from a press-note summary"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Data credibility"
+   ],
+   "way": [
+    "Publish methodology"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Base year revision of GDP is done by",
+    "opts": [
+     "RBI",
+     "MoSPI",
+     "NITI Aayog",
+     "Finance Ministry"
+    ],
+    "ans": "B",
+    "exp": "MoSPI compiles national accounts."
+   }
+  ],
+  "angles": [
+   "Statistical credibility."
+  ],
+  "src": [
+   {
+    "t": "MoSPI press note",
+    "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1789988911616_c0cfdbfb-61e9-4316-a532-0dd2b52c0997_Press_Note_for_release_of_Sources_and_Methods_for_compilation_of_National_Accounts_Statistics.pdf"
+   }
+  ],
+  "unverified": true
+ }
+]

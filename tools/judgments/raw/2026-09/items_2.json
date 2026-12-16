@@ -1,0 +1,545 @@
+[
+ {
+  "id": "2309-cec",
+  "date": "2026-09-23",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Split verdict on referring challenge to CEC & Election Commissioners (Appointment) Act 2023 to Constitution Bench",
+  "issuer": "Supreme Court",
+  "bench": "Justices Dipankar Datta and Satish Chandra Sharma",
+  "status": "new",
+  "summary": "Justice Datta rejected the Union's reference request; Justice Sharma held a Constitution Bench is needed. Matter placed before the CJI to constitute a larger bench; judges suggested a permanent 5-judge bench. Validity of the 2023 Act is not decided.",
+  "figures": [
+   "PM, LoP, Union Cabinet Minister panel"
+  ],
+  "why": "Independence of the ECI; Anoop Baranwal (2023) put CJI on panel, replaced by 2023 Act.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Election Commission",
+    "Appointment process",
+    "Separation of powers"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "2023 Act panel: PM, LoP, Union Cabinet Minister",
+    "Question referred, not decided"
+   ],
+   "traps": [
+    "Not a ruling on validity"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Executive dominance of selection",
+    "Institutional independence"
+   ],
+   "way": [
+    "Neutral selection panel; timely Constitution Bench"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the 2023 Act, the selection committee for CEC does NOT include",
+    "opts": [
+     "Prime Minister",
+     "Leader of Opposition",
+     "Chief Justice of India",
+     "A Union Cabinet Minister"
+    ],
+    "ans": "C",
+    "exp": "The Act replaced the CJI with a minister."
+   }
+  ],
+  "angles": [
+   "Independence of the Election Commission after the 2023 Act."
+  ],
+  "src": [
+   {
+    "t": "SC Observer",
+    "u": "https://www.scobserver.in/reports/sc-delivers-split-verdict-sends-eci-appointments-law-challenge-to-larger-bench"
+   },
+   {
+    "t": "Bar and Bench",
+    "u": "https://www.barandbench.com/news/supreme-court-delivers-split-verdict-on-centres-demand-to-send-election-commissioner-appointment-case-to-larger-bench"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2309-pocso",
+  "date": "2026-09-23",
+  "cat": "SC judgment",
+  "subject": "Society",
+  "title": "R v. E (2026 INSC 1049): safeguards against misuse of POCSO in custody disputes",
+  "issuer": "Supreme Court",
+  "bench": "",
+  "status": "new",
+  "summary": "Court quashed a POCSO FIR against a father (CBI probe found allegations unreliable; abuse of process) and laid down safeguards for parent/household-member accused in matrimonial disputes, such as expert evaluation of the child. Not applicable to all POCSO cases. Decision date from one press summary.",
+  "figures": [
+   "2026 INSC 1049"
+  ],
+  "why": "Balances child protection with preventing misuse in custody battles.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "POCSO Act",
+    "Child rights",
+    "Family law"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Safeguards apply only when accused is parent/family member and matrimonial dispute exists"
+   ],
+   "traps": [
+    "Not a finding that complaints are usually false"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Child protection vs false accusations"
+   ],
+   "way": [
+    "Expert evaluation; early scrutiny"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "POCSO Act, 2012 protects children below the age of",
+    "opts": [
+     "14",
+     "16",
+     "18",
+     "21"
+    ],
+    "ans": "C",
+    "exp": "POCSO defines a child as below 18."
+   }
+  ],
+  "angles": [
+   "Safeguards against misuse of protective laws."
+  ],
+  "src": [
+   {
+    "t": "Verdictum",
+    "u": "https://www.verdictum.in/supreme-court/r-v-e-2026-insc-1049-safeguards-to-curb-misuse-of-child-abuse-laws-matrimonial-disputes-1622713"
+   },
+   {
+    "t": "LiveLaw",
+    "u": "https://www.livelaw.in/top-stories/supreme-court-lays-down-safeguards-to-prevent-misuse-of-pocso-act-in-child-custody-cases-quashes-false-fir-against-father-551637"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2309-adb",
+  "date": "2026-09-23",
+  "cat": "International report",
+  "subject": "Economy",
+  "title": "ADB Asian Development Outlook, September 2026: India growth 7.0% for FY2026-27",
+  "issuer": "Asian Development Bank",
+  "bench": "",
+  "status": "new",
+  "summary": "ADB raised India's growth forecast to 7.0% (from 6.6% in July) on strong Q1 growth of 7.8%, investment and services exports; South Asia 6.4%. Risks: West Asia tensions, El Nino. Date from news tag; sources differ on FY labelling.",
+  "figures": [
+   "7.0% (from 6.6%)",
+   "South Asia 6.4%"
+  ],
+  "why": "Multilateral growth outlook.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Growth outlook"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "ADO is published periodically by ADB"
+   ],
+   "traps": [
+    "FY labels differ (FY2026 vs FY27)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "External risks"
+   ],
+   "way": [
+    "Diversify exports"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Asian Development Outlook is published by",
+    "opts": [
+     "IMF",
+     "ADB",
+     "AIIB",
+     "World Bank"
+    ],
+    "ans": "B",
+    "exp": "ADB."
+   }
+  ],
+  "angles": [
+   "Growth outlook and risks."
+  ],
+  "src": [
+   {
+    "t": "ADB ADO Sept 2026",
+    "u": "https://www.adb.org/outlook/editions/september-2026"
+   },
+   {
+    "t": "ADB South Asia chapter",
+    "u": "https://www.adb.org/sites/default/files/publication/1174871/south-asia-ado-september-2026.pdf"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2409-schoolwash",
+  "date": "2026-09-24",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "WHO-UNICEF JMP: sanitation, water and hygiene in schools (India has 50 million children without school sanitation)",
+  "issuer": "WHO and UNICEF",
+  "bench": "",
+  "status": "new",
+  "summary": "Of 244 million children without school sanitation globally in 2025, about 50 million are in India (largest share); 12 million in India lack drinking water in schools. Release date uncertain: Hindu coverage dated 24 Sep, other sources 28 Sep.",
+  "figures": [
+   "50 million of 244 million",
+   "12 million lack water"
+  ],
+  "why": "Tracks SDG 6; Swachh Vidyalaya.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "SDG 6",
+    "Education infrastructure"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "JMP is joint WHO-UNICEF"
+   ],
+   "traps": [
+    "Release date conflict"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "School infrastructure"
+   ],
+   "way": [
+    "Targeted funding"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "JMP is a joint programme of",
+    "opts": [
+     "WHO and UNICEF",
+     "UNDP and FAO",
+     "ILO and WHO",
+     "UNESCO and UNICEF"
+    ],
+    "ans": "A",
+    "exp": "WHO/UNICEF JMP."
+   }
+  ],
+  "angles": [
+   "Sanitation in schools and learning."
+  ],
+  "src": [
+   {
+    "t": "Vision IAS (The Hindu)",
+    "u": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-09-24/the-hindu/society/five-crore-indian-children-still-lack-access-to-sanitation-service-in-their-schools-says-un-report"
+   },
+   {
+    "t": "The Environment",
+    "u": "https://www.theenvironment.in/2026/09/29/nearly-one-fifth-of-children-without-school-sanitation-services-are-in-india-who-unicef/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2509-rbibulletin",
+  "date": "2026-09-25",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "RBI Bulletin, September 2026",
+  "issuer": "Reserve Bank of India",
+  "bench": "",
+  "status": "new",
+  "summary": "State of the Economy article: GDP grew 7.8% in Q1 2026-27; private corporate capex projected Rs 3.2 lakh crore in 2026-27; articles on credit-deposit divergence and private corporate investment.",
+  "figures": [
+   "7.8% Q1 growth",
+   "Rs 3.2 lakh crore capex"
+  ],
+  "why": "Official read on growth and credit.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Monetary/credit trends"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Bulletin is monthly",
+    "Views are authors' not RBI's"
+   ],
+   "traps": [
+    "Not a policy statement"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Credit-deposit gap"
+   ],
+   "way": [
+    "Deposit mobilisation"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "RBI Bulletin views are",
+    "opts": [
+     "Official policy",
+     "Authors' views",
+     "MPC resolutions",
+     "Ministry views"
+    ],
+    "ans": "B",
+    "exp": "Articles carry a disclaimer."
+   }
+  ],
+  "angles": [
+   "Credit-deposit divergence."
+  ],
+  "src": [
+   {
+    "t": "RBI Bulletin",
+    "u": "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24516"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2509-ttdi",
+  "date": "2026-09-25",
+  "cat": "International report",
+  "subject": "Economy",
+  "title": "WEF Travel & Tourism Development Index 2026: India 31st of 110",
+  "issuer": "World Economic Forum",
+  "bench": "",
+  "status": "new",
+  "summary": "India rose to 31st of 110 economies (nine places per most sources); Japan first. Strengths: cultural and natural resources, price competitiveness. Date from Business Today piece dated 26 Sep.",
+  "figures": [
+   "31/110",
+   "Score 4.42/7 (one source)"
+  ],
+  "why": "Tourism competitiveness.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Tourism"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Measures enabling conditions, not arrivals"
+   ],
+   "traps": [
+    "Gain count differs (8 or 9)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Infrastructure gaps"
+   ],
+   "way": [
+    "Sustainable tourism"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "TTDI is published by",
+    "opts": [
+     "UNWTO",
+     "WEF",
+     "WTTC",
+     "UNESCO"
+    ],
+    "ans": "B",
+    "exp": "WEF."
+   }
+  ],
+  "angles": [
+   "Tourism competitiveness."
+  ],
+  "src": [
+   {
+    "t": "Business Today",
+    "u": "https://businesstoday.in/latest/world/story/india-jumps-9-spots-to-rank-31st-in-wef-travel-tourism-index-2026-japan-tops-list-557948-2026-09-26"
+   },
+   {
+    "t": "GKToday",
+    "u": "https://www.gktoday.in/india-ranks-31st-in-wef-travel-tourism-development-index-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2909-nsa",
+  "date": "2026-09-29",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Mulla Afroz v. Union of India: NSA detention quashed (Sambhal violence)",
+  "issuer": "Supreme Court",
+  "bench": "Justices Dipankar Datta and Sheel Nagu (per press reports)",
+  "status": "new",
+  "summary": "Court quashed NSA detention and set aside Allahabad HC order; confession alone cannot sustain preventive detention; Rs 10 lakh costs on UP government. Detention order dated 13 Oct 2025.",
+  "figures": [
+   "Rs 10 lakh costs",
+   "Order dated 13 Oct 2025"
+  ],
+  "why": "Reinforces limits on preventive detention (Art. 22).",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Preventive detention",
+    "Art. 21/22",
+    "NSA 1980"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "NSA 1980 allows detention up to 12 months",
+    "Art. 22(3)-(7) preventive detention safeguards"
+   ],
+   "traps": [
+    "Costs imposed on State"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Liberty vs public order"
+   ],
+   "way": [
+    "Application of mind; stricter scrutiny"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Preventive detention safeguards are in which Article?",
+    "opts": [
+     "Art 20",
+     "Art 21",
+     "Art 22",
+     "Art 23"
+    ],
+    "ans": "C",
+    "exp": "Art. 22 covers arrest and detention."
+   }
+  ],
+  "angles": [
+   "Preventive detention: misuse and judicial oversight."
+  ],
+  "src": [
+   {
+    "t": "Bar and Bench",
+    "u": "https://www.barandbench.com/news/litigation/sambhal-violence-supreme-court-quashes-nsa-detention-of-mulla-afroz-imposes-10-lakh-costs-on-up"
+   },
+   {
+    "t": "LiveLaw",
+    "u": "https://www.livelaw.in/top-stories/suprem-court-quashes-nsa-detention-of-sambhal-violence-accused-imposes-rs-10-lakh-cost-on-up-govt-552197"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2909-gii",
+  "date": "2026-09-29",
+  "cat": "International report",
+  "subject": "S&T",
+  "title": "WIPO Global Innovation Index 2026: India 38th of 139",
+  "issuer": "WIPO",
+  "bench": "",
+  "status": "new",
+  "summary": "India 38th of 139 (same as 2025); 1st among lower-middle-income economies and in Central & Southern Asia; 49th on inputs, 25th on outputs. WIPO press release dated 29 Sep 2026.",
+  "figures": [
+   "38/139",
+   "Inputs 49",
+   "Outputs 25"
+  ],
+  "why": "Innovation ecosystem benchmark.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Innovation"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "19th edition"
+   ],
+   "traps": [
+    "Rank unchanged"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "R&D spending"
+   ],
+   "way": [
+    "Raise R&D"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "GII is published by",
+    "opts": [
+     "WEF",
+     "WIPO",
+     "OECD",
+     "UNESCO"
+    ],
+    "ans": "B",
+    "exp": "WIPO."
+   }
+  ],
+  "angles": [
+   "Innovation ecosystem."
+  ],
+  "src": [
+   {
+    "t": "WIPO press release",
+    "u": "https://www.wipo.int/pressroom/en/articles/2026/article_0014.html"
+   },
+   {
+    "t": "WIPO India profile",
+    "u": "https://www.wipo.int/edocs/gii-ranking/2026/in.pdf"
+   }
+  ],
+  "unverified": false
+ }
+]
