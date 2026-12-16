@@ -1,5 +1,68 @@
 [
  {
+  "id": "2809-collegium",
+  "date": "2026-09-28",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "SC Collegium recommends three High Court Chief Justices for elevation to Supreme Court",
+  "issuer": "Supreme Court Collegium",
+  "bench": "",
+  "status": "new",
+  "summary": "Per the SC Observer September 2026 review (snippet only), the Collegium on 28 Sept recommended three judges for the Supreme Court, which would raise sitting strength to 37. Names and details not verified.",
+  "figures": [
+   "3 recommendations",
+   "sanctioned strength 34 plus; review says 37 on elevation (unverified)"
+  ],
+  "why": "Judicial appointments and the collegium system are recurring themes.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Judiciary: appointments, collegium"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Collegium: CJI plus four senior-most judges"
+   ],
+   "traps": [
+    "Collegium is not mentioned in the Constitution; evolved via Judges Cases"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Transparency vs independence in appointments"
+   ],
+   "way": [
+    "Reform of the memorandum of procedure"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The collegium system for appointing judges evolved through",
+    "opts": [
+     "A constitutional amendment",
+     "The Judges Cases",
+     "An Act of Parliament",
+     "A presidential order"
+    ],
+    "ans": "B",
+    "exp": "First, Second and Third Judges Cases."
+   }
+  ],
+  "angles": [
+   "Collegium vs NJAC debate."
+  ],
+  "src": [
+   {
+    "t": "SC Observer monthly review September 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-september-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
   "id": "3009-the",
   "date": "2026-09-30",
   "cat": "Other",
