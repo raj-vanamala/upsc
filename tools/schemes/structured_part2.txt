@@ -1,0 +1,286 @@
+
+# ECONOMY: AGRICULTURE AND ALLIED SECTORS
+
+### Prime Minister Dhan-Dhaanya Krishi Yojana (PM-DDKY)
+- **Scheme type:** Convergence programme (an umbrella that brings together existing schemes; it is not a stand-alone Central Sector or Centrally Sponsored Scheme).
+- **Timeline:** Announced in Union Budget 2025-26; Cabinet approved on 16 July 2025 for six years beginning 2025-26; launched on 11 October 2025. It completed its first year on 11 October 2026. Inspired by the Aspirational Districts Programme (ADP, 2018) and Aspirational Blocks Programme (ABP, 2023).
+- **Ministry and implementing agency:** Nodal ministry: Ministry of Agriculture and Farmers Welfare. Convergence of 36 Central schemes across 11 departments; district-level action plans are implemented by district authorities (a district committee under the District Collector; verify).
+- **Objective:** Improve agricultural productivity, promote crop diversification and sustainable farming, expand post-harvest storage at panchayat and block levels, strengthen irrigation, and improve access to short-term and long-term agricultural credit.
+- **Prelims and Mains points:**
+-- Financial outlay ₹24,000 crore a year for six years from FY 2025-26; intended reach about 1.7 crore farmers.
+-- 100 agricultural districts, chosen on low agricultural productivity, low cropping intensity and low agricultural credit disbursement; at least one district from every State.
+-- Progress is tracked through 121 indicators (74 output and 47 outcome indicators) linked to the converging schemes.
+-- ADP covers 112 districts and is multi-sectoral; PM-DDKY is agriculture-specific. ABP (launched 2023) extends the aspirational model to 500 blocks.
+- **PYQ link:** GS1 2018 "Core strategies for the transformation of aspirational districts: convergence, collaboration, competition". Rewrite that answer with PM-DDKY as the agriculture version.
+
+### PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)
+- **Scheme type:** Central Sector Scheme with Central Financial Assistance (verify the exact classification by component).
+- **Timeline:** Approved February 2019 and operational guidelines issued in July 2019. Originally to March 2022, extended to March 2026; MNRE later extended completion deadlines to 31 March 2027 for eligible projects, with separate earlier dates for Components B and C (reported as 30 September 2026; verify). A successor PM-KUSUM 2.0 was reported as under preparation (verify).
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy (MNRE). State nodal agencies and electricity distribution companies (DISCOMs) implement it.
+- **Objective:** Solarise agriculture, give farmers reliable day-time power and extra income, and reduce diesel and subsidised power use in irrigation.
+- **Prelims and Mains points:**
+-- Three components: A, 10,000 MW of decentralised ground-mounted grid-connected solar power plants (up to 2 MW each); B, 20 lakh stand-alone solar pumps; C, solarisation of 15 lakh grid-connected agriculture pumps (including feeder-level solarisation).
+-- Overall target 34,800 MW of solar capacity with about ₹34,422 crore of central support (verify).
+-- Farmers can sell surplus power to DISCOMs, which turns the pump into an income source (energy security, urja daata).
+-- Concern: financing, land and DISCOM finances slowed uptake, hence repeated deadline extensions.
+- **PYQ link:** GS3 2016 renewable energy status and targets; GS3 2020 solar initiatives.
+
+### Kisan Credit Card (KCC)
+- **Scheme type:** Credit product of banks; interest support comes through the Modified Interest Subvention Scheme (a Central Sector Scheme).
+- **Timeline:** Introduced in August 1998 on the basis of a model scheme by NABARD and the RBI. Extended to fisheries and animal husbandry farmers in 2018-19 and 2019.
+- **Ministry and implementing agency:** Ministry of Agriculture and Farmers Welfare with the Ministry of Finance. Issued by commercial banks, regional rural banks and cooperative banks; NABARD provides refinance.
+- **Objective:** Give farmers timely and adequate short-term credit for crops and allied needs at a low interest rate.
+- **Prelims and Mains points:**
+-- Under the interest subvention scheme the effective interest for prompt payers is about 4 percent a year (2 percent subvention plus 3 percent prompt repayment incentive on loans up to ₹3 lakh); the loan limit under the subvention was raised to ₹5 lakh in Budget 2025 (verify).
+-- KCC covers crop production, post-harvest expenses, produce marketing loans, consumption needs and working capital for allied activities.
+-- Digital KCC pilots exist for simpler access (verify).
+- **PYQ link:** Prelims 2020 asked the purposes of KCC credit (which of the listed uses are covered).
+
+### Pradhan Mantri Matsya Sampada Yojana (PMMSY)
+- **Scheme type:** Umbrella scheme with Central Sector and Centrally Sponsored components.
+- **Timeline:** Launched on 10 September 2020. Original period 2020-21 to 2024-25, outlay about ₹20,050 crore; extended to 2025-26, and PIB mentions continuation in 2026-27 with a Budget allocation of ₹2,500 crore (verify whether a new 2026-31 approval exists). It completed six years on 10 September 2026; projects worth about ₹21,395 crore had been approved by 11 August 2026 (secondary report).
+- **Ministry and implementing agency:** Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying. States and UTs, fisheries institutions and the National Fisheries Development Board (NFDB) implement it.
+- **Objective:** A "Blue Revolution" push: raise fish production, double fisheries exports, raise incomes and employment, and modernise the value chain.
+- **Prelims and Mains points:**
+-- Original targets: fish production of 22 million tonnes by 2024-25, exports of about ₹1 lakh crore and about 55 lakh jobs (verify).
+-- Linked to the Fisheries and Aquaculture Infrastructure Development Fund (FIDF, 2018-19).
+-- Mains angle: marine versus inland fisheries, fisher livelihoods, climate stress on fish stocks and ports and harbours.
+- **PYQ link:** none direct. Pre 2026 asked Matsya-6000 (Deep Ocean Mission), which is a different programme.
+
+### Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (PM-MKSSY)
+- **Scheme type:** Central Sector sub-scheme under PMMSY.
+- **Timeline:** Approved February 2024 for four years, 2023-24 to 2026-27, with an outlay of about ₹6,000 crore including multilateral funding (verify).
+- **Ministry and implementing agency:** Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying.
+- **Objective:** Formalise the unorganised fisheries sector, ease access to institutional credit and insurance and improve value-chain efficiency.
+- **Prelims and Mains points:**
+-- Builds the National Fisheries Digital Platform to register fishers and fish workers (workforce formalisation).
+-- Incentives for aquaculture insurance and for micro and small enterprises in the fisheries value chain (verify).
+- **PYQ link:** none found.
+
+### WINDS and YES-TECH (agricultural weather and yield technology)
+- **Scheme type:** Initiatives (data and technology programmes), not stand-alone budget schemes.
+- **Timeline:** The WINDS portal (Weather Information Network and Data System) was launched on 21 July 2023; YES-TECH was introduced in 2023.
+- **Ministry and implementing agency:** Ministry of Agriculture and Farmers Welfare.
+- **Objective:** WINDS builds a large network of Automatic Weather Stations (AWS) and Automatic Rain Gauges (ARG) for long-term, localised weather data. YES-TECH (Yield Estimation System Based on Technology) uses remote sensing for objective crop-yield estimation under PMFBY.
+- **Prelims and Mains points:**
+-- Hyper-local observations help sowing and harvesting decisions, irrigation scheduling, pest and disease management, crop-loss assessment and weather-based advisories.
+-- YES-TECH cuts disputes about crop-cutting experiments under the Pradhan Mantri Fasal Bima Yojana (PMFBY).
+- **PYQ link:** none direct.
+
+# ECONOMY: ENERGY, CLIMATE AND MOBILITY
+
+### GOBARdhan (National Unified Scheme for Compressed Biogas)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 6 August 2026 for FY 2026-27 to FY 2035-36 with an outlay of ₹23,731 crore. Earlier: GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan) began in 2018 under the Swachh Bharat Mission (Jal Shakti Ministry), and SATAT (2018) promoted compressed biogas (CBG) in the petroleum sector (verify).
+- **Ministry and implementing agency:** Ministry of Petroleum and Natural Gas (nodal). City gas distribution (CGD) entities buy CBG; implementing agency details are in the scheme guidelines (verify).
+- **Objective:** Speed up CBG production in India by nearly ten times (to about 5 MMSCMD) with a long-term framework that gives investors and lenders more certainty.
+- **Prelims and Mains points:**
+-- CBG blending obligation for CGDs: 3 percent in FY 2026-27, 4 percent in FY 2027-28 and 5 percent from FY 2028-29 onwards.
+-- Greenfield CBG projects reportedly get capital assistance of up to ₹2 crore per tonne per day of capacity (single source; verify).
+-- Benefits: waste to energy, farm residue use (stubble), fertiliser from fermented organic manure, rural income.
+- **PYQ link:** none direct; thematic link to Prelims questions on biofuels and National Policy on Biofuels.
+
+### National Green Hydrogen Mission (NGHM)
+- **Scheme type:** Mission (Central Sector financing).
+- **Timeline:** Union Cabinet approved on 4 January 2023 with an initial outlay of ₹19,744 crore; targets set for 2030.
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy. The SIGHT programme is implemented through the Solar Energy Corporation of India Limited (SECI).
+- **Objective:** Make India a global hub for the production, use and export of green hydrogen and its derivatives.
+- **Prelims and Mains points:**
+-- 2030 targets: at least 5 million metric tonnes (MMT) a year of green hydrogen production capacity and about 125 GW of associated renewable energy capacity.
+-- Strategic Interventions for Green Hydrogen Transition (SIGHT): Component I incentives for domestic manufacturing of electrolysers; Component II incentives for green hydrogen production, including green ammonia.
+-- Green Hydrogen Hubs: port-based hubs identified around Kandla (Deendayal Port), Paradip and Tuticorin (V.O. Chidambaranar Port).
+-- Hydrogen transport: the Petroleum and Natural Gas Regulatory Board (PNGRB) has examined a roadmap for transporting hydrogen.
+-- Green hydrogen is made from renewable electricity by electrolysis of water; the electrolyser splits water into hydrogen at the cathode and oxygen at the anode.
+-- Colour classification: Green (renewable electricity, electrolysis); Grey (natural gas by steam methane reforming without carbon capture); Brown or Black (coal); Blue (fossil fuels with carbon capture and storage, residual emissions may remain); Turquoise (methane pyrolysis, producing solid carbon); Pink (nuclear electricity).
+-- Uses: fertiliser, refining, iron and steel, shipping and heavy transport where direct electrification is hard.
+- **PYQ link:** Prelims 2026 asked statements on green hydrogen and gave "natural gas reforming with CCS" (that is blue hydrogen) as a wrong definition. Learn the colour table.
+
+### Green Energy Corridor Phase-III (GEC-III)
+- **Scheme type:** Central Sector Scheme with Central Financial Assistance (CFA).
+- **Timeline:** Cabinet approved on 30 September or 1 October 2026 (reports differ; verify). Implementation by FY 2032-33. Earlier phases: GEC-I and GEC-II (verify years).
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy (MNRE) administers the programme and gives CFA. State Transmission Utilities (STUs) are the overall implementing agencies.
+- **Objective:** Strengthen intra-State transmission so that renewable energy can be evacuated and used across States and UTs.
+- **Prelims and Mains points:**
+-- Total outlay ₹1,86,405 crore: ₹1,36,378 crore for intra-State transmission system (InSTS) and ₹50,000 crore for 50 GWh of Battery Energy Storage Systems (BESS). Total Central Financial Support ₹54,082 crore.
+-- Two transmission layers: Inter-State (ISTS) and Intra-State (InSTS); GEC-III focuses on InSTS.
+-- Renewable-energy evacuation: the strengthened network will evacuate up to 135 GW of renewable energy.
+-- The 50 GWh BESS can be installed at renewable generator sites or other strategic locations.
+-- Greenfield InSTS projects are built through tariff-based competitive bidding; brownfield upgrades on a cost-plus basis (reported).
+- **PYQ link:** none found; thematic with renewable-energy and energy-transition questions.
+
+### Viability Gap Funding (VGF) Scheme for Grid-Scale Energy Storage Systems
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 4 November 2026 for FY 2026-27 to FY 2030-31 with Central support of ₹14,500 crore. Earlier VGF schemes (2023 and 2025) supported about 43.8 GWh of BESS with about ₹9,160 crore (secondary report).
+- **Ministry and implementing agency:** Ministry of Power. Capacity is allocated through tariff-based competitive bidding.
+- **Objective:** Add 92 GWh of grid-scale storage to support renewable integration, peak demand and grid stability.
+- **Prelims and Mains points:**
+-- 92 GWh is divided across three technology baskets: pumped storage, 60 GWh from hydro pumped storage plants (PSPs); batteries, 30 GWh from battery energy storage systems (BESS); other technologies, 2 GWh from alternative storage technologies.
+-- Eligible entities: power distribution utilities can receive VGF for BESS and PSP projects; public and private entities for other technologies.
+-- BESS projects must meet a minimum Domestic Content Requirement (DCR) of 40 percent.
+-- Expected investment about ₹97,600 crore; the projected storage need is about 411 GWh by 2031-32 (reported).
+-- Viability gap funding means a capital grant that makes a commercially unviable but socially desirable project viable.
+- **PYQ link:** none direct; thematic with energy-security and renewable-intermittency questions.
+
+### PM Surya Ghar: Muft Bijli Yojana
+- **Scheme type:** Central Sector Scheme (Central Financial Assistance for rooftop solar).
+- **Timeline:** Launched in February 2024 (13 February 2024) with an outlay of ₹75,021 crore, targeting one crore households by FY 2026-27. Earlier: the Rooftop Solar Programme Phase II (2019). Status in your records: about 50 lakh households by August 2026 (reported 4 August 2026), so the pace must roughly double to meet March 2027.
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy (MNRE). DISCOMs, State nodal agencies and a national portal implement it; subsidy goes directly to household bank accounts.
+- **Objective:** Install rooftop solar in one crore residential households to cut power bills, give up to 300 units of free electricity a month and raise renewable capacity.
+- **Prelims and Mains points:**
+-- Subsidy: ₹30,000 per kW up to 2 kW and ₹18,000 for the third kW, with a cap of ₹78,000 per household (verify).
+-- Concessional loans from banks are available for the rest of the cost.
+-- Scheme also promotes model solar villages and local manufacturing, jobs and skilled installers.
+- **PYQ link:** Prelims 2025 asked statements on PM Surya Ghar (targets and nodal ministry).
+
+### National PNG Drive 3.0
+- **Scheme type:** Campaign (not a budget scheme).
+- **Timeline:** Launched on 1 October 2026 at the 20th foundation day of PNGRB and runs until 31 March 2027. It follows PNG Drive 2.0 (January to June 2026), which added about 12.10 lakh connections.
+- **Ministry and implementing agency:** Ministry of Petroleum and Natural Gas with the Petroleum and Natural Gas Regulatory Board (PNGRB) and city gas distribution entities and oil marketing companies.
+- **Objective:** Move households from LPG to piped natural gas (PNG) and raise the share of natural gas in India's energy mix.
+- **Prelims and Mains points:**
+-- Target about 50 lakh new domestic PNG connections plus conversion of about 40 lakh connections into active users (figures differ slightly across reports; verify).
+-- Incentive: extra 200 SCM of cheaper Administered Price Mechanism (APM) gas to CGD companies.
+-- PNGRB was set up under the PNGRB Act, 2006 (it completed 20 years in 2026).
+-- India's target is 15 percent share of natural gas in the energy mix by 2030.
+- **PYQ link:** none direct; use in GS3 energy answers. LPG and DBT: Mains GS3 2015 (DBT replacing price subsidy).
+
+### Mission Mausam
+- **Scheme type:** Mission (Central Sector; verify).
+- **Timeline:** Cabinet approved on 11 September 2024 with an outlay of ₹2,000 crore over two years (so the first phase was to run to about 2025-26; check for continuation).
+- **Ministry and implementing agency:** Ministry of Earth Sciences (MoES). Lead institutions: India Meteorological Department (IMD), Indian Institute of Tropical Meteorology (IITM) in Pune and National Centre for Medium-Range Weather Forecasting (NCMRWF) in Noida.
+- **Objective:** Strengthen weather and climate observation, modelling, forecasting and service delivery, and make India a "weather-ready, climate-smart" nation.
+- **Prelims and Mains points:**
+-- IMD, established in 1875, is India's national meteorological service, headquartered in New Delhi and functioning under MoES.
+-- Features include more Doppler weather radars and observation systems and AI/ML in forecasting (verify).
+-- Mains angle: disaster preparedness, agriculture advisories, climate adaptation.
+- **PYQ link:** GS2 2015 asked "Project Mausam" as a foreign-policy initiative; the 2024 mission is a different programme, a possible trap.
+
+# ECONOMY: INFRASTRUCTURE, LOGISTICS, URBAN, HERITAGE AND NORTH-EAST
+
+### Sagarmala 2.0
+- **Scheme type:** Central Sector Scheme (successor to the Sagarmala Programme).
+- **Timeline:** Cabinet approved on 9 December 2026 with a budgetary allocation of about ₹8,872.85 crore for FY 2026-27 to FY 2035-36. Earlier: the Sagarmala Programme was approved in March 2015 and launched on 25 July 2015; the Sagarmala Development Company Ltd was set up in 2016 (verify).
+- **Ministry and implementing agency:** Ministry of Ports, Shipping and Waterways. Financial assistance goes to State Governments, Union Territories, Major Ports and other Government agencies.
+- **Objective:** Port-led economic development aligned with Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047.
+- **Prelims and Mains points:**
+-- Five pillars: Port-led Development (multimodal and last-mile connectivity), Port Modernization, Port Connectivity, Island Development, Coastal Community Development and Coastal Shipping.
+-- Projects are selected in challenge mode. Assistance up to 50 percent of project cost; island development projects up to 100 percent.
+-- Expected impact: 18 island development projects in Andaman and Nicobar and Lakshadweep; about 160 MTPA added port capacity; 5 port-linked industrial clusters in convergence with BHAVYA and City Economic Region schemes; road and rail connectivity within Major Ports; 5 RoRo/RoPax projects; a Maritime Research Institute at the National Maritime Heritage Complex, Lothal; benefit to 35,000 to 50,000 fishermen from fishing harbours.
+- **PYQ link:** Prelims 2026 asked statements on the Sagarmala Programme (port-led growth, cost-effective logistics). This is the top Prelims scheme in your list.
+
+### Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U 2.0)
+- **Scheme type:** Centrally Sponsored Scheme for most verticals (the Interest Subsidy Scheme is a Central Sector component; verify).
+- **Timeline:** Launched in September 2024 to assist one crore additional urban families; the period is five years to 2029 (verify). Earlier: PMAY-Urban (2015, Housing for All by 2022, extended to December 2024).
+- **Ministry and implementing agency:** Ministry of Housing and Urban Affairs. States, Union Territories and urban local bodies implement; primary lending institutions (banks, housing finance companies) for subsidy.
+- **Objective:** Give financial assistance to 1 crore urban poor and middle-class families to construct or purchase a pucca house.
+- **Prelims and Mains points:**
+-- Assistance of up to ₹2.50 lakh to eligible EWS, LIG and MIG families with annual household income of up to ₹9 lakh.
+-- Four verticals: Beneficiary Led Construction (BLC), Affordable Housing in Partnership (AHP), Affordable Rental Housing (ARH) and Interest Subsidy Scheme (ISS).
+-- Mains angle: urban land cost, informal settlements, rental housing and the link with Smart Cities and AMRUT.
+- **PYQ link:** none direct in Prelims; GS1 and GS3 ask about urban housing and slums.
+
+### Postal Operations Scheme
+- **Scheme type:** Central Sector Scheme (continuation).
+- **Timeline:** Cabinet approved continuation on 25 November 2026 with an outlay of ₹1,141 crore for FY 2026-27 to FY 2030-31 (the 16th Finance Commission cycle). It continues the scheme of the earlier cycle.
+- **Ministry and implementing agency:** Department of Posts, Ministry of Communications.
+- **Objective:** Strengthen postal infrastructure and operational efficiency and support growing needs of logistics, e-commerce and digital service delivery across the country.
+- **Prelims and Mains points:**
+-- Reported to have six sub-schemes, including marketing and quality of service and philately operations (verify the split).
+-- India Post Payments Bank and rural connectivity are part of the wider modernisation story.
+- **PYQ link:** none found.
+
+### Estates Management Scheme for the Department of Posts
+- **Scheme type:** Central Sector Scheme (continuation).
+- **Timeline:** Cabinet approved on 25 November 2026 with an outlay of ₹1,491 crore over FY 2026-27 to FY 2030-31.
+- **Ministry and implementing agency:** Department of Posts, Ministry of Communications.
+- **Objective:** Comprehensively transform and modernise the estates infrastructure of the Department of Posts.
+- **Prelims and Mains points:**
+-- Reported uses: 190 new buildings, revamping 50 old buildings, upgrading 5,050 post offices, preserving 20 heritage buildings and ₹357.5 crore to revamp 150 high-demand postal residential colonies (verify; from one report).
+- **PYQ link:** none found.
+
+### National Policy for Heritage Public-Private Partnerships (Heritage PPP)
+- **Scheme type:** Policy (not a budget scheme).
+- **Timeline:** Approved by the Union Cabinet on 9 December 2026. Private investment is to be mobilised over three years; concession periods of 15 years.
+- **Ministry and implementing agency:** Ministry of Culture, with the Archaeological Survey of India (ASI) responsible for centrally protected monuments (verify).
+- **Objective:** Draw private investment and expertise into visitor facilities at centrally protected monuments while the government keeps control of conservation and regulation.
+- **Prelims and Mains points:**
+-- India has more than 3,600 Centrally Protected Monuments and archaeological sites, 45 UNESCO World Heritage Sites, over 1 crore performing artists and over 650 GI-tagged crafts and food products.
+-- Only 144 Centrally Protected Monuments are currently ticketed; the policy aims to raise this to 500 in phases.
+-- Aims to mobilise about ₹10,000 crore in private investment over three years using revenue from tickets and commercial amenities; Viability Gap Funding may be considered where required.
+-- Mains angle: balance commercialisation and conservation (Ancient Monuments and Archaeological Sites and Remains Act, 1958; community access).
+- **PYQ link:** none direct; GS1 art and culture and heritage conservation questions.
+
+### PM-DevINE 2.0 (Prime Minister's Development Initiative for North East Region 2.0)
+- **Scheme type:** Central Sector Scheme (100 percent centrally funded).
+- **Timeline:** Cabinet approved on 9 December 2026 for FY 2026-27 to FY 2030-31. PM-DevINE was announced in Budget 2022-23 and approved in 2022; NESIDS was launched around 2017-18 with the Other than Road Infrastructure (OTRI) part added later (verify).
+- **Ministry and implementing agency:** Ministry of Development of North Eastern Region (MDoNER).
+- **Objective:** Fund infrastructure, social development projects and livelihood activities in the North East and amalgamate overlapping schemes.
+- **Prelims and Mains points:**
+-- PM-DevINE, North East Special Infrastructure Development Scheme (NESIDS) - Roads and NESIDS - Other than Road Infrastructure (OTRI) are amalgamated as PM-DevINE 2.0.
+-- All three continue as 100 percent centrally funded schemes with ₹20,000 crore initial outlay for FY 2026-27 to FY 2030-31, including committed liabilities of about ₹10,000 crore from the 14th and 15th Finance Commission periods. Some reports mention a wider ₹30,000 crore MDoNER package (verify).
+- **PYQ link:** none direct; North-East development appears in GS1 and GS2 as a theme.
+
+# ECONOMY: FINANCIAL INCLUSION AND SOCIAL SECURITY
+
+### Pradhan Mantri Jan Dhan Yojana (PMJDY)
+- **Scheme type:** National Mission for Financial Inclusion (banking mission; not a budget-line Central Sector or CSS).
+- **Timeline:** Announced on 15 August 2014 and launched on 28 August 2014. Extended without an end date from August 2018, with changes in benefits.
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Banks (public sector, RRBs, private) and Business Correspondents implement; RuPay cards through NPCI.
+- **Objective:** Universal access to banking services: a basic savings account, credit, remittance, insurance and pension for every household.
+- **Prelims and Mains points:**
+-- Zero-balance basic savings account, RuPay debit card with accident insurance (₹2 lakh for accounts opened after 28 August 2018), overdraft facility (up to ₹10,000 after 2018) and direct benefit transfer (DBT) enablement.
+-- Foundation for the JAM trinity (Jan Dhan, Aadhaar, Mobile).
+-- Mains angle: dormant accounts, financial literacy, digital divide and last-mile banking.
+- **PYQ link:** Prelims 2015 "PMJDY has been launched for..." and Mains GS3 2016 "PMJDY is necessary for bringing unbanked into the institutional finance fold. Do you agree?". Also GS3 2015 DBT subsidy question.
+
+### Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)
+- **Scheme type:** Government-backed insurance scheme (premium paid by the subscriber, no budget subsidy).
+- **Timeline:** Launched on 9 May 2015. Premium revised to ₹436 a year in June 2022 (earlier ₹330).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Life Insurance Corporation and other life insurers through banks; premium auto-debited from the bank account.
+- **Objective:** Low-cost life insurance for the poor and unorganised.
+- **Prelims and Mains points:**
+-- Age 18 to 50; life cover of ₹2 lakh on death from any cause; annual renewable; cover up to age 55.
+-- Often asked together with PMSBY: PMJJBY is life (₹436, death any cause), PMSBY is accident (₹20).
+- **PYQ link:** none direct in Prelims; use under financial inclusion answers.
+
+### Pradhan Mantri Suraksha Bima Yojana (PMSBY)
+- **Scheme type:** Government-backed accident insurance scheme.
+- **Timeline:** Launched on 9 May 2015. Premium revised to ₹20 a year in June 2022 (earlier ₹12).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). General and public sector insurance companies through banks.
+- **Objective:** Affordable accident insurance cover.
+- **Prelims and Mains points:**
+-- Age 18 to 70; ₹2 lakh on accidental death or total permanent disability and ₹1 lakh on partial permanent disability; annual renewable.
+- **PYQ link:** none direct.
+
+### Atal Pension Yojana (APY)
+- **Scheme type:** Government-backed contributory pension scheme (managed by PFRDA).
+- **Timeline:** Launched on 9 May 2015 and made operational from 1 June 2015. Since 1 October 2022 income-tax payers are not eligible.
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services); Pension Fund Regulatory and Development Authority (PFRDA) runs the scheme through banks and post offices.
+- **Objective:** Give a guaranteed minimum pension to unorganised sector workers.
+- **Prelims and Mains points:**
+-- Age 18 to 40; fixed pension of ₹1,000 to ₹5,000 a month from age 60, depending on contribution.
+-- The Government co-contributed 50 percent (up to ₹1,000 a year) for five years to those who joined by 31 March 2016, who were not in a statutory social security scheme and who were not income-tax payers; the co-contribution is no longer available for new joiners.
+-- Learn APY and PM-SYM side by side; examiners swap the numbers.
+- **PYQ link:** Prelims 2016 asked Atal Pension statements.
+
+### Pradhan Mantri Shram Yogi Maandhan (PM-SYM)
+- **Scheme type:** Central Sector Scheme (voluntary contributory pension).
+- **Timeline:** Launched in 2019 (February 2019 announcement, operational from March 2019).
+- **Ministry and implementing agency:** Ministry of Labour and Employment; Life Insurance Corporation of India (LIC) manages the pension fund; Common Services Centres (CSC) enrol workers.
+- **Objective:** Old-age security for unorganised workers.
+- **Prelims and Mains points:**
+-- Age 18 to 40; monthly income up to ₹15,000; assured pension of ₹3,000 a month after age 60; 50:50 contribution by the worker and the Government.
+-- Not for members of EPFO, ESIC or NPS.
+-- Contrast with APY: APY is run by PFRDA and offers ₹1,000 to ₹5,000, with no 50:50 sharing for new joiners.
+- **PYQ link:** Prelims 2024 asked PM-SYM (age 18-40, ₹3,000 a month at 60, income up to ₹15,000, 50:50 contribution, not for EPFO, ESIC or NPS members).
+
+### Pradhan Mantri Viksit Bharat Rozgar Yojana (PMVBRY, Employment Linked Incentive)
+- **Scheme type:** Central Sector Scheme (employment-linked incentive).
+- **Timeline:** Cabinet approved on 1 July 2025; effective from 1 August 2025, for jobs created from 1 August 2025 to 31 July 2027 (two-year registration window). Outlay ₹99,446 crore.
+- **Ministry and implementing agency:** Ministry of Labour and Employment; implemented through the Employees' Provident Fund Organisation (EPFO) and its portal.
+- **Objective:** Create jobs (target more than 3.5 crore over two years), formalise the workforce through EPFO enrolment and support employers for additional hiring.
+- **Prelims and Mains points:**
+-- Part A supports first-time employees (incentive of up to ₹15,000 in instalments) and Part B supports employers for additional employees (up to ₹3,000 a month per additional employee for two years, longer for manufacturing) (verify the Part A and B details).
+-- Payments go to PAN-linked accounts (employers) and Aadhaar-linked accounts (employees).
+-- Mains angle: formalisation and job quality; compare with the earlier Aatmanirbhar Bharat Rozgar Yojana (ABRY, 2020).
+- **PYQ link:** GS3 employment questions (PLFS data) and Essay themes on youth unemployment.

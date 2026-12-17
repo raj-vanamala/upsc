@@ -1,0 +1,727 @@
+# SCHEMES: STRUCTURED, SUBJECT AND SCHEME WISE (added 17 Dec 2026)
+
+### How to read this section
+- **Order of points for every scheme:** 1) Scheme type, 2) Timeline (initiated, period, earlier version if it is a continuation), 3) Ministry and implementing agency, 4) Objective, 5) Prelims and Mains points, 6) PYQ link.
+- **Sources:** your own notes are kept as written. Launch dates, outlays, ministries and 2025-26 Cabinet decisions were checked on the web (PIB, PMIndia, DD News and news reports, Nov-Dec 2026). Anything I could not confirm is tagged (verify). Older background facts come from my own knowledge and are also tagged (verify) where I am not sure.
+- **Scheme types:** Central Sector Scheme (CS) = 100 percent funded by the Centre and implemented by the Centre or its agencies. Centrally Sponsored Scheme (CSS) = funded by Centre and States in a sharing pattern, implemented by States. A policy, strategy, mission or campaign is not a budget scheme, so it is labelled as such.
+- **Finance Commission cycle:** most 2026-27 to 2030-31 approvals are the continuation of schemes for the 16th Finance Commission cycle, which starts on 1 April 2026.
+- **Duplicates merged:** ULLAS and DAY-NRLM appeared twice in your notes and are merged into one entry each; Lakhpati Didi sits under DAY-NRLM.
+
+# ECONOMY: INDUSTRY, MANUFACTURING AND CRITICAL MINERALS
+
+### PLI Scheme for Promoting Domestic Manufacturing of Medical Devices 2.0
+- **Scheme type:** Central Sector Scheme (production-linked incentive).
+- **Timeline:** Original PLI scheme for medical devices was approved in March 2020 (outlay about ₹3,420 crore, 2020-21 to 2027-28). PLI-MD 2.0 reopens and extends it up to FY 2035-36, with fresh applications invited in November 2026 and a reported extra outlay of about ₹2,700 crore (verify). Maximum gestation period 3 years and performance period 5 years.
+- **Ministry and implementing agency:** Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers. A Project Management Agency handles applications and disbursal (name of the agency: verify).
+- **Objective:** Reduce import dependence in medical devices, build domestic capacity in consumables, components and high-end equipment, and attract investment.
+- **Prelims and Mains points:**
+-- Four target segments: TS1 consumables, disposables and implants; TS2 critical components; TS3 high-end devices in nascent domestic manufacturing; TS4 high-end devices where only assembly operations exist in India.
+-- Minimum investment: for TS1, TS3 and TS4, applicants with average annual turnover below ₹150 crore in the last 3 years must invest at least ₹50 crore; those with ₹150 crore or more face no prescribed minimum. TS2 has no prescribed minimum.
+-- For TS4 the ₹50 crore is meant to achieve substantial value-chain integration and a new greenfield facility is not required. Greenfield investment is required under TS1, TS2 and TS3.
+-- PLI logic: incentive on incremental sales over a base year, which rewards scale and cuts the cost disadvantage against imports.
+- **PYQ link:** Mains GS3 2025 "Rationale of PLI, achievements, and how to improve it"; Prelims 2023 tagged PLI in the Groups tab. Answer frame: rationale (cost disadvantage, scale, supply-chain shift), achievements, gaps, reforms.
+
+### PM E-DRIVE Scheme (PM Electric Drive Revolution in Innovative Vehicle Enhancement)
+- **Scheme type:** Central Sector Scheme (verify the budget classification).
+- **Timeline:** Launched in September 2024. Originally notified for two years (to March 2026) and now extended to 31 March 2028. Earlier schemes it follows: FAME India Phase I (2015) and FAME II (2019), plus the short Electric Mobility Promotion Scheme 2024 (verify).
+- **Ministry and implementing agency:** Ministry of Heavy Industries (MHI). Support is disbursed to manufacturers and buyers through a digital portal; charging-infrastructure and testing-agency components run through MHI-approved agencies (verify).
+- **Objective:** Accelerate EV adoption, expand public charging infrastructure and strengthen the domestic EV manufacturing ecosystem.
+- **Prelims and Mains points:**
+-- Pan-India scheme with a total outlay of ₹11,900 crore.
+-- Covers e-2 Wheelers, e-3 Wheelers (including registered e-rickshaws, e-carts and L5), e-Ambulances, e-Trucks, e-Buses, charging infrastructure and upgrading of testing agencies.
+-- Registered e-2Ws get ₹2,500 per kWh, capped at ₹5,000 per vehicle, for vehicles priced up to ₹1.5 lakh ex-factory. Fund allocation ₹2,767 crore, aiming to support 45.79 lakh plus e-2Ws.
+-- The registered e-3W (L5) target sales were achieved and that segment closed on 26 December 2025. Support for e-3Ws (e-rickshaws and e-carts) continues until March 2028.
+-- Mains angle: EV transition needs charging density, battery supply chain (critical minerals), grid readiness and local manufacturing, not only demand incentives.
+- **PYQ link:** none direct. Use in GS3 energy, transport and environment answers; compare with FAME.
+
+### Container Manufacturing Promotion Scheme (Container Manufacturing Scheme)
+- **Scheme type:** Central Sector Scheme (verify).
+- **Timeline:** Announced in Union Budget 2026-27; Cabinet approval reported on 28 October 2026 (verify the exact date). Support runs up to FY 2039-40 (about three years to set up plants and ten years of production support). Earlier idea: a PLI for container manufacturing was discussed in 2022 but not rolled out.
+- **Ministry and implementing agency:** Ministry of Ports, Shipping and Waterways. The scheme guidelines name the operating agency (verify).
+- **Objective:** Build domestic container manufacturing capacity (about ten-fold, up to 7.5 lakh TEUs a year), cut import dependence on a few countries and reduce logistics costs.
+- **Prelims and Mains points:**
+-- Total outlay about ₹10,000 crore, with three main components.
+-- Interest Subvention Assistance (ISA): ₹859 crore, 3 percent a year on eligible term loans for greenfield container plants and brownfield expansion.
+-- Operational Expenditure Assistance (OEA): ₹8,891 crore, for containers made to global shipping standards and sold by eligible manufacturers, to bridge the cost gap.
+-- Testing and certification assistance: ₹150 crore for common facilities such as dynamic longitudinal impact testing.
+-- Facilities must be commissioned within three years of in-principle approval and meet global container standards.
+-- Fits with Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047.
+- **PYQ link:** none direct; use in GS3 infrastructure, trade and shipping answers with Sagarmala.
+
+### Critical Minerals Capex Scheme (Capex Support Scheme to Promote Critical Mineral Processing)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Approved by the Cabinet in early November 2026. Runs FY 2026-27 to FY 2030-31. It builds on the National Critical Mineral Mission (Cabinet January 2025, outlay ₹34,300 crore over seven years) and a separate ₹1,500 crore recycling incentive scheme approved in 2025 (verify date).
+- **Ministry and implementing agency:** Ministry of Mines. Beneficiaries are chosen by least-cost bidding (the bidder asking for the lowest capex support) and incentives are paid in tranches.
+- **Objective:** Create domestic processing capacity for lithium and nickel (cobalt as a by-product) so that India depends less on imported refined intermediates.
+- **Prelims and Mains points:**
+-- Total outlay ₹2,814 crore. Capital subsidy of 30 percent of eligible investment.
+-- Four processing plants: two lithium plants (each at least 30,000 tonnes) and two nickel plants (each at least 50,000 tonnes).
+-- Maximum support: ₹500 crore per beneficiary for lithium and ₹900 crore for nickel.
+-- Cobalt is recovered as a by-product of nickel processing.
+-- Mains angle: mining is only the first step; processing and refining are where import dependence and strategic risk sit (China dominates refining).
+- **PYQ link:** Prelims 2026 asked about rare earth elements and critical minerals; GS3 2025 asked about mining and environment. Expect "list of critical minerals", "rare earths vs critical minerals" and the National Critical Mineral Mission.
+
+### BHAVYA Rasayan Scheme (Bharat Audyogik Vikas Yojana Rasayan)
+- **Scheme type:** Central Sector Scheme (verify).
+- **Timeline:** Announced in Union Budget 2026-27; Cabinet approved on 24 July 2026. Five years, up to FY 2030-31.
+- **Ministry and implementing agency:** Ministry of Chemicals and Fertilizers (Department of Chemicals and Petrochemicals). States and industry are invited to set up the parks (implementing vehicle: verify).
+- **Objective:** Set up dedicated chemical parks to draw domestic and foreign investment, expand exports, reduce import dependence and deepen India's place in global value chains.
+- **Prelims and Mains points:**
+-- Outlay ₹3,030 crore for three mega chemical parks.
+-- Up to ₹1,000 crore of central support for each project.
+-- The scheme is also referred to as the Scheme of Chemical Parks; it was linked to the PCPIR (Petroleum, Chemicals and Petrochemicals Investment Regions) experience, whose uptake was weak (verify).
+- **PYQ link:** none found. Use in GS3 industry and manufacturing answers.
+
+### Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem
+- **Scheme type:** Central Sector Scheme (production-linked, sales-linked incentive; verify classification).
+- **Timeline:** Cabinet approval on 25 November 2026. Eight years, FY 2026-27 to FY 2033-34: FY 2026-27 and 2027-28 are the gestation period, incentives are paid from 2028-29 to 2032-33, and final settlement happens in 2033-34 on incremental sales of FY 2032-33.
+- **Ministry and implementing agency:** Ministry of Heavy Industries. Approved OEMs and component makers apply; guidelines were awaited at approval (verify).
+- **Objective:** Build domestic capacity for construction and infrastructure equipment that is largely imported and cut import dependence.
+- **Prelims and Mains points:**
+-- Outlay about ₹11,000 crore.
+-- Component 1: sales-linked incentive of 8 to 13 percent on incremental sales over a base year to OEMs and component makers.
+-- Component 2: viability gap funding of up to ₹375 crore for a dedicated testing facility so that domestic machines can be certified within the country.
+-- Seven categories covered: tunnel boring machines, off-highway trucks, hydraulic excavators, cranes (including ship-to-shore cranes), loaders, piling rigs and drilling machines, with their components.
+-- India has the third largest CIE industry after China and the United States.
+- **PYQ link:** none direct; use for Make in India and infrastructure answers.
+
+### RDI Fund (Research, Development and Innovation Scheme)
+- **Scheme type:** Central Sector Scheme (a fund-of-funds style scheme; verify).
+- **Timeline:** Announced in Budget 2025-26; approved by the Union Cabinet in July 2025 with a corpus of ₹1 lakh crore for six years.
+- **Ministry and implementing agency:** Department of Science and Technology (DST) is the nodal department. The fund is anchored in the Anusandhan National Research Foundation (ANRF).
+- **Objective:** Increase private-sector participation in high-risk, high-impact research and innovation.
+- **Prelims and Mains points:**
+-- Two-level structure: a Special Purpose Fund within ANRF holds the corpus, and Second-Level Fund Managers (SLFMs) such as the Technology Development Board (TDB) and BIRAC finance eligible projects.
+-- ANRF was created by the ANRF Act 2023 and replaced SERB (verify).
+-- Mains angle: India's gross expenditure on R&D is about 0.65 percent of GDP, with a low private share (verify), which the fund tries to correct.
+- **PYQ link:** Prelims 2015 (National Innovation Foundation) and 2019 (Atal Innovation Mission); Mains GS3 2025 (semiconductor mission) share the innovation theme.
+
+### National Strategy on Additive Manufacturing (NSAM)
+- **Scheme type:** Strategy (not a budget scheme).
+- **Timeline:** Launched in February 2022. First phase targets were set for 2025.
+- **Ministry and implementing agency:** Ministry of Electronics and Information Technology (MeitY).
+- **Objective:** Make India a significant global additive manufacturing (AM, or 3D printing) hub aligned with Make in India and Atmanirbhar Bharat.
+- **Prelims and Mains points:**
+-- Targets: 5 percent of the global AM market, about USD 1 billion contribution to GDP by 2025, 50 India-specific technologies, 100 start-ups, 500 new products and training of one lakh workers.
+-- Progress reported: more than 1.54 lakh people trained, 56 start-ups supported and 65 India-specific technologies developed, so the skilling target was exceeded.
+-- AM builds objects layer by layer from digital designs; useful in aerospace, medical implants and defence.
+- **PYQ link:** none found.
+
+# ECONOMY: MSMEs, STARTUPS, CREDIT AND EXPORTS
+
+### National SC-ST Hub (NSSH)
+- **Scheme type:** Central Sector Scheme (verify).
+- **Timeline:** Launched in 2016 (October 2016, verify) as part of Stand-Up India-era efforts. Continued in later cycles (verify).
+- **Ministry and implementing agency:** Ministry of Micro, Small and Medium Enterprises (MSME). Implemented through the National Small Industries Corporation (NSIC).
+- **Objective:** Help SC/ST entrepreneurs and enterprises to take part in government and large-buyer procurement and to grow.
+- **Prelims and Mains points:**
+-- Capital subsidy of 25 percent on institutional credit for plant and machinery, capped at ₹25 lakh, under the Special Credit Linked Capital Subsidy Scheme (SCLCSS).
+-- Single Point Registration Scheme (SPRS): registered MSEs get free tender sets and exemption from earnest money deposit (EMD) in government purchases.
+-- Special Marketing Assistance Scheme (SMAS): support for exhibitions and trade fairs.
+-- Bank loan processing reimbursement: 80 percent of the processing fee or ₹1 lakh, whichever is lower.
+-- Business Accelerator Programme: mentorship, capacity building, Udyam registration and GeM onboarding. Vendor development programmes connect SC/ST units with large buyers, including CPSEs.
+-- Target: 4 percent procurement from SC/ST-owned MSEs under the Public Procurement Policy for MSEs Order, 2012. Actual procurement rose from ₹99.37 crore (0.07 percent) in 2015-16 to ₹3,738.34 crore (1.59 percent) in 2025-26, about 37 times, but still far below the 4 percent target.
+- **PYQ link:** GS2 2014 exclusion question (do schemes for backward communities exclude them from urban business?); GS1 2016 on Scheduled Tribes provisions.
+
+### Prime Minister's Employment Generation Programme (PMEGP)
+- **Scheme type:** Central Sector Scheme (credit-linked subsidy).
+- **Timeline:** Launched in 2008-09 by merging the Prime Minister's Rozgar Yojana (PMRY, 1993) and the Rural Employment Generation Programme (REGP, 1995). Continued through the 15th Finance Commission cycle (2021-22 to 2025-26, outlay about ₹13,554 crore); continuation for 2026-31 (verify).
+- **Ministry and implementing agency:** Ministry of MSME. Nodal agency nationally is the Khadi and Village Industries Commission (KVIC); at State level KVIC, State KVIBs and District Industries Centres; loans through banks.
+- **Objective:** Generate self-employment through new micro-enterprises in non-farm sectors.
+- **Prelims and Mains points:**
+-- Margin money subsidy is 15 to 35 percent of the project cost depending on category and rural or urban location (verify); beneficiary contribution 5 to 10 percent.
+-- Maximum project cost ₹50 lakh in manufacturing and ₹20 lakh in service sector (verify).
+-- The scheme replaced two older schemes, which is a common trap.
+- **PYQ link:** none direct in Prelims; self-employment and unemployment appear in GS3 and Essay.
+
+### Pradhan Mantri Mudra Yojana (PMMY)
+- **Scheme type:** Credit scheme operated by banks and financial institutions (not a subsidy scheme); guarantee cover comes from the CGFMU.
+- **Timeline:** Launched on 8 April 2015. Tarun Plus category added later. The credit guarantee cover now runs until March 2031.
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Loans are given by banks, regional rural banks, small finance banks, NBFCs and microfinance institutions; refinance by MUDRA, a subsidiary of SIDBI (Small Industries Development Bank of India).
+- **Objective:** Give collateral-free loans up to ₹10 lakh (now ₹20 lakh in the top band) to non-corporate, non-farm micro and small enterprises.
+- **Prelims and Mains points:**
+-- Categories: Shishu (up to ₹50,000), Kishor (₹50,000 to ₹5 lakh), Tarun (₹5 lakh to ₹10 lakh). The newer Tarun Plus band doubles the ceiling to ₹20 lakh for borrowers who repaid earlier Tarun loans.
+-- Track record in your notes: more than 60.36 crore Mudra loans worth about ₹43.34 lakh crore had been sanctioned as of September 2026.
+-- MUDRA does not lend directly to borrowers; it refinances lenders. This is the usual Prelims trap.
+-- Mains angle: rising loan numbers but small average ticket size, NPA concerns in Shishu loans and uneven use.
+- **PYQ link:** Prelims 2016 "PM MUDRA Yojana is aimed at...". Trap: "refinancing institutions for small business" vs "direct loans to farmers".
+
+### Credit Guarantee Fund for Micro Units (CGFMU)
+- **Scheme type:** Credit guarantee fund (trust fund managed by NCGTC); Government of India funded.
+- **Timeline:** Created with PMMY in 2015-16 (verify). The Cabinet extended it on 11 November 2026 until 31 March 2031 with a corpus of about ₹5,000 crore, which is meant to back about ₹12.6 lakh crore of loans over the period (verify). A reported cut in the annual guarantee fee from 1 percent to 0.75 percent is to be notified (verify).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Guarantees are provided through the National Credit Guarantee Trustee Company (NCGTC), which acts as trustee.
+- **Objective:** Give lenders guarantee cover against default on PMMY loans so that they lend to micro units without collateral.
+- **Prelims and Mains points:**
+-- Covers loans up to ₹20 lakh to eligible micro enterprises under PMMY.
+-- Not the same as CGTMSE (the Credit Guarantee Fund Trust for Micro and Small Enterprises, set up by the MSME Ministry and SIDBI in 2000); keep the NCGTC and CGTMSE difference ready.
+- **PYQ link:** no direct Prelims question on the guarantee funds (Pre 2026 asked NBFCs, a different topic). Expect "which institution administers" style questions.
+
+### Stand-Up India Scheme
+- **Scheme type:** Credit scheme with a credit guarantee fund (Credit Guarantee Fund for Stand-Up India Loans, CGFSIL).
+- **Timeline:** Launched on 5 April 2016. The Cabinet extended the credit guarantee fund and the scheme to 31 March 2031 (11 November 2026), with a corpus of about ₹4,111 crore (verify; reported by one source).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). SIDBI is the lead agency and runs the Stand-Up India portal; guarantees are provided through NCGTC; loans through scheduled commercial banks.
+- **Objective:** Promote entrepreneurship among women and SC and ST borrowers by easing bank credit for new enterprises.
+- **Prelims and Mains points:**
+-- Eligible borrowers: women, SC and ST entrepreneurs setting up new (greenfield) enterprises.
+-- Loan quantum: composite (working capital plus term loan) or term loan above ₹10 lakh and up to ₹1 crore, up to 85 percent of the project cost.
+-- Eligible sectors: manufacturing, services, trading and agri-allied activities.
+-- Credit guarantee coverage 85 percent of the loan; standard guarantee fee 0.50 percent.
+-- Borrower rule: each bank branch is expected to finance at least one SC or ST borrower and one woman borrower.
+- **PYQ link:** Prelims 2016 asked the purpose of Stand-Up India and refinance statements. Mains link: GS2 2014 (do schemes for backward communities exclude them from urban business).
+
+### National Credit Guarantee Trustee Company (NCGTC)
+- **Scheme type:** Institution (a trustee company), not a scheme.
+- **Timeline:** Set up in 2014 by the Government of India.
+- **Ministry and implementing agency:** Department of Financial Services, Ministry of Finance.
+- **Objective:** Act as the common trustee and manager of several credit guarantee funds.
+- **Prelims and Mains points:**
+-- Manages CGFMU, the Credit Guarantee Fund for Stand-Up India, the Credit Guarantee Fund for Education Loans and the Credit Guarantee Scheme for Startups (CGSS).
+-- Do not confuse it with CGTMSE (MSME Ministry and SIDBI).
+- **PYQ link:** none direct.
+
+### PM Vishwakarma
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 16 August 2023 and launched on 17 September 2023 (Vishwakarma Jayanti). Outlay ₹13,000 crore for FY 2023-24 to FY 2027-28.
+- **Ministry and implementing agency:** Ministry of MSME, with the Ministry of Skill Development and Entrepreneurship and the Department of Financial Services of the Finance Ministry.
+- **Objective:** Support traditional artisans and craftspeople (18 trades) with recognition, skills, tools, credit and market linkage.
+- **Prelims and Mains points:**
+-- Benefits: PM Vishwakarma certificate and ID card, skill training with a stipend of ₹500 a day, a toolkit incentive of ₹15,000, and collateral-free credit of ₹1 lakh then ₹2 lakh at a concessional rate of 5 percent (verify).
+-- Artisans are enrolled through Common Service Centres using biometric verification, through Gram Panchayats and urban local bodies (verify).
+-- Trades include carpenter, boat maker, blacksmith, goldsmith, potter, cobbler, mason, barber and washerman.
+- **PYQ link:** none found; use in GS1 art and craft and GS3 inclusive growth answers.
+
+### PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)
+- **Scheme type:** Central Sector Scheme (credit facility with interest subsidy).
+- **Timeline:** Launched on 1 June 2020 after COVID-19 for street vendors. The Cabinet approved restructuring and extension of the lending period on 27 August 2025: until 31 March 2030 with an outlay of ₹7,332 crore.
+- **Ministry and implementing agency:** Ministry of Housing and Urban Affairs. SIDBI is the implementing agency (verify); the Department of Financial Services facilitates loans and credit cards.
+- **Objective:** Give affordable working-capital loans to street vendors to restart and grow their business and encourage digital transactions.
+- **Prelims and Mains points:**
+-- Restructured scheme aims to reach about 1.15 crore beneficiaries, including 50 lakh new ones (verify).
+-- Loan ceilings raised in tranches: ₹15,000 (first), ₹25,000 (second), ₹50,000 (third) (verify). UPI-linked RuPay credit card for borrowers who repaid the second loan; digital cashback incentives; coverage extended to census towns and peri-urban areas.
+-- Legal base: Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014.
+- **PYQ link:** none found.
+
+### Export Promotion Mission
+- **Scheme type:** Central Sector Scheme (umbrella mission).
+- **Timeline:** Cabinet approved on 12 November 2025. Runs FY 2025-26 to FY 2030-31 with an outlay of ₹25,060 crore.
+- **Ministry and implementing agency:** Ministry of Commerce and Industry (Department of Commerce). The Directorate General of Foreign Trade (DGFT) implements it through a dedicated digital platform.
+- **Objective:** Strengthen the export ecosystem and improve competitiveness, mainly of MSMEs, first-time exporters and labour-intensive sectors exposed to global shocks.
+- **Prelims and Mains points:**
+-- Two sub-schemes. Niryat Protsahan (financial, about ₹10,401 crore): interest subvention, export factoring, collateral guarantees, e-commerce export credit cards and credit enhancement for market diversification, so that small exporters can borrow more easily.
+-- Niryat Disha (non-financial, about ₹14,659 crore): market access, quality and compliance, certification, branding, packaging, trade information, export warehousing and inland transport support.
+-- Allocation split between the two sub-schemes is from one source (verify).
+- **PYQ link:** none direct; GS3 trade questions often ask for the way forward for exports.
+
+# ECONOMY: AGRICULTURE AND ALLIED SECTORS
+
+### Prime Minister Dhan-Dhaanya Krishi Yojana (PM-DDKY)
+- **Scheme type:** Convergence programme (an umbrella that brings together existing schemes; it is not a stand-alone Central Sector or Centrally Sponsored Scheme).
+- **Timeline:** Announced in Union Budget 2025-26; Cabinet approved on 16 July 2025 for six years beginning 2025-26; launched on 11 October 2025. It completed its first year on 11 October 2026. Inspired by the Aspirational Districts Programme (ADP, 2018) and Aspirational Blocks Programme (ABP, 2023).
+- **Ministry and implementing agency:** Nodal ministry: Ministry of Agriculture and Farmers Welfare. Convergence of 36 Central schemes across 11 departments; district-level action plans are implemented by district authorities (a district committee under the District Collector; verify).
+- **Objective:** Improve agricultural productivity, promote crop diversification and sustainable farming, expand post-harvest storage at panchayat and block levels, strengthen irrigation, and improve access to short-term and long-term agricultural credit.
+- **Prelims and Mains points:**
+-- Financial outlay ₹24,000 crore a year for six years from FY 2025-26; intended reach about 1.7 crore farmers.
+-- 100 agricultural districts, chosen on low agricultural productivity, low cropping intensity and low agricultural credit disbursement; at least one district from every State.
+-- Progress is tracked through 121 indicators (74 output and 47 outcome indicators) linked to the converging schemes.
+-- ADP covers 112 districts and is multi-sectoral; PM-DDKY is agriculture-specific. ABP (launched 2023) extends the aspirational model to 500 blocks.
+- **PYQ link:** GS1 2018 "Core strategies for the transformation of aspirational districts: convergence, collaboration, competition". Rewrite that answer with PM-DDKY as the agriculture version.
+
+### PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)
+- **Scheme type:** Central Sector Scheme with Central Financial Assistance (verify the exact classification by component).
+- **Timeline:** Approved February 2019 and operational guidelines issued in July 2019. Originally to March 2022, extended to March 2026; MNRE later extended completion deadlines to 31 March 2027 for eligible projects, with separate earlier dates for Components B and C (reported as 30 September 2026; verify). A successor PM-KUSUM 2.0 was reported as under preparation (verify).
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy (MNRE). State nodal agencies and electricity distribution companies (DISCOMs) implement it.
+- **Objective:** Solarise agriculture, give farmers reliable day-time power and extra income, and reduce diesel and subsidised power use in irrigation.
+- **Prelims and Mains points:**
+-- Three components: A, 10,000 MW of decentralised ground-mounted grid-connected solar power plants (up to 2 MW each); B, 20 lakh stand-alone solar pumps; C, solarisation of 15 lakh grid-connected agriculture pumps (including feeder-level solarisation).
+-- Overall target 34,800 MW of solar capacity with about ₹34,422 crore of central support (verify).
+-- Farmers can sell surplus power to DISCOMs, which turns the pump into an income source (energy security, urja daata).
+-- Concern: financing, land and DISCOM finances slowed uptake, hence repeated deadline extensions.
+- **PYQ link:** GS3 2016 renewable energy status and targets; GS3 2020 solar initiatives.
+
+### Kisan Credit Card (KCC)
+- **Scheme type:** Credit product of banks; interest support comes through the Modified Interest Subvention Scheme (a Central Sector Scheme).
+- **Timeline:** Introduced in August 1998 on the basis of a model scheme by NABARD and the RBI. Extended to fisheries and animal husbandry farmers in 2018-19 and 2019.
+- **Ministry and implementing agency:** Ministry of Agriculture and Farmers Welfare with the Ministry of Finance. Issued by commercial banks, regional rural banks and cooperative banks; NABARD provides refinance.
+- **Objective:** Give farmers timely and adequate short-term credit for crops and allied needs at a low interest rate.
+- **Prelims and Mains points:**
+-- Under the interest subvention scheme the effective interest for prompt payers is about 4 percent a year (2 percent subvention plus 3 percent prompt repayment incentive on loans up to ₹3 lakh); the loan limit under the subvention was raised to ₹5 lakh in Budget 2025 (verify).
+-- KCC covers crop production, post-harvest expenses, produce marketing loans, consumption needs and working capital for allied activities.
+-- Digital KCC pilots exist for simpler access (verify).
+- **PYQ link:** Prelims 2020 asked the purposes of KCC credit (which of the listed uses are covered).
+
+### Pradhan Mantri Matsya Sampada Yojana (PMMSY)
+- **Scheme type:** Umbrella scheme with Central Sector and Centrally Sponsored components.
+- **Timeline:** Launched on 10 September 2020. Original period 2020-21 to 2024-25, outlay about ₹20,050 crore; extended to 2025-26, and PIB mentions continuation in 2026-27 with a Budget allocation of ₹2,500 crore (verify whether a new 2026-31 approval exists). It completed six years on 10 September 2026; projects worth about ₹21,395 crore had been approved by 11 August 2026 (secondary report).
+- **Ministry and implementing agency:** Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying. States and UTs, fisheries institutions and the National Fisheries Development Board (NFDB) implement it.
+- **Objective:** A "Blue Revolution" push: raise fish production, double fisheries exports, raise incomes and employment, and modernise the value chain.
+- **Prelims and Mains points:**
+-- Original targets: fish production of 22 million tonnes by 2024-25, exports of about ₹1 lakh crore and about 55 lakh jobs (verify).
+-- Linked to the Fisheries and Aquaculture Infrastructure Development Fund (FIDF, 2018-19).
+-- Mains angle: marine versus inland fisheries, fisher livelihoods, climate stress on fish stocks and ports and harbours.
+- **PYQ link:** none direct. Pre 2026 asked Matsya-6000 (Deep Ocean Mission), which is a different programme.
+
+### Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (PM-MKSSY)
+- **Scheme type:** Central Sector sub-scheme under PMMSY.
+- **Timeline:** Approved February 2024 for four years, 2023-24 to 2026-27, with an outlay of about ₹6,000 crore including multilateral funding (verify).
+- **Ministry and implementing agency:** Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying.
+- **Objective:** Formalise the unorganised fisheries sector, ease access to institutional credit and insurance and improve value-chain efficiency.
+- **Prelims and Mains points:**
+-- Builds the National Fisheries Digital Platform to register fishers and fish workers (workforce formalisation).
+-- Incentives for aquaculture insurance and for micro and small enterprises in the fisheries value chain (verify).
+- **PYQ link:** none found.
+
+### WINDS and YES-TECH (agricultural weather and yield technology)
+- **Scheme type:** Initiatives (data and technology programmes), not stand-alone budget schemes.
+- **Timeline:** The WINDS portal (Weather Information Network and Data System) was launched on 21 July 2023; YES-TECH was introduced in 2023.
+- **Ministry and implementing agency:** Ministry of Agriculture and Farmers Welfare.
+- **Objective:** WINDS builds a large network of Automatic Weather Stations (AWS) and Automatic Rain Gauges (ARG) for long-term, localised weather data. YES-TECH (Yield Estimation System Based on Technology) uses remote sensing for objective crop-yield estimation under PMFBY.
+- **Prelims and Mains points:**
+-- Hyper-local observations help sowing and harvesting decisions, irrigation scheduling, pest and disease management, crop-loss assessment and weather-based advisories.
+-- YES-TECH cuts disputes about crop-cutting experiments under the Pradhan Mantri Fasal Bima Yojana (PMFBY).
+- **PYQ link:** none direct.
+
+# ECONOMY: ENERGY, CLIMATE AND MOBILITY
+
+### GOBARdhan (National Unified Scheme for Compressed Biogas)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 6 August 2026 for FY 2026-27 to FY 2035-36 with an outlay of ₹23,731 crore. Earlier: GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan) began in 2018 under the Swachh Bharat Mission (Jal Shakti Ministry), and SATAT (2018) promoted compressed biogas (CBG) in the petroleum sector (verify).
+- **Ministry and implementing agency:** Ministry of Petroleum and Natural Gas (nodal). City gas distribution (CGD) entities buy CBG; implementing agency details are in the scheme guidelines (verify).
+- **Objective:** Speed up CBG production in India by nearly ten times (to about 5 MMSCMD) with a long-term framework that gives investors and lenders more certainty.
+- **Prelims and Mains points:**
+-- CBG blending obligation for CGDs: 3 percent in FY 2026-27, 4 percent in FY 2027-28 and 5 percent from FY 2028-29 onwards.
+-- Greenfield CBG projects reportedly get capital assistance of up to ₹2 crore per tonne per day of capacity (single source; verify).
+-- Benefits: waste to energy, farm residue use (stubble), fertiliser from fermented organic manure, rural income.
+- **PYQ link:** none direct; thematic link to Prelims questions on biofuels and National Policy on Biofuels.
+
+### National Green Hydrogen Mission (NGHM)
+- **Scheme type:** Mission (Central Sector financing).
+- **Timeline:** Union Cabinet approved on 4 January 2023 with an initial outlay of ₹19,744 crore; targets set for 2030.
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy. The SIGHT programme is implemented through the Solar Energy Corporation of India Limited (SECI).
+- **Objective:** Make India a global hub for the production, use and export of green hydrogen and its derivatives.
+- **Prelims and Mains points:**
+-- 2030 targets: at least 5 million metric tonnes (MMT) a year of green hydrogen production capacity and about 125 GW of associated renewable energy capacity.
+-- Strategic Interventions for Green Hydrogen Transition (SIGHT): Component I incentives for domestic manufacturing of electrolysers; Component II incentives for green hydrogen production, including green ammonia.
+-- Green Hydrogen Hubs: port-based hubs identified around Kandla (Deendayal Port), Paradip and Tuticorin (V.O. Chidambaranar Port).
+-- Hydrogen transport: the Petroleum and Natural Gas Regulatory Board (PNGRB) has examined a roadmap for transporting hydrogen.
+-- Green hydrogen is made from renewable electricity by electrolysis of water; the electrolyser splits water into hydrogen at the cathode and oxygen at the anode.
+-- Colour classification: Green (renewable electricity, electrolysis); Grey (natural gas by steam methane reforming without carbon capture); Brown or Black (coal); Blue (fossil fuels with carbon capture and storage, residual emissions may remain); Turquoise (methane pyrolysis, producing solid carbon); Pink (nuclear electricity).
+-- Uses: fertiliser, refining, iron and steel, shipping and heavy transport where direct electrification is hard.
+- **PYQ link:** Prelims 2026 asked statements on green hydrogen and gave "natural gas reforming with CCS" (that is blue hydrogen) as a wrong definition. Learn the colour table.
+
+### Green Energy Corridor Phase-III (GEC-III)
+- **Scheme type:** Central Sector Scheme with Central Financial Assistance (CFA).
+- **Timeline:** Cabinet approved on 30 September or 1 October 2026 (reports differ; verify). Implementation by FY 2032-33. Earlier phases: GEC-I and GEC-II (verify years).
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy (MNRE) administers the programme and gives CFA. State Transmission Utilities (STUs) are the overall implementing agencies.
+- **Objective:** Strengthen intra-State transmission so that renewable energy can be evacuated and used across States and UTs.
+- **Prelims and Mains points:**
+-- Total outlay ₹1,86,405 crore: ₹1,36,378 crore for intra-State transmission system (InSTS) and ₹50,000 crore for 50 GWh of Battery Energy Storage Systems (BESS). Total Central Financial Support ₹54,082 crore.
+-- Two transmission layers: Inter-State (ISTS) and Intra-State (InSTS); GEC-III focuses on InSTS.
+-- Renewable-energy evacuation: the strengthened network will evacuate up to 135 GW of renewable energy.
+-- The 50 GWh BESS can be installed at renewable generator sites or other strategic locations.
+-- Greenfield InSTS projects are built through tariff-based competitive bidding; brownfield upgrades on a cost-plus basis (reported).
+- **PYQ link:** none found; thematic with renewable-energy and energy-transition questions.
+
+### Viability Gap Funding (VGF) Scheme for Grid-Scale Energy Storage Systems
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 4 November 2026 for FY 2026-27 to FY 2030-31 with Central support of ₹14,500 crore. Earlier VGF schemes (2023 and 2025) supported about 43.8 GWh of BESS with about ₹9,160 crore (secondary report).
+- **Ministry and implementing agency:** Ministry of Power. Capacity is allocated through tariff-based competitive bidding.
+- **Objective:** Add 92 GWh of grid-scale storage to support renewable integration, peak demand and grid stability.
+- **Prelims and Mains points:**
+-- 92 GWh is divided across three technology baskets: pumped storage, 60 GWh from hydro pumped storage plants (PSPs); batteries, 30 GWh from battery energy storage systems (BESS); other technologies, 2 GWh from alternative storage technologies.
+-- Eligible entities: power distribution utilities can receive VGF for BESS and PSP projects; public and private entities for other technologies.
+-- BESS projects must meet a minimum Domestic Content Requirement (DCR) of 40 percent.
+-- Expected investment about ₹97,600 crore; the projected storage need is about 411 GWh by 2031-32 (reported).
+-- Viability gap funding means a capital grant that makes a commercially unviable but socially desirable project viable.
+- **PYQ link:** none direct; thematic with energy-security and renewable-intermittency questions.
+
+### PM Surya Ghar: Muft Bijli Yojana
+- **Scheme type:** Central Sector Scheme (Central Financial Assistance for rooftop solar).
+- **Timeline:** Launched in February 2024 (13 February 2024) with an outlay of ₹75,021 crore, targeting one crore households by FY 2026-27. Earlier: the Rooftop Solar Programme Phase II (2019). Status in your records: about 50 lakh households by August 2026 (reported 4 August 2026), so the pace must roughly double to meet March 2027.
+- **Ministry and implementing agency:** Ministry of New and Renewable Energy (MNRE). DISCOMs, State nodal agencies and a national portal implement it; subsidy goes directly to household bank accounts.
+- **Objective:** Install rooftop solar in one crore residential households to cut power bills, give up to 300 units of free electricity a month and raise renewable capacity.
+- **Prelims and Mains points:**
+-- Subsidy: ₹30,000 per kW up to 2 kW and ₹18,000 for the third kW, with a cap of ₹78,000 per household (verify).
+-- Concessional loans from banks are available for the rest of the cost.
+-- Scheme also promotes model solar villages and local manufacturing, jobs and skilled installers.
+- **PYQ link:** Prelims 2025 asked statements on PM Surya Ghar (targets and nodal ministry).
+
+### National PNG Drive 3.0
+- **Scheme type:** Campaign (not a budget scheme).
+- **Timeline:** Launched on 1 October 2026 at the 20th foundation day of PNGRB and runs until 31 March 2027. It follows PNG Drive 2.0 (January to June 2026), which added about 12.10 lakh connections.
+- **Ministry and implementing agency:** Ministry of Petroleum and Natural Gas with the Petroleum and Natural Gas Regulatory Board (PNGRB) and city gas distribution entities and oil marketing companies.
+- **Objective:** Move households from LPG to piped natural gas (PNG) and raise the share of natural gas in India's energy mix.
+- **Prelims and Mains points:**
+-- Target about 50 lakh new domestic PNG connections plus conversion of about 40 lakh connections into active users (figures differ slightly across reports; verify).
+-- Incentive: extra 200 SCM of cheaper Administered Price Mechanism (APM) gas to CGD companies.
+-- PNGRB was set up under the PNGRB Act, 2006 (it completed 20 years in 2026).
+-- India's target is 15 percent share of natural gas in the energy mix by 2030.
+- **PYQ link:** none direct; use in GS3 energy answers. LPG and DBT: Mains GS3 2015 (DBT replacing price subsidy).
+
+### Mission Mausam
+- **Scheme type:** Mission (Central Sector; verify).
+- **Timeline:** Cabinet approved on 11 September 2024 with an outlay of ₹2,000 crore over two years (so the first phase was to run to about 2025-26; check for continuation).
+- **Ministry and implementing agency:** Ministry of Earth Sciences (MoES). Lead institutions: India Meteorological Department (IMD), Indian Institute of Tropical Meteorology (IITM) in Pune and National Centre for Medium-Range Weather Forecasting (NCMRWF) in Noida.
+- **Objective:** Strengthen weather and climate observation, modelling, forecasting and service delivery, and make India a "weather-ready, climate-smart" nation.
+- **Prelims and Mains points:**
+-- IMD, established in 1875, is India's national meteorological service, headquartered in New Delhi and functioning under MoES.
+-- Features include more Doppler weather radars and observation systems and AI/ML in forecasting (verify).
+-- Mains angle: disaster preparedness, agriculture advisories, climate adaptation.
+- **PYQ link:** GS2 2015 asked "Project Mausam" as a foreign-policy initiative; the 2024 mission is a different programme, a possible trap.
+
+# ECONOMY: INFRASTRUCTURE, LOGISTICS, URBAN, HERITAGE AND NORTH-EAST
+
+### Sagarmala 2.0
+- **Scheme type:** Central Sector Scheme (successor to the Sagarmala Programme).
+- **Timeline:** Cabinet approved on 9 December 2026 with a budgetary allocation of about ₹8,872.85 crore for FY 2026-27 to FY 2035-36. Earlier: the Sagarmala Programme was approved in March 2015 and launched on 25 July 2015; the Sagarmala Development Company Ltd was set up in 2016 (verify).
+- **Ministry and implementing agency:** Ministry of Ports, Shipping and Waterways. Financial assistance goes to State Governments, Union Territories, Major Ports and other Government agencies.
+- **Objective:** Port-led economic development aligned with Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047.
+- **Prelims and Mains points:**
+-- Five pillars: Port-led Development (multimodal and last-mile connectivity), Port Modernization, Port Connectivity, Island Development, Coastal Community Development and Coastal Shipping.
+-- Projects are selected in challenge mode. Assistance up to 50 percent of project cost; island development projects up to 100 percent.
+-- Expected impact: 18 island development projects in Andaman and Nicobar and Lakshadweep; about 160 MTPA added port capacity; 5 port-linked industrial clusters in convergence with BHAVYA and City Economic Region schemes; road and rail connectivity within Major Ports; 5 RoRo/RoPax projects; a Maritime Research Institute at the National Maritime Heritage Complex, Lothal; benefit to 35,000 to 50,000 fishermen from fishing harbours.
+- **PYQ link:** Prelims 2026 asked statements on the Sagarmala Programme (port-led growth, cost-effective logistics). This is the top Prelims scheme in your list.
+
+### Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U 2.0)
+- **Scheme type:** Centrally Sponsored Scheme for most verticals (the Interest Subsidy Scheme is a Central Sector component; verify).
+- **Timeline:** Launched in September 2024 to assist one crore additional urban families; the period is five years to 2029 (verify). Earlier: PMAY-Urban (2015, Housing for All by 2022, extended to December 2024).
+- **Ministry and implementing agency:** Ministry of Housing and Urban Affairs. States, Union Territories and urban local bodies implement; primary lending institutions (banks, housing finance companies) for subsidy.
+- **Objective:** Give financial assistance to 1 crore urban poor and middle-class families to construct or purchase a pucca house.
+- **Prelims and Mains points:**
+-- Assistance of up to ₹2.50 lakh to eligible EWS, LIG and MIG families with annual household income of up to ₹9 lakh.
+-- Four verticals: Beneficiary Led Construction (BLC), Affordable Housing in Partnership (AHP), Affordable Rental Housing (ARH) and Interest Subsidy Scheme (ISS).
+-- Mains angle: urban land cost, informal settlements, rental housing and the link with Smart Cities and AMRUT.
+- **PYQ link:** none direct in Prelims; GS1 and GS3 ask about urban housing and slums.
+
+### Postal Operations Scheme
+- **Scheme type:** Central Sector Scheme (continuation).
+- **Timeline:** Cabinet approved continuation on 25 November 2026 with an outlay of ₹1,141 crore for FY 2026-27 to FY 2030-31 (the 16th Finance Commission cycle). It continues the scheme of the earlier cycle.
+- **Ministry and implementing agency:** Department of Posts, Ministry of Communications.
+- **Objective:** Strengthen postal infrastructure and operational efficiency and support growing needs of logistics, e-commerce and digital service delivery across the country.
+- **Prelims and Mains points:**
+-- Reported to have six sub-schemes, including marketing and quality of service and philately operations (verify the split).
+-- India Post Payments Bank and rural connectivity are part of the wider modernisation story.
+- **PYQ link:** none found.
+
+### Estates Management Scheme for the Department of Posts
+- **Scheme type:** Central Sector Scheme (continuation).
+- **Timeline:** Cabinet approved on 25 November 2026 with an outlay of ₹1,491 crore over FY 2026-27 to FY 2030-31.
+- **Ministry and implementing agency:** Department of Posts, Ministry of Communications.
+- **Objective:** Comprehensively transform and modernise the estates infrastructure of the Department of Posts.
+- **Prelims and Mains points:**
+-- Reported uses: 190 new buildings, revamping 50 old buildings, upgrading 5,050 post offices, preserving 20 heritage buildings and ₹357.5 crore to revamp 150 high-demand postal residential colonies (verify; from one report).
+- **PYQ link:** none found.
+
+### National Policy for Heritage Public-Private Partnerships (Heritage PPP)
+- **Scheme type:** Policy (not a budget scheme).
+- **Timeline:** Approved by the Union Cabinet on 9 December 2026. Private investment is to be mobilised over three years; concession periods of 15 years.
+- **Ministry and implementing agency:** Ministry of Culture, with the Archaeological Survey of India (ASI) responsible for centrally protected monuments (verify).
+- **Objective:** Draw private investment and expertise into visitor facilities at centrally protected monuments while the government keeps control of conservation and regulation.
+- **Prelims and Mains points:**
+-- India has more than 3,600 Centrally Protected Monuments and archaeological sites, 45 UNESCO World Heritage Sites, over 1 crore performing artists and over 650 GI-tagged crafts and food products.
+-- Only 144 Centrally Protected Monuments are currently ticketed; the policy aims to raise this to 500 in phases.
+-- Aims to mobilise about ₹10,000 crore in private investment over three years using revenue from tickets and commercial amenities; Viability Gap Funding may be considered where required.
+-- Mains angle: balance commercialisation and conservation (Ancient Monuments and Archaeological Sites and Remains Act, 1958; community access).
+- **PYQ link:** none direct; GS1 art and culture and heritage conservation questions.
+
+### PM-DevINE 2.0 (Prime Minister's Development Initiative for North East Region 2.0)
+- **Scheme type:** Central Sector Scheme (100 percent centrally funded).
+- **Timeline:** Cabinet approved on 9 December 2026 for FY 2026-27 to FY 2030-31. PM-DevINE was announced in Budget 2022-23 and approved in 2022; NESIDS was launched around 2017-18 with the Other than Road Infrastructure (OTRI) part added later (verify).
+- **Ministry and implementing agency:** Ministry of Development of North Eastern Region (MDoNER).
+- **Objective:** Fund infrastructure, social development projects and livelihood activities in the North East and amalgamate overlapping schemes.
+- **Prelims and Mains points:**
+-- PM-DevINE, North East Special Infrastructure Development Scheme (NESIDS) - Roads and NESIDS - Other than Road Infrastructure (OTRI) are amalgamated as PM-DevINE 2.0.
+-- All three continue as 100 percent centrally funded schemes with ₹20,000 crore initial outlay for FY 2026-27 to FY 2030-31, including committed liabilities of about ₹10,000 crore from the 14th and 15th Finance Commission periods. Some reports mention a wider ₹30,000 crore MDoNER package (verify).
+- **PYQ link:** none direct; North-East development appears in GS1 and GS2 as a theme.
+
+# ECONOMY: FINANCIAL INCLUSION AND SOCIAL SECURITY
+
+### Pradhan Mantri Jan Dhan Yojana (PMJDY)
+- **Scheme type:** National Mission for Financial Inclusion (banking mission; not a budget-line Central Sector or CSS).
+- **Timeline:** Announced on 15 August 2014 and launched on 28 August 2014. Extended without an end date from August 2018, with changes in benefits.
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Banks (public sector, RRBs, private) and Business Correspondents implement; RuPay cards through NPCI.
+- **Objective:** Universal access to banking services: a basic savings account, credit, remittance, insurance and pension for every household.
+- **Prelims and Mains points:**
+-- Zero-balance basic savings account, RuPay debit card with accident insurance (₹2 lakh for accounts opened after 28 August 2018), overdraft facility (up to ₹10,000 after 2018) and direct benefit transfer (DBT) enablement.
+-- Foundation for the JAM trinity (Jan Dhan, Aadhaar, Mobile).
+-- Mains angle: dormant accounts, financial literacy, digital divide and last-mile banking.
+- **PYQ link:** Prelims 2015 "PMJDY has been launched for..." and Mains GS3 2016 "PMJDY is necessary for bringing unbanked into the institutional finance fold. Do you agree?". Also GS3 2015 DBT subsidy question.
+
+### Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)
+- **Scheme type:** Government-backed insurance scheme (premium paid by the subscriber, no budget subsidy).
+- **Timeline:** Launched on 9 May 2015. Premium revised to ₹436 a year in June 2022 (earlier ₹330).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Life Insurance Corporation and other life insurers through banks; premium auto-debited from the bank account.
+- **Objective:** Low-cost life insurance for the poor and unorganised.
+- **Prelims and Mains points:**
+-- Age 18 to 50; life cover of ₹2 lakh on death from any cause; annual renewable; cover up to age 55.
+-- Often asked together with PMSBY: PMJJBY is life (₹436, death any cause), PMSBY is accident (₹20).
+- **PYQ link:** none direct in Prelims; use under financial inclusion answers.
+
+### Pradhan Mantri Suraksha Bima Yojana (PMSBY)
+- **Scheme type:** Government-backed accident insurance scheme.
+- **Timeline:** Launched on 9 May 2015. Premium revised to ₹20 a year in June 2022 (earlier ₹12).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). General and public sector insurance companies through banks.
+- **Objective:** Affordable accident insurance cover.
+- **Prelims and Mains points:**
+-- Age 18 to 70; ₹2 lakh on accidental death or total permanent disability and ₹1 lakh on partial permanent disability; annual renewable.
+- **PYQ link:** none direct.
+
+### Atal Pension Yojana (APY)
+- **Scheme type:** Government-backed contributory pension scheme (managed by PFRDA).
+- **Timeline:** Launched on 9 May 2015 and made operational from 1 June 2015. Since 1 October 2022 income-tax payers are not eligible.
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services); Pension Fund Regulatory and Development Authority (PFRDA) runs the scheme through banks and post offices.
+- **Objective:** Give a guaranteed minimum pension to unorganised sector workers.
+- **Prelims and Mains points:**
+-- Age 18 to 40; fixed pension of ₹1,000 to ₹5,000 a month from age 60, depending on contribution.
+-- The Government co-contributed 50 percent (up to ₹1,000 a year) for five years to those who joined by 31 March 2016, who were not in a statutory social security scheme and who were not income-tax payers; the co-contribution is no longer available for new joiners.
+-- Learn APY and PM-SYM side by side; examiners swap the numbers.
+- **PYQ link:** Prelims 2016 asked Atal Pension statements.
+
+### Pradhan Mantri Shram Yogi Maandhan (PM-SYM)
+- **Scheme type:** Central Sector Scheme (voluntary contributory pension).
+- **Timeline:** Launched in 2019 (February 2019 announcement, operational from March 2019).
+- **Ministry and implementing agency:** Ministry of Labour and Employment; Life Insurance Corporation of India (LIC) manages the pension fund; Common Services Centres (CSC) enrol workers.
+- **Objective:** Old-age security for unorganised workers.
+- **Prelims and Mains points:**
+-- Age 18 to 40; monthly income up to ₹15,000; assured pension of ₹3,000 a month after age 60; 50:50 contribution by the worker and the Government.
+-- Not for members of EPFO, ESIC or NPS.
+-- Contrast with APY: APY is run by PFRDA and offers ₹1,000 to ₹5,000, with no 50:50 sharing for new joiners.
+- **PYQ link:** Prelims 2024 asked PM-SYM (age 18-40, ₹3,000 a month at 60, income up to ₹15,000, 50:50 contribution, not for EPFO, ESIC or NPS members).
+
+### Pradhan Mantri Viksit Bharat Rozgar Yojana (PMVBRY, Employment Linked Incentive)
+- **Scheme type:** Central Sector Scheme (employment-linked incentive).
+- **Timeline:** Cabinet approved on 1 July 2025; effective from 1 August 2025, for jobs created from 1 August 2025 to 31 July 2027 (two-year registration window). Outlay ₹99,446 crore.
+- **Ministry and implementing agency:** Ministry of Labour and Employment; implemented through the Employees' Provident Fund Organisation (EPFO) and its portal.
+- **Objective:** Create jobs (target more than 3.5 crore over two years), formalise the workforce through EPFO enrolment and support employers for additional hiring.
+- **Prelims and Mains points:**
+-- Part A supports first-time employees (incentive of up to ₹15,000 in instalments) and Part B supports employers for additional employees (up to ₹3,000 a month per additional employee for two years, longer for manufacturing) (verify the Part A and B details).
+-- Payments go to PAN-linked accounts (employers) and Aadhaar-linked accounts (employees).
+-- Mains angle: formalisation and job quality; compare with the earlier Aatmanirbhar Bharat Rozgar Yojana (ABRY, 2020).
+- **PYQ link:** GS3 employment questions (PLFS data) and Essay themes on youth unemployment.
+
+# SOCIAL JUSTICE: WOMEN AND RURAL LIVELIHOODS
+
+### Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM) and Lakhpati Didi
+- **Scheme type:** Centrally Sponsored Scheme (Centre and States share cost; 75:25 for most States and 90:10 for the North-East and Himalayan States; verify).
+- **Timeline:** Launched in June 2011 as Aajeevika, the National Rural Livelihoods Mission, and renamed DAY-NRLM in 2015. Lakhpati Didi was announced in August 2023 with a target of 2 crore, raised to 3 crore in 2024 and then to 6 crore by March 2029. Earlier: Swarnjayanti Gram Swarozgar Yojana (SGSY, 1999) was restructured into NRLM.
+- **Ministry and implementing agency:** Ministry of Rural Development. State Rural Livelihoods Missions (SRLMs) implement through community institutions: self-help groups (SHGs), village organisations and cluster-level federations.
+- **Objective:** Reduce rural poverty by promoting sustainable livelihoods and improving poor rural households' access to financial services.
+- **Prelims and Mains points:**
+-- Core model: organises poor rural women into SHGs, then into village organisations and cluster-level federations; trained community professionals and self-help are the core approach.
+-- SHG-Bank Linkage: started by NABARD in 1992 as a pilot project and among the world's largest microfinance programmes.
+-- Interest subvention: women SHGs get collateral-free loans with an interest subvention so that the effective cost of borrowing is low.
+-- World Bank has assisted the programme but it is mainly financed by the Centre and States on a cost-sharing basis.
+-- A Lakhpati Didi is an SHG member whose household earns at least ₹1 lakh a year. Target: 6 crore by March 2029, a higher target than the 3 crore announced earlier. Reported status: the 3 crore milestone was reached early (3.01 crore by February 2026) and later counts of 3.5 to 3.76 crore differ by source (verify).
+-- Livelihood diversification: support goes to farm, off-farm and non-farm activities. Delivery vehicle is DAY-NRLM.
+-- Mains angle: SHGs and empowerment (economic, social, political, financial inclusion) and limits such as low enterprise scale, repayment pressure and elite capture.
+- **PYQ link:** Prelims 2012 (NRLM), 2023 (SHG statements); Mains GS2 2013, 2014, 2015, 2017, 2020 and 2021. Prepare one flexible SHG answer with five dimensions: economic, social, political, financial inclusion and limits.
+
+### DDU-GKY 2.0 (Deen Dayal Upadhyaya Grameen Kaushalya Yojana)
+- **Scheme type:** Centrally Sponsored Scheme under DAY-NRLM.
+- **Timeline:** Launched in 2014 (25 September 2014) as a placement-linked skill programme for poor rural youth, building on the earlier Aajeevika Skills initiative. DDU-GKY 2.0 was introduced through revised guidelines from FY 2025-26. For 2026-28, all 31 participating States/UTs have been allocated more than 9 lakh training targets.
+- **Ministry and implementing agency:** Ministry of Rural Development. Implemented by State Governments through Project Implementing Agencies (PIAs).
+- **Objective:** Skill rural youth for wage employment and sustained livelihoods through placement-linked training.
+- **Prelims and Mains points:**
+-- Targets rural youth aged 15 to 35 years; training generally 3 to 12 months.
+-- 2.0 emphasises industry-led training, sustainable employment, post-placement support, upskilling and reskilling, following the continuum skill, placement, retention and wage progression, so outcomes are tracked beyond training.
+-- Training is expanding to emerging areas: electric-vehicle maintenance, renewable energy, logistics, healthcare, care economy, retail, hospitality, and media and entertainment.
+-- Compare with RSETIs (Rural Self Employment Training Institutes) that train rural youth for self-employment (verify).
+- **PYQ link:** Prelims 2017 (Recognition of Prior Learning, National Career Service), Prelims 2018 (PMKVY); Mains GS3 2015 (Make in India and Skill India), GS2 2021 (earn while you learn), GS2 2023 (skill, education and employment).
+
+# SOCIAL JUSTICE: SCHEDULED CASTES, SCHEDULED TRIBES AND PARTICULARLY VULNERABLE TRIBAL GROUPS
+
+### PM-AJAY (Pradhan Mantri Anusuchit Jaati Abhyuday Yojana)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Implemented from 2021-22 by merging three earlier schemes: Pradhan Mantri Adarsh Gram Yojana (PMAGY), Special Central Assistance to Scheduled Castes Sub Plan (SCA to SCSP) and Babu Jagjivan Ram Chhatrawas Yojana (BJRCY). Status reported: as of 8 September 2026, 18,093 villages had been declared Adarsh Grams. Continuation beyond 2025-26 (verify).
+- **Ministry and implementing agency:** Ministry of Social Justice and Empowerment (MoSJE); States and UTs implement.
+- **Objective:** Socio-economic development of Scheduled Castes by combining village development, livelihood generation and educational support to address infrastructure, employment and educational gaps.
+- **Prelims and Mains points:**
+-- Three components: Adarsh Gram (development of SC-dominated villages); Grants-in-Aid (skill development, livelihoods, income-generating activities and infrastructure); Hostels (construction and repair of residential facilities for SC students).
+-- Village eligibility: villages with 40 percent or more SC population and a total population of at least 500 are eligible for infrastructure assistance.
+- **PYQ link:** GS2 2014 (do schemes for backward communities exclude them?), GS2 2019 (awareness and involvement), GS2 2023 (discriminatory by nature); GS1 2016 and 2017 (Scheduled Tribes constitutional provisions).
+
+### Pradhan Mantri Janjatiya Vikas Mission (PMJVM), Van Dhan and MSP for Minor Forest Produce
+- **Scheme type:** Mission under the Ministry of Tribal Affairs (the MSP for MFP scheme is a Centrally Sponsored Scheme; verify).
+- **Timeline:** The MSP for Minor Forest Produce scheme began in 2013-14; Van Dhan Vikas Kendras were launched in April 2018; PMJVM was set up in 2021 to combine these (verify). TRIFED was set up in 1987.
+- **Ministry and implementing agency:** Ministry of Tribal Affairs; TRIFED (Tribal Cooperative Marketing Development Federation of India) is the nodal agency for the MSP for MFP scheme and markets tribal products under the "Tribes India" brand.
+- **Objective:** Help tribal families earn more from Minor Forest Produce (MFP) through value addition and price support.
+- **Prelims and Mains points:**
+-- Works through Van Dhan Vikas Kendras (VDVKs). A VDVK is a cluster of 15 Self-Help Groups of about 300 tribal members.
+-- MSP for MFP gives a price floor for collected forest produce.
+-- TRIFED was set up in 1987 under the Multi-State Co-operative Societies Act.
+-- Legal base for tribal ownership of MFP: the Forest Rights Act, 2006 and PESA, 1996.
+- **PYQ link:** Prelims has asked the Forest Rights Act three times (2013 authority to initiate recognition, 2018 Critical Wildlife Habitat, 2021 nodal ministry). Mains: GS1 2016 and 2017.
+
+### PM-JANMAN (Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan)
+- **Scheme type:** Mission (Central Sector and Centrally Sponsored components across nine ministries; verify).
+- **Timeline:** Launched on 15 November 2023 (Janjatiya Gaurav Divas) with ₹24,000 crore over three years (FY 2023-24 to 2025-26); a later extension to March 2027 is reported only by secondary sources (verify).
+- **Ministry and implementing agency:** Ministry of Tribal Affairs (nodal) with several line ministries; States implement.
+- **Objective:** Saturation of basic facilities for Particularly Vulnerable Tribal Groups (PVTGs).
+- **Prelims and Mains points:**
+-- There are 75 PVTGs.
+-- Interventions include pucca housing, roads, drinking water, mobile medical units, hostels, Anganwadis and solar off-grid power (verify list).
+-- PVTGs were earlier called Primitive Tribal Groups, identified from the Dhebar Commission period (1960-61) and renamed PVTG in 2006 (verify).
+-- Status in 2026: about 540 Van Dhan Vikas Kendras sanctioned as of August 2026 (secondary report).
+- **PYQ link:** Prelims 2019 asked PVTG statements (they live in 18 States and one Union Territory); Mains GS1 tribal questions.
+
+### Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DA-JGUA, also PM-JUGA)
+- **Scheme type:** Umbrella mission (convergence of schemes across ministries).
+- **Timeline:** Approved by the Cabinet on 18 September 2024 and launched in October 2024 with an outlay of about ₹79,156 crore over five years (Centre about ₹56,333 crore and States about ₹22,823 crore; verify).
+- **Ministry and implementing agency:** Ministry of Tribal Affairs (nodal) with 17 ministries.
+- **Objective:** Improve the socio-economic condition of tribal communities through saturation of tribal-majority and aspirational-district villages.
+- **Prelims and Mains points:**
+-- Covers more than 63,000 villages (about 63,843 across 549 districts; verify), with about 5 crore tribal people.
+-- Sometimes called PM-JUGA (Pradhan Mantri Janjatiya Unnat Gram Abhiyan).
+-- Compare with PM-JANMAN, which is only for PVTGs.
+- **PYQ link:** GS1 2018 aspirational-district convergence answer structure also fits; tribal development questions in GS1 and GS2.
+
+# SOCIAL JUSTICE: ELDERLY, PERSONS WITH DISABILITIES AND MARGINALISED GROUPS
+
+### National Social Assistance Programme (NSAP)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Launched on 15 August 1995 under Article 41 (Directive Principles). The Cabinet on 14 October 2026 approved continuation for 2026-27 to 2030-31 with an outlay of ₹53,428 crore and revised disability pension norms. Reported to be renamed Pradhan Mantri Samajik Sahayata Yojana (verify).
+- **Ministry and implementing agency:** Ministry of Rural Development; States and UTs disburse pensions, often with their own top-up.
+- **Objective:** Give a basic level of financial assistance to elderly, widows, persons with disabilities and bereaved households living below the poverty line.
+- **Prelims and Mains points:**
+-- New disability pension rates: ₹375 a month up to 79 years and ₹625 a month for 80 years and above. A single source reports the eligibility benchmark falling to 40 percent disability from 80 percent (verify).
+-- Indira Gandhi National Old Age Pension Scheme (IGNOAPS): monthly pension of ₹200 for eligible persons aged 60 to 79 and ₹500 for those aged 80 and above.
+-- Indira Gandhi National Widow Pension Scheme (IGNWPS, 2009): ₹300 a month for eligible widows aged 40 years and above, rising to ₹500 on reaching 80.
+-- Indira Gandhi National Disability Pension Scheme (IGNDPS, 2009): ₹300 a month for persons aged 18 years and above with 80 percent or more disability, rising to ₹500 after 80 years; revised as above.
+-- National Family Benefit Scheme (NFBS): one-time assistance of ₹20,000 to a household on the death of its primary breadwinner.
+-- Annapurna Scheme: 10 kg of food grains a month to eligible senior citizens who qualify for old-age assistance but are not receiving a pension under IGNOAPS.
+-- Reported coverage about 3.2 crore beneficiaries.
+- **PYQ link:** none direct; GS2 vulnerable sections and GS4 compassion cases.
+
+### SMILE - Beggary Scheme (Support for Marginalised Individuals for Livelihood and Enterprise)
+- **Scheme type:** Central Sector Scheme (umbrella scheme; the begging component is called SMILE-Beggary; verify).
+- **Timeline:** SMILE was launched in 2022 (verify). The beggary component runs FY 2026-31; it operates in 216 cities and aims to cover 295 cities by FY 2030-31. The Government aims to make 100 cities begging-free by 2031.
+- **Ministry and implementing agency:** Ministry of Social Justice and Empowerment; implemented with State and city agencies and NGOs (verify).
+- **Objective:** Comprehensive rehabilitation of persons engaged in begging, including shelter, counselling, education, skills and livelihood.
+- **Prelims and Mains points:**
+-- A Begging-Free City Framework with measurable KPIs has been introduced.
+-- Reported progress varies by source: about 10,200 people rehabilitated across 216 cities by July 2026 and 15,794 rehabilitated of 49,552 identified by December 2026 (verify).
+-- Legal background: begging laws based on the Bombay Prevention of Begging Act, 1959; the Delhi High Court (2018) struck down penal provisions as applied to Delhi (verify). Mains angle: decriminalisation versus rehabilitation, Article 21 and dignity.
+- **PYQ link:** none direct.
+
+### PM-DAKSH (Pradhan Mantri Dakshata Aur Kushalta Sampann Hitgrahi)
+- **Scheme type:** Central Sector Scheme (now merged).
+- **Timeline:** Launched during 2020-21. From 2024-25 it was merged with the Pradhan Mantri Kaushal Vikas Yojana (PMKVY) of the Ministry of Skill Development and Entrepreneurship because it was an additionality to PMKVY and all job roles came from the Skill India Digital Hub (SIDH) portal.
+- **Ministry and implementing agency:** Department of Social Justice and Empowerment (DoSJE); implemented by three Corporations: NSFDC, NBCFDC and NSKFDC.
+- **Objective:** Skill training for SC, OBC, EWS, De-notified Tribes (DNTs) and Safai Karamcharis including waste pickers, to encourage self-employment and wage employment.
+- **Prelims and Mains points:**
+-- DoSJE released funds to the Corporations, which reimbursed training costs to institutes empanelled under PMKVY.
+-- After training, institutes had to provide employment (wage or self-employment) to at least 70 percent of trained candidates, failing which the third instalment (30 percent of the training cost) was forfeited.
+-- Reported outcome for 2020-24: about 1.87 lakh trained and about 96,000 placed (secondary report; verify).
+- **PYQ link:** GS2 2021 (earn while you learn) and GS2 2023 on skill and employment; none direct for PM-DAKSH.
+
+# SOCIAL JUSTICE: EDUCATION, SKILLING AND HEALTH
+
+### ULLAS - Understanding of Lifelong Learning for All in Society (New India Literacy Programme)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Approved for 2022-23 to 2026-27 with an outlay of ₹1,037.90 crore (launched in September 2022; verify). Earlier literacy programmes: National Literacy Mission (1988) and Saakshar Bharat (2009).
+- **Ministry and implementing agency:** Department of School Education and Literacy, Ministry of Education; States and UTs implement, mostly through volunteers; NIOS conducts the assessment.
+- **Objective:** Make non-literate adults aged 15 years and above functionally literate, with a target of 5 crore learners (about one crore a year).
+- **Prelims and Mains points:**
+-- Follows the principle of Kartavya Bodh.
+-- Integrates foundational literacy and numeracy, critical life skills (financial and digital literacy), vocational skills, basic education and continuing education.
+-- DIKSHA (Digital Infrastructure for Knowledge Sharing) hosts ULLAS learning material; OTLAS (Online Teaching, Learning and Assessment System) is integrated with the ULLAS portal and mobile app, built with technical support from the National Informatics Centre (NIC).
+-- National Institute of Open Schooling (NIOS): established in 1989, autonomous organisation under the Ministry of Education, headquartered in Noida, the largest open schooling system in the world; conducts the FLNAT (Foundational Literacy and Numeracy Assessment Test) for ULLAS learners and certifies basic literacy.
+-- Jan Shikshan Sansthan (JSS): district-level institute for vocational training of non-literate and neo-literate adults; replaced the older Shramik Vidyapeeth model; works under the Ministry of Skill Development and Entrepreneurship; gives priority to women and weaker sections.
+-- Reported progress: eleven States and UTs declared fully literate and Madhya Pradesh reported to have the largest number of adult learners (verify). Full literacy is generally taken as 95 percent or above (verify).
+-- Literacy definitions: Census 2011 treats a person aged 7 or above who can read and write with understanding in any language as literate. NEP 2020 defines literacy as the ability to read, write and compute with comprehension, plus critical life skills such as digital and financial literacy.
+- **PYQ link:** none direct; GS2 education and human resource questions.
+
+### PM-SETU (Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Announced in the Budget; approved by the Cabinet in 2025 and launched in October 2025 (reports say 4 October 2025; verify). Period 2025-30. A pan-India roll-out across 200 ITI clusters was approved on 7 July 2026 at the 4th National Steering Committee meeting. Earlier: Craftsmen Training Scheme through ITIs (1950) and the Skill India Mission (2015).
+- **Ministry and implementing agency:** Ministry of Skill Development and Entrepreneurship (MSDE). Special Purpose Vehicles (SPVs) will be set up for each cluster to oversee implementation and long-term operations.
+- **Objective:** Transform the vocational education ecosystem through industry partnerships and institutional reforms.
+- **Prelims and Mains points:**
+-- Upgradation of 1,000 Government ITIs and strengthening of five National Skill Training Institutes (NSTIs).
+-- Total outlay about ₹60,000 crore: Centre ₹30,000 crore, States ₹20,000 crore, industry ₹10,000 crore (reported).
+-- Hub-and-spoke model: 200 hub ITIs linked to 800 spoke ITIs (reported).
+-- SPV ownership: the industry partner holds 51 percent, and the Government of India and the State/UT each hold 24.5 percent.
+- **PYQ link:** Prelims 2017 (RPL, National Career Service), Prelims 2018 (PMKVY); Mains GS3 2015 (Make in India and Skill India), GS2 2021, GS2 2023.
+
+### Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Began in 2008 as the Jan Aushadhi Campaign, revamped in 2015, and renamed Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) in 2016.
+- **Ministry and implementing agency:** Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers. Implementing agency: the Pharmaceuticals and Medical Devices Bureau of India (PMBI).
+- **Objective:** Make quality generic medicines available at affordable prices through Jan Aushadhi Kendras.
+- **Prelims and Mains points:**
+-- PMBI was earlier the Bureau of Pharma PSUs of India (BPPI) and was renamed in 2019 (verify).
+-- Generic medicines are sold at prices well below branded ones through dedicated Kendras and a product basket of drugs and surgical items (current numbers: verify).
+-- Mains angle: out-of-pocket health expenditure, generic prescribing and quality assurance.
+- **PYQ link:** none direct in Prelims; health access questions in GS2.
+
+# GOVERNANCE, LOCAL BODIES, JUSTICE AND STATISTICS
+
+### PM-Viksit Gram Swaraj Yojana (PM-VGSY)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Cabinet approved on 28 October 2026 for 2026-27 to 2030-31 (the 16th Finance Commission cycle), outlay about ₹7,395.55 crore (Centre about ₹4,869.48 crore and States about ₹2,526.07 crore). It succeeds the Rashtriya Gram Swaraj Abhiyan (RGSA, launched 2018; revamped RGSA ran 2022-23 to 2025-26).
+- **Ministry and implementing agency:** Ministry of Panchayati Raj; States and UTs implement through State Panchayati Raj departments and institutes.
+- **Objective:** Strengthen Panchayats and traditional local bodies through capacity building and institutional support.
+- **Prelims and Mains points:**
+-- Direct beneficiaries: around 32 lakh elected representatives, Panchayat functionaries and other stakeholders. Institutional coverage: over 2.55 lakh Panchayats and traditional local bodies.
+-- Geographical coverage: all States and UTs, including traditional rural local government institutions in non-Part IX areas where Panchayats do not exist.
+-- Part IX of the Constitution (73rd Amendment, 1992) does not apply to certain areas (Article 243M), such as Fifth and Sixth Schedule areas and some hill areas; PESA 1996 extends Panchayat provisions to Scheduled Areas.
+-- No permanent posts are created; need-based contractual staff may be engaged (reported).
+- **PYQ link:** Prelims 2026 asked statements on the Revamped RGSA (period, key components). Mains GS2 2020 "functions, functionaries and funds to functionality"; PSIR-1 local government questions.
+
+### SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Launched on 24 April 2020 (National Panchayati Raj Day); property cards distribution started on 11 October 2020 (verify); pilot in selected States and later pan-India.
+- **Ministry and implementing agency:** Ministry of Panchayati Raj; Survey of India (drone mapping) and State Revenue Departments.
+- **Objective:** Give rural households a legal record of rights (property cards) for inhabited land using drone surveys.
+- **Prelims and Mains points:**
+-- Property cards help access bank credit, reduce disputes and improve Gram Panchayat planning and tax collection (Gram Panchayat Development Plan).
+-- Mains angle: land records, women's property titles and digital India land records.
+- **PYQ link:** none direct.
+
+### Fast Track Special Courts (FTSC) Scheme
+- **Scheme type:** Centrally Sponsored Scheme (funded partly from the Nirbhaya Fund).
+- **Timeline:** Launched in October 2019 after the Criminal Law (Amendment) Act, 2018 and Supreme Court directions. Continued several times; the Cabinet approved continuation on 4 November 2026 for five years from 1 April 2026 to 31 March 2031 with an outlay of ₹3,788.04 crore.
+- **Ministry and implementing agency:** Department of Justice, Ministry of Law and Justice; State Governments and High Courts set up and run the courts.
+- **Objective:** Speedy trial of rape cases and offences under the POCSO Act, including exclusive POCSO courts.
+- **Prelims and Mains points:**
+-- Operates in 29 States and Union Territories; courts to rise from 779 to about 850 (reported); about 4.02 lakh cases disposed of.
+-- POCSO Act, 2012 protects children from sexual abuse, exploitation and harassment; defines a child as any person below 18 years of age; enacted in line with India's commitment to the UN Convention on the Rights of the Child (1992).
+-- Exclusive POCSO courts were directed by the Supreme Court in districts with more than 100 pending POCSO cases.
+- **PYQ link:** GS2 on women's protection and child rights (GS2 2025 NCPCR in the digital era); GS1 2024 on gender concerns in programme design.
+
+### VISTAR (Viksit Bharat Initiative for Statistical Transformation, Analytics and Research) Scheme
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 4 November 2026 for FY 2026-27 to FY 2030-31 with an outlay of about ₹4,371.10 crore. It covers MoSPI's statistical and data-management activities (earlier statistical capacity schemes and the Economic Census).
+- **Ministry and implementing agency:** Ministry of Statistics and Programme Implementation (MoSPI), through the National Statistics Office (NSO) and State statistical systems.
+- **Objective:** Modernise India's statistical system with real-time, AI-ready, district-level data.
+- **Prelims and Mains points:**
+-- New indicators: Headline Index of Services Production and Index of Unincorporated Sector Enterprises, to measure economic activity beyond the organised corporate sector.
+-- State capacity: strengthens State-level statistical systems (Support for Statistical Strengthening) and supports district-level economic estimates.
+-- Eighth Economic Census: finances a census of non-farm establishments and workers, with data down to Gram Panchayat and ward levels. It is meant to capture the unorganised economy, which household and enterprise surveys cover only through samples.
+-- MoSPI plans about 59 surveys in this cycle versus 43 earlier (reported).
+- **PYQ link:** none direct; GS3 and GS2 questions on data quality and statistical reforms.
+
+# DEFENCE AND SPORTS
+
+### Agnipath Scheme
+- **Scheme type:** Recruitment policy and scheme of the Ministry of Defence (not a normal budget scheme).
+- **Timeline:** Approved by the Cabinet and announced on 14 June 2022 for recruitment of soldiers into the Army, Navy and Air Force.
+- **Ministry and implementing agency:** Ministry of Defence through the Department of Military Affairs (DMA) and the three Services.
+- **Objective:** Create a younger, more technology-friendly armed forces profile through short-term enrolment.
+- **Prelims and Mains points:**
+-- Agniveers are enrolled for four years, including about six months of training, under the respective Service Acts of each force.
+-- Up to 25 percent of each batch can be retained in the regular cadre on merit after four years.
+-- Seva Nidhi: exiting Agniveers receive a tax-free lump sum of about ₹11.71 lakh, built from their own monthly contribution and an equal government contribution with interest.
+-- Age limit: entry at 17.5 to 21 years, with a one-time relaxation for the first recruitment cycle.
+-- Pension: Agniveers do not get a pension or gratuity, which is the main criticism along with the short term.
+-- Department of Military Affairs (DMA): the department in the Ministry of Defence that deals with the armed forces, including jointness in procurement, training and staffing. It was created in December 2019 along with the post of Chief of Defence Staff (CDS). The CDS is its Secretary and also the Permanent Chairman of the Chiefs of Staff Committee.
+- **PYQ link:** none direct; GS3 internal security and GS2 defence reform. Kargil Review Committee, CDS and DMA belong together.
+
+### Assistance to National Sports Federations (ANSF)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Long-standing scheme (start year: verify). The Cabinet approved a revamped Khelo India Scheme and an enhanced ANSF on 31 July 2026 for 2026-27 to 2030-31 (the 16th Finance Commission cycle) with a combined outlay of about ₹36,441 crore. The ANSF part is ₹7,386.74 crore.
+- **Ministry and implementing agency:** Ministry of Youth Affairs and Sports; Sports Authority of India (SAI) and the recognised National Sports Federations (verify). The Ministry has issued operational guidelines with revised norms of assistance for components.
+- **Objective:** Fund national federations for coaching, sports science, equipment, foreign experts, exposure and participation in major events.
+- **Prelims and Mains points:**
+-- Khelo India (launched 2017-18) share of the combined outlay is about ₹29,054 crore (reported).
+-- Budget allocation for ANSF in 2026-27 stood at about ₹425 crore before the revamp (reported).
+- **PYQ link:** none found.

@@ -1,0 +1,213 @@
+# SCHEMES: STRUCTURED, SUBJECT AND SCHEME WISE (added 17 Dec 2026)
+
+### How to read this section
+- **Order of points for every scheme:** 1) Scheme type, 2) Timeline (initiated, period, earlier version if it is a continuation), 3) Ministry and implementing agency, 4) Objective, 5) Prelims and Mains points, 6) PYQ link.
+- **Sources:** your own notes are kept as written. Launch dates, outlays, ministries and 2025-26 Cabinet decisions were checked on the web (PIB, PMIndia, DD News and news reports, Nov-Dec 2026). Anything I could not confirm is tagged (verify). Older background facts come from my own knowledge and are also tagged (verify) where I am not sure.
+- **Scheme types:** Central Sector Scheme (CS) = 100 percent funded by the Centre and implemented by the Centre or its agencies. Centrally Sponsored Scheme (CSS) = funded by Centre and States in a sharing pattern, implemented by States. A policy, strategy, mission or campaign is not a budget scheme, so it is labelled as such.
+- **Finance Commission cycle:** most 2026-27 to 2030-31 approvals are the continuation of schemes for the 16th Finance Commission cycle, which starts on 1 April 2026.
+- **Duplicates merged:** ULLAS and DAY-NRLM appeared twice in your notes and are merged into one entry each; Lakhpati Didi sits under DAY-NRLM.
+
+# ECONOMY: INDUSTRY, MANUFACTURING AND CRITICAL MINERALS
+
+### PLI Scheme for Promoting Domestic Manufacturing of Medical Devices 2.0
+- **Scheme type:** Central Sector Scheme (production-linked incentive).
+- **Timeline:** Original PLI scheme for medical devices was approved in March 2020 (outlay about ₹3,420 crore, 2020-21 to 2027-28). PLI-MD 2.0 reopens and extends it up to FY 2035-36, with fresh applications invited in November 2026 and a reported extra outlay of about ₹2,700 crore (verify). Maximum gestation period 3 years and performance period 5 years.
+- **Ministry and implementing agency:** Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers. A Project Management Agency handles applications and disbursal (name of the agency: verify).
+- **Objective:** Reduce import dependence in medical devices, build domestic capacity in consumables, components and high-end equipment, and attract investment.
+- **Prelims and Mains points:**
+-- Four target segments: TS1 consumables, disposables and implants; TS2 critical components; TS3 high-end devices in nascent domestic manufacturing; TS4 high-end devices where only assembly operations exist in India.
+-- Minimum investment: for TS1, TS3 and TS4, applicants with average annual turnover below ₹150 crore in the last 3 years must invest at least ₹50 crore; those with ₹150 crore or more face no prescribed minimum. TS2 has no prescribed minimum.
+-- For TS4 the ₹50 crore is meant to achieve substantial value-chain integration and a new greenfield facility is not required. Greenfield investment is required under TS1, TS2 and TS3.
+-- PLI logic: incentive on incremental sales over a base year, which rewards scale and cuts the cost disadvantage against imports.
+- **PYQ link:** Mains GS3 2025 "Rationale of PLI, achievements, and how to improve it"; Prelims 2023 tagged PLI in the Groups tab. Answer frame: rationale (cost disadvantage, scale, supply-chain shift), achievements, gaps, reforms.
+
+### PM E-DRIVE Scheme (PM Electric Drive Revolution in Innovative Vehicle Enhancement)
+- **Scheme type:** Central Sector Scheme (verify the budget classification).
+- **Timeline:** Launched in September 2024. Originally notified for two years (to March 2026) and now extended to 31 March 2028. Earlier schemes it follows: FAME India Phase I (2015) and FAME II (2019), plus the short Electric Mobility Promotion Scheme 2024 (verify).
+- **Ministry and implementing agency:** Ministry of Heavy Industries (MHI). Support is disbursed to manufacturers and buyers through a digital portal; charging-infrastructure and testing-agency components run through MHI-approved agencies (verify).
+- **Objective:** Accelerate EV adoption, expand public charging infrastructure and strengthen the domestic EV manufacturing ecosystem.
+- **Prelims and Mains points:**
+-- Pan-India scheme with a total outlay of ₹11,900 crore.
+-- Covers e-2 Wheelers, e-3 Wheelers (including registered e-rickshaws, e-carts and L5), e-Ambulances, e-Trucks, e-Buses, charging infrastructure and upgrading of testing agencies.
+-- Registered e-2Ws get ₹2,500 per kWh, capped at ₹5,000 per vehicle, for vehicles priced up to ₹1.5 lakh ex-factory. Fund allocation ₹2,767 crore, aiming to support 45.79 lakh plus e-2Ws.
+-- The registered e-3W (L5) target sales were achieved and that segment closed on 26 December 2025. Support for e-3Ws (e-rickshaws and e-carts) continues until March 2028.
+-- Mains angle: EV transition needs charging density, battery supply chain (critical minerals), grid readiness and local manufacturing, not only demand incentives.
+- **PYQ link:** none direct. Use in GS3 energy, transport and environment answers; compare with FAME.
+
+### Container Manufacturing Promotion Scheme (Container Manufacturing Scheme)
+- **Scheme type:** Central Sector Scheme (verify).
+- **Timeline:** Announced in Union Budget 2026-27; Cabinet approval reported on 28 October 2026 (verify the exact date). Support runs up to FY 2039-40 (about three years to set up plants and ten years of production support). Earlier idea: a PLI for container manufacturing was discussed in 2022 but not rolled out.
+- **Ministry and implementing agency:** Ministry of Ports, Shipping and Waterways. The scheme guidelines name the operating agency (verify).
+- **Objective:** Build domestic container manufacturing capacity (about ten-fold, up to 7.5 lakh TEUs a year), cut import dependence on a few countries and reduce logistics costs.
+- **Prelims and Mains points:**
+-- Total outlay about ₹10,000 crore, with three main components.
+-- Interest Subvention Assistance (ISA): ₹859 crore, 3 percent a year on eligible term loans for greenfield container plants and brownfield expansion.
+-- Operational Expenditure Assistance (OEA): ₹8,891 crore, for containers made to global shipping standards and sold by eligible manufacturers, to bridge the cost gap.
+-- Testing and certification assistance: ₹150 crore for common facilities such as dynamic longitudinal impact testing.
+-- Facilities must be commissioned within three years of in-principle approval and meet global container standards.
+-- Fits with Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047.
+- **PYQ link:** none direct; use in GS3 infrastructure, trade and shipping answers with Sagarmala.
+
+### Critical Minerals Capex Scheme (Capex Support Scheme to Promote Critical Mineral Processing)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Approved by the Cabinet in early November 2026. Runs FY 2026-27 to FY 2030-31. It builds on the National Critical Mineral Mission (Cabinet January 2025, outlay ₹34,300 crore over seven years) and a separate ₹1,500 crore recycling incentive scheme approved in 2025 (verify date).
+- **Ministry and implementing agency:** Ministry of Mines. Beneficiaries are chosen by least-cost bidding (the bidder asking for the lowest capex support) and incentives are paid in tranches.
+- **Objective:** Create domestic processing capacity for lithium and nickel (cobalt as a by-product) so that India depends less on imported refined intermediates.
+- **Prelims and Mains points:**
+-- Total outlay ₹2,814 crore. Capital subsidy of 30 percent of eligible investment.
+-- Four processing plants: two lithium plants (each at least 30,000 tonnes) and two nickel plants (each at least 50,000 tonnes).
+-- Maximum support: ₹500 crore per beneficiary for lithium and ₹900 crore for nickel.
+-- Cobalt is recovered as a by-product of nickel processing.
+-- Mains angle: mining is only the first step; processing and refining are where import dependence and strategic risk sit (China dominates refining).
+- **PYQ link:** Prelims 2026 asked about rare earth elements and critical minerals; GS3 2025 asked about mining and environment. Expect "list of critical minerals", "rare earths vs critical minerals" and the National Critical Mineral Mission.
+
+### BHAVYA Rasayan Scheme (Bharat Audyogik Vikas Yojana Rasayan)
+- **Scheme type:** Central Sector Scheme (verify).
+- **Timeline:** Announced in Union Budget 2026-27; Cabinet approved on 24 July 2026. Five years, up to FY 2030-31.
+- **Ministry and implementing agency:** Ministry of Chemicals and Fertilizers (Department of Chemicals and Petrochemicals). States and industry are invited to set up the parks (implementing vehicle: verify).
+- **Objective:** Set up dedicated chemical parks to draw domestic and foreign investment, expand exports, reduce import dependence and deepen India's place in global value chains.
+- **Prelims and Mains points:**
+-- Outlay ₹3,030 crore for three mega chemical parks.
+-- Up to ₹1,000 crore of central support for each project.
+-- The scheme is also referred to as the Scheme of Chemical Parks; it was linked to the PCPIR (Petroleum, Chemicals and Petrochemicals Investment Regions) experience, whose uptake was weak (verify).
+- **PYQ link:** none found. Use in GS3 industry and manufacturing answers.
+
+### Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem
+- **Scheme type:** Central Sector Scheme (production-linked, sales-linked incentive; verify classification).
+- **Timeline:** Cabinet approval on 25 November 2026. Eight years, FY 2026-27 to FY 2033-34: FY 2026-27 and 2027-28 are the gestation period, incentives are paid from 2028-29 to 2032-33, and final settlement happens in 2033-34 on incremental sales of FY 2032-33.
+- **Ministry and implementing agency:** Ministry of Heavy Industries. Approved OEMs and component makers apply; guidelines were awaited at approval (verify).
+- **Objective:** Build domestic capacity for construction and infrastructure equipment that is largely imported and cut import dependence.
+- **Prelims and Mains points:**
+-- Outlay about ₹11,000 crore.
+-- Component 1: sales-linked incentive of 8 to 13 percent on incremental sales over a base year to OEMs and component makers.
+-- Component 2: viability gap funding of up to ₹375 crore for a dedicated testing facility so that domestic machines can be certified within the country.
+-- Seven categories covered: tunnel boring machines, off-highway trucks, hydraulic excavators, cranes (including ship-to-shore cranes), loaders, piling rigs and drilling machines, with their components.
+-- India has the third largest CIE industry after China and the United States.
+- **PYQ link:** none direct; use for Make in India and infrastructure answers.
+
+### RDI Fund (Research, Development and Innovation Scheme)
+- **Scheme type:** Central Sector Scheme (a fund-of-funds style scheme; verify).
+- **Timeline:** Announced in Budget 2025-26; approved by the Union Cabinet in July 2025 with a corpus of ₹1 lakh crore for six years.
+- **Ministry and implementing agency:** Department of Science and Technology (DST) is the nodal department. The fund is anchored in the Anusandhan National Research Foundation (ANRF).
+- **Objective:** Increase private-sector participation in high-risk, high-impact research and innovation.
+- **Prelims and Mains points:**
+-- Two-level structure: a Special Purpose Fund within ANRF holds the corpus, and Second-Level Fund Managers (SLFMs) such as the Technology Development Board (TDB) and BIRAC finance eligible projects.
+-- ANRF was created by the ANRF Act 2023 and replaced SERB (verify).
+-- Mains angle: India's gross expenditure on R&D is about 0.65 percent of GDP, with a low private share (verify), which the fund tries to correct.
+- **PYQ link:** Prelims 2015 (National Innovation Foundation) and 2019 (Atal Innovation Mission); Mains GS3 2025 (semiconductor mission) share the innovation theme.
+
+### National Strategy on Additive Manufacturing (NSAM)
+- **Scheme type:** Strategy (not a budget scheme).
+- **Timeline:** Launched in February 2022. First phase targets were set for 2025.
+- **Ministry and implementing agency:** Ministry of Electronics and Information Technology (MeitY).
+- **Objective:** Make India a significant global additive manufacturing (AM, or 3D printing) hub aligned with Make in India and Atmanirbhar Bharat.
+- **Prelims and Mains points:**
+-- Targets: 5 percent of the global AM market, about USD 1 billion contribution to GDP by 2025, 50 India-specific technologies, 100 start-ups, 500 new products and training of one lakh workers.
+-- Progress reported: more than 1.54 lakh people trained, 56 start-ups supported and 65 India-specific technologies developed, so the skilling target was exceeded.
+-- AM builds objects layer by layer from digital designs; useful in aerospace, medical implants and defence.
+- **PYQ link:** none found.
+
+# ECONOMY: MSMEs, STARTUPS, CREDIT AND EXPORTS
+
+### National SC-ST Hub (NSSH)
+- **Scheme type:** Central Sector Scheme (verify).
+- **Timeline:** Launched in 2016 (October 2016, verify) as part of Stand-Up India-era efforts. Continued in later cycles (verify).
+- **Ministry and implementing agency:** Ministry of Micro, Small and Medium Enterprises (MSME). Implemented through the National Small Industries Corporation (NSIC).
+- **Objective:** Help SC/ST entrepreneurs and enterprises to take part in government and large-buyer procurement and to grow.
+- **Prelims and Mains points:**
+-- Capital subsidy of 25 percent on institutional credit for plant and machinery, capped at ₹25 lakh, under the Special Credit Linked Capital Subsidy Scheme (SCLCSS).
+-- Single Point Registration Scheme (SPRS): registered MSEs get free tender sets and exemption from earnest money deposit (EMD) in government purchases.
+-- Special Marketing Assistance Scheme (SMAS): support for exhibitions and trade fairs.
+-- Bank loan processing reimbursement: 80 percent of the processing fee or ₹1 lakh, whichever is lower.
+-- Business Accelerator Programme: mentorship, capacity building, Udyam registration and GeM onboarding. Vendor development programmes connect SC/ST units with large buyers, including CPSEs.
+-- Target: 4 percent procurement from SC/ST-owned MSEs under the Public Procurement Policy for MSEs Order, 2012. Actual procurement rose from ₹99.37 crore (0.07 percent) in 2015-16 to ₹3,738.34 crore (1.59 percent) in 2025-26, about 37 times, but still far below the 4 percent target.
+- **PYQ link:** GS2 2014 exclusion question (do schemes for backward communities exclude them from urban business?); GS1 2016 on Scheduled Tribes provisions.
+
+### Prime Minister's Employment Generation Programme (PMEGP)
+- **Scheme type:** Central Sector Scheme (credit-linked subsidy).
+- **Timeline:** Launched in 2008-09 by merging the Prime Minister's Rozgar Yojana (PMRY, 1993) and the Rural Employment Generation Programme (REGP, 1995). Continued through the 15th Finance Commission cycle (2021-22 to 2025-26, outlay about ₹13,554 crore); continuation for 2026-31 (verify).
+- **Ministry and implementing agency:** Ministry of MSME. Nodal agency nationally is the Khadi and Village Industries Commission (KVIC); at State level KVIC, State KVIBs and District Industries Centres; loans through banks.
+- **Objective:** Generate self-employment through new micro-enterprises in non-farm sectors.
+- **Prelims and Mains points:**
+-- Margin money subsidy is 15 to 35 percent of the project cost depending on category and rural or urban location (verify); beneficiary contribution 5 to 10 percent.
+-- Maximum project cost ₹50 lakh in manufacturing and ₹20 lakh in service sector (verify).
+-- The scheme replaced two older schemes, which is a common trap.
+- **PYQ link:** none direct in Prelims; self-employment and unemployment appear in GS3 and Essay.
+
+### Pradhan Mantri Mudra Yojana (PMMY)
+- **Scheme type:** Credit scheme operated by banks and financial institutions (not a subsidy scheme); guarantee cover comes from the CGFMU.
+- **Timeline:** Launched on 8 April 2015. Tarun Plus category added later. The credit guarantee cover now runs until March 2031.
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Loans are given by banks, regional rural banks, small finance banks, NBFCs and microfinance institutions; refinance by MUDRA, a subsidiary of SIDBI (Small Industries Development Bank of India).
+- **Objective:** Give collateral-free loans up to ₹10 lakh (now ₹20 lakh in the top band) to non-corporate, non-farm micro and small enterprises.
+- **Prelims and Mains points:**
+-- Categories: Shishu (up to ₹50,000), Kishor (₹50,000 to ₹5 lakh), Tarun (₹5 lakh to ₹10 lakh). The newer Tarun Plus band doubles the ceiling to ₹20 lakh for borrowers who repaid earlier Tarun loans.
+-- Track record in your notes: more than 60.36 crore Mudra loans worth about ₹43.34 lakh crore had been sanctioned as of September 2026.
+-- MUDRA does not lend directly to borrowers; it refinances lenders. This is the usual Prelims trap.
+-- Mains angle: rising loan numbers but small average ticket size, NPA concerns in Shishu loans and uneven use.
+- **PYQ link:** Prelims 2016 "PM MUDRA Yojana is aimed at...". Trap: "refinancing institutions for small business" vs "direct loans to farmers".
+
+### Credit Guarantee Fund for Micro Units (CGFMU)
+- **Scheme type:** Credit guarantee fund (trust fund managed by NCGTC); Government of India funded.
+- **Timeline:** Created with PMMY in 2015-16 (verify). The Cabinet extended it on 11 November 2026 until 31 March 2031 with a corpus of about ₹5,000 crore, which is meant to back about ₹12.6 lakh crore of loans over the period (verify). A reported cut in the annual guarantee fee from 1 percent to 0.75 percent is to be notified (verify).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). Guarantees are provided through the National Credit Guarantee Trustee Company (NCGTC), which acts as trustee.
+- **Objective:** Give lenders guarantee cover against default on PMMY loans so that they lend to micro units without collateral.
+- **Prelims and Mains points:**
+-- Covers loans up to ₹20 lakh to eligible micro enterprises under PMMY.
+-- Not the same as CGTMSE (the Credit Guarantee Fund Trust for Micro and Small Enterprises, set up by the MSME Ministry and SIDBI in 2000); keep the NCGTC and CGTMSE difference ready.
+- **PYQ link:** no direct Prelims question on the guarantee funds (Pre 2026 asked NBFCs, a different topic). Expect "which institution administers" style questions.
+
+### Stand-Up India Scheme
+- **Scheme type:** Credit scheme with a credit guarantee fund (Credit Guarantee Fund for Stand-Up India Loans, CGFSIL).
+- **Timeline:** Launched on 5 April 2016. The Cabinet extended the credit guarantee fund and the scheme to 31 March 2031 (11 November 2026), with a corpus of about ₹4,111 crore (verify; reported by one source).
+- **Ministry and implementing agency:** Ministry of Finance (Department of Financial Services). SIDBI is the lead agency and runs the Stand-Up India portal; guarantees are provided through NCGTC; loans through scheduled commercial banks.
+- **Objective:** Promote entrepreneurship among women and SC and ST borrowers by easing bank credit for new enterprises.
+- **Prelims and Mains points:**
+-- Eligible borrowers: women, SC and ST entrepreneurs setting up new (greenfield) enterprises.
+-- Loan quantum: composite (working capital plus term loan) or term loan above ₹10 lakh and up to ₹1 crore, up to 85 percent of the project cost.
+-- Eligible sectors: manufacturing, services, trading and agri-allied activities.
+-- Credit guarantee coverage 85 percent of the loan; standard guarantee fee 0.50 percent.
+-- Borrower rule: each bank branch is expected to finance at least one SC or ST borrower and one woman borrower.
+- **PYQ link:** Prelims 2016 asked the purpose of Stand-Up India and refinance statements. Mains link: GS2 2014 (do schemes for backward communities exclude them from urban business).
+
+### National Credit Guarantee Trustee Company (NCGTC)
+- **Scheme type:** Institution (a trustee company), not a scheme.
+- **Timeline:** Set up in 2014 by the Government of India.
+- **Ministry and implementing agency:** Department of Financial Services, Ministry of Finance.
+- **Objective:** Act as the common trustee and manager of several credit guarantee funds.
+- **Prelims and Mains points:**
+-- Manages CGFMU, the Credit Guarantee Fund for Stand-Up India, the Credit Guarantee Fund for Education Loans and the Credit Guarantee Scheme for Startups (CGSS).
+-- Do not confuse it with CGTMSE (MSME Ministry and SIDBI).
+- **PYQ link:** none direct.
+
+### PM Vishwakarma
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 16 August 2023 and launched on 17 September 2023 (Vishwakarma Jayanti). Outlay ₹13,000 crore for FY 2023-24 to FY 2027-28.
+- **Ministry and implementing agency:** Ministry of MSME, with the Ministry of Skill Development and Entrepreneurship and the Department of Financial Services of the Finance Ministry.
+- **Objective:** Support traditional artisans and craftspeople (18 trades) with recognition, skills, tools, credit and market linkage.
+- **Prelims and Mains points:**
+-- Benefits: PM Vishwakarma certificate and ID card, skill training with a stipend of ₹500 a day, a toolkit incentive of ₹15,000, and collateral-free credit of ₹1 lakh then ₹2 lakh at a concessional rate of 5 percent (verify).
+-- Artisans are enrolled through Common Service Centres using biometric verification, through Gram Panchayats and urban local bodies (verify).
+-- Trades include carpenter, boat maker, blacksmith, goldsmith, potter, cobbler, mason, barber and washerman.
+- **PYQ link:** none found; use in GS1 art and craft and GS3 inclusive growth answers.
+
+### PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)
+- **Scheme type:** Central Sector Scheme (credit facility with interest subsidy).
+- **Timeline:** Launched on 1 June 2020 after COVID-19 for street vendors. The Cabinet approved restructuring and extension of the lending period on 27 August 2025: until 31 March 2030 with an outlay of ₹7,332 crore.
+- **Ministry and implementing agency:** Ministry of Housing and Urban Affairs. SIDBI is the implementing agency (verify); the Department of Financial Services facilitates loans and credit cards.
+- **Objective:** Give affordable working-capital loans to street vendors to restart and grow their business and encourage digital transactions.
+- **Prelims and Mains points:**
+-- Restructured scheme aims to reach about 1.15 crore beneficiaries, including 50 lakh new ones (verify).
+-- Loan ceilings raised in tranches: ₹15,000 (first), ₹25,000 (second), ₹50,000 (third) (verify). UPI-linked RuPay credit card for borrowers who repaid the second loan; digital cashback incentives; coverage extended to census towns and peri-urban areas.
+-- Legal base: Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014.
+- **PYQ link:** none found.
+
+### Export Promotion Mission
+- **Scheme type:** Central Sector Scheme (umbrella mission).
+- **Timeline:** Cabinet approved on 12 November 2025. Runs FY 2025-26 to FY 2030-31 with an outlay of ₹25,060 crore.
+- **Ministry and implementing agency:** Ministry of Commerce and Industry (Department of Commerce). The Directorate General of Foreign Trade (DGFT) implements it through a dedicated digital platform.
+- **Objective:** Strengthen the export ecosystem and improve competitiveness, mainly of MSMEs, first-time exporters and labour-intensive sectors exposed to global shocks.
+- **Prelims and Mains points:**
+-- Two sub-schemes. Niryat Protsahan (financial, about ₹10,401 crore): interest subvention, export factoring, collateral guarantees, e-commerce export credit cards and credit enhancement for market diversification, so that small exporters can borrow more easily.
+-- Niryat Disha (non-financial, about ₹14,659 crore): market access, quality and compliance, certification, branding, packaging, trade information, export warehousing and inland transport support.
+-- Allocation split between the two sub-schemes is from one source (verify).
+- **PYQ link:** none direct; GS3 trade questions often ask for the way forward for exports.

@@ -1,0 +1,228 @@
+
+# SOCIAL JUSTICE: WOMEN AND RURAL LIVELIHOODS
+
+### Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM) and Lakhpati Didi
+- **Scheme type:** Centrally Sponsored Scheme (Centre and States share cost; 75:25 for most States and 90:10 for the North-East and Himalayan States; verify).
+- **Timeline:** Launched in June 2011 as Aajeevika, the National Rural Livelihoods Mission, and renamed DAY-NRLM in 2015. Lakhpati Didi was announced in August 2023 with a target of 2 crore, raised to 3 crore in 2024 and then to 6 crore by March 2029. Earlier: Swarnjayanti Gram Swarozgar Yojana (SGSY, 1999) was restructured into NRLM.
+- **Ministry and implementing agency:** Ministry of Rural Development. State Rural Livelihoods Missions (SRLMs) implement through community institutions: self-help groups (SHGs), village organisations and cluster-level federations.
+- **Objective:** Reduce rural poverty by promoting sustainable livelihoods and improving poor rural households' access to financial services.
+- **Prelims and Mains points:**
+-- Core model: organises poor rural women into SHGs, then into village organisations and cluster-level federations; trained community professionals and self-help are the core approach.
+-- SHG-Bank Linkage: started by NABARD in 1992 as a pilot project and among the world's largest microfinance programmes.
+-- Interest subvention: women SHGs get collateral-free loans with an interest subvention so that the effective cost of borrowing is low.
+-- World Bank has assisted the programme but it is mainly financed by the Centre and States on a cost-sharing basis.
+-- A Lakhpati Didi is an SHG member whose household earns at least ₹1 lakh a year. Target: 6 crore by March 2029, a higher target than the 3 crore announced earlier. Reported status: the 3 crore milestone was reached early (3.01 crore by February 2026) and later counts of 3.5 to 3.76 crore differ by source (verify).
+-- Livelihood diversification: support goes to farm, off-farm and non-farm activities. Delivery vehicle is DAY-NRLM.
+-- Mains angle: SHGs and empowerment (economic, social, political, financial inclusion) and limits such as low enterprise scale, repayment pressure and elite capture.
+- **PYQ link:** Prelims 2012 (NRLM), 2023 (SHG statements); Mains GS2 2013, 2014, 2015, 2017, 2020 and 2021. Prepare one flexible SHG answer with five dimensions: economic, social, political, financial inclusion and limits.
+
+### DDU-GKY 2.0 (Deen Dayal Upadhyaya Grameen Kaushalya Yojana)
+- **Scheme type:** Centrally Sponsored Scheme under DAY-NRLM.
+- **Timeline:** Launched in 2014 (25 September 2014) as a placement-linked skill programme for poor rural youth, building on the earlier Aajeevika Skills initiative. DDU-GKY 2.0 was introduced through revised guidelines from FY 2025-26. For 2026-28, all 31 participating States/UTs have been allocated more than 9 lakh training targets.
+- **Ministry and implementing agency:** Ministry of Rural Development. Implemented by State Governments through Project Implementing Agencies (PIAs).
+- **Objective:** Skill rural youth for wage employment and sustained livelihoods through placement-linked training.
+- **Prelims and Mains points:**
+-- Targets rural youth aged 15 to 35 years; training generally 3 to 12 months.
+-- 2.0 emphasises industry-led training, sustainable employment, post-placement support, upskilling and reskilling, following the continuum skill, placement, retention and wage progression, so outcomes are tracked beyond training.
+-- Training is expanding to emerging areas: electric-vehicle maintenance, renewable energy, logistics, healthcare, care economy, retail, hospitality, and media and entertainment.
+-- Compare with RSETIs (Rural Self Employment Training Institutes) that train rural youth for self-employment (verify).
+- **PYQ link:** Prelims 2017 (Recognition of Prior Learning, National Career Service), Prelims 2018 (PMKVY); Mains GS3 2015 (Make in India and Skill India), GS2 2021 (earn while you learn), GS2 2023 (skill, education and employment).
+
+# SOCIAL JUSTICE: SCHEDULED CASTES, SCHEDULED TRIBES AND PARTICULARLY VULNERABLE TRIBAL GROUPS
+
+### PM-AJAY (Pradhan Mantri Anusuchit Jaati Abhyuday Yojana)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Implemented from 2021-22 by merging three earlier schemes: Pradhan Mantri Adarsh Gram Yojana (PMAGY), Special Central Assistance to Scheduled Castes Sub Plan (SCA to SCSP) and Babu Jagjivan Ram Chhatrawas Yojana (BJRCY). Status reported: as of 8 September 2026, 18,093 villages had been declared Adarsh Grams. Continuation beyond 2025-26 (verify).
+- **Ministry and implementing agency:** Ministry of Social Justice and Empowerment (MoSJE); States and UTs implement.
+- **Objective:** Socio-economic development of Scheduled Castes by combining village development, livelihood generation and educational support to address infrastructure, employment and educational gaps.
+- **Prelims and Mains points:**
+-- Three components: Adarsh Gram (development of SC-dominated villages); Grants-in-Aid (skill development, livelihoods, income-generating activities and infrastructure); Hostels (construction and repair of residential facilities for SC students).
+-- Village eligibility: villages with 40 percent or more SC population and a total population of at least 500 are eligible for infrastructure assistance.
+- **PYQ link:** GS2 2014 (do schemes for backward communities exclude them?), GS2 2019 (awareness and involvement), GS2 2023 (discriminatory by nature); GS1 2016 and 2017 (Scheduled Tribes constitutional provisions).
+
+### Pradhan Mantri Janjatiya Vikas Mission (PMJVM), Van Dhan and MSP for Minor Forest Produce
+- **Scheme type:** Mission under the Ministry of Tribal Affairs (the MSP for MFP scheme is a Centrally Sponsored Scheme; verify).
+- **Timeline:** The MSP for Minor Forest Produce scheme began in 2013-14; Van Dhan Vikas Kendras were launched in April 2018; PMJVM was set up in 2021 to combine these (verify). TRIFED was set up in 1987.
+- **Ministry and implementing agency:** Ministry of Tribal Affairs; TRIFED (Tribal Cooperative Marketing Development Federation of India) is the nodal agency for the MSP for MFP scheme and markets tribal products under the "Tribes India" brand.
+- **Objective:** Help tribal families earn more from Minor Forest Produce (MFP) through value addition and price support.
+- **Prelims and Mains points:**
+-- Works through Van Dhan Vikas Kendras (VDVKs). A VDVK is a cluster of 15 Self-Help Groups of about 300 tribal members.
+-- MSP for MFP gives a price floor for collected forest produce.
+-- TRIFED was set up in 1987 under the Multi-State Co-operative Societies Act.
+-- Legal base for tribal ownership of MFP: the Forest Rights Act, 2006 and PESA, 1996.
+- **PYQ link:** Prelims has asked the Forest Rights Act three times (2013 authority to initiate recognition, 2018 Critical Wildlife Habitat, 2021 nodal ministry). Mains: GS1 2016 and 2017.
+
+### PM-JANMAN (Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan)
+- **Scheme type:** Mission (Central Sector and Centrally Sponsored components across nine ministries; verify).
+- **Timeline:** Launched on 15 November 2023 (Janjatiya Gaurav Divas) with ₹24,000 crore over three years (FY 2023-24 to 2025-26); a later extension to March 2027 is reported only by secondary sources (verify).
+- **Ministry and implementing agency:** Ministry of Tribal Affairs (nodal) with several line ministries; States implement.
+- **Objective:** Saturation of basic facilities for Particularly Vulnerable Tribal Groups (PVTGs).
+- **Prelims and Mains points:**
+-- There are 75 PVTGs.
+-- Interventions include pucca housing, roads, drinking water, mobile medical units, hostels, Anganwadis and solar off-grid power (verify list).
+-- PVTGs were earlier called Primitive Tribal Groups, identified from the Dhebar Commission period (1960-61) and renamed PVTG in 2006 (verify).
+-- Status in 2026: about 540 Van Dhan Vikas Kendras sanctioned as of August 2026 (secondary report).
+- **PYQ link:** Prelims 2019 asked PVTG statements (they live in 18 States and one Union Territory); Mains GS1 tribal questions.
+
+### Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DA-JGUA, also PM-JUGA)
+- **Scheme type:** Umbrella mission (convergence of schemes across ministries).
+- **Timeline:** Approved by the Cabinet on 18 September 2024 and launched in October 2024 with an outlay of about ₹79,156 crore over five years (Centre about ₹56,333 crore and States about ₹22,823 crore; verify).
+- **Ministry and implementing agency:** Ministry of Tribal Affairs (nodal) with 17 ministries.
+- **Objective:** Improve the socio-economic condition of tribal communities through saturation of tribal-majority and aspirational-district villages.
+- **Prelims and Mains points:**
+-- Covers more than 63,000 villages (about 63,843 across 549 districts; verify), with about 5 crore tribal people.
+-- Sometimes called PM-JUGA (Pradhan Mantri Janjatiya Unnat Gram Abhiyan).
+-- Compare with PM-JANMAN, which is only for PVTGs.
+- **PYQ link:** GS1 2018 aspirational-district convergence answer structure also fits; tribal development questions in GS1 and GS2.
+
+# SOCIAL JUSTICE: ELDERLY, PERSONS WITH DISABILITIES AND MARGINALISED GROUPS
+
+### National Social Assistance Programme (NSAP)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Launched on 15 August 1995 under Article 41 (Directive Principles). The Cabinet on 14 October 2026 approved continuation for 2026-27 to 2030-31 with an outlay of ₹53,428 crore and revised disability pension norms. Reported to be renamed Pradhan Mantri Samajik Sahayata Yojana (verify).
+- **Ministry and implementing agency:** Ministry of Rural Development; States and UTs disburse pensions, often with their own top-up.
+- **Objective:** Give a basic level of financial assistance to elderly, widows, persons with disabilities and bereaved households living below the poverty line.
+- **Prelims and Mains points:**
+-- New disability pension rates: ₹375 a month up to 79 years and ₹625 a month for 80 years and above. A single source reports the eligibility benchmark falling to 40 percent disability from 80 percent (verify).
+-- Indira Gandhi National Old Age Pension Scheme (IGNOAPS): monthly pension of ₹200 for eligible persons aged 60 to 79 and ₹500 for those aged 80 and above.
+-- Indira Gandhi National Widow Pension Scheme (IGNWPS, 2009): ₹300 a month for eligible widows aged 40 years and above, rising to ₹500 on reaching 80.
+-- Indira Gandhi National Disability Pension Scheme (IGNDPS, 2009): ₹300 a month for persons aged 18 years and above with 80 percent or more disability, rising to ₹500 after 80 years; revised as above.
+-- National Family Benefit Scheme (NFBS): one-time assistance of ₹20,000 to a household on the death of its primary breadwinner.
+-- Annapurna Scheme: 10 kg of food grains a month to eligible senior citizens who qualify for old-age assistance but are not receiving a pension under IGNOAPS.
+-- Reported coverage about 3.2 crore beneficiaries.
+- **PYQ link:** none direct; GS2 vulnerable sections and GS4 compassion cases.
+
+### SMILE - Beggary Scheme (Support for Marginalised Individuals for Livelihood and Enterprise)
+- **Scheme type:** Central Sector Scheme (umbrella scheme; the begging component is called SMILE-Beggary; verify).
+- **Timeline:** SMILE was launched in 2022 (verify). The beggary component runs FY 2026-31; it operates in 216 cities and aims to cover 295 cities by FY 2030-31. The Government aims to make 100 cities begging-free by 2031.
+- **Ministry and implementing agency:** Ministry of Social Justice and Empowerment; implemented with State and city agencies and NGOs (verify).
+- **Objective:** Comprehensive rehabilitation of persons engaged in begging, including shelter, counselling, education, skills and livelihood.
+- **Prelims and Mains points:**
+-- A Begging-Free City Framework with measurable KPIs has been introduced.
+-- Reported progress varies by source: about 10,200 people rehabilitated across 216 cities by July 2026 and 15,794 rehabilitated of 49,552 identified by December 2026 (verify).
+-- Legal background: begging laws based on the Bombay Prevention of Begging Act, 1959; the Delhi High Court (2018) struck down penal provisions as applied to Delhi (verify). Mains angle: decriminalisation versus rehabilitation, Article 21 and dignity.
+- **PYQ link:** none direct.
+
+### PM-DAKSH (Pradhan Mantri Dakshata Aur Kushalta Sampann Hitgrahi)
+- **Scheme type:** Central Sector Scheme (now merged).
+- **Timeline:** Launched during 2020-21. From 2024-25 it was merged with the Pradhan Mantri Kaushal Vikas Yojana (PMKVY) of the Ministry of Skill Development and Entrepreneurship because it was an additionality to PMKVY and all job roles came from the Skill India Digital Hub (SIDH) portal.
+- **Ministry and implementing agency:** Department of Social Justice and Empowerment (DoSJE); implemented by three Corporations: NSFDC, NBCFDC and NSKFDC.
+- **Objective:** Skill training for SC, OBC, EWS, De-notified Tribes (DNTs) and Safai Karamcharis including waste pickers, to encourage self-employment and wage employment.
+- **Prelims and Mains points:**
+-- DoSJE released funds to the Corporations, which reimbursed training costs to institutes empanelled under PMKVY.
+-- After training, institutes had to provide employment (wage or self-employment) to at least 70 percent of trained candidates, failing which the third instalment (30 percent of the training cost) was forfeited.
+-- Reported outcome for 2020-24: about 1.87 lakh trained and about 96,000 placed (secondary report; verify).
+- **PYQ link:** GS2 2021 (earn while you learn) and GS2 2023 on skill and employment; none direct for PM-DAKSH.
+
+# SOCIAL JUSTICE: EDUCATION, SKILLING AND HEALTH
+
+### ULLAS - Understanding of Lifelong Learning for All in Society (New India Literacy Programme)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Approved for 2022-23 to 2026-27 with an outlay of ₹1,037.90 crore (launched in September 2022; verify). Earlier literacy programmes: National Literacy Mission (1988) and Saakshar Bharat (2009).
+- **Ministry and implementing agency:** Department of School Education and Literacy, Ministry of Education; States and UTs implement, mostly through volunteers; NIOS conducts the assessment.
+- **Objective:** Make non-literate adults aged 15 years and above functionally literate, with a target of 5 crore learners (about one crore a year).
+- **Prelims and Mains points:**
+-- Follows the principle of Kartavya Bodh.
+-- Integrates foundational literacy and numeracy, critical life skills (financial and digital literacy), vocational skills, basic education and continuing education.
+-- DIKSHA (Digital Infrastructure for Knowledge Sharing) hosts ULLAS learning material; OTLAS (Online Teaching, Learning and Assessment System) is integrated with the ULLAS portal and mobile app, built with technical support from the National Informatics Centre (NIC).
+-- National Institute of Open Schooling (NIOS): established in 1989, autonomous organisation under the Ministry of Education, headquartered in Noida, the largest open schooling system in the world; conducts the FLNAT (Foundational Literacy and Numeracy Assessment Test) for ULLAS learners and certifies basic literacy.
+-- Jan Shikshan Sansthan (JSS): district-level institute for vocational training of non-literate and neo-literate adults; replaced the older Shramik Vidyapeeth model; works under the Ministry of Skill Development and Entrepreneurship; gives priority to women and weaker sections.
+-- Reported progress: eleven States and UTs declared fully literate and Madhya Pradesh reported to have the largest number of adult learners (verify). Full literacy is generally taken as 95 percent or above (verify).
+-- Literacy definitions: Census 2011 treats a person aged 7 or above who can read and write with understanding in any language as literate. NEP 2020 defines literacy as the ability to read, write and compute with comprehension, plus critical life skills such as digital and financial literacy.
+- **PYQ link:** none direct; GS2 education and human resource questions.
+
+### PM-SETU (Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Announced in the Budget; approved by the Cabinet in 2025 and launched in October 2025 (reports say 4 October 2025; verify). Period 2025-30. A pan-India roll-out across 200 ITI clusters was approved on 7 July 2026 at the 4th National Steering Committee meeting. Earlier: Craftsmen Training Scheme through ITIs (1950) and the Skill India Mission (2015).
+- **Ministry and implementing agency:** Ministry of Skill Development and Entrepreneurship (MSDE). Special Purpose Vehicles (SPVs) will be set up for each cluster to oversee implementation and long-term operations.
+- **Objective:** Transform the vocational education ecosystem through industry partnerships and institutional reforms.
+- **Prelims and Mains points:**
+-- Upgradation of 1,000 Government ITIs and strengthening of five National Skill Training Institutes (NSTIs).
+-- Total outlay about ₹60,000 crore: Centre ₹30,000 crore, States ₹20,000 crore, industry ₹10,000 crore (reported).
+-- Hub-and-spoke model: 200 hub ITIs linked to 800 spoke ITIs (reported).
+-- SPV ownership: the industry partner holds 51 percent, and the Government of India and the State/UT each hold 24.5 percent.
+- **PYQ link:** Prelims 2017 (RPL, National Career Service), Prelims 2018 (PMKVY); Mains GS3 2015 (Make in India and Skill India), GS2 2021, GS2 2023.
+
+### Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Began in 2008 as the Jan Aushadhi Campaign, revamped in 2015, and renamed Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) in 2016.
+- **Ministry and implementing agency:** Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers. Implementing agency: the Pharmaceuticals and Medical Devices Bureau of India (PMBI).
+- **Objective:** Make quality generic medicines available at affordable prices through Jan Aushadhi Kendras.
+- **Prelims and Mains points:**
+-- PMBI was earlier the Bureau of Pharma PSUs of India (BPPI) and was renamed in 2019 (verify).
+-- Generic medicines are sold at prices well below branded ones through dedicated Kendras and a product basket of drugs and surgical items (current numbers: verify).
+-- Mains angle: out-of-pocket health expenditure, generic prescribing and quality assurance.
+- **PYQ link:** none direct in Prelims; health access questions in GS2.
+
+# GOVERNANCE, LOCAL BODIES, JUSTICE AND STATISTICS
+
+### PM-Viksit Gram Swaraj Yojana (PM-VGSY)
+- **Scheme type:** Centrally Sponsored Scheme.
+- **Timeline:** Cabinet approved on 28 October 2026 for 2026-27 to 2030-31 (the 16th Finance Commission cycle), outlay about ₹7,395.55 crore (Centre about ₹4,869.48 crore and States about ₹2,526.07 crore). It succeeds the Rashtriya Gram Swaraj Abhiyan (RGSA, launched 2018; revamped RGSA ran 2022-23 to 2025-26).
+- **Ministry and implementing agency:** Ministry of Panchayati Raj; States and UTs implement through State Panchayati Raj departments and institutes.
+- **Objective:** Strengthen Panchayats and traditional local bodies through capacity building and institutional support.
+- **Prelims and Mains points:**
+-- Direct beneficiaries: around 32 lakh elected representatives, Panchayat functionaries and other stakeholders. Institutional coverage: over 2.55 lakh Panchayats and traditional local bodies.
+-- Geographical coverage: all States and UTs, including traditional rural local government institutions in non-Part IX areas where Panchayats do not exist.
+-- Part IX of the Constitution (73rd Amendment, 1992) does not apply to certain areas (Article 243M), such as Fifth and Sixth Schedule areas and some hill areas; PESA 1996 extends Panchayat provisions to Scheduled Areas.
+-- No permanent posts are created; need-based contractual staff may be engaged (reported).
+- **PYQ link:** Prelims 2026 asked statements on the Revamped RGSA (period, key components). Mains GS2 2020 "functions, functionaries and funds to functionality"; PSIR-1 local government questions.
+
+### SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Launched on 24 April 2020 (National Panchayati Raj Day); property cards distribution started on 11 October 2020 (verify); pilot in selected States and later pan-India.
+- **Ministry and implementing agency:** Ministry of Panchayati Raj; Survey of India (drone mapping) and State Revenue Departments.
+- **Objective:** Give rural households a legal record of rights (property cards) for inhabited land using drone surveys.
+- **Prelims and Mains points:**
+-- Property cards help access bank credit, reduce disputes and improve Gram Panchayat planning and tax collection (Gram Panchayat Development Plan).
+-- Mains angle: land records, women's property titles and digital India land records.
+- **PYQ link:** none direct.
+
+### Fast Track Special Courts (FTSC) Scheme
+- **Scheme type:** Centrally Sponsored Scheme (funded partly from the Nirbhaya Fund).
+- **Timeline:** Launched in October 2019 after the Criminal Law (Amendment) Act, 2018 and Supreme Court directions. Continued several times; the Cabinet approved continuation on 4 November 2026 for five years from 1 April 2026 to 31 March 2031 with an outlay of ₹3,788.04 crore.
+- **Ministry and implementing agency:** Department of Justice, Ministry of Law and Justice; State Governments and High Courts set up and run the courts.
+- **Objective:** Speedy trial of rape cases and offences under the POCSO Act, including exclusive POCSO courts.
+- **Prelims and Mains points:**
+-- Operates in 29 States and Union Territories; courts to rise from 779 to about 850 (reported); about 4.02 lakh cases disposed of.
+-- POCSO Act, 2012 protects children from sexual abuse, exploitation and harassment; defines a child as any person below 18 years of age; enacted in line with India's commitment to the UN Convention on the Rights of the Child (1992).
+-- Exclusive POCSO courts were directed by the Supreme Court in districts with more than 100 pending POCSO cases.
+- **PYQ link:** GS2 on women's protection and child rights (GS2 2025 NCPCR in the digital era); GS1 2024 on gender concerns in programme design.
+
+### VISTAR (Viksit Bharat Initiative for Statistical Transformation, Analytics and Research) Scheme
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Cabinet approved on 4 November 2026 for FY 2026-27 to FY 2030-31 with an outlay of about ₹4,371.10 crore. It covers MoSPI's statistical and data-management activities (earlier statistical capacity schemes and the Economic Census).
+- **Ministry and implementing agency:** Ministry of Statistics and Programme Implementation (MoSPI), through the National Statistics Office (NSO) and State statistical systems.
+- **Objective:** Modernise India's statistical system with real-time, AI-ready, district-level data.
+- **Prelims and Mains points:**
+-- New indicators: Headline Index of Services Production and Index of Unincorporated Sector Enterprises, to measure economic activity beyond the organised corporate sector.
+-- State capacity: strengthens State-level statistical systems (Support for Statistical Strengthening) and supports district-level economic estimates.
+-- Eighth Economic Census: finances a census of non-farm establishments and workers, with data down to Gram Panchayat and ward levels. It is meant to capture the unorganised economy, which household and enterprise surveys cover only through samples.
+-- MoSPI plans about 59 surveys in this cycle versus 43 earlier (reported).
+- **PYQ link:** none direct; GS3 and GS2 questions on data quality and statistical reforms.
+
+# DEFENCE AND SPORTS
+
+### Agnipath Scheme
+- **Scheme type:** Recruitment policy and scheme of the Ministry of Defence (not a normal budget scheme).
+- **Timeline:** Approved by the Cabinet and announced on 14 June 2022 for recruitment of soldiers into the Army, Navy and Air Force.
+- **Ministry and implementing agency:** Ministry of Defence through the Department of Military Affairs (DMA) and the three Services.
+- **Objective:** Create a younger, more technology-friendly armed forces profile through short-term enrolment.
+- **Prelims and Mains points:**
+-- Agniveers are enrolled for four years, including about six months of training, under the respective Service Acts of each force.
+-- Up to 25 percent of each batch can be retained in the regular cadre on merit after four years.
+-- Seva Nidhi: exiting Agniveers receive a tax-free lump sum of about ₹11.71 lakh, built from their own monthly contribution and an equal government contribution with interest.
+-- Age limit: entry at 17.5 to 21 years, with a one-time relaxation for the first recruitment cycle.
+-- Pension: Agniveers do not get a pension or gratuity, which is the main criticism along with the short term.
+-- Department of Military Affairs (DMA): the department in the Ministry of Defence that deals with the armed forces, including jointness in procurement, training and staffing. It was created in December 2019 along with the post of Chief of Defence Staff (CDS). The CDS is its Secretary and also the Permanent Chairman of the Chiefs of Staff Committee.
+- **PYQ link:** none direct; GS3 internal security and GS2 defence reform. Kargil Review Committee, CDS and DMA belong together.
+
+### Assistance to National Sports Federations (ANSF)
+- **Scheme type:** Central Sector Scheme.
+- **Timeline:** Long-standing scheme (start year: verify). The Cabinet approved a revamped Khelo India Scheme and an enhanced ANSF on 31 July 2026 for 2026-27 to 2030-31 (the 16th Finance Commission cycle) with a combined outlay of about ₹36,441 crore. The ANSF part is ₹7,386.74 crore.
+- **Ministry and implementing agency:** Ministry of Youth Affairs and Sports; Sports Authority of India (SAI) and the recognised National Sports Federations (verify). The Ministry has issued operational guidelines with revised norms of assistance for components.
+- **Objective:** Fund national federations for coaching, sports science, equipment, foreign experts, exposure and participation in major events.
+- **Prelims and Mains points:**
+-- Khelo India (launched 2017-18) share of the combined outlay is about ₹29,054 crore (reported).
+-- Budget allocation for ANSF in 2026-27 stood at about ₹425 crore before the revamp (reported).
+- **PYQ link:** none found.
