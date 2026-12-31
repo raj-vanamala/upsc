@@ -1,0 +1,246 @@
+{
+ "month": "2026-06",
+ "coverage": "medium",
+ "note": "24 items; June 2026 is past, so follow-ups (Soweto 50th, G7 Evian, US-Iran deal, rupee, Census, SCO) are recorded. Accuracy pass done 2026-12-19: facts web-checked where marked; remaining 'from memory' tags show unchecked details.",
+ "idx": {
+  "GS1": [
+   "0616-cabinet-mission-1946",
+   "0616-soweto-1976",
+   "0622-barbarossa-1941",
+   "0602-italy-republic-1946",
+   "0625-slovenia-croatia-1991",
+   "0615-pinatubo-1991",
+   "0601-census-2027-houselisting",
+   "0612-yeltsin-1991"
+  ],
+  "GS2": [
+   "0616-cabinet-mission-1946",
+   "0618-first-amendment-1951",
+   "0621-narasimha-rao-1991",
+   "0601-deve-gowda-1996",
+   "0601-nepal-royal-massacre-2001",
+   "0623-brexit-referendum-2016",
+   "0627-mtcr-india-2016",
+   "0620-india-ctbt-1996",
+   "0615-sco-founding-2001",
+   "0607-osirak-1981",
+   "0625-emergency-1975",
+   "0601-census-2027-houselisting",
+   "0615-g7-evian-2026",
+   "0629-seychelles-independence-1976",
+   "0614-us-iran-deal-2026"
+  ],
+  "GS3": [
+   "0606-rupee-devaluation-1966",
+   "0621-narasimha-rao-1991",
+   "0619-apple-satellite-1981",
+   "0615-pinatubo-1991",
+   "0627-mtcr-india-2016",
+   "0614-us-iran-deal-2026"
+  ],
+  "GS4": [],
+  "ESSAY": [
+   "0616-soweto-1976",
+   "0625-emergency-1975",
+   "0621-narasimha-rao-1991"
+  ],
+  "PSIR": [
+   "0616-cabinet-mission-1946",
+   "0618-first-amendment-1951",
+   "0601-deve-gowda-1996",
+   "0601-nepal-royal-massacre-2001",
+   "0623-brexit-referendum-2016",
+   "0627-mtcr-india-2016",
+   "0620-india-ctbt-1996",
+   "0615-sco-founding-2001",
+   "0603-montenegro-2006",
+   "0625-slovenia-croatia-1991",
+   "0602-italy-republic-1946",
+   "0607-osirak-1981",
+   "0601-census-2027-houselisting",
+   "0615-g7-evian-2026",
+   "0616-soweto-1976",
+   "0625-emergency-1975",
+   "0612-yeltsin-1991",
+   "0614-us-iran-deal-2026"
+  ],
+  "PRELIMS": [
+   "0606-rupee-devaluation-1966",
+   "0616-cabinet-mission-1946",
+   "0618-first-amendment-1951",
+   "0621-narasimha-rao-1991",
+   "0601-deve-gowda-1996",
+   "0627-mtcr-india-2016",
+   "0615-sco-founding-2001",
+   "0625-emergency-1975",
+   "0619-apple-satellite-1981",
+   "0615-pinatubo-1991"
+  ]
+ },
+ "banks": [
+  {
+   "body": "RBI / market reports",
+   "year": 2026,
+   "title": "Rupee at record low near 96.97 per dollar (May 2026)",
+   "findings": "Record low about 96.97 per dollar in May 2026 (oil prices, West Asia war, yields, outflows); RBI intervened heavily and announced measures on 5 June; rupee recovered to about 94 in late June; RBI raised repo by 25 bps to 5.50 per cent on 7 October 2026 and shifted to calibrated tightening.",
+   "status": "Pressure returned from July; near record low again in October 2026",
+   "src": "https://www.businesstoday.in/latest/economy/story/rupee-nears-record-low-at-96-84-but-rbi-governor-says-currency-may-be-undervalued-560170-2026-10-07"
+  },
+  {
+   "body": "Registrar General and Census Commissioner / MHA",
+   "year": 2026,
+   "title": "Census 2027 houselisting phase",
+   "findings": "Houselisting window 1 April-30 September 2026, state-wise 30-day schedules; self-enumeration for 15 days; population enumeration with caste data in February 2027.",
+   "status": "Phase 1 window closed; state-wise completion not checked",
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+  },
+  {
+   "body": "G7 Research Group",
+   "year": 2026,
+   "title": "Evian G7 summit assessment",
+   "findings": "182 public commitments; strong performance rating; documents on critical minerals and Ebola funding of over 1 billion dollars.",
+   "status": "Implementation to be tracked",
+   "src": "https://g7.utoronto.ca/evaluations/2026evian/kirton-strong-performance.html"
+  },
+  {
+   "body": "SCO Secretariat",
+   "year": 2026,
+   "title": "26th SCO summit, Bishkek",
+   "findings": "Bishkek Declaration adopted; Pakistan holds the chair for 2026-27 and hosts the 2027 summit in Islamabad.",
+   "status": "Held 31 August-1 September 2026 (documents count from earlier draft not re-checked)",
+   "src": "https://eng.sectsco.org/20260901/2493609.html"
+  },
+  {
+   "body": "EEAS / European Commission",
+   "year": 2026,
+   "title": "Montenegro EU accession progress",
+   "findings": "18 of 33 chapters provisionally closed by 14 July 2026; later reports say 21 (October) and 27 (November, single source); accession aimed around 2028.",
+   "status": "Ongoing; counts conflict",
+   "src": "https://pism.pl/publications/montenegro-has-closed-most-of-the-chapters-in-its-eu-accession-negotiations"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Rupee devalued on 6 June 1966 from Rs 4.76 to Rs 7.50 per US dollar.",
+   "Cabinet Mission plan 16 May 1946; League accepted 6 June; interim government statement 16 June.",
+   "First Amendment Act enacted 18 June 1951: Article 15(4), 31A, 31B, Ninth Schedule.",
+   "Soweto uprising 16 June 1976; UNSC Resolution 392.",
+   "Narasimha Rao PM on 21 June 1991; New Industrial Policy 24 July 1991.",
+   "Deve Gowda PM on 1 June 1996; lost confidence vote 11 April 1997; Gujral sworn in 21 April 1997.",
+   "Nepal royal massacre 1 June 2001; republic on 28 May 2008.",
+   "Montenegro independence declared 3 June 2006; NATO 2017.",
+   "Brexit referendum 23 June 2016; exit 31 January 2020.",
+   "India joined MTCR on 27 June 2016 (35th member).",
+   "SCO founded 15 June 2001; India joined in 2017.",
+   "APPLE launched 19 June 1981 on Ariane.",
+   "Emergency 25 June 1975 to 21 March 1977; 44th Amendment 1978.",
+   "CTBT adopted at UNGA 10 September 1996; India voted no.",
+   "G7 summit at Evian, 15-17 June 2026; US-Iran deal welcomed.",
+   "Yeltsin elected 12 June 1991, Russia's first direct presidential election."
+  ],
+  "traps": [
+   "Devaluation versus depreciation.",
+   "Cabinet Mission (1946) versus Cripps Mission (1942).",
+   "16 May plan versus 16 June statement.",
+   "Ninth Schedule laws are reviewable after Coelho (2007).",
+   "Leaving the EU versus end of the transition period.",
+   "MTCR membership is not NSG membership.",
+   "SCO is not a military alliance.",
+   "44th Amendment replaced internal disturbance with armed rebellion."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Currency, reforms and macro policy",
+   "qs": [
+    "Compare the 1966 devaluation with 1991 reforms and today's rupee slide.",
+    "Evaluate 35 years of economic reforms."
+   ]
+  },
+  {
+   "theme": "Rights, constitution and emergency",
+   "qs": [
+    "First Amendment and the balance between rights and social reform.",
+    "Lessons of the Emergency for constitutional design."
+   ]
+  },
+  {
+   "theme": "Coalition and party system",
+   "qs": [
+    "Coalition politics: boon or bane for Indian democracy?",
+    "President's role in a hung Parliament."
+   ]
+  },
+  {
+   "theme": "Neighbourhood and Indian Ocean",
+   "qs": [
+    "Examine India's Nepal policy in light of transitions.",
+    "Small island states in India's Indian Ocean policy."
+   ]
+  },
+  {
+   "theme": "Arms control and global governance",
+   "qs": [
+    "Why has India stayed out of the CTBT and NSG?",
+    "Does G7 outreach benefit India?"
+   ]
+  },
+  {
+   "theme": "West Asia and energy security",
+   "qs": [
+    "US-Iran deal and the Strait of Hormuz: implications for India's energy security."
+   ]
+  }
+ ],
+ "essay": [
+  "Youth as the voice of change: from Soweto to today",
+  "Reforms born of crisis",
+  "Law and liberty: lessons from the Emergency"
+ ],
+ "top": [
+  {
+   "id": "0621-narasimha-rao-1991",
+   "why": "Direct GS2 and Prelims PYQs on post-1991 reforms; 35th year with rupee stress."
+  },
+  {
+   "id": "0618-first-amendment-1951",
+   "why": "Ninth Schedule asked in Prelims 2018 and 2019; 75th year."
+  },
+  {
+   "id": "0616-cabinet-mission-1946",
+   "why": "Recurring Prelims and GS1 theme; 80th year."
+  },
+  {
+   "id": "0615-sco-founding-2001",
+   "why": "GS2 asked SCO in 2021 and 2023; 2026 summit followed."
+  },
+  {
+   "id": "0606-rupee-devaluation-1966",
+   "why": "Devaluation concept asked in Prelims; rupee at record low in 2026."
+  },
+  {
+   "id": "0601-deve-gowda-1996",
+   "why": "Coalition politics recurring in PSIR1."
+  },
+  {
+   "id": "0623-brexit-referendum-2016",
+   "why": "PSIR2 asked Brexit in 2017 and 2021."
+  },
+  {
+   "id": "0625-emergency-1975",
+   "why": "Perennial polity and Essay theme."
+  },
+  {
+   "id": "0627-mtcr-india-2016",
+   "why": "Export control regimes; India's nuclear diplomacy."
+  },
+  {
+   "id": "0616-soweto-1976",
+   "why": "50th year; apartheid and youth themes."
+  },
+  {
+   "id": "0614-us-iran-deal-2026",
+   "why": "Live West Asia event with GS2/PSIR2 and energy angles."
+  }
+ ]
+}

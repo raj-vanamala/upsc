@@ -1,0 +1,939 @@
+[
+ {
+  "id": "0319-vajpayee-govt-1998",
+  "date": "1998-03-19",
+  "year": 1998,
+  "title": "Vajpayee sworn in as PM: first NDA government (1998-99)",
+  "cat": "Polity",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "After the inconclusive 12th Lok Sabha election of February-March 1998, Atal Bihari Vajpayee was sworn in on 19 March 1998 heading a BJP-led coalition with a National Agenda for Governance. It carried out Pokhran-II (May 1998) and fell by one vote in April 1999.",
+  "facts": [
+   "Sworn in on 19 March 1998 after President K.R. Narayanan invited him as head of the largest pre-poll alliance; the BJP won 182 seats.",
+   "The coalition governed on a common 'National Agenda for Governance' and formed the NDA.",
+   "Pokhran-II nuclear tests took place on 11 and 13 May 1998; India declared a no-first-use posture.",
+   "The government lost a confidence vote by one vote on 17 April 1999 after AIADMK withdrew support.",
+   "The 91st Amendment (2003) capped the Council of Ministers at 15 percent of the Lok Sabha and tightened anti-defection law."
+  ],
+  "present": "Coalition governance returned after the 2024 verdict; 30 years on, Mains answers on coalition dharma, role of the President in hung houses and anti-defection reforms are useful.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Coalition politics and party system",
+    "Role of the President/Governor in government formation"
+   ],
+   "psir": [
+    "Indian government and politics: party system, coalition"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "From one-party dominance to coalition politics",
+    "kind": "direct",
+    "note": "Era of coalitions"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "One-party dominant system to one-party-led coalition",
+    "kind": "direct",
+    "note": "BJP-led NDA phase"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "President's role in minority and coalition governments",
+    "kind": "thematic",
+    "note": "Government formation"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "1989-1999 decade shift in party system",
+    "kind": "direct",
+    "note": "Decade ending with Vajpayee govt"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Vajpayee sworn in 19 March 1998; second tenure after the 13-day government of May 1996.",
+    "Government fell on 17 April 1999 by one vote; the 13th Lok Sabha election was in September-October 1999.",
+    "91st Amendment (2003) limits ministers to 15 percent of the House strength."
+   ],
+   "traps": [
+    "Vajpayee had three tenures: 1996 (13 days), 1998-99, 1999-2004; do not count 1998 as the first.",
+    "Pokhran-II (1998) was not under the 1996 government; Pokhran-I (1974) was under Indira Gandhi."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Coalition governance: policy stability versus bargaining power of allies.",
+    "Role of the President: Narayanan's insistence on letters of support.",
+    "Impact on federalism and regional parties."
+   ],
+   "way": [
+    "Pre-poll alliance common minimum programmes and conventions for government formation.",
+    "Strengthen anti-defection law enforcement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Council of Ministers is limited to 15 percent of the Lok Sabha strength by:",
+    "opts": [
+     "91st Amendment",
+     "42nd Amendment",
+     "44th Amendment",
+     "61st Amendment"
+    ],
+    "ans": "A",
+    "exp": "91st Amendment 2003."
+   },
+   {
+    "q": "The Vajpayee government of 1998-99 fell by:",
+    "opts": [
+     "One vote",
+     "Two votes",
+     "Resignation after the Kargil war",
+     "No-confidence in Rajya Sabha"
+    ],
+    "ans": "A",
+    "exp": "A one-vote loss in April 1999."
+   }
+  ],
+  "angles": [
+   "Coalition governments: stability or paralysis in India's polity?",
+   "Role of the President in a hung Parliament."
+  ],
+  "examples": [
+   "V.P. Singh and the National Front (1989).",
+   "2024 NDA coalition government."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Atal Bihari Vajpayee, Britannica",
+    "u": "https://www.britannica.com/biography/Atal-Bihari-Vajpayee"
+   }
+  ]
+ },
+ {
+  "id": "0320-iraq-invasion-2003",
+  "date": "2003-03-20",
+  "year": 2003,
+  "title": "US-led invasion of Iraq",
+  "cat": "IR",
+  "age": 25,
+  "label": "Silver Jubilee (25th)",
+  "bg": "On 20 March 2003 a US-led 'coalition of the willing' invaded Iraq without explicit UN Security Council authorisation, citing weapons of mass destruction. No such stockpiles were found, and the war reshaped West Asia.",
+  "facts": [
+   "Began on 20 March 2003 (19 March in the US) with strikes on Baghdad; Saddam Hussein's regime fell in April.",
+   "Participants: United States, United Kingdom, Australia and Poland.",
+   "The UNSC did not authorise the use of force; Security Council Resolution 1441 (2002) was cited by the US and UK.",
+   "No WMD stockpiles were found; the UK's Chilcot Inquiry reported in 2016.",
+   "Saddam was captured in December 2003; the resulting instability helped the rise of ISIS."
+  ],
+  "present": "The Silver Jubilee is a reference for unilateralism versus multilateralism, the limits of regime change, and how India framed its interests in West Asia and energy security.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia and India",
+    "International law, use of force and R2P"
+   ],
+   "psir": [
+    "IR: unilateralism, collective security"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Collective security and R2P compared",
+    "kind": "thematic",
+    "note": "Use of force and legitimacy"
+   },
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "India's energy security and West Asia cooperation",
+    "kind": "thematic",
+    "note": "Gulf interests"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India's interests in West Asia",
+    "kind": "thematic",
+    "note": "Regional context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Invasion: 20 March 2003; 'Operation Iraqi Freedom'.",
+    "UNSC Resolution 1441 (2002) gave Iraq a last chance to disarm; interpretation contested.",
+    "India opposed the invasion and did not send troops; it has large diaspora and energy interests in Iraq."
+   ],
+   "traps": [
+    "The Iraq war is not authorised by the UNSC, unlike the 1991 Gulf War (Resolution 678).",
+    "Iraq invasion of 2003 differs from the 1990 Iraq invasion of Kuwait."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legality: unilateral force and pre-emption.",
+    "Strategic: Iran's influence, ISIS rise, Kurdish autonomy.",
+    "Impact on India: remittances, evacuation, oil prices."
+   ],
+   "way": [
+    "Strengthen UNSC reform and legitimacy norms.",
+    "India's balanced engagement with Gulf and Iran."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2003 invasion of Iraq was justified mainly on grounds of:",
+    "opts": [
+     "Weapons of mass destruction",
+     "Border dispute",
+     "Oil price",
+     "Ethnic cleansing"
+    ],
+    "ans": "A",
+    "exp": "The US and UK cited WMD."
+   },
+   {
+    "q": "Which UNSC resolution of 2002 offered Iraq a final opportunity to disarm?",
+    "opts": [
+     "678",
+     "1441",
+     "1701",
+     "242"
+    ],
+    "ans": "B",
+    "exp": "Resolution 1441."
+   }
+  ],
+  "angles": [
+   "Did the Iraq war weaken the rules-based order?",
+   "Lessons from Iraq for use of force and regime change."
+  ],
+  "examples": [
+   "India evacuated citizens from Kuwait in 1990.",
+   "Chilcot Inquiry (2016)."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Chilcot Inquiry report (UK), 2016",
+    "body": "UK Iraq Inquiry, July 2016: military action was launched before peaceful options were exhausted; pre-war intelligence was presented with unjustified certainty.",
+    "src": "https://webarchive.nationalarchives.gov.uk/ukgwa/20171123123237/http://www.iraqinquiry.org.uk/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Chilcot Iraq Inquiry",
+    "u": "https://webarchive.nationalarchives.gov.uk/ukgwa/20171123123237/http://www.iraqinquiry.org.uk/"
+   }
+  ]
+ },
+ {
+  "id": "0324-bhutan-election-2008",
+  "date": "2008-03-24",
+  "year": 2008,
+  "title": "Bhutan's first National Assembly elections",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "Bhutan held its first National Assembly elections on 24 March 2008 (the National Council had been elected earlier, in December 2007 and January 2008), completing a voluntary transition from absolute monarchy to constitutional democracy led by the Fourth King. The Constitution came into force in 2008, and India supported the process.",
+  "facts": [
+   "Held on 24 March 2008; Druk Phuensum Tshogpa won 45 of 47 seats; the People's Democratic Party won 2.",
+   "Fourth King Jigme Singye Wangchuck abdicated in December 2006; Jigme Khesar Namgyel Wangchuck was crowned on 6 November 2008.",
+   "The Constitution was signed on 18 July 2008; it provides for a bicameral Parliament.",
+   "India-Bhutan Friendship Treaty was revised in February 2007, removing the clause requiring Bhutan to be guided by India's advice on foreign policy.",
+   "Bhutan pursues Gross National Happiness; it has no diplomatic ties with China and boundary talks continue."
+  ],
+  "present": "The 20th year highlights India-Bhutan ties amid China-Bhutan boundary talks and Doklam (2017); hydropower, Gelephu Mindfulness City and rail links are present themes.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and neighbours: Bhutan",
+    "Democratic transitions in South Asia"
+   ],
+   "psir": [
+    "India's foreign policy: neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Revision of the India-Bhutan Treaty of Perpetual Peace and Friendship",
+    "kind": "direct",
+    "note": "Treaty and 2007 revision"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "China-Bhutan border issues as a security issue for India",
+    "kind": "direct",
+    "note": "Border and Doklam"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Mangdechhu Hydroelectric Project and countries",
+    "kind": "thematic",
+    "note": "India-supported projects in Bhutan"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "First National Assembly elections 24 March 2008; Constitution 2008.",
+    "India-Bhutan Treaty: 1949, revised 2007.",
+    "Mangdechhu hydropower project (720 MW) was inaugurated in 2019."
+   ],
+   "traps": [
+    "The 2007 revision did not end close ties; it replaced the 1949 'guidance' clause.",
+    "Bhutan's monarchy remains a constitutional monarchy, not abolished."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Roots of reform from the throne.",
+    "Strategic: Chicken's Neck, China boundary.",
+    "Economic: hydropower and rupee-linked trade."
+   ],
+   "way": [
+    "Support Bhutan's sovereignty while sensitive to its autonomy.",
+    "Deepen connectivity and green energy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Bhutan's first parliamentary elections were held in:",
+    "opts": [
+     "2002",
+     "2008",
+     "2013",
+     "2018"
+    ],
+    "ans": "B",
+    "exp": "24 March 2008."
+   },
+   {
+    "q": "India-Bhutan treaty of 1949 was revised in:",
+    "opts": [
+     "1971",
+     "2007",
+     "2012",
+     "2019"
+    ],
+    "ans": "B",
+    "exp": "February 2007."
+   }
+  ],
+  "angles": [
+   "Examine India-Bhutan relations in the context of China's border diplomacy.",
+   "Monarchy-led democratisation: Bhutan's model."
+  ],
+  "examples": [
+   "Doklam standoff in 2017.",
+   "Punatsangchhu hydropower projects."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Bhutan elections, Britannica",
+    "u": "https://www.britannica.com/place/Bhutan"
+   }
+  ]
+ },
+ {
+  "id": "0314-xi-president-2013",
+  "date": "2013-03-14",
+  "year": 2013,
+  "title": "Xi Jinping elected President of China",
+  "cat": "IR",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "The National People's Congress elected Xi Jinping President of the PRC on 14 March 2013, completing his takeover of the party, state and military posts. China's presidential term limit was removed in 2018, and the next NPC cycle falls in March 2028.",
+  "facts": [
+   "Elected on 14 March 2013 by the 12th National People's Congress (2,952 votes to 1 against); Li Keqiang became Premier on 15 March.",
+   "Xi became General Secretary of the CPC in November 2012.",
+   "The two-term limit on the presidency was removed in March 2018 by constitutional amendment.",
+   "Xi won a third term as General Secretary at the 20th Party Congress (October 2022) and a third term as President in March 2023.",
+   "SCHEDULED/ANTICIPATED: the 14th NPC (elected 2023) has a five-year term, so the 15th NPC is due to meet in March 2028 and elect the state leadership; date and outcome are not announced."
+  ],
+  "present": "Scheduled item (not confirmed): the 15th NPC is due to convene in March 2028 and elect the President. Chinese leadership continuity shapes India-China normalisation after the 2024 LAC arrangements and Belt and Road.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Comparative politics: China",
+    "India-China relations"
+   ],
+   "psir": [
+    "Comparative politics: China; India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Consequences of America First and Xi's Chinese Dream",
+    "kind": "direct",
+    "note": "Xi's strategy"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "BRI and India-China relations",
+    "kind": "thematic",
+    "note": "Xi's flagship"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "BRI as theatre of great power competition in South Asia",
+    "kind": "thematic",
+    "note": "BRI under Xi"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Xi elected PRC President on 14 March 2013; term limits removed in March 2018.",
+    "Premier Li Keqiang served 2013-2023; Li Qiang succeeded in 2023.",
+    "Xi launched the Belt and Road Initiative in 2013 (Kazakhstan, Indonesia speeches)."
+   ],
+   "traps": [
+    "President of China is largely ceremonial; real power is as General Secretary and Chair of the Central Military Commission.",
+    "The NPC is not directly elected; it elects the President."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Consolidation of power and anti-corruption campaign.",
+    "Foreign policy assertiveness: BRI, South China Sea.",
+    "Implications for India: border, Indo-Pacific, trade."
+   ],
+   "way": [
+    "Engage China through managed competition and trade diversification.",
+    "Keep strategic autonomy and strong border capacity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who elected Xi Jinping as President of China in 2013?",
+    "opts": [
+     "Politburo",
+     "National People's Congress",
+     "Central Military Commission",
+     "Direct vote"
+    ],
+    "ans": "B",
+    "exp": "The NPC elects the President."
+   },
+   {
+    "q": "Term limits on the Chinese presidency were removed in:",
+    "opts": [
+     "2013",
+     "2018",
+     "2022",
+     "2008"
+    ],
+    "ans": "B",
+    "exp": "March 2018."
+   }
+  ],
+  "angles": [
+   "Xi's China and India: partner, rival or both?",
+   "What are the implications of the removal of term limits for China's polity?"
+  ],
+  "examples": [
+   "20th Party Congress 2022.",
+   "India-China Depsang and Demchok patrolling arrangement, October 2024."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Xi Jinping, Britannica",
+    "u": "https://www.britannica.com/biography/Xi-Jinping"
+   }
+  ]
+ },
+ {
+  "id": "0321-criminal-law-amendment-2013",
+  "date": "2013-03-21",
+  "year": 2013,
+  "title": "Criminal Law (Amendment) Act, 2013 passed",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "After the December 2012 Delhi gang-rape, the Justice Verma Committee (January 2013) recommended sweeping reforms. Parliament passed the Criminal Law (Amendment) Bill: Lok Sabha on 19 March and Rajya Sabha on 21 March 2013; assent came on 2 April 2013.",
+  "facts": [
+   "Lok Sabha passed the Bill on 19 March 2013 and Rajya Sabha on 21 March 2013; Presidential assent was on 2 April 2013; by its section 2 the Act is deemed to have come into force on 3 February 2013 (the date of the Ordinance).",
+   "It replaced the Criminal Law (Amendment) Ordinance of 3 February 2013.",
+   "The Act amended the IPC, CrPC, Evidence Act and POCSO Act; created offences of acid attack, stalking, voyeurism, and sexual harassment.",
+   "It raised the age of consent to 18 and provided the death penalty where rape causes death or a persistent vegetative state.",
+   "The Justice J.S. Verma Committee submitted its report within 30 days of its constitution; not all recommendations (for example marital rape) were accepted."
+  ],
+  "present": "Replaced since 1 July 2024 by the Bharatiya Nyaya Sanhita, which retains the 2013 structure; the 15th year invites review of conviction rates, the Nirbhaya Fund and the 2020 executions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS4"
+   ],
+   "micro": [
+    "Women's safety laws; criminal law reform",
+    "Verma Committee"
+   ],
+   "psir": [
+    "Indian government and politics: judiciary, laws"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Women's issues (thematic: violence, role of women)",
+    "kind": "thematic",
+    "note": "Weak thematic link (women's issues); no local question asks about the 2013 Act directly"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Passed in Parliament on 19 and 21 March 2013; assent 2 April 2013; deemed in force from 3 February 2013.",
+    "Acid attack, stalking, voyeurism and sexual harassment inserted as IPC offences.",
+    "Verma Committee report: January 2013, Justice J.S. Verma, Leila Seth, Gopal Subramanium."
+   ],
+   "traps": [
+    "The Act is not the Nirbhaya Fund; the fund was set up in the Union Budget 2013-14.",
+    "Age of consent was raised to 18 in 2013, not 21."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Gender justice and punitive versus preventive approach.",
+    "Procedural gaps: investigation, victim care, fast-track courts.",
+    "Criticism: marital rape exception, death penalty effect."
+   ],
+   "way": [
+    "Police and judicial reforms, forensic capacity.",
+    "Gender sensitisation and community policing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Justice Verma Committee was constituted after:",
+    "opts": [
+     "Hathras case",
+     "Delhi gang-rape of December 2012",
+     "Kathua incident",
+     "Unnao"
+    ],
+    "ans": "B",
+    "exp": "The December 2012 Delhi gang-rape."
+   },
+   {
+    "q": "The Criminal Law (Amendment) Act 2013 is deemed to have come into force from:",
+    "opts": [
+     "3 February 2013",
+     "3 April 2013",
+     "19 March 2013",
+     "2 April 2013"
+    ],
+    "ans": "A",
+    "exp": "Section 2 deems the Act in force from 3 February 2013, the date of the Ordinance it replaced; assent was on 2 April 2013."
+   }
+  ],
+  "angles": [
+   "Has the Criminal Law (Amendment) Act 2013 achieved its objective?",
+   "Strong laws without strong implementation: the gap."
+  ],
+  "examples": [
+   "Nirbhaya Fund (2013).",
+   "Fast Track Special Courts scheme (2019)."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "Justice Verma Committee Report, 2013",
+    "body": "Constituted December 2012; report 23 January 2013; recommended wider definitions of sexual offences, stricter punishment, police and electoral reforms.",
+    "src": "https://prsindia.org/billtrack/the-criminal-law-amendment-bill-2013"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS: Criminal Law (Amendment) Bill 2013",
+    "u": "https://prsindia.org/billtrack/the-criminal-law-amendment-bill-2013"
+   }
+  ]
+ },
+ {
+  "id": "0309-common-cause-euthanasia-2018",
+  "date": "2018-03-09",
+  "year": 2018,
+  "title": "Common Cause v. Union of India: passive euthanasia and living wills",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 9 March 2018 a five-judge Constitution Bench held that the right to die with dignity is part of Article 21 and recognised advance medical directives (living wills). The guidelines were simplified in January 2023, and on 11 March 2026 the Court applied them to allow withdrawal of life support in the Harish Rana case.",
+  "facts": [
+   "Judgment of 9 March 2018 by a Constitution Bench headed by CJI Dipak Misra, reported as (2018) 5 SCC 1.",
+   "It allowed passive euthanasia and living wills for terminally ill or persistently vegetative patients with safeguards.",
+   "Built on Aruna Shanbaug (2011), which permitted passive euthanasia in principle for the first time.",
+   "The Court modified the guidelines on 24 January 2023 to simplify procedure after the 2018 process proved unworkable.",
+   "On 11 March 2026, in Harish Rana v. Union of India, the Court allowed withdrawal of clinically assisted nutrition and hydration, treating it as medical treatment."
+  ],
+  "present": "The 10th year follows the first application of the guidelines (March 2026); the debate on a statute, Medical Treatment of Terminally Ill Patients Bill, and the Court's 'judicial legislation' role is live. Supreme Court asked Parliament for a framework.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "ESSAY"
+   ],
+   "micro": [
+    "Fundamental rights: Article 21",
+    "Judicial legislation and activism",
+    "Medical ethics"
+   ],
+   "psir": [
+    "Indian government and politics: judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Judicial legislation and verdicts allowing passive euthanasia and living will",
+    "kind": "direct",
+    "note": "Direct on these judgments"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Common Cause v. Union of India, 9 March 2018; Constitution Bench of 5 judges.",
+    "Active euthanasia remains illegal; passive allowed under guidelines.",
+    "Aruna Shanbaug case: 7 March 2011."
+   ],
+   "traps": [
+    "Passive euthanasia is not the same as assisted suicide; withdrawal of treatment is distinct from administering a lethal drug.",
+    "Right to die with dignity is derived from Article 21, not a separate right to die."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Autonomy, dignity and the sanctity of life.",
+    "Medical ethics: best interests, medical boards, palliative care.",
+    "Legislative vacuum and judicial law-making."
+   ],
+   "way": [
+    "Parliamentary law on end-of-life care and palliative services.",
+    "Awareness and registration of living wills."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Living wills (advance medical directives) were recognised in India by:",
+    "opts": [
+     "Common Cause (2018)",
+     "Maneka Gandhi (1978)",
+     "Kesavananda (1973)",
+     "Puttaswamy (2017)"
+    ],
+    "ans": "A",
+    "exp": "Common Cause v UoI (2018)."
+   },
+   {
+    "q": "The 2018 Common Cause judgment derived the right to die with dignity from:",
+    "opts": [
+     "Article 14",
+     "Article 19",
+     "Article 21",
+     "Article 25"
+    ],
+    "ans": "C",
+    "exp": "Article 21."
+   }
+  ],
+  "angles": [
+   "Is the right to die with dignity a facet of Article 21?",
+   "Judicial legislation: filling a vacuum or breaching separation of powers?"
+  ],
+  "examples": [
+   "Harish Rana order, March 2026.",
+   "Living will registration in Goa and Maharashtra."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Common Cause (2018) and Harish Rana (2026)",
+    "body": "Supreme Court recognised passive euthanasia and living wills (2018), simplified them (24 January 2023) and applied them in Harish Rana on 11 March 2026 treating CANH as medical treatment.",
+    "src": "https://www.scobserver.in/court-case/euthanasia-living-wills-and-the-right-to-die-with-dignity"
+   }
+  ],
+  "src": [
+   {
+    "t": "SC Observer: Euthanasia and right to die with dignity",
+    "u": "https://www.scobserver.in/court-case/euthanasia-living-wills-and-the-right-to-die-with-dignity"
+   }
+  ]
+ },
+ {
+  "id": "0321-afcfta-signed-2018",
+  "date": "2018-03-21",
+  "year": 2018,
+  "title": "African Continental Free Trade Area signed in Kigali",
+  "cat": "Economy",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "At the AU extraordinary summit in Kigali on 21 March 2018 African countries signed the AfCFTA agreement. It entered into force in 2019 and trading started in 2021, aiming for the world's largest free trade area by number of countries.",
+  "facts": [
+   "Signed on 21 March 2018 at Kigali, Rwanda; 44 countries signed on the day.",
+   "Entered into force on 30 May 2019; trading began on 1 January 2021.",
+   "Secretariat in Accra, Ghana.",
+   "Trackers reported about 50 ratifications by September 2026 (sources differ on whether Somalia was the 50th and on its date); Eritrea has not signed.",
+   "Aims to boost intra-African trade, which is low relative to other regions; protocols cover investment, digital trade, competition and IPR."
+  ],
+  "present": "Africa's market integration offers India an export and supply-chain opportunity; India-Africa digital partnership and the AU's G20 membership (2023) link to this agenda.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "India and Africa; regional trade blocs",
+    "Trade agreements"
+   ],
+   "psir": [
+    "IR: regionalism; India-Africa"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Africa's growth story and India's influence in Africa",
+    "kind": "thematic",
+    "note": "Africa's economic opening"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "India-Africa digital partnership",
+    "kind": "thematic",
+    "note": "Present partnership"
+   },
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "India in the economic space of resource-rich Africa",
+    "kind": "thematic",
+    "note": "Africa economy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "AfCFTA signed 21 March 2018, Kigali; in force 30 May 2019; secretariat in Accra.",
+    "Trading started on 1 January 2021.",
+    "India is not a party; the AU is a G20 member since 2023."
+   ],
+   "traps": [
+    "Signing differs from entry into force and start of trading.",
+    "AfCFTA is a continental African pact, not the ECOWAS or SADC bloc."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Intra-African trade potential and industrialisation.",
+    "Challenges: non-tariff barriers, infrastructure, rules of origin.",
+    "Impact on India's Africa trade."
+   ],
+   "way": [
+    "Support capacity building and value-chain partnerships.",
+    "Link Indian lines of credit to AfCFTA connectivity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The AfCFTA Secretariat is located at:",
+    "opts": [
+     "Kigali",
+     "Accra",
+     "Addis Ababa",
+     "Nairobi"
+    ],
+    "ans": "B",
+    "exp": "Accra."
+   },
+   {
+    "q": "AfCFTA trading commenced on:",
+    "opts": [
+     "30 May 2019",
+     "1 January 2021",
+     "21 March 2018",
+     "1 January 2024"
+    ],
+    "ans": "B",
+    "exp": "1 January 2021."
+   }
+  ],
+  "angles": [
+   "How can AfCFTA reshape Africa's role in global trade and India's Africa policy?",
+   "Regional trade blocs: building blocks or stumbling blocks?"
+  ],
+  "examples": [
+   "Indian pharma and digital public goods exports to Africa.",
+   "India-Africa Forum Summit."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "AfCFTA status 2026",
+    "u": "https://www.riotimesonline.com/afcfta-status-2026/"
+   }
+  ]
+ },
+ {
+  "id": "0324-rahul-gandhi-disqualification-2023",
+  "date": "2023-03-24",
+  "year": 2023,
+  "title": "Rahul Gandhi convicted and disqualified from Lok Sabha",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "A Surat court convicted Rahul Gandhi on 23 March 2023 in a criminal defamation case over his 2019 'Modi surname' speech and sentenced him to two years. The Lok Sabha Secretariat notified his disqualification on 24 March. The Supreme Court stayed the conviction on 4 August 2023 and his membership was restored.",
+  "facts": [
+   "Convicted on 23 March 2023 by the Chief Judicial Magistrate, Surat, over a 2019 speech at Kolar, Karnataka; sentence two years.",
+   "Disqualification as MP for Wayanad was notified by the Lok Sabha Secretariat on 24 March 2023.",
+   "Disqualification flows from Article 102(1)(e) and Section 8(3) of the Representation of the People Act 1951: conviction with a sentence of two years or more.",
+   "Lily Thomas v. Union of India (2013) struck down Section 8(4), which had protected sitting members for three months pending appeal.",
+   "The Gujarat High Court refused a stay on 7 July 2023; the Supreme Court stayed the conviction on 4 August 2023, noting no reasons were given for the maximum sentence.",
+   "Lok Sabha membership was restored by a Secretariat notification on 7 August 2023."
+  ],
+  "present": "Disqualification on conviction, stay of conviction and the gap between a trial-court sentence and a lost seat remain live issues in electoral-reform debates. The fifth anniversary is a reference for questions on Section 8, Lily Thomas and the Secretariat's role in disqualification.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Representation of the People Act 1951: disqualification",
+    "Parliament: membership, privileges",
+    "Judicial review and electoral reform"
+   ],
+   "psir": [
+    "Indian Government and Politics: electoral system, Parliament"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "Grounds for disqualification of a people's representative under the RPA 1951 and remedies",
+    "kind": "direct",
+    "note": "Exact legal framework involved in this case"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Simplifying disqualification procedure for corrupt practices under the RPA",
+    "kind": "thematic",
+    "note": "Disqualification procedure"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Corrupt practices under the RPA 1951 and assets of legislators",
+    "kind": "thematic",
+    "note": "RPA provisions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Disqualification on conviction: Article 102(1)(e) read with Section 8(3) RPA 1951 (two years or more).",
+    "Lily Thomas (2013) removed the three-month protection for sitting legislators.",
+    "Supreme Court stayed Rahul Gandhi's conviction on 4 August 2023; membership restored on 7 August."
+   ],
+   "traps": [
+    "Disqualification for defection is under the Tenth Schedule (Speaker decides); disqualification on conviction is under the RPA and Article 102.",
+    "A stay of the conviction, not just of the sentence, is what lifts the disqualification (Lok Prahari v. ECI, 2018)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Balance between probity in public life and the risk of misuse of criminal defamation against political opponents.",
+    "Role of the Speaker and Secretariat: automatic effect versus need for a judicial or ECI determination.",
+    "Proportionality: the maximum two-year sentence is exactly what triggers the disqualification threshold."
+   ],
+   "way": [
+    "Review criminal defamation and sentencing practice that triggers Section 8(3), and require reasoned sentences.",
+    "Faster appeals of elected representatives' convictions so seats are not left in limbo."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Supreme Court judgment struck down Section 8(4) of the RPA 1951, ending protection of sitting legislators pending appeal?",
+    "opts": [
+     "Lily Thomas (2013)",
+     "Kesavananda Bharati (1973)",
+     "S.R. Bommai (1994)",
+     "Lok Prahari (2018)"
+    ],
+    "ans": "A",
+    "exp": "Lily Thomas v. Union of India (2013) held Section 8(4) unconstitutional."
+   },
+   {
+    "q": "A sitting MP is disqualified on conviction if sentenced to imprisonment of at least:",
+    "opts": [
+     "One year",
+     "Two years",
+     "Three years",
+     "Five years"
+    ],
+    "ans": "B",
+    "exp": "Section 8(3) RPA 1951 applies to a conviction with a sentence of two years or more."
+   }
+  ],
+  "angles": [
+   "Is automatic disqualification on conviction consistent with fair treatment of elected representatives? Discuss with Lily Thomas.",
+   "Examine the role of the Speaker and Secretariat in disqualifying members on conviction."
+  ],
+  "examples": [
+   "Lily Thomas v. Union of India (2013).",
+   "Lok Prahari v. Election Commission of India (2018) on stay of conviction."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Lily Thomas v. Union of India (2013)",
+    "body": "Supreme Court, 10 July 2013: Section 8(4) RPA ultra vires; convicted legislators are disqualified from the date of conviction.",
+    "src": "https://en.wikipedia.org/wiki/Disqualification_of_Rahul_Gandhi"
+   }
+  ],
+  "src": [
+   {
+    "t": "Disqualification of Rahul Gandhi, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Disqualification_of_Rahul_Gandhi"
+   },
+   {
+    "t": "Scroll: SC stays Rahul Gandhi's conviction",
+    "u": "https://scroll.in/latest/1053795/modi-surname-case-rahul-gandhis-conviction-stayed-by-sc-his-lok-sabha-membership-to-be-restored"
+   }
+  ]
+ }
+]

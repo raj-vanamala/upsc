@@ -1,0 +1,928 @@
+[
+ {
+  "id": "0401-goi-act-1937",
+  "date": "1937-04-01",
+  "year": 1937,
+  "title": "Provincial autonomy begins under the Government of India Act 1935; Burma separated",
+  "cat": "History",
+  "age": 90,
+  "label": "90 years",
+  "bg": "The provincial part of the Government of India Act 1935 came into force on 1 April 1937. Dyarchy in the provinces ended and elected ministries took charge, while Burma was separated from India. The federal part never took effect.",
+  "facts": [
+   "Provincial autonomy took effect on 1 April 1937 (Wikipedia infobox: Part III commencement 1 April 1937); elections were held in early 1937.",
+   "Dyarchy in the provinces was abolished; the Act provided dyarchy at the Centre, but the federal part never came into operation.",
+   "Burma was separated from India on 1 April 1937 under the Government of Burma Act 1935 (from memory, not fetched).",
+   "Orissa and Sind were created as separate provinces on 1 April 1936 (from memory, not fetched).",
+   "Governors kept special responsibilities and reserve powers; the Act set up the Federal Court of India (1937, date from memory).",
+   "About 200-250 provisions of the Constitution (administrative scheme, Governor, emergency provisions) are borrowed from the Act (approximate, from memory)."
+  ],
+  "present": "The 1935 Act is the source of India's emergency provisions, Governor's discretion and federal scheme, so it recurs in Centre-State and Governor debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Modern India: constitutional developments",
+    "Sources of the Indian Constitution",
+    "Governor's discretionary powers"
+   ],
+   "psir": [
+    "Indian Government and Politics: Constitutional development"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PRE",
+    "theme": "Statements on the Government of India Act 1935 (All-India Federation)",
+    "kind": "direct",
+    "note": "Federation proposed but not implemented"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Did the Government of India Act 1935 lay down a federal constitution?",
+    "kind": "direct",
+    "note": "Federal features and limits"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Provincial autonomy began 1 April 1937 under the 1935 Act.",
+    "Burma was separated from British India on 1 April 1937.",
+    "The federation envisaged in the Act never came into being."
+   ],
+   "traps": [
+    "Provincial autonomy is not the same as the federal part; the federal part never started.",
+    "Dyarchy was abolished in provinces (1937) and shifted to the Centre in theory, not the other way round."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federal design weakened by princely states' consent condition.",
+    "Governors' special responsibilities limited real autonomy.",
+    "Congress ministries of 1937-39 as a rehearsal of responsible government."
+   ],
+   "way": [
+    "Study the Act as a source document for governor, emergency and federal provisions.",
+    "Link colonial design to present Centre-State debates."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Provincial autonomy under the 1935 Act began in:",
+    "opts": [
+     "1 April 1935",
+     "1 April 1937",
+     "26 January 1950",
+     "15 August 1947"
+    ],
+    "ans": "B",
+    "exp": "Effective 1 April 1937 after elections held in early 1937."
+   },
+   {
+    "q": "Which was NOT part of the 1935 Act as implemented?",
+    "opts": [
+     "Provincial autonomy",
+     "Separation of Burma",
+     "All-India Federation",
+     "Federal Court"
+    ],
+    "ans": "C",
+    "exp": "The federal scheme was never brought into operation."
+   }
+  ],
+  "angles": [
+   "How far did the Government of India Act 1935 shape the Constitution of India?"
+  ],
+  "examples": [
+   "Governor's special responsibilities and Article 356-type emergency powers trace to the Act.",
+   "Congress ministries formed in most provinces after the 1937 elections."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Government of India Act 1935",
+    "u": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0401-naya-paisa-1957",
+  "date": "1957-04-01",
+  "year": 1957,
+  "title": "India adopts decimal coinage: the naya paisa",
+  "cat": "Economy",
+  "age": 70,
+  "label": "70 years (Platinum)",
+  "bg": "The Indian Coinage (Amendment) Act of 1955 introduced a metric, decimal coinage system, effective 1 April 1957. The rupee, unchanged in value, was divided into 100 naya paise instead of 16 annas or 64 pice.",
+  "facts": [
+   "The Indian Coinage Act was amended in September 1955 to adopt a metric coinage system (RBI).",
+   "Effective 1 April 1957, the rupee was divided into 100 paise rather than 16 annas or 64 pice.",
+   "The new coins were called naya paisa; the word 'naya' was dropped on 1 June 1964.",
+   "The rupee's value and name did not change; only the sub-unit structure did.",
+   "'Naya' was dropped from coins in 1964 (Wikipedia; exact day 1 June 1964 from memory).",
+   "The paisa coins were demonetised in 2011, leaving the Re 1 coin as the lowest in use (Wikipedia); the 25-paise-and-below withdrawal date of 30 June 2011 is from memory."
+  ],
+  "present": "Decimalisation is a case study in currency reform for the UPSC economics and economic-history themes on currency design, coinage and RBI functions.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Money and banking",
+    "Currency and coinage",
+    "Post-independence economy"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Digital Rupee and CBDC",
+    "kind": "thematic",
+    "note": "Currency design and reform"
+   },
+   {
+    "y": 2018,
+    "paper": "GS3",
+    "theme": "Protectionism and currency manipulation",
+    "kind": "thematic",
+    "note": "Currency policy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Metric coinage came into force on 1 April 1957.",
+    "1 rupee = 100 naya paise from 1957.",
+    "'Naya' was dropped in 1964."
+   ],
+   "traps": [
+    "The rupee value did not change in 1957; only the division of the rupee did.",
+    "Do not confuse decimal coinage with the 1958 metric system of weights and measures."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Reform of units improves transactions and accounting.",
+    "Public acceptance and transition costs.",
+    "Coinage is a Union subject; currency issue is shared by RBI and the Government."
+   ],
+   "way": [
+    "Phase out obsolete denominations deliberately.",
+    "Combine coin design with public information."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India adopted decimal coinage effective:",
+    "opts": [
+     "1 April 1947",
+     "1 April 1957",
+     "1 April 1967",
+     "15 August 1950"
+    ],
+    "ans": "B",
+    "exp": "RBI: Act came into force on 1 April 1957."
+   },
+   {
+    "q": "Before 1957 the rupee was divided into:",
+    "opts": [
+     "10 annas",
+     "16 annas",
+     "100 paise",
+     "20 pice"
+    ],
+    "ans": "B",
+    "exp": "16 annas or 64 pice."
+   }
+  ],
+  "angles": [
+   "Examine how currency reforms signal state capacity."
+  ],
+  "examples": [
+   "Pound sterling decimalisation (1971) compared as a parallel reform.",
+   "Digital rupee as the latest currency-form reform."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Coinage Act amendments",
+    "body": "RBI note: Indian Coinage Act amended September 1955; in force 1 April 1957; rupee divided into 100 paise.",
+    "src": "https://www.rbi.org.in/commonman/English/Currency/scripts/RepublicIndiaCoinage.aspx"
+   }
+  ],
+  "src": [
+   {
+    "t": "RBI: Coinage of the Republic of India",
+    "u": "https://www.rbi.org.in/commonman/English/Currency/scripts/RepublicIndiaCoinage.aspx"
+   },
+   {
+    "t": "Wikipedia: Indian rupee",
+    "u": "https://en.wikipedia.org/wiki/Indian_rupee"
+   }
+  ]
+ },
+ {
+  "id": "0401-sbi-merger-2017",
+  "date": "2017-04-01",
+  "year": 2017,
+  "title": "SBI absorbs five associate banks and Bharatiya Mahila Bank",
+  "cat": "Economy",
+  "age": 10,
+  "label": "10 years",
+  "bg": "On 1 April 2017 the State Bank of India merged with its five associate banks and Bharatiya Mahila Bank. It began the consolidation of public sector banks that continued with the 2019 and 2020 mergers.",
+  "facts": [
+   "Merged: State Bank of Bikaner and Jaipur, Hyderabad, Mysore, Patiala and Travancore, plus Bharatiya Mahila Bank, effective 1 April 2017.",
+   "The associate-bank merger was approved in February 2017; the Cabinet cleared Mahila Bank on 15 March 2017.",
+   "SBI said the merged bank had about 42 crore customers (SBI statement per Business Standard; share of about 23 per cent in deposits is from memory).",
+   "The merger was expected to place SBI among the world top 50 banks by assets; Wikipedia now lists it around 45th.",
+   "Later consolidation: Bank of Baroda with Vijaya and Dena (2019) and ten PSBs into four (2020)."
+  ],
+  "present": "Bank consolidation is still debated: efficiency and capital versus credit access, competition and branch closures.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Banking sector reforms",
+    "PSB consolidation",
+    "NPAs and recapitalisation"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PRE",
+    "theme": "Governance of public sector banking: capital infusion and Banks Board Bureau",
+    "kind": "thematic",
+    "note": "PSB governance"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Overlapping financial products and regulation",
+    "kind": "thematic",
+    "note": "Financial institutions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Five associates and BMB merged on 1 April 2017.",
+    "SBI was formed in 1955 from the Imperial Bank.",
+    "BMB was India's first women-focused bank (2013)."
+   ],
+   "traps": [
+    "SBI absorbed its associates in 2017; they were subsidiaries, unlike the 2019 and 2020 mergers between separate nationalised banks.",
+    "The 2019 merger involved Bank of Baroda, not Punjab National Bank."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Economies of scale versus concentration risk.",
+    "Impact on staff and rural branch networks.",
+    "Link with NPA resolution and recapitalisation."
+   ],
+   "way": [
+    "Strengthen governance (Banks Board Bureau) over size alone.",
+    "Preserve credit access in unbanked areas."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which was NOT merged into SBI on 1 April 2017?",
+    "opts": [
+     "State Bank of Hyderabad",
+     "State Bank of Patiala",
+     "Bharatiya Mahila Bank",
+     "Dena Bank"
+    ],
+    "ans": "D",
+    "exp": "Dena merged with Bank of Baroda in 2019."
+   },
+   {
+    "q": "SBI was created in 1955 from:",
+    "opts": [
+     "Imperial Bank of India",
+     "Bank of Bengal only",
+     "RBI",
+     "Punjab National Bank"
+    ],
+    "ans": "A",
+    "exp": "State Bank of India Act 1955."
+   }
+  ],
+  "angles": [
+   "Does PSB consolidation improve financial stability or concentrate risk?"
+  ],
+  "examples": [
+   "Bank of Baroda-Vijaya-Dena merger (2019).",
+   "Ten PSBs merged into four (2020)."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Merger scale",
+    "body": "Finance Ministry and SBI statements: SBI had 126 all-women branches; BMB had seven; SBI said 42.04 crore customers post-merger.",
+    "src": "https://www.business-standard.com/amp/article/pti-stories/five-associate-banks-bmb-merge-with-sbi-117040100425_1.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Standard: five associate banks and BMB merge with SBI",
+    "u": "https://www.business-standard.com/amp/article/pti-stories/five-associate-banks-bmb-merge-with-sbi-117040100425_1.html"
+   },
+   {
+    "t": "RBI press release 2214",
+    "u": "https://rbi.org.in/commonman/english/Scripts/PressReleases.aspx?Id=2214"
+   },
+   {
+    "t": "Wikipedia: State Bank of India",
+    "u": "https://en.wikipedia.org/wiki/State_Bank_of_India"
+   }
+  ]
+ },
+ {
+  "id": "0401-census-2027",
+  "date": "2026-04-01",
+  "year": 2026,
+  "title": "Census 2027: houselisting phase under way; population enumeration due February 2027",
+  "cat": "Polity",
+  "age": 1,
+  "label": "Ongoing (first digital Census)",
+  "bg": "India's 16th Census is being held in two phases. Houselisting began from 1 April 2026 with a 30-day window per State, and population enumeration is scheduled for February 2027 with caste enumeration included. After enumeration, data processing is expected to follow (anticipated, not scheduled in detail).",
+  "facts": [
+   "Phase I houselisting ran from April to September 2026; each State chose a 30-day window, preceded by 15 days of self-enumeration.",
+   "Phase II population enumeration is scheduled for February 2027 with a reference date of 00:00 hours on 1 March 2027.",
+   "Snow-bound areas of Ladakh, J&K, Himachal Pradesh and Uttarakhand use a reference date of 1 October 2026 (from memory; general reference date 1 March 2027 confirmed).",
+   "Census 2027 is being conducted digitally with caste enumeration in Phase II; the last Census was in 2011 and the 2021 round was postponed.",
+   "Delimitation freeze under Article 82 lapses with the first Census after 2026, linking this data to seat redistribution."
+  ],
+  "present": "Data processing and the delimitation and caste-data debates make the Census a high-yield current theme for GS2 and PSIR.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Population and census",
+    "Delimitation",
+    "Caste and politics"
+   ],
+   "psir": [
+    "Indian Government and Politics: caste and politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Population Census-2027 reopened the delimitation debate",
+    "kind": "direct",
+    "note": "Delimitation and federal balance"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Caste census and political aspirations",
+    "kind": "direct",
+    "note": "Caste enumeration"
+   },
+   {
+    "y": 2024,
+    "paper": "PRE",
+    "theme": "Number of Delimitation Commissions constituted",
+    "kind": "thematic",
+    "note": "Delimitation background"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Houselisting April to September 2026; enumeration February 2027.",
+    "Reference date 1 March 2027 (1 October 2026 for snow-bound areas).",
+    "First digital Census with caste enumeration."
+   ],
+   "traps": [
+    "Reference date is 1 March 2027, not the February enumeration period.",
+    "Census is a Union subject (Entry 69, Union List), conducted under the Census Act 1948."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Delimitation and North-South representation concerns.",
+    "Caste data and reservation politics.",
+    "Digital privacy and data security."
+   ],
+   "way": [
+    "Transparent enumeration and published methodology.",
+    "Link delimitation to a fair formula protecting States with population control."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The reference date for Census 2027 (general areas) is:",
+    "opts": [
+     "1 February 2027",
+     "1 March 2027",
+     "1 April 2027",
+     "1 October 2026"
+    ],
+    "ans": "B",
+    "exp": "00:00 hours on 1 March 2027."
+   },
+   {
+    "q": "Census is in the:",
+    "opts": [
+     "Union List",
+     "State List",
+     "Concurrent List",
+     "Residuary"
+    ],
+    "ans": "A",
+    "exp": "Entry 69 of the Union List."
+   }
+  ],
+  "angles": [
+   "Examine how the 2027 Census may reshape delimitation and caste politics."
+  ],
+  "examples": [
+   "First digital Census in India.",
+   "Delimitation freeze under 84th Amendment, now tied to the first Census after 2026."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Census 2027 schedule",
+    "body": "MHA/Registrar General: Phase I houselisting Apr-Sep 2026 (30-day State windows, 15-day self-enumeration); Phase II enumeration Feb 2027; reference date 1 Mar 2027.",
+    "src": "https://www.deccanherald.com/india/houselisting-first-phase-of-census-2027-to-take-place-between-april-september-ministry-of-home-affairs-3854508"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Standard: Census 2027 first phase notified",
+    "u": "https://www.business-standard.com/india-news/census-2027-centre-notifies-first-phase-house-listing-april-1-126010701331_1.html"
+   },
+   {
+    "t": "Deccan Herald: MHA schedule",
+    "u": "https://www.deccanherald.com/india/houselisting-first-phase-of-census-2027-to-take-place-between-april-september-ministry-of-home-affairs-3854508"
+   },
+   {
+    "t": "PIB Backgrounder: Census 2027",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+   }
+  ]
+ },
+ {
+  "id": "0402-falklands-1982",
+  "date": "1982-04-02",
+  "year": 1982,
+  "title": "Argentina invades the Falkland Islands",
+  "cat": "IR",
+  "age": 45,
+  "label": "45 years",
+  "bg": "Argentina's military junta occupied the British-held Falkland Islands on 2 April 1982. Britain sent a task force and recaptured the islands; Argentina surrendered on 14 June 1982. The war hastened the junta's fall.",
+  "facts": [
+   "Argentine forces landed on 2 April 1982 (Operation Rosario).",
+   "UN Security Council Resolution 502 (3 April 1982; 10-1-4) demanded cessation of hostilities and Argentine withdrawal.",
+   "Britain under Margaret Thatcher sent a naval task force and retook the islands.",
+   "Argentina surrendered at Port Stanley on 14 June 1982.",
+   "Deaths: 649 Argentine, 255 British and 3 Falkland Islanders.",
+   "The defeat prompted protests that hastened the junta fall; general election in 1983 restored civilian rule."
+  ],
+  "present": "The sovereignty claim persists; the case shows the limits of decolonisation and self-determination.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World history: post-colonial disputes",
+    "Self-determination"
+   ],
+   "psir": [
+    "IR: regional conflicts"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "The war lasted from 2 April to 14 June 1982.",
+    "UNSC Resolution 502 demanded Argentine withdrawal.",
+    "The conflict hastened democratic transition in Argentina."
+   ],
+   "traps": [
+    "It was a territorial dispute, not a nuclear confrontation.",
+    "Argentina calls the islands Malvinas."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Self-determination of islanders versus territorial integrity claims.",
+    "Military regimes and diversionary wars.",
+    "NAM and Cold War alignments."
+   ],
+   "way": [
+    "Negotiated sovereignty frameworks.",
+    "UN decolonisation processes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Falklands war ended on:",
+    "opts": [
+     "2 April 1982",
+     "14 June 1982",
+     "1 January 1983",
+     "30 April 1982"
+    ],
+    "ans": "B",
+    "exp": "Argentine surrender at Port Stanley."
+   },
+   {
+    "q": "UNSC Resolution 502 demanded:",
+    "opts": [
+     "British withdrawal",
+     "Argentine withdrawal",
+     "A referendum",
+     "Sanctions on Britain"
+    ],
+    "ans": "B",
+    "exp": "Immediate cessation of hostilities and Argentine withdrawal."
+   }
+  ],
+  "angles": [
+   "Evaluate self-determination versus territorial integrity using the Falklands."
+  ],
+  "examples": [
+   "Chagos Archipelago dispute as a comparison.",
+   "Gibraltar and Hong Kong as other colonial-era sovereignty cases."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Falklands War",
+    "u": "https://en.wikipedia.org/wiki/Falklands_War"
+   }
+  ]
+ },
+ {
+  "id": "0405-kerala-ems-1957",
+  "date": "1957-04-05",
+  "year": 1957,
+  "title": "EMS Namboodiripad's ministry sworn in in Kerala",
+  "cat": "Polity",
+  "age": 70,
+  "label": "70 years (Platinum)",
+  "bg": "After the 1957 Kerala Assembly election, E. M. S. Namboodiripad's CPI ministry took oath on 5 April 1957 with the support of independents. Its reforms and dismissal in 1959 under Article 356 became a landmark in Centre-State relations.",
+  "facts": [
+   "Namboodiripad's eleven-member ministry was sworn in on 5 April 1957.",
+   "It ran until 31 July 1959, when it was dismissed under Article 356 after the 'Vimochana Samaram'.",
+   "The government passed an Education Bill (Kerala Education Bill 1957) and moved land reform (Agrarian Relations Bill, from memory; Wikipedia cites a Land Reform Ordinance).",
+   "It was among the first democratically elected communist governments in the world.",
+   "Article 356 had been used earlier in Punjab (1951); Kerala 1959 was the first dismissal of an elected majority government."
+  ],
+  "present": "The episode shapes the debate on Article 356 misuse; S. R. Bommai (1994) later made proclamations judicially reviewable.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Article 356",
+    "Centre-State relations",
+    "Land reforms"
+   ],
+   "psir": [
+    "Indian Government and Politics: federalism, regional politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PRE",
+    "theme": "Events: first democratically elected communist government in a State; largest bank nationalised",
+    "kind": "direct",
+    "note": "Chronology involving Kerala 1957"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Reduced frequency of Article 356 since mid-1990s",
+    "kind": "thematic",
+    "note": "Article 356 history"
+   },
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "Role of land reforms in agricultural development",
+    "kind": "thematic",
+    "note": "Kerala land reforms"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "EMS ministry sworn in 5 April 1957; dismissed 31 July 1959.",
+    "Dismissal followed agitation and a Governor's report.",
+    "S. R. Bommai (1994) restricted misuse of Article 356."
+   ],
+   "traps": [
+    "First use of Article 356 was Punjab (1951), not Kerala.",
+    "Kerala was dismissed in 1959, not 1957; the ministry was formed in 1957."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Governor's report and political motives.",
+    "Land reform and education reform versus vested interests.",
+    "Federal balance and President's Rule."
+   ],
+   "way": [
+    "Follow Sarkaria and Bommai safeguards.",
+    "Floor test over Article 356."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first dismissal of an elected State government under Article 356 occurred in:",
+    "opts": [
+     "Punjab 1951",
+     "Kerala 1959",
+     "Tamil Nadu 1976",
+     "Andhra Pradesh 1954"
+    ],
+    "ans": "B",
+    "exp": "Kerala 1959 is the first dismissal of an elected majority government; Punjab 1951 was the first use of Article 356."
+   },
+   {
+    "q": "The Kerala communist ministry was sworn in on:",
+    "opts": [
+     "5 April 1957",
+     "5 April 1959",
+     "31 July 1959",
+     "1 November 1956"
+    ],
+    "ans": "A",
+    "exp": "Sworn in 5 April 1957."
+   }
+  ],
+  "angles": [
+   "Was the 1959 dismissal a federal violation? Evaluate with Bommai."
+  ],
+  "examples": [
+   "S. R. Bommai v. Union of India (1994).",
+   "Kerala Land Reforms Act, 1963 and later amendments."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "S. R. Bommai v. Union of India (1994)",
+    "body": "Supreme Court: President's proclamation under Article 356 is judicially reviewable; floor test must decide majority.",
+    "src": "https://en.wikipedia.org/wiki/First_Namboodiripad_ministry"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: First Namboodiripad ministry",
+    "u": "https://en.wikipedia.org/wiki/First_Namboodiripad_ministry"
+   }
+  ]
+ },
+ {
+  "id": "0408-mangal-pandey-1857",
+  "date": "1857-04-08",
+  "year": 1857,
+  "title": "Mangal Pandey executed at Barrackpore",
+  "cat": "History",
+  "age": 170,
+  "label": "170 years",
+  "bg": "Sepoy Mangal Pandey of the 34th Bengal Native Infantry attacked British officers at Barrackpore on 29 March 1857 and was hanged on 8 April 1857. The incident preceded the Meerut outbreak of 10 May 1857.",
+  "facts": [
+   "He attacked officers on 29 March 1857 at Barrackpore; hanged on 8 April 1857.",
+   "He was a sepoy of the 34th Bengal Native Infantry (5th Company).",
+   "The Enfield rifle cartridge was believed greased with cow and pig fat; his exact motive remains unclear.",
+   "Seven of the regiment's ten companies were disbanded on 6 May 1857 as collective punishment.",
+   "The Meerut mutiny began on 10 May 1857 and spread to Delhi (from memory).",
+   "Power passed from the Company to the Crown by the Government of India Act 1858 (from memory)."
+  ],
+  "present": "Memory politics of 1857 and its place in the freedom movement are recurrent exam themes.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Revolt of 1857",
+    "Colonial administration"
+   ],
+   "psir": [
+    "Indian nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS1",
+    "theme": "1857 Uprising as culmination of local rebellions",
+    "kind": "thematic",
+    "note": "Causes of 1857"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "1857 as a watershed in British policy",
+    "kind": "thematic",
+    "note": "Post-1857 changes"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Revolt of 1857: Sepoy Mutiny or First War of Independence",
+    "kind": "thematic",
+    "note": "Nature of revolt"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mangal Pandey was hanged on 8 April 1857.",
+    "The Meerut revolt followed on 10 May 1857.",
+    "The Crown took over from the Company in 1858."
+   ],
+   "traps": [
+    "Mangal Pandey's act at Barrackpore preceded Meerut; he was not at Meerut.",
+    "He belonged to the 34th BNI, not the 3rd Cavalry."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Military versus popular character of the revolt.",
+    "Greased cartridges as trigger, not sole cause.",
+    "Colonial reforms after 1857."
+   ],
+   "way": [
+    "Treat nationalist and colonial narratives critically."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mangal Pandey's rebellion took place at:",
+    "opts": [
+     "Meerut",
+     "Barrackpore",
+     "Kanpur",
+     "Jhansi"
+    ],
+    "ans": "B",
+    "exp": "Barrackpore, March 1857."
+   },
+   {
+    "q": "The Crown took over India's government by:",
+    "opts": [
+     "Charter Act 1833",
+     "Government of India Act 1858",
+     "Pitt's India Act",
+     "Indian Councils Act 1861"
+    ],
+    "ans": "B",
+    "exp": "Act of 1858."
+   }
+  ],
+  "angles": [
+   "Was 1857 a sepoy mutiny or the first war of independence?"
+  ],
+  "examples": [
+   "Rani Lakshmibai and Nana Sahib as leaders.",
+   "Queen's Proclamation of 1858."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Mangal Pandey",
+    "u": "https://en.wikipedia.org/wiki/Mangal_Pandey"
+   }
+  ]
+ },
+ {
+  "id": "0410-champaran-1917",
+  "date": "1917-04-10",
+  "year": 1917,
+  "title": "Gandhi reaches Bihar for the Champaran Satyagraha",
+  "cat": "History",
+  "age": 110,
+  "label": "110 years",
+  "bg": "At Rajkumar Shukla's invitation Gandhi reached Patna on 10 April 1917 and went on to Champaran to examine the indigo planters' tinkathia system. His defiance of an order to leave was his first civil disobedience in India.",
+  "facts": [
+   "Gandhi arrived in Bihar on 10 April 1917 (Wikipedia infobox start date); reaching Motihari around 15 April is from memory.",
+   "Under the tinkathia system peasants had to grow indigo on 3/20th of their land for European planters (3/20 figure from memory).",
+   "He defied an order to leave the district; a Government Commission of Inquiry was set up and Gandhi served on it.",
+   "The settlement required planters to repay 25 per cent of unlawfully collected sums; the Champaran Agrarian Act 1918 abolished tinkathia (Act year from memory).",
+   "Associates included Rajendra Prasad, Mazharul Haque, Mahadev Desai, Narhari Parekh, J. B. Kripalani and Brajkishore Prasad."
+  ],
+  "present": "Champaran is the template of Gandhian method: fact-finding, local leadership and non-violent civil disobedience.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PSIR1"
+   ],
+   "micro": [
+    "Gandhian movements",
+    "Peasant movements",
+    "Satyagraha"
+   ],
+   "psir": [
+    "Indian nationalism: Gandhian ideas"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PRE",
+    "theme": "Significant aspect of Champaran Satyagraha",
+    "kind": "direct",
+    "note": "First civil disobedience"
+   },
+   {
+    "y": 2010,
+    "paper": "PRE",
+    "theme": "Rajendra Prasad persuaded Gandhi to come to Champaran",
+    "kind": "direct",
+    "note": "Role of Shukla and Prasad"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Satyagraha and Indian Nationalism",
+    "kind": "thematic",
+    "note": "Satyagraha as method"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Champaran 1917 was Gandhi's first satyagraha in India.",
+    "Tinkathia: 3 out of 20 parts of land under indigo.",
+    "The Champaran Agrarian Act came in 1918."
+   ],
+   "traps": [
+    "Champaran (1917) preceded Kheda and Ahmedabad (1918).",
+    "Rajkumar Shukla invited him; Rajendra Prasad did not first bring him."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peasant grievance and moral politics.",
+    "Local leaders and nationwide impact.",
+    "Civil disobedience as a legal strategy."
+   ],
+   "way": [
+    "Document fact-finding before agitation.",
+    "Link local grievance to constitutional remedies."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Tinkathia system related to:",
+    "opts": [
+     "Indigo cultivation in Champaran",
+     "Cotton in Kheda",
+     "Opium in Bengal",
+     "Tea in Assam"
+    ],
+    "ans": "A",
+    "exp": "3/20th of land under indigo."
+   },
+   {
+    "q": "Champaran Agrarian Act was passed in:",
+    "opts": [
+     "1917",
+     "1918",
+     "1919",
+     "1920"
+    ],
+    "ans": "B",
+    "exp": "Abolished tinkathia."
+   }
+  ],
+  "angles": [
+   "Assess Champaran as the beginning of Gandhian mass politics."
+  ],
+  "examples": [
+   "Kheda Satyagraha (1918) and Ahmedabad mill strike (1918).",
+   "Neel Darpan (1860) on indigo oppression."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Champaran Satyagraha",
+    "u": "https://en.wikipedia.org/wiki/Champaran_Satyagraha"
+   }
+  ]
+ }
+]

@@ -1,0 +1,233 @@
+{
+ "month": "2028-11",
+ "coverage": "medium",
+ "note": "26 items, accuracy-checked in December 2026: most flagged facts verified against Wikipedia and news sources; items still flagged were not confirmed online. US election (7 Nov 2028) and G20 Korea (expected November 2028) are scheduled, not certain. India withdrew its COP33 bid in April 2026; COP33 host and dates unconfirmed.",
+ "idx": {
+  "GS1": [
+   "1101-queens-proclamation-1858",
+   "1101-karnataka-renamed-1973",
+   "1111-azad-born-1888",
+   "1109-kristallnacht-1938",
+   "1109-cambodia-independence-1953",
+   "1117-lajpat-rai-1928",
+   "1119-lakshmibai-1828",
+   "1112-silkyara-collapse-2023",
+   "1111-armistice-1918"
+  ],
+  "GS2": [
+   "1101-karnataka-renamed-1973",
+   "1101-maastricht-1993",
+   "1103-operation-cactus-1988",
+   "1104-draft-constitution-1948",
+   "1107-us-election-2028",
+   "1112-tokyo-tribunal-1948",
+   "1115-trnc-1983",
+   "1115-palestine-declaration-1988",
+   "1129-article-17-1948",
+   "1123-chogm-delhi-1983",
+   "1110-punjab-governor-2023",
+   "1114-g20-washington-2008",
+   "1126-mumbai-attacks-2008"
+  ],
+  "GS3": [
+   "1105-mangalyaan-2013",
+   "1107-raman-born-1888",
+   "1120-iss-zarya-1998",
+   "1126-mumbai-attacks-2008",
+   "1111-cop19-warsaw-2013",
+   "1112-silkyara-collapse-2023",
+   "1114-g20-washington-2008",
+   "1114-chandrayaan1-mip-2008"
+  ],
+  "GS4": [
+   "1112-silkyara-collapse-2023",
+   "1104-draft-constitution-1948"
+  ],
+  "ESSAY": [
+   "1104-draft-constitution-1948",
+   "1105-mangalyaan-2013",
+   "1109-kristallnacht-1938",
+   "1111-cop19-warsaw-2013",
+   "1114-chandrayaan1-mip-2008"
+  ],
+  "PSIR": [
+   "1101-maastricht-1993",
+   "1103-operation-cactus-1988",
+   "1104-draft-constitution-1948",
+   "1107-us-election-2028",
+   "1112-tokyo-tribunal-1948",
+   "1115-trnc-1983",
+   "1115-palestine-declaration-1988",
+   "1109-kristallnacht-1938",
+   "1123-chogm-delhi-1983",
+   "1111-cop19-warsaw-2013",
+   "1114-g20-washington-2008",
+   "1110-punjab-governor-2023",
+   "1126-mumbai-attacks-2008",
+   "1111-armistice-1918"
+  ],
+  "PRELIMS": [
+   "1101-queens-proclamation-1858",
+   "1101-karnataka-renamed-1973",
+   "1104-draft-constitution-1948",
+   "1105-mangalyaan-2013",
+   "1111-azad-born-1888",
+   "1117-lajpat-rai-1928",
+   "1119-lakshmibai-1828",
+   "1129-article-17-1948",
+   "1110-punjab-governor-2023",
+   "1114-g20-washington-2008",
+   "1115-palestine-declaration-1988",
+   "1114-chandrayaan1-mip-2008",
+   "1111-armistice-1918"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Supreme Court of India",
+   "year": 2025,
+   "title": "Special Reference on Governor and President's powers over State bills",
+   "findings": "Five-judge bench: no judicially imposed timelines, no deemed assent; Governor cannot withhold assent indefinitely.",
+   "status": "Advisory; exact date not checked",
+   "src": "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
+  },
+  {
+   "body": "UNFCCC / Asia-Pacific Group",
+   "year": 2026,
+   "title": "India withdraws COP33 (2028) hosting bid",
+   "findings": "Withdrawal communicated 2 April 2026; Indonesia considering a bid.",
+   "status": "Host not finalised in sources checked",
+   "src": "https://www.climatechangenews.com/2026/04/08/india-withdraws-bid-to-host-cop33-climate-talks/"
+  },
+  {
+   "body": "Korea / G20",
+   "year": 2025,
+   "title": "South Korea to host G20 in November 2028",
+   "findings": "Named in Johannesburg declaration; city and dates not fixed.",
+   "status": "Scheduled",
+   "src": "https://www.koreatimes.co.kr/foreignaffairs/20251123/korea-vows-to-host-2028-g20-summit-with-profound-sense-of-responsibility"
+  },
+  {
+   "body": "NHIDCL",
+   "year": 2025,
+   "title": "Silkyara-Barkot tunnel breakthrough",
+   "findings": "4.531 km, about Rs 853 crore; breakthrough 16 April 2025; readiness expected end-2026.",
+   "status": "Opening not confirmed",
+   "src": "https://www.drishtiias.com/state-pcs-current-affairs/silkyara-tunnel-in-uttarakhand/print_manually"
+  },
+  {
+   "body": "NIA court, Delhi",
+   "year": 2026,
+   "title": "26/11 case against Tahawwur Rana",
+   "findings": "Extradited 10 April 2025; arguments on charges listed October 2026.",
+   "status": "Pre-trial",
+   "src": "https://www.tribuneindia.com/news/india/delhi-court-seeks-trial-records-of-26-11-attack-case-from-mumbai"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Queen's Proclamation read at Allahabad 1 Nov 1858 by Canning.",
+   "Karnataka renamed 1 Nov 1973; Mysore State formed 1956.",
+   "Maastricht in force 1 Nov 1993; signed 7 Feb 1992.",
+   "Operation Cactus 3 Nov 1988, Maldives.",
+   "Draft Constitution moved 4 Nov 1948; adopted 26 Nov 1949.",
+   "US election 7 Nov 2028; 270 of 538 electors.",
+   "MOM launched 5 Nov 2013, orbit 24 Sep 2014.",
+   "Raman born 7 Nov 1888; Nobel 1930; effect 1928.",
+   "Azad born 11 Nov 1888; National Education Day.",
+   "Kristallnacht 9-10 Nov 1938.",
+   "Tokyo tribunal sentences 12 Nov 1948; Pal dissent.",
+   "Cambodia independent 9 Nov 1953.",
+   "TRNC declared 15 Nov 1983; UNSC 541.",
+   "Palestine declared 15 Nov 1988; India recognised 18 Nov 1988.",
+   "Lajpat Rai died 17 Nov 1928.",
+   "Article 17 adopted 29 Nov 1948.",
+   "CHOGM New Delhi 23-29 Nov 1983."
+  ],
+  "traps": [
+   "Act 1858 versus Proclamation 1858.",
+   "Adoption (1949) versus commencement (1950) of the Constitution.",
+   "Mysore (1956) versus Karnataka (1973).",
+   "Operation Cactus versus Operation Pawan.",
+   "WIM (2013) versus Loss and Damage Fund (2023).",
+   "Advisory opinion is not binding."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Federalism and Governor",
+   "qs": [
+    "Can courts fix timelines for Governors' assent?",
+    "Evaluate linguistic reorganisation of States."
+   ]
+  },
+  {
+   "theme": "IR and neighbourhood",
+   "qs": [
+    "Assess India's role in the Maldives since Operation Cactus.",
+    "Trace India's Palestine policy."
+   ]
+  },
+  {
+   "theme": "Security and law",
+   "qs": [
+    "Evaluate counter-terror architecture since 26/11.",
+    "Do ad hoc tribunals deliver justice?"
+   ]
+  },
+  {
+   "theme": "Environment and S&T",
+   "qs": [
+    "Evaluate the Loss and Damage regime.",
+    "Frugal space missions and soft power."
+   ]
+  }
+ ],
+ "essay": [
+  "The Constitution as a living promise: from the Draft of 1948",
+  "Frugal innovation and the Indian space story",
+  "When the law lags: justice, power and accountability"
+ ],
+ "top": [
+  {
+   "id": "1104-draft-constitution-1948",
+   "why": "Constitution Day month; perennial polity and PSIR1."
+  },
+  {
+   "id": "1110-punjab-governor-2023",
+   "why": "Governor assent: GS2 2026 direct; reference 2025."
+  },
+  {
+   "id": "1126-mumbai-attacks-2008",
+   "why": "20th year; Rana trial; GS3 terror."
+  },
+  {
+   "id": "1101-queens-proclamation-1858",
+   "why": "Direct Prelims 2014; GS1 post-1857."
+  },
+  {
+   "id": "1103-operation-cactus-1988",
+   "why": "Maldives asked GS2 2024, 2013, PSIR2 2026."
+  },
+  {
+   "id": "1115-palestine-declaration-1988",
+   "why": "Three PSIR2 direct PYQs."
+  },
+  {
+   "id": "1101-maastricht-1993",
+   "why": "EU in PSIR2 repeatedly."
+  },
+  {
+   "id": "1111-cop19-warsaw-2013",
+   "why": "Loss and damage; COP33 host news."
+  },
+  {
+   "id": "1111-azad-born-1888",
+   "why": "GS1 2013 direct."
+  },
+  {
+   "id": "1107-us-election-2028",
+   "why": "Scheduled; India-US policy."
+  }
+ ]
+}

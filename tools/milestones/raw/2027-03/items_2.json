@@ -1,0 +1,937 @@
+[
+ {
+  "id": "0320-ganga-legal-person-2017",
+  "date": "2017-03-20",
+  "year": 2017,
+  "title": "Uttarakhand High Court declares Ganga and Yamuna legal persons",
+  "cat": "Environment",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "In Mohd Salim v State of Uttarakhand (20 March 2017) the Nainital bench of the High Court declared the Ganga, Yamuna and their tributaries legal persons with rights, duties and liabilities, naming officials as loco parentis. The Supreme Court stayed the order on 7 July 2017.",
+  "facts": [
+   "Judgment dated 20 March 2017 by the Uttarakhand High Court (Nainital).",
+   "Director NAMAMI Gange, Chief Secretary and Advocate General were declared loco parentis (human face) of the rivers.",
+   "Supreme Court stayed the order on 7 July 2017 on the State's appeal, citing practical problems such as liability for flood damage across states.",
+   "New Zealand granted legal personhood to the Whanganui River in 2017 under the Te Awa Tupua Act.",
+   "The Ganga appeal remained undecided in sources checked; the stay is procedural, not a ruling on merits."
+  ],
+  "present": "Rights-of-nature debates continue in climate litigation and river-restoration policy (Namami Gange, Yamuna cleaning); the tenth year invites review of whether personhood improved enforcement.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Environmental jurisprudence",
+    "Rivers: pollution and conservation",
+    "Rights of nature"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Namami Gange and NMCG programmes and causes of mixed results",
+    "kind": "thematic",
+    "note": "River cleaning governance"
+   },
+   {
+    "y": 2025,
+    "paper": "GS1",
+    "theme": "Distribution and density of population in the Ganga Basin",
+    "kind": "thematic",
+    "note": "Ganga basin geography"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Uttarakhand High Court granted Ganga and Yamuna legal-person status in March 2017; the Supreme Court stayed it in July 2017.",
+    "Namami Gange was launched in 2014-15 as a flagship programme with National Mission for Clean Ganga.",
+    "Article 48A and Article 51A(g) cover environmental protection."
+   ],
+   "traps": [
+    "Legal personhood does not make a river a juristic person under a statute unless Parliament enacts; the SC stay means it is not in force.",
+    "Whanganui (New Zealand) personhood was by legislation, whereas the Indian one was by judgment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rights of nature versus anthropocentric environmental law.",
+    "Implementation: who sues on behalf of the river and liability issues.",
+    "Federal river governance and pollution control."
+   ],
+   "way": [
+    "Legislate a national river-protection framework instead of relying on judicial innovation.",
+    "Strengthen pollution-control boards and STP enforcement under Namami Gange."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The legal-person status for the Ganga and Yamuna was declared by",
+    "opts": [
+     "The Supreme Court",
+     "The Uttarakhand High Court",
+     "NGT",
+     "Parliament"
+    ],
+    "ans": "B",
+    "exp": "Uttarakhand HC, 20 March 2017; the SC stayed it."
+   },
+   {
+    "q": "Which of the following granted legal personhood to a river through legislation in 2017?",
+    "opts": [
+     "India",
+     "New Zealand",
+     "Brazil",
+     "Canada"
+    ],
+    "ans": "B",
+    "exp": "Te Awa Tupua Act for the Whanganui River."
+   }
+  ],
+  "angles": [
+   "Can rivers have legal rights? Critically examine the Ganga personhood judgment.",
+   "Judicial activism versus legislative duty in environment governance."
+  ],
+  "examples": [
+   "Whanganui River (New Zealand) and Atrato River (Colombia) rights.",
+   "Namami Gange sewage treatment capacity targets."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "LiveLaw: Aren't rivers juristic legal persons",
+    "u": "https://www.livelaw.in/arent-rivers-juristic-legal-persons-living-entities"
+   }
+  ]
+ },
+ {
+  "id": "0321-emergency-revoked-1977",
+  "date": "1977-03-21",
+  "year": 1977,
+  "title": "Emergency revoked after Janata Party's 1977 victory",
+  "cat": "Polity",
+  "age": 50,
+  "label": "Golden (50th)",
+  "unverified": false,
+  "bg": "The internal Emergency proclaimed on 25 June 1975 was lifted on 21 March 1977 after Indira Gandhi called elections. The Janata Party won in March 1977 and Morarji Desai became the first non-Congress Prime Minister. The 44th Amendment (1978) then curbed Emergency powers.",
+  "facts": [
+   "Emergency imposed under Article 352 on grounds of internal disturbance on 25 June 1975.",
+   "Elections announced 18 January 1977 and held 16-20 March 1977; Congress lost power for the first time (154 seats).",
+   "Emergency formally revoked on 21 March 1977; Morarji Desai was sworn in on 24 March 1977.",
+   "Shah Commission (1977) inquired into Emergency excesses.",
+   "44th Amendment 1978 replaced internal disturbance with armed rebellion, and made Article 352 subject to Cabinet's written advice and Parliament approval."
+  ],
+  "present": "The 50th year renews debate on constitutional safeguards, Constitution Hatya Diwas (25 June) observance since 2024, and ADM Jabalpur's overruling in Puttaswamy (2017).",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PRELIMS",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Emergency: causes and consequences",
+    "Emergency provisions Articles 352-360",
+    "Post-Emergency politics"
+   ],
+   "psir": [
+    "Indian government and politics: Emergency, party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Five Year Plan during Emergency and Janata Party election",
+    "kind": "direct",
+    "note": "Fifth Plan overlapped Emergency and 1977 elections"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Constitutional amendment enacted to override judicial interpretations of Fundamental Rights",
+    "kind": "thematic",
+    "note": "Amendments in the Emergency era (42nd)"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Circumstances for Financial Emergency",
+    "kind": "thematic",
+    "note": "Emergency provisions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Emergency 1975-77 was declared on grounds of internal disturbance; after the 44th Amendment the ground is armed rebellion.",
+    "The 42nd Amendment (1976) is called the mini-Constitution.",
+    "Janata Party government formed in March 1977 under Morarji Desai."
+   ],
+   "traps": [
+    "The Emergency was revoked on 21 March 1977, before the new government took office.",
+    "Article 359 suspends enforcement of FRs but Articles 20 and 21 cannot be suspended after the 44th Amendment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutional safeguards after the 44th Amendment.",
+    "Role of judiciary: ADM Jabalpur and its correction.",
+    "Democratic resilience: electorate's verdict of 1977."
+   ],
+   "way": [
+    "Strengthen institutional checks: independent judiciary, free press, federal balance.",
+    "Civic education about Emergency lessons."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Amendment replaced internal disturbance with armed rebellion as a ground of Emergency?",
+    "opts": [
+     "42nd",
+     "44th",
+     "52nd",
+     "61st"
+    ],
+    "ans": "B",
+    "exp": "44th Amendment 1978."
+   },
+   {
+    "q": "Who became Prime Minister after the 1977 elections?",
+    "opts": [
+     "Charan Singh",
+     "Morarji Desai",
+     "Jagjivan Ram",
+     "Chandra Shekhar"
+    ],
+    "ans": "B",
+    "exp": "Morarji Desai, 24 March 1977."
+   }
+  ],
+  "angles": [
+   "Assess the constitutional lessons of the Emergency fifty years on.",
+   "Did the 44th Amendment adequately prevent misuse of Emergency powers?"
+  ],
+  "examples": [
+   "ADM Jabalpur v Shivkant Shukla (1976) overruled in Puttaswamy (2017).",
+   "Shah Commission findings on excesses."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "The Emergency (India) overview",
+    "u": "https://en.wikipedia.org/wiki/The_Emergency_(India)"
+   }
+  ]
+ },
+ {
+  "id": "0322-cripps-arrival-1942",
+  "date": "1942-03-22",
+  "year": 1942,
+  "title": "Cripps Mission arrives in India",
+  "cat": "History",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "Sir Stafford Cripps arrived on 22 March 1942 with a Draft Declaration offering dominion status after the war and a constituent assembly, with a right for provinces to opt out. The Congress and Muslim League rejected it and Cripps left on 12 April 1942.",
+  "facts": [
+   "Mission reached Delhi on 22 March 1942 (one source gives 23 March) and Cripps met Viceroy Linlithgow.",
+   "Draft Declaration was published on 30 March 1942.",
+   "Offered post-war dominion status, a constituent assembly and a provision for non-accession of provinces.",
+   "Congress rejected it (CWC 7 April; formal rejection 10-11 April); Cripps left 12 April.",
+   "Cripps was Lord Privy Seal and Leader of the House of Commons in Churchill's War Cabinet."
+  ],
+  "present": "The 85th year revisits wartime politics that led to the Quit India Movement (August 1942) and, indirectly, to the Cabinet Mission 1946.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Cripps Mission 1942",
+    "Wartime constitutional offers",
+    "Path to Partition"
+   ],
+   "psir": [
+    "Modern India: constitutional proposals"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Proposals of the Cripps Mission (constituent assembly composition)",
+    "kind": "direct",
+    "note": "Statement-based on the proposals"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Plan of Cripps: independence, partition, dominion",
+    "kind": "direct",
+    "note": "Content of the plan"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Quit India launched in response to Cripps Proposals",
+    "kind": "direct",
+    "note": "Cause of Quit India"
+   },
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Which PM sent the Cripps Mission",
+    "kind": "direct",
+    "note": "Winston Churchill"
+   },
+   {
+    "y": 2024,
+    "paper": "GS1",
+    "theme": "Events leading to the Quit India Movement",
+    "kind": "thematic",
+    "note": "Cripps failure as background"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Cripps Mission 1942 was sent by Churchill's War Cabinet.",
+    "Offer: dominion status after the war, with constituent assembly and a non-accession clause for provinces.",
+    "Its failure was followed by the Quit India Movement."
+   ],
+   "traps": [
+    "Cripps Mission (1942) differs from the Cabinet Mission (1946).",
+    "The Cripps proposals did not offer immediate independence or accept Pakistan outright."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why it failed: defence control, princely states, non-accession clause, Churchill's lack of commitment.",
+    "Muslim League's reaction: implicit recognition of Pakistan.",
+    "Impact on the national movement."
+   ],
+   "way": [
+    "Study the interplay between wartime politics and negotiated transfer of power.",
+    "Link with historiography debates on British intent."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Cripps Mission (1942) offered India",
+    "opts": [
+     "Complete independence immediately",
+     "Dominion status after the war with a constituent assembly",
+     "Separate electorates only",
+     "Universal adult franchise"
+    ],
+    "ans": "B",
+    "exp": "Dominion status after the war and a constituent assembly."
+   },
+   {
+    "q": "The Cripps Mission was sent by the British Government headed by",
+    "opts": [
+     "Attlee",
+     "Churchill",
+     "Chamberlain",
+     "MacDonald"
+    ],
+    "ans": "B",
+    "exp": "Churchill was PM in 1942."
+   }
+  ],
+  "angles": [
+   "Why did the Cripps Mission fail? What did it signify for the Pakistan demand?",
+   "Link Cripps proposals to the launch of Quit India."
+  ],
+  "examples": [
+   "Rajaji formula (1944) as the later attempt.",
+   "Cabinet Mission 1946 plan for comparison."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Cripps Mission (overview)",
+    "u": "https://en.wikipedia.org/wiki/Cripps_Mission"
+   },
+   {
+    "t": "South Asian Britain: Cripps Mission",
+    "u": "https://southasianbritain.org/events/cripps-mission/"
+   }
+  ]
+ },
+ {
+  "id": "0323-asian-relations-conference-1947",
+  "date": "1947-03-23",
+  "year": 1947,
+  "title": "Asian Relations Conference opens in New Delhi",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The Asian Relations Conference ran from 23 March to 2 April 1947 at Purana Qila, New Delhi, convened by the Indian Council of World Affairs under Nehru. Delegates from about 28 Asian countries met to discuss decolonisation and Asian unity, presaging Non-Alignment and Bandung.",
+  "facts": [
+   "Held 23 March - 2 April 1947 at Purana Qila, New Delhi, organised by the Indian Council of World Affairs.",
+   "Sarojini Naidu presided; Nehru, then Vice President of the Viceroy's Executive Council, inaugurated it.",
+   "Around 243 delegates from 28 Asian countries are reported, including observers from Arab states, China and Central Asian republics.",
+   "Gandhi and Indonesia's Sutan Sjahrir addressed the closing session.",
+   "It was a precursor to the Bandung Conference 1955 and the Non-Aligned Movement (1961)."
+  ],
+  "present": "Revived in discussion of India's Global South leadership (Voice of Global South Summits) and Asian regionalism (ASEAN, BIMSTEC).",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Pan-Asianism and Non-Alignment origins",
+    "India's foreign policy at independence"
+   ],
+   "psir": [
+    "India's foreign policy: determinants, NAM, Asian solidarity"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "NAM as a contribution of the Non-Western world",
+    "kind": "thematic",
+    "note": "Origins of Afro-Asian solidarity"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "NAM tried to become a Third force",
+    "kind": "thematic",
+    "note": "Non-alignment origins"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Does NAM have any future given India's indifference",
+    "kind": "thematic",
+    "note": "Continuity in Indian foreign policy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "The Asian Relations Conference was held in New Delhi in 1947, before independence.",
+    "It was organised by the Indian Council of World Affairs.",
+    "Bandung Conference was held in 1955."
+   ],
+   "traps": [
+    "ARC 1947 and Bandung 1955 are different; the NAM's first summit was in Belgrade in 1961.",
+    "Held at Purana Qila, not Red Fort."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Nehru's vision of Asian unity and resistance to colonialism.",
+    "Limits: China-India differences and Cold War pressure.",
+    "Legacy for the Global South."
+   ],
+   "way": [
+    "Use Asian regional institutions to rebuild the ARC's vision of cooperation.",
+    "Position India as a bridge for Global South concerns in G20 and UN."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Asian Relations Conference of 1947 was held at",
+    "opts": [
+     "Bandung",
+     "New Delhi",
+     "Colombo",
+     "Belgrade"
+    ],
+    "ans": "B",
+    "exp": "Purana Qila, New Delhi."
+   },
+   {
+    "q": "Who presided over the Asian Relations Conference 1947?",
+    "opts": [
+     "Nehru",
+     "Sarojini Naidu",
+     "Gandhi",
+     "Krishna Menon"
+    ],
+    "ans": "B",
+    "exp": "Sarojini Naidu was president."
+   }
+  ],
+  "angles": [
+   "Trace the line from the Asian Relations Conference to Bandung and NAM.",
+   "Evaluate Nehru's Asianism and its legacy."
+  ],
+  "examples": [
+   "Bandung 1955 Ten Principles.",
+   "Voice of the Global South Summit hosted by India."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Google Arts & Culture: Asian Relations Conference",
+    "u": "https://artsandculture.google.com/exhibit/asian-relations-conference-new-delhi-23-march-2-april-1947/gQ74tFc-"
+   }
+  ]
+ },
+ {
+  "id": "0324-mountbatten-viceroy-1947",
+  "date": "1947-03-24",
+  "year": 1947,
+  "title": "Mountbatten takes over as last Viceroy of India",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "unverified": false,
+  "bg": "Lord Louis Mountbatten was sworn in as Viceroy on 24 March 1947 after Attlee's 20 February 1947 announcement that power would be transferred by June 1948. He advanced the date, and the 3 June Plan led to Partition and independence on 15 August 1947.",
+  "facts": [
+   "Attlee announced on 20 February 1947 that British rule would end by June 1948 and named Mountbatten.",
+   "Mountbatten was sworn in on 24 March 1947 in the Durbar Hall of the Viceroy's House, Delhi (oath by Chief Justice Sir Patrick Spens); he reached Delhi on 22 March.",
+   "3 June 1947 Plan (Mountbatten Plan) accepted partition; the date of transfer was advanced to 15 August 1947.",
+   "Indian Independence Act was passed on 18 July 1947.",
+   "Radcliffe Boundary Commission awards were announced on 17 August 1947."
+  ],
+  "present": "Partition's legacies (borders, refugees, Kashmir) still frame South Asian geopolitics; the 80th year invites rethinking of the transfer-of-power process.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Transfer of power and Partition",
+    "Integration of princely states"
+   ],
+   "psir": [
+    "Modern India: Partition and independence"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1998,
+    "paper": "PRELIMS",
+    "theme": "Instructions Mountbatten received when appointed Viceroy",
+    "kind": "direct",
+    "note": "Keep India united if possible"
+   },
+   {
+    "y": 2000,
+    "paper": "PRELIMS",
+    "theme": "Gandhi's suggestion to Mountbatten as alternative to partition",
+    "kind": "direct",
+    "note": "Gandhi's alternative"
+   },
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Viceroy at Shimla Conference and Navy Revolt",
+    "kind": "thematic",
+    "note": "Viceroy identification traps"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mountbatten was the last Viceroy and the first Governor-General of independent India.",
+    "3 June Plan 1947 accepted Partition.",
+    "Indian Independence Act 1947 got assent on 18 July 1947."
+   ],
+   "traps": [
+    "Wavell, not Mountbatten, was Viceroy at the Shimla Conference (1945).",
+    "Mountbatten Plan is the 3 June Plan, not the Cabinet Mission Plan."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why the date was advanced and its consequences.",
+    "Role of princely states and Sardar Patel.",
+    "Debate on Mountbatten's responsibility for Partition violence."
+   ],
+   "way": [
+    "Use archival studies to separate intent from outcome.",
+    "Link to peace-building and refugee rehabilitation lessons."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who was the last Viceroy of British India?",
+    "opts": [
+     "Wavell",
+     "Mountbatten",
+     "Linlithgow",
+     "Irwin"
+    ],
+    "ans": "B",
+    "exp": "Mountbatten served from March to August 1947."
+   },
+   {
+    "q": "The 3 June 1947 Plan is also known as",
+    "opts": [
+     "Cabinet Mission Plan",
+     "Mountbatten Plan",
+     "Wavell Plan",
+     "Cripps Plan"
+    ],
+    "ans": "B",
+    "exp": "It is the Mountbatten Plan."
+   }
+  ],
+  "angles": [
+   "Assess Mountbatten's role in the transfer of power.",
+   "Was Partition inevitable by March 1947?"
+  ],
+  "examples": [
+   "Radcliffe Line as a case of hurried boundary-making.",
+   "Princely state accession via Instrument of Accession."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Louis Mountbatten (overview)",
+    "u": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma"
+   }
+  ]
+ },
+ {
+  "id": "0325-treaty-of-rome-1957",
+  "date": "1957-03-25",
+  "year": 1957,
+  "title": "Treaty of Rome signed: EEC and Euratom founded",
+  "cat": "IR",
+  "age": 70,
+  "label": "Platinum (70th)",
+  "unverified": false,
+  "bg": "On 25 March 1957 six countries (France, West Germany, Italy, Belgium, Netherlands, Luxembourg) signed the Treaties of Rome setting up the European Economic Community and Euratom, effective 1 January 1958. It is the foundation of the European Union.",
+  "facts": [
+   "Two treaties signed at Rome on 25 March 1957 (EEC and Euratom) by the six ECSC members; both in force 1 January 1958.",
+   "Created a customs union and common market (EEC) and Euratom.",
+   "Maastricht Treaty 1992 created the European Union; Lisbon Treaty 2007 (in force 2009) renamed the EEC treaty the Treaty on the Functioning of the EU.",
+   "The UK joined in 1973 and left on 31 January 2020.",
+   "EU now has 27 member states."
+  ],
+  "present": "The 70th year coincides with debates on EU strategic autonomy, defence spending and India-EU economic partnership.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "EU: evolution and role",
+    "Regional organisations"
+   ],
+   "psir": [
+    "IR: regional organisations; India-EU relations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of the EU as an influential regional organisation",
+    "kind": "direct",
+    "note": "Evolution of the EU"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit and the regionalisation process",
+    "kind": "thematic",
+    "note": "EU integration and reversal"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-EU partnership amid tariff threats",
+    "kind": "thematic",
+    "note": "Present-day EU relations"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Treaty of Rome 1957 created the EEC and Euratom.",
+    "The Maastricht Treaty (1992) established the European Union.",
+    "Euro was introduced as currency in 1999 and notes in 2002."
+   ],
+   "traps": [
+    "The ECSC (1951, Treaty of Paris) predates the Treaty of Rome.",
+    "UK was not a founding member."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Functional integration and spillover.",
+    "Democratic deficit and Euroscepticism.",
+    "India-EU trade and strategic ties."
+   ],
+   "way": [
+    "India should deepen EU ties on trade, technology and defence.",
+    "Study EU integration for SAARC/BIMSTEC lessons."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The European Economic Community was set up by the",
+    "opts": [
+     "Treaty of Paris 1951",
+     "Treaty of Rome 1957",
+     "Maastricht Treaty 1992",
+     "Treaty of Lisbon 2007"
+    ],
+    "ans": "B",
+    "exp": "Treaty of Rome."
+   },
+   {
+    "q": "Which of these was NOT an original signatory of the Treaty of Rome?",
+    "opts": [
+     "France",
+     "Italy",
+     "United Kingdom",
+     "Belgium"
+    ],
+    "ans": "C",
+    "exp": "UK joined in 1973."
+   }
+  ],
+  "angles": [
+   "Evaluate the EU as a model of regional integration for South Asia.",
+   "Brexit and the future of European integration."
+  ],
+  "examples": [
+   "Schengen area and the euro as integration milestones.",
+   "India-EU Trade and Technology Council."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Treaty of Rome (overview)",
+    "u": "https://en.wikipedia.org/wiki/Treaty_of_Rome"
+   }
+  ]
+ },
+ {
+  "id": "0326-pota-joint-sitting-2002",
+  "date": "2002-03-26",
+  "year": 2002,
+  "title": "POTA passed at a joint sitting of Parliament",
+  "cat": "Polity",
+  "age": 25,
+  "label": "Silver (25th)",
+  "bg": "The Prevention of Terrorism Act 2002 was passed at a joint sitting of both Houses on 26 March 2002 under Article 108, after the Rajya Sabha did not pass it. It was the third joint sitting in India's history. The UPA repealed it in 2004 citing misuse.",
+  "facts": [
+   "Passed at a joint sitting on 26 March 2002 (one source cites 425-296); assent on 28 March 2002.",
+   "Third joint sitting under Article 108, after the Dowry Prohibition Bill 1961 and the Banking Service Commission Repeal Bill 1978.",
+   "POTA replaced the POTO 2001 and earlier TADA (lapsed 1995).",
+   "People's Union for Civil Liberties v Union of India (2003) upheld POTA's constitutionality.",
+   "Repealed in 2004 (Ordinance on 21 September 2004; Repeal Act in December 2004); provisions moved into UAPA."
+  ],
+  "present": "UAPA 1967 as amended (2004, 2008, 2012, 2019) remains the core anti-terror law; the 25th year invites review of preventive detention and bail rigours.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Anti-terror legislation",
+    "Joint sitting of Parliament Article 108",
+    "Civil liberties versus security"
+   ],
+   "psir": [
+    "Indian government and politics: Parliament, civil liberties"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Strengthening of anti-terror laws via UAPA and NIA Act amendments",
+    "kind": "thematic",
+    "note": "Anti-terror legislation and rights"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 108 provides for a joint sitting presided by the Lok Sabha Speaker.",
+    "Joint sitting is not available for Money Bills or Constitution Amendment Bills.",
+    "POTA was repealed in 2004; UAPA was amended to incorporate terror provisions."
+   ],
+   "traps": [
+    "Joint sittings have occurred only three times; the 2002 POTA is the third.",
+    "POTA is not TADA: TADA lapsed in 1995."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Security needs versus due process.",
+    "Misuse concerns, conviction rates and minority impacts.",
+    "Role of Parliament in anti-terror law."
+   ],
+   "way": [
+    "Safeguards: judicial review, review committees, time-bound trials.",
+    "Strengthen investigation capacity to rely less on stringent provisions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Bill was passed at a joint sitting of Parliament in 2002?",
+    "opts": [
+     "Prevention of Terrorism Bill",
+     "Lokpal Bill",
+     "Dowry Prohibition Bill",
+     "Banking Bill"
+    ],
+    "ans": "A",
+    "exp": "POTA, 26 March 2002."
+   },
+   {
+    "q": "Joint sittings of both Houses are presided over by",
+    "opts": [
+     "Vice President",
+     "Speaker of Lok Sabha",
+     "Chairman of Rajya Sabha",
+     "President"
+    ],
+    "ans": "B",
+    "exp": "Article 108."
+   }
+  ],
+  "angles": [
+   "Do stringent anti-terror laws deliver security? Examine POTA to UAPA.",
+   "Joint sitting as a deadlock-breaking device."
+  ],
+  "examples": [
+   "PUCL v Union of India (2003).",
+   "NIA Act 2008 and UAPA amendment 2019 (individual designation)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Prevention of Terrorism Act 2002 (overview)",
+    "u": "https://en.wikipedia.org/wiki/Prevention_of_Terrorism_Act,_2002"
+   },
+   {
+    "t": "Parliament debate on POTA repeal, 6 Dec 2004",
+    "u": "https://indiankanoon.org/doc/1406179/"
+   }
+  ]
+ },
+ {
+  "id": "0329-mangal-pandey-1857",
+  "date": "1857-03-29",
+  "year": 1857,
+  "title": "Mangal Pandey's act at Barrackpore",
+  "cat": "History",
+  "age": 170,
+  "label": "170th anniversary",
+  "unverified": false,
+  "bg": "On 29 March 1857 sepoy Mangal Pandey of the 34th Bengal Native Infantry attacked British officers at Barrackpore over the greased Enfield cartridge rumour. He was hanged on 8 April 1857; the unit was disbanded. It preceded the Meerut rising of 10 May.",
+  "facts": [
+   "Incident on 29 March 1857 at Barrackpore near Calcutta.",
+   "Mangal Pandey was tried and executed on 8 April 1857.",
+   "Jemadar Ishwari Prasad was hanged on 21 April 1857; seven of ten companies of the 34th BNI were disbanded on 6 May 1857.",
+   "The Enfield rifle's greased cartridges had to be bitten, offending Hindu and Muslim sepoys.",
+   "Meerut revolt started on 10 May 1857."
+  ],
+  "present": "Sustains the debate on whether 1857 was a mutiny or a First War of Independence and shapes public memory; a stamp and monuments commemorate Pandey.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Revolt of 1857: causes and course"
+   ],
+   "psir": [
+    "Modern India: colonial resistance"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS1",
+    "theme": "1857 as culmination of local rebellions",
+    "kind": "thematic",
+    "note": "Revolt context"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "1857 as watershed in British policy",
+    "kind": "thematic",
+    "note": "Revolt consequences"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Sepoy Mutiny or First War of Independence",
+    "kind": "thematic",
+    "note": "Historiography"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mangal Pandey acted at Barrackpore on 29 March 1857.",
+    "The Meerut revolt (10 May) is taken as the start of the Revolt.",
+    "Governor-General: Lord Canning."
+   ],
+   "traps": [
+    "Barrackpore (March) preceded Meerut (May).",
+    "Mangal Pandey was a sepoy, not a Nawab or ruler."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of the cartridge and wider causes.",
+    "Sepoy grievances: pay, discipline, overseas service.",
+    "Memory and historiography."
+   ],
+   "way": [
+    "Present multiple historiographical views.",
+    "Link to the Government of India Act 1858."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mangal Pandey's attack of March 1857 occurred at",
+    "opts": [
+     "Meerut",
+     "Barrackpore",
+     "Lucknow",
+     "Kanpur"
+    ],
+    "ans": "B",
+    "exp": "Barrackpore."
+   },
+   {
+    "q": "The cartridge controversy related to",
+    "opts": [
+     "Brown Bess musket",
+     "Enfield rifle",
+     "Sten gun",
+     "Lee-Enfield"
+    ],
+    "ans": "B",
+    "exp": "Enfield rifle in 1857."
+   }
+  ],
+  "angles": [
+   "Examine the role of the cartridge in the outbreak of 1857.",
+   "Mutiny versus war of independence: weigh the evidence."
+  ],
+  "examples": [
+   "Rani Lakshmibai and Tatya Tope.",
+   "Queen's Proclamation 1858."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Mangal Pandey (overview)",
+    "u": "https://en.wikipedia.org/wiki/Mangal_Pandey"
+   }
+  ]
+ }
+]

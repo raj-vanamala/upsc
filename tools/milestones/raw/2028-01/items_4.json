@@ -1,0 +1,525 @@
+[
+ {
+  "id": "0124-hindenburg-2023",
+  "date": "2023-01-24",
+  "year": 2023,
+  "title": "Hindenburg report on the Adani Group",
+  "cat": "Economy",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 24 January 2023 US short-seller Hindenburg Research alleged stock manipulation and accounting fraud at the Adani Group. Adani Enterprises withdrew its Rs 20,000 crore FPO in February 2023; SEBI's probe ended with orders of 18 September 2025 that did not establish the allegations.",
+  "facts": [
+   "Report released on 24 January 2023; Adani denied the claims.",
+   "Adani Enterprises' Rs 20,000 crore FPO was withdrawn on 1 February 2023 (from memory).",
+   "The Supreme Court set up a six-member expert committee headed by Justice A M Sapre in March 2023; on 3 January 2024 it declined an SIT or CBI probe and asked SEBI to conclude its investigation.",
+   "Hindenburg's founder Nate Anderson announced the firm's closure on 15 January 2025.",
+   "SEBI orders of 18 September 2025 cleared Gautam Adani, Rajesh Adani and group firms on the fund-diversion and related-party allegations."
+  ],
+  "present": "SEBI's clean chit sits alongside US bribery and fraud charges against Gautam Adani (November 2024, from memory), so market regulation, short-selling and corporate governance remain live.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Capital markets and SEBI",
+    "Corporate governance",
+    "Short selling"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Satyam scandal and changes in corporate governance for transparency",
+    "kind": "thematic",
+    "note": "Corporate governance and regulators"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "SEBI regulates securities markets (SEBI Act 1992).",
+    "An FPO is a follow-on public offer.",
+    "Hindenburg report was published on 24 January 2023."
+   ],
+   "traps": [
+    "SEBI is statutory, not constitutional.",
+    "Short selling is legal but regulated."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Regulatory capacity and disclosure norms.",
+    "Corporate concentration and systemic risk.",
+    "Foreign short-seller influence and market confidence."
+   ],
+   "way": [
+    "Faster, transparent investigations.",
+    "Strengthen beneficial ownership and related-party disclosure."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "SEBI was given statutory status in",
+    "opts": [
+     "1992",
+     "1988",
+     "2000",
+     "2013"
+    ],
+    "ans": "A",
+    "exp": "SEBI Act 1992."
+   },
+   {
+    "q": "Hindenburg Research is a",
+    "opts": [
+     "US short-seller",
+     "Indian regulator",
+     "Credit rating agency",
+     "Stock exchange"
+    ],
+    "ans": "A",
+    "exp": "Investment research firm."
+   }
+  ],
+  "angles": [
+   "Corporate governance and regulators after Hindenburg."
+  ],
+  "examples": [
+   "Satyam 2009.",
+   "SEBI order September 2025."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "SEBI orders of 18 September 2025",
+    "body": "SEBI found the allegations of fund diversion and related-party transaction violations not established and closed proceedings against Adani group entities named.",
+    "src": "https://www.business-standard.com/markets/news/sebi-clears-adani-group-dismisses-hindenburg-allegations-125091801259_1.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Standard on SEBI order",
+    "u": "https://www.business-standard.com/markets/news/sebi-clears-adani-group-dismisses-hindenburg-allegations-125091801259_1.html"
+   },
+   {
+    "t": "Al Jazeera: SC relief for Adani, 3 Jan 2024",
+    "u": "https://www.aljazeera.com/news/2024/1/3/indias-adani-wins-top-court-relief-on-further-probe-over-hindenburg-report"
+   },
+   {
+    "t": "Al Jazeera: Hindenburg to disband",
+    "u": "https://www.aljazeera.com/economy/2025/1/16/muckraking-financial-firm-hindenburg-research-to-disband-founder-says"
+   }
+  ]
+ },
+ {
+  "id": "0108-fourteen-points-1918",
+  "date": "1918-01-08",
+  "year": 1918,
+  "title": "Wilson's Fourteen Points",
+  "cat": "IR",
+  "age": 110,
+  "label": "110th anniversary",
+  "bg": "On 8 January 1918 US President Woodrow Wilson set out Fourteen Points for peace, including open diplomacy, freedom of the seas, self-determination and a general association of nations. The last point led to the League of Nations.",
+  "facts": [
+   "Delivered to the US Congress on 8 January 1918.",
+   "Point 14 proposed a general association of nations, which became the League of Nations (formed January 1920).",
+   "Self-determination inspired colonial nationalists though Wilson did not apply it to colonies.",
+   "The Treaty of Versailles was signed on 28 June 1919. (from memory)",
+   "India was an original member of the League of Nations despite being a colony. (from memory)"
+  ],
+  "present": "Self-determination and rules-based order remain themes in IR debates about the UN and multilateral reform.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War I and aftermath",
+    "League of Nations",
+    "Self-determination"
+   ],
+   "psir": [
+    "Idealism in IR"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Is Realist approach the best method to understand IR (Classical Realism)",
+    "kind": "thematic",
+    "note": "Idealism vs realism debate"
+   },
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "World developments that motivated the anti-colonial struggle in India",
+    "kind": "thematic",
+    "note": "Wilsonian self-determination as external influence"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Fourteen Points were announced on 8 January 1918.",
+    "Point 14 led to the League of Nations.",
+    "Wilson is associated with idealism."
+   ],
+   "traps": [
+    "Treaty of Versailles (1919) did not fully follow the Fourteen Points.",
+    "US never joined the League."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Idealism and liberal internationalism.",
+    "Impact on colonial nationalism.",
+    "Gaps between principle and practice."
+   ],
+   "way": [
+    "Learn how norms need enforcement.",
+    "Link to UN reform."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Wilson's Fourteen Points were announced in",
+    "opts": [
+     "1918",
+     "1914",
+     "1919",
+     "1920"
+    ],
+    "ans": "A",
+    "exp": "8 January 1918."
+   },
+   {
+    "q": "The League of Nations idea was in point",
+    "opts": [
+     "14",
+     "1",
+     "8",
+     "10"
+    ],
+    "ans": "A",
+    "exp": "Point 14."
+   }
+  ],
+  "angles": [
+   "Wilsonian idealism versus realism."
+  ],
+  "examples": [
+   "Mandate system.",
+   "Self-determination in Poland."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Fourteen Points",
+    "u": "https://en.wikipedia.org/wiki/Fourteen_Points"
+   }
+  ]
+ },
+ {
+  "id": "0128-now-or-never-1933",
+  "date": "1933-01-28",
+  "year": 1933,
+  "title": "'Now or Never' pamphlet coins 'Pakistan'",
+  "cat": "History",
+  "age": 95,
+  "label": "95th anniversary",
+  "bg": "On 28 January 1933 Choudhry Rahmat Ali and Cambridge students issued the pamphlet 'Now or Never: Are We to Live or Perish Forever?' which coined the name Pakistan for a separate Muslim state. It was dismissed by the Muslim delegates at the Round Table Conference.",
+  "facts": [
+   "Issued on 28 January 1933 from Cambridge by Rahmat Ali. (confirmed by multiple sources; circulated to delegates of the Third Round Table Conference).",
+   "'Pakistan' was coined as an acronym for the five areas: Punjab, Afghania (NWFP), Kashmir, Sind and Baluchistan; the pamphlet's spelling varied (Pakstan/Pakistan). Some sources dispute who first used the name.",
+   "Iqbal's Allahabad address of December 1930 suggested a Muslim state in the north-west. (from memory)",
+   "The Lahore Resolution came on 23 March 1940. (from memory)",
+   "Pakistan was created on 14 August 1947. (from memory)"
+  ],
+  "present": "Revisiting the genealogy of the two-nation theory informs historiographical debates on Partition.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Communalism",
+    "Partition",
+    "Muslim League politics"
+   ],
+   "psir": [
+    "Modern India: communalism"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Rahmat Ali coined the name Pakistan in 1933.",
+    "Lahore Resolution was passed in 1940.",
+    "Iqbal presented the idea in 1930."
+   ],
+   "traps": [
+    "Iqbal did not coin the word Pakistan.",
+    "The Lahore Resolution did not use the word Pakistan."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ideology versus political bargaining.",
+    "Colonial divide and rule.",
+    "Timeline from 1930 to 1947."
+   ],
+   "way": [
+    "Study with multiple historiographies.",
+    "Avoid linear teleology."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who coined the name Pakistan?",
+    "opts": [
+     "Choudhry Rahmat Ali",
+     "Iqbal",
+     "Jinnah",
+     "Liaquat Ali"
+    ],
+    "ans": "A",
+    "exp": "1933 pamphlet."
+   },
+   {
+    "q": "Lahore Resolution was passed in",
+    "opts": [
+     "1940",
+     "1930",
+     "1933",
+     "1946"
+    ],
+    "ans": "A",
+    "exp": "23 March 1940."
+   }
+  ],
+  "angles": [
+   "How did the idea of Pakistan evolve between 1930 and 1947?"
+  ],
+  "examples": [
+   "Iqbal's 1930 address.",
+   "Cabinet Mission 1946."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Choudhry Rahmat Ali",
+    "u": "https://en.wikipedia.org/wiki/Choudhry_Rahmat_Ali"
+   }
+  ]
+ },
+ {
+  "id": "0116-taiwan-election-2028",
+  "date": "2024-01-13",
+  "year": 2024,
+  "title": "Taiwan's presidential and legislative elections (scheduled January 2028)",
+  "cat": "IR",
+  "age": 4,
+  "label": "Scheduled (date unconfirmed); previous poll 13 January 2024",
+  "unverified": true,
+  "bg": "Taiwan's presidential and legislative elections are scheduled for 2028, probably in January by precedent (13 January 2024; 11 January 2020), but the CEC has not announced a date. Lai Ching-te of the DPP can seek a second term.",
+  "facts": [
+   "Presidential and Legislative Yuan elections are due in 2028; Wikipedia lists the date as TBD and no CEC announcement was found, so a January 2028 poll is an inference from precedent (13 January 2024; 11 January 2020).",
+   "The 2024 election was held on 13 January 2024 and Lai Ching-te (DPP) won (from memory).",
+   "Lai Ching-te is eligible to seek a second term.",
+   "India follows a One-China position and has no diplomatic ties with Taiwan; it has trade and cultural offices (India-Taipei Association, 1995, from memory).",
+   "The winner is expected to be inaugurated on 20 May 2028 (Wikipedia, unsourced)."
+  ],
+  "present": "US-China-Taiwan tension, semiconductor supply chains and India's electronics and chip ambitions make the poll a GS2 watch item.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Taiwan relations",
+    "Indo-Pacific",
+    "Semiconductors"
+   ],
+   "psir": [
+    "IR: East Asia"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Taiwan elects the President directly every four years.",
+    "India-Taipei Association represents India in Taiwan.",
+    "TSMC is a major global chipmaker."
+   ],
+   "traps": [
+    "India does not formally recognise Taiwan.",
+    "Taiwan is not a UN member."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cross-strait politics.",
+    "Semiconductor chain.",
+    "India's cautious engagement."
+   ],
+   "way": [
+    "Expand technology ties without formal recognition.",
+    "Diversify chip supply chains."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India's representation in Taiwan is through",
+    "opts": [
+     "India-Taipei Association",
+     "Embassy",
+     "High Commission",
+     "Consulate General"
+    ],
+    "ans": "A",
+    "exp": "Established 1995."
+   },
+   {
+    "q": "Taiwan's president is elected for",
+    "opts": [
+     "4 years",
+     "5 years",
+     "6 years",
+     "7 years"
+    ],
+    "ans": "A",
+    "exp": "Four-year term."
+   }
+  ],
+  "angles": [
+   "Why Taiwan matters to India."
+  ],
+  "examples": [
+   "Foxconn in India.",
+   "Semicon India."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2028 Taiwanese presidential election",
+    "u": "https://en.wikipedia.org/wiki/2028_Taiwanese_presidential_election"
+   },
+   {
+    "t": "Focus Taiwan coverage",
+    "u": "https://focustaiwan.tw/politics/202604270013"
+   }
+  ]
+ },
+ {
+  "id": "0101-8th-cpc-2028",
+  "date": "2025-11-03",
+  "year": 2025,
+  "title": "8th Central Pay Commission: report and implementation watch",
+  "cat": "Economy",
+  "age": 3,
+  "label": "Scheduled follow-up (constituted 3 November 2025)",
+  "bg": "The 8th Central Pay Commission was approved by Cabinet on 28 October 2025 and notified on 3 November 2025 under Justice Ranjana Prakash Desai, with 18 months to report (about May 2027). Its recommendations are likely to apply from 1 January 2026, but the Government had not fixed the implementation date in the latest reports, so January 2028 falls in the post-report implementation window.",
+  "facts": [
+   "Cabinet approved the Terms of Reference on 28 October 2025; the Finance Ministry resolution constituting the commission is dated 3 November 2025.",
+   "Chair: Justice (Retd) Ranjana Prakash Desai; part-time member Prof Pulak Ghosh (IIM Bangalore); member secretary Pankaj Jain.",
+   "Report due within 18 months of constitution, roughly May 2027; interim reports possible.",
+   "Covers about 50 lakh central employees and 69 lakh pensioners.",
+   "The 7th CPC (Justice A K Mathur) reported in November 2015 with effect from 1 January 2016 (from memory)."
+  ],
+  "present": "Status of report, effective date and fiscal impact in 2028 are not verified; arrears and the centre-state wage ripple are likely themes.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Pay commissions",
+    "Fiscal deficit and expenditure",
+    "Public administration"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Non-Plan expenditure includes salaries and pensions (UPSC CSE 2014)",
+    "kind": "thematic",
+    "note": "Salaries in expenditure classification"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "8th CPC chair is Justice Ranjana Prakash Desai.",
+    "Pay commissions are ad hoc, not constitutional.",
+    "18 months is the time limit for recommendations."
+   ],
+   "traps": [
+    "Pay Commission recommendations are advisory.",
+    "Fitment factor is not the same as DA."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Fiscal burden and state ripple effect.",
+    "Equity with private and informal sector.",
+    "Pension liabilities."
+   ],
+   "way": [
+    "Link pay to productivity.",
+    "Phase implementation within fiscal path."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 8th CPC chairperson is",
+    "opts": [
+     "Justice Ranjana Prakash Desai",
+     "Justice A K Mathur",
+     "B N Srikrishna",
+     "N K Singh"
+    ],
+    "ans": "A",
+    "exp": "Notified November 2025."
+   },
+   {
+    "q": "Pay commission recommendations are",
+    "opts": [
+     "Advisory",
+     "Binding",
+     "Constitutional",
+     "Statutory"
+    ],
+    "ans": "A",
+    "exp": "Government decides."
+   }
+  ],
+  "angles": [
+   "Fiscal implications of pay commissions."
+  ],
+  "examples": [
+   "7th CPC.",
+   "Seventh CPC fitment factor 2.57."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "8th CPC Terms of Reference",
+    "body": "Approved 28 October 2025, notified 3 November 2025; 18 months to report; chair Justice Ranjana Prakash Desai.",
+    "src": "https://www.businesstoday.in/personal-finance/news/story/8th-central-pay-commission-justice-ranjana-prakash-desai-review-government-salaries-500763-2025-11-04"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Today on 8th CPC",
+    "u": "https://www.businesstoday.in/personal-finance/news/story/8th-central-pay-commission-justice-ranjana-prakash-desai-review-government-salaries-500763-2025-11-04"
+   },
+   {
+    "t": "The Wire: 8th CPC chair and ToR",
+    "u": "https://thewire.in/government/eighth-pay-commission-ten-months-terms-of-reference-cabinet-ranjana-desai-justice"
+   }
+  ]
+ }
+]

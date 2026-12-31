@@ -1,0 +1,184 @@
+{
+ "month": "2028-05",
+ "coverage": "medium",
+ "note": "26 items; the 13 earlier-flagged items had core dates and facts checked on the web (Wikipedia, PIB, UN, news sources); remaining details from memory are tagged in the text. Karnataka 2028 election is scheduled, not confirmed.",
+ "idx": {
+  "GS1": [
+   "0526-hockey-amsterdam-1928",
+   "0529-everest-1953",
+   "0509-black-thunder-1988",
+   "0513-may-1968-france",
+   "0528-savarkar-1883",
+   "0512-sichuan-2008"
+  ],
+  "GS2": [
+   "0526-hockey-amsterdam-1928",
+   "0511-pokhran-ii-1998",
+   "0528-chagai-1998",
+   "0514-israel-1948",
+   "0525-oau-1963",
+   "0521-suharto-1998",
+   "0521-fctc-2003",
+   "0528-nepal-republic-2008",
+   "0502-nargis-2008",
+   "0508-jcpoa-withdrawal-2018",
+   "0525-gdpr-2018",
+   "0528-new-parliament-2023",
+   "0511-delhi-services-2023",
+   "0503-manipur-2023",
+   "0510-karnataka-2023",
+   "0515-afghan-withdrawal-1988",
+   "0508-caged-parrot-2013",
+   "0528-eritrea-1993",
+   "0522-good-friday-referendum-1998",
+   "0514-us-embassy-jerusalem-2018"
+  ],
+  "GS3": [
+   "0511-pokhran-ii-1998",
+   "0528-chagai-1998",
+   "0529-everest-1953",
+   "0521-suharto-1998",
+   "0521-fctc-2003",
+   "0502-nargis-2008",
+   "0508-jcpoa-withdrawal-2018",
+   "0525-gdpr-2018",
+   "0519-rs2000-withdrawal-2023",
+   "0503-manipur-2023",
+   "0509-black-thunder-1988",
+   "0512-sichuan-2008"
+  ],
+  "GS4": [],
+  "ESSAY": [
+   "0526-hockey-amsterdam-1928",
+   "0511-pokhran-ii-1998",
+   "0529-everest-1953",
+   "0513-may-1968-france",
+   "0528-savarkar-1883"
+  ],
+  "PSIR": [
+   "0511-pokhran-ii-1998",
+   "0528-chagai-1998",
+   "0514-israel-1948",
+   "0525-oau-1963",
+   "0521-suharto-1998",
+   "0528-nepal-republic-2008",
+   "0502-nargis-2008",
+   "0508-jcpoa-withdrawal-2018",
+   "0528-new-parliament-2023",
+   "0511-delhi-services-2023",
+   "0503-manipur-2023",
+   "0510-karnataka-2023",
+   "0515-afghan-withdrawal-1988",
+   "0513-may-1968-france",
+   "0528-savarkar-1883",
+   "0528-eritrea-1993",
+   "0522-good-friday-referendum-1998",
+   "0514-us-embassy-jerusalem-2018"
+  ],
+  "PRELIMS": [
+   "0526-hockey-amsterdam-1928",
+   "0511-pokhran-ii-1998",
+   "0528-chagai-1998",
+   "0514-israel-1948",
+   "0529-everest-1953",
+   "0525-oau-1963",
+   "0521-fctc-2003",
+   "0528-nepal-republic-2008",
+   "0525-gdpr-2018",
+   "0528-new-parliament-2023",
+   "0519-rs2000-withdrawal-2023",
+   "0511-delhi-services-2023"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Supreme Court",
+   "year": 2023,
+   "title": "GNCTD v Union of India (services)",
+   "findings": "Delhi government controls services except police, public order, land",
+   "status": "Union ordinance 19 May 2023; replaced by GNCTD (Amendment) Act 2023, assent 11 Aug 2023; challenge referred to Constitution Bench 20 Jul 2023",
+   "src": "https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf"
+  },
+  {
+   "body": "RBI",
+   "year": 2025,
+   "title": "Rs 2,000 note withdrawal",
+   "findings": "98.35% returned by 30 Sep 2025; Rs 5,884 crore outstanding",
+   "status": "Still legal tender",
+   "src": "https://en.wikipedia.org/wiki/Indian_2000-rupee_note"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Pokhran-II: 11 and 13 May 1998; National Technology Day 11 May.",
+   "Chagai tests: 28 and 30 May 1998.",
+   "Everest first ascent: 29 May 1953.",
+   "OAU founded 25 May 1963, became AU in 2002.",
+   "GDPR applicable 25 May 2018.",
+   "Nepal became a republic 28 May 2008 (CA vote 560-4).",
+   "Delhi services judgment: 11 May 2023.",
+   "Manipur violence from 3 May 2023; President's Rule 13 Feb 2025 to 4 Feb 2026.",
+   "India won first Olympic hockey gold on 26 May 1928 (3-0 vs Netherlands)."
+  ],
+  "traps": [
+   "Withdrawal of a note from circulation is not demonetisation.",
+   "Pokhran-I was 1974; Pokhran-II 1998.",
+   "GDPR adoption (2016) differs from application (2018).",
+   "JCPOA exit announced 8 May 2018; Termination Day 18 Oct 2025; UN snapback reimposed 28 Sep 2025 (disputed).",
+   "Delhi services control excludes police, public order and land."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Nuclear policy and South Asian deterrence",
+   "qs": [
+    "Assess India's nuclear doctrine 30 years after Pokhran-II."
+   ]
+  },
+  {
+   "theme": "Federalism and Delhi, Manipur",
+   "qs": [
+    "Examine Union-state conflict through the Delhi services case and Manipur."
+   ]
+  },
+  {
+   "theme": "Data governance",
+   "qs": [
+    "Compare GDPR and India's DPDP Act."
+   ]
+  },
+  {
+   "theme": "Democratic transitions",
+   "qs": [
+    "Compare Indonesia 1998 and Nepal 2008."
+   ]
+  }
+ ],
+ "essay": [
+  "Sport as national identity",
+  "Technology and national power",
+  "Privacy in the digital age"
+ ],
+ "top": [
+  {
+   "id": "0511-pokhran-ii-1998",
+   "why": "Direct PSIR2 NFU/NPT lines; 30th anniversary"
+  },
+  {
+   "id": "0511-delhi-services-2023",
+   "why": "Direct GS2 LG-Delhi PYQ"
+  },
+  {
+   "id": "0525-gdpr-2018",
+   "why": "Direct Prelims 2019 plus GS3 DPDP"
+  },
+  {
+   "id": "0503-manipur-2023",
+   "why": "Article 356 and North-East security"
+  },
+  {
+   "id": "0508-jcpoa-withdrawal-2018",
+   "why": "Direct GS2 2018 PYQ"
+  }
+ ]
+}

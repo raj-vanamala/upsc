@@ -77,7 +77,7 @@
   "approach": "Ask whether II is a reason for I. Federal division of responsibility doesn't make care curative.",
   "tip": "Most 2023 Statement I-II items were 'both true, not explanation' or 'both true, explanation'. Test causality, not topic overlap."}
 },
-"ECO-U4-011": {
+"ECO-U4-011": {"fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2021", "year": 2021}, 
  "analysis": {"difficulty": "Medium",
   "trap": "Statements 1 and 2 use 'All casual workers', an absolute for a group defined by its lack of benefits. Statement 3 is true under the Code on Wages 2019 (s.43) / Payment of Wages Act.",
   "concept": "Casual workers usually lack EPF, fixed hours and overtime protection. The government can mandate bank payment of wages by notification.",

@@ -1,0 +1,955 @@
+[
+ {
+  "id": "1007-hamas-attack-2023",
+  "date": "2023-10-07",
+  "year": 2023,
+  "title": "Hamas attack on Israel and the Gaza war",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 7 October 2023 Hamas attacked southern Israel, killing about 1,200 people and taking roughly 250 hostages. Israel's campaign in Gaza followed, with a ceasefire framework in October 2025 backed by a US plan. It reshaped West Asia and India's balancing act.",
+  "facts": [
+   "Attack on 7 October 2023 killed about 1,200 people (at least 1,195 per Wikipedia); 251 hostages were taken to Gaza.",
+   "India condemned the attack as terrorism; at UNGA on 27 October 2023 it abstained on a humanitarian truce resolution. (from memory)",
+   "India recognised Palestine in 1988 and maintains support for a two-state solution. (from memory)",
+   "IMEC corridor was announced at the G20 Delhi summit in September 2023 and slowed amid the war. (from memory)",
+   "A US-brokered ceasefire (first phase signed 9 October 2025, in effect from about 10 October, from memory) followed Trump 20-point plan; UNSC Resolution 2803 (17 November 2025, 13-0, China and Russia abstaining) endorsed a Board of Peace and a stabilisation force authorised to 31 December 2027. Status in 2028 is not known."
+  ],
+  "present": "By 2028 the questions are Gaza's governance, reconstruction, normalisation (Saudi-Israel) and Red Sea security, all bearing on India's energy, diaspora and IMEC interests.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and West Asia",
+    "Israel-Palestine",
+    "Terrorism"
+   ],
+   "psir": [
+    "India's Foreign Policy: West Asia; IR: conflicts"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Continuity and change in India's Palestine policy in Israel-Hamas War",
+    "kind": "direct",
+    "note": "Exact event"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "West Asia as tangle of rivalries and bargains",
+    "kind": "thematic",
+    "note": "Regional context"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "West Asia Quad and Look West",
+    "kind": "thematic",
+    "note": "I2U2 context"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India-Israel ties and cause of Palestine",
+    "kind": "thematic",
+    "note": "De-hyphenation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "India recognised Palestine in 1988 and opened a representative office in Gaza (1996), moved to Ramallah in 2003.",
+    "IMEC: India-Middle East-Europe Economic Corridor, announced September 2023.",
+    "I2U2: India, Israel, UAE, USA."
+   ],
+   "traps": [
+    "Hamas governs Gaza; the Palestinian Authority administers parts of the West Bank.",
+    "Abraham Accords (2020) did not include Saudi Arabia."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "India's de-hyphenation policy and domestic, diaspora and energy interests.",
+    "Humanitarian law, proportionality and UN paralysis.",
+    "Impact on connectivity projects and Red Sea shipping."
+   ],
+   "way": [
+    "Stay with two-state advocacy, humanitarian aid and non-militarised diplomacy.",
+    "Hedge connectivity through Chabahar and IMEC while engaging Gulf partners."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "IMEC was announced at which forum?",
+    "opts": [
+     "BRICS 2023",
+     "G20 New Delhi 2023",
+     "SCO 2023",
+     "UNGA 2022"
+    ],
+    "ans": "B",
+    "exp": "Announced on the sidelines of the G20 summit, September 2023."
+   },
+   {
+    "q": "I2U2 groups India with:",
+    "opts": [
+     "Israel, UAE, USA",
+     "Iran, Iraq, UAE, USA",
+     "Israel, UK, USA, UAE",
+     "Indonesia, Iran, Israel, UAE"
+    ],
+    "ans": "A",
+    "exp": "India, Israel, UAE and the US."
+   }
+  ],
+  "angles": [
+   "India's balancing in West Asia after 2023.",
+   "Can IMEC survive geopolitical disruption?"
+  ],
+  "examples": [
+   "Operation Ajay evacuation (Oct 2023)",
+   "India's humanitarian aid to Gaza"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA statements",
+    "u": "https://www.mea.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "1010-ltbt-1963",
+  "date": "1963-10-10",
+  "year": 1963,
+  "title": "Partial (Limited) Test Ban Treaty enters into force",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "The LTBT, signed in Moscow on 5 August 1963 by the US, UK and USSR, entered into force on 10 October 1963. It banned nuclear tests in the atmosphere, outer space and underwater but allowed underground tests. India signed it among the first.",
+  "facts": [
+   "Signed 5 August 1963; in force 10 October 1963; India signed on 8 August 1963. (India date from memory)",
+   "Bans tests in atmosphere, outer space and under water; underground testing allowed.",
+   "France and China stayed outside; France tested in the atmosphere until 1974 and China until 1980; China first tested in 1964.",
+   "Comprehensive Nuclear-Test-Ban Treaty was adopted in 1996 and is not yet in force; India has not signed (from memory).",
+   "Russia withdrew its CTBT ratification in November 2023."
+  ],
+  "present": "Renewed nuclear signalling and talk of resuming tests make LTBT and CTBT central to disarmament debates; India keeps a voluntary testing moratorium since 1998.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Nuclear non-proliferation regime",
+    "Arms control"
+   ],
+   "psir": [
+    "IR: nuclear deterrence, arms control; India's nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign the NPT",
+    "kind": "thematic",
+    "note": "Arms control regime"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT failure to achieve global disarmament",
+    "kind": "thematic",
+    "note": "Regime critique"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation post Cold War",
+    "kind": "thematic",
+    "note": "Treaty sequence"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Nuclear Weapon States under NPT",
+    "kind": "thematic",
+    "note": "Treaty basics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "LTBT 1963 covers atmosphere, outer space, underwater tests.",
+    "CTBT adopted 1996; needs ratification by 44 Annex-2 states.",
+    "India's moratorium: after Pokhran-II (1998)."
+   ],
+   "traps": [
+    "LTBT does not ban underground tests.",
+    "NPT (1968) is separate from LTBT and CTBT."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Environmental motive (fallout) alongside superpower interest.",
+    "Discrimination critique: tests allowed underground.",
+    "India's CTBT objections: lack of time-bound disarmament."
+   ],
+   "way": [
+    "India should keep the moratorium and push for non-discriminatory FMCT.",
+    "Engage NSG and Wassenaar from a position of responsible nuclear state."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Limited Test Ban Treaty permits tests:",
+    "opts": [
+     "In atmosphere",
+     "Underwater",
+     "In outer space",
+     "Underground"
+    ],
+    "ans": "D",
+    "exp": "Underground tests were not banned."
+   },
+   {
+    "q": "Which was not an original LTBT signatory?",
+    "opts": [
+     "USA",
+     "UK",
+     "USSR",
+     "France"
+    ],
+    "ans": "D",
+    "exp": "France and China did not sign."
+   }
+  ],
+  "angles": [
+   "Evolution of arms control from LTBT to CTBT.",
+   "India and the CTBT: principled stand or strategic hedge?"
+  ],
+  "examples": [
+   "Pokhran-I 1974 and Pokhran-II 1998",
+   "Russia's 2023 CTBT de-ratification"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNODA LTBT",
+    "u": "https://disarmament.unoda.org/wmd/nuclear/ltbt/"
+   }
+  ]
+ },
+ {
+  "id": "1010-india-us-123-2008",
+  "date": "2008-10-10",
+  "year": 2008,
+  "title": "India-US 123 Agreement signed in Washington",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 10 October 2008 Condoleezza Rice and Pranab Mukherjee signed the India-US Agreement for Cooperation on civil nuclear energy (the 123 Agreement). It followed the IAEA safeguards deal and the NSG waiver, ending India's nuclear isolation after 1974.",
+  "facts": [
+   "Hyde Act was enacted in December 2006; IAEA Board approved the India-specific safeguards agreement on 1 August 2008.",
+   "NSG granted a waiver on 6 September 2008.",
+   "US Senate passed the enabling bill on 1 October 2008 (House on 27-28 September); Bush signed it on 8 October; the 123 Agreement was signed by Pranab Mukherjee and Condoleezza Rice on 10 October 2008.",
+   "Left parties withdrew support on 8 July 2008; the government won the trust vote on 22 July 2008 (275-256).",
+   "The SHANTI Act 2025 (assent about 20-21 December 2025) repealed the Atomic Energy Act 1962 and the Civil Liability for Nuclear Damage Act 2010, replacing the old liability cap with a tiered regime; critics say it dilutes supplier liability."
+  ],
+  "present": "India targets 100 GW nuclear capacity by 2047 and has opened the sector to private participation; supplier liability and US reactor projects remain issues.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-US relations",
+    "Civil nuclear cooperation",
+    "Energy security"
+   ],
+   "psir": [
+    "India's Foreign Policy: India-US strategic partnership"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Indo-US strategic partnership and implications",
+    "kind": "thematic",
+    "note": "Framework of ties"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Nuclear exceptionalism"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Indo-US defence deals versus Indo-Russian",
+    "kind": "thematic",
+    "note": "Strategic ties"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Section 123 of the US Atomic Energy Act governs civil nuclear agreements.",
+    "NSG waiver: 6 September 2008.",
+    "India-US foundational pacts: GSOMIA 2002, LEMOA 2016, COMCASA 2018, BECA 2020."
+   ],
+   "traps": [
+    "The Hyde Act is US law; the 123 Agreement is a bilateral treaty.",
+    "India's separation plan of 2006 placed only civil facilities under safeguards."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic gain: end of nuclear apartheid.",
+    "Liability law friction with suppliers.",
+    "Domestic politics: Left withdrawal."
+   ],
+   "way": [
+    "Rationalise liability rules and insurance pool.",
+    "Diversify supplier base (France, Russia, US) and expand fleet-mode reactors."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 123 Agreement refers to a provision of the:",
+    "opts": [
+     "US Atomic Energy Act",
+     "IAEA Statute",
+     "NPT",
+     "Indian Atomic Energy Act"
+    ],
+    "ans": "A",
+    "exp": "Section 123 of the US Atomic Energy Act 1954."
+   },
+   {
+    "q": "NSG granted India a waiver in:",
+    "opts": [
+     "2006",
+     "2008",
+     "2010",
+     "2016"
+    ],
+    "ans": "B",
+    "exp": "6 September 2008."
+   }
+  ],
+  "angles": [
+   "Evaluate the India-US civil nuclear deal two decades on.",
+   "Nuclear liability law and energy security."
+  ],
+  "examples": [
+   "Kudankulam with Russia",
+   "Jaitapur with France"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA India-US nuclear",
+    "u": "https://www.mea.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "1012-nhrc-1993",
+  "date": "1993-10-12",
+  "year": 1993,
+  "title": "National Human Rights Commission constituted",
+  "cat": "Polity",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "NHRC was constituted on 12 October 1993 under the Protection of Human Rights Ordinance, later the Protection of Human Rights Act 1993. It follows the Paris Principles and is a recommendatory body. The 2019 amendment altered eligibility and tenure.",
+  "facts": [
+   "Protection of Human Rights Ordinance of 28 September 1993; NHRC set up on 12 October 1993; first chairperson Justice Ranganath Misra.",
+   "Protection of Human Rights (Amendment) Act 2019: any Supreme Court judge can be Chairperson; tenure cut to 3 years or age 70. (from memory)",
+   "Recommendations are not binding; it cannot probe matters over one year old. (from memory)",
+   "GANHRI deferred NHRC accreditation for a second consecutive year in 2024 on Paris Principles concerns (appointment transparency, police role in investigations, representation, political influence).",
+   "Armed forces complaints are handled only by seeking a report from the Centre. (from memory)"
+  ],
+  "present": "Custodial deaths, encounter cases and accreditation issues keep NHRC's effectiveness under scrutiny; PSIR and GS2 repeatedly ask for its critical evaluation.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Statutory bodies: NHRC",
+    "Human rights"
+   ],
+   "psir": [
+    "Indian Government and Politics: institutions protecting rights"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "How far has NHRC been successful in achieving its objectives",
+    "kind": "direct",
+    "note": "Evaluation"
+   },
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Human Rights Commissions' contributions and failures",
+    "kind": "direct",
+    "note": "Critique"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Merge all commissions into an umbrella Human Rights Commission",
+    "kind": "thematic",
+    "note": "Institutional design"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Objective and role of NHRC",
+    "kind": "direct",
+    "note": "Functions"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Which of NCBC, NHRC, Law Commission, NCDRC are constitutional bodies",
+    "kind": "thematic",
+    "note": "NHRC is statutory (PHRA 1993), not constitutional"
+   },
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "NHRC effective when supported by accountability mechanisms",
+    "kind": "direct",
+    "note": "NHRC effectiveness"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NHRC is statutory (PHRA 1993), not constitutional.",
+    "Appointments by President on recommendation of a committee headed by the PM.",
+    "It cannot inquire into matters after one year."
+   ],
+   "traps": [
+    "Constitutional bodies (ECI, UPSC) differ from statutory ones.",
+    "NHRC recommendations are not binding."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Recommendatory powers and weak enforcement.",
+    "Composition and independence concerns.",
+    "Overlap with State Human Rights Commissions and other commissions."
+   ],
+   "way": [
+    "Give statutory force to compliance reporting.",
+    "Strengthen investigation staff and avoid dependence on seconded police officers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "NHRC was constituted in:",
+    "opts": [
+     "1990",
+     "1993",
+     "1998",
+     "2001"
+    ],
+    "ans": "B",
+    "exp": "12 October 1993."
+   },
+   {
+    "q": "NHRC is a:",
+    "opts": [
+     "Constitutional body",
+     "Statutory body",
+     "Extra-constitutional body",
+     "Executive agency"
+    ],
+    "ans": "B",
+    "exp": "Created by the Protection of Human Rights Act 1993."
+   }
+  ],
+  "angles": [
+   "NHRC is a toothless tiger: evaluate.",
+   "Human rights institutions and the Paris Principles."
+  ],
+  "examples": [
+   "NHRC custodial deaths reports",
+   "SC directions in D.K. Basu"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NHRC India",
+    "u": "https://nhrc.nic.in"
+   }
+  ]
+ },
+ {
+  "id": "1014-amartya-sen-nobel-1998",
+  "date": "1998-10-14",
+  "year": 1998,
+  "title": "Amartya Sen awarded the Nobel in Economic Sciences",
+  "cat": "Personality",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "Amartya Sen received the 1998 Nobel for contributions to welfare economics, the first Asian economist so honoured. His work on famines (entitlement failure), capability approach and the Human Development Index shapes development thinking.",
+  "facts": [
+   "Announced 14 October 1998; Sen was Master of Trinity College, Cambridge. (announcement day from memory; Nobel year and Trinity post confirmed)",
+   "Poverty and Famines (1981): famines arise from entitlement failure rather than just food shortage; he studied the 1943 Bengal famine.",
+   "Development as Freedom (1999) frames development as expansion of capabilities.",
+   "Collaborated with Mahbub ul Haq on the Human Development Index (UNDP, 1990). (from memory)",
+   "Bharat Ratna awarded in 1999."
+  ],
+  "present": "The capability lens informs HDI debates, public goods and welfare design in India; Sen's work on democracy and famine remains a frequent Essay and GS4 reference.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "GS4",
+    "ESSAY",
+    "PSIR1"
+   ],
+   "micro": [
+    "Poverty and hunger",
+    "Human development",
+    "Welfare theory"
+   ],
+   "psir": [
+    "Political Theory: justice and equality, capability approach"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "Capability approach and capability theory of equality",
+    "kind": "direct",
+    "note": "Sen's concept"
+   },
+   {
+    "y": 2022,
+    "paper": "GS1",
+    "theme": "Spurt in famines in colonial India",
+    "kind": "thematic",
+    "note": "Famine causes"
+   },
+   {
+    "y": 2023,
+    "paper": "GS1",
+    "theme": "Human development lagging economic growth in India",
+    "kind": "thematic",
+    "note": "Human development lens"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Entitlement theory of justice",
+    "kind": "thematic",
+    "note": "Not Sen's but adjacent"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Sen's Nobel: 1998, Economic Sciences.",
+    "HDI first appeared in UNDP's 1990 Human Development Report.",
+    "Abhijit Banerjee won the 2019 economics Nobel."
+   ],
+   "traps": [
+    "Entitlement theory of Nozick is not Sen's entitlement approach to famine.",
+    "HDI uses health, education and income; not poverty line."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Famine as entitlement failure and role of free press and democracy.",
+    "Capabilities versus income-based welfare.",
+    "Critique: operationalisation difficulties."
+   ],
+   "way": [
+    "Invest in health and education as core capabilities.",
+    "Use disaggregated data and participatory metrics."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The concept of entitlement failure in famines is associated with:",
+    "opts": [
+     "Amartya Sen",
+     "Mahbub ul Haq",
+     "Jagdish Bhagwati",
+     "Abhijit Banerjee"
+    ],
+    "ans": "A",
+    "exp": "Poverty and Famines (1981)."
+   },
+   {
+    "q": "HDI was introduced by:",
+    "opts": [
+     "World Bank",
+     "UNDP",
+     "IMF",
+     "WTO"
+    ],
+    "ans": "B",
+    "exp": "UNDP's first Human Development Report, 1990."
+   }
+  ],
+  "angles": [
+   "Development as freedom: evaluate India's record.",
+   "Famine and democracy: Sen's thesis."
+  ],
+  "examples": [
+   "Bengal famine 1943",
+   "Kerala's human development record"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nobel Prize 1998",
+    "u": "https://www.nobelprize.org/prizes/economic-sciences/1998/sen/facts/"
+   }
+  ]
+ },
+ {
+  "id": "1015-shenzhou-5-2003",
+  "date": "2003-10-15",
+  "year": 2003,
+  "title": "China's first crewed spaceflight: Shenzhou-5",
+  "cat": "S&T",
+  "age": 25,
+  "label": "Silver anniversary",
+  "bg": "On 15 October 2003 Yang Liwei orbited Earth 14 times in Shenzhou-5 and landed on 16 October, making China the third country to put a human in space independently. China later built the Tiangong station and aims for a crewed lunar landing by 2030.",
+  "facts": [
+   "Shenzhou-5 launched 15 October 2003 from Jiuquan on a Long March 2F with Yang Liwei; the flight lasted 21 hours 22 minutes (14 orbits).",
+   "China became the third nation after the USSR and the US with independent human spaceflight.",
+   "Tiangong space station was completed in 2022. (from memory)",
+   "Chang'e-6 returned samples from the lunar far side in June 2024. (from memory)",
+   "India's Gaganyaan: uncrewed G1 listed as 'TBD 2026' and the first crewed flight no earlier than 2027-28 per Wikipedia; Bharatiya Antariksh Station full build is a 2035 target (from memory). Check ISRO for current dates."
+  ],
+  "present": "The Asian space race, Artemis versus China's lunar plans and India's Gaganyaan and Chandrayaan-4 make this a strong GS3 comparison.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Space technology",
+    "India's human spaceflight"
+   ],
+   "psir": [
+    "IR: China's rise, space as a strategic domain"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "India's unmanned missions but not manned space; reasons",
+    "kind": "direct",
+    "note": "Human spaceflight gap"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Space station and its benefit to space programme",
+    "kind": "direct",
+    "note": "Indian space station"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Axiom-4, SpaDeX, Gaganyaan microgravity",
+    "kind": "thematic",
+    "note": "Current missions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "First Chinese taikonaut: Yang Liwei (2003).",
+    "China's station: Tiangong.",
+    "India's astronaut Shubhanshu Shukla flew Axiom-4 in 2025."
+   ],
+   "traps": [
+    "Rakesh Sharma flew in 1984 aboard Soyuz T-11, not an Indian vehicle.",
+    "Gaganyaan is ISRO's own crewed programme."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Prestige, military-civil fusion and tech spillovers.",
+    "India's resource constraints versus long-term goals.",
+    "Space governance and weaponisation."
+   ],
+   "way": [
+    "Prioritise Gaganyaan milestones and private sector via IN-SPACe.",
+    "Cooperate on Artemis Accords and bilateral missions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Chinese space station is called:",
+    "opts": [
+     "Mir",
+     "Tiangong",
+     "Salyut",
+     "Skylab"
+    ],
+    "ans": "B",
+    "exp": "Tiangong."
+   },
+   {
+    "q": "Third country with independent human spaceflight:",
+    "opts": [
+     "Japan",
+     "India",
+     "China",
+     "France"
+    ],
+    "ans": "C",
+    "exp": "China in 2003."
+   }
+  ],
+  "angles": [
+   "India's space ambitions versus China's: compare.",
+   "Role of private players in India's space economy."
+  ],
+  "examples": [
+   "Shukla on Axiom-4 (2025)",
+   "Tiangong 2022"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "CMSA",
+    "u": "https://www.cmse.gov.cn"
+   }
+  ]
+ },
+ {
+  "id": "1016-pinochet-arrest-1998",
+  "date": "1998-10-16",
+  "year": 1998,
+  "title": "Pinochet arrested in London: universal jurisdiction",
+  "cat": "Ethics",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "On 16 October 1998 former Chilean dictator Augusto Pinochet was arrested in London on a Spanish warrant. The Lords ruled in 1999 he had no immunity for torture; he was freed in 2000 on health grounds. It advanced universal jurisdiction and the ICC idea.",
+  "facts": [
+   "Arrested in London on 16 October 1998 on an international warrant from Spanish judge Baltasar Garzon.",
+   "House of Lords (24 March 1999, Pinochet No. 3, from memory) held he had no immunity for torture committed after 1988.",
+   "Home Secretary Jack Straw allowed his release on health grounds; he returned to Chile on 3 March 2000.",
+   "Rome Statute of the ICC was adopted on 17 July 1998 and entered into force on 1 July 2002. (from memory)",
+   "India is not party to the Rome Statute."
+  ],
+  "present": "Debates on accountability for atrocities, ICC warrants (Putin, Netanyahu) and head-of-state immunity echo the Pinochet precedent.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "PSIR2"
+   ],
+   "micro": [
+    "International law and accountability",
+    "ICC",
+    "Human rights"
+   ],
+   "psir": [
+    "IR: international law, human rights"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Rome Statute came into force in 2002; ICC seated at The Hague.",
+    "India is not a party to the Rome Statute.",
+    "ICC differs from ICJ."
+   ],
+   "traps": [
+    "The ICJ settles state disputes; the ICC tries individuals.",
+    "Universal jurisdiction is a principle, not a treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sovereignty versus accountability.",
+    "Transitional justice and amnesties.",
+    "Selectivity of international criminal justice."
+   ],
+   "way": [
+    "Strengthen domestic prosecutions to complement ICC.",
+    "Support principled jurisdiction rules at UN."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The ICC is located at:",
+    "opts": [
+     "Geneva",
+     "The Hague",
+     "New York",
+     "Vienna"
+    ],
+    "ans": "B",
+    "exp": "The Hague."
+   },
+   {
+    "q": "India's status in the Rome Statute:",
+    "opts": [
+     "Party",
+     "Signatory only",
+     "Non-party",
+     "Observer"
+    ],
+    "ans": "C",
+    "exp": "India has not signed or ratified."
+   }
+  ],
+  "angles": [
+   "Universal jurisdiction: justice or judicial overreach?",
+   "Accountability for dictators and transitional justice."
+  ],
+  "examples": [
+   "Charles Taylor trial",
+   "Argentina's amnesty repeal"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ICC",
+    "u": "https://www.icc-cpi.int"
+   }
+  ]
+ },
+ {
+  "id": "1017-supriyo-same-sex-2023",
+  "date": "2023-10-17",
+  "year": 2023,
+  "title": "Supriyo Chakraborty v Union of India: no right to marry for same-sex couples",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 17 October 2023 a five-judge Constitution Bench unanimously declined to read a right to same-sex marriage into the Special Marriage Act or Constitution, leaving it to Parliament. It also recorded the Centre's assurance of a committee on rights of queer couples.",
+  "facts": [
+   "Bench: CJI Chandrachud, Justices Kaul, Bhat, Kohli and Narasimha.",
+   "Unanimous: no fundamental right to marry; courts cannot rewrite the Special Marriage Act.",
+   "Judgment 17 October 2023: all five judges held no fundamental right to marry and left the matter to Parliament; on civil unions and adoption the CJI and Justice Kaul were in the minority (3:2 against, from memory).",
+   "Navtej Singh Johar (6 September 2018) decriminalised consensual same-sex relations under Section 377.",
+   "Review petitions were dismissed in January 2025 and a Cabinet Secretary-led committee on concerns of same-sex couples was announced in 2024 (both from memory, unverified)."
+  ],
+  "present": "Rights of queer persons continue through transgender law amendments, adoption and partner benefits; the case is a standard separation of powers example.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Judiciary and rights",
+    "Separation of powers",
+    "LGBTQ rights"
+   ],
+   "psir": [
+    "Indian Government and Politics: judicial activism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "2026 amendment to the Transgender Persons Act",
+    "kind": "thematic",
+    "note": "Queer rights legislation"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "LGBT movement in developed societies",
+    "kind": "thematic",
+    "note": "Movement politics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Special Marriage Act 1954 governs civil marriage.",
+    "Navtej Singh Johar: 2018; NALSA: 2014.",
+    "Transgender Persons (Protection of Rights) Act 2019."
+   ],
+   "traps": [
+    "Supriyo did not strike down Section 377 (that was Navtej).",
+    "The court did not recognise civil unions."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Judicial restraint versus transformative constitutionalism.",
+    "Equality, dignity and legislative competence.",
+    "Social acceptance and administrative rights."
+   ],
+   "way": [
+    "Parliament should enact civil union or partner-rights law.",
+    "Immediate administrative protections: joint accounts, insurance, medical consent."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Same-sex marriage petition decided by a bench of:",
+    "opts": [
+     "3 judges",
+     "5 judges",
+     "7 judges",
+     "9 judges"
+    ],
+    "ans": "B",
+    "exp": "Constitution Bench of five."
+   },
+   {
+    "q": "Section 377 was read down in:",
+    "opts": [
+     "NALSA",
+     "Navtej Singh Johar",
+     "Supriyo",
+     "Puttaswamy"
+    ],
+    "ans": "B",
+    "exp": "Navtej Singh Johar v Union (2018)."
+   }
+  ],
+  "angles": [
+   "Court versus legislature on social reform.",
+   "Constitutional morality and LGBTQ rights."
+  ],
+  "examples": [
+   "Navtej Johar 2018",
+   "Transgender Act 2019"
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Supriyo @ Supriya Chakraborty v Union of India (2023)",
+    "body": "Supreme Court Constitution Bench, 17 October 2023; no fundamental right to marry; matter left to Parliament.",
+    "src": "https://www.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in"
+   }
+  ],
+  "unverified": true
+ }
+]

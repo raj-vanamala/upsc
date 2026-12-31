@@ -1,0 +1,426 @@
+[
+ {
+  "id": "1207-apollo-17",
+  "date": "1972-12-07",
+  "year": 1972,
+  "title": "Apollo 17 launched: last crewed Moon landing",
+  "cat": "S&T",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Apollo 17 launched on 7 December 1972 and its lunar module landed on 11 December. It remains the last time humans have walked on the Moon, and it carried the only professional geologist, Harrison Schmitt.",
+  "facts": [
+   "Launched 7 December 1972 from Kennedy Space Center; Lunar Module Challenger landed on 11 December 1972.",
+   "Crew: Eugene Cernan (commander), Ronald Evans (command module pilot), Harrison Schmitt (lunar module pilot).",
+   "About 75 hours on the surface and three moonwalks totalling about 22 hours.",
+   "Splashdown in the South Pacific on 19 December 1972, recovered by USS Ticonderoga.",
+   "The crew photographed Earth on the outbound trip, known as The Blue Marble."
+  ],
+  "present": "The Artemis programme, Chandrayaan missions and India's stated ambition of a crewed Moon landing (target 2040, from memory) make this a hook for space-policy answers; check the current Artemis schedule before quoting.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Space technology",
+    "Moon missions"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "India's unmanned space missions but no manned missions: what are the challenges",
+    "kind": "thematic",
+    "note": "Crewed-mission context"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Chandrayaan-3 main task and countries that achieved it",
+    "kind": "thematic",
+    "note": "Lunar exploration link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Apollo 17 (December 1972) was the last crewed Moon landing.",
+    "Six crewed landings happened between 1969 and 1972 (Apollo 11, 12, 14, 15, 16, 17).",
+    "Apollo 17 crew included geologist Harrison Schmitt."
+   ],
+   "traps": [
+    "Apollo 13 did not land on the Moon.",
+    "Apollo 11 (1969) was the first landing, not the last."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War space race and its end",
+    "Cost versus scientific return of crewed missions",
+    "Return to the Moon: lunar south pole, water ice, commercial and strategic competition"
+   ],
+   "way": [
+    "International norms such as the Artemis Accords and Outer Space Treaty for resource use",
+    "India to sequence Chandrayaan, Gaganyaan and a long-term crewed lunar goal"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The last crewed lunar landing mission was:",
+    "opts": [
+     "Apollo 11",
+     "Apollo 15",
+     "Apollo 17",
+     "Apollo 13"
+    ],
+    "ans": "C",
+    "exp": "Apollo 17, landed 11 December 1972."
+   },
+   {
+    "q": "Which Apollo mission did NOT land on the Moon?",
+    "opts": [
+     "Apollo 12",
+     "Apollo 13",
+     "Apollo 14",
+     "Apollo 16"
+    ],
+    "ans": "B",
+    "exp": "Apollo 13 aborted its landing after an in-flight explosion (from memory)."
+   }
+  ],
+  "angles": [
+   "Why return to the Moon after 50 years: science, resources or strategy?"
+  ],
+  "examples": [
+   "Chandrayaan-3 south-pole landing, August 2023",
+   "Artemis Accords"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Apollo 17 - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Apollo_17"
+   }
+  ],
+  "month": "2027-12"
+ },
+ {
+  "id": "1213-nanjing-1937",
+  "date": "1937-12-13",
+  "year": 1937,
+  "title": "Fall of Nanjing and the Nanjing Massacre",
+  "cat": "History",
+  "age": 90,
+  "label": "90 years",
+  "bg": "Japanese troops entered Nanjing on 13 December 1937 during the Second Sino-Japanese War; traditional historiography dates the massacre to the following six weeks. It remains a central point of memory politics between China and Japan.",
+  "facts": [
+   "The city's defences collapsed on the night of 12 December and Japanese troops entered on 13 December 1937.",
+   "Traditional historiography dates the massacre to six weeks from 13 December 1937.",
+   "The Tokyo war crimes tribunal (IMTFE) estimated over 200,000 deaths; modern estimates range roughly 40,000 to over 300,000 depending on area and definition.",
+   "General Matsui and other commanders were convicted of war crimes and executed; Prince Asaka was granted immunity.",
+   "China observes 13 December as a national memorial day (from memory); the death toll is still contested in Japan."
+  ],
+  "present": "History and memory disputes shape China-Japan relations and the Indo-Pacific security balance; useful for IR and world-history answers on Japanese militarism and war-crimes accountability.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War II",
+    "Japanese imperialism",
+    "East Asia"
+   ],
+   "psir": [
+    "IR"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "China's assertiveness and multilayered Indo-Japan relations",
+    "kind": "thematic",
+    "note": "East Asian security background only; no direct Nanjing question found"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nanjing Massacre: December 1937, Second Sino-Japanese War.",
+    "Tokyo Trials (IMTFE) tried Japanese leaders after WWII.",
+    "Second Sino-Japanese War began in July 1937 (Marco Polo Bridge)."
+   ],
+   "traps": [
+    "The Second Sino-Japanese War began in 1937, before WWII in Europe (1939).",
+    "Tokyo Trials are distinct from Nuremberg Trials."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Japanese expansionism and Chinese resistance",
+    "War crimes, accountability and transitional justice",
+    "Historical memory in China-Japan relations"
+   ],
+   "way": [
+    "Shared history research and textbook dialogue",
+    "Multilateral norms on atrocity crimes"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Nanjing Massacre took place during:",
+    "opts": [
+     "Russo-Japanese War",
+     "Second Sino-Japanese War",
+     "Korean War",
+     "Opium War"
+    ],
+    "ans": "B",
+    "exp": "December 1937, Second Sino-Japanese War."
+   },
+   {
+    "q": "Japanese war-crimes trials for Asia-Pacific leaders were held by:",
+    "opts": [
+     "Nuremberg Tribunal",
+     "IMTFE at Tokyo",
+     "ICC",
+     "ICTY"
+    ],
+    "ans": "B",
+    "exp": "International Military Tribunal for the Far East."
+   }
+  ],
+  "angles": [
+   "Memory politics and reconciliation in East Asia"
+  ],
+  "examples": [
+   "Franco-German reconciliation as a contrast",
+   "Tokyo Trial and Justice Radhabinod Pal (from memory)"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nanjing Massacre - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Nanjing_Massacre"
+   }
+  ],
+  "month": "2027-12"
+ },
+ {
+  "id": "1209-first-intifada",
+  "date": "1987-12-09",
+  "year": 1987,
+  "title": "First Intifada begins in Gaza and the West Bank",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby",
+  "bg": "After an Israeli truck killed four Palestinians at the Erez crossing on 8 December 1987, protests erupted in Jabalia on 9 December and spread across Gaza and the West Bank. The uprising lasted until the early 1990s and fed into the Oslo process.",
+  "facts": [
+   "Started on 9 December 1987 after the 8 December Erez checkpoint incident that killed four Palestinians.",
+   "Lasted until the Madrid Conference of 1991 by some counts, or 13 September 1993 (Oslo I) by others.",
+   "Israeli forces killed at least about 1,087 Palestinians over the years; around 100 Israeli civilians and 60 soldiers died.",
+   "Hamas emerged during the uprising (from memory, founded December 1987).",
+   "It pushed the PLO and Israel towards mutual recognition and the Oslo Accords of 1993."
+  ],
+  "present": "The Gaza war since October 2023 and India's Palestine policy keep the Israel-Palestine question central in PSIR2; check the current ceasefire and two-state status before quoting.",
+  "link": {
+   "papers": [
+    "PSIR2",
+    "GS2"
+   ],
+   "micro": [
+    "West Asia",
+    "India's Palestine policy"
+   ],
+   "psir": [
+    "India's Foreign Policy",
+    "IR"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Continuity and change in India's Palestine policy amid Israel-Hamas war",
+    "kind": "thematic",
+    "note": "Palestine policy"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India-Israel closeness and the cause of Palestine",
+    "kind": "thematic",
+    "note": "Palestine cause"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli relationship and India's stand on Palestinian statehood",
+    "kind": "thematic",
+    "note": "Palestinian statehood"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "First Intifada began December 1987 in Gaza (Jabalia).",
+    "Oslo I Accord was signed in 1993 between Israel and the PLO.",
+    "Intifada means shaking off in Arabic."
+   ],
+   "traps": [
+    "First Intifada (1987) is not the Second (2000).",
+    "Oslo Accords (1993) differ from Camp David (1978)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Popular civil resistance versus armed struggle",
+    "Role of PLO and Hamas",
+    "Path to Oslo and two-state framework"
+   ],
+   "way": [
+    "Two-state solution through negotiations with security guarantees",
+    "Humanitarian access and multilateral mediation"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The First Intifada began in:",
+    "opts": [
+     "1967",
+     "1973",
+     "1987",
+     "2000"
+    ],
+    "ans": "C",
+    "exp": "9 December 1987."
+   },
+   {
+    "q": "The Oslo I Accord was signed in:",
+    "opts": [
+     "1978",
+     "1991",
+     "1993",
+     "1995"
+    ],
+    "ans": "C",
+    "exp": "13 September 1993."
+   }
+  ],
+  "angles": [
+   "How has India's Palestine policy evolved from non-alignment to de-hyphenation?"
+  ],
+  "examples": [
+   "Oslo Accords 1993",
+   "India's 2024 UNGA votes on Palestine (from memory)"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "First Intifada - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/First_Intifada"
+   }
+  ],
+  "month": "2027-12"
+ },
+ {
+  "id": "1215-bali-cop13-2007",
+  "date": "2007-12-15",
+  "year": 2007,
+  "title": "Bali climate conference (COP13) concludes with the Bali Roadmap",
+  "cat": "Environment",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "The UNFCCC COP13 and Kyoto CMP3 met at Nusa Dua, Bali, from 3 to 15 December 2007. It launched the Bali Roadmap towards a post-2012 climate regime, aiming for agreement by 2009.",
+  "facts": [
+   "COP13 and CMP3 were held 3-15 December 2007 in Bali, Indonesia, with over 180 countries.",
+   "Talks on a successor to the Kyoto Protocol dominated; the EU sought deep cuts while the USA opposed numeric targets.",
+   "The conference launched the Bali Action Plan and a two-track process (details from memory).",
+   "The negotiating target was a deal in 2009 at Copenhagen (COP15).",
+   "India stressed common but differentiated responsibilities and no binding cuts for developing countries (from memory)."
+  ],
+  "present": "Bali shows the roots of the Copenhagen-Cancun-Paris pathway; COP32 in 2027 (Ethiopia, dates to be confirmed) will test finance and CBDR again.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Climate change conventions",
+    "UNFCCC"
+   ],
+   "psir": [
+    "IR"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "Carbon credits and CDM under UNFCCC",
+    "kind": "thematic",
+    "note": "Climate regime context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "COP13 held in Bali, December 2007.",
+    "Bali Action Plan launched negotiations towards Copenhagen 2009.",
+    "UNFCCC adopted at Rio in 1992."
+   ],
+   "traps": [
+    "Bali COP13 (2007) is not the Bali WTO ministerial (2013).",
+    "Kyoto (1997) differs from Paris (2015)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "CBDR and differentiated obligations",
+    "Developed versus developing country mitigation roles",
+    "Road from Kyoto to Paris"
+   ],
+   "way": [
+    "Support-linked ambition for developing countries",
+    "Transparent MRV and climate finance delivery"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "COP13 of the UNFCCC was held at:",
+    "opts": [
+     "Bali",
+     "Copenhagen",
+     "Cancun",
+     "Durban"
+    ],
+    "ans": "A",
+    "exp": "Bali, December 2007."
+   },
+   {
+    "q": "The Bali Action Plan aimed for a post-2012 agreement at:",
+    "opts": [
+     "Cancun 2010",
+     "Copenhagen 2009",
+     "Paris 2015",
+     "Durban 2011"
+    ],
+    "ans": "B",
+    "exp": "Target was Copenhagen 2009 (COP15)."
+   }
+  ],
+  "angles": [
+   "Evaluate CBDR from Bali to Paris"
+  ],
+  "examples": [
+   "India's National Action Plan on Climate Change (2008)",
+   "Copenhagen Accord 2009"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2007 UN Climate Change Conference - Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/2007_United_Nations_Climate_Change_Conference"
+   }
+  ],
+  "month": "2027-12"
+ }
+]

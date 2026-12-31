@@ -1,0 +1,948 @@
+[
+ {
+  "id": "1120-iss-zarya-1998",
+  "date": "1998-11-20",
+  "year": 1998,
+  "title": "Zarya launched: construction of the International Space Station begins",
+  "cat": "S&T",
+  "age": 30,
+  "label": "30 years",
+  "bg": "The Russian-built, US-funded Zarya module was launched on a Proton rocket from Baikonur on 20 November 1998, the first element of the International Space Station. Permanent crews have lived on the ISS since November 2000; retirement is planned around 2030.",
+  "facts": [
+   "Zarya (Functional Cargo Block) launched 20 November 1998 from Baikonur on a Proton-K rocket.",
+   "Unity node launched 4 December 1998 on STS-88 and joined to Zarya (docking recorded 7 December 1998).",
+   "Expedition 1 crew arrived by Soyuz TM-31, docked 2 November 2000.",
+   "Partners: NASA, Roscosmos, ESA, JAXA and CSA.",
+   "Group Captain Shubhanshu Shukla visited the ISS on Axiom-4 in June 2025. (from memory)"
+  ],
+  "present": "The ISS faces retirement around 2030 and controlled deorbit; India plans its own Bharatiya Antariksh Station, with a first module targeted by 2028 and full station by 2035.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology",
+    "International cooperation in space",
+    "Gaganyaan and BAS"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "India's plan for its own space station and benefits",
+    "kind": "direct",
+    "note": "Bharatiya Antariksh Station"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "ISS first module Zarya was launched on 20 November 1998.",
+    "ISS partners: US, Russia, Europe, Japan, Canada.",
+    "India's BAS is planned as a modular station."
+   ],
+   "traps": [
+    "Zarya was built by Russia but funded by the US.",
+    "India is not an ISS partner; Chinese Tiangong is a separate station."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cost-sharing space diplomacy.",
+    "Microgravity research and technology demonstration.",
+    "Commercial LEO stations after ISS retirement."
+   ],
+   "way": [
+    "Complete Gaganyaan milestones before BAS.",
+    "Use PPP and IN-SPACe to attract private players."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first ISS module launched in 1998 was:",
+    "opts": [
+     "Unity",
+     "Zarya",
+     "Destiny",
+     "Columbus"
+    ],
+    "ans": "B",
+    "exp": "Zarya, 20 November 1998."
+   },
+   {
+    "q": "India's planned space station is called:",
+    "opts": [
+     "Gaganyaan",
+     "Bharatiya Antariksh Station",
+     "Aditya",
+     "Shukrayaan"
+    ],
+    "ans": "B",
+    "exp": "BAS."
+   }
+  ],
+  "angles": [
+   "Evaluate India's space station plan.",
+   "International cooperation versus competition in space."
+  ],
+  "examples": [
+   "Tiangong is China's station.",
+   "Rakesh Sharma flew on Soyuz T-11 in 1984."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "NASA: ISS history",
+    "u": "https://www.nasa.gov/international-space-station/"
+   },
+   {
+    "t": "Wikipedia: Zarya",
+    "u": "https://en.wikipedia.org/wiki/Zarya_(ISS_module)"
+   }
+  ]
+ },
+ {
+  "id": "1126-mumbai-attacks-2008",
+  "date": "2008-11-26",
+  "year": 2008,
+  "title": "26/11 Mumbai terror attacks",
+  "cat": "Security",
+  "age": 20,
+  "label": "20 years",
+  "bg": "Ten Lashkar-e-Taiba terrorists from Pakistan landed by sea and attacked sites in Mumbai on 26-29 November 2008, killing 166 people. The attack led to the NIA Act 2008, UAPA amendments and a coastal security overhaul. Tahawwur Rana was extradited from the US in April 2025.",
+  "facts": [
+   "Attack ran 26-29 November 2008; sites included CST, Taj Mahal Palace, Oberoi Trident and Nariman House.",
+   "Ten attackers came by sea from Karachi after hijacking the fishing trawler Kuber.",
+   "NSG's Operation Black Tornado ended the siege; Ajmal Kasab was captured alive and hanged on 21 November 2012.",
+   "National Investigation Agency Act 2008 and UAPA amendments followed in December 2008.",
+   "Tahawwur Rana was extradited from the US on 10 April 2025; in October 2026 a Delhi NIA court listed arguments on charges."
+  ],
+  "present": "Trial of Rana is pending; the 20th year invites review of coastal security, FATF pressure on Pakistan and the post-Pahalgam doctrine of treating terror attacks as acts of war.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Terrorism and counter-terror architecture",
+    "Coastal and maritime security",
+    "India-Pakistan relations"
+   ],
+   "psir": [
+    "India's Foreign Policy: Pakistan, terrorism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Cross-border terrorist attacks and interference in neighbours' affairs",
+    "kind": "thematic",
+    "note": "Regional cooperation vs terror"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Cross-border terrorism impedes peace in South Asia",
+    "kind": "thematic",
+    "note": "Terror and peace"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Terrorism as a global scourge, manifestations and counter-measures",
+    "kind": "thematic",
+    "note": "Counter-terror architecture"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NIA was created by the NIA Act 2008.",
+    "Lashkar-e-Taiba carried out the attacks.",
+    "Kasab was hanged in 2012."
+   ],
+   "traps": [
+    "NSG's operation was Black Tornado; Navy's and Army's roles were separate.",
+    "Rana was extradited from the US in 2025; Headley is the US-convicted co-conspirator."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Intelligence and coastal security lapses.",
+    "Legal: UAPA, NIA, extradition.",
+    "Diplomatic: Pakistan's action and FATF."
+   ],
+   "way": [
+    "Complete the coastal security network with the Navy's NC3I.",
+    "Keep NATGRID and MAC functional with oversight."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The NIA was created by an Act of:",
+    "opts": [
+     "2002",
+     "2008",
+     "2012",
+     "2019"
+    ],
+    "ans": "B",
+    "exp": "NIA Act 2008."
+   },
+   {
+    "q": "The trawler hijacked by the attackers was:",
+    "opts": [
+     "Kuber",
+     "Godavari",
+     "Betwa",
+     "Sagar"
+    ],
+    "ans": "A",
+    "exp": "Kuber."
+   }
+  ],
+  "angles": [
+   "Evaluate India's counter-terror architecture since 26/11.",
+   "Is coastal security still a gap?"
+  ],
+  "examples": [
+   "Sagar Kavach exercises test coastal readiness.",
+   "Tahawwur Rana extradition is a case of legal cooperation."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Rana case status",
+    "body": "NIA; extradition 10 April 2025; supplementary chargesheet directed by March 2026; arguments on charges listed October 2026. Later hearings not checked.",
+    "src": "https://www.tribuneindia.com/news/india/delhi-court-seeks-trial-records-of-26-11-attack-case-from-mumbai"
+   }
+  ],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Tribune: 26/11 trial records",
+    "u": "https://www.tribuneindia.com/news/india/delhi-court-seeks-trial-records-of-26-11-attack-case-from-mumbai"
+   },
+   {
+    "t": "Britannica: 2008 Mumbai attacks",
+    "u": "https://www.britannica.com/event/Mumbai-terrorist-attacks-of-2008"
+   }
+  ]
+ },
+ {
+  "id": "1129-article-17-1948",
+  "date": "1948-11-29",
+  "year": 1948,
+  "title": "Constituent Assembly adopts abolition of untouchability (Article 17)",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80 years",
+  "bg": "On 29 November 1948 the Constituent Assembly adopted the draft article abolishing untouchability, now Article 17. It forbids the practice in any form and makes enforcement of any disability arising out of untouchability an offence punishable by law.",
+  "facts": [
+   "Adopted by the Assembly on 29 November 1948. (from memory, not rechecked online)",
+   "Article 17 is in Part III (Right to Equality, Articles 14-18). (from memory, not rechecked online)",
+   "It is enforceable against private individuals as well as the State. (from memory, not rechecked online)",
+   "Untouchability (Offences) Act 1955 was renamed the Protection of Civil Rights Act in 1976. (from memory, not rechecked online)",
+   "SC/ST (Prevention of Atrocities) Act 1989 covers atrocities. (from memory, not rechecked online)"
+  ],
+  "present": "Caste discrimination remains in news; the 2018 and 2025 Supreme Court and Parliament actions on SC/ST Act, and caste enumeration in Census 2027, keep the constitutional promise in focus.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Fundamental Rights",
+    "Social justice laws"
+   ],
+   "psir": [
+    "Indian Govt and Politics: caste"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Fundamental rights category with protection against untouchability",
+    "kind": "direct",
+    "note": "Right to Equality"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Gandhi's opposition to untouchability",
+    "kind": "thematic",
+    "note": "Historical background"
+   },
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "All India Anti-Untouchability League",
+    "kind": "thematic",
+    "note": "Gandhi's work"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 17 abolishes untouchability.",
+    "The 1955 Act became the PCR Act in 1976.",
+    "Article 17 is enforceable against private persons."
+   ],
+   "traps": [
+    "Article 17 does not define untouchability.",
+    "SC/ST Act 1989 is distinct from PCR Act 1955."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitution as a social revolution.",
+    "Gaps in implementation and conviction rates.",
+    "Intersection with reservation."
+   ],
+   "way": [
+    "Speedy trials and victim protection.",
+    "Social campaigns and economic empowerment."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Article abolishes untouchability?",
+    "opts": [
+     "15",
+     "16",
+     "17",
+     "18"
+    ],
+    "ans": "C",
+    "exp": "Article 17."
+   },
+   {
+    "q": "The Protection of Civil Rights Act was formerly:",
+    "opts": [
+     "Untouchability (Offences) Act, 1955",
+     "SC/ST Act, 1989",
+     "Hindu Marriage Act",
+     "Abolition of Bonded Labour Act"
+    ],
+    "ans": "A",
+    "exp": "Renamed in 1976."
+   }
+  ],
+  "angles": [
+   "Evaluate Article 17 after 75 years.",
+   "Why does untouchability persist despite law?"
+  ],
+  "examples": [
+   "Article 23 and 24 also bind private actors.",
+   "Mahad Satyagraha (1927) led by Ambedkar."
+  ],
+  "data": [],
+  "unverified": true,
+  "src": [
+   {
+    "t": "Constitution of India: Article 17",
+    "u": "https://www.constitutionofindia.net/articles/article-17-abolition-of-untouchability/"
+   }
+  ]
+ },
+ {
+  "id": "1123-chogm-delhi-1983",
+  "date": "1983-11-23",
+  "year": 1983,
+  "title": "CHOGM held in New Delhi under Indira Gandhi",
+  "cat": "IR",
+  "age": 45,
+  "label": "45 years",
+  "bg": "The seventh Commonwealth Heads of Government Meeting was held in New Delhi from 23 to 29 November 1983 with Prime Minister Indira Gandhi in the chair. Leaders debated the Grenada invasion, apartheid and North-South economic issues, and Indira Gandhi presented the NAM view.",
+  "facts": [
+   "Held 23-29 November 1983 in New Delhi, hosted by India.",
+   "Indira Gandhi chaired; India was also NAM chair (7th NAM summit, March 1983). (7th NAM summit in March 1983 from memory)",
+   "Leaders held a retreat in Goa (confirmed).",
+   "Issues: US invasion of Grenada (divisive), Namibia, nuclear disarmament, apartheid.",
+   "Commonwealth has no charter or treaty; its Charter was adopted in 2012. (from memory)"
+  ],
+  "present": "Commonwealth relevance, reparations and small-state climate finance remain in debate.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Commonwealth",
+    "India and multilateral groupings"
+   ],
+   "psir": [
+    "IR: Commonwealth, NAM"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "Commonwealth has no charter or treaty",
+    "kind": "thematic",
+    "note": "Nature of Commonwealth"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Commonwealth has no formal constitution but has had a Charter since 2012.",
+    "India held CHOGM in 1983.",
+    "Head of Commonwealth: the British Monarch as symbolic head."
+   ],
+   "traps": [
+    "Commonwealth Games differ from CHOGM.",
+    "Membership does not involve British rule."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "India's leadership of NAM and Commonwealth.",
+    "North-South dialogue.",
+    "Anti-apartheid pressure."
+   ],
+   "way": [
+    "Use Commonwealth for small-state climate and digital cooperation.",
+    "Engage on reparations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "CHOGM 1983 was held at:",
+    "opts": [
+     "London",
+     "New Delhi",
+     "Nassau",
+     "Canberra"
+    ],
+    "ans": "B",
+    "exp": "New Delhi."
+   },
+   {
+    "q": "Commonwealth Charter was adopted in:",
+    "opts": [
+     "1949",
+     "1983",
+     "2012",
+     "2020"
+    ],
+    "ans": "C",
+    "exp": "2012."
+   }
+  ],
+  "angles": [
+   "Relevance of Commonwealth for India.",
+   "India as leader of the Global South in the 1980s."
+  ],
+  "examples": [
+   "India joined as a republic under the 1949 London Declaration.",
+   "Rwanda hosted CHOGM in 2022."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Commonwealth Secretariat: CHOGM history",
+    "u": "https://thecommonwealth.org/chogm"
+   },
+   {
+    "t": "Wikipedia: 1983 CHOGM",
+    "u": "https://en.wikipedia.org/wiki/1983_Commonwealth_Heads_of_Government_Meeting"
+   }
+  ]
+ },
+ {
+  "id": "1111-cop19-warsaw-2013",
+  "date": "2013-11-11",
+  "year": 2013,
+  "title": "COP19 Warsaw: Loss and Damage mechanism and INDC call",
+  "cat": "Environment",
+  "age": 15,
+  "label": "15 years",
+  "bg": "The UNFCCC COP19 (Warsaw, 11-23 November 2013) set up the Warsaw International Mechanism for Loss and Damage, adopted the Warsaw Framework for REDD+ and invited countries to prepare intended nationally determined contributions (INDCs) ahead of Paris 2015.",
+  "facts": [
+   "COP19 held at Warsaw, 11-23 November 2013.",
+   "Established the Warsaw International Mechanism (WIM) for Loss and Damage.",
+   "Warsaw Framework for REDD+ adopted.",
+   "Countries were invited to prepare INDCs, the forerunner of Paris NDCs.",
+   "Loss and Damage Fund was operationalised at COP28 on 30 November 2023. (from memory)"
+  ],
+  "present": "India withdrew its bid to host COP33 in 2028 (April 2026), so the 2028 COP host is decided within the Asia-Pacific group; Loss and Damage finance remains under-funded.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Climate negotiations",
+    "Climate finance"
+   ],
+   "psir": [
+    "IR: Environment and climate"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Major outcomes of COP26",
+    "kind": "thematic",
+    "note": "COP outcomes"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Role of UNFCCC",
+    "kind": "thematic",
+    "note": "Climate regime"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Paris Agreement statements",
+    "kind": "thematic",
+    "note": "INDC to NDC"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "WIM was set up at Warsaw (COP19).",
+    "INDCs were invited at COP19 and formalised in Paris.",
+    "REDD+ framework adopted at Warsaw."
+   ],
+   "traps": [
+    "WIM (2013) differs from the Loss and Damage Fund (2023).",
+    "Kyoto (1997) is not the same as Paris (2015)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Equity and CBDR.",
+    "Finance gap.",
+    "India's position."
+   ],
+   "way": [
+    "Capitalise the Loss and Damage Fund.",
+    "Push adaptation finance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Warsaw International Mechanism deals with:",
+    "opts": [
+     "Loss and damage",
+     "Carbon trading",
+     "Ozone",
+     "Biodiversity"
+    ],
+    "ans": "A",
+    "exp": "Loss and damage."
+   },
+   {
+    "q": "INDCs were first called for at:",
+    "opts": [
+     "COP15",
+     "COP19",
+     "COP21",
+     "COP26"
+    ],
+    "ans": "B",
+    "exp": "Warsaw."
+   }
+  ],
+  "angles": [
+   "Evaluate the Loss and Damage regime.",
+   "India's climate diplomacy."
+  ],
+  "examples": [
+   "COP28 decision on the Loss and Damage Fund.",
+   "India's NDCs."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "COP33 hosting",
+    "body": "India communicated withdrawal of its COP33 2028 bid on 2 April 2026; Asia-Pacific group decides; Indonesia considering.",
+    "src": "https://www.climatechangenews.com/2026/04/08/india-withdraws-bid-to-host-cop33-climate-talks/"
+   }
+  ],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Climate Change News: India withdraws COP33 bid",
+    "u": "https://www.climatechangenews.com/2026/04/08/india-withdraws-bid-to-host-cop33-climate-talks/"
+   },
+   {
+    "t": "UNFCCC: COP19",
+    "u": "https://unfccc.int/process/conferences/pastconferences/warsaw-climate-change-conference-november-2013"
+   },
+   {
+    "t": "Wikipedia: COP19",
+    "u": "https://en.wikipedia.org/wiki/2013_United_Nations_Climate_Change_Conference"
+   }
+  ]
+ },
+ {
+  "id": "1112-silkyara-collapse-2023",
+  "date": "2023-11-12",
+  "year": 2023,
+  "title": "Silkyara tunnel collapse and 17-day rescue of 41 workers",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5 years",
+  "bg": "On 12 November 2023 a section of the under-construction Silkyara-Barkot tunnel in Uttarkashi collapsed, trapping 41 workers. After 17 days they were rescued on 28 November 2023 by manual 'rat-hole' mining. Excavation breakthrough came on 16 April 2025.",
+  "facts": [
+   "Collapse on 12 November 2023; 41 workers trapped; rescue completed 28 November 2023 (from memory).",
+   "Tunnel is part of the Char Dham road project; 4.531 km long (confirmed); cost about Rs 853 crore (from memory).",
+   "Breakthrough reported in April 2025 (planned for 16 April; exact date not rechecked); electro-mechanical works and about a year more were expected.",
+   "Opening date not confirmed."
+  ],
+  "present": "Himalayan infrastructure, geological risk and disaster preparedness remain contested; tunnel opening status is to be checked for late 2026-28.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "GS4"
+   ],
+   "micro": [
+    "Disaster management",
+    "Himalayan fragility",
+    "Infrastructure vs environment"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS4",
+    "theme": "Case study on a landslide in a remote hamlet",
+    "kind": "thematic",
+    "note": "Disaster response ethics"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Himalayas prone to landslides",
+    "kind": "thematic",
+    "note": "Causes and mitigation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tunnel is in Uttarkashi, Uttarakhand.",
+    "Part of the Char Dham project.",
+    "Rat-hole mining was used in the final phase."
+   ],
+   "traps": [
+    "Rat-hole mining is banned by NGT otherwise.",
+    "Char Dham Pariyojana differs from Char Dham Highway SC case."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "EIA of Himalayan projects.",
+    "Safety standards for tunnels.",
+    "Strategic need vs fragility."
+   ],
+   "way": [
+    "Independent geological audit.",
+    "Escape tunnels as standard."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Silkyara tunnel is in:",
+    "opts": [
+     "Uttarkashi",
+     "Chamoli",
+     "Pithoragarh",
+     "Nainital"
+    ],
+    "ans": "A",
+    "exp": "Uttarkashi."
+   },
+   {
+    "q": "Rescue was completed on:",
+    "opts": [
+     "12 November 2023",
+     "28 November 2023",
+     "16 April 2025",
+     "1 January 2024"
+    ],
+    "ans": "B",
+    "exp": "28 November 2023."
+   }
+  ],
+  "angles": [
+   "Development vs ecology in Himalaya.",
+   "Lessons from Silkyara."
+  ],
+  "examples": [
+   "Joshimath subsidence (2023).",
+   "Dharali flash flood 2025."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Silkyara tunnel",
+    "body": "NHIDCL; 4.531 km; Rs 853 crore; breakthrough 16 April 2025.",
+    "src": "https://www.drishtiias.com/state-pcs-current-affairs/silkyara-tunnel-in-uttarakhand/print_manually"
+   }
+  ],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Drishti IAS: Silkyara Tunnel",
+    "u": "https://www.drishtiias.com/state-pcs-current-affairs/silkyara-tunnel-in-uttarakhand/print_manually"
+   }
+  ]
+ },
+ {
+  "id": "1110-punjab-governor-2023",
+  "date": "2023-11-10",
+  "year": 2023,
+  "title": "Supreme Court: Governor cannot sit on bills (Punjab judgment)",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5 years",
+  "bg": "In State of Punjab v Principal Secretary to the Governor (10 November 2023), the Supreme Court held that a Governor cannot indefinitely withhold assent: under Article 200 he must return the bill with a message. This led to the Tamil Nadu Governor ruling (April 2025) and a Presidential Reference answered in November 2025.",
+  "facts": [
+   "Decided 10 November 2023; CJI D.Y. Chandrachud's bench.",
+   "Held that Governor, an unelected head, cannot defeat the legislature by delay.",
+   "Tamil Nadu Governor case (April 2025) laid time limits and used Article 142 for deemed assent. (from memory, not rechecked)",
+   "President referred 14 questions under Article 143 on 13 May 2025. (from memory, not rechecked)",
+   "The advisory opinion said courts cannot impose timelines or deem assent; Governors can't withhold indefinitely. (from memory, not rechecked)"
+  ],
+  "present": "Governor-State friction continues; the opinion left timelines unenforceable but justiciability of delay alive.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Governor's powers",
+    "Federalism",
+    "Judicial review"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Governor, centre-state"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Position of the Governor in federal polity and assent powers",
+    "kind": "direct",
+    "note": "Governor's powers"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "Governor's legislative power and re-promulgation of ordinances",
+    "kind": "thematic",
+    "note": "Article 213"
+   },
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Discretionary powers of Governor",
+    "kind": "direct",
+    "note": "Reservation of bills"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 200 deals with Governor's assent.",
+    "Article 143 is advisory jurisdiction.",
+    "Article 201 deals with President's assent."
+   ],
+   "traps": [
+    "Advisory opinion is not binding.",
+    "Article 361 immunity differs from judicial review."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federal balance.",
+    "Separation of powers on timelines.",
+    "Constitutional morality."
+   ],
+   "way": [
+    "Code of conduct for Governors.",
+    "Sarkaria and Punchhi recommendations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 200 concerns:",
+    "opts": [
+     "Governor's assent",
+     "President's assent",
+     "Money Bills",
+     "Ordinances"
+    ],
+    "ans": "A",
+    "exp": "Governor's assent to State bills."
+   },
+   {
+    "q": "Advisory jurisdiction is under:",
+    "opts": [
+     "Article 131",
+     "Article 143",
+     "Article 32",
+     "Article 226"
+    ],
+    "ans": "B",
+    "exp": "Article 143."
+   }
+  ],
+  "angles": [
+   "Governor's role in federal polity.",
+   "Can courts set timelines for constitutional functionaries?"
+  ],
+  "examples": [
+   "Rajamannar Committee.",
+   "Sarkaria Commission."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Special Reference on Governor and President's powers",
+    "body": "Supreme Court, 2025, five-judge bench; no deemed assent; no judicially imposed timelines; exact opinion date not verified.",
+    "src": "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
+   }
+  ],
+  "unverified": false,
+  "src": [
+   {
+    "t": "SC Observer: Presidential Reference summary",
+    "u": "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
+   }
+  ]
+ },
+ {
+  "id": "1114-g20-washington-2008",
+  "date": "2008-11-15",
+  "year": 2008,
+  "title": "First G20 Leaders' Summit in Washington",
+  "cat": "Economy",
+  "age": 20,
+  "label": "20 years",
+  "bg": "On 14-15 November 2008 the G20 met for the first time at heads-of-government level in Washington to respond to the global financial crisis. The group became the premier forum for economic cooperation in 2009 and will meet in South Korea in November 2028.",
+  "facts": [
+   "Held 14-15 November 2008 in Washington.",
+   "Prime Minister Manmohan Singh represented India. (from memory)",
+   "Pittsburgh summit 2009 designated G20 the premier forum.",
+   "India hosted G20 in 2023; African Union admitted as permanent member.",
+   "South Korea will host the 2028 leaders' summit, expected in November 2028 (Korea Times); exact dates and city not fixed, Incheon is bidding."
+  ],
+  "present": "G20 2028 in Korea (Nov 2028) follows the US (2026) and UK (2027) presidencies; Global South representation and reform of institutions remain themes.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "G20",
+    "Global economic governance"
+   ],
+   "psir": [
+    "IR: International economic order"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "G20 Common Framework",
+    "kind": "thematic",
+    "note": "Debt"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Countries in G20",
+    "kind": "direct",
+    "note": "Membership"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "First leaders' summit: Washington, 2008.",
+    "AU became a member in 2023.",
+    "Korea hosts in 2028."
+   ],
+   "traps": [
+    "G20 has no permanent secretariat.",
+    "G20 differs from G7 and BRICS."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legitimacy and Global South voice.",
+    "Debt and climate finance.",
+    "India's presidency legacy."
+   ],
+   "way": [
+    "Reform IMF quotas.",
+    "Strengthen Global South priorities."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "First G20 leaders' summit was in:",
+    "opts": [
+     "London",
+     "Washington",
+     "Pittsburgh",
+     "Seoul"
+    ],
+    "ans": "B",
+    "exp": "2008."
+   },
+   {
+    "q": "The G20 2028 host is:",
+    "opts": [
+     "India",
+     "South Korea",
+     "Brazil",
+     "Japan"
+    ],
+    "ans": "B",
+    "exp": "South Korea."
+   }
+  ],
+  "angles": [
+   "Evaluate the G20 after 20 years.",
+   "India's Global South agenda."
+  ],
+  "examples": [
+   "Seoul hosted in 2010.",
+   "New Delhi Declaration 2023."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "G20 2028 host",
+    "body": "Johannesburg declaration (Nov 2025) named Korea 2028; host city not decided.",
+    "src": "https://www.koreatimes.co.kr/foreignaffairs/20251123/korea-vows-to-host-2028-g20-summit-with-profound-sense-of-responsibility"
+   }
+  ],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Korea Times: G20 2028",
+    "u": "https://www.koreatimes.co.kr/foreignaffairs/20251123/korea-vows-to-host-2028-g20-summit-with-profound-sense-of-responsibility"
+   }
+  ]
+ }
+]

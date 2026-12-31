@@ -1,0 +1,208 @@
+{
+ "month": "2027-01",
+ "coverage": "medium",
+ "note": "26 items; second pass confirmed 22 from fetched sources (Wikipedia, ECB, UN, PIB, news); Republic Day 2027 chief guest stays unverified (media reports only); India-EU FTA updated: signed 16 Dec 2026, not yet in force; some secondary facts tagged from memory.",
+ "idx": {
+  "GS1": [
+   "0101-delhi-durbar-1877",
+   "0104-gandhi-arrest-1932",
+   "0123-bose-1897",
+   "0110-mujib-return-1972",
+   "0121-ne-reorganisation-1972"
+  ],
+  "GS2": [
+   "0101-un-declaration-1942",
+   "0101-rcep-2022",
+   "0101-eu-enlargement-2007",
+   "0102-abhiram-singh-2017",
+   "0110-mujib-return-1972",
+   "0112-musharraf-speech-2002",
+   "0117-hebron-1997",
+   "0116-chapultepec-1992",
+   "0118-janata-elections-1977",
+   "0121-ne-reorganisation-1972",
+   "0121-jallikattu-2017",
+   "0122-objectives-resolution-1947",
+   "0123-tpp-withdrawal-2017",
+   "0127-india-central-asia-2022",
+   "0127-india-eu-fta-2026",
+   "0129-india-israel-1992",
+   "0131-unsc-summit-1992",
+   "0126-republic-day-2027",
+   "0101-kofi-annan-1997",
+   "0126-jk-constitution-1957"
+  ],
+  "GS3": [
+   "0101-euro-cash-2002",
+   "0101-rcep-2022",
+   "0110-sre1-2007",
+   "0112-musharraf-speech-2002",
+   "0121-ne-reorganisation-1972",
+   "0123-tpp-withdrawal-2017",
+   "0127-outer-space-treaty-1967",
+   "0127-india-eu-fta-2026"
+  ],
+  "GS4": [
+   "0121-jallikattu-2017",
+   "0118-janata-elections-1977",
+   "0123-bose-1897"
+  ],
+  "ESSAY": [
+   "0102-abhiram-singh-2017",
+   "0104-gandhi-arrest-1932",
+   "0118-janata-elections-1977",
+   "0123-bose-1897"
+  ],
+  "PSIR": [
+   "0101-un-declaration-1942",
+   "0101-euro-cash-2002",
+   "0101-rcep-2022",
+   "0101-eu-enlargement-2007",
+   "0102-abhiram-singh-2017",
+   "0104-gandhi-arrest-1932",
+   "0110-mujib-return-1972",
+   "0112-musharraf-speech-2002",
+   "0117-hebron-1997",
+   "0116-chapultepec-1992",
+   "0118-janata-elections-1977",
+   "0122-objectives-resolution-1947",
+   "0123-bose-1897",
+   "0127-india-central-asia-2022",
+   "0127-india-eu-fta-2026",
+   "0129-india-israel-1992",
+   "0131-unsc-summit-1992",
+   "0127-outer-space-treaty-1967",
+   "0101-kofi-annan-1997",
+   "0126-jk-constitution-1957"
+  ],
+  "PRELIMS": [
+   "0101-delhi-durbar-1877",
+   "0101-euro-cash-2002",
+   "0110-sre1-2007",
+   "0118-janata-elections-1977",
+   "0121-ne-reorganisation-1972",
+   "0122-objectives-resolution-1947",
+   "0123-bose-1897",
+   "0127-outer-space-treaty-1967",
+   "0126-republic-day-2027",
+   "0126-jk-constitution-1957"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Office of the Registrar General and Census Commissioner / MHA",
+   "year": 2026,
+   "title": "Census 2027 (two phases)",
+   "findings": "Houselisting 1 Apr-30 Sep 2026 (state-wise 30-day windows); population enumeration planned Feb 2027; reference date 00:00 hrs 1 March 2027; some states earlier (UP page cites Dec 2026-Jan 2027, unconfirmed).",
+   "status": "Phase II dates to be notified; first census since 2011",
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+  },
+  {
+   "body": "Election Commission of India",
+   "year": 2026,
+   "title": "2027 assembly elections: Punjab, UP, Uttarakhand, Goa, Manipur",
+   "findings": "Terms end Mar-May 2027 (Manipur 13 Mar, Goa 14 Mar, Punjab 16 Mar, Uttarakhand 28 Mar, UP 22 May per reports); poll dates likely announced around Jan 2027, not yet official.",
+   "status": "Scheduled, unverified",
+   "src": "https://en.wikipedia.org/wiki/2027_elections_in_India"
+  },
+  {
+   "body": "MEA / European Commission",
+   "year": 2026,
+   "title": "India-EU FTA",
+   "findings": "Negotiations concluded 27 Jan 2026; signed 16 Dec 2026 in Brussels (news reports); ratification expected to take 3-4 months plus about a month to implement (commerce secretary's expectation).",
+   "status": "Ratification and entry into force pending",
+   "src": "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Objectives Resolution: moved 13 Dec 1946, adopted 22 Jan 1947.",
+   "Janata Party formed 23 Jan 1977; Emergency revoked 21 Mar 1977.",
+   "NE reorganisation effective 21 Jan 1972; Mizoram and Arunachal statehood 1987.",
+   "Outer Space Treaty: open 27 Jan 1967, in force 10 Oct 1967; India signed 1967, ratified 1982.",
+   "SRE-1: launched 10 Jan 2007 (PSLV-C7), splashdown 22 Jan 2007.",
+   "Euro cash 1 Jan 2002; RCEP in force 1 Jan 2022; India left RCEP talks Nov 2019.",
+   "India-Israel full ties 29 Jan 1992.",
+   "Census 2027 reference date 1 March 2027.",
+   "Hebron Protocol signed 17 Jan 1997 (leaders agreed 15 Jan).",
+   "J&K Constitution in force 26 Jan 1957; infructuous 5 Aug 2019."
+  ],
+  "traps": [
+   "Recognition of Israel (1950) is not full diplomatic ties (1992).",
+   "Conclusion of FTA talks (27 Jan 2026) is not signing (16 Dec 2026), nor entry into force.",
+   "Section 123(3) RPA is the Abhiram Singh provision, not Art 324.",
+   "Emergency 1975-77 was under Art 352; 44th Amendment replaced 'internal disturbance' by 'armed rebellion'.",
+   "Outer Space Treaty bans WMD in orbit, not all military use."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Democracy and constitutional safeguards",
+   "qs": [
+    "How did the 1977 verdict and the 44th Amendment strengthen democratic safeguards?",
+    "Does religion-based campaigning vitiate free elections?"
+   ]
+  },
+  {
+   "theme": "India's trade strategy amid protectionism",
+   "qs": [
+    "Should India re-engage with RCEP or rely on bilateral FTAs?",
+    "Evaluate the India-EU FTA."
+   ]
+  },
+  {
+   "theme": "UN, space and global governance",
+   "qs": [
+    "Is the Outer Space Treaty adequate today?",
+    "Assess prospects of UNSC reform."
+   ]
+  },
+  {
+   "theme": "Neighbourhood and West Asia",
+   "qs": [
+    "Examine India's Israel and Palestine policy.",
+    "Assess India-Sri Lanka ties in the Republic Day 2027 context."
+   ]
+  }
+ ],
+ "essay": [
+  "Democracy dies when institutions are silent",
+  "Strategic autonomy in a protectionist world",
+  "Satyagraha and the limits of dissent",
+  "Space: common heritage or the new frontier of rivalry"
+ ],
+ "top": [
+  {
+   "id": "0122-objectives-resolution-1947",
+   "why": "Direct PSIR1 2024 PYQ; Constitution-making core"
+  },
+  {
+   "id": "0118-janata-elections-1977",
+   "why": "Emergency theme recurs in polity and essay"
+  },
+  {
+   "id": "0123-bose-1897",
+   "why": "Direct GS1 PYQ on Bose versus Gandhi"
+  },
+  {
+   "id": "0129-india-israel-1992",
+   "why": "Repeated GS2 and PSIR2 PYQs"
+  },
+  {
+   "id": "0127-india-eu-fta-2026",
+   "why": "Live current affairs with direct PSIR2 2025 PYQ"
+  },
+  {
+   "id": "0121-ne-reorganisation-1972",
+   "why": "NEC PYQ 2024 and NE security themes"
+  },
+  {
+   "id": "0102-abhiram-singh-2017",
+   "why": "Electoral law and secularism"
+  },
+  {
+   "id": "0127-outer-space-treaty-1967",
+   "why": "Diamond jubilee; space law gap"
+  }
+ ]
+}

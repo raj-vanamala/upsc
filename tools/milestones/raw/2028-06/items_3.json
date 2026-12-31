@@ -1,0 +1,738 @@
+[
+ {
+  "id": "0627-manekshaw-2008",
+  "date": "2008-06-27",
+  "year": 2008,
+  "title": "Death of Field Marshal Sam Manekshaw",
+  "cat": "Personality",
+  "age": 20,
+  "label": "20 years",
+  "bg": "India's first Field Marshal, who led the Army as Chief during the 1971 war with Pakistan, died at Wellington, Tamil Nadu, aged 94.",
+  "facts": [
+   "Died 27 June 2008 at the Military Hospital, Wellington, aged 94 (Wikipedia).",
+   "Born 3 April 1914 at Amritsar (Wikipedia).",
+   "Army Chief 8 June 1969 to 15 January 1973; promoted Field Marshal 1 January 1973 (Wikipedia).",
+   "Led the Army in the 1971 war that created Bangladesh.",
+   "Padma Vibhushan 1972 (Wikipedia)."
+  ],
+  "present": "Civil-military relations, theatre commands and the Chief of Defence Staff reforms are current themes.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "GS3"
+   ],
+   "micro": [
+    "Indian military leadership",
+    "1971 war"
+   ],
+   "psir": [
+    "India-Bangladesh relations"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Field Marshal is a ceremonial five-star rank.",
+    "Only two Indian Field Marshals: Manekshaw and K. M. Cariappa (1986).",
+    "Bangladesh liberated in December 1971."
+   ],
+   "traps": [
+    "Manekshaw was Chief, not Chief of Defence Staff.",
+    "Instrument of Surrender was signed by Niazi and Aurora."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Professional military leadership.",
+    "Civil-military relations.",
+    "Ethics of command and integrity."
+   ],
+   "way": [
+    "Strengthen jointness via theatre commands.",
+    "Preserve apolitical armed forces."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "First Indian Field Marshal:",
+    "opts": [
+     "Cariappa",
+     "Manekshaw",
+     "Thimayya",
+     "Cariappa and Manekshaw both in 1973"
+    ],
+    "ans": "B",
+    "exp": "Manekshaw, January 1973."
+   },
+   {
+    "q": "1971 war ended in:",
+    "opts": [
+     "November",
+     "December",
+     "January",
+     "March"
+    ],
+    "ans": "B",
+    "exp": "December 1971."
+   }
+  ],
+  "angles": [
+   "What lessons does 1971 give on civil-military coordination?"
+  ],
+  "examples": [
+   "Chief of Defence Staff post created in 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Manekshaw",
+    "u": "https://www.britannica.com/biography/Sam-Manekshaw"
+   },
+   {
+    "t": "Wikipedia: Sam Manekshaw",
+    "u": "https://en.wikipedia.org/wiki/Sam_Manekshaw"
+   }
+  ]
+ },
+ {
+  "id": "0616-uttarakhand-floods-2013",
+  "date": "2013-06-16",
+  "year": 2013,
+  "title": "Uttarakhand floods and Kedarnath disaster",
+  "cat": "Environment",
+  "age": 15,
+  "label": "15 years",
+  "bg": "Extreme rainfall and a glacial-lake related surge on 16-17 June 2013 devastated Kedarnath and the Mandakini valley, causing one of India's worst Himalayan disasters.",
+  "facts": [
+   "Floods struck 16-17 June 2013.",
+   "Official and media figures of dead and missing vary widely, from hundreds to roughly 6,000 (sources checked).",
+   "About 670 victims at Kedarnath remained unidentified five years on (2018 report).",
+   "IAF Operation Rahat was used for rescue.",
+   "The disaster pushed review of hydropower and tourism in the ecologically fragile Himalaya."
+  ],
+  "present": "Later events such as the 2021 Chamoli flood and 2023 Joshimath subsidence show recurring Himalayan risks.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Disaster management",
+    "Himalayan ecology"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "NDMA guidelines for cloudburst/flash flood mitigation",
+    "kind": "thematic",
+    "note": "Disaster measures"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Hazard zonation and landslides",
+    "kind": "thematic",
+    "note": "Mitigation"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Carrying capacity of Himalayan states and tourism",
+    "kind": "thematic",
+    "note": "Tourism and ecology"
+   },
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "Shift in disaster management approach",
+    "kind": "thematic",
+    "note": "Preparedness"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Disaster Management Act 2005 created NDMA.",
+    "NDRF is the specialist response force.",
+    "Early warning and zoning are key."
+   ],
+   "traps": [
+    "Cloudburst is distinct from glacial lake outburst.",
+    "NDMA is not the same as NDRF."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Climate change and extreme events.",
+    "Hydropower and construction in fragile terrain.",
+    "Tourism regulation."
+   ],
+   "way": [
+    "Enforce carrying-capacity norms.",
+    "Strengthen early warning and local preparedness."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "NDMA was created under:",
+    "opts": [
+     "DM Act 2005",
+     "Environment Act 1986",
+     "Forest Act 1980",
+     "Water Act 1974"
+    ],
+    "ans": "A",
+    "exp": "Disaster Management Act 2005."
+   },
+   {
+    "q": "Operation Rahat related to:",
+    "opts": [
+     "Uttarakhand rescue",
+     "Yemen evacuation",
+     "Nepal quake",
+     "Cyclone Fani"
+    ],
+    "ans": "A",
+    "exp": "IAF rescue 2013 (not verified)."
+   }
+  ],
+  "angles": [
+   "Discuss lessons from the 2013 Uttarakhand disaster."
+  ],
+  "examples": [
+   "Chamoli 2021."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 2013 North India floods",
+    "u": "https://en.wikipedia.org/wiki/2013_North_India_flood"
+   },
+   {
+    "t": "Hindustan Times on unidentified victims",
+    "u": "https://www.pressreader.com/india/hindustan-times-delhi/20181018/281925953986549"
+   }
+  ]
+ },
+ {
+  "id": "0612-trump-kim-singapore-2018",
+  "date": "2018-06-12",
+  "year": 2018,
+  "title": "Trump-Kim Singapore summit",
+  "cat": "IR",
+  "age": 10,
+  "label": "10 years",
+  "bg": "US President Donald Trump and North Korea's Kim Jong Un met in Singapore and signed a four-point joint statement, the first US-DPRK leaders' summit.",
+  "facts": [
+   "Summit held 12 June 2018.",
+   "Four points: new relations, peace regime, denuclearisation work, recovery of remains.",
+   "Follow-on talks to be led by the US Secretary of State.",
+   "Statement did not specify steps or verification.",
+   "Trump announced suspension of US-South Korea drills in the press conference, not in the statement."
+  ],
+  "present": "Talks stalled after Hanoi in 2019; North Korea's weapons programme continues.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Korean peninsula",
+    "Nuclear diplomacy"
+   ],
+   "psir": [
+    "IR: nuclear issues"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Implications of Trump-Kim Singapore summit",
+    "kind": "direct",
+    "note": "Denuclearisation prospects"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "North Korea missile threat and American hegemony",
+    "kind": "thematic",
+    "note": "Korean issue"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Panmunjom Declaration April 2018 preceded it.",
+    "Second summit in Hanoi, February 2019.",
+    "North Korea left NPT in 2003 (announced)."
+   ],
+   "traps": [
+    "Joint statement was not a treaty.",
+    "Drills suspension was not in the text."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Denuclearisation versus security guarantees.",
+    "Role of China and South Korea.",
+    "Limits of leader-level diplomacy."
+   ],
+   "way": [
+    "Incremental verified steps.",
+    "Multilateral engagement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Singapore summit was in:",
+    "opts": [
+     "2017",
+     "2018",
+     "2019",
+     "2020"
+    ],
+    "ans": "B",
+    "exp": "June 2018."
+   },
+   {
+    "q": "Second Trump-Kim summit:",
+    "opts": [
+     "Hanoi",
+     "Seoul",
+     "Beijing",
+     "Panmunjom"
+    ],
+    "ans": "A",
+    "exp": "Hanoi 2019."
+   }
+  ],
+  "angles": [
+   "Assess the prospects for peace in Korea after Singapore."
+  ],
+  "examples": [
+   "India supports denuclearisation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "White House joint statement",
+    "u": "https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-president-donald-j-trump-united-states-america-chairman-kim-jong-un-democratic-peoples-republic-korea-singapore-summit"
+   },
+   {
+    "t": "NPR text",
+    "u": "https://www.npr.org/2018/06/12/619168996/read-the-joint-statement-from-president-donald-trump-and-kim-jong-un"
+   }
+  ]
+ },
+ {
+  "id": "0619-jk-pdp-bjp-split-2018",
+  "date": "2018-06-19",
+  "year": 2018,
+  "title": "BJP withdraws from PDP government in J&K; Governor's rule",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10 years",
+  "bg": "BJP ended its alliance with the PDP on 19 June 2018, Chief Minister Mehbooba Mufti resigned, and Governor's rule under Section 92 of the J&K Constitution followed on 20 June.",
+  "facts": [
+   "BJP pulled out on 19 June 2018; Mehbooba Mufti resigned to Governor N. N. Vohra.",
+   "Governor's rule dated 20 June 2018 under Section 92 of the J&K Constitution (reports).",
+   "Decision followed the Centre's refusal to extend the Ramzan ceasefire.",
+   "The alliance began in 2015.",
+   "Article 370 was abrogated in August 2019."
+  ],
+  "present": "J&K has since had Assembly elections (2024); statehood demand persists.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Governor",
+    "President's rule",
+    "J&K"
+   ],
+   "psir": [
+    "Indian government and politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Reduced use of Article 356",
+    "kind": "thematic",
+    "note": "Emergency provisions"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Article 370 temporary",
+    "kind": "thematic",
+    "note": "J&K special status"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "J&K Assembly after 2019 Act",
+    "kind": "thematic",
+    "note": "Present"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "J&K had its own constitution before 2019.",
+    "Section 92 gave six months' Governor's rule before Article 356.",
+    "S. R. Bommai 1994 laid limits on Article 356."
+   ],
+   "traps": [
+    "Governor's rule in J&K was under Section 92, not Article 356.",
+    "Bommai is about Article 356."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Coalition politics.",
+    "Governor's role.",
+    "Security and politics."
+   ],
+   "way": [
+    "Respect Bommai limits.",
+    "Early restoration of democratic government."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Governor's rule in J&K 2018 was under:",
+    "opts": [
+     "Art 356",
+     "Section 92",
+     "Art 352",
+     "Art 360"
+    ],
+    "ans": "B",
+    "exp": "State constitution section."
+   },
+   {
+    "q": "Limits on Art 356 set in:",
+    "opts": [
+     "Kesavananda",
+     "Bommai",
+     "Minerva Mills",
+     "Golaknath"
+    ],
+    "ans": "B",
+    "exp": "S. R. Bommai 1994."
+   }
+  ],
+  "angles": [
+   "Examine the use of emergency provisions in J&K."
+  ],
+  "examples": [
+   "Bommai guidelines."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Al Jazeera 19 June 2018",
+    "u": "https://www.aljazeera.com/news/2018/6/19/kashmir-mehbooba-mufti-resigns-after-bjp-withdraws-support"
+   },
+   {
+    "t": "The Wire",
+    "u": "https://thewire.in/politics/governor-rule-bjp-pdp-jammu-kashmir-government"
+   }
+  ]
+ },
+ {
+  "id": "0619-bbnj-adopted-2023",
+  "date": "2023-06-19",
+  "year": 2023,
+  "title": "BBNJ (High Seas) Agreement adopted",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5 years",
+  "bg": "UN member states adopted the Agreement on Biodiversity Beyond National Jurisdiction on 19 June 2023. It entered into force on 17 January 2026 after reaching 60 ratifications.",
+  "facts": [
+   "Adopted 19 June 2023 as an implementing agreement under UNCLOS.",
+   "Entered into force 17 January 2026 (EU, IISD).",
+   "Covers marine genetic resources, area-based management tools, EIAs and capacity building.",
+   "First COP must be held within a year of entry into force, that is by 17 January 2027.",
+   "IISD counted 83 parties at entry into force."
+  ],
+  "present": "COP1 and the institutional set-up decide how 30 by 30 ocean goals are met.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Marine biodiversity",
+    "UNCLOS",
+    "Global commons"
+   ],
+   "psir": [
+    "IR: global commons"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Applies to high seas and the Area, beyond national jurisdiction.",
+    "Linked to the 30 by 30 target of the Kunming-Montreal framework.",
+    "India's position and ratification not verified."
+   ],
+   "traps": [
+    "It is not part of UNCLOS text but an implementing agreement.",
+    "It is not about fishing quotas alone."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Common heritage versus freedom of high seas.",
+    "Benefit sharing.",
+    "Capacity gap for developing states."
+   ],
+   "way": [
+    "Early COP decisions.",
+    "Fund technology transfer."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "BBNJ entered into force in:",
+    "opts": [
+     "2023",
+     "2025",
+     "2026",
+     "2027"
+    ],
+    "ans": "C",
+    "exp": "17 January 2026."
+   },
+   {
+    "q": "BBNJ is an agreement under:",
+    "opts": [
+     "CBD",
+     "UNCLOS",
+     "MARPOL",
+     "CITES"
+    ],
+    "ans": "B",
+    "exp": "UNCLOS."
+   }
+  ],
+  "angles": [
+   "Why does the High Seas Treaty matter for ocean governance?"
+  ],
+  "examples": [
+   "Kunming-Montreal 30 by 30."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "EU: High Seas Treaty enters into force",
+    "u": "https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en"
+   },
+   {
+    "t": "IISD",
+    "u": "https://sdg.iisd.org/news/bbnj-agreement-enters-into-force/"
+   }
+  ]
+ },
+ {
+  "id": "0602-balasore-train-2023",
+  "date": "2023-06-02",
+  "year": 2023,
+  "title": "Balasore train accident in Odisha",
+  "cat": "Security",
+  "age": 5,
+  "label": "5 years",
+  "bg": "Three trains collided near Bahanaga Bazar, Balasore, on 2 June 2023 in one of India's deadliest rail accidents.",
+  "facts": [
+   "Date 2 June 2023; Coromandel Express involved.",
+   "Death toll reported between about 275 and 296 depending on source.",
+   "Early official finding blamed a signalling error.",
+   "CRS report cited lapses in signalling-circuit alteration; CBI probed.",
+   "The CRS report was not made public."
+  ],
+  "present": "Rail safety, Kavach roll-out and signalling modernisation remain central to Railways debates.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Infrastructure",
+    "Railway safety"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Rail Tariff Authority and Railways finances",
+    "kind": "thematic",
+    "note": "Railways governance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Commissioner of Railway Safety is under Ministry of Civil Aviation.",
+    "Kavach is an indigenous train protection system.",
+    "Rashtriya Rail Sanraksha Kosh created in 2017-18."
+   ],
+   "traps": [
+    "CRS is not part of Indian Railways.",
+    "Kavach is not a signalling interlock."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Accountability.",
+    "Technology adoption.",
+    "Funding of safety."
+   ],
+   "way": [
+    "Speed up Kavach.",
+    "Independent safety regulator."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "CRS works under:",
+    "opts": [
+     "Railway Board",
+     "Ministry of Civil Aviation",
+     "NITI Aayog",
+     "RDSO"
+    ],
+    "ans": "B",
+    "exp": "Civil Aviation."
+   },
+   {
+    "q": "Kavach is:",
+    "opts": [
+     "Train protection system",
+     "Wagon",
+     "Rail line",
+     "Station"
+    ],
+    "ans": "A",
+    "exp": "Automatic protection."
+   }
+  ],
+  "angles": [
+   "Examine railway safety governance."
+  ],
+  "examples": [
+   "Anil Kakodkar committee 2012."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NPR report",
+    "u": "https://www.npr.org/2023/06/04/1180028370/an-indian-railway-official-says-a-signaling-error-caused-a-deadly-train-crash"
+   },
+   {
+    "t": "Business Standard on CRS report",
+    "u": "https://www.business-standard.com/india-news/crs-report-on-odisha-train-accident-won-t-be-made-public-railways-123063000806_1.html"
+   }
+  ]
+ },
+ {
+  "id": "0614-che-guevara-1928",
+  "date": "1928-06-14",
+  "year": 1928,
+  "title": "Birth of Ernesto 'Che' Guevara",
+  "cat": "Personality",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Ernesto Guevara was born in Rosario, Argentina, trained as a doctor, and became a leading figure of the Cuban Revolution. His guerrilla theory and death in Bolivia made him a Cold War icon of Third World revolution.",
+  "facts": [
+   "Born 14 June 1928 at Rosario, Argentina, per his birth certificate; one secondary source claims 14 May (web search).",
+   "Trained as a physician in Buenos Aires; his 1952 motorcycle journey across South America shaped his politics (from memory).",
+   "Joined Fidel Castro in Mexico and sailed on the Granma in December 1956 (from memory).",
+   "The Cuban Revolution triumphed on 1 January 1959; he held posts in the new government (from memory).",
+   "He was killed in Bolivia in October 1967 while leading a guerrilla campaign (from memory)."
+  ],
+  "present": "Cuba's economic crisis, US sanctions and Latin America's regional politics keep the Cuban Revolution in PSIR debates; the centenary is a Cold War and Third World revolution anchor.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World history: Cold War and decolonisation"
+   ],
+   "psir": [
+    "IR: Cold War",
+    "Comparative politics: revolutions"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Cuban Missile Crisis was in October 1962 (from memory).",
+    "Granma was the yacht used in the 1956 landing (from memory).",
+    "Che is not the founder of the 26th July Movement; Fidel Castro led it (from memory)."
+   ],
+   "traps": [
+    "Guevara was Argentine, not Cuban by birth.",
+    "The Bay of Pigs invasion (1961) is different from the Missile Crisis (1962)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Guerrilla foco theory and its limits outside Cuba.",
+    "Cold War proxy contests in Latin America.",
+    "Revolutionary violence versus democratic change."
+   ],
+   "way": [
+    "Study revolutions through institutions and economic outcomes, not icons alone.",
+    "Use Cuba as a case in sanctions and strategic-autonomy debates."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Che Guevara was born in:",
+    "opts": [
+     "Cuba",
+     "Argentina",
+     "Bolivia",
+     "Mexico"
+    ],
+    "ans": "B",
+    "exp": "He was born in Rosario, Argentina."
+   },
+   {
+    "q": "The Cuban Revolution triumphed in:",
+    "opts": [
+     "1953",
+     "1956",
+     "1959",
+     "1962"
+    ],
+    "ans": "C",
+    "exp": "Batista fell on 1 January 1959."
+   }
+  ],
+  "angles": [
+   "Assess the legacy of the Cuban Revolution for Third World politics."
+  ],
+  "examples": [
+   "Cuba-US relations after 1959."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Che Guevara",
+    "u": "https://www.britannica.com/biography/Che-Guevara"
+   }
+  ],
+  "unverified": true
+ }
+]

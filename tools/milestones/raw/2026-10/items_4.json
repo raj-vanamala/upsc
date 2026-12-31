@@ -1,0 +1,606 @@
+[
+ {
+  "id": "1023-paris-cambodia-1991",
+  "date": "1991-10-23",
+  "year": 1991,
+  "title": "Paris Peace Agreements on Cambodia signed",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 23 October 1991 the Paris Conference on Cambodia ended with agreements for a comprehensive political settlement, letting a UN Transitional Authority (UNTAC) run Cambodia until elections. India was among the participating states.",
+  "facts": [
+   "Signed 23 October 1991 in Paris at the final meeting of the Paris Conference on Cambodia; Supreme National Council under Prince Sihanouk represented Cambodia.",
+   "Nineteen states took part, including India (per search sources).",
+   "UNSC resolution 717 (16 Oct 1991) and 718 (31 Oct 1991) backed the settlement.",
+   "UNTAC was set up in 1992 and its mandate ended 24 September 1993 after elections.",
+   "The agreements are a standard case of UN-led transitional administration."
+  ],
+  "present": "UN transitional administration, peacekeeping reform and India's Act East ties with Cambodia remain relevant for IR and GS2.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN peacekeeping",
+    "Southeast Asia"
+   ],
+   "psir": [
+    "IR: UN and peacekeeping"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Paris Agreements 23 October 1991; UNTAC 1992-93.",
+    "Prince Norodom Sihanouk chaired the Supreme National Council.",
+    "Cambodia is an ASEAN member (since 1999, from memory)."
+   ],
+   "traps": [
+    "UNTAC was created after the agreements, not by them directly; the UNSC established it.",
+    "Paris Accords on Cambodia (1991) are not the Paris Peace Accords on Vietnam (1973)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "UN as transitional authority and its limits.",
+    "Role of great-power consensus at the end of the Cold War.",
+    "India and Southeast Asia: Look East to Act East."
+   ],
+   "way": [
+    "Learn from UNTAC on mandate clarity and exit strategy.",
+    "Link peacekeeping contributions to UNSC reform claims."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Paris Agreements on Cambodia were signed in:",
+    "opts": [
+     "A. 1973",
+     "B. 1991",
+     "C. 1993",
+     "D. 1999"
+    ],
+    "ans": "B",
+    "exp": "23 October 1991."
+   },
+   {
+    "q": "UN mission that administered Cambodia 1992-93:",
+    "opts": [
+     "A. UNAMIC",
+     "B. UNTAC",
+     "C. UNPROFOR",
+     "D. UNTAET"
+    ],
+    "ans": "B",
+    "exp": "UNTAC; UNAMIC was the advance mission."
+   }
+  ],
+  "angles": [
+   "UN transitional administrations: Cambodia, Kosovo, East Timor."
+  ],
+  "examples": [
+   "Cambodia 1993 election under UNTAC."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN Peacekeeping: UNTAC background",
+    "u": "https://peacekeeping.un.org/mission/past/untacbackgr1.html"
+   },
+   {
+    "t": "Final Act of Paris Conference on Cambodia",
+    "u": "https://www.peaceagreements.org/agreements/378/coding"
+   }
+  ]
+ },
+ {
+  "id": "1015-brics-goa-2016",
+  "date": "2016-10-15",
+  "year": 2016,
+  "title": "8th BRICS Summit, Goa, with BRICS-BIMSTEC outreach",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "India hosted the 8th BRICS Summit in Goa on 15-16 October 2016. A BRICS-BIMSTEC outreach on 16 October brought in Bangladesh, Bhutan, Myanmar, Nepal, Sri Lanka and Thailand.",
+  "facts": [
+   "Summit held 15-16 October 2016 in Goa; Goa Declaration adopted.",
+   "Leaders welcomed the New Development Bank's first-year report and its first loans, mostly renewable energy.",
+   "BRICS-BIMSTEC outreach session on 16 October 2016 themed on partnership in opportunities.",
+   "BIMSTEC leaders issued a retreat outcome document dated 16 October 2016.",
+   "Declaration covered counter-terrorism and states' duty not to allow terrorist activity from their territory."
+  ],
+  "present": "BRICS expansion and the 2026 Mains question on BRICS and the Global South make this anniversary useful.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "BRICS",
+    "BIMSTEC",
+    "NDB"
+   ],
+   "psir": [
+    "IR: regional groupings"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "BRICS as counterweight in global governance amplifying Global South voice",
+    "kind": "thematic",
+    "note": "Role of BRICS; Goa 2016 is an earlier India-hosted summit"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Statements on BRICS (16th summit Kazan, membership)",
+    "kind": "thematic",
+    "note": "UPSC CSE Prelims 2025"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "8th BRICS Summit Goa, 15-16 Oct 2016.",
+    "NDB set up by BRICS; headquartered in Shanghai (from memory).",
+    "BIMSTEC outreach held alongside the summit."
+   ],
+   "traps": [
+    "BRICS-BIMSTEC outreach was a special session, not BIMSTEC joining BRICS.",
+    "BIMSTEC is a Bay of Bengal grouping, not a South Asia-only grouping like SAARC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "BRICS as Global South platform versus China-centric bloc.",
+    "BIMSTEC as alternative to a stalled SAARC.",
+    "Counter-terrorism language and India-Pakistan context after Uri (Sept 2016, from memory)."
+   ],
+   "way": [
+    "Use BRICS for finance, health and digital public goods.",
+    "Strengthen BIMSTEC connectivity (motor vehicle and energy grid)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2016 BRICS Summit was held at:",
+    "opts": [
+     "A. Goa",
+     "B. Kazan",
+     "C. Ufa",
+     "D. Durban"
+    ],
+    "ans": "A",
+    "exp": "8th BRICS Summit, Goa, India."
+   },
+   {
+    "q": "Which grouping held an outreach with BRICS at Goa?",
+    "opts": [
+     "A. SAARC",
+     "B. BIMSTEC",
+     "C. ASEAN",
+     "D. SCO"
+    ],
+    "ans": "B",
+    "exp": "BRICS-BIMSTEC outreach on 16 October 2016."
+   }
+  ],
+  "angles": [
+   "Compare Goa 2016 with expansion of BRICS since 2024."
+  ],
+  "examples": [
+   "NDB first loans were largely renewable energy."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "8th BRICS Summit Goa Declaration",
+    "u": "https://www.brics.unipr.it/wedit/fileman/Uploads/8th_BRICS_Declaration_Goa_India.pdf"
+   },
+   {
+    "t": "PM India: BRICS outcomes",
+    "u": "https://pmindia.gov.in/?p=1333531"
+   }
+  ]
+ },
+ {
+  "id": "1007-modi-25-years-2001",
+  "date": "2001-10-07",
+  "year": 2001,
+  "title": "25 years of Narendra Modi as head of government",
+  "cat": "Polity",
+  "age": 25,
+  "label": "Silver jubilee",
+  "bg": "Narendra Modi first took oath as Gujarat Chief Minister on 7 October 2001 and became Prime Minister in May 2014. The Union Cabinet adopted a resolution marking 25 years as head of government, reported on 6-7 October 2026.",
+  "facts": [
+   "Oath as Gujarat CM on 7 October 2001, replacing Keshubhai Patel.",
+   "Became Prime Minister in May 2014.",
+   "Union Cabinet resolution marking 25 years of uninterrupted leadership was reported around 6 October 2026.",
+   "Gujarat Cabinet separately passed a resolution on 9 October 2026.",
+   "Exact Union Cabinet meeting date varies across reports; check PIB."
+  ],
+  "present": "Raises GS2 themes of executive tenure, cabinet resolutions of this kind and the PM-centric model; avoid personal evaluation in answers.",
+  "link": {
+   "papers": [
+    "GS2",
+    "ESSAY"
+   ],
+   "micro": [
+    "Executive",
+    "Union Cabinet"
+   ],
+   "psir": [
+    "Indian Govt and Politics"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "CM oath 7 October 2001; PM from May 2014.",
+    "Cabinet resolutions are political statements, not legislation."
+   ],
+   "traps": [
+    "A Cabinet resolution has no statutory force."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Leadership continuity and policy stability versus concentration of power.",
+    "Collective responsibility under Article 75."
+   ],
+   "way": [
+    "Institutional checks on executive: Parliament, committees, media."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Cabinet is collectively responsible to:",
+    "opts": [
+     "A. President",
+     "B. Lok Sabha",
+     "C. Rajya Sabha",
+     "D. Supreme Court"
+    ],
+    "ans": "B",
+    "exp": "Article 75(3)."
+   },
+   {
+    "q": "Modi first became Gujarat CM in:",
+    "opts": [
+     "A. 1998",
+     "B. 2001",
+     "C. 2002",
+     "D. 2014"
+    ],
+    "ans": "B",
+    "exp": "7 October 2001."
+   }
+  ],
+  "angles": [
+   "Executive tenure and democratic accountability."
+  ],
+  "examples": [
+   "Article 75(3) collective responsibility."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "DH: Union Cabinet resolution on 25 years",
+    "u": "https://www.deccanherald.com/india/union-cabinet-adopts-resolution-marking-pm-modis-completion-of-25-yrs-in-office-4172219"
+   },
+   {
+    "t": "AIR News",
+    "u": "https://newsonair.gov.in/pm-modi-completes-25-years-as-head-of-a-govt-union-cabinet-passes-resolution-to-commemorate-this-achievement/"
+   }
+  ]
+ },
+ {
+  "id": "1007-rbi-repo-hike-2026",
+  "date": "2026-10-07",
+  "year": 2026,
+  "title": "RBI raises repo rate to 5.50%",
+  "cat": "Economy",
+  "age": 0,
+  "label": "Current event (Oct 2026)",
+  "bg": "The 63rd Monetary Policy Committee meeting (5-7 October 2026) raised the repo rate by 25 bps from 5.25% to 5.50% and shifted to a calibrated-tightening stance, citing re-escalation of the West Asia conflict and higher crude prices. It was the first hike since February 2023.",
+  "facts": [
+   "Repo rate 5.25% to 5.50%; SDF 5.25%; MSF and Bank Rate 5.75%.",
+   "Decision unanimous on rate; stance change reported by 4-2 majority (one report).",
+   "FY27 CPI forecast raised 20 bps to 5.2%; FY27 GDP growth projection raised from 6.7% to 7.1%.",
+   "Cause cited: West Asia re-escalation in September and firmer crude.",
+   "Next MPC meeting scheduled 2-4 December 2026; outcome not checked."
+  ],
+  "present": "Tests the inflation-targeting framework and oil-shock transmission; useful for GS3 monetary policy answers.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Monetary policy",
+    "Inflation targeting"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Food inflation causes and effectiveness of RBI monetary policy",
+    "kind": "thematic",
+    "note": "Monetary policy against inflation"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "MPC role in deciding benchmark rates",
+    "kind": "thematic",
+    "note": "UPSC CSE Prelims 2017"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "MPC has six members; decides the repo rate (from memory).",
+    "Inflation target 4% with +/-2% band (from memory)."
+   ],
+   "traps": [
+    "Repo rate hike is tightening; reverse repo is not the main tool now."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Supply-side oil shock versus demand management.",
+    "Growth-inflation trade-off."
+   ],
+   "way": [
+    "Fiscal and administrative steps on fuel and food supply.",
+    "Forward guidance and clear communication."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "A repo rate hike is intended to:",
+    "opts": [
+     "A. Raise liquidity",
+     "B. Curb inflation",
+     "C. Cut interest rates",
+     "D. Weaken the rupee"
+    ],
+    "ans": "B",
+    "exp": "Higher repo makes borrowing costlier."
+   },
+   {
+    "q": "MPC sets the:",
+    "opts": [
+     "A. Policy repo rate",
+     "B. CRR by statute",
+     "C. GST rate",
+     "D. Fiscal deficit"
+    ],
+    "ans": "A",
+    "exp": "MPC decides the policy repo rate."
+   }
+  ],
+  "angles": [
+   "Oil shocks and monetary policy."
+  ],
+  "examples": [
+   "2023: last prior hike in February 2023."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "MPC October 2026",
+    "body": "RBI, Oct 2026: repo 5.50%, FY27 CPI 5.2%, GDP 7.1%.",
+    "src": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-mpc-raises-repo-rate-to-5-50/print_manually"
+   }
+  ],
+  "src": [
+   {
+    "t": "Drishti: RBI MPC raises repo rate to 5.50%",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-mpc-raises-repo-rate-to-5-50/print_manually"
+   },
+   {
+    "t": "RBI Bulletin",
+    "u": "https://rbi.org.in/SCRIPTs/BS_ViewBulletin.aspx?Id=24511"
+   }
+  ]
+ },
+ {
+  "id": "1019-cbd-cop17-2026",
+  "date": "2026-10-19",
+  "year": 2026,
+  "title": "CBD COP17 at Yerevan adopts the Yerevan Pathway",
+  "cat": "Environment",
+  "age": 0,
+  "label": "Current event (Oct 2026)",
+  "bg": "The 17th Conference of the Parties to the Convention on Biological Diversity met in Yerevan, Armenia, in late October 2026 (closing plenary reported 31 October). It concluded the first global review of the Kunming-Montreal Global Biodiversity Framework and adopted the Yerevan Pathway; finance remained deadlocked.",
+  "facts": [
+   "About 50 decisions adopted.",
+   "Yerevan Pathway responds to the first global review of the Kunming-Montreal framework.",
+   "Countries asked to revise biodiversity plans, subject to funding.",
+   "Finance deadlock: no consensus on defining developing countries; work deferred to COP18.",
+   "Sources differ on dates: official 19-30 October, closing reported 31 October."
+  ],
+  "present": "Direct follow-up to the GS3 2026 question on the Kunming-Montreal framework and India's targets.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Biodiversity",
+    "CBD",
+    "KMGBF"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Aim and goals of Kunming-Montreal framework; India's commitments",
+    "kind": "direct",
+    "note": "Same framework reviewed at COP17"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "CBD adopted 1992; KMGBF adopted 2022 (from memory).",
+    "KMGBF has 23 targets including 30x30 (from memory)."
+   ],
+   "traps": [
+    "CBD COP is distinct from UNFCCC COP.",
+    "Cartagena Protocol is on biosafety; Nagoya Protocol on ABS (from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Finance gap and equity between North and South.",
+    "Review mechanism and national plans (NBSAPs)."
+   ],
+   "way": [
+    "Mobilise predictable finance incl. Cali Fund.",
+    "Align NBSAPs with national climate plans."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Kunming-Montreal framework was adopted under:",
+    "opts": [
+     "A. UNFCCC",
+     "B. CBD",
+     "C. CITES",
+     "D. Ramsar"
+    ],
+    "ans": "B",
+    "exp": "CBD COP15."
+   },
+   {
+    "q": "COP17 of CBD was held in:",
+    "opts": [
+     "A. Cali",
+     "B. Yerevan",
+     "C. Kunming",
+     "D. Sharm el-Sheikh"
+    ],
+    "ans": "B",
+    "exp": "Yerevan, Armenia, Oct 2026."
+   }
+  ],
+  "angles": [
+   "Biodiversity finance and North-South equity."
+  ],
+  "examples": [
+   "Yerevan Pathway."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "COP17 outcomes",
+    "body": "Carbon Brief and Down To Earth, Oct-Nov 2026: Yerevan Pathway, ~50 decisions, finance deadlock.",
+    "src": "https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan"
+   }
+  ],
+  "src": [
+   {
+    "t": "Carbon Brief: COP17 outcomes",
+    "u": "https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan"
+   },
+   {
+    "t": "Down To Earth: Yerevan Pathway",
+    "u": "https://www.downtoearth.org.in/wildlife-biodiversity/yerevan-pathway-cop17-ends-with-decisions-on-50-agenda-items"
+   }
+  ]
+ },
+ {
+  "id": "1009-nobel-peace-2026",
+  "date": "2026-10-09",
+  "year": 2026,
+  "title": "Nobel Peace Prize 2026 awarded to Navanethem Pillay",
+  "cat": "IR",
+  "age": 0,
+  "label": "Current event (Oct 2026)",
+  "bg": "The Norwegian Nobel Committee announced on 9 October 2026 that the Nobel Peace Prize goes to Navanethem (Navi) Pillay, South African human rights lawyer of Indian-origin, for her efforts to promote peace and international law.",
+  "facts": [
+   "Announced 9 October 2026 (nobelprize.org via search).",
+   "Citation: efforts to promote peace and international law.",
+   "Pillay is a South African jurist; reports note she chaired a UN commission on Israel and the Occupied Palestinian Territory.",
+   "287 candidates, 79 organisations.",
+   "Full details of her career (ICC judge, UN High Commissioner for Human Rights) are from memory."
+  ],
+  "present": "Links to international law, accountability and ICC themes in GS2 and PSIR2.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "International law",
+    "Human rights"
+   ],
+   "psir": [
+    "IR: international law"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Pillay was UN High Commissioner for Human Rights 2008-14 (from memory)."
+   ],
+   "traps": [
+    "Nobel Peace Prize is awarded in Oslo; other Nobels in Stockholm."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of individuals in international law.",
+    "Accountability and politics of the ICC."
+   ],
+   "way": [
+    "Strengthen institutions of international justice."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Nobel Peace Prize is announced by:",
+    "opts": [
+     "A. Swedish Academy",
+     "B. Norwegian Nobel Committee",
+     "C. UN",
+     "D. Royal Society"
+    ],
+    "ans": "B",
+    "exp": "Norwegian Nobel Committee."
+   },
+   {
+    "q": "Nobel Peace Prize 2026 went to:",
+    "opts": [
+     "A. Navi Pillay",
+     "B. Maria Ressa",
+     "C. Abiy Ahmed",
+     "D. Narges Mohammadi"
+    ],
+    "ans": "A",
+    "exp": "Announced 9 Oct 2026."
+   }
+  ],
+  "angles": [
+   "Law and peace."
+  ],
+  "examples": [
+   "Nobel citation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nobel Prize site: Peace 2026",
+    "u": "https://www.nobelprize.org/prizes/peace/2026/summary/"
+   },
+   {
+    "t": "Khaleej Times",
+    "u": "https://www.khaleejtimes.com/world/navanethem-navi-pillay-wins-nobel-peace-prize-2026"
+   }
+  ]
+ }
+]

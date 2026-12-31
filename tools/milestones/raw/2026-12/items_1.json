@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "1209-constituent-assembly-1946",
+  "date": "1946-12-09",
+  "year": 1946,
+  "title": "First sitting of the Constituent Assembly",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The Constituent Assembly, elected indirectly by provincial assemblies under the Cabinet Mission Plan, met in the Central Hall of the Council House (now Samvidhan Sadan) on 9 December 1946. The Muslim League boycotted it.",
+  "facts": [
+   "Sachchidananda Sinha, the oldest member, was interim president; Rajendra Prasad was elected permanent president on 11 December 1946.",
+   "Members were chosen from provinces by indirect election in July-August 1946 under the Cabinet Mission Plan of 16 May 1946.",
+   "Total strength was fixed at 389 (296 British India, 93 princely states); it fell after Partition.",
+   "The Drafting Committee under B.R. Ambedkar was set up on 29 August 1947; the Constitution was adopted on 26 November 1949.",
+   "The Assembly took 2 years 11 months 18 days; it came into force on 26 January 1950."
+  ],
+  "present": "Samvidhan Sadan (the old Parliament) hosts Constitution Day events; 2026 marks 80 years of the Assembly's start. No separate official 80th-anniversary programme for 9 December was found in sources checked.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Making of the Constitution",
+    "Cabinet Mission Plan",
+    "Constituent Assembly composition"
+   ],
+   "psir": [
+    "Indian Constitution: framing"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Difficulty for Constituent Assembly to finish drafting in three years but for experience",
+    "kind": "direct",
+    "note": "Factors behind quick, consensual drafting"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Cripps Mission proposals on Constituent Assembly",
+    "kind": "thematic",
+    "note": "Earlier proposal versus Cabinet Mission scheme"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Objective Resolution of the Constituent Assembly",
+    "kind": "thematic",
+    "note": "Philosophical foundation moved at the Assembly"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Cabinet Mission: federal government, courts, ICS statements",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2015; Cabinet Mission set up the Assembly"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Provisional President of the Constituent Assembly before Rajendra Prasad (Sachchidananda Sinha)",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 2024"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "First meeting 9 Dec 1946; Prasad elected president 11 Dec 1946; Sinha was interim president.",
+    "Assembly was not elected by universal adult franchise; it was elected by provincial legislators.",
+    "Ambedkar chaired the Drafting Committee, not the Assembly."
+   ],
+   "traps": [
+    "Rajendra Prasad was not the first (interim) chairman; Sinha was.",
+    "The Assembly's first sitting predates Independence; Muslim League boycott meant partial representation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Representativeness: indirect election, limited franchise and dominance of Congress versus the claim of a people's document.",
+    "Deliberative quality: 11 sessions, over 2,000 amendments considered, committee system and consensus.",
+    "Legitimacy debate: Constituent Assembly as sovereign body versus creation of the Cabinet Mission Plan."
+   ],
+   "way": [
+    "Use Constituent Assembly debates in judicial and policy arguments on original intent.",
+    "Civic education: popularise the Debates through schools and digital archives."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who was elected permanent President of the Constituent Assembly of India?",
+    "opts": [
+     "Sachchidananda Sinha",
+     "Rajendra Prasad",
+     "B.R. Ambedkar",
+     "J.L. Nehru"
+    ],
+    "ans": "B",
+    "exp": "Sinha was interim president; Prasad was elected permanent president on 11 December 1946."
+   },
+   {
+    "q": "The Constituent Assembly was constituted under the proposals of:",
+    "opts": [
+     "Cripps Mission",
+     "Wavell Plan",
+     "Cabinet Mission",
+     "Simon Commission"
+    ],
+    "ans": "C",
+    "exp": "Cabinet Mission Plan 1946 laid down the scheme."
+   }
+  ],
+  "angles": [
+   "Evaluate the representativeness and legitimacy of the Constituent Assembly.",
+   "How did the Assembly's deliberations shape the Indian federal and rights framework?"
+  ],
+  "examples": [
+   "Debates of the Constituent Assembly are used by the Supreme Court in basic structure and rights cases.",
+   "Constitution Day is observed on 26 November since 2015."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Assembly strength",
+    "body": "389 members originally (296 British India, 93 princely states); about 299 after Partition.",
+    "src": "https://eparlib.nic.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Lok Sabha Secretariat, Constituent Assembly Debates",
+    "u": "https://eparlib.nic.in/"
+   },
+   {
+    "t": "PIB Samvidhan Divas",
+    "u": "https://pib.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "1213-objectives-resolution-1946",
+  "date": "1946-12-13",
+  "year": 1946,
+  "title": "Nehru moves the Objectives Resolution",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 13 December 1946 Jawaharlal Nehru moved the Objectives Resolution in the Constituent Assembly, declaring India an independent sovereign republic with guarantees of justice, equality and freedom. It was adopted unanimously on 22 January 1947 and became the basis of the Preamble.",
+  "facts": [
+   "Moved on 13 December 1946; adopted unanimously on 22 January 1947.",
+   "Resolved to proclaim India an Independent Sovereign Republic with autonomous units and residuary powers vested in them.",
+   "Promised social, economic and political justice; equality of status; safeguards for minorities, backward and tribal areas.",
+   "The word Republic and the concept of popular sovereignty were retained in the Preamble of 1950.",
+   "The words Socialist and Secular were added later by the 42nd Amendment (1976)."
+  ],
+  "present": "The Resolution is the anchor of the Preamble debate, including recent arguments about the words Socialist and Secular added in 1976.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Preamble: sources and philosophy",
+    "Constituent Assembly"
+   ],
+   "psir": [
+    "Indian Constitution: philosophy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Objective Resolution of the Constituent Assembly",
+    "kind": "direct",
+    "note": "Content and significance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Moved by Nehru on 13 Dec 1946; adopted 22 Jan 1947.",
+    "It is the precursor of the Preamble.",
+    "Preamble was adopted by the Assembly after the rest of the Constitution, on 17 Oct 1949."
+   ],
+   "traps": [
+    "Patel did not move it; Nehru did.",
+    "The Resolution did not contain the words Socialist or Secular; 1976 added them."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Philosophical foundation: sovereignty of the people, justice and fraternity.",
+    "Federal design: autonomous units with residuary powers, later altered by the Union-centred scheme.",
+    "Minority and tribal safeguards as a negotiated settlement."
+   ],
+   "way": [
+    "Read Preamble through the Resolution to defend the continuity of constitutional vision.",
+    "Link Resolution with Ambedkar's social democracy argument."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Objectives Resolution was moved in the Constituent Assembly by:",
+    "opts": [
+     "Sardar Patel",
+     "B.R. Ambedkar",
+     "J.L. Nehru",
+     "K.M. Munshi"
+    ],
+    "ans": "C",
+    "exp": "Nehru moved it on 13 December 1946."
+   },
+   {
+    "q": "Which words were added to the Preamble later?",
+    "opts": [
+     "Republic",
+     "Sovereign",
+     "Socialist, Secular, Integrity",
+     "Democratic"
+    ],
+    "ans": "C",
+    "exp": "Added by the 42nd Amendment, 1976."
+   }
+  ],
+  "angles": [
+   "Examine how the Objectives Resolution shaped the Preamble and fundamental features.",
+   "Is the Preamble part of the Constitution? Cite Kesavananda."
+  ],
+  "examples": [
+   "Kesavananda Bharati (1973) held the Preamble part of the Constitution and used it to read basic structure."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Kesavananda Bharati v. State of Kerala (1973)",
+    "body": "Supreme Court held the Preamble part of the Constitution; basic structure cannot be amended.",
+    "src": "https://main.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Constituent Assembly Debates",
+    "u": "https://eparlib.nic.in/"
+   },
+   {
+    "t": "India Code Constitution",
+    "u": "https://www.indiacode.nic.in/"
+   }
+  ]
+ },
+ {
+  "id": "1203-delimitation-132nd-2026",
+  "date": "2026-12-03",
+  "year": 2026,
+  "title": "Parliament passes the 132nd Constitution Amendment and delimitation package",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Current event, December 2026",
+  "bg": "Parliament passed three bills linking one-third women's reservation to a fresh delimitation and a 50 percent increase in House strength. An earlier 131st Amendment package failed in the Lok Sabha in April 2026. The amendment needs ratification by at least half of the states before assent.",
+  "facts": [
+   "Package: Constitution (132nd Amendment) Bill 2026, Delimitation (Second) Bill 2026, Union Territories Laws (Amendment) Second Bill 2026.",
+   "Lok Sabha passed on 1 December 2026 (363 for, 166 against); Rajya Sabha on 3 December (177 for, 65 against), above the two-thirds needed.",
+   "Lok Sabha ceiling rises to 850 (50 percent uniform increase); Rajya Sabha strength is unchanged at 250.",
+   "Women's 33 percent reservation targeted from the 2029 general election; relative state shares are kept until 2051.",
+   "Earlier 131st Amendment Bill failed in April 2026 (298 for, 230 against); the first Delimitation Bill was withdrawn on 30 November 2026."
+  ],
+  "present": "Southern states fear loss of share; the package freezes relative shares to blunt that. Ratification by states, a Delimitation Commission and Census 2027 data still determine the timeline. Sources differ by a day on the Lok Sabha date.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Delimitation and Article 82, 81",
+    "Women's reservation, 106th Amendment",
+    "Federalism and representation"
+   ],
+   "psir": [
+    "Indian Government and Politics: Parliament, federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Population Census-2027 reopened the debate on delimitation",
+    "kind": "direct",
+    "note": "Delimitation aspects"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Number of Delimitation Commissions constituted",
+    "kind": "direct",
+    "note": "Facts about commissions"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Delimitation Commission orders and judicial review",
+    "kind": "direct",
+    "note": "Legal finality of orders"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Women as a class neither a minority nor backward class",
+    "kind": "thematic",
+    "note": "Basis for women's reservation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Delimitation freeze under Articles 81-82 rests on the 1971 Census; extended to 2026 by the 84th Amendment, 2001.",
+    "106th Amendment (Nari Shakti Vandan Adhiniyam, 2023) reserves a third of seats, tied to the first census after commencement.",
+    "Constitutional amendments touching representation of states need ratification by half the states under Article 368(2).",
+    "Delimitation Commission orders have the force of law and cannot be questioned in any court.",
+    "Four Delimitation Commissions have been set up so far: 1952, 1962, 1972 and 2002."
+   ],
+   "traps": [
+    "The 2002 Commission worked on 2001 Census but kept the 1971 seat totals; count is four, not five or six.",
+    "Rajya Sabha seats are not increased; do not confuse with Lok Sabha ceiling."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism: southern states that controlled population fear a penalty; the freeze to 2051 blunts the effect.",
+    "Representation: improvement for women, but the linkage with delimitation delays the reform and raises process questions.",
+    "Democratic process: no all-party consensus, select committee rejection; vote margins thin on constitutional change."
+   ],
+   "way": [
+    "Use an all-party mechanism, a time-bound Delimitation Commission, and states' consultation through the Inter-State Council.",
+    "Consider a formula blending population and development indicators to protect states that stabilised population."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Delimitation Commission orders:",
+    "opts": [
+     "Can be challenged in High Courts",
+     "Have the force of law and cannot be questioned in court",
+     "Need Parliament's approval",
+     "Are advisory"
+    ],
+    "ans": "B",
+    "exp": "As held in Article 329 and Delimitation Act provisions."
+   },
+   {
+    "q": "Lok Sabha ceiling under the 2026 package:",
+    "opts": [
+     "550",
+     "750",
+     "850",
+     "1000"
+    ],
+    "ans": "C",
+    "exp": "50 percent uniform increase gives 850."
+   }
+  ],
+  "angles": [
+   "Critically examine the linkage between women's reservation and delimitation.",
+   "Does delimitation pose a threat to cooperative federalism?"
+  ],
+  "examples": [
+   "Tamil Nadu and Kerala projections in PRS analysis of the earlier Bill show seat losses under a 2011 population base."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "PRS Delimitation Bill 2026 analysis",
+    "body": "States share of seats under 2011 Census; Lok Sabha ceiling 850.",
+    "src": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS Delimitation Bill 2026",
+    "u": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+   },
+   {
+    "t": "Swarajya report on Rajya Sabha vote",
+    "u": "https://swarajyamag.com/news-brief/rajya-sabha-clears-delimitation-package-177-65-opening-way-for-850-seat-lok-sabha-and-womens-quota-by-2029"
+   }
+  ]
+ },
+ {
+  "id": "1203-indo-pak-war-1971",
+  "date": "1971-12-03",
+  "year": 1971,
+  "title": "1971 war and liberation of Bangladesh",
+  "cat": "Security",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Pakistan launched pre-emptive air strikes on Indian airfields on 3 December 1971. India recognised Bangladesh on 6 December, and Pakistan's forces in the east surrendered at Dhaka on 16 December 1971, creating Bangladesh.",
+  "facts": [
+   "Pakistan struck Indian airfields on 3 December 1971 (Operation Chengiz Khan); India entered the war.",
+   "India recognised Bangladesh on 6 December 1971.",
+   "On 16 December Lt Gen A.A.K. Niazi signed the instrument of surrender to Lt Gen J.S. Aurora; about 93,000 prisoners were taken.",
+   "Indo-Soviet Treaty of Peace, Friendship and Cooperation was signed in August 1971; Shimla Agreement followed on 2 July 1972.",
+   "Vijay Diwas (16 December) was observed for the 55th time in 2026."
+  ],
+  "present": "The 55th Vijay Diwas was observed on 16 December 2026 with tributes by the President, Prime Minister and service chiefs. Relations with Bangladesh are strained (Ganga treaty expiry).",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India's neighbourhood",
+    "Bangladesh liberation",
+    "Indo-Soviet treaty"
+   ],
+   "psir": [
+    "India's Foreign Policy: South Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Compulsions that prompted India to play a decisive role in emergence of Bangladesh",
+    "kind": "direct",
+    "note": "Refugee burden, security and humanitarian reasons"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Hydropolitics in Indo-Bangladesh relations",
+    "kind": "thematic",
+    "note": "Water dimension"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "China's footprint in Bangladesh weakens India's leverage",
+    "kind": "thematic",
+    "note": "Current strategic setting"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "War began 3 Dec 1971; surrender 16 Dec 1971; Shimla Agreement 1972 followed.",
+    "India recognised Bangladesh on 6 Dec 1971 before the war ended.",
+    "Indo-Soviet Treaty (Aug 1971) gave India diplomatic cover at the UN Security Council.",
+    "Refugee influx exceeded 9 million into India by the war.",
+    "Operation Searchlight (March 1971) triggered the crisis."
+   ],
+   "traps": [
+    "The treaty with the Soviet Union preceded the war; Shimla came after.",
+    "The surrender was at Dhaka, not Chittagong."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Humanitarian and security grounds for intervention; norm debate on responsibility to protect.",
+    "Strategic: Soviet backing, US-China tilt, Nixon's Task Force 74.",
+    "Legacy: Bangladesh relations, water, border, minorities and ideology."
+   ],
+   "way": [
+    "Rebuild trust through water-sharing deals, connectivity and people-centred diplomacy.",
+    "Use institutionalised dialogue, not episodic summitry."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who signed the Instrument of Surrender for Pakistan in 1971?",
+    "opts": [
+     "Yahya Khan",
+     "A.A.K. Niazi",
+     "Tikka Khan",
+     "Z.A. Bhutto"
+    ],
+    "ans": "B",
+    "exp": "Niazi surrendered to Aurora on 16 December 1971."
+   },
+   {
+    "q": "Shimla Agreement was signed in:",
+    "opts": [
+     "1971",
+     "1972",
+     "1966",
+     "1974"
+    ],
+    "ans": "B",
+    "exp": "2 July 1972."
+   }
+  ],
+  "angles": [
+   "Examine the role of India in the liberation of Bangladesh and its effect on South Asia.",
+   "Assess how the 1971 legacy shapes India-Bangladesh relations today."
+  ],
+  "examples": [
+   "Shimla Agreement: bilateralism and LoC; Bangladesh Liberation War Honour for Indian soldiers."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Prisoners of war",
+    "body": "About 93,000 Pakistani personnel surrendered; largest since 1945.",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350181"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB MoD on Vijay Diwas",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350181"
+   },
+   {
+    "t": "Outlook India on Vijay Diwas 2026",
+    "u": "https://www.outlookindia.com/national/1971-war-victory-forged-through-strategic-brilliance-supreme-sacrifice-army-on-vijay-diwas"
+   }
+  ]
+ },
+ {
+  "id": "1212-ganga-water-treaty-1996",
+  "date": "1996-12-12",
+  "year": 1996,
+  "title": "Ganga Water Sharing Treaty signed (30 years, now lapsed)",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "India and Bangladesh signed a 30-year treaty on 12 December 1996 for sharing Ganga waters at Farakka during the 1 January to 31 May lean season. It has no automatic renewal clause and lapsed on 12 December 2026 without a successor.",
+  "facts": [
+   "Signed on 12 December 1996 by H.D. Deve Gowda and Sheikh Hasina for 30 years.",
+   "Formula is based on 1949-1988 flows: 50:50 at or below 70,000 cusecs; Bangladesh gets 35,000 cusecs between 70,000 and 75,000; India gets 40,000 above 75,000.",
+   "Both sides are guaranteed at least 35,000 cusecs in 11 March-10 May.",
+   "Institutions: Joint Committee, Joint Rivers Commission; there is no third-party arbitration.",
+   "Reports say the treaty lapsed on 12 December 2026 with no formal talks begun."
+  ],
+  "present": "Bangladesh wants about 40,000 cusecs guarantee from February to May and a 1977-style minimum-flow clause; India cites domestic demand and Kolkata port navigability; a one to two year interim extension is floated. Status after 14 December is unconfirmed.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Bangladesh water",
+    "Farakka Barrage",
+    "Transboundary rivers"
+   ],
+   "psir": [
+    "India's Foreign Policy: neighbours; hydropolitics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Impact of hydropolitics on Indo-Bangladesh relations",
+    "kind": "direct",
+    "note": "Ganga, Teesta, treaty issues"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Steps to realise hydro-cooperation between India and Bangladesh",
+    "kind": "direct",
+    "note": "Policy options"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Indus Water Treaty implications",
+    "kind": "thematic",
+    "note": "Comparison of treaty design"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Signed 12 Dec 1996; 30-year term; lean-season sharing at Farakka.",
+    "Farakka Barrage in West Bengal diverts water to Hooghly.",
+    "Teesta sharing deal remains unsigned since 2011.",
+    "Unlike Indus Waters Treaty, no neutral expert or arbitration clause.",
+    "Earlier 1977 agreement had a guaranteed minimum for Bangladesh."
+   ],
+   "traps": [
+    "Ganga Treaty is not the Teesta agreement.",
+    "Bangladesh and Nepal are not signatories to Indus Waters Treaty; do not confuse treaties."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Hydrological: declining dry-season flows, siltation, climate change.",
+    "Federal: West Bengal and Bihar concerns, state consent dynamics.",
+    "Geopolitical: Chinese role in Teesta project, Hasina question, strained ties."
+   ],
+   "way": [
+    "Pursue basin-wide cooperation with real-time data sharing, climate-linked adjustable flows.",
+    "Interim extension while the Joint Technical Committee updates hydrology."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Ganga Water Treaty was signed in:",
+    "opts": [
+     "1977",
+     "1996",
+     "1972",
+     "2011"
+    ],
+    "ans": "B",
+    "exp": "12 December 1996."
+   },
+   {
+    "q": "Which statement is correct?",
+    "opts": [
+     "It has arbitration clause",
+     "It has a 30-year term",
+     "It covers monsoon months",
+     "It was signed by Nehru"
+    ],
+    "ans": "B",
+    "exp": "Thirty-year term, lean season only."
+   }
+  ],
+  "angles": [
+   "Examine the issues in renewing the Ganga treaty and implications for India-Bangladesh ties.",
+   "Is hydro-diplomacy a better lens than sharing formulae?"
+  ],
+  "examples": [
+   "Mahakali treaty with Nepal and Indus Waters Treaty offer comparative design."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Ganga treaty renewal status",
+    "body": "Reports of lapse on 12 Dec 2026 with no formal talks; Bangladesh seeks about 40,000 cusecs.",
+    "src": "https://www.businesstoday.in/india/story/bangladesh-seeks-urgent-ganges-water-talks-with-india-as-1996-treaty-nears-expiry-amid-strained-ties-572617-2026-12-11"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Today on Ganges treaty",
+    "u": "https://www.businesstoday.in/india/story/bangladesh-seeks-urgent-ganges-water-talks-with-india-as-1996-treaty-nears-expiry-amid-strained-ties-572617-2026-12-11"
+   },
+   {
+    "t": "Quint on treaty expiry",
+    "u": "https://www.thequint.com/news/politics/ganga-water-treaty-expiring-bangladesh-water-crisis-ball-in-new-delhi-court"
+   }
+  ]
+ },
+ {
+  "id": "1224-pesa-1996",
+  "date": "1996-12-24",
+  "year": 1996,
+  "title": "Panchayats (Extension to the Scheduled Areas) Act enacted",
+  "cat": "Polity",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "PESA 1996 extended Part IX provisions of the Constitution to Fifth Schedule areas with special powers to gram sabhas, following the Bhuria Committee. It treats the tribal community's customs, resources and conflict resolution as the base of self-governance.",
+  "facts": [
+   "Enacted in 1996 on the Bhuria Committee recommendations (1995).",
+   "Gram sabha is competent over community resources, minor forest produce, land alienation and minor water bodies.",
+   "Applies to Fifth Schedule areas in ten states including Andhra Pradesh, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Maharashtra, Madhya Pradesh, Odisha, Rajasthan and Telangana.",
+   "Standing Committee noted many states still lack PESA rules and related land, forest and mineral laws.",
+   "Standing Committee report on 31 July 2026 found uneven and slow implementation."
+  ],
+  "present": "PESA turned 30 in December 2026; Jharkhand notified rules only recently. Implementation remains weak and conflicts with forest, mining and land laws.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS",
+    "GS1"
+   ],
+   "micro": [
+    "Panchayati Raj",
+    "Scheduled Areas",
+    "Tribal self-rule"
+   ],
+   "psir": [
+    "Indian Government and Politics: local self-government"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Examine provisions of PESA, 1996",
+    "kind": "direct",
+    "note": "Content and gaps"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Objective not identified under PESA",
+    "kind": "direct",
+    "note": "Objectives"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Tribal development policy and socially grounded governance",
+    "kind": "thematic",
+    "note": "Policy context"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Role/power of Gram Sabha in PESA areas",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 2012"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Enacted 24 December 1996; follows Bhuria Committee.",
+    "Applies to Fifth Schedule areas (not Sixth Schedule).",
+    "Part IX, 73rd Amendment, excluded Scheduled Areas under Art 243M until PESA extended it.",
+    "Odisha's draft rules were the last pending in earlier reports.",
+    "Forest Rights Act 2006 supplements PESA."
+   ],
+   "traps": [
+    "PESA does not apply to Sixth Schedule areas of Assam, Meghalaya, Tripura, Mizoram.",
+    "The Act was passed in 1996, not 1992."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cultural: gram sabha as customary institution.",
+    "Resource: minor forest produce, mining consent, land alienation.",
+    "Administrative: state laws dilute gram sabha powers; Governor's role."
+   ],
+   "way": [
+    "Notify rules without dilution; align state forest and mining laws with PESA; build capacity of gram sabhas.",
+    "Monitor through Panchayati Raj ministry dashboards."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "PESA 1996 was recommended by:",
+    "opts": [
+     "Balwant Rai Mehta",
+     "Bhuria Committee",
+     "Ashok Mehta",
+     "Singhvi"
+    ],
+    "ans": "B",
+    "exp": "Bhuria Committee 1995."
+   },
+   {
+    "q": "PESA applies to:",
+    "opts": [
+     "Fifth Schedule areas",
+     "Sixth Schedule areas",
+     "Both",
+     "Neither"
+    ],
+    "ans": "A",
+    "exp": "Fifth Schedule only."
+   }
+  ],
+  "angles": [
+   "Evaluate the success of PESA in empowering tribal self-governance.",
+   "Discuss PESA and FRA together."
+  ],
+  "examples": [
+   "Dongria Kondh gram sabha decision on Niyamgiri (2013) is a landmark use."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Standing Committee on Rural Development and Panchayati Raj, 2026",
+    "body": "Found implementation uneven and slow; report presented 31 July 2026.",
+    "src": "https://www.tribuneindia.com/news/india/pesa-act-implementation-uneven-slow-in-tribal-areas-even-after-30-years-par-panel/"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS Standing Committee report summary",
+    "u": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996"
+   },
+   {
+    "t": "Down To Earth on PESA",
+    "u": "https://www.downtoearth.org.in/governance/three-decades-on-pesa-struggles-to-deliver-tribal-self-governance"
+   }
+  ]
+ },
+ {
+  "id": "1213-parliament-attack-2001",
+  "date": "2001-12-13",
+  "year": 2001,
+  "title": "Attack on Parliament",
+  "cat": "Security",
+  "age": 25,
+  "label": "Silver anniversary",
+  "bg": "Five Jaish-e-Mohammed terrorists attacked the Parliament complex in New Delhi on 13 December 2001. Security personnel killed all five. The attack triggered Operation Parakram, a year-long military standoff, and tougher anti-terror law.",
+  "facts": [
+   "Date: 13 December 2001; five attackers killed; security personnel and a gardener died (sources differ on the exact toll).",
+   "Attributed to Jaish-e-Mohammed and Lashkar-e-Taiba; Afzal Guru was convicted and hanged on 9 February 2013.",
+   "India mobilised troops under Operation Parakram, December 2001 to October 2002.",
+   "Prevention of Terrorism Act (POTA) 2002 was passed in March 2002 and repealed in 2004.",
+   "25th anniversary tribute was held on 13 December 2026; PM Modi reaffirmed resolve against terrorism."
+  ],
+  "present": "The 25th anniversary was marked on 13 December 2026 with tributes from the President, PM and Vice-President.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Terrorism",
+    "Internal security laws",
+    "India-Pakistan relations"
+   ],
+   "psir": [
+    "India's Foreign Policy: Pakistan; terrorism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "UAPA and NIA Act strengthening",
+    "kind": "thematic",
+    "note": "Legal response to terror"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Cross-border terrorism and SAARC",
+    "kind": "thematic",
+    "note": "Pakistan's role"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Terrorism manifestations in India and countermeasures",
+    "kind": "thematic",
+    "note": "Case-based analysis"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "13 Dec 2001; Jaish and Lashkar blamed; Operation Parakram followed.",
+    "POTA 2002 repealed 2004; UAPA amended 2004 to cover terrorism.",
+    "Afzal Guru was hanged 9 Feb 2013.",
+    "Parliament Security Service staff and Delhi Police were the first line.",
+    "India recalled its High Commissioner and cut transport links with Pakistan."
+   ],
+   "traps": [
+    "POTA was repealed in 2004, UAPA remains.",
+    "Operation Parakram was military mobilisation, not a cross-border strike."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal: balance between security laws and civil liberties.",
+    "Diplomatic: coercive diplomacy and nuclear overhang.",
+    "Institutional: security architecture of Parliament and intelligence coordination."
+   ],
+   "way": [
+    "Strengthen intelligence fusion, forensic capability and proportionate legal safeguards.",
+    "Use FATF and multilateral pressure alongside deterrence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Parakram followed:",
+    "opts": [
+     "Kargil war",
+     "Parliament attack",
+     "26/11",
+     "Uri"
+    ],
+    "ans": "B",
+    "exp": "Mobilisation after December 2001."
+   },
+   {
+    "q": "Which law was repealed in 2004?",
+    "opts": [
+     "UAPA",
+     "POTA",
+     "TADA 1987",
+     "NSA"
+    ],
+    "ans": "B",
+    "exp": "POTA 2002 repealed 2004."
+   }
+  ],
+  "angles": [
+   "Examine India's counter-terror legal evolution after 2001.",
+   "Role of deterrence versus diplomacy against cross-border terror."
+  ],
+  "examples": [
+   "Mumbai 2008, Pathankot 2016, Pahalgam 2025 for comparison."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "State v. Navjot Sandhu (2005)",
+    "body": "Supreme Court confirmed convictions in the Parliament attack case.",
+    "src": "https://main.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Telangana Today on 25th anniversary",
+    "u": "https://telanganatoday.com/leaders-pay-homage-to-parliament-attack-martyrs-on-25th-anniversary"
+   },
+   {
+    "t": "AIR News",
+    "u": "https://newsonair.gov.in/nation-pays-tribute-to-martyrs-of-2001-parliament-terror-attack/"
+   }
+  ]
+ },
+ {
+  "id": "1218-42nd-amendment-1976",
+  "date": "1976-12-18",
+  "year": 1976,
+  "title": "42nd Constitutional Amendment receives assent",
+  "cat": "Polity",
+  "age": 50,
+  "label": "Golden anniversary",
+  "bg": "The 42nd Amendment, passed during the Emergency, received presidential assent on 18 December 1976. Often called a mini-Constitution, it added Fundamental Duties, changed the Preamble and curbed judicial review, much of which was undone by the 43rd and 44th Amendments.",
+  "facts": [
+   "Presidential assent on 18 December 1976; provisions came into force from 3 January 1977 (others 1 February 1977).",
+   "Lok Sabha passed it on 2 November 1976 by 366 to 4; Rajya Sabha on 10-11 November.",
+   "Added Socialist, Secular, Integrity to the Preamble and Part IVA Fundamental Duties (Article 51A) on Swaran Singh Committee advice.",
+   "Extended Lok Sabha term to six years, curbed judicial review and added Articles 31C, 323A and 323B.",
+   "43rd and 44th Amendments (1977-78) restored many safeguards."
+  ],
+  "present": "Debates on removing Socialist and Secular from the Preamble and Emergency anniversary politics keep the 1976 Amendment alive.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Constitutional amendments",
+    "Emergency",
+    "Fundamental Duties"
+   ],
+   "psir": [
+    "Indian Constitution: amendments"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Purpose of 42nd Amendment to make economic and social democracy visible",
+    "kind": "direct",
+    "note": "Reasons behind Amendment"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Goal of Fundamental Duties",
+    "kind": "thematic",
+    "note": "Civic responsibility"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Assent 18 Dec 1976; Swaran Singh Committee recommended duties.",
+    "Ten Fundamental Duties originally; 86th Amendment added the eleventh in 2002.",
+    "Minerva Mills (1980) struck down parts of the Amendment.",
+    "Tribunal provisions Articles 323A and 323B.",
+    "Lok Sabha term extended to six years, later reversed by the 44th Amendment."
+   ],
+   "traps": [
+    "Duties were added in 1976 as ten; 11th came with 86th Amendment 2002.",
+    "Assent date differs from passage date (November 1976)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutionalism: executive supremacy over judiciary.",
+    "Rights versus duties debate.",
+    "Federal and social democratic content of the Preamble changes."
+   ],
+   "way": [
+    "Treat constitutional morality and basic structure as a bulwark; review through the Law Commission.",
+    "Teach duties alongside rights."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Fundamental Duties were added by:",
+    "opts": [
+     "24th",
+     "42nd",
+     "44th",
+     "73rd"
+    ],
+    "ans": "B",
+    "exp": "42nd Amendment 1976."
+   },
+   {
+    "q": "Which committee recommended the duties?",
+    "opts": [
+     "Sarkaria",
+     "Swaran Singh",
+     "Balwant Rai",
+     "Bhuria"
+    ],
+    "ans": "B",
+    "exp": "Swaran Singh Committee."
+   }
+  ],
+  "angles": [
+   "Critically analyse the 42nd Amendment and the corrective 44th.",
+   "Do Fundamental Duties need enforcement?"
+  ],
+  "examples": [
+   "Minerva Mills (1980) and Kesavananda Bharati (1973) judgments."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Minerva Mills v. Union of India (1980)",
+    "body": "Struck down amendments that destroyed the balance between fundamental rights and directive principles.",
+    "src": "https://main.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia summary of 42nd Amendment",
+    "u": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India"
+   },
+   {
+    "t": "India Code",
+    "u": "https://www.indiacode.nic.in/"
+   }
+  ]
+ }
+]

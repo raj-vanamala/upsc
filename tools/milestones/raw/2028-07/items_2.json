@@ -1,0 +1,855 @@
+[
+ {
+  "id": "0714-chandrayaan3-2023",
+  "date": "2023-07-14",
+  "year": 2023,
+  "title": "Chandrayaan-3 launch",
+  "cat": "S&T",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "ISRO launched Chandrayaan-3 on 14 July 2023 on LVM3-M4 from Sriharikota. The Vikram lander touched down near the lunar south pole on 23 August 2023, making India the fourth country to soft-land on the Moon.",
+  "facts": [
+   "Launch 14 July 2023; landing 23 August 2023.",
+   "India was the first nation to land near the lunar south pole region.",
+   "The Pragyan rover carried APXS and LIBS payloads (from memory).",
+   "Chandrayaan-2 (2019) lander failed; CH-3 repeated the landing attempt (from memory).",
+   "23 August is observed as National Space Day (from memory)."
+  ],
+  "present": "Gaganyaan, Chandrayaan-4 sample return and the planned space station follow; the space sector was opened to private players in 2020.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology, ISRO missions"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "Unmanned space success but no manned mission",
+    "kind": "thematic",
+    "note": "Space programme"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Launch vehicle LVM3-M4.",
+    "Fourth country to soft-land after USSR, USA, China.",
+    "Landing near the south pole."
+   ],
+   "traps": [
+    "Chandrayaan-3 had a propulsion module, not a full orbiter.",
+    "Mission life was one lunar day (about 14 Earth days)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Technology: autonomy and indigenous capability.",
+    "Strategic: Artemis Accords, commercial space.",
+    "Science: water-ice and regolith."
+   ],
+   "way": [
+    "Scale private participation via IN-SPACe.",
+    "Plan sample-return and human flight."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Chandrayaan-3 landed on the Moon on:",
+    "opts": [
+     "15 Aug 2023",
+     "23 Aug 2023",
+     "14 Jul 2023",
+     "7 Sep 2019"
+    ],
+    "ans": "B",
+    "exp": "Landing on 23 Aug 2023."
+   },
+   {
+    "q": "Launch vehicle for Chandrayaan-3:",
+    "opts": [
+     "PSLV",
+     "GSLV Mk II",
+     "LVM3",
+     "SSLV"
+    ],
+    "ans": "C",
+    "exp": "LVM3-M4."
+   }
+  ],
+  "angles": [
+   "How does India's space programme serve development and strategic aims?",
+   "Commercialisation of space."
+  ],
+  "examples": [
+   "Gaganyaan test flights.",
+   "Aditya-L1 solar mission 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Chandrayaan-3",
+    "u": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+   },
+   {
+    "t": "Space.com: launch",
+    "u": "https://space.com/india-launches-chandrayaan-3-moon-landing-mission"
+   },
+   {
+    "t": "ISRO",
+    "u": "https://www.isro.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "0717-rome-statute-1998",
+  "date": "1998-07-17",
+  "year": 1998,
+  "title": "Rome Statute of the International Criminal Court adopted",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "The UN Diplomatic Conference in Rome adopted the Rome Statute on 17 July 1998 by 120 votes to 7 with 21 abstentions, creating a permanent court for genocide, crimes against humanity, war crimes and aggression. It entered into force on 1 July 2002.",
+  "facts": [
+   "Adopted 17 July 1998 (120-7-21).",
+   "In force 1 July 2002 after 60 ratifications.",
+   "ICC seat is The Hague.",
+   "India is not a party; nor are the US, China and Russia.",
+   "Jurisdiction is complementary to national courts."
+  ],
+  "present": "ICC warrants (for example against Russia's president in 2023) test enforcement; India's reservations about prosecutorial independence and the UNSC role persist.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "International institutions, ICC",
+    "International law"
+   ],
+   "psir": [
+    "International justice"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Structure and functions of ICJ",
+    "kind": "thematic",
+    "note": "Distinct court; compare with ICC"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "ICC is distinct from ICJ.",
+    "Statute entered into force 1 July 2002.",
+    "Crime of aggression activated through the Kampala amendments of 2010."
+   ],
+   "traps": [
+    "ICC is not a UN organ and is separate from the ICJ.",
+    "India has not ratified the Rome Statute."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sovereignty versus accountability.",
+    "Selectivity charges in prosecutions.",
+    "Dependence on state cooperation."
+   ],
+   "way": [
+    "Strengthen cooperation by state parties.",
+    "India to engage on reform without joining."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Rome Statute established:",
+    "opts": [
+     "ICJ",
+     "ICC",
+     "ITLOS",
+     "WTO panel"
+    ],
+    "ans": "B",
+    "exp": "International Criminal Court."
+   },
+   {
+    "q": "Which is a party to the Rome Statute?",
+    "opts": [
+     "India",
+     "USA",
+     "UK",
+     "China"
+    ],
+    "ans": "C",
+    "exp": "UK is a state party."
+   }
+  ],
+  "angles": [
+   "Is the ICC an effective instrument of global justice?",
+   "India's stand on the ICC."
+  ],
+  "examples": [
+   "ICC warrant against Putin (March 2023).",
+   "Complementarity principle."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ICC Rome Statute",
+    "u": "https://www.icc-cpi.int/publications/core-legal-texts/rome-statute-international-criminal-court"
+   },
+   {
+    "t": "UN press release 1998",
+    "u": "https://press.un.org/en/1998/19980720.l2889.html"
+   }
+  ]
+ },
+ {
+  "id": "0717-tehseen-2018",
+  "date": "2018-07-17",
+  "year": 2018,
+  "title": "Tehseen Poonawalla: Supreme Court guidelines against mob lynching",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 17 July 2018 the Supreme Court issued preventive, remedial and punitive directions to curb lynching and cow vigilantism, asking Parliament to consider a separate offence.",
+  "facts": [
+   "Judgment 17 July 2018, (2018) 9 SCC 501.",
+   "Directions: a nodal officer not below SP rank in each district; compensation scheme (from memory).",
+   "Court stressed the state duty under Article 21 (from memory).",
+   "Monitoring of implementation began from August 2018 (from memory).",
+   "The Bharatiya Nyaya Sanhita 2023 made mob lynching a distinct offence (Section 103(2)), in force from 1 July 2024; in 2025 the SC asked the Centre for a status report."
+  ],
+  "present": "Courts treat the directions as binding; incidents persist and BNS provisions have been in force since July 2024.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Law and order, rights",
+    "Mob violence"
+   ],
+   "psir": [
+    "Rule of law"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Judgment date 17 July 2018.",
+    "Court recommended a specific law.",
+    "Nodal officer at district level."
+   ],
+   "traps": [
+    "The judgment did not itself create a statute.",
+    "Guidelines are not limited to cow vigilantism."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rule of law versus vigilantism.",
+    "Misinformation and social media.",
+    "State accountability."
+   ],
+   "way": [
+    "Enforce nodal officer and compensation scheme.",
+    "Public awareness and policing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mob lynching guidelines were issued in:",
+    "opts": [
+     "Tehseen Poonawalla",
+     "Shayara Bano",
+     "Navtej Johar",
+     "Puttaswamy"
+    ],
+    "ans": "A",
+    "exp": "2018 judgment."
+   },
+   {
+    "q": "BNS provision on mob lynching is:",
+    "opts": [
+     "Section 103(2)",
+     "Section 124",
+     "Section 302",
+     "Section 153A"
+    ],
+    "ans": "A",
+    "exp": "BNS 103(2)."
+   }
+  ],
+  "angles": [
+   "Examine state responsibility for mob violence.",
+   "Legal reform needed."
+  ],
+  "examples": [
+   "Pehlu Khan case.",
+   "State compensation schemes."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "SCObserver summary",
+    "u": "https://www.scobserver.in/reports/tehseen-poonawalla-union-of-india-tushar-gandhi-plain-english-summary-of-judgment/"
+   },
+   {
+    "t": "PRS on lynching",
+    "u": "https://prsindia.org/articles-by-prs-team/how-indian-states-can-stop-rampaging-lynch-mobs-350"
+   }
+  ]
+ },
+ {
+  "id": "0717-black-sea-grain-2023",
+  "date": "2023-07-17",
+  "year": 2023,
+  "title": "Russia ends the Black Sea Grain Initiative",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Russia terminated its participation in the UN-Turkey-brokered Black Sea Grain Initiative on 17 July 2023; the deal had been in effect since 22 July 2022 and enabled Ukraine's exports through Black Sea ports.",
+  "facts": [
+   "Initiative took effect 22 July 2022, renewed several times.",
+   "About 32.9 million tonnes of products had been exported by 16 July 2023.",
+   "Brokered by the UN and Turkey; Joint Coordination Centre in Istanbul.",
+   "Russia said its own export demands (fertilisers, banking access) were unmet.",
+   "Food and fertiliser prices rose after the collapse."
+  ],
+  "present": "Food security, wheat prices and India's grain export policy are tied to the Black Sea; the Russia-Ukraine war persists.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Food security",
+    "Russia-Ukraine war effects"
+   ],
+   "psir": [
+    "Russia-Ukraine conflict"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS1",
+    "theme": "Climate change and food security in tropical countries",
+    "kind": "thematic",
+    "note": "Food security link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Initiative started 22 July 2022.",
+    "Russia ended it 17 July 2023.",
+    "Istanbul Joint Coordination Centre."
+   ],
+   "traps": [
+    "It was not a UN Security Council resolution.",
+    "Brokered by the UN and Turkey, not NATO."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Food as a weapon.",
+    "Global South vulnerability.",
+    "India's wheat export ban 2022."
+   ],
+   "way": [
+    "Diversify supply routes.",
+    "Strengthen food reserves."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Black Sea Grain Initiative was brokered by:",
+    "opts": [
+     "UN and Turkey",
+     "NATO and EU",
+     "BRICS",
+     "WTO"
+    ],
+    "ans": "A",
+    "exp": "UN and Turkey."
+   },
+   {
+    "q": "It started in:",
+    "opts": [
+     "2021",
+     "2022",
+     "2023",
+     "2020"
+    ],
+    "ans": "B",
+    "exp": "22 July 2022."
+   }
+  ],
+  "angles": [
+   "Impact of the Ukraine war on global food security.",
+   "India's role."
+  ],
+  "examples": [
+   "India's 2022 wheat export ban.",
+   "FAO food price index."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NPR",
+    "u": "https://www.npr.org/2023/07/17/1188048725/ukraine-russia-grain-deal-putin"
+   },
+   {
+    "t": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2023/7/17/russia-ukraine-black-sea-grain-deal-all-you-need-to-know"
+   }
+  ]
+ },
+ {
+  "id": "0722-trust-vote-2008",
+  "date": "2008-07-22",
+  "year": 2008,
+  "title": "UPA wins confidence vote over the Indo-US nuclear deal",
+  "cat": "Polity",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "After the Left parties withdrew support over the Indo-US civil nuclear agreement, Manmohan Singh's government faced a confidence vote in the Lok Sabha on 22 July 2008 and won narrowly, amid cash-for-votes allegations.",
+  "facts": [
+   "Vote on 22 July 2008; the government won 275 to 256 with 10 abstentions (needed 272).",
+   "Left parties withdrew support on 8 July 2008 (from memory; sources confirm only that the vote was called two days later).",
+   "The IAEA safeguards agreement and NSG waiver (September 2008) followed (from memory).",
+   "The 123 Agreement was signed on 10 October 2008 (from memory).",
+   "A joint parliamentary committee reported on 15 December 2008, finding no evidence against Amar Singh or Ahmed Patel."
+  ],
+  "present": "The deal reshaped India's nuclear status and strategic ties with the US; coalition politics and the anti-defection law remain relevant.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Coalition politics; Indo-US relations"
+   ],
+   "psir": [
+    "India-US strategic partnership"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Indo-US strategic partnership implications",
+    "kind": "thematic",
+    "note": "Strategic ties"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Confidence vote 22 July 2008.",
+    "NSG waiver September 2008.",
+    "123 Agreement signed October 2008."
+   ],
+   "traps": [
+    "It was a confidence motion moved by the government, not a no-confidence motion.",
+    "NSG waiver is not NSG membership."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Coalition management.",
+    "Parliamentary ethics.",
+    "Nuclear diplomacy."
+   ],
+   "way": [
+    "Strengthen anti-defection enforcement.",
+    "Seek NSG membership."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Left withdrew support to UPA-I in 2008 over:",
+    "opts": [
+     "Nuclear deal",
+     "Telecom",
+     "SEZ",
+     "RTI"
+    ],
+    "ans": "A",
+    "exp": "Indo-US civil nuclear agreement."
+   },
+   {
+    "q": "A 123 Agreement is made under the:",
+    "opts": [
+     "US Atomic Energy Act",
+     "NPT",
+     "IAEA Statute",
+     "CTBT"
+    ],
+    "ans": "A",
+    "exp": "Section 123 of the US Atomic Energy Act."
+   }
+  ],
+  "angles": [
+   "Impact of the nuclear deal on India's foreign policy.",
+   "Coalition politics and stability."
+  ],
+  "examples": [
+   "Cash-for-votes parliamentary probe 2008.",
+   "NSG waiver."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 2008 vote of confidence",
+    "u": "https://en.wikipedia.org/wiki/2008_vote_of_confidence_in_the_Manmohan_Singh_ministry"
+   },
+   {
+    "t": "Britannica: Manmohan Singh",
+    "u": "https://www.britannica.com/biography/Manmohan-Singh"
+   }
+  ]
+ },
+ {
+  "id": "0723-black-july-1983",
+  "date": "1983-07-23",
+  "year": 1983,
+  "title": "Black July anti-Tamil violence in Sri Lanka",
+  "cat": "IR",
+  "age": 45,
+  "label": "45th anniversary",
+  "bg": "Anti-Tamil riots began on 23-24 July 1983 after the killing of 13 soldiers in Jaffna, escalating into the Sri Lankan civil war. India became a mediator and the 1987 Indo-Sri Lanka Accord followed.",
+  "facts": [
+   "Thirteen soldiers were killed on 23 July 1983; anti-Tamil violence followed from 24 July.",
+   "Death toll is disputed (official figures in the hundreds, other estimates around 3,000); many thousands displaced.",
+   "The civil war lasted until 2009 (from memory).",
+   "Indo-Lanka Accord signed 29 July 1987 by Rajiv Gandhi and J.R. Jayewardene; the 13th Amendment to Sri Lanka's constitution followed (from memory).",
+   "IPKF operated 1987-90 (from memory)."
+  ],
+  "present": "Tamil devolution under the 13th Amendment, fishermen issues and Chinese presence continue to shape India-Sri Lanka ties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and neighbours: Sri Lanka"
+   ],
+   "psir": [
+    "India's neighbourhood policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "India's role in the Sri Lanka crisis",
+    "kind": "thematic",
+    "note": "India-Sri Lanka ties"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Domestic factors in India-Sri Lanka foreign policy",
+    "kind": "direct",
+    "note": "Tamil Nadu factor"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India-Sri Lanka relations and China",
+    "kind": "thematic",
+    "note": "Strains"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Black July: 23 July 1983.",
+    "Indo-Lanka Accord July 1987.",
+    "War ended 2009."
+   ],
+   "traps": [
+    "13th Amendment refers to Sri Lanka's constitution, not India's.",
+    "IPKF is distinct from UN peacekeeping."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ethnic conflict and refugees.",
+    "India's domestic Tamil politics.",
+    "Devolution and reconciliation."
+   ],
+   "way": [
+    "Support reconciliation.",
+    "Secure fishermen and trade ties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Indo-Lanka Accord was signed in:",
+    "opts": [
+     "1983",
+     "1987",
+     "1991",
+     "2009"
+    ],
+    "ans": "B",
+    "exp": "29 July 1987."
+   },
+   {
+    "q": "IPKF was deployed in:",
+    "opts": [
+     "Sri Lanka",
+     "Maldives",
+     "Nepal",
+     "Bhutan"
+    ],
+    "ans": "A",
+    "exp": "1987-90."
+   }
+  ],
+  "angles": [
+   "Examine India's role in the Sri Lankan ethnic conflict.",
+   "Reconciliation in Sri Lanka."
+  ],
+  "examples": [
+   "Katchatheevu issue.",
+   "Colombo port."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Black July",
+    "u": "https://en.wikipedia.org/wiki/Black_July"
+   },
+   {
+    "t": "Wikipedia: Indo-Sri Lanka Accord",
+    "u": "https://www.wikipedia.com/wiki/Indo-Lanka_accord"
+   },
+   {
+    "t": "Britannica: Sri Lankan Civil War",
+    "u": "https://www.britannica.com/topic/Sri-Lankan-Civil-War"
+   }
+  ]
+ },
+ {
+  "id": "0725-louise-brown-1978",
+  "date": "1978-07-25",
+  "year": 1978,
+  "title": "Birth of Louise Brown, first IVF baby",
+  "cat": "S&T",
+  "age": 50,
+  "label": "Golden Jubilee",
+  "bg": "Louise Brown, the first baby conceived through in-vitro fertilisation, was born in England on 25 July 1978 after work by Patrick Steptoe and Robert Edwards. Durga, claimed as India's first IVF baby, followed on 3 October 1978 in Kolkata under Subhash Mukhopadhyay (claim disputed).",
+  "facts": [
+   "Born 25 July 1978 in Oldham, England.",
+   "Robert Edwards received the 2010 Nobel Prize in Physiology or Medicine (from memory).",
+   "Durga (Kanupriya Agarwal) was born 3 October 1978 in Kolkata, claimed as India's first IVF baby by Subhash Mukhopadhyay; the government inquiry rejected his work and the officially recognised first is Harsha (1986).",
+   "India regulates ART via the ART (Regulation) Act 2021 (from memory).",
+   "Surrogacy is regulated by the Surrogacy (Regulation) Act 2021 (from memory)."
+  ],
+  "present": "ART and surrogacy laws and the ethics of reproductive technologies stay in policy debates.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS4",
+    "GS1"
+   ],
+   "micro": [
+    "Biotechnology and ethics"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Louise Brown born 1978.",
+    "Nobel 2010 to Edwards.",
+    "ART Act 2021."
+   ],
+   "traps": [
+    "Steptoe died before the Nobel; it is not awarded posthumously.",
+    "IVF is not the same as surrogacy."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ethics of embryo handling.",
+    "Access and affordability.",
+    "Regulation."
+   ],
+   "way": [
+    "Enforce ART Act registries.",
+    "Public awareness."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nobel for IVF went to:",
+    "opts": [
+     "Edwards",
+     "Steptoe",
+     "Crick",
+     "Sanger"
+    ],
+    "ans": "A",
+    "exp": "Robert Edwards 2010."
+   },
+   {
+    "q": "India's first IVF baby was born in:",
+    "opts": [
+     "1978",
+     "1988",
+     "1998",
+     "2008"
+    ],
+    "ans": "A",
+    "exp": "3 Oct 1978."
+   }
+  ],
+  "angles": [
+   "Bioethics of ART.",
+   "Regulation of surrogacy."
+  ],
+  "examples": [
+   "Dr Subhash Mukhopadhyay's work in Kolkata.",
+   "ART Act 2021."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Guinness: Louise Brown",
+    "u": "https://www.guinnessworldrecords.com/news/2024/7/worlds-first-test-tube-baby-louise-brown-celebrates-46th-birthday"
+   },
+   {
+    "t": "ThePrint: Subhas Mukherjee",
+    "u": "https://theprint.in/theprint-profile/subhas-mukherjee-pioneered-ivf-in-india-but-the-government-refuted-his-work/1632147"
+   },
+   {
+    "t": "Nobel Prize 2010",
+    "u": "https://www.nobelprize.org/prizes/medicine/2010/summary/"
+   }
+  ]
+ },
+ {
+  "id": "0727-korean-armistice-1953",
+  "date": "1953-07-27",
+  "year": 1953,
+  "title": "Korean War Armistice Agreement",
+  "cat": "IR",
+  "age": 75,
+  "label": "75th anniversary",
+  "bg": "The armistice signed at Panmunjom on 27 July 1953 halted fighting in the Korean War, establishing the DMZ. India chaired the Neutral Nations Repatriation Commission and sent a Custodian Force Indian (CFI) commanded by Maj Gen S.P.P. Thorat; Lt Gen K.S. Thimayya chaired the NNRC.",
+  "facts": [
+   "Signed 27 July 1953.",
+   "The armistice created the DMZ near the 38th parallel (from memory).",
+   "India chaired the NNRC (Lt Gen K.S. Thimayya) and supplied the Custodian Force India under Maj Gen S.P.P. Thorat; it returned in February 1954 with 88 prisoners who refused repatriation (IDSA).",
+   "No peace treaty has been signed (from memory).",
+   "India sent the 60 Parachute Field Ambulance to Korea (from memory)."
+  ],
+  "present": "The Korean peninsula remains a flashpoint; India's neutrality role is cited as an example of non-alignment.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS1"
+   ],
+   "micro": [
+    "Cold War; Korean War; India's role"
+   ],
+   "psir": [
+    "Cold War; NAM"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Trump-Kim Singapore Summit and denuclearisation",
+    "kind": "thematic",
+    "note": "Peninsula"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "North Korea nuclear threat and American hegemony",
+    "kind": "thematic",
+    "note": "Peninsula"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Armistice 27 July 1953.",
+    "No peace treaty.",
+    "India chaired the NNRC."
+   ],
+   "traps": [
+    "An armistice is not a peace treaty.",
+    "India sent medical units, not combat troops."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War proxy conflict.",
+    "India's mediation.",
+    "Nuclear North Korea."
+   ],
+   "way": [
+    "Revive dialogue.",
+    "Support denuclearisation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Korean Armistice was signed at:",
+    "opts": [
+     "Panmunjom",
+     "Seoul",
+     "Geneva",
+     "Pyongyang"
+    ],
+    "ans": "A",
+    "exp": "Panmunjom."
+   },
+   {
+    "q": "India chaired the:",
+    "opts": [
+     "NNRC",
+     "NATO",
+     "SEATO",
+     "CENTO"
+    ],
+    "ans": "A",
+    "exp": "Neutral Nations Repatriation Commission."
+   }
+  ],
+  "angles": [
+   "India's role in the Korean War.",
+   "Is NAM relevant?"
+  ],
+  "examples": [
+   "Thimayya as Custodian Force chairman.",
+   "Singapore Summit 2018."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "IDSA: India's forgotten role in the Korean Armistice",
+    "u": "https://idsa.in/?p=94878"
+   },
+   {
+    "t": "Britannica: Korean War",
+    "u": "https://www.britannica.com/event/Korean-War"
+   }
+  ]
+ }
+]

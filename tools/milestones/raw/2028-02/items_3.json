@@ -1,0 +1,806 @@
+[
+ {
+  "id": "0216-lok-sabha-elections-1998",
+  "date": "1998-02-16",
+  "year": 1998,
+  "title": "12th Lok Sabha elections (16, 22, 28 February 1998)",
+  "cat": "Polity",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "After the fall of the United Front government, polls were held on 16, 22 and 28 February 1998. BJP won 182 seats; Vajpayee formed a coalition government in March 1998 which lost a confidence vote on 17 April 1999 after AIADMK withdrew support.",
+  "facts": [
+   "Polling on 16, 22 and 28 February 1998.",
+   "BJP emerged as largest party with 182 seats; NDA about 252 seats.",
+   "Vajpayee sworn in as PM in March 1998 (19 March, from memory).",
+   "Pokhran-II tests on 11 and 13 May 1998 (from memory).",
+   "Government fell on 17 April 1999; fresh elections held in 1999 (13th Lok Sabha)."
+  ],
+  "present": "Coalition politics debates recur after the 2024 mandate.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Coalition governments"
+   ],
+   "psir": [
+    "Indian Govt: party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "One-party dominant to one-party led coalition",
+    "kind": "thematic",
+    "note": "Party system"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "From dominant party to coalition politics",
+    "kind": "thematic",
+    "note": "Party system"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India's shift on nuclear weapons in 1998",
+    "kind": "thematic",
+    "note": "Pokhran-II"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "President's role in coalition and minority government",
+    "kind": "thematic",
+    "note": "President"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "12th Lok Sabha 1998.",
+    "Pokhran-II 11 and 13 May 1998."
+   ],
+   "traps": [
+    "Vajpayee had a 13-day government in 1996."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Coalition dharma.",
+    "Anti-defection.",
+    "Stability."
+   ],
+   "way": [
+    "Constructive vote of no confidence debate."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Vajpayee's government fell in 1999 by",
+    "opts": [
+     "one vote",
+     "two votes",
+     "ten votes",
+     "dissolution"
+    ],
+    "ans": "A",
+    "exp": "April 1999."
+   },
+   {
+    "q": "Pokhran-II took place in",
+    "opts": [
+     "1974",
+     "1998",
+     "1999",
+     "2003"
+    ],
+    "ans": "B",
+    "exp": "May 1998."
+   }
+  ],
+  "angles": [
+   "Coalition politics and governance since 1989."
+  ],
+  "examples": [
+   "NDA 1998.",
+   "UPA 2004."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "1998 Indian general election (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/1998_Indian_general_election"
+   },
+   {
+    "t": "ECI",
+    "u": "https://eci.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0201-columbia-disaster-2003",
+  "date": "2003-02-01",
+  "year": 2003,
+  "title": "Space Shuttle Columbia disaster",
+  "cat": "S&T",
+  "age": 25,
+  "label": "Silver jubilee",
+  "bg": "STS-107 broke up on re-entry on 1 February 2003, killing seven including Indian-born Kalpana Chawla. Foam strike damage to the wing was the cause; the shuttle programme ended in 2011.",
+  "facts": [
+   "Disintegrated over Texas on 1 February 2003.",
+   "Crew of seven included Kalpana Chawla.",
+   "Columbia Accident Investigation Board found foam debris damaged the wing.",
+   "Shuttle programme retired 2011.",
+   "ISRO's Metsat was renamed Kalpana-1 in 2003."
+  ],
+  "present": "Safety lessons relevant to Gaganyaan.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Space programme"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "India's space station plan",
+    "kind": "thematic",
+    "note": "Human spaceflight"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Private entities in space programme",
+    "kind": "thematic",
+    "note": "Space sector"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kalpana-1 = Metsat.",
+    "Columbia 2003."
+   ],
+   "traps": [
+    "Challenger was 1986."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Safety culture.",
+    "Human spaceflight."
+   ],
+   "way": [
+    "Independent safety review."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Columbia disaster occurred in",
+    "opts": [
+     "1986",
+     "2003",
+     "2011",
+     "1999"
+    ],
+    "ans": "B",
+    "exp": "2003."
+   },
+   {
+    "q": "Metsat renamed Kalpana-1 after",
+    "opts": [
+     "Chawla",
+     "Sarabhai",
+     "Bhabha",
+     "Rao"
+    ],
+    "ans": "A",
+    "exp": "Kalpana Chawla."
+   }
+  ],
+  "angles": [
+   "Risk in human spaceflight."
+  ],
+  "examples": [
+   "Gaganyaan.",
+   "Challenger 1986."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NASA",
+    "u": "https://www.nasa.gov/columbia"
+   }
+  ]
+ },
+ {
+  "id": "0205-iraq-powell-unsc-2003",
+  "date": "2003-02-05",
+  "year": 2003,
+  "title": "Powell's UN Security Council speech and the road to the Iraq war",
+  "cat": "IR",
+  "age": 25,
+  "label": "Silver jubilee",
+  "bg": "On 5 February 2003 US Secretary of State Colin Powell presented evidence of Iraqi WMD to the UNSC. Global protests on 15 February followed; the US-led invasion began on 20 March without a new UNSC authorisation.",
+  "facts": [
+   "Speech 5 February 2003; claims later found unsupported.",
+   "UNSCR 1441 (November 2002) offered Iraq a final chance.",
+   "Millions protested worldwide on 15 February 2003.",
+   "Invasion began 20 March 2003.",
+   "India declined to send troops; Parliament passed a resolution deploring the invasion."
+  ],
+  "present": "Pre-emptive force and UNSC legitimacy remain live.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UNSC",
+    "US unilateralism"
+   ],
+   "psir": [
+    "IR: UN"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "India's UNSC permanent seat",
+    "kind": "thematic",
+    "note": "UNSC"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "UNSC impediments for India",
+    "kind": "thematic",
+    "note": "UNSC"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Resolution 1441.",
+    "Invasion March 2003."
+   ],
+   "traps": [
+    "No WMD found."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legality.",
+    "Multilateralism.",
+    "West Asia aftermath."
+   ],
+   "way": [
+    "UN reform."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Invasion of Iraq began in",
+    "opts": [
+     "2001",
+     "2003",
+     "2005",
+     "1991"
+    ],
+    "ans": "B",
+    "exp": "March 2003."
+   },
+   {
+    "q": "UNSCR 1441 concerned",
+    "opts": [
+     "Iraq",
+     "Iran",
+     "Libya",
+     "Syria"
+    ],
+    "ans": "A",
+    "exp": "Iraq disarmament."
+   }
+  ],
+  "angles": [
+   "Pre-emptive war and international law."
+  ],
+  "examples": [
+   "Chilcot Report 2016.",
+   "Libya 2011."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN Security Council",
+    "u": "https://www.un.org/securitycouncil"
+   }
+  ]
+ },
+ {
+  "id": "0217-kosovo-independence-2008",
+  "date": "2008-02-17",
+  "year": 2008,
+  "title": "Kosovo declares independence",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "Kosovo declared independence from Serbia on 17 February 2008. The ICJ advisory opinion of 22 July 2010 held that the declaration did not violate international law. India does not recognise Kosovo.",
+  "facts": [
+   "Declared 17 February 2008.",
+   "UNSCR 1244 (1999) put Kosovo under UN administration.",
+   "ICJ advisory opinion 22 July 2010.",
+   "Serbia, Russia, China and India do not recognise it (India: confirmed on Wikipedia).",
+   "Recognised by about 111 states per Wikipedia (counts vary)."
+  ],
+  "present": "Self-determination debates linked to Crimea and Kashmir.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Self-determination"
+   ],
+   "psir": [
+    "IR: sovereignty"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Kosovo 2008.",
+    "ICJ 2010."
+   ],
+   "traps": [
+    "India has not recognised."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sovereignty.",
+    "Secession."
+   ],
+   "way": [
+    "Negotiated settlement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Kosovo declared independence in",
+    "opts": [
+     "2008",
+     "1999",
+     "2014",
+     "2004"
+    ],
+    "ans": "A",
+    "exp": "2008."
+   },
+   {
+    "q": "Kosovo opinion was given by",
+    "opts": [
+     "ICJ",
+     "ICC",
+     "PCA",
+     "WTO"
+    ],
+    "ans": "A",
+    "exp": "ICJ."
+   }
+  ],
+  "angles": [
+   "Secession and territorial integrity."
+  ],
+  "examples": [
+   "Crimea 2014.",
+   "South Sudan 2011."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ICJ Kosovo",
+    "u": "https://www.icj-cij.org/case/141"
+   }
+  ]
+ },
+ {
+  "id": "0229-farm-loan-waiver-2008",
+  "date": "2008-02-29",
+  "year": 2008,
+  "title": "Agricultural Debt Waiver and Debt Relief Scheme announced",
+  "cat": "Economy",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "In Budget 2008-09 on 29 February 2008 Finance Minister P. Chidambaram announced a Rs 60,000 crore package: complete waiver for small and marginal farmers (up to 2 hectares), one-time settlement for others. CAG later found over Rs 52,000 crore waived for about 3.45 crore farmers.",
+  "facts": [
+   "Announced 29 February 2008 in Budget 2008-09; estimate Rs 60,000 crore (about Rs 50,000 crore waiver, Rs 10,000 crore one-time settlement).",
+   "Scheme: Agricultural Debt Waiver and Debt Relief Scheme (ADWDRS) 2008; implementation by 30 June 2008.",
+   "Marginal and small farmers (up to 2 ha): full waiver of eligible amount; others: 25% one-time relief if they paid 75%.",
+   "CAG Report No. 3 of 2013: 8.5% of 80,299 accounts sampled were ineligible; 34.28% lacked proof of certificates.",
+   "States such as UP (2017) later announced their own waivers (from memory)."
+  ],
+  "present": "Loan waivers remain a recurring electoral promise.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Agricultural finance"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "ADWDRS 2008."
+   ],
+   "traps": [
+    "Not same as Kisan Credit Card."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Moral hazard.",
+    "Fiscal cost.",
+    "Credit culture."
+   ],
+   "way": [
+    "Income support and crop insurance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "ADWDRS was announced in",
+    "opts": [
+     "2008",
+     "2004",
+     "2012",
+     "2017"
+    ],
+    "ans": "A",
+    "exp": "Budget 2008."
+   },
+   {
+    "q": "Full waiver covered farmers up to",
+    "opts": [
+     "2 ha",
+     "5 ha",
+     "1 ha",
+     "10 ha"
+    ],
+    "ans": "A",
+    "exp": "Marginal and small."
+   }
+  ],
+  "angles": [
+   "Are loan waivers desirable?"
+  ],
+  "examples": [
+   "PM-KISAN.",
+   "UP waiver 2017."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "CAG Performance Audit of ADWDRS (Report 3 of 2013)",
+    "body": "CAG, 2013: 90,576 accounts test-checked in 25 states; 8.5% of 80,299 waived/relieved accounts ineligible; 13.46% of eligible-check accounts wrongly excluded; Rs 164.60 crore reimbursed irregularly to a private bank for MFI loans; Government accepted 97.52% of findings on re-verification.",
+    "src": "https://cag.gov.in/uploads/journal/august-2015/farm-loan-waiver-scheme.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "Budget 2008-09 highlights (domain-b)",
+    "u": "https://www.domain-b.com/economy/budget/union_budget_2008/budget_hlgt/20080229_farmers.html"
+   },
+   {
+    "t": "RBI press release on ADWDRS",
+    "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=18341"
+   },
+   {
+    "t": "CAG journal summary",
+    "u": "https://cag.gov.in/uploads/journal/august-2015/farm-loan-waiver-scheme.html"
+   }
+  ]
+ },
+ {
+  "id": "0209-afzal-guru-2013",
+  "date": "2013-02-09",
+  "year": 2013,
+  "title": "Afzal Guru executed",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "Afzal Guru, convicted in the 13 December 2001 Parliament attack case, was hanged on 9 February 2013 after the President rejected his mercy petition. It revived debate on capital punishment and mercy petitions.",
+  "facts": [
+   "Hanged 9 February 2013 at 8 am at Tihar Jail, Delhi; buried within the jail; mercy petition rejected by the President on 3 February 2013.",
+   "Bachan Singh (1980) laid down the rarest-of-rare doctrine (from memory).",
+   "Shatrughan Chauhan (2014) held undue delay in deciding mercy petitions can commute a death sentence (from memory).",
+   "Law Commission 262nd Report (2015) recommended abolishing the death penalty except for terrorism (from memory).",
+   "Article 72 governs presidential pardon; Article 161 the Governor."
+  ],
+  "present": "Death penalty and mercy jurisprudence continue.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "GS3"
+   ],
+   "micro": [
+    "Death penalty",
+    "Article 72"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Art 72.",
+    "Bachan Singh 1980."
+   ],
+   "traps": [
+    "Governor pardon under Art 161."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Retribution vs reform.",
+    "Delay.",
+    "Fair trial."
+   ],
+   "way": [
+    "Time limits for mercy petitions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Rarest of rare doctrine arose in",
+    "opts": [
+     "Bachan Singh",
+     "Mithu",
+     "Maneka",
+     "Kesavananda"
+    ],
+    "ans": "A",
+    "exp": "1980."
+   },
+   {
+    "q": "Art 72 empowers",
+    "opts": [
+     "President",
+     "Governor",
+     "PM",
+     "CJI"
+    ],
+    "ans": "A",
+    "exp": "Pardon."
+   }
+  ],
+  "angles": [
+   "Death penalty debate."
+  ],
+  "examples": [
+   "Kasab 2012.",
+   "Yakub Memon 2015."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Afzal Guru (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Afzal_Guru"
+   },
+   {
+    "t": "Law Commission 262nd report",
+    "u": "https://lawcommissionofindia.nic.in/reports/Report262.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0214-pnb-fraud-2018",
+  "date": "2018-02-14",
+  "year": 2018,
+  "title": "PNB fraud revealed (Nirav Modi case)",
+  "cat": "Economy",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 14 February 2018 Punjab National Bank disclosed fraudulent Letters of Undertaking worth over Rs 11,000 crore at a Mumbai branch, linked to Nirav Modi and Mehul Choksi.",
+  "facts": [
+   "Disclosed 14 February 2018 (from memory); CBI case followed in February 2018.",
+   "Fraud used fake LoUs through SWIFT.",
+   "RBI stopped LoUs and LoCs for trade credit in March 2018.",
+   "Fugitive Economic Offenders Act 2018 enacted.",
+   "UK court allowed extradition (25 Feb 2021); Home Secretary signed order (15 Apr 2021); High Court refused appeal (23 Jun 2021); UK Supreme Court permission refused (Dec 2022); asylum plea reported pending."
+  ],
+  "present": "Bank fraud and extradition follow-up continue.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Banking",
+    "NPA"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "FEOA 2018.",
+    "LoU banned."
+   ],
+   "traps": [
+    "Not same as NPA."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Governance.",
+    "Audit.",
+    "Extradition."
+   ],
+   "way": [
+    "Core banking and SWIFT integration."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "FEOA enacted in",
+    "opts": [
+     "2018",
+     "2015",
+     "2020",
+     "2013"
+    ],
+    "ans": "A",
+    "exp": "2018."
+   },
+   {
+    "q": "LoU stands for",
+    "opts": [
+     "Letter of Undertaking",
+     "Loan of Usage",
+     "Letter of Use",
+     "Loan Utility"
+    ],
+    "ans": "A",
+    "exp": "LoU."
+   }
+  ],
+  "angles": [
+   "PSB governance after PNB."
+  ],
+  "examples": [
+   "Vijay Mallya.",
+   "IL&FS."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nirav Modi",
+    "u": "https://en.wikipedia.org/wiki/Nirav_Modi"
+   }
+  ]
+ },
+ {
+  "id": "0216-cauvery-verdict-2018",
+  "date": "2018-02-16",
+  "year": 2018,
+  "title": "Supreme Court Cauvery verdict",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 16 February 2018 the Supreme Court modified the 2007 Cauvery Tribunal award, increasing Karnataka's share by 14.75 TMC ft and reducing Tamil Nadu's, and held rivers are national assets.",
+  "facts": [
+   "Verdict 16 February 2018 (State of Karnataka v State of Tamil Nadu), bench of CJI Dipak Misra, Amitava Roy and A. M. Khanwilkar.",
+   "Tribunal award was dated 5 February 2007.",
+   "Karnataka got an additional 14.75 TMC ft (10 TMC for groundwater in Tamil Nadu, 4.75 for Bengaluru drinking water); total 284.75 TMC ft (from memory arithmetic: 270 + 14.75).",
+   "Court declined to disturb Kerala (30) and Puducherry (7) shares.",
+   "Cauvery Water Management Authority formed in June 2018 (from memory)."
+  ],
+  "present": "Mekedatu dam remains contested.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Inter-State water disputes"
+   ],
+   "psir": [
+    "Federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Mechanisms for inter-State water disputes",
+    "kind": "thematic",
+    "note": "Disputes"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "Causes of inter-State water disputes",
+    "kind": "thematic",
+    "note": "Disputes"
+   },
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Cauvery river",
+    "kind": "thematic",
+    "note": "Geography"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Art 262.",
+    "ISRWD Act 1956."
+   ],
+   "traps": [
+    "Water is a State subject."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism.",
+    "Equity."
+   ],
+   "way": [
+    "River basin authority."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 262 deals with",
+    "opts": [
+     "inter-State water disputes",
+     "Finance Commission",
+     "Zonal councils",
+     "GST"
+    ],
+    "ans": "A",
+    "exp": "Water disputes."
+   },
+   {
+    "q": "Cauvery Water Management Authority was set up in",
+    "opts": [
+     "2018",
+     "2007",
+     "1990",
+     "2012"
+    ],
+    "ans": "A",
+    "exp": "2018."
+   }
+  ],
+  "angles": [
+   "Resolving inter-State water disputes."
+  ],
+  "examples": [
+   "Krishna tribunal.",
+   "Mahadayi."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "SCC Online on the verdict",
+    "u": "https://www.scconline.com/blog/?p=190124"
+   },
+   {
+    "t": "India Environment Portal: judgment record",
+    "u": "https://indiaenvironmentportal.org.in/in-court/judgement-of-the-supreme-court-of-india-regarding-allocation-and-sharing-of-water-of-river-cauvery-16022018"
+   }
+  ]
+ }
+]

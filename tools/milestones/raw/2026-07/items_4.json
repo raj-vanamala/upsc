@@ -1,0 +1,822 @@
+[
+ {
+  "id": "0701-census-houselisting-2026",
+  "date": "2026-07-01",
+  "year": 2026,
+  "title": "Census 2027: houselisting phase under way (April-September 2026)",
+  "cat": "Society",
+  "age": 0,
+  "label": "Ongoing development",
+  "bg": "India's first digital Census began its houselisting and housing census phase on 1 April 2026; each State or UT has a 30-day field window up to 30 September 2026, preceded by a 15-day self-enumeration window. Population enumeration is expected in February 2027.",
+  "facts": [
+   "Houselisting phase runs 1 April to 30 September 2026, staggered across States, with a 30-day window each (Wikipedia).",
+   "First census with self-enumeration, in 16 languages, with a Self-Enumeration ID.",
+   "Snow-bound areas (Ladakh, parts of J&K, HP, Uttarakhand) enumerate population in August-September 2026.",
+   "Population enumeration for the rest of India is scheduled for 9 to 28 February 2027.",
+   "Caste enumeration of individual jatis is included for the first time since 1931, drawing criticism (Tamil Nadu, Telangana resolutions)."
+  ],
+  "present": "Census data will drive the delimitation and women's reservation timetable, and the caste enumeration will reshape reservation politics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Census",
+    "Delimitation",
+    "Caste enumeration"
+   ],
+   "psir": [
+    "Indian Govt: representation, reservation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Population Census-2027 reopens delimitation debate",
+    "kind": "direct",
+    "note": "Directly on Census 2027"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Caste census and political mobilisation",
+    "kind": "direct",
+    "note": "Caste enumeration"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Census 2027 has two phases: houselisting and population enumeration.",
+    "First digital Census.",
+    "Census Act 1948."
+   ],
+   "traps": [
+    "Census is a Union subject (Entry 69, Union List).",
+    "The Census Act 1948 differs from the Registration of Births and Deaths Act 1969."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Delimitation freeze until the first Census after 2026 (Article 82 as amended).",
+    "Data privacy in digital enumeration.",
+    "Caste data and reservation ceiling."
+   ],
+   "way": [
+    "Ensure transparent methodology and data protection.",
+    "Phase delimitation with fairness to southern States."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Houselisting phase of Census 2027 runs between",
+    "opts": [
+     "Jan-Mar 2026",
+     "April-September 2026",
+     "Oct 2026-Jan 2027",
+     "Feb 2027"
+    ],
+    "ans": "B",
+    "exp": "1 April to 30 September 2026."
+   },
+   {
+    "q": "Census falls under which List?",
+    "opts": [
+     "Union",
+     "State",
+     "Concurrent",
+     "Residuary"
+    ],
+    "ans": "A",
+    "exp": "Entry 69, Union List."
+   }
+  ],
+  "angles": [
+   "Link between Census 2027, delimitation and federal balance."
+  ],
+  "examples": [
+   "Census 2011 data.",
+   "Self-enumeration in 16 languages."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Census 2027 houselisting notification",
+    "body": "MHA gazette (Jan 2026): HLO 1 April to 30 September 2026; self-enumeration optional 15 days.",
+    "src": "https://www.business-standard.com/india-news/census-2027-centre-notifies-first-phase-house-listing-april-1-126010701331_1.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Standard",
+    "u": "https://www.business-standard.com/india-news/census-2027-centre-notifies-first-phase-house-listing-april-1-126010701331_1.html"
+   }
+  ]
+ },
+ {
+  "id": "0701-india-japan-summit-2026",
+  "date": "2026-07-01",
+  "year": 2026,
+  "title": "16th India-Japan Annual Summit (Takaichi visit, 1-3 July)",
+  "cat": "IR",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "Japanese PM Sanae Takaichi visited India for the 16th Annual Summit. Both sides adopted 16 outcomes covering economic security, AI, critical minerals, energy and defence, and agreed to celebrate 75 years of ties in 2027.",
+  "facts": [
+   "PM Sanae Takaichi visited New Delhi on 1-3 July 2026 for the 16th Annual Summit.",
+   "Joint statement: \"Advancing a Partnership of Strategic Convergence and Trust\".",
+   "Separate documents: Joint Declaration on Economic Security, AI cooperation statement, Energy Resilience statement.",
+   "Defence and maritime cooperation: naval exercises, MRO, satellite maritime domain awareness, equipment development under Make in India.",
+   "JCM memorandum and a hydrogen-ammonia statement of intent were signed; the 16-outcome count and a Modi tour of Indonesia/NZ were not confirmed."
+  ],
+  "present": "Fits India's Indo-Pacific diversification amid US tariff turbulence; Japan's investment target and the Mumbai-Ahmedabad high-speed rail remain key.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Japan",
+    "Indo-Pacific",
+    "Quad"
+   ],
+   "psir": [
+    "IR: India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-Japan special strategic and global partnership",
+    "kind": "direct",
+    "note": "Relationship evolution"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Drivers of India-Japan partnership",
+    "kind": "direct",
+    "note": "Drivers"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "India-Japan ACSA",
+    "kind": "direct",
+    "note": "Defence logistics"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "India-Japan global and strategic partnership",
+    "kind": "direct",
+    "note": "Bilateral"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Japan-India Special Strategic and Global Partnership since 2014.",
+    "Annual summit alternates between capitals.",
+    "ACSA signed 2020."
+   ],
+   "traps": [
+    "Japan is not a BRICS member; Japan is in Quad and G7.",
+    "The 16th summit is in India; the 15th was in Japan (2025)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Economic security and supply-chain resilience.",
+    "Defence co-development.",
+    "Convergence on China without alliance."
+   ],
+   "way": [
+    "Speed project execution (rail, ports).",
+    "Deepen critical minerals cooperation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India-Japan diplomatic relations were established in",
+    "opts": [
+     "1947",
+     "1952",
+     "1962",
+     "1986"
+    ],
+    "ans": "B",
+    "exp": "1952."
+   },
+   {
+    "q": "India-Japan ACSA was signed in",
+    "opts": [
+     "2015",
+     "2018",
+     "2020",
+     "2023"
+    ],
+    "ans": "C",
+    "exp": "2020."
+   }
+  ],
+  "angles": [
+   "India-Japan ties as hedge in the Indo-Pacific."
+  ],
+  "examples": [
+   "Mumbai-Ahmedabad HSR.",
+   "Quad."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Joint statement 16th Annual Summit",
+    "u": "https://www.pmindia.gov.in/en/news_updates/16th-india-japan-annual-summit-joint-statement/"
+   }
+  ]
+ },
+ {
+  "id": "0707-nato-ankara-2026",
+  "date": "2026-07-07",
+  "year": 2026,
+  "title": "NATO Ankara Summit (7-8 July 2026)",
+  "cat": "IR",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "The 36th NATO summit at Ankara adopted the Ankara Summit Declaration on 8 July 2026, reaffirming Article 5, defence investment toward 5 per cent of GDP and Ukraine support, without a roadmap for Ukraine's membership.",
+  "facts": [
+   "36th NATO summit, Ankara, 7-8 July 2026; declaration issued 8 July.",
+   "Declaration reaffirmed an ironclad commitment to collective defence (Article 5).",
+   "Allies committed EUR 70 billion (about USD 80 billion) for Ukraine in 2026 and at least equivalent in 2027 (NATO text via Al Jazeera).",
+   "Commentators note the money came from European allies and Canada, with no US contribution.",
+   "Trump's remarks on Iran and European defence spending overshadowed the summit."
+  ],
+  "present": "NATO's cohesion under US transactionalism is a live PSIR theme, and Turkiye as host stresses its role as a swing state.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "NATO",
+    "Transatlantic ties"
+   ],
+   "psir": [
+    "IR: alliances, collective security"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "NATO facing transactional coercion from its biggest member",
+    "kind": "direct",
+    "note": "Same issue"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "USA uses NATO to perpetuate hegemony",
+    "kind": "direct",
+    "note": "Alliance function"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "NATO expansion and implications for India",
+    "kind": "direct",
+    "note": "India angle"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NATO founded 1949 by the Washington Treaty.",
+    "Article 5 collective defence.",
+    "32 members."
+   ],
+   "traps": [
+    "Article 5 was invoked once, after 9/11.",
+    "Turkiye joined NATO in 1952."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Burden sharing and 5 per cent target.",
+    "Russia-Ukraine war.",
+    "Strategic autonomy for India."
+   ],
+   "way": [
+    "India to engage Europe via trade deals without joining blocs.",
+    "Support negotiated settlement in Ukraine."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Collective defence under NATO is in Article",
+    "opts": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "ans": "C",
+    "exp": "Article 5."
+   },
+   {
+    "q": "NATO headquarters is in",
+    "opts": [
+     "Paris",
+     "Brussels",
+     "Geneva",
+     "The Hague"
+    ],
+    "ans": "B",
+    "exp": "Brussels."
+   }
+  ],
+  "angles": [
+   "Is NATO's future in doubt? (PSIR2)."
+  ],
+  "examples": [
+   "Hague 2025 5 per cent pledge.",
+   "Finland and Sweden accession."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NATO Ankara declaration",
+    "u": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+   },
+   {
+    "t": "Al Jazeera takeaways",
+    "u": "https://www.aljazeera.com/amp/news/2026/7/8/five-key-takeaways-from-the-nato-summit-in-ankara"
+   }
+  ]
+ },
+ {
+  "id": "0715-semicon-2-2026",
+  "date": "2026-07-15",
+  "year": 2026,
+  "title": "Cabinet approves Semicon India Programme 2.0",
+  "cat": "S&T",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "On 15 July 2026 the Union Cabinet approved Semicon India Programme 2.0 with an outlay of Rs 1,27,500 crore, a successor to the Rs 76,000 crore programme of 2021, spanning design, fabs, packaging and equipment.",
+  "facts": [
+   "Approved on 15 July 2026 with outlay Rs 1,27,500 crore (AIR); scheme notified 31 August 2026.",
+   "Semicon 1.0 (2021) had Rs 76,000 crore; 12 manufacturing units approved, three (Micron, Kaynes, CG Semi) in production.",
+   "Expected investment of about Rs 4 lakh crore and six pillars: reports, not rechecked.",
+   "Covers design and manufacturing ecosystem; India Semiconductor Mission sits under MeitY (from memory).",
+   "A Rs 62,500 crore mobile manufacturing scheme at the same meeting was not rechecked."
+  ],
+  "present": "Responds to supply-chain shifts and AI demand; a 2026 prelims asked about DHRUV64 and semiconductor plants.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Semiconductors",
+    "Electronics manufacturing"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Challenges for India as a semiconductor hub",
+    "kind": "direct",
+    "note": "Industry challenges"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Semiconductor plants and locations",
+    "kind": "direct",
+    "note": "Plant geography"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "DHRUV64 chip under DIR-V",
+    "kind": "direct",
+    "note": "Chip design"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "India Semiconductor Mission under MeitY.",
+    "Semicon India Programme launched 2021.",
+    "PLI is a different scheme."
+   ],
+   "traps": [
+    "ISM is under MeitY, not DST.",
+    "Outlay figures differ between 1.0 and 2.0."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Capital intensity and water/power needs.",
+    "Skills and design ecosystem.",
+    "Geopolitics of chips."
+   ],
+   "way": [
+    "Invest in design and talent along with fabs.",
+    "Build supply chain for materials and gases."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India Semiconductor Mission is under",
+    "opts": [
+     "MeitY",
+     "DST",
+     "Commerce",
+     "Heavy Industries"
+    ],
+    "ans": "A",
+    "exp": "MeitY."
+   },
+   {
+    "q": "Semicon 2.0 outlay is",
+    "opts": [
+     "Rs 76,000 crore",
+     "Rs 1,27,500 crore",
+     "Rs 2 lakh crore",
+     "Rs 50,000 crore"
+    ],
+    "ans": "B",
+    "exp": "15 July 2026."
+   }
+  ],
+  "angles": [
+   "Can India become a semiconductor hub? (GS3)."
+  ],
+  "examples": [
+   "Micron Sanand ATMP.",
+   "Tata-PSMC fab at Dholera."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Semicon India Programme 2.0",
+    "body": "Cabinet, 15 July 2026; outlay Rs 1,27,500 crore; ecosystem across design, fabrication, packaging.",
+    "src": "https://www.businesstoday.in/latest/economy/story/cabinet-approves-semicon-2-with-budget-outlay-of-rs-1-27-lakh-crore-543132-2026-07-15"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Today",
+    "u": "https://www.businesstoday.in/latest/economy/story/cabinet-approves-semicon-2-with-budget-outlay-of-rs-1-27-lakh-crore-543132-2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": "0731-cabinet-package-2026",
+  "date": "2026-07-31",
+  "year": 2026,
+  "title": "Cabinet package of 31 July: PM-KISAN continuation, Samudra Manthan, Surya Sarovar, Khelo India",
+  "cat": "Economy",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "On 31 July 2026 the Cabinet extended PM-KISAN to 2030-31 and approved the Samudra Manthan offshore exploration scheme, a floating-solar scheme (PM Surya Sarovar Yojana) and a revamped Khelo India, as reported by PRS.",
+  "facts": [
+   "PM-KISAN continued for 2026-27 to 2030-31 with outlay Rs 3.15 lakh crore (AIR); Rs 6,000 a year is the existing entitlement (from memory).",
+   "Samudra Manthan (National Offshore Exploration Scheme): Rs 84,084 crore through 2030-31 (AIR).",
+   "PM Surya Sarovar Yojana for floating solar with storage approved on 31 July (AIR); outlay and capacity not confirmed.",
+   "Expanded Khelo India scheme: combined outlay Rs 36,441 crore for 2026-27 to 2030-31 (AIR).",
+   "All four approvals dated 31 July 2026."
+  ],
+  "present": "Combines farm income support, energy security (offshore hydrocarbons) and clean energy; fiscal cost of extended transfers is a debate.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Agriculture support",
+    "Energy security",
+    "Renewables"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Deep Ocean Mission statements",
+    "kind": "thematic",
+    "note": "Ocean resources"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "PM Surya Ghar Muft Bijli Yojana",
+    "kind": "thematic",
+    "note": "Solar schemes"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "PM-KISAN: Rs 6,000 a year in three instalments.",
+    "Samudra Manthan: offshore exploration.",
+    "Floating solar uses reservoirs."
+   ],
+   "traps": [
+    "Samudra Manthan differs from the Deep Ocean Mission.",
+    "PM-KISAN is a Central Sector Scheme with 100 per cent Centre funding."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Direct transfers versus input subsidies.",
+    "Energy import dependence.",
+    "Land-water use in floating solar."
+   ],
+   "way": [
+    "Target PM-KISAN better and update data.",
+    "Open offshore blocks with environmental safeguards."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "PM-KISAN annual benefit per farmer is",
+    "opts": [
+     "Rs 4,000",
+     "Rs 6,000",
+     "Rs 8,000",
+     "Rs 12,000"
+    ],
+    "ans": "B",
+    "exp": "Rs 6,000."
+   },
+   {
+    "q": "PM-KISAN is a",
+    "opts": [
+     "Centrally Sponsored Scheme",
+     "Central Sector Scheme",
+     "State scheme",
+     "PPP scheme"
+    ],
+    "ans": "B",
+    "exp": "Central Sector Scheme."
+   }
+  ],
+  "angles": [
+   "Assess income support versus structural farm reforms (GS3)."
+  ],
+  "examples": [
+   "Telangana Rythu Bandhu.",
+   "Omkareshwar floating solar."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Cabinet decisions 31 July 2026",
+    "body": "As listed in PRS monthly policy review; official PIB releases not opened.",
+    "src": "https://prsindia.org/policy/monthly-policy-review/july-2026"
+   }
+  ],
+  "src": [
+   {
+    "t": "All India Radio search",
+    "u": "https://newsonair.gov.in/?s=Samudra+Manthan+cabinet"
+   }
+  ]
+ },
+ {
+  "id": "0701-vbgramg-rules-2026",
+  "date": "2026-07-01",
+  "year": 2026,
+  "title": "VB-G RAM G Act comes into force (1 July 2026); MGNREGA replaced",
+  "cat": "Economy",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "On 1 July 2026 rules under the VB-G RAM G Act, 2025 were notified. They require wage and unemployment allowance payment through banks or post offices, ban cash payments and set transition provisions for MGNREGA.",
+  "facts": [
+   "VB-G RAM G Act 2025 passed by Parliament in December 2025, replacing MGNREGA (Wikipedia).",
+   "Act took effect on 1 July 2026 (Wikipedia 2026 in India).",
+   "Draft rules were released for public consultation on 24 May 2026; Grievance Redressal Rules notified 2 November 2026 (AIR).",
+   "First instalment of Rs 25,863 crore released to States on 5 July 2026 (Wikipedia).",
+   "Rules notification on 1 July and cash-payment ban: from earlier PRS note, not rechecked."
+  ],
+  "present": "Shift from a demand-driven right to a new framework raises federal funding and entitlement questions for rural employment.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Rural employment",
+    "Welfare schemes"
+   ],
+   "psir": [
+    "Indian Govt: welfare state"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS4",
+    "theme": "MGNREGA case study",
+    "kind": "direct",
+    "note": "GS4 2025 Q6b: ethical dilemma around MGNREGA"
+   },
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "Eligibility to benefit under MGNREGA",
+    "kind": "direct",
+    "note": "Basic MGNREGA provisions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "MGNREGA enacted 2005.",
+    "Rules mandate digital wage payment.",
+    "Replaced by VB-G RAM G Act 2025."
+   ],
+   "traps": [
+    "Do not assume MGNREGA entitlements continue unchanged.",
+    "Wages via Direct Benefit Transfer, not cash."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Right-based versus allocation-based design.",
+    "Digital payments and exclusion.",
+    "State fiscal share."
+   ],
+   "way": [
+    "Safeguard demand responsiveness.",
+    "Fix connectivity and Aadhaar-linked exclusion."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "MGNREGA was enacted in",
+    "opts": [
+     "2000",
+     "2005",
+     "2009",
+     "2013"
+    ],
+    "ans": "B",
+    "exp": "2005."
+   },
+   {
+    "q": "Under the 2026 rules wages are paid",
+    "opts": [
+     "In cash",
+     "Via bank or post office",
+     "Via panchayat",
+     "In kind"
+    ],
+    "ans": "B",
+    "exp": "No cash payments."
+   }
+  ],
+  "angles": [
+   "From MGNREGA to VB-G RAM G: rights to schemes?"
+  ],
+  "examples": [
+   "Social audit under MGNREGA.",
+   "Direct Benefit Transfer."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PRS July 2026 review",
+    "u": "https://prsindia.org/policy/monthly-policy-review/july-2026"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0725-sarnath-whs-2026",
+  "date": "2026-07-25",
+  "year": 2026,
+  "title": "Ancient Buddhist Site of Sarnath inscribed on UNESCO World Heritage List",
+  "cat": "History",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "Sarnath, where the Buddha gave his first sermon (Dharmachakra Pravartana) and later site of Ashoka's pillar and stupas, was inscribed as the 'Ancient Buddhist Site of Sarnath' at the 48th World Heritage Committee session in 2026.",
+  "facts": [
+   "Inscribed in 2026 at the 48th session of the World Heritage Committee; exact date 25 July from a single source (Wikipedia 2026 in India).",
+   "Name: Ancient Buddhist Site of Sarnath; cultural criteria (iii) and (vi).",
+   "Wikipedia lists India with 45 World Heritage Sites (37 cultural, 7 natural, 1 mixed); Sarnath is the latest.",
+   "Site associated with the first sermon, Ashoka's Lion Capital (national emblem) and Dhamek Stupa (from memory).",
+   "Moidams of Assam were inscribed earlier (2024, from memory)."
+  ],
+  "present": "Adds to India's Buddhist heritage circuit and tourism; relevant to heritage conservation and soft power.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Buddhism",
+    "World Heritage Sites",
+    "Art and Culture"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Properties on the UNESCO World Heritage List",
+    "kind": "direct",
+    "note": "Which Indian sites are inscribed"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Moidams as a World Heritage Site",
+    "kind": "direct",
+    "note": "Recent inscription asked"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Early Buddhist stupa art",
+    "kind": "thematic",
+    "note": "Buddhist art and ideals"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Sarnath: first sermon at Deer Park (Isipatana).",
+    "Ashoka's Lion Capital at Sarnath is the national emblem.",
+    "World Heritage Committee inscribes sites; criteria (i)-(vi) are cultural."
+   ],
+   "traps": [
+    "Bodh Gaya is the site of enlightenment, Sarnath the first sermon, Kushinagar the mahaparinirvana.",
+    "UNESCO World Heritage List differs from the Intangible Cultural Heritage list."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Conservation versus tourism pressure.",
+    "Buddhist soft power and diplomacy with East and South-East Asia.",
+    "Role of ASI and State agencies in management plans."
+   ],
+   "way": [
+    "Prepare a site management plan with carrying capacity limits.",
+    "Integrate with the Buddhist circuit while protecting buffer zones."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Sarnath is associated with which event in the Buddha's life?",
+    "opts": [
+     "Birth",
+     "Enlightenment",
+     "First sermon",
+     "Mahaparinirvana"
+    ],
+    "ans": "C",
+    "exp": "First sermon at the Deer Park."
+   },
+   {
+    "q": "The Lion Capital of Ashoka adopted as India's national emblem was found at",
+    "opts": [
+     "Sanchi",
+     "Sarnath",
+     "Bodh Gaya",
+     "Vaishali"
+    ],
+    "ans": "B",
+    "exp": "Sarnath."
+   }
+  ],
+  "angles": [
+   "Role of World Heritage listing in heritage conservation (GS1)."
+  ],
+  "examples": [
+   "Sarnath Lion Capital as national emblem."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "India's World Heritage Sites",
+    "body": "Wikipedia list of India: 45 sites (37 cultural, 7 natural, 1 mixed), Sarnath latest in 2026; not checked against UNESCO.",
+    "src": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: Sarnath",
+    "u": "https://en.wikipedia.org/wiki/Sarnath"
+   },
+   {
+    "t": "Wikipedia: 2026 in India",
+    "u": "https://en.wikipedia.org/wiki/2026_in_India"
+   }
+  ],
+  "unverified": true
+ }
+]

@@ -1,0 +1,950 @@
+[
+ {
+  "id": "0301-manchukuo-1932",
+  "date": "1932-03-01",
+  "year": 1932,
+  "title": "Japan proclaims the puppet state of Manchukuo",
+  "cat": "IR",
+  "age": 95,
+  "label": "95th anniversary",
+  "unverified": false,
+  "bg": "After the Mukden Incident of September 1931 the Japanese Kwantung Army occupied Manchuria and on 1 March 1932 set up Manchukuo under the last Qing emperor Puyi. The Lytton Commission rejected its legitimacy and Japan quit the League of Nations, exposing the weakness of collective security.",
+  "facts": [
+   "Mukden (Liutiaohu) Incident on 18 September 1931 gave the Kwantung Army its pretext for occupying Manchuria.",
+   "Manchukuo was proclaimed on 1 March 1932 (some sources give 18 February for the declaration of independence); Puyi was installed as Chief Executive on 9 March and became Emperor in 1934.",
+   "The Lytton Commission (League of Nations; report late 1932, from memory) found Manchukuo was not a genuine independent state.",
+   "Japan gave notice of withdrawal from the League in March 1933 (from memory).",
+   "The Stimson Doctrine (January 1932) of the USA refused to recognise territorial changes made by force."
+  ],
+  "present": "The case is the standard example of the failure of collective security and appeasement; it recurs whenever great powers redraw borders by force, as in Crimea 2014 and Ukraine 2022.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War II: causes, rise of fascism and militarism",
+    "League of Nations and collective security"
+   ],
+   "psir": [
+    "International Relations: collective security, League of Nations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "NATO as the oldest surviving collective security system facing transactional coercion",
+    "kind": "thematic",
+    "note": "Collective security design and its failure modes; Manchukuo is the historical contrast"
+   },
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "World developments that motivated anti-colonial struggle in India",
+    "kind": "thematic",
+    "note": "Inter-war crisis of imperial powers"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Manchukuo was set up by Japan in Manchuria in 1932 with Puyi as head.",
+    "The Lytton Commission investigated the Manchurian crisis for the League of Nations.",
+    "Japan left the League of Nations in 1933."
+   ],
+   "traps": [
+    "Lytton Commission is not the Simon Commission; the first concerned Manchuria, the second India (1927).",
+    "The League did not impose sanctions on Japan; it only declined to recognise Manchukuo."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why collective security failed: no enforcement, absent USA, self-interest of Britain and France.",
+    "Link to rise of militarism and the chain from Manchuria to Abyssinia to Munich.",
+    "Colonial and Asian angle: Japanese pan-Asianism versus real imperialism."
+   ],
+   "way": [
+    "Use as a historical lesson for strengthening UN Security Council enforcement and non-recognition norms.",
+    "Pair with modern cases to show continuity in use of force to change borders."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Lytton Commission was appointed by the League of Nations to investigate",
+    "opts": [
+     "Italian invasion of Abyssinia",
+     "Japanese action in Manchuria",
+     "German remilitarisation of the Rhineland",
+     "The Chaco War"
+    ],
+    "ans": "B",
+    "exp": "Lytton Commission examined the Mukden Incident and Manchukuo in 1932."
+   },
+   {
+    "q": "Who was installed as the head of the Japanese-backed state of Manchukuo?",
+    "opts": [
+     "Chiang Kai-shek",
+     "Sun Yat-sen",
+     "Puyi",
+     "Yuan Shikai"
+    ],
+    "ans": "C",
+    "exp": "Puyi, the last Qing emperor, was installed in 1932."
+   }
+  ],
+  "angles": [
+   "Examine how the Manchurian crisis exposed the structural weakness of the League of Nations.",
+   "Does collective security work without a credible enforcement arm? Discuss with Manchukuo and present cases."
+  ],
+  "examples": [
+   "Stimson Doctrine of non-recognition as precedent for refusing recognition of annexations.",
+   "Italy-Abyssinia 1935 repeated the pattern of ineffective sanctions."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Manchukuo (overview)",
+    "u": "https://en.wikipedia.org/wiki/Manchukuo"
+   }
+  ]
+ },
+ {
+  "id": "0306-ghana-independence-1957",
+  "date": "1957-03-06",
+  "year": 1957,
+  "title": "Ghana becomes independent: first sub-Saharan colony to win freedom",
+  "cat": "IR",
+  "age": 70,
+  "label": "Platinum (70th)",
+  "unverified": false,
+  "bg": "The Gold Coast became Ghana on 6 March 1957 under Kwame Nkrumah, the first black African colony to gain independence from Britain. It triggered the wave of African decolonisation in 1960 and inspired Pan-Africanism, with India among its early friends.",
+  "facts": [
+   "Independence on 6 March 1957; Nkrumah led the Convention People's Party to power after the 1951 election.",
+   "Ghana was named after the medieval Ghana empire, chosen to signal African continuity.",
+   "Nkrumah was a founder of the Organisation of African Unity (1963) (from memory) and a Pan-African leader.",
+   "Ghana was a key early member of the Non-Aligned Movement.",
+   "1960 is called the Year of Africa, when 17 colonies became independent."
+  ],
+  "present": "Africa is central to India's foreign policy (India-Africa Forum Summit, African Union in the G20 in 2023); Ghana's independence is the historical entry point for Afro-Asian solidarity.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation in Africa",
+    "Afro-Asian solidarity and NAM"
+   ],
+   "psir": [
+    "IR: decolonisation, Non-Alignment; India's foreign policy: Africa"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS1",
+    "theme": "Problems in the decolonisation process of the Malay Peninsula",
+    "kind": "thematic",
+    "note": "Decolonisation of Asian and African territories"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "NAM as a Third force in the Cold War",
+    "kind": "thematic",
+    "note": "Newly independent states and non-alignment"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Ghana was the first sub-Saharan African country to become independent (1957).",
+    "Kwame Nkrumah was Ghana's first Prime Minister and then President.",
+    "Ghana was formerly the Gold Coast."
+   ],
+   "traps": [
+    "Libya (1951) and Sudan (1956) became independent earlier, but Ghana was the first in sub-Saharan Africa.",
+    "Ghana is not a member of OPEC; do not confuse with Nigeria."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of nationalist mass parties and negotiated decolonisation versus armed struggle in Algeria and Kenya.",
+    "Neo-colonialism and the economic dependence that followed (cocoa).",
+    "Cold War competition for the new states."
+   ],
+   "way": [
+    "India can leverage historical Afro-Asian ties through development partnerships, lines of credit and capacity building.",
+    "Support African Union representation in global governance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which was the first sub-Saharan African country to gain independence from colonial rule in the post-war period?",
+    "opts": [
+     "Nigeria",
+     "Kenya",
+     "Ghana",
+     "Congo"
+    ],
+    "ans": "C",
+    "exp": "Ghana became independent on 6 March 1957."
+   },
+   {
+    "q": "Kwame Nkrumah, associated with Ghana's independence, led which party?",
+    "opts": [
+     "African National Congress",
+     "Convention People's Party",
+     "KANU",
+     "Mau Mau"
+    ],
+    "ans": "B",
+    "exp": "The CPP was Nkrumah's party."
+   }
+  ],
+  "angles": [
+   "Assess the impact of Ghana's independence on the decolonisation of Africa and India's role in it.",
+   "Afro-Asian solidarity: from Bandung and Ghana to the present Global South voice."
+  ],
+  "examples": [
+   "Bandung Conference 1955 as a precursor of Afro-Asian solidarity.",
+   "India's Pan-African e-Network and the African Union's G20 membership."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Ghana independence (overview)",
+    "u": "https://en.wikipedia.org/wiki/Ghana"
+   }
+  ]
+ },
+ {
+  "id": "0314-nandigram-2007",
+  "date": "2007-03-14",
+  "year": 2007,
+  "title": "Nandigram police firing over land acquisition for a chemical hub",
+  "cat": "Society",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 14 March 2007 police fired on villagers resisting land acquisition for a proposed chemical hub in Nandigram, West Bengal, killing 14. The episode, after Singur, became a symbol of the land-acquisition conflict and helped end 34 years of Left Front rule in 2011.",
+  "facts": [
+   "Fourteen people were killed and over a hundred injured on 14 March 2007.",
+   "Protest was against rumoured acquisition of farmland for a chemical hub or SEZ; the Bhumi Ucched Pratirodh Committee led resistance.",
+   "The Calcutta High Court ordered a CBI probe; the CBI submitted its report in February 2008.",
+   "The Supreme Court later directed compensation to victims irrespective of alleged involvement in violence.",
+   "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act came in 2013 replacing the 1894 Act."
+  ],
+  "present": "Land acquisition remains contested (industrial corridors, SEZs, the repealed-and-revived debate on 2013 Act amendments). The 20th year invites review of consent and social impact assessment norms.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Land acquisition, SEZs and displacement",
+    "Police excess and accountability",
+    "Centre-state and political economy of industrialisation"
+   ],
+   "psir": [
+    "Indian government and politics: social movements, development and displacement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Special Economic Zones as a tool of industrial development; why have they not delivered",
+    "kind": "thematic",
+    "note": "SEZ policy and land"
+   },
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "RFCT-LARR Act 2013 coming into effect on 1 January 2014",
+    "kind": "thematic",
+    "note": "Land acquisition law and its effect on development and fair compensation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nandigram (Purba Medinipur, West Bengal) police firing occurred on 14 March 2007.",
+    "Land Acquisition Act 1894 was replaced by the 2013 Act which requires consent of 70 or 80 per cent for private and PPP projects and social impact assessment.",
+    "SEZ Act was enacted in 2005."
+   ],
+   "traps": [
+    "Nandigram and Singur are different sites; Singur concerned the Tata Nano plant.",
+    "The 2013 Act is a central law; land is a State/Concurrent matter (acquisition is Entry 42, List III)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Development versus displacement: consent, compensation, rehabilitation.",
+    "Political economy: Left Front's industrialisation push and local mobilisation.",
+    "Police accountability and use of force on unarmed crowds."
+   ],
+   "way": [
+    "Enforce consent and social impact assessment; use land pooling and leasing models.",
+    "Independent inquiry with time-bound prosecution of officials; community policing protocols."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Land Acquisition Act of 1894 was replaced by which law?",
+    "opts": [
+     "SEZ Act 2005",
+     "RFCT-LARR Act 2013",
+     "Forest Rights Act 2006",
+     "PESA 1996"
+    ],
+    "ans": "B",
+    "exp": "The 2013 Act replaced the 1894 law with consent and R&R provisions."
+   },
+   {
+    "q": "Nandigram agitation of 2007 was against acquisition of land for",
+    "opts": [
+     "A steel plant",
+     "A chemical hub or SEZ",
+     "A car factory",
+     "A dam"
+    ],
+    "ans": "B",
+    "exp": "It was against a proposed chemical hub; the car factory dispute was Singur."
+   }
+  ],
+  "angles": [
+   "Nandigram and Singur marked a shift in land politics. Analyse with reference to the 2013 Act.",
+   "Examine the ethical dimensions of police firing and administrative accountability in land disputes."
+  ],
+  "examples": [
+   "Posco and Niyamgiri disputes show similar consent conflicts.",
+   "Kerala's land pooling model for Amaravati-type capitals shows the alternative."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "RFCT-LARR Act 2013",
+    "body": "Ministry of Rural Development; replaced the 1894 Act; mandates social impact assessment, consent and enhanced compensation (up to 2x in rural areas); amendment ordinances in 2014-15 lapsed.",
+    "src": "https://www.indiacode.nic.in/"
+   }
+  ],
+  "src": [
+   {
+    "t": "CBI submits Nandigram report to Calcutta High Court",
+    "u": "https://twocircles.net/2008feb15/cbi_submits_nandigram_report_calcutta_high_court.html"
+   },
+   {
+    "t": "Chronology of Nandigram case",
+    "u": "https://sanhati.com/excerpted/323/"
+   }
+  ]
+ },
+ {
+  "id": "0315-tsar-abdication-1917",
+  "date": "1917-03-15",
+  "year": 1917,
+  "title": "Tsar Nicholas II abdicates (February Revolution, Russia)",
+  "cat": "History",
+  "age": 110,
+  "label": "110th anniversary",
+  "unverified": false,
+  "bg": "Strikes and mutinies in Petrograd from 8 March 1917 (23 February in the Julian calendar) forced Tsar Nicholas II to abdicate on 15 March (2 March Julian). A Provisional Government and the Petrograd Soviet shared dual power until the Bolshevik takeover in November.",
+  "facts": [
+   "Russia used the Julian calendar, so the February Revolution fell in March by the Gregorian calendar.",
+   "Nicholas II abdicated on 15 March 1917 (2 March Julian), ending 300 years of Romanov rule.",
+   "Provisional Government under Prince Lvov, later Kerensky, shared power with the Petrograd Soviet (dual power).",
+   "Lenin's April Theses (April 1917) called for all power to the Soviets.",
+   "The Bolsheviks seized power in the October (7 November) Revolution."
+  ],
+  "present": "Marks the origin of the Russian Revolution which shaped communism, the Cold War and anti-colonial thought including Indian socialism and Nehru's planning.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Russian Revolution and its impact",
+    "Rise of socialism and anti-colonial thought"
+   ],
+   "psir": [
+    "Marxism and communism; comparative politics: Russia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "Lenin's New Economic Policy 1921 and its influence on India's early policies",
+    "kind": "thematic",
+    "note": "Soviet economic model and India"
+   },
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "World developments that motivated the anti-colonial struggle in India",
+    "kind": "thematic",
+    "note": "Russian Revolution as inspiration"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "The February Revolution of 1917 overthrew the Tsar; the October Revolution brought the Bolsheviks to power.",
+    "Lenin issued the April Theses.",
+    "Russia adopted the Gregorian calendar in 1918."
+   ],
+   "traps": [
+    "February Revolution occurred in March by the modern calendar.",
+    "Kerensky headed the Provisional Government, not the Soviet."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Causes: war defeat, food shortages, autocracy, Rasputin episode.",
+    "Dual power and why liberals failed to end the war.",
+    "Impact on India: left movements, Congress Socialist ideas, NEP-inspired planning."
+   ],
+   "way": [
+    "Link to a comparative analysis of revolutions (French, Russian, Chinese).",
+    "Use in essays on state failure and legitimacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Russian February Revolution of 1917 led immediately to",
+    "opts": [
+     "Bolshevik rule",
+     "Abdication of the Tsar and a Provisional Government",
+     "Treaty of Brest-Litovsk",
+     "NEP"
+    ],
+    "ans": "B",
+    "exp": "Nicholas II abdicated and a Provisional Government was formed."
+   },
+   {
+    "q": "The April Theses of 1917 were issued by",
+    "opts": [
+     "Trotsky",
+     "Kerensky",
+     "Lenin",
+     "Stalin"
+    ],
+    "ans": "C",
+    "exp": "Lenin returned in April and issued the Theses."
+   }
+  ],
+  "angles": [
+   "Analyse how the Russian Revolution influenced Indian national and socialist thought.",
+   "Compare causes of the French and Russian Revolutions."
+  ],
+  "examples": [
+   "The Kanpur Communist conspiracy case 1924 shows the Soviet influence on Indian radicals.",
+   "Nehru's 1927 Moscow visit shaped his planning ideas."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "February Revolution (overview)",
+    "u": "https://en.wikipedia.org/wiki/February_Revolution"
+   }
+  ]
+ },
+ {
+  "id": "0318-gandhi-trial-1922",
+  "date": "1922-03-18",
+  "year": 1922,
+  "title": "Gandhi sentenced to six years for sedition (Great Trial)",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "unverified": false,
+  "bg": "After he suspended the Non-Cooperation Movement following Chauri Chaura (February 1922), Gandhi was arrested on 10 March and tried at Ahmedabad on 18 March 1922 for sedition over articles in Young India. He pleaded guilty and was sentenced to six years, released in February 1924 on health grounds.",
+  "facts": [
+   "Chauri Chaura violence took place on 4 February 1922; Gandhi suspended the movement on 12 February.",
+   "Arrest on 10 March 1922; trial on 18 March before Judge C. N. Broomfield.",
+   "Charge was sedition under Section 124A, IPC for three articles in Young India.",
+   "Sentence was six years; Gandhi was released in February 1924 after an appendicitis operation.",
+   "Gandhi called Section 124A the prince among the political sections of the IPC designed to suppress liberty."
+  ],
+  "present": "The Supreme Court in May 2022 put Section 124A in abeyance; the BNS 2023 replaced it with Section 152, raising debate on sedition-like provisions.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Non-Cooperation Movement",
+    "Sedition law and free speech"
+   ],
+   "psir": [
+    "Indian nationalism: Gandhian phase"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Non-Cooperation Movement: programme and Congress Swaraj goals",
+    "kind": "thematic",
+    "note": "Two statements-style questions on Non-Cooperation"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Who provided legal defence after Chauri Chaura",
+    "kind": "thematic",
+    "note": "Chauri Chaura aftermath"
+   },
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Constructive programmes of Gandhi in NCM and CDM",
+    "kind": "thematic",
+    "note": "Gandhian movements"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Gandhi was tried for sedition (Section 124A IPC) in 1922 and sentenced to six years.",
+    "NCM was withdrawn after Chauri Chaura.",
+    "The Swaraj Party was formed in 1923 by C. R. Das and Motilal Nehru."
+   ],
+   "traps": [
+    "The Great Trial is of Gandhi 1922; do not confuse with the Meerut Conspiracy Case (1929).",
+    "Sedition trial of Tilak was in 1908 and 1897, not 1922."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why Gandhi suspended NCM and the criticism from younger leaders.",
+    "Gandhian use of courts as stage: plea of guilty and moral argument.",
+    "Legal legacy: Section 124A and Kedar Nath Singh (1962)."
+   ],
+   "way": [
+    "Distinguish incitement to violence from dissent per Kedar Nath Singh.",
+    "Review colonial-era speech offences for proportionality."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gandhi was tried in 1922 under which section for his writings in Young India?",
+    "opts": [
+     "Section 144 CrPC",
+     "Section 124A IPC",
+     "Section 302 IPC",
+     "Section 153A IPC"
+    ],
+    "ans": "B",
+    "exp": "Sedition under Section 124A IPC."
+   },
+   {
+    "q": "The Non-Cooperation Movement was suspended after",
+    "opts": [
+     "Jallianwala Bagh",
+     "Chauri Chaura",
+     "Dandi March",
+     "Bardoli"
+    ],
+    "ans": "B",
+    "exp": "Gandhi withdrew it in February 1922 after Chauri Chaura."
+   }
+  ],
+  "angles": [
+   "Why did Gandhi suspend the Non-Cooperation Movement? Evaluate the decision.",
+   "Trace the trajectory of sedition law from 1922 to the present."
+  ],
+  "examples": [
+   "Kedar Nath Singh v State of Bihar (1962) narrowed sedition.",
+   "Tilak's 1908 trial as an earlier use of sedition law."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "S. G. Vombatkere v Union of India (2022)",
+    "body": "Supreme Court, 11 May 2022: kept Section 124A IPC in abeyance and directed no new FIRs until government reviews it; later BNS 2023 introduced Section 152.",
+    "src": "https://www.sci.gov.in/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Gandhi trial 1922 (overview)",
+    "u": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+   }
+  ]
+ },
+ {
+  "id": "0318-evian-accords-1962",
+  "date": "1962-03-18",
+  "year": 1962,
+  "title": "Evian Accords end the Algerian War",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "unverified": false,
+  "bg": "France and the Algerian National Liberation Front (FLN) signed the Evian Accords on 18 March 1962, ending nearly eight years of war. A ceasefire took effect on 19 March and an Algerian referendum on 1 July led to independence, recognised by France on 3 July and celebrated by Algeria on 5 July 1962.",
+  "facts": [
+   "War began on 1 November 1954 with FLN attacks.",
+   "Evian Accords signed 18 March 1962; ceasefire next day.",
+   "Algerian referendum on 1 July 1962; de Gaulle recognised independence on 3 July; Algeria itself celebrates 5 July as Independence Day. (French voters had approved the Accords on 8 April 1962, about 91 percent.)",
+   "Ahmed Ben Bella became first Prime Minister and later President.",
+   "India backed Algerian independence at the UN and Bandung (from memory); the claim that India formally recognised the provisional government is from memory and not checked."
+  ],
+  "present": "Algeria is an example of decolonisation through armed struggle and negotiation, relevant to debates on self-determination and French-Algeria relations.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation in Africa",
+    "Cold War and Third World"
+   ],
+   "psir": [
+    "IR: decolonisation; India's foreign policy: support to national liberation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS1",
+    "theme": "Decolonisation in the Malay Peninsula",
+    "kind": "thematic",
+    "note": "Comparative decolonisation"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "NAM and the newly independent states",
+    "kind": "thematic",
+    "note": "Third World solidarity"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Algeria gained independence from France in 1962.",
+    "FLN led the independence struggle.",
+    "Algeria's first President was Ahmed Ben Bella."
+   ],
+   "traps": [
+    "The Evian Accords are of 18 March 1962; France recognised independence on 3 July and Algeria celebrates 5 July, not 18 March.",
+    "Algeria was formally part of France, unlike a protectorate such as Tunisia."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Settler colonialism and violent decolonisation.",
+    "French domestic politics: fall of the Fourth Republic and De Gaulle.",
+    "Cold War and Afro-Asian support."
+   ],
+   "way": [
+    "Learn the role of negotiations alongside armed struggle.",
+    "Link to reconciliation processes after colonial violence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Evian Accords of 1962 ended the war between France and",
+    "opts": [
+     "Vietnam",
+     "Algeria",
+     "Morocco",
+     "Egypt"
+    ],
+    "ans": "B",
+    "exp": "Signed with the FLN of Algeria."
+   },
+   {
+    "q": "Algeria's Independence Day, celebrated on 5 July, falls in the year",
+    "opts": [
+     "1954",
+     "1960",
+     "1962",
+     "1965"
+    ],
+    "ans": "C",
+    "exp": "5 July 1962."
+   }
+  ],
+  "angles": [
+   "Compare the decolonisation of Algeria and India.",
+   "Role of the Third World in supporting liberation struggles."
+  ],
+  "examples": [
+   "Bandung 1955 resolution on Algeria.",
+   "Battle of Algiers as a case study of anti-colonial warfare."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Evian Accords (overview)",
+    "u": "https://en.wikipedia.org/wiki/%C3%89vian_Accords"
+   }
+  ]
+ },
+ {
+  "id": "0319-indo-bangla-treaty-1972",
+  "date": "1972-03-19",
+  "year": 1972,
+  "title": "India-Bangladesh Treaty of Friendship, Cooperation and Peace",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Indira Gandhi and Sheikh Mujibur Rahman signed the 25-year Treaty of Friendship, Cooperation and Peace at Dhaka on 19 March 1972 after her visit from 17 March. It lapsed in March 1997 without renewal.",
+  "facts": [
+   "Signed at Dhaka on 19 March 1972 during Indira Gandhi's visit that began 17 March.",
+   "Term was 25 years, renewable by mutual agreement; it expired on 19 March 1997 and was not renewed.",
+   "Indian forces withdrew from Bangladesh by 12 March 1972, ahead of the treaty.",
+   "Treaty provided for non-aggression, no help to third parties against the other, and consultation on security.",
+   "Bangladesh critics saw it as unequal; India's later ties moved via the 1996 Ganga Water Treaty and the 2015 Land Boundary Agreement."
+  ],
+  "present": "Post-August 2024 political change in Dhaka, India-Bangladesh ties are tested by water, border, minorities and China's role; the treaty's lapse shows how both sides avoided formal alignment.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Bangladesh relations",
+    "Neighbourhood policy"
+   ],
+   "psir": [
+    "India's foreign policy: neighbours, treaties"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Compulsions behind India's decisive role in the emergence of Bangladesh",
+    "kind": "thematic",
+    "note": "1971 context of the treaty"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "India-Bangladesh land boundary agreement features",
+    "kind": "thematic",
+    "note": "Bilateral treaties"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "China's growing footprint in Bangladesh weakening India's leverage",
+    "kind": "thematic",
+    "note": "Current shift in relations"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "The 1972 treaty was valid for 25 years and lapsed in 1997.",
+    "Ganga Water Treaty was signed in December 1996 for 30 years.",
+    "The India-Bangladesh Land Boundary Agreement was implemented in 2015."
+   ],
+   "traps": [
+    "The 1971 Indo-Soviet Treaty and the 1972 Indo-Bangladesh Treaty are different.",
+    "The Ganga Water Treaty (1996) expires in December 2026, not 1997."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Security cooperation versus sovereignty sensitivities.",
+    "Water-sharing (Teesta, Ganga), border management and migration.",
+    "China factor and Bangladesh's strategic hedging."
+   ],
+   "way": [
+    "Renew the Ganga Water Treaty with Teesta framework and basin approach.",
+    "Deepen connectivity, trade (CEPA) and people-centred ties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The India-Bangladesh Treaty of Friendship, Cooperation and Peace of 1972 had a term of",
+    "opts": [
+     "10 years",
+     "20 years",
+     "25 years",
+     "30 years"
+    ],
+    "ans": "C",
+    "exp": "It was a 25-year treaty that lapsed in 1997."
+   },
+   {
+    "q": "Who signed the 1972 treaty for Bangladesh?",
+    "opts": [
+     "Ziaur Rahman",
+     "Sheikh Mujibur Rahman",
+     "Tajuddin Ahmad",
+     "H. M. Ershad"
+    ],
+    "ans": "B",
+    "exp": "Mujib was Bangladesh's Prime Minister."
+   }
+  ],
+  "angles": [
+   "Evaluate the strategic content of the 1972 treaty and why it was not renewed.",
+   "India-Bangladesh relations after 2024: continuity and change."
+  ],
+  "examples": [
+   "Ganga Water Treaty 1996 and its December 2026 expiry as a live agenda.",
+   "2015 LBA exchange of enclaves."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Ganga Water Treaty 1996",
+    "body": "India-Bangladesh; 30-year treaty on sharing Ganga water at Farakka in lean season; due for renewal in December 2026; status of renewal to be confirmed.",
+    "src": "https://www.mea.gov.in/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Indo-Bangla Treaty of Friendship (overview)",
+    "u": "https://en.wikipedia.org/wiki/Indo-Bangla_Treaty_of_Friendship,_Cooperation_and_Peace"
+   },
+   {
+    "t": "Banglapedia: India-Bangladesh Friendship Treaty",
+    "u": "https://en.banglapedia.org/index.php/India-Bangladesh_Friendship_Treaty"
+   }
+  ]
+ },
+ {
+  "id": "0320-mahad-satyagraha-1927",
+  "date": "1927-03-20",
+  "year": 1927,
+  "title": "Mahad Satyagraha: Ambedkar leads Dalits to the Chavdar Tank",
+  "cat": "Society",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "On 20 March 1927 B. R. Ambedkar led thousands to the Chavdar Tank at Mahad (Kolaba, Bombay Presidency) and drank its water, asserting the right of untouchables to public water. Upper castes ritually purified the tank, and the Manusmriti was burned at the December 1927 Mahad conference.",
+  "facts": [
+   "Mahad municipal council passed a resolution in January 1924 (enforcing a 1923 provincial resolution) opening public places to all, but upper castes blocked implementation.",
+   "Ambedkar led the march on 20 March 1927 at a conference of the Bahishkrit Hitakarini Sabha (founded 1924, from memory).",
+   "Tank was ritually purified afterwards; the municipality revoked its resolution on 4 August 1927 (per an official account); caste Hindus sued claiming the tank was private, and the case was sub judice. Bombay High Court ruled for Dalit access in December 1937.",
+   "Manusmriti was burned on 25 December 1927 at the second Mahad conference (26-27 December per some accounts), now observed as Manusmriti Dahan Din.",
+   "20 March is celebrated as Social Empowerment Day (Samajik Sashaktikaran Din) in Maharashtra."
+  ],
+  "present": "The centenary revives debate on caste discrimination, access to public resources and constitutional morality (Article 17 and the Protection of Civil Rights Act); incidents of denied access to water or temples persist.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "ESSAY",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Dalit movement and social reform",
+    "Ambedkar and caste annihilation",
+    "Satyagraha as a method"
+   ],
+   "psir": [
+    "Indian political thought: Ambedkar; social movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Gandhi and Ambedkar: divergent approaches, common goal of amelioration of the downtrodden",
+    "kind": "thematic",
+    "note": "Strategies for the downtrodden; Mahad is Ambedkar's first mass satyagraha"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Dalit identity assertion movements and annihilation of caste",
+    "kind": "thematic",
+    "note": "Dalit assertion"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Event after which Gandhi consistently opposed untouchability",
+    "kind": "thematic",
+    "note": "Anti-untouchability movement in the national movement"
+   },
+   {
+    "y": 2026,
+    "paper": "GS4",
+    "theme": "Ambedkar on civil disobedience as anarchy within a constitutional democracy",
+    "kind": "thematic",
+    "note": "Satyagraha and constitutional morality"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mahad Satyagraha (1927) was for access to the Chavdar Tank; it was led by Ambedkar.",
+    "Ambedkar founded the Bahishkrit Hitakarini Sabha in 1924.",
+    "Manusmriti was publicly burned at Mahad in December 1927.",
+    "Kalaram Temple entry satyagraha at Nashik (1930) was a separate campaign."
+   ],
+   "traps": [
+    "Mahad is for water; Nashik (Kalaram) is for temple entry.",
+    "Poona Pact (1932) is different from the Communal Award and Mahad (1927)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Right to public resources as civil rights before political rights.",
+    "Comparison of Ambedkar and Gandhi on caste.",
+    "Continuity: Article 15, 17, PCR Act 1955 and SC/ST (PoA) Act 1989."
+   ],
+   "way": [
+    "Strengthen enforcement of PoA Act and fast-track trials for caste atrocities.",
+    "Education and community-led water access (Jal Jeevan Mission tap connections reduce caste conflict at sources)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Mahad Satyagraha (1927) led by Ambedkar was for",
+    "opts": [
+     "Temple entry",
+     "Access to a public water tank",
+     "Separate electorates",
+     "Abolition of Zamindari"
+    ],
+    "ans": "B",
+    "exp": "Chavdar Tank at Mahad."
+   },
+   {
+    "q": "Which of the following was burned by Ambedkar at Mahad in December 1927?",
+    "opts": [
+     "Arthashastra",
+     "Manusmriti",
+     "Yajnavalkya Smriti",
+     "Rigveda"
+    ],
+    "ans": "B",
+    "exp": "Manusmriti Dahan on 25 December 1927."
+   }
+  ],
+  "angles": [
+   "How did the Mahad Satyagraha redefine the Dalit question as a question of rights? Discuss.",
+   "Compare Ambedkar's and Gandhi's methods against untouchability."
+  ],
+  "examples": [
+   "Vaikom Satyagraha (1924-25) for road access as a parallel Kerala movement.",
+   "Kalaram Temple Satyagraha (1930)."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Caste atrocities",
+    "body": "NCRB reports registering over 50,000 crimes against Scheduled Castes annually (recent years); figures to be checked from latest NCRB Crime in India.",
+    "src": "https://ncrb.gov.in/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Mahad Satyagraha (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Mahad_Satyagraha"
+   },
+   {
+    "t": "BARTI Mahad Rashtriya Smarak",
+    "u": "https://mahad.barti.in/satyagrah"
+   }
+  ],
+  "unverified": false
+ }
+]

@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "0606-rupee-devaluation-1966",
+  "date": "1966-06-06",
+  "year": 1966,
+  "title": "Devaluation of the rupee (6 June 1966)",
+  "cat": "Economy",
+  "age": 60,
+  "label": "Diamond Jubilee",
+  "bg": "On 6 June 1966 the Indira Gandhi government devalued the rupee from Rs 4.76 to Rs 7.50 per US dollar to correct a balance of payments crisis after the 1965 war, back-to-back droughts and the suspension of foreign aid. It was India's second devaluation after 1949 and was widely seen as a failure.",
+  "facts": [
+   "Parity changed from Rs 4.76 to Rs 7.50 per US dollar on 6 June 1966; RBI describes it as a response to critical external payments disequilibrium.",
+   "The change is 57.5 per cent when measured as a rise in the rupee price of the dollar (Bhagwati-Srinivasan); RBI's chronology records the 36.5 per cent cut in gold content.",
+   "Context: 1965 war with Pakistan, droughts of 1965-66, aid suspended by the US and the World Bank pressed for liberalisation. (from memory)",
+   "Finance Minister was Sachin Chaudhuri; Prime Minister Indira Gandhi had taken office in January 1966. (from memory)",
+   "Export gains were small and aid did not resume as promised; it fed the Plan holiday (1966-69) and later import-substitution tightening. (from memory)"
+  ],
+  "present": "The rupee hit a record low of about 96.97 per dollar in May 2026 (oil shock, West Asia war, outflows); RBI intervened heavily and announced capital-attracting measures on 5 June, and the rupee recovered to about 94 by late June, but pressure returned from July. RBI raised the repo rate by 25 bps to 5.50 per cent in October 2026. A managed devaluation versus a market-driven slide is a live GS3 theme.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Exchange rate regimes and BoP",
+    "Planning era and Plan holiday",
+    "Economic reforms of 1991 (contrast)"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Effect of devaluation: competitiveness, foreign value, trade balance",
+    "kind": "direct",
+    "note": "Tests the word 'necessarily' and J-curve logic"
+   },
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "Government actions including devaluing the domestic currency",
+    "kind": "thematic",
+    "note": "Policy tools to improve exports"
+   },
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Measures to stop the slide of the rupee",
+    "kind": "thematic",
+    "note": "RBI and government responses to depreciation"
+   },
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Gold imports pressure BoP and external value of rupee",
+    "kind": "thematic",
+    "note": "BoP and exchange rate management"
+   },
+   {
+    "y": 1994,
+    "paper": "PRELIMS",
+    "theme": "Meaning of devaluation of a currency",
+    "kind": "direct",
+    "note": "Concept question"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Devaluation is a deliberate official cut in a fixed or pegged exchange rate; depreciation is market-driven.",
+    "India devalued in 1949 (after sterling), 1966 and in July 1991 (two steps).",
+    "1966 rate: Rs 7.50 per dollar; earlier Rs 4.76."
+   ],
+   "traps": [
+    "Devaluation does not necessarily improve the trade balance (J-curve, Marshall-Lerner condition).",
+    "The 1966 devaluation was not part of the 1991 reforms; the rupee became market-determined in stages after 1993."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why it failed: inelastic export supply, no matching liberalisation, aid not resumed, bad monsoons.",
+    "Political economy: devaluation seen as foreign dictation, strengthening the Congress syndicate's push for self-reliance.",
+    "Contrast with 1991, where devaluation came with trade, industrial and fiscal reforms."
+   ],
+   "way": [
+    "Pair any currency adjustment with export competitiveness reforms and credible macro policy.",
+    "Build adequate forex reserves and use calibrated intervention rather than defending a level."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The rupee was devalued to Rs 7.50 per US dollar in:",
+    "opts": [
+     "1949",
+     "1966",
+     "1975",
+     "1991"
+    ],
+    "ans": "B",
+    "exp": "The change took place on 6 June 1966."
+   },
+   {
+    "q": "Which statement about devaluation is correct?",
+    "opts": [
+     "It always improves the trade balance",
+     "It reduces the domestic price of imports",
+     "It makes exports cheaper in foreign currency terms",
+     "It raises the foreign value of the domestic currency"
+    ],
+    "ans": "C",
+    "exp": "Exports become cheaper abroad, but the trade balance need not improve necessarily."
+   }
+  ],
+  "angles": [
+   "Compare the 1966 devaluation with the 1991 adjustment: why did one fail and the other succeed?",
+   "Should RBI defend the rupee at a level or smooth volatility? Discuss with current trends."
+  ],
+  "examples": [
+   "July 1991 adjustment (about 18-19 per cent in two steps) came with the New Industrial Policy.",
+   "1997 Asian crisis shows how sudden currency falls spread across economies."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Rupee at record low in 2026",
+    "body": "Trading Economics and Business Today reports: rupee hit about 96.97 per dollar in May 2026; RBI later raised repo by 25 bps to 5.50 per cent in October 2026 after a cut to 5.25 per cent earlier in the year.",
+    "src": "https://www.businesstoday.in/latest/economy/story/rupee-nears-record-low-at-96-84-but-rbi-governor-says-currency-may-be-undervalued-560170-2026-10-07"
+   }
+  ],
+  "src": [
+   {
+    "t": "RBI chronology 1960-71",
+    "u": "https://rbi.org.in/commonman/English/History/Scripts/Brief_Chro1960to1971.aspx"
+   },
+   {
+    "t": "Bhagwati-Srinivasan, NBER chapter",
+    "u": "https://www.nber.org/system/files/chapters/c4513/c4513.pdf"
+   },
+   {
+    "t": "Rupee record lows, May 2026 (PTI-based reports)",
+    "u": "https://www.deccanherald.com/business/rupee-slips-13-paise-to-hit-fresh-lifetime-low-of-9683-against-us-dollar-4009860"
+   }
+  ]
+ },
+ {
+  "id": "0616-cabinet-mission-1946",
+  "date": "1946-06-16",
+  "year": 1946,
+  "title": "Cabinet Mission: 16 June statement on the interim government",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The Cabinet Mission (Pethick-Lawrence, Cripps, A.V. Alexander) reached India in March 1946. Its 16 May plan proposed a three-tier Union with groups of provinces and a Constituent Assembly. After the Muslim League accepted on 6 June, the 16 June statement outlined an interim government that Congress found unacceptable.",
+  "facts": [
+   "Mission arrived in Delhi on 24 March 1946; the plan of 16 May 1946 rejected a sovereign Pakistan and proposed a Union with Groups A, B and C.",
+   "Muslim League accepted the 16 May plan on 6 June 1946; Congress accepted the long-term part with reservations.",
+   "The 16 June 1946 statement proposed a 14-member interim government; Congress objected because no nationalist Muslim was in its quota.",
+   "League withdrew its acceptance on 29 July 1946; Direct Action Day followed on 16 August 1946.",
+   "Interim Government was sworn in on 2 September 1946; League joined on 26 October 1946; the Constituent Assembly first met on 9 December 1946."
+  ],
+  "present": "The 80th year reopens the debate on partition's inevitability and on federal design: the plan's weak-centre Union with grouping anticipates later asymmetric federalism debates in India and Pakistan.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Freedom struggle 1940-47",
+    "Constituent Assembly formation",
+    "Partition and its causes"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Making of the Constitution"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1996,
+    "paper": "PRELIMS",
+    "theme": "Which statement is not correct about the Cabinet Mission Plan",
+    "kind": "direct",
+    "note": "Provisions of the Plan"
+   },
+   {
+    "y": 2006,
+    "paper": "PRELIMS",
+    "theme": "Portfolio of Rajendra Prasad in the 1946 Interim Government",
+    "kind": "direct",
+    "note": "Interim Government composition"
+   },
+   {
+    "y": 1998,
+    "paper": "PRELIMS",
+    "theme": "Liaquat Ali Khan's portfolio when League joined the Interim Government",
+    "kind": "direct",
+    "note": "Finance portfolio, Oct 1946"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Constituent Assembly's historic task of drafting the Constitution",
+    "kind": "thematic",
+    "note": "Assembly's origin traces to the Mission plan"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Cripps Mission proposals (Constituent Assembly composition)",
+    "kind": "thematic",
+    "note": "Compare 1942 offer with 1946 plan"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Cabinet Mission members: Pethick-Lawrence, Stafford Cripps and A.V. Alexander.",
+    "The plan envisaged a three-tier Union and a 389-member Constituent Assembly (296 from British India).",
+    "Interim Government of 2 September 1946: Nehru as Vice-President of the Executive Council."
+   ],
+   "traps": [
+    "Cabinet Mission (1946) differs from the Cripps Mission (1942).",
+    "The 16 May plan is the long-term constitutional scheme; the 16 June statement concerns the interim government."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Plan's logic: avoid partition through grouping and a weak centre.",
+    "Why it failed: Congress-League differences over grouping, parity and nationalist Muslims, plus League withdrawal.",
+    "Link to Direct Action, Mountbatten Plan and speed of partition."
+   ],
+   "way": [
+    "Teach the case as a lesson on negotiated federal bargains and their fragility under communal mobilisation.",
+    "Link the grouping idea to the Constituent Assembly's later choice of a strong Centre."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Cabinet Mission's 16 May 1946 plan proposed:",
+    "opts": [
+     "A sovereign Pakistan",
+     "A Union with Groups of provinces",
+     "Dominion status with partition",
+     "Direct elections on adult franchise"
+    ],
+    "ans": "B",
+    "exp": "It rejected Pakistan and proposed a three-tier Union with Groups A, B and C."
+   },
+   {
+    "q": "Who among the following was NOT a member of the Cabinet Mission?",
+    "opts": [
+     "Pethick-Lawrence",
+     "Stafford Cripps",
+     "A.V. Alexander",
+     "Lord Wavell"
+    ],
+    "ans": "D",
+    "exp": "Wavell was the Viceroy, not a delegate of the Mission."
+   }
+  ],
+  "angles": [
+   "Cabinet Mission Plan was the last chance to avert partition. Critically examine.",
+   "How did the interim government shape the Constituent Assembly's constitutional choices?"
+  ],
+  "examples": [
+   "Provinces were grouped as A (Hindu-majority), B (north-west Muslim-majority) and C (north-east).",
+   "Direct Action Day (16 August 1946) in Calcutta showed the cost of failed negotiation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Cabinet Mission 1946, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India"
+   },
+   {
+    "t": "Constitution of India: Cabinet Mission Plan",
+    "u": "https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/"
+   }
+  ]
+ },
+ {
+  "id": "0618-first-amendment-1951",
+  "date": "1951-06-18",
+  "year": 1951,
+  "title": "Constitution (First Amendment) Act, 1951",
+  "cat": "Polity",
+  "age": 75,
+  "label": "Platinum Jubilee",
+  "bg": "Enacted on 18 June 1951 by the Provisional Parliament, it curbed property and speech rights after courts struck down land reform and press laws. It added Article 15(4), Articles 31A and 31B, the Ninth Schedule and widened Article 19(2) grounds, reshaping the balance between rights and social reform.",
+  "facts": [
+   "Bill moved by Nehru in the Provisional Parliament in May 1951 (sources give 10 or 12 May); enacted on 18 June 1951.",
+   "Added Article 15(4): special provisions for socially and educationally backward classes, SCs and STs (after the Champakam Dorairajan case).",
+   "Added Articles 31A and 31B and the Ninth Schedule, which began with 13 land reform laws such as the Bihar Land Reforms Act 1950.",
+   "Article 19(2) was widened to add public order, friendly relations with foreign states and incitement to an offence; the word 'reasonable' was inserted before 'restrictions' (exact clause wording from memory).",
+   "Shankari Prasad (1951) upheld Parliament's power to amend Fundamental Rights; I.R. Coelho (2007) later made Ninth Schedule laws after 24 April 1973 reviewable on basic structure."
+  ],
+  "present": "The 75th year (JGU paper 'First Amendment at 75') revives the debate on reasonable restrictions, Ninth Schedule shields for reservation laws, and free speech limits in the digital age.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Fundamental Rights vs DPSP",
+    "Constitutional amendments",
+    "Ninth Schedule and basic structure"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Constitutional amendments"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Ninth Schedule introduced during whose prime ministership",
+    "kind": "direct",
+    "note": "Nehru, First Amendment 1951"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Parliament placing laws in the Ninth Schedule and judicial review",
+    "kind": "direct",
+    "note": "Coelho 2007 position"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 31B and the Ninth Schedule were added by the First Amendment, 1951.",
+    "Article 15(4) was inserted by the First Amendment; Article 15(5) came with the 93rd Amendment (2005).",
+    "First Amendment added Articles 31A and 31B and amended Articles 15, 19, 85, 87, 174, 176, 341, 342, 372 and 376."
+   ],
+   "traps": [
+    "Ninth Schedule laws are not immune from review; Coelho 2007 allows challenge for basic structure violation.",
+    "Article 19(2) grounds: sovereignty and integrity were added by the 16th Amendment (1963), not the First."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Judiciary-executive conflict: Zamindari abolition and press freedom rulings prompted the Act.",
+    "Rights balance: social justice versus property and speech rights.",
+    "Misuse of Ninth Schedule as a shield for ordinary laws, eg Tamil Nadu 69 per cent reservation."
+   ],
+   "way": [
+    "Subject Ninth Schedule additions to rigorous basic structure review.",
+    "Define 'reasonable restriction' with proportionality tests to protect speech."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Ninth Schedule was added to the Constitution by:",
+    "opts": [
+     "Constitution (First Amendment) Act 1951",
+     "Constitution (24th Amendment) 1971",
+     "42nd Amendment 1976",
+     "44th Amendment 1978"
+    ],
+    "ans": "A",
+    "exp": "Article 31B and the Ninth Schedule were inserted in 1951."
+   },
+   {
+    "q": "Article 15(4) allows the State to make special provision for:",
+    "opts": [
+     "Women and children",
+     "Socially and educationally backward classes, SCs and STs",
+     "Minorities in education",
+     "Economically weaker sections"
+    ],
+    "ans": "B",
+    "exp": "Added by the First Amendment after the Champakam Dorairajan case."
+   }
+  ],
+  "angles": [
+   "First Amendment: balance between social justice and individual rights. Discuss.",
+   "Does the Ninth Schedule still serve a purpose after Coelho (2007)?"
+  ],
+  "examples": [
+   "Romesh Thappar and Brij Bhushan (1950) struck down press curbs, leading to Article 19(2) expansion.",
+   "Kameshwar Singh case (Patna High Court) triggered land reform protection."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "I.R. Coelho v State of Tamil Nadu (2007)",
+    "body": "Nine-judge bench of the Supreme Court held that laws placed in the Ninth Schedule after 24 April 1973 are open to judicial review on the basic structure test.",
+    "src": "https://indiankanoon.org/doc/1612193/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Constitution First Amendment Act, text",
+    "u": "https://www.constitution.org/1-Constitution/cons/india/tamnd1.htm"
+   },
+   {
+    "t": "JGU: First Amendment at 75",
+    "u": "https://pure.jgu.edu.in/id/eprint/11729/1/First%20Amendment%20at%2075.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0616-soweto-1976",
+  "date": "1976-06-16",
+  "year": 1976,
+  "title": "Soweto student uprising against apartheid schooling",
+  "cat": "History",
+  "age": 50,
+  "label": "Golden Jubilee",
+  "bg": "On 16 June 1976 thousands of Black schoolchildren in Soweto, Johannesburg, marched against the compulsory use of Afrikaans as a medium of instruction. Police opened fire, killing 12-year-old Hector Pieterson among the first, and the revolt spread nationwide, reviving resistance to apartheid and shaping international pressure.",
+  "facts": [
+   "Protest was against the 1974 Afrikaans Medium Decree under the apartheid Bantu Education framework (1953).",
+   "Orlando West Junior School and Orlando High were focal points; Sam Nzima's photograph of the dying Hector Pieterson became a global symbol.",
+   "Death toll is disputed: at least 176 in official counts, 'over 200' in AP coverage of the 50th anniversary, and estimates up to about 700 (from memory).",
+   "UN Security Council Resolution 392 (19 June 1976) condemned the killings and apartheid. (from memory)",
+   "16 June is Youth Day in South Africa; apartheid ended with the 1994 elections after Mandela's release in 1990."
+  ],
+  "present": "On 16 June 2026 President Ramaphosa led the 50th anniversary Youth Day commemoration (wreath at the Hector Pieterson Memorial, a commemorative coin issued by SARB), urged the private sector to create jobs for under-35s, and also marked 70 years of the 1956 Women's March and 30 years of the 1996 Constitution.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation and racial movements",
+    "Apartheid and India's role",
+    "Youth and education inequality"
+   ],
+   "psir": [
+    "International Politics: Africa; India's Foreign Policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India pursuing foreign policy objectives through IBSA (India, Brazil, South Africa)",
+    "kind": "thematic",
+    "note": "South Africa in India's multilateral diplomacy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Soweto stands for South Western Townships near Johannesburg.",
+    "India imposed sanctions on South Africa in 1946, the first country to do so.",
+    "Mandela was released on 11 February 1990 and became President in May 1994."
+   ],
+   "traps": [
+    "Sharpeville massacre (1960) is a different event from Soweto (1976).",
+    "The language issue was Afrikaans as a medium alongside English, not a ban on English."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of youth in anti-apartheid struggle and Black Consciousness (Steve Biko).",
+    "International isolation: UN resolutions, arms embargo 1977, sports and economic sanctions.",
+    "India's early and consistent anti-apartheid stance in the UN."
+   ],
+   "way": [
+    "Education-led equity: language and curriculum reforms that include mother tongue plus access.",
+    "Link youth movements to constructive policy dialogue rather than repression."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Soweto uprising of 1976 began as a protest against:",
+    "opts": [
+     "Pass laws",
+     "Afrikaans as a medium of instruction",
+     "Forced removals",
+     "Group Areas Act"
+    ],
+    "ans": "B",
+    "exp": "Students opposed compulsory Afrikaans teaching."
+   },
+   {
+    "q": "Which country first imposed sanctions on South Africa over racial policy?",
+    "opts": [
+     "USA",
+     "UK",
+     "India",
+     "Ghana"
+    ],
+    "ans": "C",
+    "exp": "India imposed trade sanctions in 1946 over discrimination against Indians."
+   }
+  ],
+  "angles": [
+   "Role of student movements in the fall of apartheid.",
+   "India and South Africa: from anti-apartheid solidarity to strategic partnership."
+  ],
+  "examples": [
+   "Steve Biko's Black Consciousness Movement shaped the 1976 mobilisation.",
+   "Nelson Mandela's release in 1990 and the 1994 democratic election closed the apartheid chapter."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Al Jazeera: 50 years after Soweto",
+    "u": "https://www.aljazeera.com/news/2026/6/16/post-apartheid-south-africa-50-years-after-soweto-riots-what-has-changed"
+   },
+   {
+    "t": "Africanews: 50th anniversary",
+    "u": "https://www.africanews.com/2026/06/12/south-africa-marks-50th-anniversary-of-the-1976-student-uprising/"
+   },
+   {
+    "t": "Ramaphosa, Youth Day 2026",
+    "u": "https://www.gov.za/news/speeches/president-cyril-ramaphosa-youth-day-2026-16-jun-2026"
+   }
+  ]
+ },
+ {
+  "id": "0621-narasimha-rao-1991",
+  "date": "1991-06-21",
+  "year": 1991,
+  "title": "P.V. Narasimha Rao sworn in; 1991 reforms begin",
+  "cat": "Economy",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "After Rajiv Gandhi's assassination on 21 May 1991, Congress formed a minority government under P.V. Narasimha Rao on 21 June 1991. With foreign exchange reserves covering about two weeks of imports, Rao and Finance Minister Manmohan Singh launched devaluation, a new industrial policy and structural reforms in July 1991.",
+  "facts": [
+   "Rao took oath as the 9th Prime Minister on 21 June 1991 leading a minority Congress government. (minority status from memory)",
+   "Manmohan Singh became Finance Minister; the rupee was devalued in two steps on 1 July (about 9 per cent) and 3 July 1991 (about 11 per cent).",
+   "New Industrial Policy was announced on the eve of the 24 July 1991 Budget, ending most licensing and reducing public sector reservation.",
+   "Gold was pledged to raise foreign currency in May and July 1991 amid the balance of payments crisis. (from memory)",
+   "Rao was awarded the Bharat Ratna posthumously in 2024."
+  ],
+  "present": "The 35th year invites a review of liberalisation's legacy against the 2026 rupee fall, trade tensions and the debate on the next generation of reforms.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Economic reforms of 1991",
+    "Coalition and minority governments",
+    "Industrial policy"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Economic reforms"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Governmental system's response to LPG demands since 1991",
+    "kind": "direct",
+    "note": "Institutional response to reforms"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Indian economy after 1991 liberalisation",
+    "kind": "direct",
+    "note": "Productivity and sector shares"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "What occurred after 1991 liberalisation",
+    "kind": "direct",
+    "note": "Exports and sector share trends"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "President's role during minority and coalition governments",
+    "kind": "thematic",
+    "note": "Minority government context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "New Industrial Policy 1991 abolished industrial licensing except for a few industries.",
+    "FERA was replaced by FEMA in 1999.",
+    "The 1991 reforms are known as LPG: Liberalisation, Privatisation, Globalisation."
+   ],
+   "traps": [
+    "Narasimha Rao was PM from 1991 to 1996, not from 1990.",
+    "Capital account convertibility was not introduced in 1991; current account convertibility came in 1994."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Crisis-driven reform: BoP crisis, Gulf War oil shock, political instability.",
+    "Winners and losers: growth, services boom, inequality and agrarian distress.",
+    "Federal impact: state competition for investment."
+   ],
+   "way": [
+    "Second-generation reforms in labour, land and judicial processes.",
+    "Combine growth with social protection and skilling."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The New Industrial Policy was announced in:",
+    "opts": [
+     "June 1991",
+     "July 1991",
+     "March 1992",
+     "April 1993"
+    ],
+    "ans": "B",
+    "exp": "24 July 1991."
+   },
+   {
+    "q": "Who was the Finance Minister in the Rao government of 1991?",
+    "opts": [
+     "Pranab Mukherjee",
+     "Manmohan Singh",
+     "Yashwant Sinha",
+     "P. Chidambaram"
+    ],
+    "ans": "B",
+    "exp": "Dr Manmohan Singh."
+   }
+  ],
+  "angles": [
+   "Evaluate 35 years of reforms: growth versus inclusion.",
+   "Can a minority government carry through radical reform? Rao's case."
+  ],
+  "examples": [
+   "Delicensing and MRTP relaxation opened IT and telecom.",
+   "SEBI statutory status in 1992 and the 1994 NSE start reformed capital markets."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "RBI: Brief chronology 1991",
+    "u": "https://rbi.org.in/commonman/English/History/Scripts/Brief_Chro1960to1971.aspx"
+   },
+   {
+    "t": "Prime Minister of India: Rao",
+    "u": "https://www.pmindia.gov.in/en/former_pm/shri-p-v-narasimha-rao/"
+   }
+  ]
+ },
+ {
+  "id": "0601-deve-gowda-1996",
+  "date": "1996-06-01",
+  "year": 1996,
+  "title": "H.D. Deve Gowda sworn in; United Front coalition government",
+  "cat": "Polity",
+  "age": 30,
+  "label": "Pearl Jubilee",
+  "bg": "After the 1996 Lok Sabha election produced a hung House and Vajpayee's 13-day government fell, H.D. Deve Gowda became Prime Minister on 1 June 1996 heading the United Front, a 13-party coalition supported from outside by Congress. It marked the peak of regional parties in Delhi.",
+  "facts": [
+   "Sworn in on 1 June 1996 as the 11th Prime Minister, after resigning as Chief Minister of Karnataka on 30 May; head of a 14-party United Front.",
+   "United Front was a coalition of regional and Left parties with Congress giving outside support. (from memory)",
+   "Vajpayee's first government lasted 13 days (16-28 May 1996) before resigning without a vote. (from memory)",
+   "He lost a confidence vote on 11 April 1997 and resigned; I.K. Gujral was sworn in on 21 April 1997.",
+   "He entered Parliament through Rajya Sabha while PM. (from memory)"
+  ],
+  "present": "The 30th year feeds the debate on coalition governance and regional parties' role, relevant after a decade of single-party majorities and partner-dependent governments since 2024.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Coalition politics and Anti-defection",
+    "Role of President in hung Parliament",
+    "Regional parties"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Coalition politics, regional parties"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "From one dominant party system to coalition politics",
+    "kind": "thematic",
+    "note": "Coalition phase 1989-2014"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "One-party dominant to one-party led coalition",
+    "kind": "thematic",
+    "note": "Party system changes"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "President's role in minority and coalition governments",
+    "kind": "thematic",
+    "note": "Choice of PM, 1996 precedent"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "Coalition politics, consensus in governance",
+    "kind": "thematic",
+    "note": "Recent re-emphasis"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Gujral doctrine and its relevance",
+    "kind": "thematic",
+    "note": "Foreign policy under United Front"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Gowda was the 11th PM; Gujral the 12th.",
+    "Gujral Doctrine: non-reciprocal concessions to smaller neighbours (five principles).",
+    "The 91st Amendment (2003) limits the size of Council of Ministers to 15 per cent of Lok Sabha."
+   ],
+   "traps": [
+    "Vajpayee's 1996 government did not seek a confidence vote and lapsed in 13 days; his 1998 government lasted 13 months.",
+    "The United Front was supported from outside by Congress; it was not a Congress-led alliance."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Coalition era: policy compromise, instability and decentralisation.",
+    "Role of regional parties in foreign policy and federal bargaining.",
+    "President's discretion in inviting the single largest party or a pre-poll alliance."
+   ],
+   "way": [
+    "Codify rules for government formation in hung Parliaments.",
+    "Strengthen anti-defection and consensual policy through common minimum programmes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who succeeded H.D. Deve Gowda as Prime Minister in 1997?",
+    "opts": [
+     "Chandra Shekhar",
+     "I.K. Gujral",
+     "Atal Bihari Vajpayee",
+     "P.V. Narasimha Rao"
+    ],
+    "ans": "B",
+    "exp": "Gujral took over in April 1997."
+   },
+   {
+    "q": "The United Front government of 1996 was supported from outside by:",
+    "opts": [
+     "BJP",
+     "Congress",
+     "Shiv Sena",
+     "AIADMK"
+    ],
+    "ans": "B",
+    "exp": "Congress provided external support."
+   }
+  ],
+  "angles": [
+   "Coalition politics: boon or bane for Indian democracy?",
+   "Examine the President's role in government formation after a hung verdict."
+  ],
+  "examples": [
+   "1999 Vajpayee government fell by one vote showing coalition fragility.",
+   "UPA (2004) and NDA (2024) cases show alliance management."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Prime Minister of India: H.D. Deve Gowda",
+    "u": "https://www.pmindia.gov.in/en/former_pm/shri-h-d-deve-gowda/"
+   }
+  ]
+ },
+ {
+  "id": "0601-nepal-royal-massacre-2001",
+  "date": "2001-06-01",
+  "year": 2001,
+  "title": "Nepalese royal massacre and the end of monarchy",
+  "cat": "IR",
+  "age": 25,
+  "label": "Silver Jubilee",
+  "bg": "On 1 June 2001 nine members of Nepal's royal family, including King Birendra and Queen Aishwarya, were shot dead at Narayanhiti Palace by Crown Prince Dipendra, who then died. Gyanendra became king, and the shock deepened the Maoist insurgency, ending in the abolition of monarchy in 2008.",
+  "facts": [
+   "Date: 1 June 2001; King Birendra, Queen Aishwarya and other royals were killed at the palace. (details of the massacre from memory)",
+   "Gyanendra, Birendra's brother, was crowned; he imposed direct rule in February 2005. (from memory)",
+   "Jan Andolan II (April 2006) restored Parliament and ended the Maoist war with the Comprehensive Peace Agreement (November 2006). (from memory)",
+   "Nepal was declared a federal democratic republic on 28 May 2008. (from memory)",
+   "New Constitution promulgated in 2015 (from memory); Gen Z protests of September 2025 forced Oli's resignation (from memory); Balendra Shah (RSP won 182 of 275 seats on 5 March 2026) was sworn in as the 47th PM on 27 March 2026."
+  ],
+  "present": "Shah made his first bilateral visit to India on 22-23 November 2026: India announced Rs 15,000 crore (about 1.6 billion dollars) in assistance (Rs 3,500 crore grant, Rs 11,500 crore line of credit), eight MoUs and a 'Viksit Bharat and Samunnat Nepal' vision document; the 1950 Treaty may be reviewed by mutual consent; boundary issues remain.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Nepal relations",
+    "Monarchy to republic",
+    "Neighbourhood first"
+   ],
+   "psir": [
+    "India's Foreign Policy: Neighbours"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Indo-Nepal prospects after new Nepalese map claiming Indian territory",
+    "kind": "thematic",
+    "note": "Boundary disputes"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-China-Nepal trilateral economic engagement",
+    "kind": "thematic",
+    "note": "Nepal's connectivity role"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nepal became a republic on 28 May 2008.",
+    "India-Nepal Treaty of Peace and Friendship was signed in 1950.",
+    "Lipulekh, Kalapani and Limpiyadhura are disputed areas on the western border."
+   ],
+   "traps": [
+    "The 2001 massacre is not the same as the 2006 Jan Andolan.",
+    "Treaty of Sugauli (1816) is not the 1950 Treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Political transition: monarchy to republic, federalism and instability.",
+    "India-Nepal: open border, Gurkha recruitment, hydropower, trade and boundary.",
+    "China's BRI and India's neighbourhood first response."
+   ],
+   "way": [
+    "Institutionalise boundary talks via the Boundary Working Group.",
+    "Deepen connectivity and hydropower trade to stabilise ties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nepal was declared a republic in:",
+    "opts": [
+     "2001",
+     "2006",
+     "2008",
+     "2015"
+    ],
+    "ans": "C",
+    "exp": "28 May 2008."
+   },
+   {
+    "q": "The India-Nepal Treaty of Peace and Friendship was signed in:",
+    "opts": [
+     "1816",
+     "1950",
+     "1965",
+     "1996"
+    ],
+    "ans": "B",
+    "exp": "Signed 31 July 1950."
+   }
+  ],
+  "angles": [
+   "Examine India's Nepal policy in light of political transitions.",
+   "Do open borders help or hurt India-Nepal ties?"
+  ],
+  "examples": [
+   "Pancheshwar project and power trade agreements show cooperation.",
+   "Lipulekh row (2020) shows persistent boundary issues."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA: India-Nepal relations",
+    "u": "https://www.mea.gov.in/Portal/ForeignRelation/Nepal-000doc.pdf"
+   },
+   {
+    "t": "IDSA: Balen Shah's visit",
+    "u": "https://idsa.in/publisher/comments/prime-minister-balen-shahs-visit-and-india-nepal-relations"
+   },
+   {
+    "t": "Balendra Shah sworn in, 27 March 2026",
+    "u": "https://www.newsonair.gov.in/balendra-shah-sworn-in-as-nepals-youngest-democratically-elected-prime-minister"
+   },
+   {
+    "t": "Seven takeaways from Shah's India visit, Kathmandu Post",
+    "u": "https://kathmandupost.com/national/2026/11/24/seven-takeaways-from-prime-minister-balendra-shah-s-india-visit"
+   }
+  ]
+ },
+ {
+  "id": "0603-montenegro-2006",
+  "date": "2006-06-03",
+  "year": 2006,
+  "title": "Montenegro declares independence",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "After a referendum on 21 May 2006 passed with about 55.5 per cent, just above the 55 per cent threshold, Montenegro's parliament declared independence on 3 June 2006, dissolving the State Union with Serbia. It joined the UN on 28 June 2006, NATO in 2017 and is negotiating EU entry.",
+  "facts": [
+   "Referendum on 21 May 2006; independence declared 3 June 2006.",
+   "Admitted to the UN on 28 June 2006 as the 192nd member.",
+   "Joined NATO on 5 June 2017; EU candidate since 2010 and negotiations opened in 2012. (from memory)",
+   "Chapter count: 18 of 33 provisionally closed by 14 July 2026 (PM's Office); later reports say 21 by October and 27 by November 2026 (single press source, not verified).",
+   "Government targets accession around 2028 (PISM, August 2026 says this may slip); ratification by all member states is the final hurdle."
+  ],
+  "present": "In the 20th year Montenegro is the frontrunner in EU enlargement: all 33 chapters opened, most provisionally closed during 2026; the Western Balkans are back on the agenda after the Ukraine war.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Disintegration of Yugoslavia",
+    "EU enlargement",
+    "Self-determination"
+   ],
+   "psir": [
+    "International Politics: Regional organisations, EU"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Sea and bordering country pairs (Adriatic, Black Sea)",
+    "kind": "thematic",
+    "note": "Balkan geography"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Impacts of Soviet disintegration on developing nations",
+    "kind": "thematic",
+    "note": "State breakup and new states"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Capital: Podgorica; currency: euro (unilaterally adopted).",
+    "Montenegro joined NATO in 2017.",
+    "It is bounded by Croatia, Bosnia and Herzegovina, Serbia, Kosovo, Albania and the Adriatic."
+   ],
+   "traps": [
+    "Montenegro is not an EU member; it is a candidate.",
+    "Serbia and Montenegro (2003-06) was a union, distinct from the FR Yugoslavia."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peaceful secession through a referendum with a super-majority threshold.",
+    "EU conditionality: rule of law, judicial reform.",
+    "Great-power competition in the Balkans: Russia, EU, China."
+   ],
+   "way": [
+    "Merit-based EU accession with a credible timeline.",
+    "Regional reconciliation initiatives."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Montenegro became a UN member in:",
+    "opts": [
+     "2002",
+     "2006",
+     "2008",
+     "2017"
+    ],
+    "ans": "B",
+    "exp": "28 June 2006."
+   },
+   {
+    "q": "Montenegro joined NATO in:",
+    "opts": [
+     "2009",
+     "2013",
+     "2017",
+     "2020"
+    ],
+    "ans": "C",
+    "exp": "2017."
+   }
+  ],
+  "angles": [
+   "Does EU enlargement offer stability in the Western Balkans?",
+   "Self-determination versus territorial integrity: Montenegro and Kosovo."
+  ],
+  "examples": [
+   "Slovenia and Croatia (1991) show earlier dissolution paths.",
+   "Kosovo's 2008 declaration shows contested recognition."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "EEAS: Montenegro",
+    "u": "https://www.eeas.europa.eu/delegations/montenegro/historic-day-european-unions-enlargement-policy_en"
+   },
+   {
+    "t": "PISM: Montenegro closed most chapters",
+    "u": "https://pism.pl/publications/montenegro-has-closed-most-of-the-chapters-in-its-eu-accession-negotiations"
+   }
+  ]
+ }
+]

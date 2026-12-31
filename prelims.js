@@ -117,13 +117,14 @@ r.post("/tests/:id/submit", wrap(async (req, res) => {
   const t = await PT.findById(req.params.id); if (!t) return res.status(404).json({ error: "Test not found" });
   if (t.submittedAt) return res.json(await review(t.toObject()));
   const responses = req.body.responses || {};
-  const qs = await PQ.find({ qid: { $in: t.qids } }).select("qid answer theme exam year pattern.qtype").lean();
+  const qs = await PQ.find({ qid: { $in: t.qids } }).select("qid answer theme exam year pattern.qtype dropped").lean();
   const by = Object.fromEntries(qs.map(q => [q.qid, q]));
   const R = t.marking?.right ?? 2, W = t.marking?.wrong ?? -0.66;
-  let correct = 0, wrong = 0, skipped = 0;
+  let correct = 0, wrong = 0, skipped = 0, dropped = 0;
   const byTheme = {}, byType = {}, ops = [];
   for (const id of t.qids) {
     const q = by[id]; if (!q) continue;
+    if (q.dropped) { dropped++; continue; }            // dropped by UPSC: not scored
     const ans = responses[id]?.ans || null, res_ = !ans ? "skipped" : ans === q.answer ? "correct" : "wrong";
     if (res_ === "correct") correct++; else if (res_ === "wrong") wrong++; else skipped++;
     for (const [o, k] of [[byTheme, q.theme], [byType, q.pattern?.qtype || "Other"]]) {
@@ -133,10 +134,10 @@ r.post("/tests/:id/submit", wrap(async (req, res) => {
     ops.push({ updateOne: { filter: { qid: id }, update: { $inc: inc, $set: { "stats.last": res_, "stats.lastAt": new Date() } } } });
   }
   if (ops.length) await PQ.bulkWrite(ops);
-  const n = t.qids.length, score = +(correct * R + wrong * W).toFixed(2);
+  const n = t.qids.length - dropped, score = +(correct * R + wrong * W).toFixed(2);
   const secs = Object.values(responses).reduce((s, x) => s + (+x.secs || 0), 0);
   t.responses = responses; t.submittedAt = new Date(); t.seconds = +req.body.seconds || 0;
-  t.result = { n, correct, wrong, skipped, score, max: n * R, accuracy: correct + wrong ? Math.round(100 * correct / (correct + wrong)) : 0,
+  t.result = { n, correct, wrong, skipped, dropped, score, max: n * R, accuracy: correct + wrong ? Math.round(100 * correct / (correct + wrong)) : 0,
     negative: +(wrong * W).toFixed(2), byTheme, byType, avgSecs: n ? Math.round((t.seconds || secs) / n) : 0 };
   t.markModified("responses"); t.markModified("result");
   await t.save();

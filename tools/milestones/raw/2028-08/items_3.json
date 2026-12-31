@@ -1,0 +1,787 @@
+[
+ {
+  "id": "0811-102nd-amendment-ncbc-2018",
+  "date": "2018-08-11",
+  "year": 2018,
+  "title": "102nd Amendment gives constitutional status to NCBC",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "The Constitution (102nd Amendment) Act, 2018 (Gazette-dated 11 August 2018; assent date quoted as 8-11 August in secondary sources) inserted Article 338B, creating the National Commission for Backward Classes as a constitutional body, and Article 342A on the list of socially and educationally backward classes.",
+  "facts": [
+   "Published in the Gazette dated 11 August 2018 after passage in both Houses (assent date varies in secondary sources: 8 or 11 August); Rajya Sabha amended the Bill and Lok Sabha accepted (from memory). Brought into force by notification.",
+   "Article 338B created a constitutional NCBC; the earlier statutory body under the 1993 Act was replaced.",
+   "Article 342A empowers the President to specify SEBCs, with Parliament's law needed to alter the list.",
+   "Article 366(26C) defined SEBCs.",
+   "The 105th Amendment (2021) restored states' power to identify SEBCs after the Supreme Court's May 2021 Maratha quota ruling (Jaishri Patil)."
+  ],
+  "present": "Backward-class identification remains central to reservation politics (Maratha, Jat, sub-categorisation of OBCs, caste census debates).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Statutory, regulatory and quasi-judicial bodies",
+    "Reservation and backward classes"
+   ],
+   "psir": [
+    "Caste and politics in India"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "Role of NCBC after transformation from statutory to constitutional body",
+    "kind": "direct",
+    "note": "Direct"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Emergence of backward classes in Indian politics",
+    "kind": "thematic",
+    "note": "Political context"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Statements on NCBC among constitutional/statutory bodies",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2023 asked about the National Commission for Backward Classes and other commissions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "102nd Amendment: Articles 338B, 342A and 366(26C).",
+    "NCBC had statutory status from 1993.",
+    "105th Amendment 2021 restored states' power over SEBC lists."
+   ],
+   "traps": [
+    "NCSC (Article 338) and NCST (338A) are different from NCBC (338B).",
+    "Article 342A concerns the Central list; states regained power through the 105th Amendment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutional status versus quasi-judicial powers.",
+    "Federal concern: states' power over SEBC lists.",
+    "Role in OBC inclusion and sub-categorisation (Rohini Commission)."
+   ],
+   "way": [
+    "Clarify central versus state list roles.",
+    "Use caste data for evidence-based identification."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Article was inserted by the 102nd Amendment to create the NCBC?",
+    "opts": [
+     "338",
+     "338A",
+     "338B",
+     "342"
+    ],
+    "ans": "C",
+    "exp": "Article 338B."
+   },
+   {
+    "q": "Article 342A relates to:",
+    "opts": [
+     "SEBCs list",
+     "Scheduled Tribes",
+     "Scheduled Castes",
+     "Anglo-Indians"
+    ],
+    "ans": "A",
+    "exp": "President specifies SEBCs."
+   }
+  ],
+  "angles": [
+   "Evaluate the constitutional status of NCBC.",
+   "Federalism implications of the 102nd Amendment."
+  ],
+  "examples": [
+   "Jaishri Patil v Maharashtra (SC, May 2021).",
+   "Rohini Commission on OBC sub-categorisation."
+  ],
+  "data": [],
+  "unverified": true,
+  "src": [
+   {
+    "t": "PRS India: Constitution (123rd Amendment) Bill 2017",
+    "u": "https://prsindia.org/billtrack/the-constitution-123rd-amendment-bill-2017-national-commission-for-backward-classes"
+   }
+  ]
+ },
+ {
+  "id": "0816-kerala-floods-2018",
+  "date": "2018-08-16",
+  "year": 2018,
+  "title": "Kerala floods of August 2018",
+  "cat": "Environment",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "Rainfall roughly 164 per cent above normal in 1-19 August 2018 (from memory) triggered Kerala's worst floods in a century. The Centre declared a Level 3 (severe) calamity; about a million people were evacuated. Debate on dam management and ecologically sensitive Western Ghats followed.",
+  "facts": [
+   "Deaths estimated at 483 to 500; about one million evacuated; 1.2 million sheltered in over 3,000 camps.",
+   "35 of Kerala's 54 dams opened for the first time; all five Idukki shutters opened together.",
+   "Damage estimated at about Rs 40,000 crore by the state (from memory); Level 3 calamity declared.",
+   "Studies by IIT Madras, Purdue and IIT Gandhinagar attributed the floods mainly to extreme rain.",
+   "Gadgil (2011) and Kasturirangan (2013) reports on Western Ghats ecological sensitivity were revived in debate."
+  ],
+  "present": "Wayanad landslides (2024) and urban floods show the pattern persists, tied to climate change, land use and dam operation protocols.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Disaster management",
+    "Floods and landslides",
+    "Western Ghats ecology"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Urban flooding as climate-induced disaster: causes and features of two major floods",
+    "kind": "thematic",
+    "note": "Flood disaster"
+   },
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "Disaster management: shift from reactive approach",
+    "kind": "thematic",
+    "note": "NDMA reform"
+   },
+   {
+    "y": 2025,
+    "paper": "GS4",
+    "theme": "Case study on heavy rains in a hilly district in August",
+    "kind": "thematic",
+    "note": "Administrative ethics in disaster response"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Gadgil and Kasturirangan Committee reports (Western Ghats)",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2016 tested the Western Ghats committee reports that were revived in the 2018 flood debate"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kerala floods 2018: Level 3 calamity.",
+    "Gadgil panel (WGEEP) 2011; Kasturirangan panel 2013.",
+    "Idukki and Mullaperiyar dams in the debate."
+   ],
+   "traps": [
+    "A Level 3 calamity is not a National Disaster declaration under the DM Act.",
+    "Gadgil recommended most of the Ghats as ecologically sensitive; Kasturirangan about 37 per cent."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Extreme rainfall versus dam management.",
+    "Land use and quarrying in the Ghats.",
+    "Relief, PDNA and rebuilding."
+   ],
+   "way": [
+    "Adopt dam rule curves and early warning.",
+    "Regulate construction in flood plains and ecologically sensitive zones."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which committee submitted a report on the Western Ghats in 2011?",
+    "opts": [
+     "Kasturirangan",
+     "Gadgil",
+     "Rangarajan",
+     "Madhav Menon"
+    ],
+    "ans": "B",
+    "exp": "WGEEP chaired by Madhav Gadgil."
+   },
+   {
+    "q": "Kerala floods of 2018 were declared a:",
+    "opts": [
+     "Level 3 calamity",
+     "National emergency",
+     "Financial emergency",
+     "Level 1 calamity"
+    ],
+    "ans": "A",
+    "exp": "Calamity of severe nature."
+   }
+  ],
+  "angles": [
+   "Man-made versus natural factors in the Kerala floods.",
+   "Evaluate India's disaster governance after 2018."
+  ],
+  "examples": [
+   "Wayanad landslide of July 2024.",
+   "Chennai floods 2015."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2018 Kerala floods (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/2018_Kerala_floods"
+   }
+  ]
+ },
+ {
+  "id": "0816-vajpayee-death-2018",
+  "date": "2018-08-16",
+  "year": 2018,
+  "title": "Death of Atal Bihari Vajpayee",
+  "cat": "Personality",
+  "age": 10,
+  "label": "10th death anniversary",
+  "bg": "Atal Bihari Vajpayee, three-time Prime Minister, died on 16 August 2018 aged 93. His 1998-2004 government ordered Pokhran-II, presided over the Kargil war and championed infrastructure, telecom and constitutional reform.",
+  "facts": [
+   "Died 16 August 2018 at age 93 in New Delhi (verified).",
+   "PM for 16 May-1 June 1996 (a government that lasted about 13 days in practice, from memory), 19 March 1998-17 April 1999 and 13 October 1999-22 May 2004 (verified).",
+   "Pokhran-II tests in May 1998; Delhi-Lahore bus diplomacy in February 1999; Kargil conflict from May 1999, Operation Vijay launched 26 May (verified).",
+   "91st Amendment 2003 capped the Council of Ministers at 15 per cent of House strength and tightened anti-defection law (from memory).",
+   "Awarded the Bharat Ratna in 2015 (verified)."
+  ],
+  "present": "His coalition management, 'Insaniyat, Jamhuriyat, Kashmiriyat' outreach and infrastructure legacy (Golden Quadrilateral, PMGSY) are cited in governance and ethics answers.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "ESSAY"
+   ],
+   "micro": [
+    "Coalition politics",
+    "Ethics and public leadership",
+    "Infrastructure"
+   ],
+   "psir": [
+    "Coalition politics in India"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Vajpayee: PM 1996, 1998-99, 1999-2004.",
+    "91st Amendment 2003: council of ministers limited to 15 per cent of House strength.",
+    "Bharat Ratna 2015."
+   ],
+   "traps": [
+    "He did not lead the first non-Congress government; Morarji Desai did in 1977.",
+    "Pokhran-II was in 1998, Pokhran-I in 1974."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Consensual leadership in coalition era.",
+    "Nuclear and foreign policy continuity.",
+    "Economic reforms and infrastructure."
+   ],
+   "way": [
+    "Draw lessons on dialogue and statesmanship.",
+    "Link to ethics: integrity in public life."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Golden Quadrilateral was launched under:",
+    "opts": [
+     "Vajpayee government",
+     "Narasimha Rao government",
+     "Manmohan Singh government",
+     "Rajiv Gandhi government"
+    ],
+    "ans": "A",
+    "exp": "NHDP Phase I was started in 1999-2001."
+   },
+   {
+    "q": "The 91st Amendment 2003 capped council of ministers size at:",
+    "opts": [
+     "10 per cent",
+     "15 per cent",
+     "20 per cent",
+     "25 per cent"
+    ],
+    "ans": "B",
+    "exp": "15 per cent of House strength."
+   }
+  ],
+  "angles": [
+   "Assess Vajpayee's coalition management.",
+   "Qualities of statesmanship for public leaders."
+  ],
+  "examples": [
+   "Pokhran-II, May 1998.",
+   "Sarva Shiksha Abhiyan launched in 2001."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Atal Bihari Vajpayee (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee"
+   }
+  ]
+ },
+ {
+  "id": "0823-chandrayaan3-2023",
+  "date": "2023-08-23",
+  "year": 2023,
+  "title": "Chandrayaan-3 lands near the lunar south pole",
+  "cat": "S&T",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "India's Vikram lander soft-landed near the Moon's south pole on 23 August 2023, making India the fourth country to land on the Moon and first near the south pole. The date was declared National Space Day.",
+  "facts": [
+   "Landing on 23 August 2023 around 18:04 IST near about 69.37 degrees S, 32.32 degrees E; the point was named Statio Shiv Shakti (coordinates per Wikipedia; time from memory).",
+   "PM Modi announced the name Shiv Shakti and 23 August as National Space Day (verified on the ISRO and PMO pages).",
+   "Mission cost is widely reported as about Rs 615 crore (from memory; not checked).",
+   "Pragyan rover and Vikram lander operated for about one lunar day (from memory).",
+   "LUPEX with Japan is planned and Chandrayaan-4 is a planned sample-return mission (from memory)."
+  ],
+  "present": "By August 2028 the status of Gaganyaan, Chandrayaan-4 and the Bharatiya Antariksh Station is to be checked (anticipated programmes, not confirmed); 23 August is observed as National Space Day.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Space technology",
+    "Indian space programme",
+    "Space policy and private participation"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Main task of India's third moon mission not achieved earlier; countries that achieved it",
+    "kind": "direct",
+    "note": "Soft landing"
+   },
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "Unmanned missions success but not manned missions",
+    "kind": "thematic",
+    "note": "Space programme"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chandrayaan-3: 23 August 2023; fourth country to soft-land.",
+    "First near the lunar south pole.",
+    "National Space Day: 23 August."
+   ],
+   "traps": [
+    "Chandrayaan-3 carried a lander, rover and propulsion module; Chandrayaan-2's orbiter was already in lunar orbit.",
+    "India is fourth to land, not first, on the Moon."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Low-cost frugal innovation.",
+    "Strategic and scientific value of the polar region.",
+    "Private space policy."
+   ],
+   "way": [
+    "Increase R&D and private sector via IN-SPACe.",
+    "Build international collaborations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "23 August is observed as:",
+    "opts": [
+     "National Science Day",
+     "National Space Day",
+     "National Technology Day",
+     "Nuclear Day"
+    ],
+    "ans": "B",
+    "exp": "Declared after Chandrayaan-3 landing."
+   },
+   {
+    "q": "India is the ___ country to soft-land on the Moon:",
+    "opts": [
+     "Second",
+     "Third",
+     "Fourth",
+     "Fifth"
+    ],
+    "ans": "C",
+    "exp": "After USSR, USA and China."
+   }
+  ],
+  "angles": [
+   "Strategic significance of lunar south pole missions.",
+   "Frugal innovation in India's space programme."
+  ],
+  "examples": [
+   "LUPEX with JAXA.",
+   "Artemis Accords signed by India in 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Chandrayaan-3 (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+   }
+  ]
+ },
+ {
+  "id": "0811-dpdp-act-2023",
+  "date": "2023-08-11",
+  "year": 2023,
+  "title": "Digital Personal Data Protection Act 2023 receives assent",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "The DPDP Act received assent on 11 August 2023 after passage in Lok Sabha (7 August) and Rajya Sabha (9 August). It sets duties for data fiduciaries and rights for data principals; rules phased in from 13 November 2025.",
+  "facts": [
+   "Assent 11 August 2023; Lok Sabha passed 7 August, Rajya Sabha 9 August (from memory).",
+   "DPDP Rules 2025 were notified on 13/14 November 2025 (sources differ); the Data Protection Board was constituted at once.",
+   "Consent-manager provisions were scheduled for about 12 months later (November 2026) and the remaining obligations after 18 months, about 13 May 2027 (secondary sources), so by August 2028 the Act should be fully in force.",
+   "Rights: access, correction, erasure, grievance redressal and nomination; special protection for children under 18 (from memory).",
+   "Penalties go up to Rs 250 crore by schedule (from memory)."
+  ],
+  "present": "Compliance by firms and state entities, exemptions for the State and RTI interplay are live issues; data protection ties to Puttaswamy (2017).",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Right to privacy",
+    "Cyber security and data governance",
+    "Digital economy regulation"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Context and salient features of DPDP Act 2023",
+    "kind": "direct",
+    "note": "Direct"
+   },
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "Fundamental Rights in light of the Right to Privacy judgment",
+    "kind": "thematic",
+    "note": "Puttaswamy"
+   },
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Right to privacy under Article 21",
+    "kind": "thematic",
+    "note": "Rights context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "DPDP Act 2023: assent 11 August 2023.",
+    "Data Protection Board adjudicates disputes.",
+    "Phased commencement till 13 May 2027."
+   ],
+   "traps": [
+    "The Act covers digital personal data only, not non-digital data unless digitised.",
+    "Data fiduciary is the processor of data; data principal is the individual."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Privacy versus innovation and State exemptions.",
+    "Consent and children's data.",
+    "Institutional independence of the Board."
+   ],
+   "way": [
+    "Strengthen Board autonomy and clarify exemptions.",
+    "Build digital literacy and compliance support for MSMEs."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the DPDP Act, 'data principal' means:",
+    "opts": [
+     "The person processing data",
+     "The individual to whom data relates",
+     "The Data Protection Board",
+     "A government agency"
+    ],
+    "ans": "B",
+    "exp": "The data principal is the individual."
+   },
+   {
+    "q": "The DPDP Act received assent in:",
+    "opts": [
+     "2017",
+     "2021",
+     "2023",
+     "2025"
+    ],
+    "ans": "C",
+    "exp": "11 August 2023."
+   }
+  ],
+  "angles": [
+   "Evaluate the DPDP Act in light of Puttaswamy.",
+   "State exemptions and RTI concerns."
+  ],
+  "examples": [
+   "GDPR (EU) as a comparator.",
+   "Puttaswamy v Union of India (2017)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "DPDP Act 2023 (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+   }
+  ]
+ },
+ {
+  "id": "0811-bns-bills-2023",
+  "date": "2023-08-11",
+  "year": 2023,
+  "title": "Bharatiya Nyaya Sanhita Bill introduced in Lok Sabha",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 11 August 2023 the Bharatiya Nyaya Sanhita Bill was introduced to replace the IPC 1860. The first bill was withdrawn on 12 December 2023 and a second one passed on 20-21 December, with assent on 25 December and effect from 1 July 2024.",
+  "facts": [
+   "Introduced 11 August 2023 by the Home Minister.",
+   "Withdrawn 12 December 2023 and the Bharatiya Nyaya (Second) Sanhita Bill introduced.",
+   "Passed by Lok Sabha on 20 December and Rajya Sabha on 21 December 2023; assent 25 December 2023.",
+   "In force from 1 July 2024, replacing the IPC 1860.",
+   "Sedition removed as such; a new offence covers acts endangering India's sovereignty, unity and integrity; organised crime and terrorism added."
+  ],
+  "present": "Five years after introduction, courts and states are working out BNS, BNSS and BSA; critics flag police powers and ambiguity in the sovereignty provision.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Criminal justice reform",
+    "Police and judiciary",
+    "Internal security"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS4",
+    "theme": "Soul of BNS is justice, equality and impartiality: discuss in light of major changes",
+    "kind": "direct",
+    "note": "Direct"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Section 377 IPC and Articles 14, 15, 21",
+    "kind": "thematic",
+    "note": "Criminal law and rights"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "BNS replaced the IPC 1860 from 1 July 2024.",
+    "Companion laws: BNSS (replacing CrPC) and BSA (replacing the Evidence Act).",
+    "Community service introduced for petty offences."
+   ],
+   "traps": [
+    "The first BNS Bill of August 2023 was withdrawn; the Act comes from the Second Bill.",
+    "BNS replaced IPC, not the CrPC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decolonisation of criminal law.",
+    "Civil liberties concerns on sovereignty clause and detention periods.",
+    "Capacity: forensic and police training."
+   ],
+   "way": [
+    "Phased rollout with training and infrastructure.",
+    "Ensure judicial review of vague provisions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Bharatiya Nyaya Sanhita replaced:",
+    "opts": [
+     "CrPC 1973",
+     "IPC 1860",
+     "Evidence Act 1872",
+     "Arms Act"
+    ],
+    "ans": "B",
+    "exp": "IPC 1860."
+   },
+   {
+    "q": "BNS came into force on:",
+    "opts": [
+     "25 December 2023",
+     "1 January 2024",
+     "1 July 2024",
+     "15 August 2024"
+    ],
+    "ans": "C",
+    "exp": "1 July 2024."
+   }
+  ],
+  "angles": [
+   "Does BNS decolonise or recodify criminal law?",
+   "Assess provisions on sovereignty and organised crime."
+  ],
+  "examples": [
+   "SC stay on sedition prosecutions in May 2022.",
+   "Community service as sentence."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Bharatiya Nyaya Sanhita (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Bharatiya_Nyaya_Sanhita"
+   }
+  ]
+ },
+ {
+  "id": "0824-brics-expansion-2023",
+  "date": "2023-08-24",
+  "year": 2023,
+  "title": "BRICS Johannesburg summit announces expansion",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "The 15th BRICS summit (Johannesburg, 22-24 August 2023) invited six states (Argentina, Egypt, Ethiopia, Iran, Saudi Arabia, UAE) to join from 1 January 2024. Indonesia joined in 2025, widening BRICS beyond its five original members.",
+  "facts": [
+   "Summit held at Johannesburg, 22-24 August 2023, under the South African chair; Johannesburg II Declaration adopted (verified).",
+   "On 24 August six invitations (Argentina, Egypt, Ethiopia, Iran, Saudi Arabia, UAE) were announced, effective 1 January 2024 (verified).",
+   "Argentina formally declined in December 2023 under President Milei (verified); Saudi Arabia's status remained unformalised (from memory).",
+   "Indonesia was admitted as a full member on 6 January 2025 (verified), as in a 2025 UPSC Prelims question.",
+   "The New Development Bank was agreed at the 2014 Fortaleza summit (from memory)."
+  ],
+  "present": "BRICS now serves as a Global South platform with rival visions of de-dollarisation and reform of global institutions; India balances membership with Quad and the US.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR2"
+   ],
+   "micro": [
+    "Bilateral, regional and global groupings",
+    "India and multilateral forums"
+   ],
+   "psir": [
+    "India's foreign policy: multilateralism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "BRICS as counterweight in global governance and Global South",
+    "kind": "direct",
+    "note": "Role of BRICS"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Statements on BRICS Kazan summit; Indonesia full member",
+    "kind": "direct",
+    "note": "Membership"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "New Development Bank: set up by APEC? HQ in Shanghai?",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2016 tested NDB (BRICS bank, Shanghai HQ)"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Fortaleza Declaration relates to which grouping",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2015 tested the 2014 BRICS Fortaleza Declaration"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "BRICS expansion decided at Johannesburg in August 2023.",
+    "Indonesia joined in 2025.",
+    "NDB headquartered in Shanghai."
+   ],
+   "traps": [
+    "The 2023 summit was in South Africa; the 16th summit was in Kazan (Russia, 2024).",
+    "Not every invitee accepted membership."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Expansion versus cohesion.",
+    "India's balancing of China's influence.",
+    "Alternative payment systems."
+   ],
+   "way": [
+    "India should push for institutional reform focus and avoid anti-West alignment.",
+    "Strengthen NDB lending in local currencies."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2023 BRICS summit was held in:",
+    "opts": [
+     "Kazan",
+     "Johannesburg",
+     "New Delhi",
+     "Brasilia"
+    ],
+    "ans": "B",
+    "exp": "15th summit, South Africa."
+   },
+   {
+    "q": "Which was NOT invited at Johannesburg in 2023?",
+    "opts": [
+     "Egypt",
+     "Iran",
+     "Indonesia",
+     "UAE"
+    ],
+    "ans": "C",
+    "exp": "Indonesia joined later in 2025."
+   }
+  ],
+  "angles": [
+   "Evaluate India's role in BRICS expansion.",
+   "Is BRICS a counterweight to the West?"
+  ],
+  "examples": [
+   "NDB lending.",
+   "India chairs BRICS in 2026 (announced; from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "BRICS summit 2023 (Wikipedia, page not fetched)",
+    "u": "https://en.wikipedia.org/wiki/15th_BRICS_summit"
+   }
+  ]
+ }
+]

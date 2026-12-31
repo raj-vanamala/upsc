@@ -1,0 +1,192 @@
+{
+ "month": "2028-02",
+ "coverage": "medium",
+ "note": "30 items; verified accuracy pass done. Still unverified: Union Budget 2028-29 and NE assembly elections (future events, dates only anticipated). Several details are tagged from memory.",
+ "idx": {
+  "GS1": [
+   "0203-simon-commission-1928",
+   "0212-bardoli-satyagraha-1928",
+   "0219-haripura-congress-1938",
+   "0210-gandhi-fast-1943",
+   "0227-reichstag-fire-1933",
+   "0201-uar-formation-1958",
+   "0221-communist-manifesto-1848",
+   "0206-franco-american-alliance-1778",
+   "0209-census-enumeration-2027",
+   "0224-baltic-independence-1918",
+   "0225-czechoslovak-coup-1948"
+  ],
+  "GS2": [
+   "0201-union-budget-2028",
+   "0221-draft-constitution-1948",
+   "0204-ceylon-independence-1948",
+   "0224-marbury-v-madison-1803",
+   "0218-mundhra-affair-1958",
+   "0216-lok-sabha-elections-1998",
+   "0205-iraq-powell-unsc-2003",
+   "0217-kosovo-independence-2008",
+   "0209-afzal-guru-2013",
+   "0214-pnb-fraud-2018",
+   "0216-cauvery-verdict-2018",
+   "0215-northeast-assembly-elections-2028",
+   "0209-census-enumeration-2027",
+   "0224-fidel-castro-steps-down-2008"
+  ],
+  "GS3": [
+   "0201-union-budget-2028",
+   "0228-raman-effect-1928",
+   "0228-dna-structure-1953",
+   "0218-nellie-massacre-1983",
+   "0201-columbia-disaster-2003",
+   "0229-farm-loan-waiver-2008",
+   "0214-pnb-fraud-2018",
+   "0206-turkey-syria-earthquake-2023"
+  ],
+  "GS4": [
+   "0210-gandhi-fast-1943",
+   "0218-mundhra-affair-1958",
+   "0209-afzal-guru-2013",
+   "0206-turkey-syria-earthquake-2023"
+  ],
+  "ESSAY": [
+   "0228-raman-effect-1928",
+   "0212-bardoli-satyagraha-1928",
+   "0227-reichstag-fire-1933",
+   "0229-farm-loan-waiver-2008"
+  ],
+  "PSIR": [
+   "0203-simon-commission-1928",
+   "0221-draft-constitution-1948",
+   "0204-ceylon-independence-1948",
+   "0221-communist-manifesto-1848",
+   "0224-marbury-v-madison-1803",
+   "0227-reichstag-fire-1933",
+   "0201-uar-formation-1958",
+   "0216-lok-sabha-elections-1998",
+   "0205-iraq-powell-unsc-2003",
+   "0217-kosovo-independence-2008",
+   "0216-cauvery-verdict-2018",
+   "0215-northeast-assembly-elections-2028",
+   "0209-census-enumeration-2027",
+   "0224-baltic-independence-1918",
+   "0201-union-budget-2028",
+   "0225-czechoslovak-coup-1948",
+   "0224-fidel-castro-steps-down-2008"
+  ],
+  "PRELIMS": [
+   "0203-simon-commission-1928",
+   "0212-bardoli-satyagraha-1928",
+   "0221-draft-constitution-1948",
+   "0228-raman-effect-1928",
+   "0224-marbury-v-madison-1803",
+   "0228-dna-structure-1953",
+   "0219-haripura-congress-1938",
+   "0201-union-budget-2028",
+   "0209-afzal-guru-2013",
+   "0216-cauvery-verdict-2018",
+   "0214-pnb-fraud-2018",
+   "0225-czechoslovak-coup-1948"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Census of India / Registrar General",
+   "year": 2026,
+   "title": "Census 2027 houselisting and caste enumeration schedule",
+   "findings": "Houselisting 1 Apr-30 Sep 2026; population enumeration 9-28 Feb 2027; first digital census with caste enumeration.",
+   "status": "Release dates not confirmed",
+   "src": "https://en.wikipedia.org/wiki/2027_census_of_India"
+  },
+  {
+   "body": "Law Commission of India",
+   "year": 2015,
+   "title": "262nd Report on the Death Penalty",
+   "findings": "Recommended abolishing capital punishment except for terrorism offences.",
+   "status": "Not legislated",
+   "src": "https://lawcommissionofindia.nic.in/reports/Report262.pdf"
+  },
+  {
+   "body": "16th Finance Commission",
+   "year": 2025,
+   "title": "Report for 2026-31 award period",
+   "findings": "Report for 2026-31 submitted to the President on 17 Nov 2025; detailed recommendations not summarised.",
+   "status": "Submitted 17 Nov 2025; tabling in Parliament not confirmed here",
+   "src": "https://fincomindia.nic.in"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Simon Commission arrived 3 Feb 1928, all-white, chaired by Sir John Simon.",
+   "Raman effect traditionally 28 Feb 1928 (sources vary; Wikipedia gives 16 Feb); Nobel 1930; National Science Day 28 Feb.",
+   "Bardoli Satyagraha 12 Feb 1928 under Patel.",
+   "Draft Constitution submitted 21 Feb 1948; 243 articles, 13 schedules.",
+   "Marbury v Madison 1803 established judicial review.",
+   "Watson-Crick DNA double helix 1953 (traditional date 28 Feb; Nature paper 25 Apr 1953).",
+   "Kosovo independence 17 Feb 2008; ICJ opinion 2010."
+  ],
+  "traps": [
+   "Draft Constitution 1948 is not the adopted Constitution (1949).",
+   "Haripura (1938) is not Tripuri (1939).",
+   "Ceylon dominion 1948, republic 1972.",
+   "Bardoli 1928 is not Kheda 1918."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Constitution making and judicial review",
+   "qs": [
+    "Compare Marbury v Madison with Indian judicial review.",
+    "Evaluate the Drafting Committee's role."
+   ]
+  },
+  {
+   "theme": "Nationalist movement 1927-43",
+   "qs": [
+    "Assess the Simon boycott and Bardoli as turning points."
+   ]
+  },
+  {
+   "theme": "Banking and farm credit",
+   "qs": [
+    "Loan waivers and bank frauds: fix incentives."
+   ]
+  },
+  {
+   "theme": "Elections and federalism",
+   "qs": [
+    "Cauvery verdict and inter-State water governance."
+   ]
+  }
+ ],
+ "essay": [
+  "Science and national character: lessons from Raman",
+  "Constitutional morality and the rule of law",
+  "Peasant resistance and non-violent change"
+ ],
+ "top": [
+  {
+   "id": "0201-union-budget-2028",
+   "why": "Highest-probability recurring GS2 and GS3 theme"
+  },
+  {
+   "id": "0221-draft-constitution-1948",
+   "why": "Polity core and Prelims favourite"
+  },
+  {
+   "id": "0203-simon-commission-1928",
+   "why": "Repeated Prelims direct PYQs"
+  },
+  {
+   "id": "0212-bardoli-satyagraha-1928",
+   "why": "Centenary, Gandhian peasant movements"
+  },
+  {
+   "id": "0228-raman-effect-1928",
+   "why": "Centenary and National Science Day"
+  },
+  {
+   "id": "0209-census-enumeration-2027",
+   "why": "PSIR1 2025 asked census and delimitation"
+  }
+ ]
+}

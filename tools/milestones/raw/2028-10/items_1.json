@@ -1,0 +1,911 @@
+[
+ {
+  "id": "1001-andhra-state-1953",
+  "date": "1953-10-01",
+  "year": 1953,
+  "title": "Andhra State formed: first linguistic state after Independence",
+  "cat": "Polity",
+  "age": 75,
+  "label": "75th anniversary (Platinum plus)",
+  "bg": "Andhra State was carved out of Madras on 1 October 1953 after Potti Sriramulu died on 15 December 1952 following a 58-day fast. It was the first state created on a linguistic basis and pushed the Centre towards the States Reorganisation Commission.",
+  "facts": [
+   "Potti Sriramulu fasted unto death for a separate Telugu-speaking state and died on 15 December 1952; Nehru conceded the demand on 19 December 1952.",
+   "Andhra State came into being on 1 October 1953 with Kurnool as capital; T. Prakasam became first Chief Minister.",
+   "Dhar Commission (1948) and JVP Committee (1948-49) had earlier discouraged linguistic states; the Wanchoo Commission fixed Andhra's boundary. (from memory)",
+   "States Reorganisation Commission (Fazl Ali, K.M. Panikkar, H.N. Kunzru) was constituted in December 1953; its report is dated 30 September 1955; the new state map took effect on 1 November 1956 (States Reorganisation Act 1956).",
+   "Andhra State merged with Telangana of Hyderabad State on 1 November 1956 to form Andhra Pradesh; Telangana was carved out again on 2 June 2014."
+  ],
+  "present": "Linguistic reorganisation remains a live federal question through Telangana (2014), demands for new states and the Amaravati capital build-up. The 75th year is a natural hook for the unity-versus-linguism debate.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Post-independence consolidation: linguistic reorganisation of states",
+    "Federalism and demand for new states"
+   ],
+   "psir": [
+    "Indian Government and Politics: federalism, regionalism, state reorganisation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Has formation of linguistic states strengthened the cause of Indian unity",
+    "kind": "direct",
+    "note": "Evaluation of linguistic reorganisation"
+   },
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Formation of new states and economic benefit",
+    "kind": "thematic",
+    "note": "Small states debate"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "Bases for demands of new states in India",
+    "kind": "thematic",
+    "note": "Regionalism and statehood"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation driven by popular pressure from below",
+    "kind": "direct",
+    "note": "Role of Sriramulu-type agitations"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Andhra State: 1 Oct 1953, capital Kurnool, first CM T. Prakasam.",
+    "Potti Sriramulu died 15 Dec 1952 after a 58-day fast.",
+    "SRC members: Fazl Ali (chair), K.M. Panikkar, H.N. Kunzru."
+   ],
+   "traps": [
+    "Andhra Pradesh (1 Nov 1956) is different from Andhra State (1953).",
+    "Dhar Commission and JVP Committee opposed immediate linguistic states; SRC accepted language with caveats."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Popular agitation forced a reversal of the Dhar and JVP caution; language as an organising principle of Indian federalism.",
+    "Fears of fissiparism proved overstated; linguistic states largely strengthened cultural identity within the Union.",
+    "Later splits (Telangana 2014) show unresolved questions of capital, resources and regional equity."
+   ],
+   "way": [
+    "Prefer administrative and economic criteria with consultation for new states, as the SRC itself cautioned.",
+    "Use inter-state councils and Finance Commission transfers to dampen regional disparity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which of the following was the capital of Andhra State formed in 1953?",
+    "opts": [
+     "Hyderabad",
+     "Kurnool",
+     "Vijayawada",
+     "Guntur"
+    ],
+    "ans": "B",
+    "exp": "Kurnool served as capital of Andhra State till 1956."
+   },
+   {
+    "q": "Who was the first Chief Minister of Andhra State?",
+    "opts": [
+     "Neelam Sanjiva Reddy",
+     "T. Prakasam",
+     "B. Gopala Reddy",
+     "K. Brahmananda Reddy"
+    ],
+    "ans": "B",
+    "exp": "T. Prakasam headed the first ministry of Andhra State."
+   }
+  ],
+  "angles": [
+   "Linguistic states have strengthened rather than weakened Indian unity: critically examine.",
+   "Potti Sriramulu episode and the politics of fasts as a tool of mobilisation."
+  ],
+  "examples": [
+   "Sriramulu fast of 1952",
+   "Telangana 2014 as a second reorganisation"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Andhra State",
+    "u": "https://en.wikipedia.org/wiki/Andhra_State"
+   }
+  ]
+ },
+ {
+  "id": "1001-ec-multimember-1993",
+  "date": "1993-10-01",
+  "year": 1993,
+  "title": "Election Commission made a multi-member body (ordinance of 1 Oct 1993)",
+  "cat": "Polity",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "After CEC T.N. Seshan's assertive tenure, an ordinance of 1 October 1993 converted the Election Commission into a three-member body with equal powers. The Supreme Court upheld it in T.N. Seshan v Union of India (1995). The appointment process was recast by the 2023 Act.",
+  "facts": [
+   "Article 324(2) lets the President fix the number of Election Commissioners; the Commission was single-member until 1989.",
+   "Two additional Election Commissioners were briefly appointed in October 1989 and removed in January 1990.",
+   "An ordinance of 1 October 1993 made the Commission three-member; the Supreme Court upheld the change in T.N. Seshan v Union of India (1995).",
+   "Anoop Baranwal v Union of India (2 March 2023): Constitution Bench ordered appointments by a panel of PM, Leader of Opposition and CJI until Parliament legislated (court date from memory).",
+   "The CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act 2023 replaced the CJI with a Union Cabinet Minister on the selection committee."
+  ],
+  "present": "Appointment independence and the Special Intensive Revision of electoral rolls keep the Commission in the Mains frame; the 2023 Act is under challenge in the Supreme Court.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Election Commission: composition, independence, appointment",
+    "Electoral reforms"
+   ],
+   "psir": [
+    "Indian Government and Politics: election commission and electoral reforms"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Debate on procedure for appointing CEC and ECs",
+    "kind": "direct",
+    "note": "Baranwal and 2023 Act"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "Role of ECI in the evolution of Model Code of Conduct",
+    "kind": "thematic",
+    "note": "Powers of the Commission"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "ECI position in revision of electoral rolls",
+    "kind": "thematic",
+    "note": "Rolls revision and rights"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "Success of electoral democracy attributed to status and role of ECI",
+    "kind": "thematic",
+    "note": "Institutional standing and independence of ECI"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Statements on ECI (is it a five-member body? who decides the schedule)",
+    "kind": "thematic",
+    "note": "Composition and powers of ECI tested"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 324 vests superintendence of elections in the ECI.",
+    "CEC removal is like a Supreme Court judge; other ECs can be removed only on CEC's recommendation.",
+    "T.N. Seshan was CEC from December 1990 to December 1996."
+   ],
+   "traps": [
+    "The ECI does not conduct panchayat and municipal polls; State Election Commissions do.",
+    "The Constitution does not fix the term of the CEC; the 2023 Act gives six years or age 65."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Independence of the ECI versus executive control over appointments.",
+    "Judicial gap-filling in Baranwal versus Parliament's legislative prerogative.",
+    "Multi-member structure ensures collegiality but disputes inside the Commission (1990, 2009 Gopalaswami) show strain."
+   ],
+   "way": [
+    "Restore a neutral selection panel with the CJI or an independent member.",
+    "Statutory secretariat budget and security of tenure for all Commissioners."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Article provides for the Election Commission of India?",
+    "opts": [
+     "Article 315",
+     "Article 324",
+     "Article 280",
+     "Article 148"
+    ],
+    "ans": "B",
+    "exp": "Article 324 vests superintendence, direction and control of elections in the ECI."
+   },
+   {
+    "q": "Who ordered a panel of PM, Leader of Opposition and CJI for CEC appointments until Parliament legislated?",
+    "opts": [
+     "Supreme Court in Anoop Baranwal (2023)",
+     "Supreme Court in Kesavananda Bharati",
+     "Parliament in 1991 Act",
+     "President via ordinance"
+    ],
+    "ans": "A",
+    "exp": "Constitution Bench in Anoop Baranwal v Union of India, 2 March 2023."
+   }
+  ],
+  "angles": [
+   "Is the Election Commission's independence adequately protected after the 2023 Act?",
+   "Role of ECI in free and fair elections: Seshan to present."
+  ],
+  "examples": [
+   "T.N. Seshan era enforcement of MCC",
+   "2025 appointment of Gyanesh Kumar as CEC under the 2023 Act"
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Anoop Baranwal v Union of India (2023)",
+    "body": "Supreme Court Constitution Bench, 2 March 2023; directed a three-member committee for appointment pending law; Parliament replaced it with the 2023 Act.",
+    "src": "https://www.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "ECI",
+    "u": "https://eci.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "1002-guinea-independence-1958",
+  "date": "1958-10-02",
+  "year": 1958,
+  "title": "Guinea becomes independent after rejecting the de Gaulle constitution",
+  "cat": "IR",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "On 28 September 1958 Guinea alone among French colonies voted No in de Gaulle's referendum and declared independence on 2 October 1958 under Sekou Toure. France withdrew staff and aid abruptly, pushing Guinea towards the Soviet bloc.",
+  "facts": [
+   "Referendum of 28 September 1958 on the Fifth Republic constitution: Guinea alone rejected it (about 95 per cent No, from memory).",
+   "Independence was proclaimed on 2 October 1958; Sekou Toure became first President.",
+   "De Gaulle's offer: autonomy within the French Community or immediate independence without French aid.",
+   "France withdrew administrators and equipment; Guinea aligned with Ghana (Union 1958) and the Soviet bloc. (from memory)",
+   "Military coup of 5 September 2021 under Col. Mamady Doumbouya ousted President Alpha Conde; Doumbouya won the 28 December 2025 presidential election with 86.72 per cent, upheld by the Supreme Court on 5 January 2026 (opposition leaders in exile or boycotting; new constitution extended the term to seven years)."
+  ],
+  "present": "The Sahel and West African coup belt (Mali, Burkina Faso, Niger, Guinea) and France's retreat from the region make Guinea a case study for African decolonisation and its aftermath. Simandou iron ore project is a major economic story.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation of Africa",
+    "Coups and democratic backsliding in Africa"
+   ],
+   "psir": [
+    "Comparative Politics: decolonisation; IR: Africa"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Guinea: suspension of constitution by the military",
+    "kind": "direct",
+    "note": "Coup states matching"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Chad, Guinea, Mali, Sudan common reason in news",
+    "kind": "direct",
+    "note": "Military takeovers"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Guinea became independent on 2 Oct 1958 under Sekou Toure.",
+    "Guinea is a member of ECOWAS, currently suspended after 2021 coup (verify status).",
+    "Capital Conakry; Simandou holds one of the world's largest high-grade iron ore deposits."
+   ],
+   "traps": [
+    "Guinea is not Guinea-Bissau or Equatorial Guinea.",
+    "Ghana (1957) was the first sub-Saharan colony to become independent, not Guinea."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decolonisation by negotiation versus rupture: Guinea's No vote and punitive French response.",
+    "Cold War alignment of newly free states and NAM's origins.",
+    "Resource wealth, governance and military politics."
+   ],
+   "way": [
+    "African Union and ECOWAS need credible deterrence plus political transition roadmaps.",
+    "India's Africa outreach via lines of credit, ITEC and the African Union G20 membership (2023)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which French colony voted No in the 1958 referendum and became independent?",
+    "opts": [
+     "Senegal",
+     "Guinea",
+     "Mali",
+     "Ivory Coast"
+    ],
+    "ans": "B",
+    "exp": "Guinea under Sekou Toure rejected the French Community."
+   },
+   {
+    "q": "The first sub-Saharan African colony to gain independence after WWII was:",
+    "opts": [
+     "Guinea",
+     "Ghana",
+     "Nigeria",
+     "Kenya"
+    ],
+    "ans": "B",
+    "exp": "Ghana in 1957 under Nkrumah."
+   }
+  ],
+  "angles": [
+   "Decolonisation and the Cold War: African case of Guinea.",
+   "Coup belt of West Africa and India's Africa policy."
+  ],
+  "examples": [
+   "Sahel coups: Mali 2020, Guinea 2021, Burkina Faso 2022, Niger 2023",
+   "African Union G20 membership at New Delhi 2023"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica Guinea",
+    "u": "https://www.britannica.com/place/Guinea"
+   }
+  ]
+ },
+ {
+  "id": "1007-pakistan-ayub-coup-1958",
+  "date": "1958-10-07",
+  "year": 1958,
+  "title": "Pakistan's first military coup: 1956 Constitution abrogated, Ayub Khan takes over",
+  "cat": "IR",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "On 7 October 1958 President Iskander Mirza abrogated Pakistan's 1956 Constitution, dissolved assemblies and declared martial law under General Ayub Khan. Ayub removed Mirza on 27 October 1958 and began a decade of military-led rule.",
+  "facts": [
+   "President Iskander Mirza abrogated the 1956 Constitution (which had made Pakistan an Islamic Republic) on 7 October 1958 and declared martial law.",
+   "Gen. Muhammad Ayub Khan was named Chief Martial Law Administrator on 7 October; on 27 October 1958 Mirza was forced out and Ayub became President.",
+   "Basic Democracies (1959) created an indirect electoral college; the 1962 Constitution set a presidential system. (from memory)",
+   "Ayub's rule ended in March 1969; Yahya Khan took over and the 1971 war followed. (from memory)",
+   "The 27th Amendment, signed 13 November 2025, created a Federal Constitutional Court and a Chief of Defence Forces post held by the army chief (Field Marshal Asim Munir)."
+  ],
+  "present": "Civil-military imbalance continues in Pakistan; the 2025 constitutional changes consolidated Field Marshal Asim Munir's position, relevant for India's neighbourhood and Western-border assessments.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and its neighbours: Pakistan",
+    "Civil-military relations"
+   ],
+   "psir": [
+    "Comparative Politics: military and democracy; India's foreign policy: Pakistan"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Ayub Khan: first military ruler of Pakistan (1958).",
+    "Pakistan's first constitution: 1956; second: 1962; third: 1973.",
+    "Indus Waters Treaty was signed in 1960 under Ayub."
+   ],
+   "traps": [
+    "Zia-ul-Haq's coup was 1977; Musharraf's 1999.",
+    "Iskander Mirza was President, not Prime Minister."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Praetorian politics: weak parties and early institutional collapse.",
+    "Military as economic and foreign policy stakeholder.",
+    "Implications for India: peace process continuity and nuclear command."
+   ],
+   "way": [
+    "India must engage with realism: calibrated deterrence plus selective people-to-people ties.",
+    "Use multilateral platforms to highlight cross-border terrorism."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who imposed the first martial law in Pakistan in 1958?",
+    "opts": [
+     "Yahya Khan",
+     "Ayub Khan",
+     "Zia-ul-Haq",
+     "Iskander Mirza alone as civil president without army"
+    ],
+    "ans": "B",
+    "exp": "Ayub Khan became CMLA; Mirza had abrogated the constitution."
+   },
+   {
+    "q": "Pakistan's present constitution dates from:",
+    "opts": [
+     "1956",
+     "1962",
+     "1973",
+     "1985"
+    ],
+    "ans": "C",
+    "exp": "The 1973 Constitution is in force with amendments."
+   }
+  ],
+  "angles": [
+   "Why has democracy failed to consolidate in Pakistan?",
+   "Implications of military primacy in Pakistan for India's strategy."
+  ],
+  "examples": [
+   "1999 Kargil and Musharraf coup",
+   "2025 constitutional amendments"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica Ayub Khan",
+    "u": "https://www.britannica.com/biography/Mohammad-Ayub-Khan"
+   }
+  ]
+ },
+ {
+  "id": "1001-ussr-five-year-plan-1928",
+  "date": "1928-10-01",
+  "year": 1928,
+  "title": "Soviet First Five-Year Plan begins",
+  "cat": "Economy",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "The USSR's first Five-Year Plan formally ran from 1 October 1928, stressing heavy industry and forced collectivisation under Stalin. Gosplan targets shaped the idea of centralised planning that influenced India's own Planning Commission and Second Plan.",
+  "facts": [
+   "First Five-Year Plan began October 1928 (1 October is the usual date) and ran to 1933; Stalin declared it fulfilled in four years and three months in a report of 7 January 1933.",
+   "Collectivisation of agriculture caused the 1932-33 famine, notably in Ukraine and Kazakhstan.",
+   "Gosplan drafted the targets; Magnitogorsk and Dneprostroi were showpieces. (from memory)",
+   "India's National Planning Committee under Nehru (1938) and the Bombay Plan (1944) were influenced by Soviet planning. (from memory)",
+   "Planning Commission (1950) gave way to NITI Aayog on 1 January 2015; the Twelfth Plan ended in March 2017."
+  ],
+  "present": "The planning versus market debate lives in industrial policy, PLI schemes and the question of state capacity; 2028 also marks nearly a decade of NITI Aayog.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Planning in India",
+    "World history: Russian planned economy",
+    "Industrial policy"
+   ],
+   "psir": [
+    "Political Theory: Marxism; comparative economic models"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "India's Five-Year Plans statements",
+    "kind": "thematic",
+    "note": "Plan features after Second Plan"
+   },
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Statements on Indian planning: Second Plan emphasised heavy industry",
+    "kind": "thematic",
+    "note": "Soviet-style heavy-industry priority in India's Second Plan"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Soviet First Five-Year Plan: 1928-33.",
+    "India's Second Plan (1956-61) followed the Mahalanobis heavy-industry model.",
+    "NITI Aayog replaced Planning Commission in 2015."
+   ],
+   "traps": [
+    "The Bombay Plan was by industrialists in 1944, not by Congress.",
+    "India's First Plan (1951-56) was Harrod-Domar based and agriculture-led."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Centralised planning achieved rapid industrialisation at a huge human cost.",
+    "Indian planning adopted a mixed economy rather than the Soviet command model.",
+    "Post-1991 shift from planning to indicative role."
+   ],
+   "way": [
+    "Retain medium-term strategic planning through NITI and Finance Commission cycles.",
+    "Pair state capacity with market incentives, as in PLI design."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Planning Commission of India was replaced in 2015 by:",
+    "opts": [
+     "Finance Commission",
+     "NITI Aayog",
+     "National Development Council",
+     "Inter-State Council"
+    ],
+    "ans": "B",
+    "exp": "NITI Aayog was created on 1 January 2015."
+   },
+   {
+    "q": "Which Indian plan was based on the Mahalanobis model?",
+    "opts": [
+     "First",
+     "Second",
+     "Fourth",
+     "Sixth"
+    ],
+    "ans": "B",
+    "exp": "The Second Plan stressed capital goods industries."
+   }
+  ],
+  "angles": [
+   "Compare Soviet planning and the Indian mixed-economy model.",
+   "Is there a continuing case for national planning in the age of NITI Aayog?"
+  ],
+  "examples": [
+   "Bhilai Steel Plant built with Soviet help in the Second Plan",
+   "Holodomor as a cost of collectivisation"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica Five-Year Plans",
+    "u": "https://www.britannica.com/topic/five-year-plan"
+   }
+  ]
+ },
+ {
+  "id": "1002-bihar-caste-survey-2023",
+  "date": "2023-10-02",
+  "year": 2023,
+  "title": "Bihar releases caste-based survey results",
+  "cat": "Society",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 2 October 2023 Bihar published the caste survey: Extremely Backward Classes 36.01 per cent and Other Backward Classes 27.13 per cent of 13.07 crore people. It triggered the caste census debate and the 65 per cent reservation law that the High Court struck down in 2024.",
+  "facts": [
+   "Bihar's caste survey figures: EBC 36.01%, OBC 27.13%, SC 19.65%, ST 1.68%, General 15.52%. (from memory)",
+   "Patna High Court upheld the survey on 1 August 2023; the Supreme Court declined interim stay. (from memory)",
+   "Bihar raised quotas to 65 per cent (75 with EWS) in November 2023; Patna High Court set the increase aside on 20 June 2024. (from memory)",
+   "Union Cabinet decided on 30 April 2025 to include caste enumeration in the Census.",
+   "Census 2027: reference date 00:00 hours of 1 March 2027 (1 October 2026 for Ladakh and snow-bound areas); houselisting ran April-September 2026 and population enumeration is planned for February 2027 (dates to be notified)."
+  ],
+  "present": "The Census now counts castes for the first time since 1931 in full, reviving questions on sub-categorisation (Rohini Commission), the 50 per cent ceiling (Indra Sawhney) and delimitation.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Caste and social justice",
+    "Reservation and the 50% ceiling",
+    "Census"
+   ],
+   "psir": [
+    "Indian Government and Politics: caste in politics, social movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "How would the caste census address aspirations of people",
+    "kind": "direct",
+    "note": "Caste census as political mobilisation"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Census-2027 and delimitation debate",
+    "kind": "direct",
+    "note": "Census and representation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Last full caste enumeration in a Census: 1931.",
+    "SECC 2011 data on caste were not released in full.",
+    "Indra Sawhney (1992) set the 50% reservation ceiling."
+   ],
+   "traps": [
+    "The Bihar exercise was a survey by the state, not a Census (Census is on the Union List).",
+    "The Rohini Commission examined OBC sub-categorisation, not caste counts."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Data for targeted policy versus political mobilisation along caste lines.",
+    "Legal limits: 50% cap, Union List entry on Census.",
+    "Implications for delimitation, women's reservation sequencing."
+   ],
+   "way": [
+    "Transparent data release with privacy safeguards and expert validation.",
+    "Review reservation through empirical backwardness and creamy-layer criteria."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Census is a subject in which List?",
+    "opts": [
+     "State",
+     "Union",
+     "Concurrent",
+     "Residuary"
+    ],
+    "ans": "B",
+    "exp": "Entry 69 of the Union List."
+   },
+   {
+    "q": "The 50% ceiling on reservation was set in:",
+    "opts": [
+     "Indra Sawhney (1992)",
+     "Kesavananda (1973)",
+     "Mandal Commission report",
+     "Balaji (1962 only)"
+    ],
+    "ans": "A",
+    "exp": "Indra Sawhney v Union of India."
+   }
+  ],
+  "angles": [
+   "Caste census: tool for justice or deepener of divisions?",
+   "Does India need to revisit the 50% reservation ceiling?"
+  ],
+  "examples": [
+   "Karnataka Jati survey 2015",
+   "Telangana caste survey 2024"
+  ],
+  "data": [
+   {
+    "type": "survey",
+    "title": "Bihar Caste-based Survey 2022-23",
+    "body": "Bihar Government; counted 13.07 crore people; found 63% EBC and OBC; led to quota increase later quashed by Patna HC (2024).",
+    "src": "https://state.bihar.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB Census decision",
+    "u": "https://www.pib.gov.in"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1006-yom-kippur-war-1973",
+  "date": "1973-10-06",
+  "year": 1973,
+  "title": "Yom Kippur (October) War begins",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 6 October 1973 Egypt and Syria attacked Israel on Yom Kippur, surprising Israeli forces. UN Security Council Resolution 338 of 22 October 1973 ordered a ceasefire and implementation of Resolution 242. The war led to Camp David and the Egypt-Israel peace treaty.",
+  "facts": [
+   "Egypt crossed the Suez Canal (Operation Badr) while Syria struck the Golan on 6 October 1973.",
+   "UNSC Resolution 338 of 22 October 1973 called for a ceasefire and implementation of Resolution 242 plus negotiations. (from memory)",
+   "Kissinger's shuttle diplomacy produced disengagement accords in 1974. (from memory)",
+   "Camp David Accords were signed on 17 September 1978 and the Egypt-Israel Peace Treaty in March 1979.",
+   "OAPEC's oil embargo during the war set off the first oil shock."
+  ],
+  "present": "The war's land-for-peace logic and the Resolution 242 formula still frame Israel-Palestine diplomacy; 55 years on it informs India's balancing in West Asia.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia conflict",
+    "Arab-Israeli wars"
+   ],
+   "psir": [
+    "IR: West Asia; India's foreign policy: Palestine"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's Palestine policy amid Israel-Hamas war",
+    "kind": "thematic",
+    "note": "Historical background of the conflict"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India's interests in West Asia",
+    "kind": "thematic",
+    "note": "Regional context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Resolution 338 (1973) followed Resolution 242 (1967).",
+    "Egypt's President in 1973 was Anwar Sadat; Israel's PM Golda Meir.",
+    "Camp David Accords: 1978; Egypt-Israel treaty: 1979."
+   ],
+   "traps": [
+    "Six-Day War was 1967; Yom Kippur War 1973.",
+    "Camp David Accords (1978) differ from the 2000 Camp David Summit."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Failure of intelligence and the shift in Arab strategy to limited objectives.",
+    "Superpower rivalry and détente stress.",
+    "Energy weapon: oil as political lever."
+   ],
+   "way": [
+    "India should back two-state solution consistently with strategic hedging.",
+    "Use IMEC and I2U2 for economic stakes in the region."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNSC Resolution 338 related to:",
+    "opts": [
+     "Ceasefire in the 1973 war",
+     "Partition of Palestine",
+     "Kuwait invasion",
+     "Iran nuclear deal"
+    ],
+    "ans": "A",
+    "exp": "It called for a ceasefire on 22 Oct 1973."
+   },
+   {
+    "q": "The Camp David Accords were signed in:",
+    "opts": [
+     "1973",
+     "1978",
+     "1993",
+     "1998"
+    ],
+    "ans": "B",
+    "exp": "17 September 1978."
+   }
+  ],
+  "angles": [
+   "Legacy of the 1973 war for the Arab-Israeli peace process.",
+   "Energy security and West Asia in India's foreign policy."
+  ],
+  "examples": [
+   "Disengagement agreements 1974",
+   "Abraham Accords 2020"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN Resolution 338",
+    "u": "https://www.un.org/securitycouncil/content/resolutions"
+   }
+  ]
+ },
+ {
+  "id": "1017-oil-embargo-1973",
+  "date": "1973-10-17",
+  "year": 1973,
+  "title": "OAPEC oil embargo and the first oil shock",
+  "cat": "Economy",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 17 October 1973 Arab oil producers (OAPEC) announced production cuts and an embargo against countries backing Israel. Crude prices rose roughly fourfold by early 1974, causing stagflation and spurring energy security institutions such as the IEA.",
+  "facts": [
+   "OAPEC announced production cuts on 17 October 1973; the embargo on the US and others began around 19-20 October and was lifted in March 1974.",
+   "Crude price rose from about 3 dollars to around 12 dollars a barrel by early 1974.",
+   "International Energy Agency was founded in 1974 within the OECD. (from memory)",
+   "India's oil import bill and BoP came under severe strain; wholesale inflation exceeded 20 per cent in 1973-74. (from memory)",
+   "India's Strategic Petroleum Reserves (ISPRL) at Visakhapatnam, Mangalore and Padur hold about 5.33 million tonnes. (from memory)"
+  ],
+  "present": "India imports over 85 per cent of its crude and depends on West Asia routes; any 2020s crisis (Red Sea, Hormuz) rekindles the 1973 lesson of energy security.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Energy security",
+    "Strategic petroleum reserves",
+    "Global economy shocks"
+   ],
+   "psir": [
+    "IR: political economy of oil"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Key challenges of India's energy security",
+    "kind": "thematic",
+    "note": "Import dependence and measures"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Energy security as kingpin of foreign policy",
+    "kind": "direct",
+    "note": "West Asia and energy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "OAPEC (1968) is distinct from OPEC (1960).",
+    "India's SPRs: Vizag, Mangalore, Padur.",
+    "IEA formed in 1974."
+   ],
+   "traps": [
+    "The embargo was by Arab members (OAPEC), not all OPEC members.",
+    "India is not an IEA member (association country)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Oil as geopolitical weapon and the rise of petrodollars.",
+    "Macro effect: stagflation and BoP crises in importing economies.",
+    "Strategic response: stockpiles, diversification, renewables."
+   ],
+   "way": [
+    "Raise SPR capacity and diversify to renewables, ethanol, hydrogen.",
+    "Long-term supply contracts and rupee trade settlement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which agency was formed in 1974 after the oil shock?",
+    "opts": [
+     "IEA",
+     "OPEC",
+     "IRENA",
+     "WTO"
+    ],
+    "ans": "A",
+    "exp": "International Energy Agency under the OECD."
+   },
+   {
+    "q": "India's strategic petroleum reserves are NOT located at:",
+    "opts": [
+     "Visakhapatnam",
+     "Mangalore",
+     "Padur",
+     "Jamnagar"
+    ],
+    "ans": "D",
+    "exp": "Phase I sites: Vizag, Mangalore, Padur."
+   }
+  ],
+  "angles": [
+   "Energy security lessons from 1973 for India.",
+   "Oil shocks and macroeconomic stability."
+  ],
+  "examples": [
+   "1979 second oil shock",
+   "Russian crude imports after 2022"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Office of the Historian: Oil embargo",
+    "u": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+   }
+  ]
+ }
+]

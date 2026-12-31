@@ -1,0 +1,206 @@
+[
+ {
+  "id": "0522-good-friday-referendum-1998",
+  "date": "1998-05-22",
+  "year": 1998,
+  "title": "Good Friday Agreement endorsed in twin referendums",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "On 22 May 1998 voters in Northern Ireland and the Republic of Ireland endorsed the Good Friday (Belfast) Agreement, the peace settlement for Northern Ireland. The Republic's vote approved the Nineteenth Amendment of its Constitution.",
+  "facts": [
+   "Referendums held 22 May 1998 in both parts of Ireland (Wikipedia).",
+   "Northern Ireland: 71.12 percent Yes, turnout 81.14 percent.",
+   "Republic of Ireland: 94.39 percent Yes, turnout 56.26 percent; Nineteenth Amendment of the Constitution Act 1998.",
+   "The Agreement itself was signed on 10 April 1998 (Good Friday), from memory.",
+   "The UK Northern Ireland Act 1998 followed; devolved institutions and power-sharing came later (details from memory)."
+  ],
+  "present": "A reference model for power-sharing and conflict resolution; Brexit and the Northern Ireland Protocol tested it (from memory).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Conflict resolution",
+    "Power-sharing",
+    "UK politics"
+   ],
+   "psir": [
+    "Comparative politics",
+    "IR"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Good Friday Agreement referendums: 22 May 1998.",
+    "Republic of Ireland vote approved the Nineteenth Amendment.",
+    "Agreement signed 10 April 1998 (from memory)."
+   ],
+   "traps": [
+    "The agreement was signed in April; the referendums were in May.",
+    "Both parts of Ireland voted, on separate questions."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Consociational power-sharing",
+    "Referendum legitimacy on both sides",
+    "Role of external actors",
+    "Spoilers and implementation gaps"
+   ],
+   "way": [
+    "Inclusive institutions and decommissioning sequencing",
+    "Cross-border cooperation bodies",
+    "Lessons for insurgency settlements in India's North-East"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Good Friday Agreement referendums in Ireland were held on:",
+    "opts": [
+     "10 April 1998",
+     "22 May 1998",
+     "2 December 1999",
+     "23 June 2016"
+    ],
+    "ans": "B",
+    "exp": "22 May 1998 in both jurisdictions."
+   },
+   {
+    "q": "Which referendum recorded the higher Yes share?",
+    "opts": [
+     "Northern Ireland, 71.12 percent",
+     "Republic of Ireland, 94.39 percent",
+     "Equal",
+     "Not held in the Republic"
+    ],
+    "ans": "B",
+    "exp": "Republic: 94.39 percent Yes."
+   }
+  ],
+  "angles": [
+   "Compare the Good Friday Agreement with India's peace accords in the North-East."
+  ],
+  "examples": [
+   "Mizo Accord 1986 as an Indian peace-settlement comparison (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 1998 Northern Ireland Good Friday Agreement referendum",
+    "u": "https://en.wikipedia.org/wiki/1998_Northern_Ireland_Good_Friday_Agreement_referendum"
+   }
+  ]
+ },
+ {
+  "id": "0514-us-embassy-jerusalem-2018",
+  "date": "2018-05-14",
+  "year": 2018,
+  "title": "US embassy opens in Jerusalem",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "The United States opened its embassy in Jerusalem on 14 May 2018, the 70th anniversary of Israel's creation, breaking with a long-standing international position that Jerusalem's status be settled by negotiation.",
+  "facts": [
+   "Opened 14 May 2018 (Wikipedia).",
+   "The Jerusalem Embassy Act (23 October 1995) set a 31 May 1999 deadline, repeatedly deferred by Clinton, Bush and Obama.",
+   "On 18 December 2017 the US vetoed a Security Council draft on Jerusalem (14-1).",
+   "On 21 December 2017 the UN General Assembly passed a resolution 128-9 on the issue.",
+   "Guatemala moved its embassy two days later; Paraguay opened one and later reversed (Wikipedia). Trump's recognition of Jerusalem as capital on 6 December 2017 is from memory."
+  ],
+  "present": "Jerusalem remains central to Israel-Palestine diplomacy; India's balancing and I2U2/IMEC ties are tested by West Asian conflict (from memory).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-West Asia",
+    "Israel-Palestine"
+   ],
+   "psir": [
+    "India's foreign policy",
+    "IR"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli relationships and India's stand on Palestinian statehood",
+    "kind": "thematic",
+    "note": "PSIR2-2017-Q5e"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "India's relations with Israel have acquired depth and diversity",
+    "kind": "thematic",
+    "note": "GS2-2018-Q16"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "US embassy moved to Jerusalem on 14 May 2018.",
+    "Jerusalem Embassy Act: 1995.",
+    "UNGA vote: 21 December 2017, 128-9."
+   ],
+   "traps": [
+    "The embassy opening date matches Israel's 1948 declaration date.",
+    "UNGA resolutions are non-binding; the UNSC draft was vetoed."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Final-status issue of Jerusalem",
+    "International law and UN resolutions",
+    "Regional reactions and normalisation",
+    "India's balancing"
+   ],
+   "way": [
+    "Support a negotiated two-state outcome",
+    "Keep strategic ties with Israel and the Gulf",
+    "Use multilateral platforms"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The US embassy shifted to Jerusalem on:",
+    "opts": [
+     "6 Dec 2017",
+     "14 May 2018",
+     "15 Aug 2018",
+     "1 Jan 2019"
+    ],
+    "ans": "B",
+    "exp": "14 May 2018."
+   },
+   {
+    "q": "The Jerusalem Embassy Act was passed in:",
+    "opts": [
+     "1948",
+     "1967",
+     "1995",
+     "2017"
+    ],
+    "ans": "C",
+    "exp": "23 October 1995."
+   }
+  ],
+  "angles": [
+   "Evaluate India's evolving Israel-Palestine policy after the 2017-18 Jerusalem moves."
+  ],
+  "examples": [
+   "Guatemala followed the US in moving its embassy (Wikipedia)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: US Embassy, Jerusalem",
+    "u": "https://en.wikipedia.org/wiki/United_States_Embassy,_Jerusalem"
+   }
+  ]
+ }
+]

@@ -1,0 +1,819 @@
+[
+{
+"id": "0202-2g-verdict-2012",
+"date": "2012-02-02",
+"year": 2012,
+"title": "Supreme Court cancels 122 2G licences",
+"cat": "Economy",
+"age": 15,
+"label": "15th anniversary",
+"bg": "On 2 February 2012 the Supreme Court quashed 122 telecom licences issued in January 2008 under A. Raja as arbitrary and unconstitutional and directed TRAI to recommend fresh auction. The CAG's notional loss estimate was about Rs 1.76 lakh crore.",
+"facts": [
+"Judgment dated 2 February 2012 cancelled 122 licences of eight-nine operators (reports vary).",
+"Court called the first-come-first-served process arbitrary and ordered auction.",
+"CAG's presumptive loss figure: Rs 1.76 lakh crore, later disputed.",
+"A Presidential Reference in 2012 on natural resource allocation followed.",
+"In December 2017 a special CBI court acquitted all accused (recalled from memory; check source)."
+],
+"present": "Spectrum auctions, satellite spectrum allocation (administrative vs auction, 2025 debate) and CAG's role link directly.",
+"link": {
+"papers": [
+"GS3",
+"GS2",
+"GS4"
+],
+"micro": [
+"Natural resource allocation",
+"CAG audit",
+"Corruption"
+],
+"psir": []
+},
+"pyq": [
+{
+"y": 2024,
+"paper": "GS2",
+"theme": "CAG's duty regarding propriety of expenditure",
+"kind": "thematic",
+"note": "CAG role"
+},
+{
+"y": 2016,
+"paper": "GS2",
+"theme": "CAG powers under Article 149",
+"kind": "thematic",
+"note": "CAG"
+}
+],
+"pre": {
+"facts": [
+"CAG: Article 148.",
+"TRAI recommends spectrum.",
+"2G case: 2012."
+],
+"traps": [
+"CAG loss figures are notional.",
+"Court order was on licences, not on spectrum amounts alone."
+]
+},
+"mains": {
+"dims": [
+"Auction vs administrative allocation.",
+"CAG's role and limits.",
+"Policy paralysis versus accountability."
+],
+"way": [
+"Transparent rules.",
+"Auditor restraint."
+]
+},
+"mcq": [
+{
+"q": "The 2G licences were cancelled by Supreme Court in",
+"opts": [
+"2010",
+"2012",
+"2014",
+"2017"
+],
+"ans": "B",
+"exp": "Feb 2012."
+},
+{
+"q": "CAG is provided under Article",
+"opts": [
+"148",
+"124",
+"280",
+"324"
+],
+"ans": "A",
+"exp": "148."
+}
+],
+"angles": [
+"Auction vs administrative allocation of spectrum.",
+"CAG: auditor or policy critic?"
+],
+"examples": [
+"Coal block cancellation 2014.",
+"Spectrum auctions 2022."
+],
+"data": [
+{
+"type": "judgment",
+"title": "2G licences cancelled",
+"body": "Supreme Court, 2 Feb 2012: 122 licences quashed; auction ordered; CAG notional loss Rs 1.76 lakh crore.",
+"src": "https://www.businesstoday.in/industry/telecom/story/2g-spectrum-scam-chronology-supreme-court-verdict-licences-28462-2012-02-02"
+}
+],
+"src": [
+{
+"t": "Business Today chronology",
+"u": "https://www.businesstoday.in/industry/telecom/story/2g-spectrum-scam-chronology-supreme-court-verdict-licences-28462-2012-02-02"
+}
+]
+},
+{
+"id": "0215-pslv-c37-2017",
+"date": "2017-02-15",
+"year": 2017,
+"title": "PSLV-C37 launches 104 satellites in one flight",
+"cat": "S&T",
+"age": 10,
+"label": "10th anniversary",
+"bg": "ISRO's PSLV-C37 on 15 February 2017 placed 104 satellites, including Cartosat-2D, into polar sun-synchronous orbit in a record launch; 101 were foreign co-passengers.",
+"facts": [
+"Launched 15 February 2017 from Sriharikota; 39th PSLV flight.",
+"104 satellites: Cartosat-2 series (714 kg) plus 103 co-passengers.",
+"101 foreign satellites (96 from USA).",
+"Orbit: about 506 km sun-synchronous.",
+"The previous record was Russia's 37 satellites in 2014; SpaceX exceeded it in 2021."
+],
+"present": "IN-SPACe, NSIL and space-sector FDI liberalisation have commercialised launches.",
+"link": {
+"papers": [
+"GS3",
+"PRELIMS"
+],
+"micro": [
+"Space technology",
+"Commercial launches"
+],
+"psir": []
+},
+"pyq": [
+{
+"y": 2018,
+"paper": "PRELIMS",
+"theme": "PSLV vs GSLV satellites",
+"kind": "thematic",
+"note": "Launch vehicles"
+}
+],
+"pre": {
+"facts": [
+"PSLV-C37: 104 satellites.",
+"PSLV: polar orbit; GSLV: geostationary.",
+"Sriharikota."
+],
+"traps": [
+"Cartosat is remote sensing, not communication.",
+"Record was broken in 2021."
+]
+},
+"mains": {
+"dims": [
+"Cost-effective launches.",
+"Commercial earnings.",
+"Private participation."
+],
+"way": [
+"Scale launch cadence.",
+"Space law."
+]
+},
+"mcq": [
+{
+"q": "PSLV-C37 launched how many satellites?",
+"opts": [
+"83",
+"104",
+"143",
+"37"
+],
+"ans": "B",
+"exp": "104."
+},
+{
+"q": "Primary payload of PSLV-C37 was",
+"opts": [
+"Cartosat-2 series",
+"INSAT-3D",
+"GSAT-6",
+"Oceansat"
+],
+"ans": "A",
+"exp": "Cartosat-2."
+}
+],
+"angles": [
+"India's space commercialisation.",
+"Role of IN-SPACe."
+],
+"examples": [
+"Chandrayaan-3 2023.",
+"Gaganyaan."
+],
+"data": [],
+"src": [
+{
+"t": "ISRO: PSLV-C37 104 satellites",
+"u": "https://www.isro.gov.in/ISRO_EN/SuccessfullyLaunches104.html"
+}
+]
+},
+{
+"id": "0224-ukraine-invasion-2022",
+"date": "2022-02-24",
+"year": 2022,
+"title": "Russia's full-scale invasion of Ukraine",
+"cat": "IR",
+"age": 5,
+"label": "5th anniversary",
+"bg": "Russia launched a full-scale invasion of Ukraine on 24 February 2022. India abstained in UN General Assembly votes, ran Operation Ganga to bring back citizens, and raised imports of Russian oil. The war's status in 2026-27 was not checked here.",
+"facts": [
+"Russia's full-scale invasion began on 24 February 2022 (Wikipedia).",
+"UNGA resolution ES-11/1 on 2 March 2022 passed 141-5-35; India abstained (Wikipedia, fetched).",
+"A UNSC draft deploring the invasion was vetoed by Russia on 25 February 2022; India, then a non-permanent member, abstained (India's abstention from memory).",
+"Operation Ganga evacuated Indians from Ukraine; figures vary by source, about 18,000 in a Lok Sabha reply to about 23,000 in later statements.",
+"India kept ties with both sides under strategic autonomy and raised Russian oil imports (from memory)."
+],
+"present": "Fifth anniversary: war status, peace talks, sanctions and tariffs on Russian oil buyers were not verified for this note; check latest before use.",
+"link": {
+"papers": [
+"GS2",
+"GS4",
+"PSIR2"
+],
+"micro": [
+"India-Russia relations",
+"Strategic autonomy"
+],
+"psir": [
+"Russia-Ukraine; foreign policy"
+]
+},
+"pyq": [
+{
+"y": 2022,
+"paper": "PSIR2",
+"theme": "Russia-Ukraine crisis and EU energy needs",
+"kind": "direct",
+"note": "War impact"
+},
+{
+"y": 2022,
+"paper": "GS4",
+"theme": "Countries taking independent stands on Russia-Ukraine war",
+"kind": "direct",
+"note": "Ethics in IR"
+},
+{
+"y": 2025,
+"paper": "PSIR2",
+"theme": "Strategic autonomy with US and Russia",
+"kind": "thematic",
+"note": "Autonomy"
+}
+],
+"pre": {
+"facts": [
+"Invasion 24 Feb 2022.",
+"Operation Ganga.",
+"Budapest Memorandum 1994."
+],
+"traps": [
+"Operation Ganga is not Namami Gange.",
+"India abstained, not voted against."
+]
+},
+"mains": {
+"dims": [
+"Strategic autonomy.",
+"Energy security.",
+"Global order."
+],
+"way": [
+"Multi-alignment.",
+"Diversify energy."
+]
+},
+"mcq": [
+{
+"q": "Operation Ganga concerned",
+"opts": [
+"River cleaning",
+"Evacuation from Ukraine",
+"Himalayan rescue",
+"Naval exercise"
+],
+"ans": "B",
+"exp": "Indian nationals from Ukraine."
+},
+{
+"q": "India's stance on the 2 March 2022 UNGA resolution on the invasion was",
+"opts": [
+"Yes",
+"No",
+"Abstain",
+"Absent"
+],
+"ans": "C",
+"exp": "India abstained (141 in favour, 5 against, 35 abstentions)."
+}
+],
+"angles": [
+"Strategic autonomy after Ukraine.",
+"India's energy diplomacy."
+],
+"examples": [
+"Russian oil discount imports.",
+"Quad."
+],
+"data": [],
+"src": [
+{
+"t": "Russian invasion of Ukraine (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+},
+{
+"t": "UNGA ES-11/1 (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_ES-11/1"
+},
+{
+"t": "Operation Ganga (Wikipedia)",
+"u": "https://en.wikipedia.org/wiki/Operation_Ganga"
+}
+]
+},
+{
+"id": "0201-union-budget-2027-28",
+"date": "2027-02-01",
+"year": 2027,
+"title": "Union Budget 2027-28 (scheduled)",
+"cat": "Economy",
+"age": 0,
+"label": "Scheduled",
+"unverified": true,
+"bg": "The Union Budget for 2027-28 is anticipated on 1 February 2027 (a Monday), by convention; no official notice found. Pre-budget discussions were reported to begin 12 October 2026 (unfetched news report).",
+"facts": [
+"Budget 2026-27 was presented on Sunday 1 February 2026; the Economic Survey on 29 January 2026.",
+"Survey 2025-26 projected FY27 growth of 6.8 to 7.2 per cent.",
+"Date for 2027-28 is not officially announced as of mid-December 2026 (search check); 1 February is the convention since 2017 and falls on a Monday in 2027.",
+"Article 112 requires an annual financial statement.",
+"Finance Commission award period 2026-31 begins in FY27."
+],
+"present": "Fiscal consolidation (debt-GDP anchor), capex, tax rationalisation and Census-linked schemes.",
+"link": {
+"papers": [
+"GS3",
+"GS2"
+],
+"micro": [
+"Union Budget",
+"Fiscal policy"
+],
+"psir": []
+},
+"pyq": [
+{
+"y": 2017,
+"paper": "GS3",
+"theme": "Budget 2017-18 transform energise clean India",
+"kind": "direct",
+"note": "Budget analysis"
+},
+{
+"y": 2021,
+"paper": "GS3",
+"theme": "Capital vs revenue budget",
+"kind": "thematic",
+"note": "Budget concepts"
+}
+],
+"pre": {
+"facts": [
+"Article 112.",
+"Budget presented in Lok Sabha.",
+"Consolidated Fund."
+],
+"traps": [
+"Economic Survey is not part of budget documents.",
+"Rail budget merged 2017."
+]
+},
+"mains": {
+"dims": [
+"Fiscal deficit.",
+"Capex.",
+"Federal transfers."
+],
+"way": [
+"Medium-term path.",
+"Transparent accounting."
+]
+},
+"mcq": [
+{
+"q": "Annual Financial Statement is under Article",
+"opts": [
+"112",
+"110",
+"265",
+"280"
+],
+"ans": "A",
+"exp": "112."
+},
+{
+"q": "Rail budget merged in",
+"opts": [
+"2015",
+"2017",
+"2019",
+"2021"
+],
+"ans": "B",
+"exp": "2017."
+}
+],
+"angles": [
+"Fiscal consolidation vs growth.",
+"Budget and federalism."
+],
+"examples": [
+"Budget 2026-27.",
+"FRBM."
+],
+"data": [
+{
+"type": "report",
+"title": "Economic Survey 2025-26",
+"body": "Ministry of Finance, Jan 2026: projected FY27 growth 6.8-7.2%.",
+"src": "https://www.onmanorama.com/news/business/2026/01/29/economic-survey-economy-to-grow-in-fy27.amp.html"
+}
+],
+"src": [
+{
+"t": "Business Standard on Budget date 2026",
+"u": "https://www.business-standard.com/budget/news/ccpa-proposes-february-1-union-budget-presentation-despite-sunday-126010701124_1.html"
+},
+{
+"t": "Angel One: 2027-28 pre-budget",
+"u": "https://www.angelone.in/news/market-updates/union-budget-2027-28-finance-ministry-to-begin-pre-budget-discussions-on-october-12-2026"
+}
+]
+},
+{
+"id": "0228-census-enumeration-2027",
+"date": "2027-02-28",
+"year": 2027,
+"title": "Census 2027 population enumeration: house-to-house 25 Jan-28 Feb 2027 (notified)",
+"cat": "Society",
+"age": 0,
+"label": "Notified schedule",
+"bg": "Census 2027 is India's first digital census and the first to enumerate caste since 1931. Houselisting ran April-September 2026. A notification of 30 October 2026 fixes house-to-house population enumeration for 25 January to 28 February 2027 in most States/UTs, self-enumeration 10-24 January, reference date 00:00 hours 1 March 2027 and a revisional round 1-5 March.",
+"facts": [
+"Notification dated 30 October 2026 (Registrar General of India, Census Act 1948), reported by news outlets; Gazette not read.",
+"House-to-house enumeration: 25 January-28 February 2027; self-enumeration: 10-24 January 2027; revisional round 1-5 March 2027.",
+"Reference date: 00:00 hours on 1 March 2027 (1 October 2026 for Ladakh and snow-bound areas of J&K, Himachal and Uttarakhand, from earlier PIB material).",
+"Excluded from this window and to be scheduled separately: Manipur, Goa, Uttar Pradesh, Punjab, Uttarakhand (the poll-bound States), plus Ladakh, J&K and snow-bound parts of Himachal.",
+"Caste enumeration is part of Phase II (earlier PIB statements)."
+],
+"present": "Triggers delimitation (Article 82, frozen till first Census after 2026), women's reservation operation and Finance Commission baselines.",
+"link": {
+"papers": [
+"GS1",
+"GS2",
+"PSIR1",
+"PRELIMS"
+],
+"micro": [
+"Census",
+"Delimitation",
+"Caste enumeration"
+],
+"psir": [
+"Electoral system; delimitation"
+]
+},
+"pyq": [
+{
+"y": 2025,
+"paper": "PSIR1",
+"theme": "Population Census-2027 and delimitation debate",
+"kind": "direct",
+"note": "Delimitation"
+},
+{
+"y": 2025,
+"paper": "PSIR1",
+"theme": "Caste census and political aspirations",
+"kind": "direct",
+"note": "Caste census"
+}
+],
+"pre": {
+"facts": [
+"Census is Union List subject.",
+"Census Act 1948.",
+"First digital census."
+],
+"traps": [
+"Houselisting and population enumeration are separate phases.",
+"Reference date is 1 March 2027, not February."
+]
+},
+"mains": {
+"dims": [
+"Delimitation and federal balance.",
+"Caste data and policy.",
+"Data privacy."
+],
+"way": [
+"Transparent methodology.",
+"Consensus on delimitation."
+]
+},
+"mcq": [
+{
+"q": "Reference date for Census 2027 (most areas)?",
+"opts": [
+"1 Feb 2027",
+"1 Mar 2027",
+"1 Apr 2027",
+"1 Oct 2026"
+],
+"ans": "B",
+"exp": "1 March 2027."
+},
+{
+"q": "Delimitation is frozen under Article",
+"opts": [
+"82",
+"83",
+"81",
+"85"
+],
+"ans": "A",
+"exp": "Article 82 as amended."
+},
+{
+"q": "Population enumeration of Census 2027 (most areas) is notified for",
+"opts": [
+"April-September 2026",
+"25 January-28 February 2027",
+"1-5 March 2027",
+"October 2027"
+],
+"ans": "B",
+"exp": "Notified 30 Oct 2026; 1-5 March is the revisional round."
+}
+],
+"angles": [
+"Census 2027 and delimitation.",
+"Caste enumeration: pros and cons."
+],
+"examples": [
+"Bihar caste survey 2023.",
+"SECC 2011."
+],
+"data": [
+{
+"type": "scheme",
+"title": "Census of India 2027",
+"body": "MHA/RGI: two phases; digital; house-to-house 25 Jan-28 Feb 2027 notified 30 Oct 2026 (news report); reference date 1 March 2027.",
+"src": "https://morungexpress.com/centre-notifies-census-2027-schedule-enumeration-from-jan-25-to-feb-28-excludes-poll-bound-snow-hit-states"
+}
+],
+"src": [
+{
+"t": "Morung Express: Centre notifies Census 2027 schedule (fetched)",
+"u": "https://morungexpress.com/centre-notifies-census-2027-schedule-enumeration-from-jan-25-to-feb-28-excludes-poll-bound-snow-hit-states"
+},
+{
+"t": "PIB backgrounder on Census 2027",
+"u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+}
+]
+},
+{
+"id": "0215-assembly-elections-2027",
+"date": "2027-02-15",
+"year": 2027,
+"title": "Assembly elections due in Punjab, UP, Uttarakhand, Goa and Manipur (scheduled)",
+"cat": "Polity",
+"age": 0,
+"label": "Scheduled",
+"unverified": true,
+"bg": "Five assemblies are due early 2027: terms end Manipur 13 March, Goa 14 March, Punjab 16 March, Uttarakhand 28 March and UP 22 May 2027 (news reports; not ECI-confirmed). ECI schedule reported as likely in January 2027, polling expected February-March. The Census house-to-house window excludes these five States.",
+"facts": [
+"Term expiry dates are from news reports and not re-checked with ECI.",
+"ECI dates expected January 2027; not confirmed.",
+"Reports linked possible earlier polling to Census enumeration in February 2027.",
+"Census 2027 enumeration (25 Jan-28 Feb 2027) excludes these five States, per the notified schedule.",
+"President's term ends July 2027, and MLAs form part of the electoral college (Articles 54-55)."
+],
+"present": "Outcomes shape the Presidential election of July 2027 and the Rajya Sabha balance.",
+"link": {
+"papers": [
+"GS2",
+"PSIR1",
+"PRELIMS"
+],
+"micro": [
+"Elections and ECI",
+"Electoral reforms"
+],
+"psir": [
+"Indian elections; party system"
+]
+},
+"pyq": [
+{
+"y": 2024,
+"paper": "GS2",
+"theme": "Electoral reforms and ONOE",
+"kind": "thematic",
+"note": "Election timing"
+},
+{
+"y": 2017,
+"paper": "GS2",
+"theme": "Simultaneous elections",
+"kind": "thematic",
+"note": "Election cycles"
+},
+{
+"y": 2020,
+"paper": "PSIR1",
+"theme": "Role of Election Commission and CAG",
+"kind": "thematic",
+"note": "ECI"
+}
+],
+"pre": {
+"facts": [
+"Article 324.",
+"Term 5 years under Article 172.",
+"Model Code of Conduct."
+],
+"traps": [
+"Assembly term can be shortened by dissolution.",
+"ECI conducts but delimitation by Commission."
+]
+},
+"mains": {
+"dims": [
+"Free and fair polls.",
+"Money power.",
+"Voter roll integrity."
+],
+"way": [
+"Electoral reform.",
+"Transparent funding."
+]
+},
+"mcq": [
+{
+"q": "Article 324 vests superintendence of elections in",
+"opts": [
+"Parliament",
+"Election Commission",
+"President",
+"Governor"
+],
+"ans": "B",
+"exp": "ECI."
+},
+{
+"q": "Normal term of State Assembly is",
+"opts": [
+"4 years",
+"5 years",
+"6 years",
+"Fixed by Governor"
+],
+"ans": "B",
+"exp": "Article 172."
+}
+],
+"angles": [
+"Role of ECI in elections.",
+"Simultaneous elections debate."
+],
+"examples": [
+"2022 cycle.",
+"SIR Bihar 2025."
+],
+"data": [],
+"src": [
+{
+"t": "2027 elections in India",
+"u": "https://en.wikipedia.org/wiki/2027_elections_in_India"
+},
+{
+"t": "OneIndia: ECI dates likely January 2027",
+"u": "https://www.oneindia.com/india/eci-likely-to-announce-election-dates-for-up-punjab-goa-manipur-and-uttarakhand-in-january-2027-8255079.html"
+}
+]
+},
+{
+"id": "0219-deng-xiaoping-death-1997",
+"date": "1997-02-19",
+"year": 1997,
+"title": "Death of Deng Xiaoping, architect of China's reform and opening-up",
+"cat": "Personality",
+"age": 30,
+"label": "30th anniversary",
+"bg": "Deng Xiaoping died on 19 February 1997 aged 92. From 1978 he led China's shift from a command economy toward a socialist market economy through reform and opening-up, and formulated 'one country, two systems'.",
+"facts": [
+"Born 22 August 1904; died 19 February 1997, aged 92.",
+"Launched reform and opening-up from 1978: market incentives, foreign investment, integration with the global economy.",
+"Established special economic zones to attract foreign investment.",
+"Formulated 'one country, two systems' and oversaw negotiations on Hong Kong and Macau handovers.",
+"Hong Kong returned to China on 1 July 1997, months after his death (from memory)."
+],
+"present": "Thirty years on, China's economic model and India-China rivalry make Deng's reform path a comparative reference for India's own reforms.",
+"link": {
+"papers": [
+"GS1",
+"GS2",
+"PSIR2"
+],
+"micro": [
+"Personalities; rise of China",
+"India-China relations"
+],
+"psir": [
+"Comparative politics: China"
+]
+},
+"pyq": [
+{
+"y": 2016,
+"paper": "PSIR2",
+"theme": "China's role in international politics vs India's UNSC demand",
+"kind": "thematic",
+"note": "China's rise rests on Deng-era reforms"
+},
+{
+"y": 2022,
+"paper": "PSIR2",
+"theme": "Rise of PRC as a great power and implications on Asian order",
+"kind": "thematic",
+"note": "Reform and opening-up underpin PRC's rise"
+}
+],
+"pre": {
+"facts": [
+"Deng launched reform and opening-up in 1978.",
+"SEZs were a key Deng-era tool.",
+"'One country, two systems' linked to Hong Kong and Macau."
+],
+"traps": [
+"Deng did not hold the post of head of state in his later years (from memory); do not equate influence with office.",
+"Four Modernizations are agriculture, industry, defence, science and technology (from memory)."
+]
+},
+"mains": {
+"dims": [
+"China's growth model: state direction with market incentives.",
+"Foreign investment and SEZs as growth engines.",
+"Political centralisation continued despite economic opening."
+],
+"way": [
+"Compare India's 1991 reforms with China's 1978 opening-up.",
+"Draw lessons on SEZ design and export orientation with caution."
+]
+},
+"mcq": [
+{
+"q": "Special economic zones were a feature of the economic policy of",
+"opts": [
+"Mao Zedong's Great Leap Forward",
+"Deng Xiaoping's reform and opening-up",
+"Khrushchev's thaw",
+"Gorbachev's glasnost"
+],
+"ans": "B",
+"exp": "SEZs were set up as part of Deng-era opening-up."
+},
+{
+"q": "Deng Xiaoping died in",
+"opts": [
+"1987",
+"1992",
+"1997",
+"2002"
+],
+"ans": "C",
+"exp": "19 February 1997."
+}
+],
+"angles": [
+"Compare India's 1991 reforms with China's reform and opening-up of 1978."
+],
+"examples": [
+"India's SEZ Act 2005 drew on the Chinese SEZ experience (from memory)."
+],
+"data": [],
+"src": [
+{
+"t": "Deng Xiaoping (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Deng_Xiaoping"
+}
+]
+}
+]

@@ -1,0 +1,451 @@
+[
+ {
+  "id": "0730-telangana-cwc-2013",
+  "date": "2013-07-30",
+  "year": 2013,
+  "title": "Congress Working Committee resolution on separate Telangana",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "On 30 July 2013 the CWC resolved to recommend creating Telangana. The Andhra Pradesh Reorganisation Act 2014 followed, and Telangana became the 29th state on 2 June 2014.",
+  "facts": [
+   "CWC resolution 30 July 2013.",
+   "AP Reorganisation Act 2014: Lok Sabha 18 Feb, Rajya Sabha 20 Feb 2014; assent 1 March 2014.",
+   "Telangana formed on the appointed day, 2 June 2014.",
+   "Hyderabad was joint capital for not more than ten years (CWC resolution also proposed this).",
+   "Article 3 allows Parliament to form new states (from memory)."
+  ],
+  "present": "Smaller states and special category status debates continue.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "New states"
+   ],
+   "psir": [
+    "Federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Formation of new states and the economy",
+    "kind": "direct",
+    "note": "New states"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 3 empowers Parliament.",
+    "Telangana is the 29th state.",
+    "Joint capital for 10 years."
+   ],
+   "traps": [
+    "Article 3 requires only a reference to the state legislature, not its consent.",
+    "Telangana became the 29th state, not the 28th."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Regional identity.",
+    "Resource sharing.",
+    "Politics."
+   ],
+   "way": [
+    "Resolve pending issues.",
+    "Federal bargaining."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 3 deals with:",
+    "opts": [
+     "New states",
+     "Emergency",
+     "Finance",
+     "Judges"
+    ],
+    "ans": "A",
+    "exp": "Formation of new states."
+   },
+   {
+    "q": "Telangana state was formed in:",
+    "opts": [
+     "2013",
+     "2014",
+     "2016",
+     "2019"
+    ],
+    "ans": "B",
+    "exp": "2 June 2014."
+   }
+  ],
+  "angles": [
+   "Assess new-state demands.",
+   "Federal reorganisation."
+  ],
+  "examples": [
+   "Chhattisgarh and Uttarakhand 2000.",
+   "Ladakh UT 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Business Standard: CWC recommends Telangana",
+    "u": "https://www.business-standard.com/amp/article/pti-stories/cwc-recommends-creation-of-new-telangana-state-113073001071_1.html"
+   },
+   {
+    "t": "Wikipedia: AP Reorganisation Act 2014",
+    "u": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Reorganisation_Act,_2014"
+   },
+   {
+    "t": "PRS",
+    "u": "https://prsindia.org/"
+   }
+  ]
+ },
+ {
+  "id": "0708-montagu-chelmsford-1918",
+  "date": "1918-07-08",
+  "year": 1918,
+  "title": "Montagu-Chelmsford Report published",
+  "cat": "History",
+  "age": 110,
+  "label": "110th anniversary",
+  "bg": "The Report on Indian Constitutional Reforms was published on 8 July 1918 by Secretary of State Edwin Montagu and Viceroy Lord Chelmsford, forming the basis of the Government of India Act 1919 and dyarchy in provinces.",
+  "facts": [
+   "Published 8 July 1918.",
+   "Basis of the Government of India Act 1919.",
+   "Proposed dyarchy in provinces (reserved and transferred subjects), enacted via the 1919 Act.",
+   "Congress special session (Bombay, August 1918) called the proposals disappointing; Moderates met separately in November 1918 and formed the National Liberal Federation (1919 per some sources).",
+   "Montagu's August 1917 declaration promised responsible government (from memory)."
+  ],
+  "present": "The roots of modern provincial autonomy and federalism trace to this phase.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Constitutional developments, 1919 Act"
+   ],
+   "psir": [
+    "Colonial legacy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Dyarchy",
+    "kind": "direct",
+    "note": "Concept"
+   },
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Montagu-Chelmsford Reforms of 1919",
+    "kind": "direct",
+    "note": "Reforms"
+   },
+   {
+    "y": 2003,
+    "paper": "PRELIMS",
+    "theme": "Moderates left Congress after M-C report",
+    "kind": "direct",
+    "note": "Liberals"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Dyarchy: reserved and transferred subjects.",
+    "Report 1918; Act 1919.",
+    "Moderates formed the Indian Liberal Federation."
+   ],
+   "traps": [
+    "The 1918 report is not the 1919 Act.",
+    "Dyarchy applied in provinces, not at the Centre."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Limited reform.",
+    "Dyarchy's failure.",
+    "Separate electorates continued."
+   ],
+   "way": [
+    "Compare with the 1935 Act.",
+    "Link to the Simon Commission."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Dyarchy was introduced by:",
+    "opts": [
+     "GoI Act 1919",
+     "GoI Act 1935",
+     "Morley-Minto Reforms",
+     "1892 Act"
+    ],
+    "ans": "A",
+    "exp": "1919 Act."
+   },
+   {
+    "q": "Edwin Montagu was:",
+    "opts": [
+     "Secretary of State",
+     "Viceroy",
+     "Governor",
+     "Governor General"
+    ],
+    "ans": "A",
+    "exp": "Secretary of State for India."
+   }
+  ],
+  "angles": [
+   "Evaluate dyarchy.",
+   "Constitutional growth to 1935."
+  ],
+  "examples": [
+   "Simon Commission 1927.",
+   "1935 Act."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Byju's: This Day in History, 8 July",
+    "u": "https://byjus.com/free-ias-prep/this-day-in-history-jul08"
+   },
+   {
+    "t": "Wikipedia: Indian Liberal Party",
+    "u": "https://en.wikipedia.org/wiki/Indian_Liberal_Party"
+   },
+   {
+    "t": "Britannica",
+    "u": "https://www.britannica.com/event/Montagu-Chelmsford-Reforms"
+   }
+  ]
+ },
+ {
+  "id": "0722-tilak-sentence-1908",
+  "date": "1908-07-22",
+  "year": 1908,
+  "title": "Bal Gangadhar Tilak sentenced to six years' transportation",
+  "cat": "History",
+  "age": 120,
+  "label": "120th anniversary",
+  "bg": "Tilak was convicted of sedition on 22 July 1908 for writings in Kesari, sentenced to six years of transportation and sent to Mandalay. Jinnah defended him. The trial sparked a Bombay strike.",
+  "facts": [
+   "Sentenced 22 July 1908.",
+   "Sentenced to six years' transportation plus Rs 1,000 fine after a 7-2 jury verdict; served at Mandalay, Burma (1908-14).",
+   "Jinnah was associated with his defence (sources differ on his exact role; Wikipedia names him as counsel).",
+   "Earlier 1897 sedition conviction: 18 months (Wikipedia).",
+   "Tilak helped found the Home Rule League in 1916 (April 1916, Poona)."
+  ],
+  "present": "Sedition law debates (Section 124A, now replaced in BNS) continue.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Extremist phase, sedition"
+   ],
+   "psir": [
+    "Freedom struggle"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Moderate versus extremist nationalism",
+    "kind": "thematic",
+    "note": "Extremists"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Split at Surat 1907",
+    "kind": "thematic",
+    "note": "Moderate-extremist split"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Sentenced 22 July 1908 (trial ended that night).",
+    "Mandalay prison.",
+    "Jinnah associated with his defence."
+   ],
+   "traps": [
+    "1897 sentence was 18 months; 1908 was six years.",
+    "Tilak died in 1920."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Press freedom.",
+    "Sedition law.",
+    "Extremism."
+   ],
+   "way": [
+    "Review sedition provisions.",
+    "Balance speech and security."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Tilak was jailed in:",
+    "opts": [
+     "Mandalay",
+     "Andaman",
+     "Yerwada",
+     "Alipore"
+    ],
+    "ans": "A",
+    "exp": "Mandalay."
+   },
+   {
+    "q": "Tilak's newspaper in Marathi:",
+    "opts": [
+     "Kesari",
+     "Hindu",
+     "Pratap",
+     "Young India"
+    ],
+    "ans": "A",
+    "exp": "Kesari."
+   }
+  ],
+  "angles": [
+   "Tilak and sedition.",
+   "Extremist phase."
+  ],
+  "examples": [
+   "Supreme Court stay on sedition 2022.",
+   "Tilak's Home Rule League."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Spectator 25 July 1908 / NZ Papers Past report",
+    "u": "https://paperspast.natlib.govt.nz/newspapers/THD19080725.2.22"
+   },
+   {
+    "t": "Wikipedia: Tilak",
+    "u": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak"
+   },
+   {
+    "t": "Britannica",
+    "u": "https://www.britannica.com/biography/Bal-Gangadhar-Tilak"
+   }
+  ]
+ },
+ {
+  "id": "0714-la28-olympics-opening",
+  "date": "2028-07-14",
+  "year": 2028,
+  "title": "Los Angeles 2028 Olympic Games open (scheduled)",
+  "cat": "S&T",
+  "age": 0,
+  "label": "Scheduled event, July 2028",
+  "bg": "The XXXIV Olympic Games are scheduled to open on 14 July 2028 in Los Angeles, shared between the LA Memorial Coliseum and SoFi Stadium, and to run to 30 July. Cricket (T20) returns and some events begin 12 July. This is a scheduled, not certain, event as of December 2026.",
+  "facts": [
+   "Opening Ceremony scheduled 14 July 2028; Games scheduled to end 30 July 2028; Paralympics 15-27 August (LA28).",
+   "Ceremony to be shared between the LA Memorial Coliseum and SoFi Stadium.",
+   "Competition (e.g. cricket, hockey, rugby sevens, water polo) is scheduled to start 12 July.",
+   "Cricket (T20) is among the sports added for 2028 (from memory: also flag football, lacrosse, squash, baseball-softball).",
+   "Host city chosen at the IOC Session in Lima, 2017 (from memory)."
+  ],
+  "present": "India's medal prospects, sports governance and the Games' schedule remain anticipated, not certain; venue and security details may change before July 2028.",
+  "link": {
+   "papers": [
+    "GS2",
+    "ESSAY"
+   ],
+   "micro": [
+    "Sports policy",
+    "Olympics and India"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Athletes' cash incentives after Olympics, ethical/policy dimension",
+    "kind": "thematic",
+    "note": "Olympic rewards; found in local data gs2.json"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Opening Ceremony scheduled 14 July 2028.",
+    "Venue: Los Angeles (USA), third time after 1932 and 1984 (from memory).",
+    "Cricket returns to the Olympics in 2028 (web-confirmed schedule lists it)."
+   ],
+   "traps": [
+    "The dates are scheduled; check for later changes.",
+    "Paralympics follow in August, not July."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sports governance and funding in India.",
+    "Soft power and bidding for 2036 (from memory: India has expressed interest).",
+    "Inclusion of cricket and its effects."
+   ],
+   "way": [
+    "Strengthen athlete pipelines (Khelo India, TOPS).",
+    "Improve federation transparency."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Opening Ceremony of the LA 2028 Olympics is scheduled for:",
+    "opts": [
+     "14 July 2028",
+     "21 July 2028",
+     "1 August 2028",
+     "12 July 2028"
+    ],
+    "ans": "A",
+    "exp": "LA28 schedule: opening 14 July; some events start 12 July. Scheduled, not certain."
+   },
+   {
+    "q": "Which sport is scheduled to feature in LA 2028 among the first events on 12 July?",
+    "opts": [
+     "Cricket",
+     "Marathon",
+     "Swimming",
+     "Athletics"
+    ],
+    "ans": "A",
+    "exp": "Reports list cricket, hockey, basketball, rugby sevens, water polo and handball starting 12 July."
+   }
+  ],
+  "angles": [
+   "How can India convert Olympic ambitions into sustained sports policy?"
+  ],
+  "examples": [
+   "India's 2024 Paris Olympics tally of six medals (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "LA28 dates announcement",
+    "u": "https://la28.org/en/newsroom/LA28_Announces_Games_Dates.html"
+   },
+   {
+    "t": "CBS: LA28 Olympic Games to begin July 14",
+    "u": "https://www.cbsnews.com/losangeles/news/la28-olympic-games-to-begin-on-july-14-run-through-july-30"
+   }
+  ]
+ }
+]

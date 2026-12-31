@@ -1,0 +1,1076 @@
+[
+ {
+  "id": "0906-sec377-2018",
+  "date": "2018-09-06",
+  "year": 2018,
+  "title": "Navtej Singh Johar v Union of India: Section 377 read down",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "A five-judge Constitution Bench unanimously decriminalised consensual same-sex conduct between adults by reading down Section 377 IPC. It overruled Suresh Kumar Koushal (2013) and grounded the decision in dignity, privacy, equality and constitutional morality.",
+  "facts": [
+   "Decided 6 September 2018 by a five-judge Constitution Bench (CJI Dipak Misra, Nariman, Khanwilkar, Chandrachud, Indu Malhotra) in four concurring opinions.",
+   "Overruled Suresh Kumar Koushal v Naz Foundation (2013), which had upheld Section 377.",
+   "Relied on Puttaswamy (2017): sexual orientation is an essential attribute of privacy.",
+   "Section 377 survives only for non-consensual acts, bestiality and acts with minors.",
+   "Court applied progressive realisation and constitutional morality over social morality."
+  ],
+  "present": "Marriage equality was declined in Supriyo (October 2023), keeping the civil-union debate alive. The IPC was replaced by the Bharatiya Nyaya Sanhita in 2024, which has no Section 377 equivalent, raising gaps for non-consensual male victims.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "ESSAY",
+    "GS4"
+   ],
+   "micro": [
+    "Fundamental Rights: Articles 14, 15, 19, 21",
+    "Judicial review and constitutional morality"
+   ],
+   "psir": [
+    "Indian Government and Politics: judiciary, rights"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Constitutional morality; judicial independence and accountability",
+    "kind": "thematic",
+    "note": "Concept central to Navtej reasoning"
+   },
+   {
+    "y": 2025,
+    "paper": "GS4",
+    "theme": "Constitutional morality and rule of law",
+    "kind": "thematic",
+    "note": "Same concept in ethics paper"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Constitutional morality in the Indian Constitution",
+    "kind": "thematic",
+    "note": "Navtej is the leading authority"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "LGBT movement in developed societies and political participation",
+    "kind": "thematic",
+    "note": "Comparative angle on LGBT rights"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Verdict date 6 September 2018; unanimous five-judge bench.",
+    "Article 21 and privacy underpin the ruling.",
+    "Overruled Suresh Kumar Koushal (2013)."
+   ],
+   "traps": [
+    "Navtej did not legalise same-sex marriage; Supriyo (2023) refused that relief.",
+    "Section 377 was read down, not struck down entirely."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rights lens: dignity, autonomy and non-discrimination on sexual orientation.",
+    "Judicial method: constitutional morality versus majoritarian public morality.",
+    "Gaps: marriage, adoption, workplace anti-discrimination, transgender rights (NALSA 2014)."
+   ],
+   "way": [
+    "Enact comprehensive anti-discrimination law covering sexual orientation and gender identity.",
+    "Consider a civil-union framework as flagged by the Supriyo bench."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Navtej Singh Johar (2018) is associated with",
+    "opts": [
+     "Right to privacy as fundamental right",
+     "Reading down of Section 377 IPC",
+     "Triple talaq",
+     "Entry of women into Sabarimala"
+    ],
+    "ans": "B",
+    "exp": "Navtej read down Section 377 for consensual adult sex."
+   },
+   {
+    "q": "Which decision did Navtej Singh Johar overrule?",
+    "opts": [
+     "NALSA v UoI",
+     "Naz Foundation (Delhi HC 2009)",
+     "Suresh Kumar Koushal (2013)",
+     "Shayara Bano"
+    ],
+    "ans": "C",
+    "exp": "Koushal had reinstated Section 377 after the Delhi HC read it down."
+   }
+  ],
+  "angles": [
+   "Constitutional morality versus social morality: is the judiciary the right forum for social reform?",
+   "Ten years after Navtej: dignity without equality?"
+  ],
+  "examples": [
+   "NALSA v UoI (2014) recognised the third gender.",
+   "Supriyo v UoI (2023): five-judge bench declined marriage equality."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Supriyo v Union of India (2023)",
+    "body": "Supreme Court, October 2023; majority declined to recognise a right to marry for same-sex couples and left civil unions to the legislature and executive.",
+    "src": "https://www.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in"
+   },
+   {
+    "t": "SC Observer case page",
+    "u": "https://www.scobserver.in/cases/navtej-singh-johar-v-union-of-india/"
+   },
+   {
+    "t": "Columbia GFoE case summary",
+    "u": "https://globalfreedomofexpression.columbia.edu/cases/navtej-singh-johar-v-union-india/"
+   }
+  ]
+ },
+ {
+  "id": "0926-aadhaar-2018",
+  "date": "2018-09-26",
+  "year": 2018,
+  "title": "Puttaswamy (Aadhaar) judgment",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "A Constitution Bench upheld the Aadhaar scheme by 4:1 but read down key provisions of the Aadhaar Act 2016 using the proportionality test from the 2017 privacy verdict. Mandatory linking with bank accounts and mobile numbers was struck down.",
+  "facts": [
+   "Decided 26 September 2018; Justice A.K. Sikri wrote for the majority; Justice D.Y. Chandrachud dissented.",
+   "Act passed as a Money Bill; majority upheld that route, dissent (Chandrachud) called it a fraud on the Constitution (dissent wording from memory).",
+   "Section 57 (authentication use by private entities/body corporates) struck down; some summaries say read down. Private firms cannot demand Aadhaar.",
+   "Linking with bank accounts and SIM cards held unconstitutional; PAN-ITR linking and welfare benefits upheld.",
+   "Schools and examination bodies could not demand Aadhaar."
+  ],
+  "present": "The Money Bill route was revisited in Rojer Mathew (2019) and referred to a larger bench. Aadhaar authentication underpins DBT, Jan Dhan and voter-ID seeding debates, alongside the DPDP Act 2023.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Money Bill and Article 110",
+    "Right to privacy",
+    "Digital governance"
+   ],
+   "psir": [
+    "Indian Government and Politics: Parliament, judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Right to privacy intrinsic to Article 21",
+    "kind": "thematic",
+    "note": "Privacy test used in Aadhaar"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Right to privacy relating to self-identity",
+    "kind": "thematic",
+    "note": "Privacy and proportionality line of cases"
+   },
+   {
+    "y": 2020,
+    "paper": "PRE",
+    "theme": "Aadhaar metadata storage and state contracts",
+    "kind": "direct",
+    "note": "Drawn from the 2018 judgment"
+   },
+   {
+    "y": 2018,
+    "paper": "PRE",
+    "theme": "Aadhaar as proof of citizenship; number cancellation",
+    "kind": "direct",
+    "note": "Basic Aadhaar facts"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "DBT as delivery reform and its limits",
+    "kind": "thematic",
+    "note": "Welfare linkage to Aadhaar"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Verdict 26 September 2018, 4:1.",
+    "Section 57 struck down; Aadhaar not mandatory for bank accounts or mobile.",
+    "Aadhaar is not proof of citizenship."
+   ],
+   "traps": [
+    "Aadhaar Act survived overall; several provisions were struck down.",
+    "The Money Bill classification was upheld by the majority, not the dissent."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Privacy versus welfare delivery: proportionality test.",
+    "Procedure: use of the Money Bill route bypassing the Rajya Sabha.",
+    "Exclusion errors in welfare when authentication fails."
+   ],
+   "way": [
+    "Implement data protection law (DPDP Act 2023) with an independent regulator.",
+    "Provide alternative identification so authentication failure never denies entitlements."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which provision of the Aadhaar Act was struck down in 2018?",
+    "opts": [
+     "Section 7",
+     "Section 57",
+     "Section 139AA IT Act",
+     "Section 3"
+    ],
+    "ans": "B",
+    "exp": "Section 57 allowed private entities to use Aadhaar authentication."
+   },
+   {
+    "q": "The Aadhaar Act 2016 was introduced as a",
+    "opts": [
+     "Ordinary Bill",
+     "Financial Bill I",
+     "Money Bill",
+     "Constitution Amendment Bill"
+    ],
+    "ans": "C",
+    "exp": "It was certified as a Money Bill by the Speaker."
+   }
+  ],
+  "angles": [
+   "Welfare delivery versus data privacy: has the balance been struck?"
+  ],
+  "examples": [
+   "DBT savings claims versus exclusion reports.",
+   "Rojer Mathew (2019) on tribunal rules and Money Bill referral."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "K.S. Puttaswamy (Retd) v UoI (2018)",
+    "body": "Supreme Court 26 September 2018; 4:1; upheld Aadhaar with reading-down.",
+    "src": "https://www.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in"
+   },
+   {
+    "t": "Business Standard key takeaways",
+    "u": "https://business-standard.com/amp/article/current-affairs/supreme-court-declares-aadhaar-scheme-as-constitutionally-valid-118092600243_1.html"
+   },
+   {
+    "t": "SC Observer judgment summary",
+    "u": "https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/"
+   }
+  ]
+ },
+ {
+  "id": "0928-sabarimala-2018",
+  "date": "2018-09-28",
+  "year": 2018,
+  "title": "Sabarimala verdict: Indian Young Lawyers Association v State of Kerala",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "A five-judge bench, by 4:1, allowed women of all ages into the Sabarimala temple, striking down Rule 3(b) of the Kerala Hindu Places of Public Worship Rules 1965. Justice Indu Malhotra dissented, cautioning courts against probing religious practices.",
+  "facts": [
+   "Decided 28 September 2018 by the CJI Dipak Misra bench.",
+   "Exclusion of women aged 10-50 held to violate Articles 14, 15 and 25(1) and not an essential religious practice.",
+   "Justice Indu Malhotra dissent: courts should not interfere in deeply held beliefs unless irrational.",
+   "November 2019 review order referred wider questions on faith and rights to a larger bench (3:2 split from memory).",
+   "Nine-judge bench headed by CJI Surya Kant heard the reference from 7 April 2026 and reserved judgment on 14 May 2026 after 16 days; no verdict found as of December 2026."
+  ],
+  "present": "The reserved nine-judge verdict (pending as of December 2026; check Supreme Court site) will decide how far courts can test essentiality of religious practices; it may be delivered before September 2028.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Articles 25-26: religious freedom",
+    "Essential religious practices doctrine",
+    "Gender justice"
+   ],
+   "psir": [
+    "Indian Government and Politics: judiciary and social movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Constitutional perspectives of gender justice with case laws",
+    "kind": "thematic",
+    "note": "Sabarimala is a core case"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "Women reservation in local self-government and patriarchy",
+    "kind": "thematic",
+    "note": "Gender in institutions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Verdict 28 September 2018, 4:1.",
+    "Rule 3(b) of the 1965 Kerala Rules struck down.",
+    "Essential religious practices test originates in Shirur Mutt (1954)."
+   ],
+   "traps": [
+    "The 2018 judgment was sent for review; the question is not finally settled.",
+    "Article 25 is subject to public order, morality, health and other Fundamental Rights."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Faith versus equality: Article 25 subject to other Fundamental Rights.",
+    "Judicial role: reformer or restraint.",
+    "Denominational rights under Article 26."
+   ],
+   "way": [
+    "Await the larger bench and legislate where social consensus allows.",
+    "Dialogue with religious bodies and women devotees."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The doctrine of essential religious practices originated in",
+    "opts": [
+     "Shirur Mutt case",
+     "Kesavananda Bharati",
+     "Shah Bano",
+     "Bijoe Emmanuel"
+    ],
+    "ans": "A",
+    "exp": "Shirur Mutt (1954) evolved the essentiality test."
+   },
+   {
+    "q": "Sabarimala 2018 majority relied mainly on",
+    "opts": [
+     "Articles 14, 15 and 25(1)",
+     "Article 30",
+     "Article 19(1)(g)",
+     "Article 32 only"
+    ],
+    "ans": "A",
+    "exp": "Equality and freedom of religion read together."
+   }
+  ],
+  "angles": [
+   "Faith, reform and the Constitution: who decides what is essential?"
+  ],
+  "examples": [
+   "Haji Ali Dargah access (Bombay HC 2016).",
+   "Triple talaq case (2017)."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Review of Sabarimala judgment (2019)",
+    "body": "Supreme Court November 2019, 3:2 referral to a larger bench on essential religious practices.",
+    "src": "https://www.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in"
+   },
+   {
+    "t": "LiveLaw: 9-judge bench to hear from 7 April",
+    "u": "https://www.livelaw.in/top-stories/sabarimala-reference-supreme-court-constitutes-9-judge-bench-hearing-to-commence-on-april-7-528995"
+   },
+   {
+    "t": "Bar and Bench: verdict reserved after 16 days",
+    "u": "https://www.barandbench.com/news/supreme-court-reserves-verdict-in-sabarimala-reference-case-after-16-day-long-hearing"
+   }
+  ]
+ },
+ {
+  "id": "0923-pmjay-2018",
+  "date": "2018-09-23",
+  "year": 2018,
+  "title": "Launch of Ayushman Bharat PM-JAY",
+  "cat": "Society",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "Ayushman Bharat PM-JAY was launched at Ranchi, offering Rs 5 lakh per family per year cashless secondary and tertiary care to the poorest 40 per cent of the population. It is among the largest government-funded health assurance schemes in the world.",
+  "facts": [
+   "Launched 23 September 2018 at Ranchi.",
+   "Targeted over 10 crore poor and vulnerable families (about 50 crore persons); SECC 2011 database basis and 10.74 crore figure from memory.",
+   "Cover of Rs 5 lakh per family per year; no cap on family size or age (from memory).",
+   "Run by the National Health Authority; centrally sponsored with state cost sharing (from memory).",
+   "Cabinet approved cover for all aged 70+ on 11 September 2024; rollout 29 October 2024 irrespective of income."
+  ],
+  "present": "By December 2026 over 50 crore Ayushman cards have been issued, all 36 States/UTs participate, about 39,700 hospitals are empanelled and more than 14 crore admissions worth over Rs 2.18 lakh crore authorised (PIB).",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "ESSAY"
+   ],
+   "micro": [
+    "Health policy and schemes",
+    "Universal health coverage",
+    "Cooperative federalism"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Public health system limits and private sector role in UHC",
+    "kind": "thematic",
+    "note": "UHC pathway debate"
+   },
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Primary health structure as precondition for sustainable development",
+    "kind": "thematic",
+    "note": "Complements secondary care insurance"
+   },
+   {
+    "y": 2022,
+    "paper": "PRE",
+    "theme": "Ayushman Bharat Digital Mission statements",
+    "kind": "thematic",
+    "note": "Related Ayushman architecture"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nodal body: National Health Authority.",
+    "Cover Rs 5 lakh per family per year.",
+    "Expanded to 70 plus in 2024."
+   ],
+   "traps": [
+    "PM-JAY covers secondary and tertiary care; Health and Wellness Centres cover primary care.",
+    "It is a scheme, not a statutory entitlement."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strengths: financial protection and portability across states.",
+    "Weaknesses: fraud, private hospital participation, package rates, outpatient out-of-pocket spending.",
+    "Federal dimension: states opt out or top up."
+   ],
+   "way": [
+    "Strengthen primary care and OPD cover alongside insurance.",
+    "Use analytics and audits to curb fraud and rationalise rates."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "PM-JAY is implemented by",
+    "opts": [
+     "NITI Aayog",
+     "National Health Authority",
+     "ICMR",
+     "NHM only"
+    ],
+    "ans": "B",
+    "exp": "NHA is the apex implementing body."
+   },
+   {
+    "q": "The 2024 expansion of PM-JAY covers",
+    "opts": [
+     "Women above 60",
+     "Citizens aged 70 and above",
+     "BPL children",
+     "Gig workers"
+    ],
+    "ans": "B",
+    "exp": "Ayushman Vay Vandana gives cover to all aged 70 plus."
+   }
+  ],
+  "angles": [
+   "Universal health coverage: insurance versus public provisioning."
+  ],
+  "examples": [
+   "Out-of-pocket expenditure share in National Health Accounts.",
+   "Rajasthan Chiranjeevi scheme as a state model."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "AB PM-JAY progress",
+    "body": "NHA/PIB December 2026: over 50 crore cards, 14 crore plus admissions, Rs 2.18 lakh crore authorised, 39,728 hospitals.",
+    "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290627"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB Health Ministry",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290627"
+   },
+   {
+    "t": "PIB launch release, 23 Sep 2018",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1546989"
+   },
+   {
+    "t": "PMO: Cabinet approves 70+ cover",
+    "u": "https://pmindia.gov.in/en/news_updates/cabinet-approves-health-coverage-to-all-senior-citizens-of-the-age-70-years-and-above-irrespective-of-income-under-ayushman-bharat-pradhan-mantri-jan-arogya-yojana-ab-pm-jay/"
+   }
+  ]
+ },
+ {
+  "id": "0906-comcasa-2plus2-2018",
+  "date": "2018-09-06",
+  "year": 2018,
+  "title": "First India-US 2+2 Dialogue and COMCASA signing",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "At the inaugural 2+2 ministerial dialogue in New Delhi, India and the United States signed the Communications Compatibility and Security Agreement (COMCASA), one of the foundational agreements for advanced defence cooperation.",
+  "facts": [
+   "Held 6 September 2018 in New Delhi: Swaraj and Sitharaman with Pompeo and Mattis; COMCASA signed by Sitharaman and Mattis.",
+   "COMCASA enables secure communication on US-origin military platforms; India-specific version of CISMOA.",
+   "LEMOA signed 2016 (first foundational pact); BECA signed October 2020 (date from memory).",
+   "GSOMIA (2002) is the fourth foundational agreement (from memory).",
+   "US granted India STA-1 status in August 2018 (confirmed); Major Defense Partner designation of 2016 is from memory."
+  ],
+  "present": "The 2+2 format is now institutionalised. A 10-year defence framework was reported in 2025 but should be checked. Tariff and Russian oil tensions test the partnership, so interoperability pacts matter.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-US relations",
+    "Defence cooperation"
+   ],
+   "psir": [
+    "India's Foreign Policy: India and the USA"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "BECA significance for Indo-US strategic relations",
+    "kind": "thematic",
+    "note": "BECA is the last foundational pact"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Indo-US versus Indo-Russian defence deals",
+    "kind": "thematic",
+    "note": "Interoperability and sanctions"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Strong strategic partners need not become formal allies",
+    "kind": "thematic",
+    "note": "Partnership framing"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "QUAD architecture beyond summit-driven mode",
+    "kind": "thematic",
+    "note": "Indo-Pacific security"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Signed 6 September 2018; first India-US 2+2.",
+    "Four foundational agreements: GSOMIA, LEMOA, COMCASA, BECA.",
+    "BECA deals with geospatial intelligence."
+   ],
+   "traps": [
+    "COMCASA is not a military alliance.",
+    "LEMOA is logistics, BECA is geospatial, COMCASA is communications."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic autonomy versus interoperability.",
+    "CAATSA and S-400 purchase friction.",
+    "China balancing in the Indo-Pacific."
+   ],
+   "way": [
+    "Diversify defence sourcing while co-producing with US firms.",
+    "Maintain multi-alignment through QUAD and independent ties with Russia."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which foundational agreement deals with geospatial cooperation?",
+    "opts": [
+     "LEMOA",
+     "COMCASA",
+     "BECA",
+     "GSOMIA"
+    ],
+    "ans": "C",
+    "exp": "BECA was signed in October 2020."
+   },
+   {
+    "q": "LEMOA was signed in",
+    "opts": [
+     "2002",
+     "2016",
+     "2018",
+     "2020"
+    ],
+    "ans": "B",
+    "exp": "Logistics Exchange Memorandum of Agreement, August 2016."
+   }
+  ],
+  "angles": [
+   "Partnership without alliance: India-US in 2028."
+  ],
+  "examples": [
+   "COMCASA lets C-130J and P-8I use secure communications.",
+   "2+2 dialogues also exist with Japan, Australia and Russia."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "India-US foundational pacts",
+    "body": "GSOMIA 2002, LEMOA 2016, COMCASA 2018, BECA 2020; all signed.",
+    "src": "https://www.mea.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "MEA",
+    "u": "https://www.mea.gov.in"
+   },
+   {
+    "t": "Business Standard: COMCASA signed",
+    "u": "https://www.business-standard.com/article/news-ani/2-2-dialogue-india-us-sign-comcasa-in-defence-118090601118_1.html"
+   },
+   {
+    "t": "Heritage Foundation commentary",
+    "u": "https://www.heritage.org/asia/commentary/comcasa-another-step-forward-the-united-states-and-india"
+   }
+  ]
+ },
+ {
+  "id": "0928-nari-shakti-2023",
+  "date": "2023-09-28",
+  "year": 2023,
+  "title": "Constitution (106th Amendment) Act: Nari Shakti Vandan Adhiniyam",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Parliament passed the women reservation law in September 2023, reserving one-third of Lok Sabha, State Assembly and Delhi Assembly seats for women, with operation linked to a census and delimitation. It inserted Articles 330A, 332A and 334A.",
+  "facts": [
+   "Introduced 19 September 2023 as the 128th Amendment Bill in the new Parliament building; Lok Sabha passed it 20 September (454-2) and Rajya Sabha 21 September unanimously (vote counts from memory).",
+   "Presidential assent 28 September 2023; law ministry notification reported 29 September. Official name: Constitution (106th Amendment) Act, 2023.",
+   "Reservation starts after the first census and delimitation following commencement and runs 15 years with rotation of seats.",
+   "One-third of SC/ST seats are reserved for women within those quotas.",
+   "No reservation in Rajya Sabha or Legislative Councils; no OBC sub-quota.",
+   "Law Ministry notified commencement from 16 April 2026; quota applies only after delimitation on the first census after commencement, so not before about 2029."
+  ],
+  "present": "The Act came into force on 16 April 2026 by notification, but reserved seats await delimitation after Census 2027 (reference date 1 March 2027); rollout expected no earlier than 2029. Check Gazette and PRS.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "ESSAY",
+    "GS1"
+   ],
+   "micro": [
+    "Women representation",
+    "Delimitation and census",
+    "Constitutional amendments"
+   ],
+   "psir": [
+    "Indian Government and Politics: Parliament, women"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Census 2027 reopens debate on delimitation",
+    "kind": "thematic",
+    "note": "Core overlap with rollout"
+   },
+   {
+    "y": 2024,
+    "paper": "PRE",
+    "theme": "Number of Delimitation Commissions till December 2023",
+    "kind": "thematic",
+    "note": "Delimitation background"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Civil society and women in state legislatures",
+    "kind": "thematic",
+    "note": "Women representation"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "Women reservation in local government and patriarchy",
+    "kind": "thematic",
+    "note": "73rd/74th Amendment link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Inserts Articles 330A, 332A, 334A.",
+    "One-third seats for women in Lok Sabha and State Assemblies.",
+    "Delimitation Commissions were set up in 1952, 1962, 1972 and 2002."
+   ],
+   "traps": [
+    "The Act does not apply to Rajya Sabha or Legislative Councils.",
+    "Reservation will not operate until delimitation follows a census."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Descriptive versus substantive representation.",
+    "Federal tension: seat-share freeze and southern concerns on delimitation.",
+    "OBC women sub-quota and rotation of seats."
+   ],
+   "way": [
+    "Fix a clear census and delimitation timeline; consider party-level quotas in the interim.",
+    "Link with capacity building for women representatives."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Nari Shakti Vandan Adhiniyam inserts which Article for Lok Sabha reservation?",
+    "opts": [
+     "330A",
+     "331",
+     "332A only",
+     "243D"
+    ],
+    "ans": "A",
+    "exp": "330A for Lok Sabha; 332A for Assemblies; 334A on commencement."
+   },
+   {
+    "q": "The 106th Amendment reservation applies to",
+    "opts": [
+     "Rajya Sabha",
+     "Lok Sabha and State Assemblies",
+     "Legislative Councils",
+     "Only Panchayats"
+    ],
+    "ans": "B",
+    "exp": "Rajya Sabha and Councils are excluded."
+   }
+  ],
+  "angles": [
+   "Women reservation law: promise or post-dated cheque?"
+  ],
+  "examples": [
+   "Panchayats have 33 per cent reservation since the 73rd Amendment (many states 50 per cent).",
+   "Women are about 14 per cent of the Lok Sabha."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Census 2027",
+    "body": "Registrar General: houselisting April-September 2026; population enumeration reference 1 March 2027; caste enumeration included.",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB Census 2027 backgrounder",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+   },
+   {
+    "t": "Business Standard: assent",
+    "u": "https://business-standard.com/india-news/president-droupadi-murmu-gives-assent-to-women-s-reservation-bill-123092900886_1.html"
+   },
+   {
+    "t": "Business Today: in force 16 April 2026",
+    "u": "https://www.businesstoday.in/india/story/womens-reservation-act-kicks-in-on-april-16-but-women-wont-see-reserved-seats-until-2029-heres-why-526117-2026-04-17"
+   }
+  ]
+ },
+ {
+  "id": "0909-g20-delhi-imec-2023",
+  "date": "2023-09-09",
+  "year": 2023,
+  "title": "G20 New Delhi Summit and IMEC announcement",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "India hosted the G20 Leaders Summit in New Delhi on 9-10 September 2023. Leaders adopted a consensus Declaration, admitted the African Union as a permanent member and announced the India-Middle East-Europe Economic Corridor.",
+  "facts": [
+   "Summit held 9-10 September 2023 at Bharat Mandapam; theme One Earth, One Family, One Future.",
+   "African Union admitted as a permanent member.",
+   "IMEC MoU announced 9 September 2023 by India, US, UAE, Saudi Arabia, EU, France, Germany and Italy.",
+   "Declaration adopted by consensus (37 pages, 112 outcomes), softening language on Ukraine; Global Biofuels Alliance launched by India as chair.",
+   "Presidency passed to Brazil (2024), South Africa (2025) and the United States (2026).",
+   "IMEC Steering Committee has met four times (Aug 2025 Delhi to June 2026 Marseille); project label decided June 2026 (OECD)."
+  ],
+  "present": "IMEC remains far from operational as of late 2026, though the India-EU FTA and an IMEC Plus framework added momentum; West Asia conflicts hinder progress.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "G20",
+    "Connectivity corridors",
+    "India-West Asia"
+   ],
+   "psir": [
+    "International Politics: global governance; India's Foreign Policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PRE",
+    "theme": "Statements about G-20",
+    "kind": "direct",
+    "note": "Group structure and aims"
+   },
+   {
+    "y": 2023,
+    "paper": "PRE",
+    "theme": "India connectivity projects",
+    "kind": "thematic",
+    "note": "Corridor era"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Energy security and Middle East policy",
+    "kind": "thematic",
+    "note": "West Asia corridors"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Diplomatic steps to articulate Global South interests",
+    "kind": "thematic",
+    "note": "Delhi summit as showcase"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "G20 summit in New Delhi 9-10 September 2023.",
+    "African Union permanent member.",
+    "IMEC announced 9 September 2023."
+   ],
+   "traps": [
+    "G20 has no permanent secretariat.",
+    "IMEC is an MoU, not a treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Voice of the Global South and consensus-building amid Ukraine split.",
+    "IMEC versus BRI and INSTC.",
+    "Geopolitics of West Asia on connectivity."
+   ],
+   "way": [
+    "Pair corridor diplomacy with financing and security guarantees.",
+    "Use the troika with Brazil and South Africa to carry the Global South agenda."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which group became a permanent G20 member at New Delhi 2023?",
+    "opts": [
+     "ASEAN",
+     "African Union",
+     "GCC",
+     "SAARC"
+    ],
+    "ans": "B",
+    "exp": "AU was admitted at Delhi."
+   },
+   {
+    "q": "IMEC was announced on the sidelines of",
+    "opts": [
+     "BRICS 2023",
+     "G20 New Delhi 2023",
+     "SCO 2023",
+     "COP28"
+    ],
+    "ans": "B",
+    "exp": "On 9 September 2023."
+   }
+  ],
+  "angles": [
+   "India G20 presidency: Global South voice or one-time showcase?"
+  ],
+  "examples": [
+   "Global Biofuels Alliance.",
+   "Digital Public Infrastructure framework from the Delhi Declaration."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "OECD report on IMEC connectivity",
+    "body": "OECD 2026: measures connectivity across IMEC; identifies obstacles.",
+    "src": "https://www.oecd.org/en/publications/measuring-connectivity-across-the-india-middle-east-europe-corridor_0117c321-en/full-report/introduction_8ee19268.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "MEI IMEC backgrounder",
+    "u": "https://mei.edu/backgrounder/the-india-middle-east-europe-economic-corridor/"
+   },
+   {
+    "t": "OECD IMEC report",
+    "u": "https://www.oecd.org/en/publications/measuring-connectivity-across-the-india-middle-east-europe-corridor_0117c321-en/full-report/introduction_8ee19268.html"
+   },
+   {
+    "t": "Al Jazeera: consensus declaration",
+    "u": "https://www.aljazeera.com/news/2023/9/9/g20-leaders-reach-consensus-agenda-but-soften-language-on-ukraine-war"
+   },
+   {
+    "t": "Drishti: 18th G20 summit",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/18th-g20-summit-new-delhi"
+   }
+  ]
+ },
+ {
+  "id": "0902-aditya-l1-2023",
+  "date": "2023-09-02",
+  "year": 2023,
+  "title": "Launch of Aditya-L1 solar mission",
+  "cat": "S&T",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "ISRO launched Aditya-L1, its first dedicated solar observatory, on PSLV-C57 on 2 September 2023. It entered a halo orbit around Sun-Earth Lagrange Point 1, about 1.5 million km from Earth, on 6 January 2024.",
+  "facts": [
+   "Launched 2 September 2023 from Sriharikota on PSLV-C57.",
+   "Halo orbit insertion on 6 January 2024 around L1, about 1.5 million km away.",
+   "Orbital period about 178 days; planned mission life five years.",
+   "Seven payloads including VELC coronagraph, SUIT, SoLEXS, HEL1OS, ASPEX, PAPA and magnetometer.",
+   "Results include near-ultraviolet images of solar flares (Department of Space, July 2026)."
+  ],
+  "present": "By October 2026 over 37 TB of data are public and papers continue; the planned five-year life runs to about 2028-29, so extension decisions are near.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology",
+    "Space weather"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRE",
+    "theme": "Mangalyaan statements",
+    "kind": "thematic",
+    "note": "ISRO mission-style question"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "L1 lies between Sun and Earth with no eclipses.",
+    "VELC is the primary payload.",
+    "Launcher: PSLV-XL."
+   ],
+   "traps": [
+    "Aditya-L1 orbits L1, not the Sun directly.",
+    "L1 is not stable; the halo orbit needs station-keeping."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Space weather impact on satellites and power grids.",
+    "ISRO science missions: Mangalyaan, Chandrayaan, XPoSat, Aditya.",
+    "Cost-efficiency of Indian missions."
+   ],
+   "way": [
+    "Build a space-weather warning system with NOAA and ESA data sharing.",
+    "Support open science and student participation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Aditya-L1 was launched by",
+    "opts": [
+     "GSLV Mk III",
+     "PSLV-C57",
+     "SSLV",
+     "LVM3-M3"
+    ],
+    "ans": "B",
+    "exp": "PSLV-C57."
+   },
+   {
+    "q": "Aditya-L1 is positioned at",
+    "opts": [
+     "L2",
+     "L1",
+     "L4",
+     "Low Earth orbit"
+    ],
+    "ans": "B",
+    "exp": "Halo orbit at Sun-Earth L1."
+   }
+  ],
+  "angles": [
+   "Space science as soft power and technology driver."
+  ],
+  "examples": [
+   "SOHO and Parker Solar Probe for comparison.",
+   "XPoSat launched January 2024."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Department of Space reply on Aditya-L1",
+    "body": "PIB July 2026: results published in journals; NUV flare imagery.",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2288304"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB Department of Space",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2288304"
+   },
+   {
+    "t": "ISRO halo orbit",
+    "u": "https://www.isro.gov.in/ISRO_EN/halo-orbit-insertion-adtya-l1.html"
+   },
+   {
+    "t": "ISRO: SUIT captures solar flare",
+    "u": "https://www.isro.gov.in/ISRO_EN/SUIT_Aditya-L1_Captures_SolarFlare.html"
+   },
+   {
+    "t": "ISRO: pre-flare brightenings (2026)",
+    "u": "https://www.isro.gov.in/ISRO_EN/Aditya_L1_Catches_the_Suns_Early_Warning_Signs.html"
+   }
+  ]
+ }
+]

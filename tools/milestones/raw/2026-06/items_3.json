@@ -1,0 +1,912 @@
+[
+ {
+  "id": "0615-sco-founding-2001",
+  "date": "2001-06-15",
+  "year": 2001,
+  "title": "Shanghai Cooperation Organisation founded",
+  "cat": "IR",
+  "age": 25,
+  "label": "Silver Jubilee",
+  "bg": "The SCO was launched in Shanghai on 15 June 2001 by China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, building on the 1996 Shanghai Five. Its Charter was signed in 2002; India and Pakistan became full members in June 2017 and Iran in 2023.",
+  "facts": [
+   "Founded 15 June 2001 in Shanghai with six members; Uzbekistan joined the former Shanghai Five.",
+   "Charter signed at St Petersburg in 2002 and in force from 2003.",
+   "India and Pakistan were admitted at the Astana summit in June 2017; Iran joined in 2023.",
+   "Secretariat in Beijing; the Regional Anti-Terrorist Structure (RATS) is in Tashkent.",
+   "The 26th summit was held in Bishkek on 31 August-1 September 2026 (Bishkek Declaration); Pakistan took the chair for 2026-27 and will host the 2027 summit in Islamabad."
+  ],
+  "present": "The 25th year: Modi attended the Bishkek summit (31 August-1 September 2026), where India pushed English as an official SCO language; Pakistan's 2027 chairship raises questions on India's participation.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "SCO and Central Asia",
+    "India's multilateral engagement"
+   ],
+   "psir": [
+    "International Politics: Regional organisations; India's Foreign Policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Aims and objectives of SCO and its importance for India",
+    "kind": "direct",
+    "note": "Institution basics"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Virus of conflict affecting the SCO and India's role",
+    "kind": "direct",
+    "note": "Intra-member tensions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "SCO Secretariat is in Beijing; RATS in Tashkent.",
+    "India became a full member in 2017.",
+    "Official languages: Chinese and Russian."
+   ],
+   "traps": [
+    "SCO is not a military alliance like NATO.",
+    "Iran became a full member in 2023, Belarus in 2024."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Counter-terror and Central Asia connectivity.",
+    "India's strategic autonomy and refusal to endorse BRI.",
+    "India-Pakistan frictions within the bloc."
+   ],
+   "way": [
+    "Use SCO for connectivity and energy while pursuing independent positions.",
+    "Lead on Chabahar and INSTC links."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India became an SCO member in:",
+    "opts": [
+     "2001",
+     "2005",
+     "2017",
+     "2023"
+    ],
+    "ans": "C",
+    "exp": "June 2017, Astana."
+   },
+   {
+    "q": "SCO's RATS is located in:",
+    "opts": [
+     "Beijing",
+     "Tashkent",
+     "Moscow",
+     "Almaty"
+    ],
+    "ans": "B",
+    "exp": "Tashkent."
+   }
+  ],
+  "angles": [
+   "SCO's relevance for India in a multipolar order."
+  ],
+  "examples": [
+   "India declined to endorse BRI language in SCO texts.",
+   "India chaired SCO in 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "SCO Secretariat",
+    "u": "https://eng.sectsco.org/20260901/2493609.html"
+   },
+   {
+    "t": "PM India: Bishkek summit",
+    "u": "https://www.pmindia.gov.in/?p=16916131"
+   },
+   {
+    "t": "PM at 26th SCO Summit, PMO",
+    "u": "https://www.pmindia.gov.in/en/news_updates/pm-participates-in-the-26th-sco-summit-in-bishkek-kyrgyz-republic/"
+   }
+  ]
+ },
+ {
+  "id": "0615-pinatubo-1991",
+  "date": "1991-06-15",
+  "year": 1991,
+  "title": "Mount Pinatubo eruption",
+  "cat": "Environment",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 15 June 1991 Mount Pinatubo in Luzon, Philippines, erupted in the largest volcanic event of the late 20th century (VEI 6), injecting about 20 million tonnes of sulphur dioxide into the stratosphere. It lowered global temperature by about 0.5 degrees Celsius for one to two years.",
+  "facts": [
+   "Climactic eruption on 15 June 1991 (USGS); VEI 6; commonly called the second-largest of the 20th century after Novarupta 1912 (from memory).",
+   "About 17-20 million tonnes of SO2 reached the stratosphere (USGS), forming sulphate aerosols.",
+   "USGS: global temperatures fell by about 0.5 degrees Celsius for 1991-93; forecasts saved at least 5,000 lives.",
+   "Typhoon Yunya coincided; ash-laden rain and lahars did heavy damage and deaths ran to hundreds (from memory).",
+   "It is the standard analogue for stratospheric aerosol geoengineering debates. (from memory)"
+  ],
+  "present": "The 35th year feeds the climate-engineering debate and volcanic climate forcing questions.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Volcanism and effects",
+    "Climate forcing",
+    "Solar radiation management"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Global volcanic eruptions in 2021 and impact on regional environment",
+    "kind": "thematic",
+    "note": "Volcanic effects"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Products of volcanic eruptions",
+    "kind": "thematic",
+    "note": "Ash, sulphur compounds"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Barren Island volcano",
+    "kind": "thematic",
+    "note": "Indian volcano"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Pinatubo is in Luzon, Philippines, part of the Pacific Ring of Fire.",
+    "SO2 forms sulphate aerosols that reflect sunlight.",
+    "Barren Island in the Andamans is India's only active volcano."
+   ],
+   "traps": [
+    "Eruptions cool the planet temporarily; they do not cause long-term warming.",
+    "Krakatoa (1883) is a different eruption."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Natural climate forcing versus anthropogenic.",
+    "Geoengineering implications and governance.",
+    "Disaster management in volcanic zones."
+   ],
+   "way": [
+    "Strengthen monitoring and early warning.",
+    "Govern solar geoengineering through international norms."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mount Pinatubo is in:",
+    "opts": [
+     "Indonesia",
+     "Philippines",
+     "Japan",
+     "Chile"
+    ],
+    "ans": "B",
+    "exp": "Luzon, Philippines."
+   },
+   {
+    "q": "Pinatubo caused global:",
+    "opts": [
+     "Warming by 2 degrees",
+     "Cooling by about 0.5 degrees",
+     "No change",
+     "Sea level rise"
+    ],
+    "ans": "B",
+    "exp": "Temporary cooling."
+   }
+  ],
+  "angles": [
+   "Volcanic eruptions as natural climate experiments."
+  ],
+  "examples": [
+   "Tambora 1815 caused the Year Without a Summer."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "USGS Pinatubo",
+    "u": "https://pubs.usgs.gov/pinatubo/"
+   },
+   {
+    "t": "USGS Fact Sheet 113-97",
+    "u": "https://pubs.usgs.gov/fs/1997/fs113-97"
+   }
+  ]
+ },
+ {
+  "id": "0607-osirak-1981",
+  "date": "1981-06-07",
+  "year": 1981,
+  "title": "Israel bombs Iraq's Osirak reactor",
+  "cat": "Security",
+  "age": 45,
+  "label": "45th anniversary",
+  "bg": "On 7 June 1981 Israeli aircraft destroyed Iraq's Osirak nuclear reactor near Baghdad in Operation Opera, in the first preventive strike on a nuclear facility. The UN Security Council condemned it in Resolution 487 and the 'Begin doctrine' of preventing hostile nuclear capability followed.",
+  "facts": [
+   "Date: 7 June 1981; Operation Opera by the Israeli Air Force.",
+   "UNSC Resolution 487 (19 June 1981) condemned the attack. (resolution number from memory)",
+   "Reactor was French-built, under IAEA safeguards. (from memory)",
+   "It set the template for later strikes such as Syria 2007. (from memory)",
+   "June 2025 Israel-Iran war and US strikes on Iranian sites revived the preventive-strike debate (from memory); a US-Iran war began in February 2026."
+  ],
+  "present": "G7 leaders at Evian (15-17 June 2026) welcomed the US-Iran deal, reaffirmed Iran will never obtain a nuclear weapon and called for reopening of the Strait of Hormuz, so counter-proliferation by force versus diplomacy remains live.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia",
+    "Non-proliferation",
+    "International law on force"
+   ],
+   "psir": [
+    "International Politics: Nuclear issues"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "India-Israel relations depth and diversity",
+    "kind": "thematic",
+    "note": "West Asia policy"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's Palestine policy continuity and change",
+    "kind": "thematic",
+    "note": "West Asia conflict"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear pact controversy and India's national interest",
+    "kind": "thematic",
+    "note": "GS2-2018-Q20; Iran nuclear question"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Osirak was also called Tammuz-1.",
+    "IAEA safeguards apply to non-nuclear weapon states under NPT.",
+    "Resolution 487 condemned the attack."
+   ],
+   "traps": [
+    "Osirak (1981) is different from Syria's Al-Kibar (2007)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legality: Article 2(4) and self-defence.",
+    "Proliferation and deterrence.",
+    "India's neutrality and energy interests."
+   ],
+   "way": [
+    "Strengthen IAEA verification and diplomatic channels."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Osirak reactor was in:",
+    "opts": [
+     "Iran",
+     "Iraq",
+     "Syria",
+     "Libya"
+    ],
+    "ans": "B",
+    "exp": "Near Baghdad."
+   },
+   {
+    "q": "Which UNSC resolution condemned it?",
+    "opts": [
+     "487",
+     "242",
+     "678",
+     "1368"
+    ],
+    "ans": "A",
+    "exp": "Resolution 487."
+   }
+  ],
+  "angles": [
+   "Preventive strikes and international law."
+  ],
+  "examples": [
+   "Israel's 2007 strike on Syria's reactor."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNSC Resolution 487",
+    "u": "https://undocs.org/S/RES/487(1981)"
+   }
+  ]
+ },
+ {
+  "id": "0625-emergency-1975",
+  "date": "1975-06-25",
+  "year": 1975,
+  "title": "Emergency of 1975 and Samvidhan Hatya Diwas",
+  "cat": "Polity",
+  "age": 51,
+  "label": "51 years (not a jubilee; observed as Samvidhan Hatya Diwas)",
+  "bg": "National Emergency under Article 352 on the ground of internal disturbance was proclaimed on the night of 25 June 1975 and lifted on 21 March 1977. Civil liberties were suspended, press censored and the 42nd Amendment (1976) altered the Constitution; the 44th Amendment (1978) restored safeguards.",
+  "facts": [
+   "Proclaimed 25 June 1975 on the Prime Minister's advice, after the Allahabad High Court's ruling against Indira Gandhi. (from memory)",
+   "Lifted 21 March 1977; Janata Party won the 1977 election.",
+   "42nd Amendment (1976) added 'socialist', 'secular' and 'integrity', and Fundamental Duties. (from memory)",
+   "44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' and required written Cabinet advice. (from memory)",
+   "The Centre announced 25 June as Samvidhan Hatya Diwas in July 2024."
+  ],
+  "present": "Observed on 25 June 2026 as Samvidhan Hatya Diwas (51st anniversary): PM Modi called the Emergency an assault on the Constitution; the Culture Ministry held a commemoration. Relevant to emergency provisions and civil liberties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Emergency provisions",
+    "42nd and 44th Amendments",
+    "ADM Jabalpur"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Emergency"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Emergency clamped, Janata Party elected: which Five Year Plan",
+    "kind": "direct",
+    "note": "Timeline"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Lok Sabha power to ratify Emergency declaration",
+    "kind": "thematic",
+    "note": "Parliamentary approval"
+   },
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "44th Amendment statements",
+    "kind": "thematic",
+    "note": "Post-Emergency safeguards"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 352 is the National Emergency.",
+    "The 44th Amendment (1978) made Article 20 and 21 non-suspendable.",
+    "ADM Jabalpur (1976) was overruled in Puttaswamy (2017)."
+   ],
+   "traps": [
+    "The 44th Amendment undid parts of the 42nd; it did not repeal all of it.",
+    "'Internal disturbance' was replaced by 'armed rebellion', not 'war'."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutional safeguards after the Emergency.",
+    "Judicial role: ADM Jabalpur versus later rights jurisprudence.",
+    "Federal and press freedom effects."
+   ],
+   "way": [
+    "Stronger checks on executive use of emergency powers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "National Emergency of 1975 was lifted in:",
+    "opts": [
+     "1976",
+     "1977",
+     "1978",
+     "1979"
+    ],
+    "ans": "B",
+    "exp": "21 March 1977."
+   },
+   {
+    "q": "44th Amendment replaced 'internal disturbance' with:",
+    "opts": [
+     "War",
+     "Armed rebellion",
+     "External aggression",
+     "Public order"
+    ],
+    "ans": "B",
+    "exp": "Article 352 wording."
+   }
+  ],
+  "angles": [
+   "Lessons of the Emergency for constitutional design."
+  ],
+  "examples": [
+   "Shah Commission (1977) investigated excesses."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "India Code: Constitution Article 352",
+    "u": "https://www.indiacode.nic.in/"
+   },
+   {
+    "t": "AIR: Samvidhan Hatya Diwas observed",
+    "u": "https://newsonair.gov.in/samvidhaan-hatya-diwas-observed-today-to-mark-50-years-of-emergency/"
+   }
+  ]
+ },
+ {
+  "id": "0601-census-2027-houselisting",
+  "date": "2026-04-01",
+  "year": 2026,
+  "title": "Census 2027: houselisting phase (April to September 2026)",
+  "cat": "Society",
+  "age": 0,
+  "label": "Live in 2026",
+  "bg": "India's first digital Census, with caste enumeration, is held in two phases: houselisting between 1 April and 30 September 2026, with each State or UT choosing a 30-day window and a 15-day self-enumeration option, then population enumeration in February 2027. The Cabinet Committee on Political Affairs approved caste enumeration on 30 April 2025.",
+  "facts": [
+   "Phase 1 houselisting ran in a window of 1 April to 30 September 2026; each State or UT had its own roughly 30-day schedule (for example 1-30 May for the first states; Himachal Pradesh 16 June-30 July).",
+   "Self-enumeration was open for 15 days before house-to-house visits in each State or UT (first from 16 April 2026).",
+   "Phase 2, population enumeration with caste data, is set for February 2027.",
+   "CCPA approved caste enumeration on 30 April 2025. (from memory)",
+   "First Census with digital data collection."
+  ],
+  "present": "Census outputs will shape delimitation and women's reservation implementation; caste data will reignite quota debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Census and demography",
+    "Delimitation",
+    "Caste census"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Caste, delimitation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Caste census and political aspirations",
+    "kind": "direct",
+    "note": "Caste mobilisation"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Census 2027 and delimitation debate",
+    "kind": "direct",
+    "note": "Delimitation aspects"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Census is on the Union List (Entry 69).",
+    "Census 2011 was the last conducted.",
+    "Phase 1 houselisting; Phase 2 enumeration."
+   ],
+   "traps": [
+    "Houselisting does not capture caste; that is in Phase 2."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Delimitation and federal balance.",
+    "Welfare targeting using caste data.",
+    "Privacy and digital enumeration."
+   ],
+   "way": [
+    "Transparent methodology and data protection."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Census is a subject in:",
+    "opts": [
+     "State List",
+     "Union List",
+     "Concurrent List",
+     "Residuary"
+    ],
+    "ans": "B",
+    "exp": "Entry 69, Union List."
+   },
+   {
+    "q": "Caste enumeration is part of:",
+    "opts": [
+     "Houselisting",
+     "Population enumeration",
+     "Both",
+     "Neither"
+    ],
+    "ans": "B",
+    "exp": "Phase 2."
+   }
+  ],
+  "angles": [
+   "Caste census and delimitation: implications for federalism."
+  ],
+  "examples": [
+   "SECC 2011 data were not fully released."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Census 2027 timeline",
+    "body": "MHA/PIB: houselisting 1 April-30 September 2026; population enumeration February 2027; caste data captured digitally.",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB backgrounder on Census 2027",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+   }
+  ]
+ },
+ {
+  "id": "0615-g7-evian-2026",
+  "date": "2026-06-15",
+  "year": 2026,
+  "title": "G7 summit at Evian, France (15-17 June 2026)",
+  "cat": "IR",
+  "age": 0,
+  "label": "Live in 2026",
+  "bg": "France hosted the G7 summit at Evian on 15-17 June 2026. Leaders adopted nine declarations (critical minerals, AI and children, drugs and others), committed over 1 billion dollars to Ebola response, welcomed the US-Iran deal and pledged more pressure on Russia. India, Kenya, South Korea, Brazil and Egypt were outreach partners.",
+  "facts": [
+   "Dates: 15-17 June 2026 at Evian, France.",
+   "Leaders adopted nine declarations, including critical minerals supply chains.",
+   "Over 1 billion dollars committed for Ebola response.",
+   "G7 Research Group counted 182 public commitments.",
+   "Modi attended on 16-17 June and met Carney, Starmer, Merz, Takaichi, the UAE and Egyptian presidents and Costa and von der Leyen on the sidelines."
+  ],
+  "present": "India's participation shows its Global South role; the critical minerals agenda aligns with India's mineral mission; the Iran deal and Hormuz reopening matter for India's oil and rupee.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "G7 and India",
+    "Critical minerals",
+    "Global governance"
+   ],
+   "psir": [
+    "International Politics: Global groupings"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "IMF, World Bank, G-7 serving TNC interests",
+    "kind": "thematic",
+    "note": "Global governance critique"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "G7 members: US, UK, France, Germany, Italy, Japan, Canada; EU attends.",
+    "India is not a G7 member; invited as outreach guest.",
+    "G7 has no permanent secretariat."
+   ],
+   "traps": [
+    "G7 is informal; not a treaty body."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Minilateralism versus UN.",
+    "India as Global South voice.",
+    "Critical minerals and supply chains."
+   ],
+   "way": [
+    "Engage selectively to advance India's interests."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "G7 2026 host:",
+    "opts": [
+     "Italy",
+     "France",
+     "Canada",
+     "Japan"
+    ],
+    "ans": "B",
+    "exp": "Evian, France."
+   },
+   {
+    "q": "India is a:",
+    "opts": [
+     "G7 member",
+     "Outreach guest",
+     "Observer",
+     "Partner state"
+    ],
+    "ans": "B",
+    "exp": "Invited guest."
+   }
+  ],
+  "angles": [
+   "G7 outreach: what does India gain?"
+  ],
+  "examples": [
+   "Mineral Security Partnership."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Elysee: outcomes of the Evian G7 summit",
+    "u": "https://www.elysee.fr/en/G7evian/2026/06/17/the-outcomes-of-the-evian-g7-summit"
+   },
+   {
+    "t": "G7 leaders' statement on geopolitical issues",
+    "u": "https://www.elysee.fr/en/G7evian/2026/06/17/g7-leaders-statement-on-geopolitical-issues"
+   },
+   {
+    "t": "PM Modi bilateral engagements at G7, AIR",
+    "u": "https://newsonair.gov.in/pm-modi-holds-extensive-bilateral-engagements-with-global-leaders-at-g7-summit-in-evian/"
+   }
+  ]
+ },
+ {
+  "id": "0612-yeltsin-1991",
+  "date": "1991-06-12",
+  "year": 1991,
+  "title": "Boris Yeltsin elected first President of the Russian SFSR",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 12 June 1991 Russians voted in their first direct presidential election; Boris Yeltsin won in the first round with about 57-58 per cent, defeating the Kremlin-backed Ryzhkov and Zhirinovsky. It gave Yeltsin a popular mandate against Gorbachev's Soviet centre.",
+  "facts": [
+   "Date: 12 June 1991; first direct presidential election in Russian history.",
+   "Yeltsin won an outright first-round majority: 58.56 per cent of valid votes on Wikipedia's tally (57 per cent in rounded sources); Zhirinovsky was second with 17.22 per cent.",
+   "Gorbachev was Soviet President (elected by the Congress of People's Deputies in 1990, from memory); Yeltsin's mandate rivalled the Union centre.",
+   "The August 1991 coup attempt failed with Yeltsin's resistance, and the USSR dissolved in December 1991 (from memory).",
+   "Russia is a semi-presidential system created by this office; the 1993 Constitution later strengthened the presidency (from memory)."
+  ],
+  "present": "The 35th year revives debate on the Soviet collapse, Russia's presidential system and the Russian regime's 'Greater Russia' ambitions seen in the Ukraine war.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Disintegration of USSR",
+    "Russia"
+   ],
+   "psir": [
+    "Comparative Politics: Russia / post-Soviet transition"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet Union's disintegration on developing nations",
+    "kind": "thematic",
+    "note": "PSIR2-2016-Q7c; Soviet collapse"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Expansionist tendencies of the current Russian regime and Greater Russia",
+    "kind": "thematic",
+    "note": "PSIR2-2024-Q1c; Russia today"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Yeltsin was the first popularly elected President of Russia (12 June 1991).",
+    "Russia Day is observed on 12 June (from memory).",
+    "The USSR dissolved in December 1991."
+   ],
+   "traps": [
+    "Russian SFSR presidency is not the Soviet presidency held by Gorbachev.",
+    "Popular election of the Russian President differs from Gorbachev's indirect election."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Dual power between Union centre and republic.",
+    "Role of nationalism within republics in the Soviet breakup.",
+    "Democratisation versus later presidential dominance."
+   ],
+   "way": [
+    "Read the Soviet collapse as a federal-legitimacy failure, not only an economic one.",
+    "Compare with India's federal accommodation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first direct presidential election in Russia was won in June 1991 by:",
+    "opts": [
+     "Mikhail Gorbachev",
+     "Boris Yeltsin",
+     "Vladimir Zhirinovsky",
+     "Nikolai Ryzhkov"
+    ],
+    "ans": "B",
+    "exp": "Yeltsin won in the first round on 12 June 1991."
+   },
+   {
+    "q": "Which statement is correct about the 12 June 1991 election?",
+    "opts": [
+     "It elected the Soviet President",
+     "It was Russia's first direct presidential election",
+     "Yeltsin needed a run-off",
+     "Gorbachev stood and lost"
+    ],
+    "ans": "B",
+    "exp": "Yeltsin won outright in round one; Gorbachev was not a candidate for the Russian office."
+   }
+  ],
+  "angles": [
+   "Disintegration of the Soviet Union: role of leaders and republics."
+  ],
+  "examples": [
+   "Belovezha Accords, December 1991 (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "1991 Russian presidential election",
+    "u": "https://en.wikipedia.org/wiki/1991_Russian_presidential_election"
+   },
+   {
+    "t": "The Moscow Times: On this day in 1991",
+    "u": "https://www.themoscowtimes.com/2019/06/13/on-this-day-in-1991-boris-yeltsin-elected-president-a65982"
+   }
+  ]
+ },
+ {
+  "id": "0614-us-iran-deal-2026",
+  "date": "2026-06-14",
+  "year": 2026,
+  "title": "US-Iran deal to end the war and reopen the Strait of Hormuz (mid-June 2026)",
+  "cat": "IR",
+  "age": 0,
+  "label": "Live in 2026",
+  "bg": "After a US-Iran war that began on 28 February 2026, the two sides agreed a framework in mid-June 2026 to extend the ceasefire, end the US naval blockade and reopen the Strait of Hormuz, with nuclear terms left to later talks. G7 leaders welcomed it at Evian.",
+  "facts": [
+   "Reports on 14-16 June 2026 said the deal extends the ceasefire by 60 days and reopens the Strait of Hormuz.",
+   "Trump said he had authorised an end to the US naval blockade of Iranian ports; leaks said Iran could sell oil without restrictions.",
+   "Iran is to reaffirm it will not develop nuclear weapons; the enrichment question (suspension of 15-20 years floated) is for later talks.",
+   "The memorandum was reported signed electronically by Trump and Iranian leaders between 14 and 18 June (sources differ); a Swiss event was planned for 19 June, its outcome not verified.",
+   "Terms on frozen assets (12 or 25 billion dollars reported) and Lebanon were disputed; full text was not published."
+  ],
+  "present": "Hormuz reopening eases oil prices and rupee pressure (rupee recovered to about 94 by late June), but later pressure returned; India's energy security, Chabahar and diaspora in the Gulf are exposed.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and West Asia",
+    "Energy security",
+    "Non-proliferation"
+   ],
+   "psir": [
+    "India's Foreign Policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear pact controversy and India's national interest",
+    "kind": "thematic",
+    "note": "GS2-2018-Q20"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "US-Iran standoff and India's energy security",
+    "kind": "thematic",
+    "note": "PSIR2-2019-Q7c"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Challenges and limitations in India-Iran relations",
+    "kind": "thematic",
+    "note": "PSIR2-2023-Q7c"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Strait of Hormuz links the Persian Gulf with the Gulf of Oman.",
+    "Iran's key Indian-linked port project is Chabahar (from memory).",
+    "G7 leaders welcomed the deal at Evian on 17 June 2026."
+   ],
+   "traps": [
+    "Hormuz connects Persian Gulf and Gulf of Oman, not the Red Sea.",
+    "MoU or framework is not a final treaty; nuclear terms remained open."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Energy security and oil import dependence.",
+    "Strategic autonomy between the US and Iran.",
+    "Gulf diaspora, remittances and evacuation."
+   ],
+   "way": [
+    "Diversify crude sources and build reserves.",
+    "Keep Chabahar and INSTC channels open through quiet diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Strait of Hormuz connects:",
+    "opts": [
+     "Red Sea and Arabian Sea",
+     "Persian Gulf and Gulf of Oman",
+     "Caspian Sea and Persian Gulf",
+     "Gulf of Aden and Red Sea"
+    ],
+    "ans": "B",
+    "exp": "Hormuz lies between Iran and Oman."
+   },
+   {
+    "q": "Which grouping welcomed the US-Iran deal at its June 2026 summit?",
+    "opts": [
+     "BRICS",
+     "G7",
+     "SCO",
+     "QUAD"
+    ],
+    "ans": "B",
+    "exp": "G7 leaders at Evian welcomed it on 17 June 2026."
+   }
+  ],
+  "angles": [
+   "How should India hedge energy risk from a Hormuz disruption?"
+  ],
+  "examples": [
+   "Rupee fell to record 96.97 per dollar in May 2026 amid the oil shock."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Irish Times: What is in the US-Iran deal",
+    "u": "https://www.irishtimes.com/world/middle-east/2026/06/15/what-is-in-the-us-iran-deal-and-when-will-the-strait-of-hormuz-open/"
+   },
+   {
+    "t": "G7 leaders' statement on geopolitical issues",
+    "u": "https://www.elysee.fr/en/G7evian/2026/06/17/g7-leaders-statement-on-geopolitical-issues"
+   }
+  ]
+ }
+]

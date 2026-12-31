@@ -1,0 +1,830 @@
+[
+ {
+  "id": "0723-tilak-1856",
+  "date": "1856-07-23",
+  "year": 1856,
+  "title": "Birth of Bal Gangadhar Tilak",
+  "cat": "Personality",
+  "age": 170,
+  "label": "170th anniversary",
+  "bg": "Bal Gangadhar Tilak was born at Ratnagiri on 23 July 1856. He became the leading Extremist of the Congress, popularised the slogan 'Swaraj is my birthright', and used festivals and the press to mobilise masses.",
+  "facts": [
+   "Started Kesari (Marathi) and Mahratta (English) in 1881.",
+   "Began public Ganesh festival (1893) and Shivaji festival (1895).",
+   "Convicted of sedition in 1897 and 1908 (six years in Mandalay).",
+   "Founded the Home Rule League in April 1916 at Belgaum/Poona; signed the Lucknow Pact 1916.",
+   "Died on 1 August 1920; Gandhi's Non-Cooperation began the same day."
+  ],
+  "present": "Tilak's use of sedition-era press law links to the BNS replacing Section 124A IPC with a new section on acts endangering sovereignty; sedition debate persists.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Extremist phase and Swadeshi",
+    "Home Rule Movement"
+   ],
+   "psir": [
+    "Modern India"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1998,
+    "paper": "PRELIMS",
+    "theme": "Sequence including Tilak's Home Rule League",
+    "kind": "thematic",
+    "note": "Home Rule League chronology"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Annie Besant and the Home Rule Movement",
+    "kind": "thematic",
+    "note": "Home Rule context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Born 23 July 1856; died 1 August 1920.",
+    "Newspapers: Kesari and Mahratta.",
+    "Home Rule League (Poona) April 1916."
+   ],
+   "traps": [
+    "Annie Besant's Home Rule League was formed September 1916 at Madras.",
+    "Tilak opposed the Age of Consent Bill 1891 on grounds of foreign interference."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cultural nationalism and mass mobilisation through festivals.",
+    "Moderate-Extremist split at Surat 1907.",
+    "Social conservatism versus political radicalism."
+   ],
+   "way": [
+    "Evaluate Tilak with Gokhale for different routes to swaraj.",
+    "Balance heroism with critique of communal undertones."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Tilak's English weekly was",
+    "opts": [
+     "Kesari",
+     "Mahratta",
+     "Bande Mataram",
+     "Young India"
+    ],
+    "ans": "B",
+    "exp": "Mahratta (English), Kesari (Marathi)."
+   },
+   {
+    "q": "Tilak launched the Home Rule League in",
+    "opts": [
+     "April 1916",
+     "September 1916",
+     "1920",
+     "1907"
+    ],
+    "ans": "A",
+    "exp": "April 1916."
+   }
+  ],
+  "angles": [
+   "Compare Tilak and Gokhale on methods of nationalism."
+  ],
+  "examples": [
+   "Gita Rahasya written in Mandalay jail.",
+   "Lal-Bal-Pal trio."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Bal Gangadhar Tilak",
+    "u": "https://www.britannica.com/biography/Bal-Gangadhar-Tilak"
+   }
+  ]
+ },
+ {
+  "id": "0701-1991-reforms",
+  "date": "1991-07-01",
+  "year": 1991,
+  "title": "1991 crisis response: rupee devaluation and New Industrial Policy",
+  "cat": "Economy",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Facing a balance of payments crisis with forex reserves covering about two weeks of imports, the Rao government devalued the rupee in two steps on 1 and 3 July 1991 and announced the New Industrial Policy and Union Budget on 24 July 1991.",
+  "facts": [
+   "Rupee was devalued by about 9 per cent on 1 July and about 11 per cent on 3 July 1991 (about 19 per cent cumulatively).",
+   "New Industrial Policy was tabled on 24 July 1991, with the Union Budget speech of the same day; it abolished industrial licensing for most sectors (details from memory).",
+   "MRTP limits on large companies were removed; automatic FDI approval up to 51 per cent in priority industries.",
+   "Gold was pledged: about 20 tonnes to UBS and 47 tonnes to the Bank of England and Bank of Japan; an IMF arrangement followed.",
+   "Manmohan Singh was Finance Minister; P.V. Narasimha Rao was Prime Minister (from memory)."
+  ],
+  "present": "Thirty-five years on, debates about the 'second-generation' reforms, trade deals, FDI rules (RBI draft FEMA foreign investment rules, July 2026) and manufacturing incentives (Semicon 2.0) recall the 1991 liberalisation logic.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Economic reforms 1991: LPG",
+    "Balance of payments"
+   ],
+   "psir": [
+    "Indian Govt: economic policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Changes in India after liberalisation in 1991",
+    "kind": "direct",
+    "note": "Statements on agriculture share, exports, FDI, reserves"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Indian economy after 1991 liberalisation: productivity statements",
+    "kind": "direct",
+    "note": "Post-reform data statements"
+   },
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Effects of devaluation of a currency",
+    "kind": "thematic",
+    "note": "Devaluation was the 1991 first step"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "Impact of liberalisation on agriculture",
+    "kind": "thematic",
+    "note": "Post-1991 policy impact"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Post-liberalisation consumption and environmental movements",
+    "kind": "thematic",
+    "note": "Liberalisation consequences"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Devaluation 1 and 3 July 1991.",
+    "NIP: 24 July 1991.",
+    "LPG: Liberalisation, Privatisation, Globalisation."
+   ],
+   "traps": [
+    "Devaluation is a deliberate act under a fixed regime; depreciation is market-driven.",
+    "The Narasimham Committee on financial sector reform reported in 1991, not on industrial policy."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Causes: fiscal deficit, Gulf War oil shock, low reserves.",
+    "Outcomes: higher growth, rising inequality, agrarian stress.",
+    "Federal and political economy of reforms."
+   ],
+   "way": [
+    "Complete unfinished reforms in land, labour and judicial delay.",
+    "Pair growth with social protection."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The New Industrial Policy 1991 was announced on",
+    "opts": [
+     "1 July",
+     "3 July",
+     "24 July",
+     "15 August"
+    ],
+    "ans": "C",
+    "exp": "24 July 1991."
+   },
+   {
+    "q": "Which was NOT a feature of 1991 industrial policy?",
+    "opts": [
+     "Abolition of licensing for most industries",
+     "Automatic FDI approval up to 51% in priority sectors",
+     "Nationalisation of banks",
+     "Reduced list of public sector industries"
+    ],
+    "ans": "C",
+    "exp": "Banks were nationalised earlier (1969, 1980)."
+   }
+  ],
+  "angles": [
+   "Assess the 1991 reforms 35 years on (GS3, Essay)."
+  ],
+  "examples": [
+   "Gold pledge of 47 tonnes (reported).",
+   "Disinvestment programme began after 1991."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "RBI draft FEMA (Foreign Investment) Rules 2026",
+    "body": "RBI released draft rules on 21 July 2026 replacing the 2019 NDI Rules; FDI defined as 10 per cent or more equity; comments till 31 August 2026 (PRS monthly review).",
+    "src": "https://prsindia.org/policy/monthly-policy-review/july-2026"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS July 2026 review",
+    "u": "https://prsindia.org/policy/monthly-policy-review/july-2026"
+   }
+  ]
+ },
+ {
+  "id": "0701-warsaw-start-1991",
+  "date": "1991-07-01",
+  "year": 1991,
+  "title": "Warsaw Pact dissolved and START I signed",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 1 July 1991 the Warsaw Pact was formally dissolved at Prague, ending the Soviet bloc's military alliance. On 31 July 1991 Presidents Bush and Gorbachev signed START I in Moscow, the first treaty to cut strategic nuclear arsenals.",
+  "facts": [
+   "Warsaw Pact was signed on 14 May 1955 in Warsaw in response to West Germany joining NATO.",
+   "It was declared disbanded by ministers in February 1991 and formally ended at Prague on 1 July 1991.",
+   "START I was signed in Moscow on 31 July 1991 by Bush and Gorbachev; limit 6,000 warheads and 1,600 ICBMs/bombers each.",
+   "START I entered into force on 5 December 1994 and expired on 5 December 2009; the USSR dissolved in December 1991 (from memory).",
+   "New START (2010) expired on 5 February 2026 (from memory)."
+  ],
+  "present": "With New START expired in February 2026 and NATO's Ankara summit (7-8 July 2026), arms control and alliance politics are at their weakest since 1991.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "End of Cold War",
+    "Arms control"
+   ],
+   "psir": [
+    "IR: Cold War, nuclear regime, NATO"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "NATO facing transactional coercion from its biggest member",
+    "kind": "thematic",
+    "note": "Alliance politics"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "NATO as a US tool of hegemony",
+    "kind": "thematic",
+    "note": "Alliance after Cold War"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Non-proliferation after the Cold War",
+    "kind": "thematic",
+    "note": "Arms control"
+   },
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "New START Treaty in the news",
+    "kind": "thematic",
+    "note": "Successor arms control treaty"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Warsaw Pact: 1955 to 1 July 1991.",
+    "START I: 31 July 1991.",
+    "Headquarters of NATO: Brussels."
+   ],
+   "traps": [
+    "START I is different from SALT I (1972) and New START (2010).",
+    "Warsaw Pact dissolved before the USSR did."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War end and unipolarity.",
+    "NATO's post-1991 expansion.",
+    "Decline of arms-control architecture."
+   ],
+   "way": [
+    "Revive verification-based strategic stability talks.",
+    "India to push multilateral disarmament and keep strategic autonomy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Warsaw Pact was formally dissolved in",
+    "opts": [
+     "1989",
+     "July 1991",
+     "December 1991",
+     "1993"
+    ],
+    "ans": "B",
+    "exp": "1 July 1991."
+   },
+   {
+    "q": "START I was signed by",
+    "opts": [
+     "Reagan and Gorbachev",
+     "Bush and Gorbachev",
+     "Clinton and Yeltsin",
+     "Nixon and Brezhnev"
+    ],
+    "ans": "B",
+    "exp": "31 July 1991."
+   }
+  ],
+  "angles": [
+   "Evaluate whether NATO has outlived its purpose (PSIR2)."
+  ],
+  "examples": [
+   "INF Treaty 1987.",
+   "German reunification 1990."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Ankara Summit Declaration, 8 July 2026",
+    "body": "NATO reaffirmed Article 5 and defence investment toward 5 per cent; Ukraine pledges about EUR 70 billion for 2026.",
+    "src": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+   }
+  ],
+  "src": [
+   {
+    "t": "NATO Ankara declaration",
+    "u": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+   }
+  ]
+ },
+ {
+  "id": "0726-suez-1956",
+  "date": "1956-07-26",
+  "year": 1956,
+  "title": "Nasser nationalises the Suez Canal Company",
+  "cat": "IR",
+  "age": 70,
+  "label": "Platinum Jubilee",
+  "bg": "On 26 July 1956 Egypt's President Gamal Abdel Nasser nationalised the Suez Canal Company after the US and Britain withdrew funding for the Aswan Dam. Britain, France and Israel attacked in October; US and USSR pressure forced withdrawal.",
+  "facts": [
+   "Announced in Alexandria on 26 July 1956.",
+   "Israel invaded Sinai on 29 October; Anglo-French forces landed at Port Said on 5-6 November.",
+   "UN General Assembly created the first UN Emergency Force (UNEF) in November 1956.",
+   "US financial pressure on Britain and Soviet threats ended the invasion.",
+   "India under Nehru condemned the attack and supported Egypt; Nehru, Nasser and Tito were NAM co-founders."
+  ],
+  "present": "Hormuz and Red Sea disruptions (2026 prelims asked about Hormuz) revive debate about chokepoints, canal tolls and freedom of navigation.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Post-war West Asia",
+    "Non-alignment"
+   ],
+   "psir": [
+    "IR: Non-alignment, India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Significance of NAM as a Non-Western contribution",
+    "kind": "thematic",
+    "note": "Nasser, Nehru, Tito"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Strengthening NAM",
+    "kind": "thematic",
+    "note": "NAM history"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Countries whose ships cross the Strait of Hormuz",
+    "kind": "thematic",
+    "note": "Chokepoint geography"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Suez nationalised 26 July 1956.",
+    "UNEF: first peacekeeping force with troops (proposed by Pearson).",
+    "Canal opened 1869."
+   ],
+   "traps": [
+    "Suez Crisis (1956) differs from the 1967 Six-Day War closure of the canal.",
+    "UNEF I is not UNEF II (1973)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decline of Anglo-French imperial power.",
+    "Cold War superpower alignment.",
+    "Boost to Third World nationalism and NAM."
+   ],
+   "way": [
+    "Use as a case for UN-led crisis management.",
+    "Link to current chokepoint security."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Suez Canal was nationalised by",
+    "opts": [
+     "Anwar Sadat",
+     "Gamal Abdel Nasser",
+     "Hosni Mubarak",
+     "Mohammad Naguib"
+    ],
+    "ans": "B",
+    "exp": "Nasser, 1956."
+   },
+   {
+    "q": "The immediate trigger for nationalisation was withdrawal of funding for",
+    "opts": [
+     "Aswan Dam",
+     "Nile barrage",
+     "Cairo Metro",
+     "Sinai pipeline"
+    ],
+    "ans": "A",
+    "exp": "Aswan High Dam."
+   }
+  ],
+  "angles": [
+   "Suez Crisis and the end of old colonial powers (GS1/PSIR2)."
+  ],
+  "examples": [
+   "Bandung 1955.",
+   "UNEF."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Suez Crisis",
+    "u": "https://www.britannica.com/event/Suez-Crisis"
+   }
+  ]
+ },
+ {
+  "id": "0729-muslim-league-1946",
+  "date": "1946-07-29",
+  "year": 1946,
+  "title": "Muslim League withdraws from the Cabinet Mission Plan",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "After Nehru's 10 July 1946 press remark that the Congress was free to modify the Cabinet Mission Plan, the Muslim League Council on 29 July 1946 withdrew its acceptance and called for Direct Action, leading to Direct Action Day on 16 August 1946 and Calcutta killings.",
+  "facts": [
+   "Cabinet Mission arrived on 24 March 1946; plan announced 16 May 1946; League and Congress both initially accepted it by 6 June.",
+   "Nehru's speech of 10 July 1946 said Congress was not bound by grouping; Jinnah saw this as betrayal.",
+   "The Muslim League withdrew its acceptance on 29 July 1946.",
+   "Jinnah called Direct Action Day on 16 August 1946 (from memory); Constituent Assembly elections were held in July-August 1946 (from memory).",
+   "Interim Government under Nehru was installed on 2 September 1946."
+  ],
+  "present": "The anniversary informs debates on federal structure, minority safeguards and the origin of the Constituent Assembly, which shaped Articles on federalism today.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Cabinet Mission",
+    "Partition",
+    "Constituent Assembly"
+   ],
+   "psir": [
+    "Indian Govt: Making of the Constitution"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Cabinet Mission statements",
+    "kind": "direct",
+    "note": "Federal structure, courts, ICS"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Members of the Constituent Assembly from the Provinces",
+    "kind": "thematic",
+    "note": "How the CA was elected"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Provisional President of the Constituent Assembly",
+    "kind": "thematic",
+    "note": "Constituent Assembly"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Objective Resolution of the Constituent Assembly",
+    "kind": "thematic",
+    "note": "Constituent Assembly"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Cabinet Mission 1946: Pethick-Lawrence, Stafford Cripps, A.V. Alexander.",
+    "Direct Action Day: 16 August 1946.",
+    "Interim Government: 2 September 1946."
+   ],
+   "traps": [
+    "Cabinet Mission rejected a separate Pakistan but proposed three groups.",
+    "The Constituent Assembly was not directly elected by adult franchise."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Interpretation of grouping clause.",
+    "Congress-League distrust.",
+    "Breakdown of the Plan and road to Partition."
+   ],
+   "way": [
+    "Study as a case of negotiating federal arrangements in plural societies.",
+    "Avoid single-cause explanations of Partition."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Direct Action Day was observed on",
+    "opts": [
+     "16 May 1946",
+     "16 August 1946",
+     "2 September 1946",
+     "3 June 1947"
+    ],
+    "ans": "B",
+    "exp": "16 August 1946."
+   },
+   {
+    "q": "The Cabinet Mission plan was announced in",
+    "opts": [
+     "March 1946",
+     "16 May 1946",
+     "June 1946",
+     "August 1946"
+    ],
+    "ans": "B",
+    "exp": "16 May 1946."
+   }
+  ],
+  "angles": [
+   "Why did the Cabinet Mission Plan fail? (GS1)."
+  ],
+  "examples": [
+   "Wavell Plan, Simla 1945.",
+   "Mountbatten plan 3 June 1947."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Cabinet Mission",
+    "u": "https://www.britannica.com/event/Cabinet-Mission"
+   }
+  ]
+ },
+ {
+  "id": "0709-kissinger-1971",
+  "date": "1971-07-09",
+  "year": 1971,
+  "title": "Kissinger's secret visit to Beijing",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "From 9 to 11 July 1971, US National Security Adviser Henry Kissinger secretly visited Beijing via Pakistan. Nixon announced the planned visit on 15 July. The opening reshaped the Cold War triangle and pushed India to sign the Indo-Soviet Treaty on 9 August 1971.",
+  "facts": [
+   "Pakistan's President Yahya Khan facilitated the channel; Kissinger feigned illness in Islamabad.",
+   "Met Zhou Enlai; Nixon visited China in February 1972 (Shanghai Communique).",
+   "PRC replaced Taiwan at the UN on 25 October 1971 (Resolution 2758).",
+   "India signed the Treaty of Peace, Friendship and Cooperation with the USSR on 9 August 1971.",
+   "The Bangladesh war followed in December 1971."
+  ],
+  "present": "Sino-American rivalry in 2026 inverts that triangle; India navigates Quad and BRICS amid US tariff and China border diplomacy.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War",
+    "India-US-China triangle"
+   ],
+   "psir": [
+    "IR: India's foreign policy, Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Implications of Sino-American strategic rivalry for South and South-East Asia",
+    "kind": "thematic",
+    "note": "US-China dynamics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Secret visit 9-11 July 1971.",
+    "UNGA Res 2758 (Oct 1971).",
+    "Indo-Soviet Treaty 9 August 1971."
+   ],
+   "traps": [
+    "Nixon's own visit was February 1972, not 1971.",
+    "The 1971 treaty was Indo-Soviet, not Indo-Russian."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Triangular diplomacy and detente.",
+    "Impact on India: treaty and Bangladesh war.",
+    "Pakistan's role as intermediary."
+   ],
+   "way": [
+    "Draw lessons on strategic autonomy for India today.",
+    "Diversify partnerships to avoid dependence on one power."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Kissinger travelled secretly to China via",
+    "opts": [
+     "India",
+     "Pakistan",
+     "Nepal",
+     "Burma"
+    ],
+    "ans": "B",
+    "exp": "Pakistan."
+   },
+   {
+    "q": "The Indo-Soviet treaty was signed in",
+    "opts": [
+     "August 1971",
+     "December 1971",
+     "March 1972",
+     "June 1969"
+    ],
+    "ans": "A",
+    "exp": "9 August 1971."
+   }
+  ],
+  "angles": [
+   "Impact of US-China rapprochement on India (PSIR2)."
+  ],
+  "examples": [
+   "Shanghai Communique 1972.",
+   "Ping-pong diplomacy 1971."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "US State Department Office of the Historian",
+    "u": "https://history.state.gov/milestones/1969-1976/china-us-opening"
+   }
+  ]
+ },
+ {
+  "id": "0712-pca-south-china-sea-2016",
+  "date": "2016-07-12",
+  "year": 2016,
+  "title": "Arbitral award in Philippines v China (South China Sea)",
+  "cat": "IR",
+  "age": 10,
+  "label": "Decade",
+  "bg": "On 12 July 2016 an Annex VII UNCLOS tribunal under the Permanent Court of Arbitration ruled for the Philippines, holding that China's nine-dash-line historic rights claim had no legal basis within the EEZ. China rejected the award.",
+  "facts": [
+   "Case filed by the Philippines in January 2013; China refused to participate.",
+   "Tribunal found no legal basis for historic rights over waters within the nine-dash line.",
+   "It held that none of the Spratly features is a full island generating an EEZ.",
+   "China called the award 'null and void'; the PCA only serviced the proceedings.",
+   "India said it supports freedom of navigation and urged UNCLOS-compliant settlement."
+  ],
+  "present": "Ten years later, Chinese actions near Scarborough and Second Thomas Shoal continue; the Philippines chairs ASEAN in 2026 while a binding ASEAN-China Code of Conduct is still pending.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "South China Sea",
+    "UNCLOS"
+   ],
+   "psir": [
+    "IR: maritime disputes, India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "What is UNCLOS? Salient features",
+    "kind": "thematic",
+    "note": "Law of the sea"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India's position on South China Sea dispute",
+    "kind": "direct",
+    "note": "Indian policy"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Geopolitical significance of South China Sea",
+    "kind": "direct",
+    "note": "Strategic stakes"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Award dated 12 July 2016.",
+    "Tribunal constituted under UNCLOS Annex VII.",
+    "PCA at The Hague is not the ICJ."
+   ],
+   "traps": [
+    "The award is legally binding on parties but unenforceable, and China does not accept it.",
+    "The PCA is not a UN organ."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rule-based order versus power politics.",
+    "ASEAN divisions on China.",
+    "India's stance on freedom of navigation."
+   ],
+   "way": [
+    "Support a binding Code of Conduct.",
+    "Strengthen Quad maritime domain awareness (IPMDA)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2016 South China Sea arbitration was between",
+    "opts": [
+     "Vietnam and China",
+     "Philippines and China",
+     "Malaysia and China",
+     "Japan and China"
+    ],
+    "ans": "B",
+    "exp": "Philippines v China."
+   },
+   {
+    "q": "The tribunal was constituted under which UNCLOS annex?",
+    "opts": [
+     "Annex V",
+     "Annex VI",
+     "Annex VII",
+     "Annex IX"
+    ],
+    "ans": "C",
+    "exp": "Annex VII."
+   }
+  ],
+  "angles": [
+   "Role of international law in South China Sea disputes."
+  ],
+  "examples": [
+   "IPMDA (2026 GS2 asked).",
+   "Scarborough Shoal."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PCA Case 2013-19",
+    "u": "https://pca-cpa.org/en/cases/7/"
+   }
+  ]
+ }
+]

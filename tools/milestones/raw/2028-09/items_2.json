@@ -1,0 +1,1021 @@
+[
+ {
+  "id": "0927-nota-2013",
+  "date": "2013-09-27",
+  "year": 2013,
+  "title": "PUCL v Union of India: NOTA introduced",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "The Supreme Court directed the Election Commission to provide a None of the Above option on EVMs, holding that negative voting is part of freedom of expression under Article 19(1)(a) and also protects secrecy of the ballot.",
+  "facts": [
+   "Judgment delivered 27 September 2013 in PUCL v Union of India; bench headed by CJI P. Sathasivam (bench head from memory).",
+   "NOTA first used in the November-December 2013 Assembly elections (Chhattisgarh, Mizoram, Rajasthan, Delhi, Madhya Pradesh) and in the 2014 general election.",
+   "NOTA votes do not affect the result; the candidate with most valid votes still wins.",
+   "Court said NOTA would increase participation and push parties to field cleaner candidates.",
+   "On 21 August 2018 (Shailesh Manubhai Parmar v ECI) the Court quashed ECI circulars: NOTA is not available in Rajya Sabha elections."
+  ],
+  "present": "NOTA vote share has stayed around 1 per cent of votes nationally, and calls for a \"right to reject\" with re-election remain a Law Commission and ECI reform agenda.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Electoral reforms",
+    "Article 19(1)(a)",
+    "Role of ECI"
+   ],
+   "psir": [
+    "Indian Government and Politics: elections, voting behaviour"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "Electoral reforms proposed by ECI in 2016",
+    "kind": "thematic",
+    "note": "Reform agenda"
+   },
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Electoral reforms and one nation one election",
+    "kind": "thematic",
+    "note": "Reform committees"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "Role of the Election Commission in electoral democracy",
+    "kind": "thematic",
+    "note": "ECI institutional role"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Verdict 27 September 2013 in PUCL v UoI.",
+    "Based on Article 19(1)(a) and secrecy of vote.",
+    "NOTA symbol is a ballot paper with a black cross."
+   ],
+   "traps": [
+    "NOTA votes are counted but are not valid votes for deciding the winner.",
+    "NOTA is not available in Rajya Sabha polls (2018)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Democratic expression versus practical impact: NOTA has no consequence.",
+    "Link to criminalisation of politics and Right to Reject proposals.",
+    "Voter turnout and cleaner candidates."
+   ],
+   "way": [
+    "Consider mandatory re-poll where NOTA exceeds winning margin, as proposed in some reform reports.",
+    "Combine with stricter disclosure and criminal-case norms for candidates."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "NOTA in India was introduced following a Supreme Court judgment in",
+    "opts": [
+     "ADR v UoI (2002)",
+     "PUCL v UoI (2013)",
+     "Lily Thomas (2013)",
+     "Anoop Baranwal (2023)"
+    ],
+    "ans": "B",
+    "exp": "PUCL v UoI, 27 September 2013."
+   },
+   {
+    "q": "NOTA votes",
+    "opts": [
+     "Decide the result if highest",
+     "Are counted but do not affect the result",
+     "Cause re-election",
+     "Are invalid"
+    ],
+    "ans": "B",
+    "exp": "The candidate with the most valid votes still wins."
+   }
+  ],
+  "angles": [
+   "Negative voting and electoral reform: does NOTA strengthen democracy?"
+  ],
+  "examples": [
+   "NOTA exceeded winning margin in some seats.",
+   "Indore 2024 campaign to vote NOTA after the Congress candidate withdrew."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "PUCL v Union of India (2013)",
+    "body": "Supreme Court 27 Sep 2013; NOTA on EVMs, Article 19(1)(a).",
+    "src": "https://www.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Supreme Court",
+    "u": "https://www.sci.gov.in"
+   },
+   {
+    "t": "SC judgment 21 Aug 2018 (Rajya Sabha NOTA)",
+    "u": "https://api.sci.gov.in/supremecourt/2017/23162/23162_2017_Judgement_21-Aug-2018.pdf"
+   },
+   {
+    "t": "LiveLaw: NOTA not in Rajya Sabha",
+    "u": "https://livelaw.in/nota-option-cant-be-used-in-rajya-sabha-elections-supreme-court"
+   }
+  ]
+ },
+ {
+  "id": "0926-rfctlarr-2013",
+  "date": "2013-09-26",
+  "year": 2013,
+  "title": "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+  "cat": "Economy",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "Parliament replaced the colonial Land Acquisition Act 1894 with an Act requiring consent, social impact assessment and higher compensation. It became Act 30 of 2013 on presidential assent, and commenced on 1 January 2014.",
+  "facts": [
+   "Presidential assent 26 September 2013 (Gazette text; India Code).",
+   "Commenced 1 January 2014 by notification of 19 December 2013.",
+   "Compensation up to 4 times market value in rural and 2 times in urban areas.",
+   "Consent of 70 per cent for PPP and 80 per cent for private projects.",
+   "2015 ordinances to dilute consent were allowed to lapse; several states legislated their own amendments."
+  ],
+  "present": "Land titling and acquisition for highways, industrial corridors and renewable parks keep the Act central; Section 24 lapse and \"Indore Development Authority\" (2020) rulings shape ongoing litigation.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Land reforms",
+    "Displacement and rehabilitation",
+    "Infrastructure"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "RFCTLARR Act came into effect 1 January 2014; implications",
+    "kind": "direct",
+    "note": "Same Act"
+   },
+   {
+    "y": 2025,
+    "paper": "GS1",
+    "theme": "Tribal development: displacement and rehabilitation",
+    "kind": "thematic",
+    "note": "Rehabilitation lens"
+   },
+   {
+    "y": 2016,
+    "paper": "GS4",
+    "theme": "Land for mining and dams from Adivasis",
+    "kind": "thematic",
+    "note": "Ethics of displacement"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Assent 26 September 2013; in force 1 January 2014.",
+    "Replaced Land Acquisition Act 1894.",
+    "Mandatory Social Impact Assessment."
+   ],
+   "traps": [
+    "Some sources say assent 27 September 2013; Gazette says 26 September.",
+    "Consent clause (70-80 per cent) applies to PPP and private projects, not all acquisitions."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Development needs versus livelihood of landowners.",
+    "Social Impact Assessment and food security safeguards.",
+    "Centre-state friction on dilution (2015) and Concurrent List entry."
+   ],
+   "way": [
+    "Streamline SIA timelines while protecting consent and compensation.",
+    "Digitise land records and use land pooling models."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The RFCTLARR Act 2013 came into force on",
+    "opts": [
+     "26 September 2013",
+     "1 January 2014",
+     "1 April 2014",
+     "1 January 2013"
+    ],
+    "ans": "B",
+    "exp": "Commencement notified for 1 January 2014."
+   },
+   {
+    "q": "The Act replaced",
+    "opts": [
+     "Land Acquisition Act 1894",
+     "Forest Rights Act 2006",
+     "PESA 1996",
+     "Indian Forest Act"
+    ],
+    "ans": "A",
+    "exp": "It repealed the 1894 Act."
+   }
+  ],
+  "angles": [
+   "Land acquisition: rights versus infrastructure."
+  ],
+  "examples": [
+   "Singur and Niyamgiri disputes.",
+   "Bhoomi Rashi portal for highways."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "India Code record of the Act",
+    "body": "India Code: Act 30 of 2013; enactment date 26 September 2013; enforcement 1 January 2014.",
+    "src": "https://www.indiacode.nic.in/handle/123456789/2121"
+   }
+  ],
+  "src": [
+   {
+    "t": "India Code",
+    "u": "https://www.indiacode.nic.in/handle/123456789/2121"
+   },
+   {
+    "t": "India Code: Act 30 of 2013",
+    "u": "https://www.indiacode.nic.in/handle/123456789/2121"
+   }
+  ]
+ },
+ {
+  "id": "0906-nsg-waiver-2008",
+  "date": "2008-09-06",
+  "year": 2008,
+  "title": "NSG waiver for India",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "The 45-member Nuclear Suppliers Group granted India a clean waiver, allowing civil nuclear trade despite non-NPT status. It completed the India-US civil nuclear deal path after the IAEA safeguards agreement and the US 123 Agreement.",
+  "facts": [
+   "NSG consensus waiver on 6 September 2008 in Vienna.",
+   "IAEA Board approved India-specific safeguards agreement on 1 August 2008 (from memory).",
+   "US Congress approved (P.L. 110-369, signed 8 October 2008); 123 Agreement signed 10 October 2008 by Rice and Mukherjee; in force 6 December 2008.",
+   "India affirmed a voluntary moratorium on testing and separation of civil and military facilities.",
+   "India applied for NSG membership in 2016 (from memory) but remains outside, with China opposing (from memory)."
+  ],
+  "present": "The waiver enabled deals with France, Russia, Canada, Australia and Japan; domestic liability law (2010) slowed US reactor projects. India continues to seek NSG membership.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "India nuclear policy",
+    "Export control regimes",
+    "India-US relations"
+   ],
+   "psir": [
+    "India's Foreign Policy: nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PRE",
+    "theme": "Consequences of NSG membership",
+    "kind": "direct",
+    "note": "Access to nuclear technology"
+   },
+   {
+    "y": 2018,
+    "paper": "PRE",
+    "theme": "Additional Protocol with IAEA",
+    "kind": "thematic",
+    "note": "Safeguards context"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Nuclear regime"
+   },
+   {
+    "y": 2018,
+    "paper": "GS3",
+    "theme": "Expansion of India nuclear energy programme",
+    "kind": "thematic",
+    "note": "Civil nuclear energy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Waiver on 6 September 2008; India not an NSG member.",
+    "NSG formed in 1974 after India Pokhran-I.",
+    "123 Agreement under the US Atomic Energy Act."
+   ],
+   "traps": [
+    "A waiver is not NSG membership.",
+    "India has not signed the NPT."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Energy security versus non-proliferation norms.",
+    "China role and membership criteria.",
+    "Liability law friction."
+   ],
+   "way": [
+    "Sustain diplomacy for NSG membership with Missile Technology and Wassenaar membership already achieved.",
+    "Revisit liability framework for reactor suppliers (Nuclear energy mission 2025 reforms)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "NSG was formed in response to",
+    "opts": [
+     "NPT 1968",
+     "India nuclear test 1974",
+     "Cold War",
+     "CTBT 1996"
+    ],
+    "ans": "B",
+    "exp": "Formed 1974 after Pokhran-I."
+   },
+   {
+    "q": "India NSG waiver was granted in",
+    "opts": [
+     "2005",
+     "2008",
+     "2010",
+     "2016"
+    ],
+    "ans": "B",
+    "exp": "September 2008."
+   }
+  ],
+  "angles": [
+   "India as a nuclear power outside the NPT: normalisation of status."
+  ],
+  "examples": [
+   "Kudankulam reactors with Russia.",
+   "India-US deal at Hyderabad House 2015 on liability."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "NSG waiver statement",
+    "body": "NSG Vienna 6 Sep 2008; India-specific exemption to export guidelines.",
+    "src": "https://www.nuclearsuppliersgroup.org"
+   }
+  ],
+  "src": [
+   {
+    "t": "NSG",
+    "u": "https://www.nuclearsuppliersgroup.org"
+   },
+   {
+    "t": "Carnegie: India and the NSG FAQ (Sept 2008)",
+    "u": "https://carnegieendowment.org/research/2008/09/frequently-asked-questions-about-india-the-nuclear-suppliers-group-and-next-steps"
+   },
+   {
+    "t": "CRS: US Nuclear Cooperation with India",
+    "u": "https://www.everycrsreport.com/files/20120626_RL33016_e9063113151bd19e2711385d780169909f66d648.html"
+   }
+  ]
+ },
+ {
+  "id": "0915-lehman-2008",
+  "date": "2008-09-15",
+  "year": 2008,
+  "title": "Collapse of Lehman Brothers and the Global Financial Crisis",
+  "cat": "Economy",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "Lehman Brothers filed for bankruptcy on 15 September 2008, the largest in US history, triggering a global credit freeze. India saw capital outflows, rupee depreciation and monetary and fiscal stimulus.",
+  "facts": [
+   "Lehman Brothers filed for Chapter 11 on 15 September 2008.",
+   "US sub-prime mortgage crisis and securitisation were the root cause.",
+   "G20 leaders held their first summit in Washington in November 2008 (from memory).",
+   "RBI: growth averaged 8.9% in 2003-04 to 2007-08 and moderated in 2008-09; quarterly growth 7.8, 7.7, 5.8, 5.8 per cent (BIS review of RBI data).",
+   "RBI cut CRR (from 8 November 2008 fortnight onwards), repo and reverse repo; government announced two fiscal stimulus packages (Dec 2008 and Jan 2009 dates from memory)."
+  ],
+  "present": "Twenty years on, lessons on shadow banking, bank resolution and macroprudential regulation recur in debates on US tariffs, private credit and crypto stability.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Global financial crisis",
+    "Monetary policy",
+    "G20"
+   ],
+   "psir": [
+    "International Politics: global economic governance"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PRE",
+    "theme": "Immunity measures against another global financial crisis",
+    "kind": "thematic",
+    "note": "Crisis response"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Lehman filed bankruptcy 15 September 2008.",
+    "Basel III emerged after the crisis.",
+    "G20 leaders summit began 2008."
+   ],
+   "traps": [
+    "The crisis began in the US housing market, not Asia.",
+    "G20 finance ministers existed since 1999; leaders summit started 2008."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Transmission to India: trade, capital flows and exchange rate.",
+    "Stimulus versus fiscal consolidation (FRBM suspension).",
+    "Reform of global financial architecture."
+   ],
+   "way": [
+    "Maintain strong banking buffers and macroprudential tools.",
+    "Strengthen global safety nets and IMF quota reform."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first G20 Leaders Summit was held in",
+    "opts": [
+     "London 2009",
+     "Washington 2008",
+     "Pittsburgh 2009",
+     "Seoul 2010"
+    ],
+    "ans": "B",
+    "exp": "Washington, November 2008."
+   },
+   {
+    "q": "Basel III was a response to",
+    "opts": [
+     "Asian crisis",
+     "Global financial crisis 2008",
+     "Dotcom bubble",
+     "Eurozone debt"
+    ],
+    "ans": "B",
+    "exp": "Post-2008 bank capital reforms."
+   }
+  ],
+  "angles": [
+   "Lessons of 2008 for financial regulation."
+  ],
+  "examples": [
+   "India fiscal stimulus 2008-09.",
+   "RBI crisis measures."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "RBI Report on Currency and Finance",
+    "body": "RBI 2008-09: impact of the crisis on India.",
+    "src": "https://www.rbi.org.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "RBI",
+    "u": "https://www.rbi.org.in"
+   },
+   {
+    "t": "BIS review: RBI on 2008-09 crisis",
+    "u": "https://www.bis.org/review/r091217f.pdf"
+   },
+   {
+    "t": "Economic Survey 2008-09 ch.14",
+    "u": "https://indiabudget.gov.in/budget_archive/es2008-09/chapt2009/chap14.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0913-oslo-1993",
+  "date": "1993-09-13",
+  "year": 1993,
+  "title": "Oslo I Accords signed at Washington",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Israel and the PLO signed the Declaration of Principles at the White House, with mutual recognition and a framework for Palestinian interim self-government. It paved the way for the Palestinian Authority (set up by the 1994 Cairo Agreement) and started the Oslo peace process.",
+  "facts": [
+   "Signed 13 September 1993; Rabin and Arafat shook hands with President Clinton present.",
+   "Letters of mutual recognition between Rabin and Arafat were dated 9 September 1993 (some sources say 10 September).",
+   "Gaza-Jericho (Cairo) Agreement of 4 May 1994 created the Palestinian Authority; Oslo II (Taba) of September 1995 created Areas A, B and C (from memory).",
+   "Rabin was assassinated in November 1995 (from memory).",
+   "India recognised Palestine in 1988 and established full relations with Israel in January 1992 (both from memory)."
+  ],
+  "present": "The two-state framework is under strain after the Gaza war; several states recognised Palestine in 2024-25, and India supports a two-state solution.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia",
+    "India-Palestine policy"
+   ],
+   "psir": [
+    "India's Foreign Policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Continuity and change in India Palestine policy after Israel-Hamas war",
+    "kind": "thematic",
+    "note": "Palestine policy"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India-Israel closeness and Palestine cause",
+    "kind": "thematic",
+    "note": "India Israel and Palestine"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "India stand on Palestinian statehood",
+    "kind": "thematic",
+    "note": "Statehood"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Signed on 13 September 1993 in Washington.",
+    "Oslo II in 1995 created Areas A, B, C.",
+    "Palestinian Authority created in 1994."
+   ],
+   "traps": [
+    "Oslo I is the Declaration of Principles; Oslo II is the Interim Agreement.",
+    "Camp David 2000 and Taba were later failed talks."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Recognition without final status resolution.",
+    "Settlements, Jerusalem and refugees.",
+    "India balanced policy."
+   ],
+   "way": [
+    "Revive credible two-state negotiations with regional backing.",
+    "India to engage both sides and humanitarian aid."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Oslo Accords were signed in",
+    "opts": [
+     "1991",
+     "1993",
+     "1995",
+     "2000"
+    ],
+    "ans": "B",
+    "exp": "13 September 1993."
+   },
+   {
+    "q": "Areas A, B and C were defined under",
+    "opts": [
+     "Oslo I",
+     "Oslo II",
+     "Camp David 1978",
+     "Wye River"
+    ],
+    "ans": "B",
+    "exp": "Interim Agreement, 1995."
+   }
+  ],
+  "angles": [
+   "Oslo process: why peace failed."
+  ],
+  "examples": [
+   "Gaza ceasefire efforts.",
+   "India-Israel 2017 relation upgrade."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "UN peace process record",
+    "body": "UN 1993: Declaration of Principles; PA established 1994.",
+    "src": "https://www.un.org"
+   }
+  ],
+  "src": [
+   {
+    "t": "UN",
+    "u": "https://www.un.org"
+   },
+   {
+    "t": "UNISPAL: Oslo text",
+    "u": "https://www.un.org/unispal/?p=180015"
+   },
+   {
+    "t": "UN peacemaker: Oslo Accords",
+    "u": "https://peacemaker.un.org/sites/peacemaker.un.org/files/IL%20PS_930913_DeclarationPrinciplesnterimSelf-Government(Oslo%20Accords).pdf"
+   }
+  ]
+ },
+ {
+  "id": "0930-latur-1993",
+  "date": "1993-09-30",
+  "year": 1993,
+  "title": "Latur (Killari) earthquake",
+  "cat": "Environment",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "A shallow earthquake struck Latur and Osmanabad districts of Maharashtra at 03:56 local time on 30 September 1993, killing roughly 8,000 to 10,000 people. It exposed risk in a stable continental region and shaped India disaster management reform.",
+  "facts": [
+   "Earthquake on 30 September 1993 at Killari in Maharashtra.",
+   "Magnitude 6.2 Mw (6.3 Ms; some sources 6.4); shallow focus about 10 km; Killari epicentre in a stable continental region.",
+   "Death toll estimates range from 7,582 to over 11,000; a commonly cited official figure is 7,928 killed, with about 16,000 injured.",
+   "World Bank-assisted rehabilitation programme rebuilt villages (from memory).",
+   "Disaster Management Act 2005 and NDMA followed after the 2004 tsunami, with Latur a prompt for reform (from memory)."
+  ],
+  "present": "The event is a staple for seismic zonation, building code compliance and community-based preparedness.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Disaster management",
+    "Earthquakes in stable regions"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "India vulnerability to earthquakes with major disasters",
+    "kind": "thematic",
+    "note": "Latur as a standard example"
+   },
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Frequent earthquakes and India preparedness",
+    "kind": "thematic",
+    "note": "Preparedness"
+   },
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Community participation in disaster management",
+    "kind": "thematic",
+    "note": "Community role"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "30 September 1993; Killari, Latur.",
+    "Intraplate earthquake in the Deccan Plateau.",
+    "Disaster Management Act 2005 created NDMA."
+   ],
+   "traps": [
+    "Latur was in Zone I earlier and zone map was revised.",
+    "Not located on a plate boundary."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Intraplate earthquakes and hazard zoning.",
+    "Building codes and retrofitting.",
+    "Rehabilitation lessons and community participation."
+   ],
+   "way": [
+    "Enforce BIS seismic codes and earthquake early warning.",
+    "Community training with NDRF and state agencies."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Latur earthquake 1993 occurred in",
+    "opts": [
+     "Himalayan plate boundary",
+     "Deccan intraplate region",
+     "Andaman subduction",
+     "Rann of Kutch"
+    ],
+    "ans": "B",
+    "exp": "Intraplate event."
+   },
+   {
+    "q": "NDMA was established under",
+    "opts": [
+     "Disaster Management Act 2005",
+     "Environment Protection Act 1986",
+     "Tsunami Act",
+     "NITI Act"
+    ],
+    "ans": "A",
+    "exp": "DM Act 2005."
+   }
+  ],
+  "angles": [
+   "Earthquake preparedness: lessons from Latur to Bhuj."
+  ],
+  "examples": [
+   "Bhuj 2001 earthquake.",
+   "Nepal 2015 earthquake."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "NDMA guidelines on earthquakes",
+    "body": "NDMA 2007 guidelines for earthquake management.",
+    "src": "https://ndma.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "NDMA",
+    "u": "https://ndma.gov.in"
+   },
+   {
+    "t": "Wikipedia: 1993 Latur earthquake",
+    "u": "https://en.wikipedia.org/wiki/1993_Latur_earthquake"
+   },
+   {
+    "t": "NICEE (IIT Kanpur) Killari report",
+    "u": "https://www.nicee.org/eqe-iitk/uploads/EQR_Killari.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0912-alma-ata-1978",
+  "date": "1978-09-12",
+  "year": 1978,
+  "title": "Alma-Ata Declaration on Primary Health Care",
+  "cat": "Society",
+  "age": 50,
+  "label": "Golden",
+  "bg": "The International Conference on Primary Health Care at Alma-Ata declared primary health care as the key to Health for All by 2000. It set the principle of equity, community participation and intersectoral action.",
+  "facts": [
+   "Declaration adopted 12 September 1978 at the International Conference on Primary Health Care, Alma-Ata (now Almaty), Kazakhstan, held 6-12 September.",
+   "Jointly sponsored by WHO and UNICEF.",
+   "Goal: Health for All by the year 2000.",
+   "Declaration of Astana in 2018 reaffirmed primary care commitments.",
+   "India National Health Policy 1983 and 2017 adopt primary care principles (from memory)."
+  ],
+  "present": "India Ayushman Arogya Mandirs and PM-JAY, plus WHO UHC agenda, build on Alma-Ata principles.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Health policy",
+    "International declarations"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PRE",
+    "theme": "International agreements: Alma-Ata Declaration healthcare",
+    "kind": "direct",
+    "note": "Pair match"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Community-level healthcare for Health for All",
+    "kind": "direct",
+    "note": "Primary care"
+   },
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Primary health structure and sustainable development",
+    "kind": "thematic",
+    "note": "Primary health"
+   },
+   {
+    "y": 2019,
+    "paper": "ESSAY",
+    "theme": "Neglect of primary health care and education",
+    "kind": "thematic",
+    "note": "Essay link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Alma-Ata 12 September 1978.",
+    "Health for All by 2000.",
+    "Astana Declaration 2018."
+   ],
+   "traps": [
+    "Alma-Ata is on healthcare, not on drugs or disarmament.",
+    "Declaration of Astana is the 2018 follow-up."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Equity and community participation.",
+    "Selective versus comprehensive primary care.",
+    "Financing of public health."
+   ],
+   "way": [
+    "Raise public health spending to 2.5 per cent GDP as per National Health Policy.",
+    "Strengthen frontline workers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Alma-Ata Declaration relates to",
+    "opts": [
+     "Primary healthcare",
+     "Environment",
+     "Disarmament",
+     "Trade"
+    ],
+    "ans": "A",
+    "exp": "Primary healthcare."
+   },
+   {
+    "q": "Health for All target year was",
+    "opts": [
+     "1990",
+     "2000",
+     "2010",
+     "2015"
+    ],
+    "ans": "B",
+    "exp": "2000."
+   }
+  ],
+  "angles": [
+   "Primary healthcare as a foundation of UHC."
+  ],
+  "examples": [
+   "Kerala primary care model.",
+   "ASHA workers."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "National Health Policy 2017",
+    "body": "MoHFW 2017: public health spending 2.5 per cent GDP by 2025.",
+    "src": "https://main.mohfw.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "MoHFW",
+    "u": "https://main.mohfw.gov.in"
+   },
+   {
+    "t": "WHO: Declaration of Alma-Ata",
+    "u": "https://www.who.int/teams/social-determinants-of-health/declaration-of-alma-ata"
+   },
+   {
+    "t": "UNICEF: 1978 conference report",
+    "u": "https://www.unicef.org/media/85611/file/Alma-Ata-conference1978-report.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0917-camp-david-1978",
+  "date": "1978-09-17",
+  "year": 1978,
+  "title": "Camp David Accords",
+  "cat": "IR",
+  "age": 50,
+  "label": "Golden",
+  "bg": "Egypt and Israel signed the Camp David Accords at the White House, mediated by US President Carter. They led to the 1979 Egypt-Israel Peace Treaty and the first Arab recognition of Israel.",
+  "facts": [
+   "Signed 17 September 1978 by Sadat and Begin with Carter.",
+   "Two frameworks: for peace in the Middle East and for an Egypt-Israel treaty.",
+   "Egypt-Israel Peace Treaty signed 26 March 1979.",
+   "Sadat and Begin shared the 1978 Nobel Peace Prize.",
+   "Egypt was suspended from the Arab League in 1979 (readmitted 1989); Sadat was assassinated in October 1981."
+  ],
+  "present": "The Abraham Accords (2020) extended Arab-Israel normalisation; the Gaza war tests this pattern, and Egypt remains a key mediator and India partner.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia peace process",
+    "US mediation"
+   ],
+   "psir": [
+    "India's Foreign Policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "West Asia Quad and Look West policy",
+    "kind": "thematic",
+    "note": "West Asia"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "West Asia as tangle of rivalries and bargains",
+    "kind": "thematic",
+    "note": "West Asia"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Signed 17 September 1978.",
+    "Treaty followed March 1979.",
+    "Nobel Peace 1978."
+   ],
+   "traps": [
+    "Camp David 1978 differs from Camp David 2000 summit.",
+    "Treaty was 1979, accords 1978."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Separate peace and Arab unity.",
+    "Role of US mediation.",
+    "Palestinian autonomy sidelined."
+   ],
+   "way": [
+    "Multilateral frameworks including Quartet and Arab Peace Initiative.",
+    "India to support dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Camp David Accords were between",
+    "opts": [
+     "Egypt and Israel",
+     "Jordan and Israel",
+     "Syria and Israel",
+     "Lebanon and Israel"
+    ],
+    "ans": "A",
+    "exp": "Egypt and Israel."
+   },
+   {
+    "q": "Camp David Accords were signed in",
+    "opts": [
+     "1973",
+     "1978",
+     "1993",
+     "1994"
+    ],
+    "ans": "B",
+    "exp": "1978."
+   }
+  ],
+  "angles": [
+   "Peace through mediation in West Asia."
+  ],
+  "examples": [
+   "Abraham Accords 2020.",
+   "Jordan-Israel treaty 1994."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Camp David framework texts",
+    "body": "US State Department archive: Sep 1978 frameworks.",
+    "src": "https://history.state.gov"
+   }
+  ],
+  "src": [
+   {
+    "t": "US Office of the Historian",
+    "u": "https://history.state.gov"
+   },
+   {
+    "t": "History.com: Camp David Accords signed",
+    "u": "https://www.history.com/this-day-in-history/september-17/camp-david-accords-signed"
+   }
+  ]
+ }
+]

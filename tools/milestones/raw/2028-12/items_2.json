@@ -1,0 +1,949 @@
+[
+ {
+  "id": "1211-art370-2023",
+  "date": "2023-12-11",
+  "year": 2023,
+  "title": "Supreme Court upholds abrogation of Article 370",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5 years",
+  "bg": "On 11 December 2023 a five-judge Constitution Bench led by CJI Chandrachud unanimously upheld the 2019 presidential orders ending Article 370. It held J&K had no internal sovereignty, upheld the Ladakh UT, and directed restoration of statehood and elections by 30 September 2024.",
+  "facts": [
+   "Constitution Bench: Chandrachud, Kaul, Khanna, Gavai and Surya Kant; unanimous.",
+   "Held Article 370 was a temporary provision; the President could issue the 2019 orders ending it.",
+   "Upheld the creation of Ladakh as a Union Territory; left open the question of converting a State into a UT.",
+   "Directed ECI to hold J&K Assembly elections by 30 September 2024.",
+   "Elections were held in three phases in September-October 2024; results on 8 October 2024."
+  ],
+  "present": "Restoration of statehood to J&K, promised in court by the Union government, remains a political demand; the verdict is cited in federalism and constitutional-amendment debates.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Article 370 and J&K reorganisation",
+    "Federalism and Article 3",
+    "Judicial review of presidential orders"
+   ],
+   "psir": [
+    "Indian Govt and Politics: federalism; judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Extent to which Article 370 is temporary; political and legal significance",
+    "kind": "direct",
+    "note": "Nature of Article 370"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Nature of J&K Legislative Assembly after Reorganisation Act, 2019",
+    "kind": "direct",
+    "note": "Post-2019 legal status"
+   },
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Separatism and militancy in J&K",
+    "kind": "thematic",
+    "note": "Security context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 370 was abrogated by presidential orders on 5 August 2019 and the J&K Reorganisation Act, 2019.",
+    "Supreme Court verdict: 11 December 2023.",
+    "Ladakh is a UT without legislature."
+   ],
+   "traps": [
+    "The judgment did not rule on the validity of reducing a State to a UT in general.",
+    "Article 35A was a presidential order of 1954, not part of the original Constitution."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism and asymmetric status.",
+    "Role of J&K Constituent Assembly and presidential power.",
+    "Statehood restoration and democratic legitimacy."
+   ],
+   "way": [
+    "Restore statehood in a time-bound way as assured in court.",
+    "Sustain political outreach and development alongside security."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Supreme Court verdict upholding abrogation of Article 370 came in:",
+    "opts": [
+     "November 2019",
+     "December 2023",
+     "August 2021",
+     "March 2024"
+    ],
+    "ans": "B",
+    "exp": "11 December 2023."
+   },
+   {
+    "q": "The Court directed J&K Assembly elections by:",
+    "opts": [
+     "31 March 2024",
+     "30 September 2024",
+     "31 December 2024",
+     "30 June 2025"
+    ],
+    "ans": "B",
+    "exp": "Deadline 30 September 2024."
+   }
+  ],
+  "angles": [
+   "Assess the Supreme Court's Article 370 judgment on federalism."
+  ],
+  "examples": [
+   "J&K elections Sept-Oct 2024.",
+   "Ladakh as UT."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "In re: Article 370 of the Constitution",
+    "body": "Supreme Court Constitution Bench, 11 December 2023; unanimous; upheld 2019 orders and Ladakh UT; directed statehood restoration at earliest and elections by 30 September 2024.",
+    "src": "https://www.sci.gov.in/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in/"
+   },
+   {
+    "t": "Abrogation of Article 370 background",
+    "u": "https://en.wikipedia.org/wiki/Revocation_of_the_special_status_of_Jammu_and_Kashmir"
+   }
+  ]
+ },
+ {
+  "id": "1211-koushal-2013",
+  "date": "2013-12-11",
+  "year": 2013,
+  "title": "Suresh Kumar Koushal v Naz Foundation: Supreme Court revives Section 377",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15 years",
+  "bg": "On 11 December 2013 the Supreme Court set aside the 2009 Delhi High Court ruling and upheld Section 377 IPC, saying it was for Parliament to change. The verdict was overturned in Navtej Singh Johar (6 September 2018) and the BNS 2023 dropped Section 377.",
+  "facts": [
+   "Decided 11 December 2013 by a two-judge bench (Singhvi and Mukhopadhaya).",
+   "Reversed the Delhi High Court's 2 July 2009 Naz Foundation judgment that read down Section 377.",
+   "NALSA v Union of India (15 April 2014) recognised transgender persons as a third gender.",
+   "Puttaswamy (24 August 2017) held privacy a fundamental right; Navtej Johar (6 September 2018, five-judge bench) decriminalised consensual same-sex conduct.",
+   "Bharatiya Nyaya Sanhita, 2023 (in force 1 July 2024) has no Section 377 provision."
+  ],
+  "present": "Marriage equality was rejected by the Supreme Court in Supriyo v Union of India (17 October 2023); debates now centre on civil unions, anti-discrimination law and the gap left by BNS on non-consensual acts against men.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS4",
+    "PSIR2"
+   ],
+   "micro": [
+    "Fundamental rights and privacy",
+    "Judicial activism versus restraint",
+    "Rights of LGBTQ and transgender persons"
+   ],
+   "psir": [
+    "Political Theory: rights, liberty, equality"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "LGBT movement and political participation in developed societies",
+    "kind": "thematic",
+    "note": "Rights movement"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Section 377 IPC was introduced in 1860.",
+    "Navtej Johar v Union of India: 6 September 2018.",
+    "NALSA 2014 recognised the third gender."
+   ],
+   "traps": [
+    "Koushal (2013) upheld 377; Johar (2018) overruled it.",
+    "Decriminalisation is not the same as legal recognition of same-sex marriage."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutional morality versus social morality.",
+    "Judicial deference to Parliament versus rights protection.",
+    "Equality and dignity in sexual orientation."
+   ],
+   "way": [
+    "Enact a comprehensive anti-discrimination law.",
+    "Consider civil-union legislation consistent with the Supriyo observations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which case overruled Koushal in 2018?",
+    "opts": [
+     "NALSA",
+     "Puttaswamy",
+     "Navtej Singh Johar",
+     "Shayara Bano"
+    ],
+    "ans": "C",
+    "exp": "Constitution Bench, 6 September 2018."
+   },
+   {
+    "q": "NALSA v Union of India (2014) concerned:",
+    "opts": [
+     "Privacy",
+     "Third-gender recognition",
+     "Triple talaq",
+     "Reservation"
+    ],
+    "ans": "B",
+    "exp": "Legal recognition of transgender persons."
+   }
+  ],
+  "angles": [
+   "Constitutional morality and LGBTQ rights from Koushal to Johar."
+  ],
+  "examples": [
+   "Naz Foundation (2009) Delhi HC.",
+   "Transgender Persons (Protection of Rights) Act, 2019."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Suresh Kumar Koushal v Naz Foundation (2013)",
+    "body": "Supreme Court, 11 December 2013; upheld Section 377 IPC; later overruled by Navtej Johar 2018.",
+    "src": "https://www.sci.gov.in/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Navtej Singh Johar v Union of India",
+    "u": "https://en.wikipedia.org/wiki/Navtej_Singh_Johar_v._Union_of_India"
+   }
+  ]
+ },
+ {
+  "id": "1215-uruguay-1993",
+  "date": "1993-12-15",
+  "year": 1993,
+  "title": "Uruguay Round concluded in Geneva",
+  "cat": "Economy",
+  "age": 35,
+  "label": "35 years",
+  "bg": "The GATT Uruguay Round, launched at Punta del Este in 1986, concluded in Geneva on 15 December 1993. The Final Act was signed at Marrakesh on 15 April 1994 and the WTO came into being on 1 January 1995, adding agriculture, services and intellectual property to trade rules.",
+  "facts": [
+   "Round launched September 1986 at Punta del Este, Uruguay.",
+   "Concluded 15 December 1993; Marrakesh Agreement signed 15 April 1994.",
+   "WTO started 1 January 1995; India is a founding member (from memory). Marrakesh Agreement signed by 123 nations.",
+   "Created the Agreement on Agriculture, TRIPS, TRIMs, GATS and the Dispute Settlement Understanding.",
+   "Single undertaking approach: members accept the package as a whole."
+  ],
+  "present": "India's agriculture subsidies, patent regime and dispute settlement (Appellate Body paralysed since December 2019) trace to Uruguay Round rules.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "GATT to WTO",
+    "TRIPS and India's patent law",
+    "Agreement on Agriculture"
+   ],
+   "psir": [
+    "International Politics: WTO, globalisation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Return of trade barriers diminishing the spirit of GATT",
+    "kind": "direct",
+    "note": "GATT evolution"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "IMF, World Bank and GATT as instruments of new imperialism",
+    "kind": "thematic",
+    "note": "Critical perspective"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Amber, blue and green box subsidies at WTO",
+    "kind": "thematic",
+    "note": "Agreement on Agriculture born in the Uruguay Round"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "GATT 1947; WTO 1995; HQ Geneva.",
+    "Uruguay Round brought agriculture and services into rules.",
+    "TRIPS requires minimum IP standards."
+   ],
+   "traps": [
+    "Uruguay Round was not the Doha Round (2001).",
+    "WTO replaced GATT as an organisation; GATT as an agreement remains part of WTO."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Developing-country gains and losses.",
+    "Agriculture and IP implications.",
+    "Rule-based trade versus unilateral tariffs."
+   ],
+   "way": [
+    "Restore a functioning appellate mechanism.",
+    "Use WTO flexibilities for public health and food security."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The WTO came into existence on:",
+    "opts": [
+     "1 January 1948",
+     "15 April 1994",
+     "1 January 1995",
+     "1 January 2001"
+    ],
+    "ans": "C",
+    "exp": "Marrakesh signed 1994; WTO started 1995."
+   },
+   {
+    "q": "Which was launched at Punta del Este?",
+    "opts": [
+     "Tokyo Round",
+     "Doha Round",
+     "Uruguay Round",
+     "Kennedy Round"
+    ],
+    "ans": "C",
+    "exp": "1986."
+   }
+  ],
+  "angles": [
+   "Assess India's gains and losses from the Uruguay Round outcome."
+  ],
+  "examples": [
+   "India's Patents (Amendment) Acts 1999, 2002, 2005 for TRIPS.",
+   "Appellate Body paralysis since December 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "WTO: Uruguay Round",
+    "u": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact5_e.htm"
+   },
+   {
+    "t": "WTO: the Uruguay Round",
+    "u": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact5_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "1217-saunders-1928",
+  "date": "1928-12-17",
+  "year": 1928,
+  "title": "Saunders shot in Lahore: HSRA avenges Lala Lajpat Rai",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "On 17 December 1928 Bhagat Singh and Rajguru shot Assistant Superintendent J.P. Saunders outside Lahore's police headquarters, with Sukhdev and Chandrashekhar Azad assisting, to avenge Lala Lajpat Rai, who died on 17 November 1928 after a lathi charge during the Simon Commission protest.",
+  "facts": [
+   "Lajpat Rai was injured on 30 October 1928 at a Lahore demonstration against the Simon Commission and died on 17 November 1928 (dates from memory).",
+   "Saunders was shot on 17 December 1928; the intended target was reportedly James Scott.",
+   "Head Constable Chanan Singh, chasing the attackers, was shot by Azad.",
+   "The Hindustan Socialist Republican Association (HSRA) was formed in September 1928 at Feroz Shah Kotla, Delhi (from memory).",
+   "Bhagat Singh, Rajguru and Sukhdev were hanged on 23 March 1931 in the Lahore Conspiracy Case."
+  ],
+  "present": "Centenary commemorations revisit revolutionary nationalism and the Bhagat Singh debate on ideology, violence and socialism within the freedom movement.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "Essay"
+   ],
+   "micro": [
+    "Revolutionary nationalism",
+    "Simon Commission and mass protest",
+    "Role of youth and socialism in freedom struggle"
+   ],
+   "psir": [
+    "Indian Govt and Politics: nationalism and freedom movement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "Role of militant and revolutionary movements in the national movement",
+    "kind": "thematic",
+    "note": "Revolutionaries"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "HSRA was led by Chandrashekhar Azad; Bhagat Singh was its key ideologue.",
+    "Central Assembly bomb: 8 April 1929.",
+    "Execution: 23 March 1931."
+   ],
+   "traps": [
+    "The Saunders killing is the Lahore Conspiracy Case, not the Kakori (1925) case.",
+    "HSRA was a rebranding of HRA after 1928, adding 'Socialist'."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Violence versus non-violence debate.",
+    "Socialist ideology among revolutionaries.",
+    "Colonial repression as a trigger."
+   ],
+   "way": [
+    "Teach revolutionary legacy alongside Gandhian methods for balanced history.",
+    "Preserve archives and sites linked to the revolutionary movement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Saunders was killed in revenge for the death of:",
+    "opts": [
+     "Lala Lajpat Rai",
+     "Bal Gangadhar Tilak",
+     "Jatin Das",
+     "Ram Prasad Bismil"
+    ],
+    "ans": "A",
+    "exp": "Lajpat Rai died after the Simon protest lathi charge."
+   },
+   {
+    "q": "HSRA was formed in:",
+    "opts": [
+     "1924",
+     "1928",
+     "1930",
+     "1931"
+    ],
+    "ans": "B",
+    "exp": "September 1928 at Feroz Shah Kotla."
+   }
+  ],
+  "angles": [
+   "Revolutionary nationalism and its contribution to the freedom struggle."
+  ],
+  "examples": [
+   "Bhagat Singh's essay 'Why I am an Atheist'.",
+   "Durga Bhabhi's role in escape."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Saunders murder and Lahore Conspiracy",
+    "u": "https://en.wikipedia.org/wiki/Lahore_conspiracy_case"
+   },
+   {
+    "t": "Wikipedia: John P. Saunders",
+    "u": "https://en.wikipedia.org/wiki/John_P._Saunders"
+   }
+  ]
+ },
+ {
+  "id": "1217-lokpal-2013",
+  "date": "2013-12-17",
+  "year": 2013,
+  "title": "Parliament passes the Lokpal and Lokayuktas Bill",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15 years",
+  "bg": "Rajya Sabha passed the Lokpal and Lokayuktas Bill on 17 December 2013 and Lok Sabha on 18 December; the Act received assent on 1 January 2014 and came into force on 16 January 2014. It followed the 2011 anti-corruption movement. The first Lokpal was appointed only in March 2019.",
+  "facts": [
+   "Passed by Rajya Sabha 17 December 2013 and Lok Sabha 18 December 2013.",
+   "Assent 1 January 2014; in force 16 January 2014.",
+   "Lokpal: chairperson plus up to eight members, half judicial and half drawn from SC, ST, OBC, minorities and women.",
+   "Selection committee: Prime Minister, Speaker, Leader of Opposition, CJI or nominee, eminent jurist.",
+   "First Lokpal chairperson Justice Pinaki Chandra Ghose, appointed in March 2019 (exact date varies in sources)."
+  ],
+  "present": "Lokpal's low case-conversion rate and prosecution wing delays feed the debate on anti-corruption institutions, and states must have Lokayuktas.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "PSIR1"
+   ],
+   "micro": [
+    "Statutory bodies: Lokpal and Lokayukta",
+    "Transparency and accountability",
+    "Anti-corruption institutions"
+   ],
+   "psir": [
+    "Indian Govt and Politics: accountability institutions"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Statements about Lokpal powers and jurisdiction",
+    "kind": "direct",
+    "note": "Jurisdiction and powers"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "A strong Lokpal cannot resolve immorality in public affairs",
+    "kind": "thematic",
+    "note": "Institutions versus ethics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Lokpal has jurisdiction over the Prime Minister with safeguards.",
+    "State Lokayuktas must be set up under state law.",
+    "Act of 2013; first Lokpal 2019."
+   ],
+   "traps": [
+    "Lokpal is statutory, not constitutional.",
+    "CBI is not placed under Lokpal; Lokpal can only supervise cases referred."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Institution-building versus ethical culture.",
+    "Independence and selection transparency.",
+    "Federal Lokayukta variation."
+   ],
+   "way": [
+    "Strengthen prosecution wing and time-bound disposal.",
+    "Reinforce whistle-blower protection and e-governance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Lokpal is a:",
+    "opts": [
+     "Constitutional body",
+     "Statutory body",
+     "Executive order body",
+     "Judicial tribunal"
+    ],
+    "ans": "B",
+    "exp": "Created under the 2013 Act."
+   },
+   {
+    "q": "Who is NOT in the Lokpal selection committee?",
+    "opts": [
+     "Speaker",
+     "Leader of Opposition",
+     "Chief Election Commissioner",
+     "Prime Minister"
+    ],
+    "ans": "C",
+    "exp": "CJI or nominee, not CEC."
+   }
+  ],
+  "angles": [
+   "Evaluate the effectiveness of the Lokpal a decade after its creation."
+  ],
+  "examples": [
+   "2011 India Against Corruption movement.",
+   "Sweden's Ombudsman origin."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Lokpal of India",
+    "u": "https://lokpal.gov.in/"
+   },
+   {
+    "t": "PRS: Lokpal Bill",
+    "u": "https://prsindia.org/"
+   },
+   {
+    "t": "PRS: Lokpal Act",
+    "u": "https://prsindia.org/articles-by-prs-team/lokpal-act"
+   }
+  ]
+ },
+ {
+  "id": "1217-npc-1938",
+  "date": "1938-12-17",
+  "year": 1938,
+  "title": "National Planning Committee of the Congress holds its first session",
+  "cat": "Economy",
+  "age": 90,
+  "label": "90 years",
+  "bg": "Formed in October 1938 on the initiative of Congress President Subhas Bose at a conference of Congress-ruled provinces' industry ministers, the National Planning Committee under Jawaharlal Nehru held its first meeting in December 1938 and shaped later thinking on planned development.",
+  "facts": [
+   "Set up in October 1938 by Congress President Subhas Bose, who asked Jawaharlal Nehru to chair it.",
+   "First session held in Bombay from 17 December 1938 (K.T. Shah brochure lists the sessions 17th to 21st; date partly from secondary source).",
+   "K.T. Shah served as honorary general secretary.",
+   "Worked through sub-committees (agriculture, industry, finance, social services, etc.); work disrupted by war and Nehru's arrests; reports mostly appeared in 1948-49.",
+   "Planning Commission was set up on 15 March 1950 (from memory); replaced by NITI Aayog on 1 January 2015 (from memory)."
+  ],
+  "present": "The NPC lineage underlies debates on state-led planning versus markets, and NITI Aayog's role as a think tank.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Planning in India",
+    "Bombay Plan and economic thought in freedom movement",
+    "Planning Commission to NITI Aayog"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Nehruvian planning"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Nehruvian perspective on planning and economic development",
+    "kind": "thematic",
+    "note": "Planning legacy"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Legacy of the Planning Commission",
+    "kind": "thematic",
+    "note": "Planning institutions"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "NITI Aayog established to replace the Planning Commission",
+    "kind": "thematic",
+    "note": "Planning institutions lineage"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NPC chair: Nehru; formed 1938.",
+    "Bombay Plan (1944) was by industrialists.",
+    "Planning Commission est. 1950."
+   ],
+   "traps": [
+    "NPC (Congress, 1938) is not the Planning Commission (government, 1950).",
+    "Visvesvaraya's 'Planned Economy for India' (1934) predates NPC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Socialist versus industrialist visions of planning.",
+    "Role of state in development.",
+    "Continuity from NPC to Five-Year Plans."
+   ],
+   "way": [
+    "Blend market efficiency with strategic state planning via NITI-style coordination.",
+    "Revive long-term sectoral planning in strategic industries."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The National Planning Committee (1938) was chaired by:",
+    "opts": [
+     "Subhas Bose",
+     "Jawaharlal Nehru",
+     "M. Visvesvaraya",
+     "K.T. Shah"
+    ],
+    "ans": "B",
+    "exp": "Nehru chaired it."
+   },
+   {
+    "q": "Planning Commission was created in:",
+    "opts": [
+     "1938",
+     "1947",
+     "1950",
+     "1956"
+    ],
+    "ans": "C",
+    "exp": "15 March 1950."
+   }
+  ],
+  "angles": [
+   "Trace the intellectual roots of Indian planning from NPC to NITI Aayog."
+  ],
+  "examples": [
+   "Bombay Plan (1944) of industrialists.",
+   "Gandhian Plan (1944)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "National Planning Committee",
+    "u": "https://en.wikipedia.org/wiki/National_Planning_Committee"
+   },
+   {
+    "t": "The Wire: Bose, Saha and the NPC",
+    "u": "https://thewire.in/economy/subhas-chandra-bose-meghnad-saha-and-the-birth-of-the-national-planning-commission"
+   }
+  ]
+ },
+ {
+  "id": "1217-hahn-fission-1938",
+  "date": "1938-12-17",
+  "year": 1938,
+  "title": "Hahn and Strassmann identify barium from uranium: discovery of nuclear fission",
+  "cat": "S&T",
+  "age": 90,
+  "label": "90 years",
+  "unverified": true,
+  "bg": "In Berlin in mid-December 1938, Otto Hahn and Fritz Strassmann found barium after bombarding uranium with neutrons. Lise Meitner and Otto Frisch interpreted it as splitting of the nucleus and coined 'fission'. Hahn received the 1944 Nobel Prize in Chemistry.",
+  "facts": [
+   "Hahn and Strassmann sent their manuscript to Naturwissenschaften in December 1938; the experiment is commonly dated 17 December 1938 (exact day not confirmed here; from memory).",
+   "They identified barium as a product of neutron bombardment of uranium; published 6 January 1939.",
+   "Lise Meitner and Otto Frisch gave the theoretical explanation (Nature, 11 February 1939); Frisch named the process 'fission'.",
+   "Frisch confirmed the result experimentally on 13 January 1939.",
+   "Hahn alone received the 1944 Nobel Prize in Chemistry (announced 1945, from memory)."
+  ],
+  "present": "India's three-stage nuclear programme, fast breeder reactors and civil nuclear liability debates rest on fission physics.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Nuclear technology",
+    "Nuclear energy programme in India",
+    "Non-proliferation"
+   ],
+   "psir": [
+    "International Politics: nuclear weapons and non-proliferation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Fast Breeder Reactor versus thermal reactor; indigenous prototype FBR",
+    "kind": "thematic",
+    "note": "Fission-based technology"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Nuclear governance"
+   },
+   {
+    "y": 2001,
+    "paper": "PRELIMS",
+    "theme": "Self-sustained chain reaction in a nuclear reactor",
+    "kind": "thematic",
+    "note": "Fission physics"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Why some Indian reactors are under IAEA safeguards",
+    "kind": "thematic",
+    "note": "Civil nuclear policy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Fission: heavy nucleus splits releasing energy and neutrons.",
+    "India's three-stage programme uses uranium, plutonium and thorium.",
+    "Hahn Nobel: Chemistry, 1944."
+   ],
+   "traps": [
+    "Meitner did not share the Nobel Prize despite explaining fission.",
+    "Fission is not fusion; stars and hydrogen bombs use fusion."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Dual-use nature of nuclear science.",
+    "Energy security and safety.",
+    "Non-proliferation regimes."
+   ],
+   "way": [
+    "Expand nuclear power with strong safety regulation.",
+    "Pursue thorium and fast breeder technologies."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nuclear fission was discovered by:",
+    "opts": [
+     "Hahn and Strassmann",
+     "Rutherford and Soddy",
+     "Curie and Becquerel",
+     "Fermi and Chadwick"
+    ],
+    "ans": "A",
+    "exp": "Berlin, December 1938."
+   },
+   {
+    "q": "Who explained the discovery theoretically?",
+    "opts": [
+     "Meitner and Frisch",
+     "Bohr alone",
+     "Einstein",
+     "Szilard"
+    ],
+    "ans": "A",
+    "exp": "They coined 'fission'."
+   }
+  ],
+  "angles": [
+   "Dual use of nuclear science: energy and security."
+  ],
+  "examples": [
+   "India's thorium utilisation plan.",
+   "Kudankulam reactors."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Discovery of nuclear fission",
+    "u": "https://en.wikipedia.org/wiki/Nuclear_fission"
+   },
+   {
+    "t": "APS: Discovery of nuclear fission",
+    "u": "https://www.aps.org/apsnews/2007/12/december-1938-discovery-nuclear-fission"
+   }
+  ]
+ },
+ {
+  "id": "1218-chinese-plenum-1978",
+  "date": "1978-12-18",
+  "year": 1978,
+  "title": "China's Third Plenum of the 11th Central Committee begins reform and opening-up",
+  "cat": "Economy",
+  "age": 50,
+  "label": "Golden (50 years)",
+  "bg": "The Third Plenum of the 11th Chinese Communist Party Central Committee (18-22 December 1978) shifted focus from class struggle to economic modernisation under Deng Xiaoping. It launched reform and opening-up: household responsibility, special economic zones and foreign investment.",
+  "facts": [
+   "Held 18 to 22 December 1978 in Beijing.",
+   "Deng Xiaoping emerged as paramount leader, displacing Hua Guofeng's 'Two Whatevers' line.",
+   "Endorsed the Four Modernisations: agriculture, industry, defence, science and technology.",
+   "Special export zones in Shenzhen, Zhuhai, Shantou and Xiamen were approved in 1979 and designated Special Economic Zones in May 1980.",
+   "US-China normalisation was announced on 15 December 1978, effective 1 January 1979 (from memory)."
+  ],
+  "present": "China's export-led model and India's own SEZ, 'Make in India' and PLI debates are compared; India-China economic dependence remains a policy concern.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Comparative development models",
+    "SEZs",
+    "India-China economic relations"
+   ],
+   "psir": [
+    "Comparative Politics: China; International Politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Special Economic Zones as industrial development tool and recognising issues",
+    "kind": "thematic",
+    "note": "SEZ model origin"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "SEZ Act 2005 objectives",
+    "kind": "thematic",
+    "note": "SEZs in India"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "Chinese influence across South Asia",
+    "kind": "thematic",
+    "note": "China's rise context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Deng's slogan: socialism with Chinese characteristics.",
+    "China's first SEZs: Shenzhen, Zhuhai, Shantou, Xiamen.",
+    "India SEZ Act: 2005."
+   ],
+   "traps": [
+    "Reforms began in agriculture (1978-79), before industry and SEZs (1980).",
+    "Four Modernisations do not include 'services'."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Authoritarian state-led growth.",
+    "Lessons and limits for India.",
+    "Trade imbalance and strategic competition."
+   ],
+   "way": [
+    "Pair SEZ-style reforms with land and labour reforms.",
+    "Diversify supply chains while managing dependence on China."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Third Plenum of December 1978 is associated with:",
+    "opts": [
+     "Mao Zedong",
+     "Deng Xiaoping",
+     "Zhou Enlai",
+     "Jiang Zemin"
+    ],
+    "ans": "B",
+    "exp": "Launched reform and opening-up."
+   },
+   {
+    "q": "Which was NOT among China's first four SEZs?",
+    "opts": [
+     "Shenzhen",
+     "Shanghai",
+     "Zhuhai",
+     "Xiamen"
+    ],
+    "ans": "B",
+    "exp": "Shanghai Pudong came in 1990."
+   }
+  ],
+  "angles": [
+   "Compare China's 1978 reforms with India's 1991 reforms."
+  ],
+  "examples": [
+   "Shenzhen's growth from fishing town.",
+   "India's 1991 liberalisation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Chinese economic reform",
+    "u": "https://en.wikipedia.org/wiki/Chinese_economic_reform"
+   },
+   {
+    "t": "China Daily: This Day, That Year Dec 18",
+    "u": "https://www.chinadaily.com.cn/a/201912/18/WS5df98502a310cf3e3557ee09.html"
+   }
+  ]
+ }
+]

@@ -1,0 +1,974 @@
+[
+ {
+  "id": "0131-explorer-1-1958",
+  "date": "1958-01-31",
+  "year": 1958,
+  "title": "Explorer 1, first US satellite, finds the Van Allen belts",
+  "cat": "S&T",
+  "age": 70,
+  "label": "70th (Platinum) anniversary",
+  "bg": "The US launched Explorer 1 on a Juno I rocket from Cape Canaveral on 31 January 1958 (1 February UTC), four months after Sputnik. Its Geiger counter, designed by James Van Allen, revealed the radiation belts around Earth.",
+  "facts": [
+   "Launched 31 January 1958 at 10:48 pm EST from Cape Canaveral (1 February UTC) on a Juno I rocket (NASA).",
+   "It was the first US satellite and followed Sputnik 1 of 4 October 1957.",
+   "Its Geiger counter, designed by James Van Allen, led to discovery of the inner Van Allen radiation belt; Explorer 4 (July 1958) helped reveal the outer belt.",
+   "NASA began operating on 1 October 1958 (National Aeronautics and Space Act, July 1958: from memory).",
+   "India set up INCOSPAR in 1962 and ISRO on 15 August 1969. (from memory)"
+  ],
+  "present": "India's space programme (Chandrayaan, Aditya-L1, Gaganyaan, Bharatiya Antariksh Station plan) and the 2023 IN-SPACe private-sector opening make space a recurring GS3 theme; Gaganyaan crew-flight timeline is a watch item (status not verified).",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology",
+    "Cold War space race",
+    "India's space programme"
+   ],
+   "psir": [
+    "IR: Cold War rivalry"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "India's achievements in space science and technology",
+    "kind": "thematic",
+    "note": "Space programme"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "India's third moon mission task not achieved earlier",
+    "kind": "thematic",
+    "note": "Chandrayaan"
+   },
+   {
+    "y": 2022,
+    "paper": "GS3",
+    "theme": "James Webb Space Telescope features",
+    "kind": "thematic",
+    "note": "Space science"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "PSLV and GSLV statements (UPSC CSE 2018)",
+    "kind": "thematic",
+    "note": "Launch vehicles"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Explorer 1 (1958) was the first US satellite and found Van Allen belts.",
+    "Sputnik 1 (1957) was the first artificial satellite.",
+    "ISRO was set up in 1969; INCOSPAR in 1962."
+   ],
+   "traps": [
+    "First satellite was Sputnik (USSR), not Explorer.",
+    "Van Allen belts are radiation belts, not the ozone layer."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War: space as strategic competition leading to ICBM capability.",
+    "Science: radiation belts and satellite design.",
+    "India: from Aryabhata (1975) to commercial launches and private entrants."
+   ],
+   "way": [
+    "Strengthen IN-SPACe and space-sector regulation with a Space Activities Bill.",
+    "Balance civilian and military uses; invest in debris management."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Van Allen belts were discovered through data from",
+    "opts": [
+     "Explorer 1",
+     "Sputnik 2",
+     "Luna 1",
+     "Vostok 1"
+    ],
+    "ans": "A",
+    "exp": "Explorer 1 carried James Van Allen's Geiger counter."
+   },
+   {
+    "q": "Which was the first artificial satellite?",
+    "opts": [
+     "Sputnik 1",
+     "Explorer 1",
+     "Aryabhata",
+     "Vanguard 1"
+    ],
+    "ans": "A",
+    "exp": "Sputnik 1, 4 October 1957."
+   }
+  ],
+  "angles": [
+   "How the space race shaped technology and geopolitics.",
+   "India's space policy and private participation."
+  ],
+  "examples": [
+   "Aryabhata (1975).",
+   "Chandrayaan-3 soft landing 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NASA: Explorer 1",
+    "u": "https://www.nasa.gov/mission/explorer-1/"
+   }
+  ]
+ },
+ {
+  "id": "0122-elysee-treaty-1963",
+  "date": "1963-01-22",
+  "year": 1963,
+  "title": "Elysee Treaty: Franco-German reconciliation",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "De Gaulle and Chancellor Adenauer signed the Franco-German Friendship (Elysee) Treaty in Paris on 22 January 1963. It institutionalised regular consultation and cooperation after centuries of conflict and became the engine of European integration.",
+  "facts": [
+   "Signed in Paris on 22 January 1963 by Charles de Gaulle and Konrad Adenauer.",
+   "It provided for regular summits and cooperation in foreign policy, defence and youth exchange. (from memory)",
+   "De Gaulle vetoed UK entry to the EEC on 14 January 1963 (from memory).",
+   "The Aachen Treaty (2019) renewed Franco-German cooperation. (from memory)",
+   "France and Germany remain the core of the EU decision-making."
+  ],
+  "present": "Franco-German leadership is tested by EU defence autonomy, Ukraine war support and India-EU FTA/defence partnership; it illustrates reconciliation as a model for India's neighbourhood debates.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS1"
+   ],
+   "micro": [
+    "Post-war Europe",
+    "EU and regional integration",
+    "Reconciliation models"
+   ],
+   "psir": [
+    "Regional organisations: EU"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of EU as influential regional organisation",
+    "kind": "thematic",
+    "note": "Franco-German core"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "EU as most successful regional integration",
+    "kind": "thematic",
+    "note": "Reconciliation and integration"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Trump jolt to EU defence and economic revival",
+    "kind": "thematic",
+    "note": "EU leadership"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "NATO expansion and US-Europe partnership",
+    "kind": "thematic",
+    "note": "European security"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Elysee Treaty was signed on 22 January 1963.",
+    "Signatories: de Gaulle and Adenauer.",
+    "It aimed at Franco-German reconciliation."
+   ],
+   "traps": [
+    "It is not the Treaty of Rome (1957) nor Maastricht (1992).",
+    "Germany at that time meant West Germany (FRG)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Reconciliation as foundation of European peace.",
+    "De Gaulle's vision of a Europe independent of US and UK.",
+    "Contemporary strain: defence and energy policy divergence."
+   ],
+   "way": [
+    "Learn lessons for South Asian reconciliation: people-to-people exchange.",
+    "Support EU strategic autonomy through India's partnership."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Elysee Treaty (1963) was signed between",
+    "opts": [
+     "France and West Germany",
+     "France and UK",
+     "Germany and USSR",
+     "Italy and France"
+    ],
+    "ans": "A",
+    "exp": "De Gaulle and Adenauer signed it."
+   },
+   {
+    "q": "Which leader vetoed UK entry to the EEC in January 1963?",
+    "opts": [
+     "De Gaulle",
+     "Adenauer",
+     "Macmillan",
+     "Kennedy"
+    ],
+    "ans": "A",
+    "exp": "14 January 1963 veto."
+   }
+  ],
+  "angles": [
+   "Reconciliation diplomacy: lessons from Europe for South Asia."
+  ],
+  "examples": [
+   "Franco-German Youth Office.",
+   "Aachen Treaty 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Elysee Treaty",
+    "u": "https://en.wikipedia.org/wiki/%C3%89lys%C3%A9e_Treaty"
+   },
+   {
+    "t": "French MFA: Elysee Treaty",
+    "u": "https://www.diplomatie.gouv.fr/en/country-files/germany/france-and-germany/elysee-treaty"
+   }
+  ]
+ },
+ {
+  "id": "0105-prague-spring-1968",
+  "date": "1968-01-05",
+  "year": 1968,
+  "title": "Dubcek elected; Prague Spring begins",
+  "cat": "IR",
+  "age": 60,
+  "label": "60th (Diamond) anniversary",
+  "bg": "On 5 January 1968 Alexander Dubcek replaced Antonin Novotny as First Secretary of the Czechoslovak Communist Party and launched 'socialism with a human face'. Warsaw Pact forces invaded on 20-21 August 1968, ending the reforms and giving rise to the Brezhnev Doctrine.",
+  "facts": [
+   "Dubcek became First Secretary on 5 January 1968. (History.com; Wikipedia)",
+   "Action Programme (April 1968) planned press freedom and political liberalisation.",
+   "Warsaw Pact invasion on 20-21 August 1968; Dubcek was removed on 17 April 1969 and replaced by Husak.",
+   "Brezhnev Doctrine justified Soviet intervention in socialist states. (from memory)",
+   "Velvet Revolution in November 1989; Czechoslovakia split peacefully on 1 January 1993."
+  ],
+  "present": "The episode is studied for sphere-of-influence politics; Ukraine war and NATO expansion revive comparisons, and India's cautious positions on Eastern Europe show non-alignment's limits.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War",
+    "Soviet bloc and reforms",
+    "Non-alignment"
+   ],
+   "psir": [
+    "Cold War politics",
+    "Comparative politics: Communist systems"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Soviet bloc control"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Post-Cold War sovereign nationalism",
+    "kind": "thematic",
+    "note": "Sovereignty"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet disintegration on developing nations",
+    "kind": "thematic",
+    "note": "End of the bloc"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Prague Spring began in January 1968 under Dubcek.",
+    "Warsaw Pact troops entered Czechoslovakia in August 1968.",
+    "The Brezhnev Doctrine asserted Soviet right to intervene."
+   ],
+   "traps": [
+    "Velvet Revolution (1989) is not the Prague Spring (1968).",
+    "Hungarian uprising was 1956, not 1968."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Reform communism versus Soviet control.",
+    "Superpower sphere of influence and international law.",
+    "India's muted response and non-alignment."
+   ],
+   "way": [
+    "Respect sovereignty norms consistently in foreign policy.",
+    "Draw lessons for small state autonomy within blocs."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Prague Spring is associated with",
+    "opts": [
+     "Alexander Dubcek",
+     "Josip Tito",
+     "Lech Walesa",
+     "Imre Nagy"
+    ],
+    "ans": "A",
+    "exp": "Dubcek led the 1968 reforms."
+   },
+   {
+    "q": "The Brezhnev Doctrine justified",
+    "opts": [
+     "Soviet intervention in socialist states",
+     "Non-alignment",
+     "Detente",
+     "Marshall Plan"
+    ],
+    "ans": "A",
+    "exp": "It asserted a Soviet right to intervene to preserve socialism."
+   }
+  ],
+  "angles": [
+   "Sovereignty and intervention: Prague 1968 and Ukraine 2022."
+  ],
+  "examples": [
+   "Velvet Divorce 1993.",
+   "Solidarity movement Poland."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Prague Spring",
+    "u": "https://en.wikipedia.org/wiki/Prague_Spring"
+   }
+  ]
+ },
+ {
+  "id": "0130-tet-offensive-1968",
+  "date": "1968-01-30",
+  "year": 1968,
+  "title": "Tet Offensive in Vietnam",
+  "cat": "IR",
+  "age": 60,
+  "label": "60th (Diamond) anniversary",
+  "bg": "On 30-31 January 1968, during the Tet holiday, North Vietnamese and NLF forces attacked cities and bases across South Vietnam. Militarily costly for them, it shattered US public confidence and led President Johnson to announce on 31 March 1968 that he would not seek re-election.",
+  "facts": [
+   "Began 30-31 January 1968 with attacks on over 100 towns and cities.",
+   "The battle of Hue lasted about a month. (from memory)",
+   "US-North Vietnam talks began in Paris on 13 May 1968.",
+   "Johnson announced on 31 March 1968 he would not seek re-election. (from memory)",
+   "The Paris Peace Accords followed on 27 January 1973."
+  ],
+  "present": "It is a standard case of limits of military power and media's role in war; relevant for lessons on asymmetric warfare and public opinion.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War proxy wars",
+    "Decolonisation and Vietnam"
+   ],
+   "psir": [
+    "Cold War",
+    "Third World conflicts"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of Cold War",
+    "kind": "thematic",
+    "note": "Cold War proxy wars"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Post-Cold War sovereign nationalism",
+    "kind": "thematic",
+    "note": "Nationalism vs great-power intervention"
+   },
+   {
+    "y": 1995,
+    "paper": "PRELIMS",
+    "theme": "Agent Orange stem: aftermath of Vietnam War (UPSC CSE 1995)",
+    "kind": "thematic",
+    "note": "Vietnam War aftermath"
+   },
+   {
+    "y": 2008,
+    "paper": "PRELIMS",
+    "theme": "What is Agent Orange (UPSC CSE 2008)",
+    "kind": "thematic",
+    "note": "Vietnam War defoliant"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tet Offensive began on 30-31 January 1968.",
+    "Hue was the longest battle of the offensive.",
+    "Johnson did not seek re-election in 1968."
+   ],
+   "traps": [
+    "Tet was not a US victory or defeat in military terms alone: it was a political turning point.",
+    "Do not confuse with Dien Bien Phu (1954)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Political impact beyond battlefield results.",
+    "Media and public opinion in democracies.",
+    "Cold War proxy dimension: China-USSR support."
+   ],
+   "way": [
+    "Link to modern hybrid conflicts and information war.",
+    "Use as a caution for external military intervention."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Tet Offensive took place in",
+    "opts": [
+     "1954",
+     "1968",
+     "1973",
+     "1975"
+    ],
+    "ans": "B",
+    "exp": "January 1968."
+   },
+   {
+    "q": "After the Tet Offensive, President Johnson",
+    "opts": [
+     "Announced he would not seek re-election",
+     "Used nuclear weapons",
+     "Ended the war immediately",
+     "Resigned"
+    ],
+    "ans": "A",
+    "exp": "31 March 1968 announcement."
+   }
+  ],
+  "angles": [
+   "Why does asymmetric war defeat conventional superiority politically?"
+  ],
+  "examples": [
+   "Battle of Hue.",
+   "Afghanistan 2021 withdrawal comparison."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Tet Offensive",
+    "u": "https://en.wikipedia.org/wiki/Tet_Offensive"
+   }
+  ]
+ },
+ {
+  "id": "0127-paris-peace-accords-1973",
+  "date": "1973-01-27",
+  "year": 1973,
+  "title": "Paris Peace Accords end US direct role in Vietnam",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 27 January 1973 the US, North Vietnam, South Vietnam and the Provisional Revolutionary Government signed the Paris Peace Accords, providing for ceasefire and US troop withdrawal. Saigon fell on 30 April 1975. India had chaired the 1954 International Commission in Vietnam.",
+  "facts": [
+   "Initialled 23 January and signed in Paris on 27 January 1973 by four parties.",
+   "US troop withdrawal completed on 29 March 1973 (History.com); about 7,200 US DoD civilians remained.",
+   "Kissinger and Le Duc Tho were awarded the 1973 Nobel Peace Prize; Le Duc Tho declined.",
+   "Saigon fell on 30 April 1975; Vietnam was reunified in 1976. (from memory)",
+   "India chaired the International Commission for Supervision and Control under the 1954 Geneva Accords. (from memory)"
+  ],
+  "present": "It informs debates on negotiated exits, such as US-Taliban Doha Agreement (2020), and on India-Vietnam ties (comprehensive strategic partnership 2016).",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Vietnam War",
+    "India and Indo-China",
+    "Cold War detente"
+   ],
+   "psir": [
+    "Cold War",
+    "India's foreign policy: Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Role of ASEAN in regional peace and security",
+    "kind": "thematic",
+    "note": "SE Asian order post-Vietnam"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of Cold War",
+    "kind": "thematic",
+    "note": "Cold War"
+   },
+   {
+    "y": 1995,
+    "paper": "PRELIMS",
+    "theme": "Agent Orange stem (UPSC CSE 1995)",
+    "kind": "thematic",
+    "note": "Vietnam War aftermath"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Paris Peace Accords were signed on 27 January 1973.",
+    "Kissinger and Le Duc Tho were awarded the 1973 Nobel Peace Prize.",
+    "Vietnam was reunified in 1976."
+   ],
+   "traps": [
+    "Geneva Accords (1954) divided Vietnam; Paris (1973) was about US withdrawal.",
+    "Le Duc Tho declined the prize; Kissinger accepted."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Vietnamisation and detente.",
+    "Failure of the accords: violations and fall of Saigon.",
+    "India's role: ICSC chair and NAM sympathies."
+   ],
+   "way": [
+    "Use lessons to design enforceable ceasefires.",
+    "Deepen India-Vietnam defence and maritime ties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Paris Peace Accords on Vietnam were signed in",
+    "opts": [
+     "1954",
+     "1968",
+     "1973",
+     "1975"
+    ],
+    "ans": "C",
+    "exp": "27 January 1973."
+   },
+   {
+    "q": "Which pair shared the 1973 Nobel Peace Prize for Vietnam talks?",
+    "opts": [
+     "Kissinger and Le Duc Tho",
+     "Nixon and Ho Chi Minh",
+     "Johnson and Giap",
+     "Mao and Zhou"
+    ],
+    "ans": "A",
+    "exp": "Le Duc Tho declined."
+   }
+  ],
+  "angles": [
+   "Negotiated withdrawals: Paris 1973 and Doha 2020."
+  ],
+  "examples": [
+   "Geneva 1954.",
+   "India-Vietnam strategic partnership."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Paris Peace Accords",
+    "u": "https://en.wikipedia.org/wiki/Paris_Peace_Accords"
+   }
+  ]
+ },
+ {
+  "id": "0102-congress-i-1978",
+  "date": "1978-01-02",
+  "year": 1978,
+  "title": "Indira Gandhi forms Congress (I)",
+  "cat": "Polity",
+  "age": 50,
+  "label": "50th (Golden) anniversary (exact day unconfirmed)",
+  "unverified": true,
+  "bg": "After the 1977 defeat, the Congress split again in early 1978: Indira Gandhi's faction formed Congress (I) and she became its president. The ECI recognised it as the Congress in 1981 (per Wikipedia), shaping party-system and symbol-dispute law.",
+  "facts": [
+   "Indira Gandhi's faction broke away and formed Congress (I) in January 1978 (month per Scroll/Wire accounts; exact day, 1-2 January, from memory and not confirmed). Wikipedia pages differ (1978 vs 1979).",
+   "The Congress had earlier split in 1969 into Congress (O) and Congress (R). (from memory)",
+   "The Janata Party government of Morarji Desai ruled 1977-79. (from memory)",
+   "Indira Gandhi returned to power in January 1980. (from memory)",
+   "The Symbols Order 1968 regulates disputes over party symbols."
+  ],
+  "present": "Symbol and faction disputes (Shiv Sena, NCP 2023) are decided by ECI under the Symbols Order, and the 1978 split is a standard precedent; anti-defection law (10th Schedule, 1985) arose from instability.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Political parties",
+    "Post-Emergency politics",
+    "Anti-defection law"
+   ],
+   "psir": [
+    "Indian party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Five Year Plan during which Emergency, Janata election occurred",
+    "kind": "thematic",
+    "note": "1970s politics"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "ECI and Model Code of Conduct",
+    "kind": "thematic",
+    "note": "ECI roles"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "ECI status and electoral democracy",
+    "kind": "thematic",
+    "note": "Party recognition by ECI"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Congress (I) was formed in 1978 (January, from memory) under Indira Gandhi; ECI recognised it as the Congress in 1981.",
+    "The Congress split in 1969 produced Congress (O) and (R).",
+    "Symbols Order 1968 governs recognition and symbol disputes."
+   ],
+   "traps": [
+    "1969 split is different from 1978.",
+    "Janata Party was formed in 1977, not 1978."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Personalisation of party politics.",
+    "Role of ECI in recognising rival factions.",
+    "Impact on party system and defection."
+   ],
+   "way": [
+    "Strengthen internal party democracy.",
+    "Clarify statutory rules for symbol disputes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Congress (I) was formed under the leadership of",
+    "opts": [
+     "Indira Gandhi",
+     "Morarji Desai",
+     "Jagjivan Ram",
+     "Y B Chavan"
+    ],
+    "ans": "A",
+    "exp": "1978 split."
+   },
+   {
+    "q": "Party symbol disputes are decided under",
+    "opts": [
+     "Symbols Order 1968",
+     "Tenth Schedule",
+     "RP Act s.29A only",
+     "Art 356"
+    ],
+    "ans": "A",
+    "exp": "Election Symbols (Reservation and Allotment) Order 1968."
+   }
+  ],
+  "angles": [
+   "Party splits and ECI's role: 1978 to 2023."
+  ],
+  "examples": [
+   "Shiv Sena symbol decision 2023.",
+   "Congress split 1969."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Indian National Congress history",
+    "u": "https://en.wikipedia.org/wiki/Indian_National_Congress_(Indira)"
+   }
+  ]
+ },
+ {
+  "id": "0113-cwc-1993",
+  "date": "1993-01-13",
+  "year": 1993,
+  "title": "Chemical Weapons Convention opened for signature",
+  "cat": "Security",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "The Chemical Weapons Convention was opened for signature in Paris on 13 January 1993 and entered into force on 29 April 1997. It bans development, production, stockpiling and use of chemical weapons and is implemented by the OPCW at The Hague. India was an original signatory.",
+  "facts": [
+   "Opened for signature 13 January 1993; entered into force 29 April 1997.",
+   "The OPCW in The Hague verifies destruction and won the Nobel Peace Prize in 2013.",
+   "India signed in January 1993 (14 January from memory) and ratified in 1996 (3 September from memory).",
+   "India declared 1,044 tonnes of sulphur mustard (1997) and completed destruction under OPCW verification in 2009 (OPCW).",
+   "Egypt, North Korea and South Sudan have neither signed nor acceded; Israel signed but has not ratified (OPCW report, Aug 2025). 193 states are parties."
+  ],
+  "present": "Use of chemical agents in Syria and OPCW investigations keep the CWC relevant; India's Chemical Weapons Convention Act 2000 and export controls tie into the Australia Group.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Arms control treaties",
+    "WMD regimes",
+    "Internal security"
+   ],
+   "psir": [
+    "Disarmament and nonproliferation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "OPCW statements (UPSC CSE 2016)",
+    "kind": "direct",
+    "note": "OPCW tested"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "International agreement pairs incl. Hague Convention: biological and chemical weapons (UPSC CSE 2020)",
+    "kind": "thematic",
+    "note": "WMD conventions"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation in post-Cold War",
+    "kind": "thematic",
+    "note": "Arms control"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign the NPT",
+    "kind": "thematic",
+    "note": "India and arms-control regimes"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "CWC in force since 1997; OPCW headquartered at The Hague.",
+    "OPCW received the 2013 Nobel Peace Prize.",
+    "India ratified CWC in 1996."
+   ],
+   "traps": [
+    "CWC is different from BWC (1972) and NPT.",
+    "OPCW is not a UN body; it is independent."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Verification regime with inspections.",
+    "Challenges: Syria, non-state use, dual-use chemicals.",
+    "India as a responsible state on WMD."
+   ],
+   "way": [
+    "Strengthen OPCW attribution mechanisms.",
+    "Tighten dual-use export controls."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The CWC is implemented by",
+    "opts": [
+     "OPCW",
+     "IAEA",
+     "CTBTO",
+     "UNODA"
+    ],
+    "ans": "A",
+    "exp": "OPCW, The Hague."
+   },
+   {
+    "q": "CWC entered into force in",
+    "opts": [
+     "1993",
+     "1997",
+     "2001",
+     "2009"
+    ],
+    "ans": "B",
+    "exp": "29 April 1997."
+   }
+  ],
+  "angles": [
+   "India's WMD treaty posture: CWC versus NPT."
+  ],
+  "examples": [
+   "Syria chemical weapons removal 2013-14.",
+   "CWC Act 2000."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "OPCW",
+    "u": "https://www.opcw.org/chemical-weapons-convention"
+   },
+   {
+    "t": "OPCW DG report on universality (Aug 2025)",
+    "u": "https://www.opcw.org/sites/default/files/documents/2025/09/c30dg14%20ec110dg16%28e%29.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0101-uk-joins-eec-1973",
+  "date": "1973-01-01",
+  "year": 1973,
+  "title": "UK, Ireland and Denmark join the European Communities",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 1 January 1973 Denmark, Ireland and the United Kingdom acceded to the European Communities, the first enlargement beyond the original six. The accession treaty was signed in Brussels on 22 January 1972.",
+  "facts": [
+   "Accession on 1 January 1973 took the Communities from six to nine members (UK treaty series, Wikipedia).",
+   "Accession treaty signed in Brussels on 22 January 1972.",
+   "De Gaulle had vetoed UK entry in 1963 (from memory).",
+   "The UK left the EU on 31 January 2020 (from memory).",
+   "The enlargement triggered GATT Article XXIV compensation talks (academic paper found in search)."
+  ],
+  "present": "UK exit, EU enlargement and the India-EU FTA (concluded 27 January 2026) keep regional-integration questions live for PSIR2.",
+  "link": {
+   "papers": [
+    "PSIR2",
+    "GS2"
+   ],
+   "micro": [
+    "Regional integration",
+    "EU"
+   ],
+   "psir": [
+    "Regionalisation",
+    "India and Europe"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit and regionalisation process of EU",
+    "kind": "thematic",
+    "note": "UK-EU relations"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Britain ouster from EU and consequences",
+    "kind": "thematic",
+    "note": "Brexit"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "EU as most successful regional integration experiment",
+    "kind": "thematic",
+    "note": "Enlargement and integration"
+   },
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Statements about EU (UPSC CSE 1999)",
+    "kind": "thematic",
+    "note": "EU evolution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Founding six (1957): Belgium, France, Italy, Luxembourg, Netherlands, West Germany.",
+    "First enlargement: UK, Ireland, Denmark (1973).",
+    "UK left on 31 January 2020."
+   ],
+   "traps": [
+    "The UK joined the Communities in 1973, not the EU (created 1993).",
+    "Do not confuse the 2016 referendum with the 2020 exit."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Deepening vs widening of integration.",
+    "Sovereignty and supranationalism: UK exceptionalism.",
+    "Impact on Commonwealth trade and India-EU relations."
+   ],
+   "way": [
+    "Study Brexit as a case of reversibility of regional integration."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which countries joined the European Communities on 1 January 1973?",
+    "opts": [
+     "UK, Ireland and Denmark",
+     "Spain and Portugal",
+     "Greece alone",
+     "Austria, Finland and Sweden"
+    ],
+    "ans": "A",
+    "exp": "First enlargement was 1973; Greece 1981; Spain and Portugal 1986; Austria, Finland and Sweden 1995 (latter dates from memory)."
+   },
+   {
+    "q": "The UK formally left the EU on",
+    "opts": [
+     "31 January 2020",
+     "23 June 2016",
+     "1 January 2021",
+     "29 March 2019"
+    ],
+    "ans": "A",
+    "exp": "Withdrawal took effect on 31 January 2020; 23 June 2016 was the referendum."
+   }
+  ],
+  "angles": [
+   "Compare Brexit with earlier UK accession and assess lessons for regional integration."
+  ],
+  "examples": [
+   "Brexit 2016-2020.",
+   "ASEAN and SAARC comparison."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Accession of the UK to the European Communities",
+    "u": "https://en.wikipedia.org/wiki/Accession_of_the_UK_to_the_European_Communities"
+   }
+  ]
+ }
+]

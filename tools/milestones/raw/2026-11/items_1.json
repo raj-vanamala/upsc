@@ -1,0 +1,945 @@
+[
+ {
+  "id": "1101-states-reorg-1956",
+  "date": "1956-11-01",
+  "year": 1956,
+  "title": "States Reorganisation Act 1956 takes effect; Seventh Amendment ends A/B/C/D classification",
+  "cat": "Polity",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "After the Fazl Ali commission (1953-55) recommended language-based reorganisation with caveats, Parliament passed the States Reorganisation Act 1956 and the Seventh Amendment. From 1 November 1956 India had 14 States and 6 Union Territories, replacing the old Part A/B/C/D classification.",
+  "facts": [
+   "States Reorganisation Commission (Fazl Ali, K.M. Panikkar, H.N. Kunzru) was appointed in December 1953 and reported in September 1955.",
+   "Andhra State (October 1953, after Potti Sriramulu's fast unto death) was the first linguistic state, creating the pressure for the SRC.",
+   "The Seventh Amendment abolished the Part A/B/C/D State categories and created States and Union Territories only.",
+   "Kerala was formed on 1 November 1956 by merging Travancore-Cochin with Malabar; Mysore, Madhya Pradesh and Bombay were enlarged.",
+   "SRC accepted language as a factor but not the sole basis; it rejected a Punjabi-speaking state and bilingual Bombay emerged (split in 1960)."
+  ],
+  "present": "The 70th year revives the debate on new states (Vidarbha, Gorkhaland, Bodoland), delimitation and language politics; the GS1 2026 paper itself asked whether linguistic reorganisation came from popular pressure.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Linguistic reorganisation of states",
+    "Federalism: Centre-state relations, formation of new states"
+   ],
+   "psir": [
+    "Indian Govt and Politics: federalism, regionalism, state reorganisation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation of states driven by popular pressure from below",
+    "kind": "direct",
+    "note": "Tests the Andhra agitation to SRC sequence"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Has formation of linguistic states strengthened Indian unity?",
+    "kind": "direct",
+    "note": "Unity versus fragmentation debate"
+   },
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Are new states beneficial for the economy?",
+    "kind": "thematic",
+    "note": "Later state creation, governance and economy"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "Shifting basis of demands for new States",
+    "kind": "thematic",
+    "note": "From language to development and identity"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "SRC members: Fazl Ali (chair), K.M. Panikkar, H.N. Kunzru.",
+    "Seventh Amendment 1956 abolished the Part A, B, C, D classification.",
+    "Andhra State (1953) was the first state created on a linguistic basis."
+   ],
+   "traps": [
+    "Dhar Commission (1948) and JVP Committee (1948-49) preceded the SRC and were cautious on linguistic states.",
+    "The SR Act 1956 and the Seventh Amendment are different instruments; Article 3 is the enabling provision for new states."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federal bargain: language as a unifying not divisive force; accommodation of diversity.",
+    "Criticism: Punjab, Bombay and Assam issues left unresolved and led to later splits (1960, 1966, 1972, 2000).",
+    "Economic side: scale of states, regional inequality and fiscal federalism."
+   ],
+   "way": [
+    "Prefer asymmetric accommodation, devolution and inter-state councils over fresh splits.",
+    "Set objective criteria through a second SRC-type body if new states are to be considered."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Seventh Constitutional Amendment Act, 1956 is associated with:",
+    "opts": [
+     "Creation of Union Territories only",
+     "Abolition of the A, B, C, D classification of states",
+     "Inclusion of Sikkim",
+     "Introduction of Panchayati Raj"
+    ],
+    "ans": "B",
+    "exp": "It reorganised States into 14 States and 6 UTs, ending Part A/B/C/D categories."
+   },
+   {
+    "q": "Which was the first state formed on a linguistic basis after Independence?",
+    "opts": [
+     "Kerala",
+     "Andhra",
+     "Karnataka",
+     "Maharashtra"
+    ],
+    "ans": "B",
+    "exp": "Andhra State was carved out of Madras in October 1953."
+   }
+  ],
+  "angles": [
+   "Linguistic reorganisation: strengthened or strained Indian unity? Examine seventy years on.",
+   "Compare the 1956 principles with the demands for smaller states today."
+  ],
+  "examples": [
+   "Kerala formed 1 Nov 1956; Karnataka renamed from Mysore in 1973.",
+   "Later splits: Maharashtra-Gujarat 1960, Haryana 1966, Chhattisgarh-Jharkhand-Uttarakhand 2000, Telangana 2014."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "States Reorganisation Commission report",
+    "body": "Fazl Ali commission, 1955; recommended 16 states and 3 centrally administered territories; Parliament enacted 14 States and 6 UTs in 1956.",
+    "src": "https://en.wikipedia.org/wiki/States_Reorganisation_Act,_1956"
+   }
+  ],
+  "src": [
+   {
+    "t": "States Reorganisation Act 1956 (overview)",
+    "u": "https://en.wikipedia.org/wiki/States_Reorganisation_Act,_1956"
+   }
+  ]
+ },
+ {
+  "id": "1101-haryana-1966",
+  "date": "1966-11-01",
+  "year": 1966,
+  "title": "Haryana formed; Chandigarh made a Union Territory",
+  "cat": "Polity",
+  "age": 60,
+  "label": "60th anniversary (Diamond)",
+  "bg": "After the Punjabi Suba agitation, the Punjab Reorganisation Act 1966 (assent 18 September 1966) split Punjab into Punjab and Haryana, transferred hill areas to Himachal Pradesh and made Chandigarh a UT and common capital. Haryana came into being on 1 November 1966.",
+  "facts": [
+   "Punjab Reorganisation Act 1966 received assent on 18 September 1966; the new order took effect on 1 November 1966.",
+   "Chandigarh became a Union Territory and common capital of Punjab and Haryana; a common High Court was set up.",
+   "The Justice J.C. Shah Commission (1966) used 1951 Census language data to draw boundaries; its majority recommended Kharar tehsil for Haryana, but the Act made Chandigarh and 36 villages of Kharar a Union Territory.",
+   "Parts of Punjab's hill areas were merged with Himachal Pradesh, which got full statehood only in 1971.",
+   "Chandigarh's transfer, Punjab-Haryana water (SYL canal) and Bhakra Beas Management Board remain contentious."
+  ],
+  "present": "Chandigarh's status, SYL canal and the Centre's service rules for Chandigarh remain live disputes in Punjab-Haryana politics; useful for inter-state disputes in GS2.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Formation of states",
+    "Inter-state water and boundary disputes",
+    "Article 3 and Article 262"
+   ],
+   "psir": [
+    "Regionalism, Punjab crisis"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation of states from popular pressure",
+    "kind": "thematic",
+    "note": "Punjabi Suba as an instance of a language agitation"
+   },
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "New states and economy",
+    "kind": "thematic",
+    "note": "Haryana's growth as outcome of state creation"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "Basis of demands for new States",
+    "kind": "thematic",
+    "note": "Language, religion and development"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Haryana was the 17th state of India.",
+    "Chandigarh is the common capital of Punjab and Haryana and a UT.",
+    "Punjab Reorganisation Act 1966 was enacted under Article 3."
+   ],
+   "traps": [
+    "Shah Commission (1966, boundaries) is not the same as Shah Commission (1977, Emergency excesses).",
+    "Himachal Pradesh became a state in 1971, not 1966."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Language and religion intersected in the Punjabi Suba demand; Centre was wary of a religion-linked state.",
+    "Unresolved residuals: Chandigarh, SYL, Hindi-speaking areas.",
+    "Development outcome: Haryana's industrial and services growth against agrarian stress."
+   ],
+   "way": [
+    "Settle residuals through negotiation within the Inter-State Council and Article 262 mechanisms.",
+    "Time-bound dispute-resolution tribunals and data-driven water sharing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under which Act was Haryana carved out of Punjab?",
+    "opts": [
+     "States Reorganisation Act 1956",
+     "Punjab Reorganisation Act 1966",
+     "Punjab Reorganisation Act 1956",
+     "Constitution (Seventh Amendment) Act"
+    ],
+    "ans": "B",
+    "exp": "The Act of 1966 created Haryana and the UT of Chandigarh."
+   },
+   {
+    "q": "Which statement is correct?",
+    "opts": [
+     "Chandigarh is the capital of Haryana only",
+     "Himachal got statehood in 1966",
+     "Chandigarh is a UT and common capital",
+     "Shah Commission recommended Punjabi Suba"
+    ],
+    "ans": "C",
+    "exp": "Chandigarh serves as the capital of both Punjab and Haryana while being a UT."
+   }
+  ],
+  "angles": [
+   "Evaluate the Punjab Reorganisation Act 1966 as a model of resolving language-based demands.",
+   "Inter-state water disputes: SYL and constitutional remedies."
+  ],
+  "examples": [
+   "SYL canal dispute, with a Supreme Court decree (2002, 2004, 2016 opinion).",
+   "Chandigarh Administration service rules extended to UT employees in 2022 triggered Punjab protests."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Punjab Reorganisation Act 1966 (overview)",
+    "u": "https://en.wikipedia.org/wiki/Punjab_Reorganisation_Act,_1966"
+   },
+   {
+    "t": "India Code: Act 31 of 1966",
+    "u": "https://indiacode.nic.in/handle/123456789/1645?locale=en"
+   }
+  ]
+ },
+ {
+  "id": "1101-cop26-panchamrit-2021",
+  "date": "2021-11-01",
+  "year": 2021,
+  "title": "India announces Panchamrit and 2070 net-zero at COP26 Glasgow",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "At the COP26 World Leaders Summit (Glasgow, 31 October to 13 November 2021) the Prime Minister announced five commitments (Panchamrit) including net-zero by 2070. These were formalised in India's updated NDC in August 2022 and the LT-LEDS in November 2022.",
+  "facts": [
+   "Panchamrit announced 1 November 2021: 500 GW non-fossil capacity, 50% energy from renewables, 1 billion tonne emission cut, 45% carbon intensity cut by 2030, and net-zero by 2070.",
+   "India launched the Green Grid Initiative-One Sun One World One Grid (with the UK) and LiFE (Lifestyle for Environment) at Glasgow.",
+   "Glasgow Climate Pact first referred to 'phasing down' unabated coal power; India pushed the wording from 'phase-out'.",
+   "Article 6 rules of the Paris Agreement (carbon markets) were finalised at Glasgow.",
+   "India's updated NDC (August 2022) committed to 45% emission-intensity cut from 2005 and 50% non-fossil installed capacity by 2030."
+  ],
+  "present": "Five years on, India tracks non-fossil capacity targets and prepares carbon market (CCTS) rollout; COP31 in Antalya (November 2026) takes forward the Glasgow-Paris cycle.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Climate change: India's NDCs and climate diplomacy",
+    "Renewable energy and international solar alliance"
+   ],
+   "psir": [
+    "India's foreign policy: climate and global commons"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "India's climate commitments under Paris Agreement and strengthening at COP26",
+    "kind": "direct",
+    "note": "Panchamrit and NDC update"
+   },
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Major outcomes of COP26; purpose of the Green Grid Initiative",
+    "kind": "direct",
+    "note": "Outcome and initiative recall"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Five proposals made by India at COP-26",
+    "kind": "direct",
+    "note": "Panchamrit enumeration"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "India's response to climate change, LT-LEDS",
+    "kind": "thematic",
+    "note": "LT-LEDS linkage to net-zero 2070"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Net-zero target year for India is 2070.",
+    "Panchamrit = five-point commitments announced at COP26.",
+    "Green Grid Initiative is also called One Sun One World One Grid."
+   ],
+   "traps": [
+    "The 500 GW target is non-fossil capacity by 2030, not renewable-only energy share.",
+    "Net-zero by 2070 is a target stated at COP26; the NDC covers 2030."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Equity: common but differentiated responsibilities and climate finance gaps.",
+    "Energy security versus coal dependence.",
+    "Domestic delivery: grid, storage, financing, carbon market."
+   ],
+   "way": [
+    "Push for finance, technology transfer and just transition in global talks.",
+    "Scale storage, transmission and domestic manufacturing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which was NOT part of India's Panchamrit announced at COP26?",
+    "opts": [
+     "500 GW non-fossil capacity by 2030",
+     "Net-zero by 2070",
+     "Net-zero by 2050",
+     "45% cut in carbon intensity by 2030"
+    ],
+    "ans": "C",
+    "exp": "India's target is 2070, not 2050."
+   },
+   {
+    "q": "Article 6 of the Paris Agreement deals with:",
+    "opts": [
+     "Climate finance",
+     "Carbon markets and cooperative approaches",
+     "Adaptation",
+     "Loss and damage"
+    ],
+    "ans": "B",
+    "exp": "Rules for Article 6 were completed at COP26."
+   }
+  ],
+  "angles": [
+   "Assess India's climate leadership after Glasgow.",
+   "Net-zero 2070: ambition or evasion?"
+  ],
+  "examples": [
+   "LiFE mission launched October 2022.",
+   "Non-fossil capacity crossed 50% of installed power capacity in 2025 (verify latest figure)."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "India's updated NDC (2022)",
+    "body": "UNFCCC submission, Aug 2022: 45% emission-intensity reduction from 2005 and 50% non-fossil capacity by 2030.",
+    "src": "https://unfccc.int"
+   }
+  ],
+  "src": [
+   {
+    "t": "UNFCCC COP26 Glasgow",
+    "u": "https://unfccc.int"
+   }
+  ]
+ },
+ {
+  "id": "1104-unesco-1946",
+  "date": "1946-11-04",
+  "year": 1946,
+  "title": "UNESCO Constitution enters into force",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "UNESCO's Constitution, adopted in London on 16 November 1945, entered into force on 4 November 1946 after 20 ratifications. It seeks peace through education, science and culture; India was an early member.",
+  "facts": [
+   "Constitution adopted at London conference, 16 November 1945.",
+   "Entered into force 4 November 1946 after ratification by 20 states; first General Conference in Paris, November-December 1946.",
+   "Headquarters is Paris; it runs the World Heritage Convention (1972) and Intangible Heritage Convention (2003).",
+   "The McBride Commission (1980) report 'Many Voices, One World' proposed a New World Information and Communication Order.",
+   "The US announced withdrawal from UNESCO in July 2025, effective end-2026 (announced 22 July 2025; the US stays a member until then)."
+  ],
+  "present": "UNESCO listings (World Heritage, intangible heritage, creative cities) regularly feature in Prelims; US withdrawal and funding issues affect its role.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PRELIMS",
+    "PSIR2"
+   ],
+   "micro": [
+    "International institutions",
+    "UNESCO heritage lists"
+   ],
+   "psir": [
+    "UN system and specialised agencies"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "UNESCO fighting for life: US withdrawal and accusations",
+    "kind": "direct",
+    "note": "Funding and politics at UNESCO"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "McBride Commission of UNESCO and India's position",
+    "kind": "direct",
+    "note": "NWICO debate"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "UNESCO World Heritage List properties (Shantiniketan, Hoysalas)",
+    "kind": "direct",
+    "note": "Heritage list recall"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UNESCO is headquartered in Paris.",
+    "World Heritage Convention was adopted in 1972.",
+    "Constitution entered into force on 4 November 1946."
+   ],
+   "traps": [
+    "World Heritage List is UNESCO's; the list of Ramsar sites is not.",
+    "Adoption (1945) differs from entry into force (1946)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Soft power and cultural diplomacy.",
+    "Funding dependence and politicisation.",
+    "India's seat and heritage nominations."
+   ],
+   "way": [
+    "Diversify funding and reform governance.",
+    "Align heritage nominations with site management plans."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNESCO Constitution came into force in:",
+    "opts": [
+     "1945",
+     "1946",
+     "1948",
+     "1951"
+    ],
+    "ans": "B",
+    "exp": "4 November 1946."
+   },
+   {
+    "q": "The McBride Commission relates to:",
+    "opts": [
+     "Education",
+     "Communication and information order",
+     "Heritage",
+     "Water"
+    ],
+    "ans": "B",
+    "exp": "It examined communication problems and proposed a NWICO."
+   }
+  ],
+  "angles": [
+   "Role of UNESCO in a multipolar world."
+  ],
+  "examples": [
+   "India has over 40 World Heritage sites, including the Moidams of Assam (2024)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNESCO history",
+    "u": "https://www.unesco.org/en/brief"
+   }
+  ]
+ },
+ {
+  "id": "1104-paris-agreement-2016",
+  "date": "2016-11-04",
+  "year": 2016,
+  "title": "Paris Agreement enters into force",
+  "cat": "Environment",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "Adopted at COP21 on 12 December 2015, the Paris Agreement entered into force on 4 November 2016, thirty days after 55 Parties representing 55% of emissions deposited instruments (threshold met 5 October 2016). India ratified on 2 October 2016.",
+  "facts": [
+   "Adopted 12 December 2015; opened for signature 22 April 2016.",
+   "Entry into force required 55 Parties and 55% global emissions; met 5 October 2016, in force 4 November 2016.",
+   "India ratified on 2 October 2016 (Gandhi Jayanti).",
+   "Goal: hold warming well below 2 degrees C, pursue 1.5 degrees C.",
+   "Nationally Determined Contributions are submitted every five years; global stocktake every five years."
+  ],
+  "present": "Tenth anniversary falls during COP31 (Antalya, 9-22 November 2026), where stocktake follow-up, finance and NDC ambition remain central.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Climate agreements",
+    "India's NDCs"
+   ],
+   "psir": [
+    "Global commons and environment"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "India's climate commitments under Paris Agreement",
+    "kind": "direct",
+    "note": "NDC and COP26 strengthening"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "US move to withdraw from Paris Agreement",
+    "kind": "direct",
+    "note": "Setback to consensus"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Article 6 of Paris Agreement",
+    "kind": "direct",
+    "note": "Carbon markets"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Agreement at UNFCCC meeting in Paris 2015",
+    "kind": "direct",
+    "note": "Statements on ratification"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Threshold: 55 Parties, 55% emissions.",
+    "Paris NDCs are nationally determined, not legally binding targets.",
+    "Article 6 covers market and non-market cooperation."
+   ],
+   "traps": [
+    "Kyoto Protocol had binding targets for Annex I; Paris has bottom-up NDCs.",
+    "Adopted 2015, signed 2016, in force 2016: distinguish."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Differentiation under CBDR-RC in Paris.",
+    "Gap between NDCs and the 1.5 degree pathway.",
+    "Finance: 100 billion dollar goal and NCQG."
+   ],
+   "way": [
+    "Raise NDC ambition with finance support.",
+    "Strengthen transparency framework."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Paris Agreement came into force on:",
+    "opts": [
+     "12 Dec 2015",
+     "22 Apr 2016",
+     "4 Nov 2016",
+     "1 Jan 2020"
+    ],
+    "ans": "C",
+    "exp": "After the 55/55 threshold."
+   },
+   {
+    "q": "NDCs under Paris are:",
+    "opts": [
+     "Binding quotas",
+     "Nationally determined",
+     "Imposed by UNFCCC",
+     "Only for developed countries"
+    ],
+    "ans": "B",
+    "exp": "Bottom-up, nationally determined."
+   }
+  ],
+  "angles": [
+   "A decade of Paris: assessment of achievements and gaps."
+  ],
+  "examples": [
+   "US withdrew (2017 announcement), rejoined 2021, and began a fresh withdrawal in 2025."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "US exit from Paris Agreement",
+    "body": "UN depositary notice: US withdrawal notified 27 Jan 2025, effective 27 Jan 2026.",
+    "src": "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "UN: Paris Agreement to enter into force on 4 November",
+    "u": "https://www.un.org/sustainabledevelopment/blog/2016/10/paris-climate-agreement-to-enter-into-force-on-4-november/"
+   }
+  ]
+ },
+ {
+  "id": "1105-suez-hungary-1956",
+  "date": "1956-11-05",
+  "year": 1956,
+  "title": "Suez Crisis and Soviet suppression of the Hungarian Revolution",
+  "cat": "IR",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "After Nasser nationalised the Suez Canal (26 July 1956), Israel attacked Egypt (29 October) and Britain and France landed at Port Said on 5 November. US and Soviet pressure forced a ceasefire. Simultaneously Soviet forces crushed the Hungarian uprising from 4 November.",
+  "facts": [
+   "Nasser nationalised the Suez Canal Company on 26 July 1956.",
+   "Israel invaded Sinai 29 October; Anglo-French forces landed 5 November; ceasefire 6-7 November.",
+   "UN Emergency Force (UNEF I) was created, a Pearson initiative, the first major UN peacekeeping force.",
+   "Soviet tanks entered Budapest on 4 November 1956 to remove Imre Nagy's government.",
+   "Suez ended British claims as a great power; India under Nehru condemned the invasion and was criticised for a muted response on Hungary."
+  ],
+  "present": "The Red Sea and Suez Canal disruption since 2023-24 revives debates on chokepoints and Indian trade; Middle East diplomacy continues.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Cold War events",
+    "Decolonisation and Suez Crisis",
+    "West Asia"
+   ],
+   "psir": [
+    "NAM, Cold War, India's foreign policy under Nehru"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "Events leading to Suez Crisis 1956 and its effect on Britain's world power image",
+    "kind": "direct",
+    "note": "Cause and consequences"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Suez Canal nationalised July 1956.",
+    "UNEF was created in 1956.",
+    "Hungarian Revolution began 23 October 1956."
+   ],
+   "traps": [
+    "Suez crisis (1956) differs from Six-Day War (1967) closure of the canal.",
+    "The Anglo-French landing was 5 November, not October."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decline of Britain and France; rise of US and USSR.",
+    "NAM voice: Nehru's role and criticism.",
+    "Precedent for UN peacekeeping."
+   ],
+   "way": [
+    "Study as a case of Cold War superpower leverage.",
+    "Link to modern chokepoint security."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Suez Crisis of 1956 resulted in the first:",
+    "opts": [
+     "UN peacekeeping force",
+     "NAM summit",
+     "SEATO meeting",
+     "Warsaw Pact"
+    ],
+    "ans": "A",
+    "exp": "UNEF I was deployed in 1956."
+   },
+   {
+    "q": "Who nationalised the Suez Canal?",
+    "opts": [
+     "Sadat",
+     "Nasser",
+     "Mubarak",
+     "Naguib"
+    ],
+    "ans": "B",
+    "exp": "Gamal Abdel Nasser, 26 July 1956."
+   }
+  ],
+  "angles": [
+   "Suez 1956 and its lessons for the end of empire."
+  ],
+  "examples": [
+   "Suez Canal handles about 12% of global trade."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Suez Crisis overview",
+    "u": "https://en.wikipedia.org/wiki/Suez_Crisis"
+   }
+  ]
+ },
+ {
+  "id": "1107-vande-mataram-150",
+  "date": "1875-11-07",
+  "year": 1875,
+  "title": "Vande Mataram: composed 1875; 150-year commemoration closes 7 November 2026",
+  "cat": "History",
+  "age": 151,
+  "label": "150th-year commemoration concludes",
+  "bg": "Bankim Chandra Chatterjee composed Vande Mataram on 7 November 1875; it appeared in Anandamath (1882). The Constituent Assembly accepted it as the national song on 24 January 1950. The Union government held a year-long commemoration from 7 November 2025 to 7 November 2026.",
+  "facts": [
+   "Composed 7 November 1875 (Akshaya Navami); published in Bangadarshan, later in Anandamath (1882).",
+   "Rabindranath Tagore sang it at the 1896 Congress session.",
+   "It was the slogan of the Swadeshi agitation after the 1905 Partition of Bengal.",
+   "Constituent Assembly adopted it as the national song on 24 January 1950, with equal honour to Jana Gana Mana.",
+   "Year-long commemoration launched by the PM on 7 Nov 2025; the final phase (Phase 4, closing week) ran 1-7 Nov 2026."
+  ],
+  "present": "The commemoration closed on 7 November 2026 after a closing week (1-7 Nov; e.g. Railways programme on 5 Nov). The debate over its full stanzas and religious sensitivities persists.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Nationalism and cultural symbols",
+    "Swadeshi movement"
+   ],
+   "psir": [
+    "Nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Composer of Vande Mataram",
+    "kind": "direct",
+    "note": "Bankim Chandra"
+   },
+   {
+    "y": 2006,
+    "paper": "PRELIMS",
+    "theme": "Anand Math and the Sannyasi revolt",
+    "kind": "direct",
+    "note": "Bengal revolt context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Written by Bankim Chandra Chatterjee; Anandamath published 1882.",
+    "National song status: 24 Jan 1950.",
+    "Tagore sang it at the 1896 Calcutta Congress."
+   ],
+   "traps": [
+    "National song is not in the Constitution, unlike the Article 51A mention of the national anthem.",
+    "Only first two stanzas were adopted by Congress in 1937."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of symbols in nationalism.",
+    "Controversy over religious imagery.",
+    "Cultural nationalism in the present."
+   ],
+   "way": [
+    "Respect for plural sensibilities.",
+    "Study symbols with historical context."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Vande Mataram first appeared in the novel:",
+    "opts": [
+     "Anandamath",
+     "Devi Chaudhurani",
+     "Kapalkundala",
+     "Gora"
+    ],
+    "ans": "A",
+    "exp": "Anandamath, 1882."
+   },
+   {
+    "q": "Vande Mataram was adopted as the national song on:",
+    "opts": [
+     "15 Aug 1947",
+     "26 Jan 1950",
+     "24 Jan 1950",
+     "26 Nov 1949"
+    ],
+    "ans": "C",
+    "exp": "Constituent Assembly's last day."
+   }
+  ],
+  "angles": [
+   "Symbols and nationalism in India's freedom movement."
+  ],
+  "examples": [
+   "Presented a commemorative stamp and coin in November 2025."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PMO: year-long commemoration of Vande Mataram",
+    "u": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-year-long-commemoration-of-150-years-of-the-national-song-vande-mataram/"
+   }
+  ]
+ },
+ {
+  "id": "1107-gandhi-noakhali-1946",
+  "date": "1946-11-07",
+  "year": 1946,
+  "title": "Gandhi reaches Noakhali after communal riots",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "After the Calcutta killings (Direct Action Day, 16 August 1946) violence spread to Noakhali and Tippera in East Bengal in October 1946. Gandhi went to Noakhali in early November 1946 and walked village to village for peace until early 1947.",
+  "facts": [
+   "Direct Action Day (16 August 1946) triggered the Great Calcutta Killings.",
+   "Noakhali and Tippera riots began in October 1946.",
+   "Gandhi arrived in Noakhali around 7 November 1946 and began a barefoot walking tour.",
+   "Cabinet Mission (1946) and the Interim Government (September 1946) were the political context.",
+   "Gandhi's stay was followed by Bihar visit in March 1947."
+  ],
+  "present": "Communal harmony and the role of non-violence are recurrent essay and ethics themes; East Bengal's history ties into Bangladesh relations.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Communalism and Partition",
+    "Gandhi's methods"
+   ],
+   "psir": [
+    "Gandhian thought"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS1",
+    "theme": "Religiosity versus communalism",
+    "kind": "thematic",
+    "note": "Communalism concept"
+   },
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Communalism and relative deprivation",
+    "kind": "thematic",
+    "note": "Causes of communalism"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Direct Action Day: 16 August 1946.",
+    "Interim Government: September 1946.",
+    "Cabinet Mission: 1946."
+   ],
+   "traps": [
+    "Noakhali (1946) is distinct from Calcutta killings.",
+    "Gandhi's Noakhali walk was a Padyatra, not satyagraha against the British."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Gandhi's personal diplomacy.",
+    "Limits of non-violence in mass violence.",
+    "State failure in protecting minorities."
+   ],
+   "way": [
+    "Community peace committees.",
+    "Early policing and communication."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Direct Action Day was observed on:",
+    "opts": [
+     "16 Aug 1946",
+     "15 Aug 1947",
+     "9 Aug 1942",
+     "12 Mar 1930"
+    ],
+    "ans": "A",
+    "exp": "Called by Muslim League."
+   },
+   {
+    "q": "Gandhi's 1946-47 peace mission was in:",
+    "opts": [
+     "Noakhali",
+     "Champaran",
+     "Bardoli",
+     "Kheda"
+    ],
+    "ans": "A",
+    "exp": "East Bengal."
+   }
+  ],
+  "angles": [
+   "Gandhi in Noakhali: moral politics in a time of violence."
+  ],
+  "examples": [
+   "Gandhi spent about four months in Noakhali villages (Srirampur base) in 1946-47."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Noakhali riots",
+    "u": "https://en.wikipedia.org/wiki/Noakhali_riots"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "0101-kashmir-unsc-1948",
+  "date": "1948-01-01",
+  "year": 1948,
+  "title": "India takes the Kashmir question to the UN Security Council",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "After tribal raiders and Pakistani irregulars entered Jammu and Kashmir in October 1947 and the Maharaja signed the Instrument of Accession, India complained to the UNSC on 1 January 1948 under Article 35 (Chapter VI). The UNSC created UNCIP on 20 January 1948 (Resolution 39).",
+  "facts": [
+   "India's complaint of 1 January 1948 invoked Article 35 of the UN Charter (Chapter VI, pacific settlement), not Chapter VII.",
+   "UNSC Resolution 39 (20 January 1948) set up the UN Commission for India and Pakistan (UNCIP). (Resolution 38 of 17 January 1948 preceded it.)",
+   "Resolution 47 (21 April 1948) enlarged UNCIP to five members and set out ceasefire, withdrawal and plebiscite steps.",
+   "A ceasefire came into effect on 1 January 1949 (from memory).",
+   "Karachi Agreement (27 July 1949) fixed the ceasefire line and UNMOGIP was set up (from memory).",
+   "Simla Agreement (1972) committed India and Pakistan to settle differences bilaterally and converted the ceasefire line into the Line of Control."
+  ],
+  "present": "India treats Kashmir as a bilateral matter after the Simla Agreement and the 2019 changes to Article 370, and rejects third-party mediation; Pakistan keeps raising UN resolutions. Hence the item matters for India's stand on UN reform, UNMOGIP and bilateralism.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Pakistan relations",
+    "UN Security Council: structure and India's claim",
+    "Integration of princely states"
+   ],
+   "psir": [
+    "India's foreign policy: relations with neighbours",
+    "UN and peacekeeping"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Whether Article 370 is really temporary",
+    "kind": "thematic",
+    "note": "Tests the constitutional status of J&K that follows from the 1947 accession"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Nature of J&K Legislative Assembly after the 2019 Reorganisation Act",
+    "kind": "thematic",
+    "note": "Present-day constitutional position"
+   },
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Impediments to India's permanent UNSC seat",
+    "kind": "thematic",
+    "note": "UNSC politics linked to the Kashmir episode"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Impediments in India's way to a permanent UNSC seat",
+    "kind": "thematic",
+    "note": "UN structure and Indian diplomacy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "India approached the UNSC on 1 January 1948 under Article 35, Chapter VI of the UN Charter.",
+    "UNCIP was created by UNSC Resolution 39 of 20 January 1948.",
+    "UNMOGIP monitors the ceasefire line in Jammu and Kashmir; India disputes its relevance after the Simla Agreement."
+   ],
+   "traps": [
+    "The complaint was under Chapter VI (Art 35), not Chapter VII; a Chapter VII reference would be wrong.",
+    "UNMOGIP (1949 Karachi Agreement) is different from UNCIP; Simla Agreement is 1972, not 1949."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why India internationalised the issue: Mountbatten's advice and Nehru's belief in UN processes; later seen as a strategic misjudgement by critics.",
+    "Resolutions called for Pakistani withdrawal first; the precondition was never met, so the plebiscite clause lapsed in India's view.",
+    "Present: Simla and Lahore frameworks, Article 370 changes of 2019, Indus Waters Treaty and cross-border terror shape the dispute."
+   ],
+   "way": [
+    "Keep bilateralism as the anchor while using multilateral platforms against cross-border terrorism.",
+    "Link Kashmir diplomacy to the wider UNSC reform argument rather than to old resolutions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India's 1948 complaint on Kashmir to the UN Security Council was made under which provision?",
+    "opts": [
+     "Article 35, Chapter VI",
+     "Article 39, Chapter VII",
+     "Article 51, Chapter VII",
+     "Article 99, Chapter XV"
+    ],
+    "ans": "A",
+    "exp": "India invoked Article 35 (Chapter VI), seeking pacific settlement, on 1 January 1948."
+   },
+   {
+    "q": "UNCIP was created by which UNSC Resolution?",
+    "opts": [
+     "Resolution 39",
+     "Resolution 47",
+     "Resolution 91",
+     "Resolution 242"
+    ],
+    "ans": "A",
+    "exp": "Resolution 39 of 20 January 1948 created UNCIP; Resolution 47 enlarged it."
+   }
+  ],
+  "angles": [
+   "Evaluate whether internationalising Kashmir in 1948 served India's interests.",
+   "Role of the UN in India-Pakistan disputes: from UNCIP to Simla bilateralism."
+  ],
+  "examples": [
+   "Simla Agreement 1972 as the bilateral framework.",
+   "UNMOGIP, one of the oldest UN peacekeeping missions, still present in the region."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNSC Resolution 47 (UN Digital Library)",
+    "u": "https://digitallibrary.un.org/record/111955/files/S_RES_47%281948%29-EN.pdf"
+   },
+   {
+    "t": "UN Security Council Resolution 39 (1948)",
+    "u": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_39"
+   },
+   {
+    "t": "UNMOGIP",
+    "u": "https://unmogip.unmissions.org/"
+   }
+  ]
+ },
+ {
+  "id": "0104-burma-independence-1948",
+  "date": "1948-01-04",
+  "year": 1948,
+  "title": "Burma becomes independent",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Burma gained independence from Britain on 4 January 1948 under the Burma Independence Act 1947, after Aung San's Panglong Agreement and his assassination in July 1947. It chose to stay outside the Commonwealth. Later military rule renamed it Myanmar in 1989.",
+  "facts": [
+   "Independence came on 4 January 1948 (about 4:20 am; Burma Independence Act passed 10 December 1947); U Nu became first Prime Minister and Sao Shwe Thaik first President.",
+   "Aung San, leader of the independence struggle, was assassinated on 19 July 1947 (from memory).",
+   "The Panglong Agreement (February 1947) promised autonomy to Shan, Kachin and Chin areas, a root of later ethnic conflict (from memory).",
+   "Burma never joined the Commonwealth, unlike India, Pakistan and Ceylon; it followed non-alignment (from memory).",
+   "General Ne Win took power in 1962; the military seized power again on 1 February 2021 (from memory)."
+  ],
+  "present": "Myanmar sits on India's north-east border with the Kaladan multimodal project, the Free Movement Regime debate, refugees in Mizoram and Manipur, and the junta-run phased elections of December 2025 to January 2026 (outcome not verified).",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Decolonisation in Asia",
+    "India's neighbourhood policy: Myanmar",
+    "Act East and north-east connectivity"
+   ],
+   "psir": [
+    "India and its neighbours",
+    "Comparative politics: military rule"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Regime change and political crisis in Myanmar and regional security",
+    "kind": "thematic",
+    "note": "Myanmar's instability linked to post-1948 ethnic and military politics"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Scrapping the Free Movement Regime with Myanmar",
+    "kind": "thematic",
+    "note": "Border and ethnic effects on the north-east"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Ethnic conflicts and cross-border migration along India-Myanmar border",
+    "kind": "thematic",
+    "note": "Border dynamics"
+   },
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "Internal security threats along the Myanmar, Bangladesh and Pakistan borders",
+    "kind": "thematic",
+    "note": "Security consequences of the border"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Burma became independent on 4 January 1948 and did not join the Commonwealth.",
+    "The country was renamed Myanmar in 1989 by the military government.",
+    "Panglong Agreement (1947) was signed by Aung San with Shan, Kachin and Chin leaders."
+   ],
+   "traps": [
+    "Aung San was assassinated before independence (July 1947); he was not the first PM, U Nu was.",
+    "Burma was separated from British India in 1937, not at independence in 1948."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial legacy: ethnic federal promises unmet after Panglong, driving decades of insurgency.",
+    "Military dominance since 1962 and the democratic interlude (2011-2021) ended by the 2021 coup.",
+    "India's interests: security of the north-east, Kaladan and trilateral highway, China's influence and refugee flows."
+   ],
+   "way": [
+    "Engage both the junta and ethnic and democratic forces while protecting border communities.",
+    "Push connectivity projects with security safeguards and ASEAN-led diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Burma became independent from Britain on",
+    "opts": [
+     "15 August 1947",
+     "4 January 1948",
+     "4 February 1948",
+     "26 January 1950"
+    ],
+    "ans": "B",
+    "exp": "Burma became independent on 4 January 1948 and remained outside the Commonwealth."
+   },
+   {
+    "q": "The Panglong Agreement of 1947 concerned",
+    "opts": [
+     "Autonomy for frontier ethnic areas in Burma",
+     "Partition of Bengal",
+     "Dividing Indo-China",
+     "Malayan Union"
+    ],
+    "ans": "A",
+    "exp": "Aung San and frontier leaders agreed on autonomy for Shan, Kachin and Chin areas."
+   }
+  ],
+  "angles": [
+   "Colonial legacy and ethnic politics in Myanmar and implications for India's north-east.",
+   "Assess India's Myanmar policy: strategic engagement versus democratic values."
+  ],
+  "examples": [
+   "Kaladan Multi-Modal Transit Transport Project.",
+   "Free Movement Regime scrapped by India with fencing proposals for the Myanmar border (PSIR2 2024 context)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Independence Day (Myanmar)",
+    "u": "https://en.wikipedia.org/wiki/Independence_Day_(Myanmar)"
+   },
+   {
+    "t": "Myanmar history overview",
+    "u": "https://en.wikipedia.org/wiki/History_of_Myanmar"
+   },
+   {
+    "t": "MEA India-Myanmar relations",
+    "u": "https://www.mea.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "0112-vivekananda-1863",
+  "date": "1863-01-12",
+  "year": 1863,
+  "title": "Birth of Swami Vivekananda; National Youth Day",
+  "cat": "Personality",
+  "age": 165,
+  "label": "165th birth anniversary",
+  "bg": "Narendranath Datta was born in Calcutta on 12 January 1863, became the disciple of Ramakrishna, represented Hinduism at the Parliament of the World's Religions in Chicago (11 September 1893) and founded the Ramakrishna Mission in 1897. India marks his birthday as National Youth Day.",
+  "facts": [
+   "Born 12 January 1863 in Calcutta; died 4 July 1902 at Belur Math.",
+   "Addressed the Parliament of the World's Religions in Chicago on 11 September 1893. (date from memory)",
+   "Founded the Ramakrishna Mission on 1 May 1897; Belur Math became its headquarters. (from memory; sources agree on 1 May 1897)",
+   "National Youth Day has been observed on 12 January since 1985 (declared in 1984).",
+   "Preached practical Vedanta, service to the poor (daridra narayana) and man-making education."
+  ],
+  "present": "His ideas of service, character and universal religion feature in youth-skill debates, Viksit Bharat narratives and GS4 quotations; his birth anniversary is observed every January as National Youth Day.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Socio-religious reform movements",
+    "Ethics: thinkers and their ideas",
+    "Education and values"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS4",
+    "theme": "Quote on strength of society lying in morality of its people",
+    "kind": "direct",
+    "note": "Vivekananda quote tested for ethical meaning"
+   },
+   {
+    "y": 2024,
+    "paper": "GS4",
+    "theme": "Learn everything good from others but absorb it in your own way",
+    "kind": "direct",
+    "note": "Cultural assimilation and identity"
+   },
+   {
+    "y": 2023,
+    "paper": "GS4",
+    "theme": "Quote on hatred coming back and love completing the circle",
+    "kind": "direct",
+    "note": "Moral reciprocity"
+   },
+   {
+    "y": 2021,
+    "paper": "GS4",
+    "theme": "Quotation on perseverance through difficulties",
+    "kind": "direct",
+    "note": "Perseverance as a value"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "National Youth Day is on 12 January, Vivekananda's birthday.",
+    "Ramakrishna Mission was founded in 1897; its headquarters are at Belur Math.",
+    "He spoke at the Parliament of the World's Religions, Chicago, in 1893."
+   ],
+   "traps": [
+    "Ramakrishna Mission (Vivekananda, 1897) is different from Ramakrishna Math; the Parmahansa Mandali was not his creation (CAPF 2020 trap).",
+    "Arya Samaj (Dayananda, 1875) and Brahmo Samaj (Roy, 1828) are not Vivekananda's bodies."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Neo-Vedanta: reconciled spiritual tradition with social service and modern science.",
+    "Nationalism: gave cultural confidence to the Indian renaissance; influenced Gandhi, Bose and Aurobindo.",
+    "Criticism and debate: limits on caste and gender reform language versus his emphasis on uplift of the masses."
+   ],
+   "way": [
+    "Use his idea of service-based ethics in GS4 case answers on compassion and duty.",
+    "Quote with context rather than as slogan; link to youth and education policy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Ramakrishna Mission was founded by",
+    "opts": [
+     "Ramakrishna Paramahamsa",
+     "Swami Vivekananda",
+     "Dayananda Saraswati",
+     "Keshab Chandra Sen"
+    ],
+    "ans": "B",
+    "exp": "Vivekananda founded the Mission on 1 May 1897 in memory of his guru."
+   },
+   {
+    "q": "National Youth Day in India is observed on",
+    "opts": [
+     "12 January",
+     "23 January",
+     "26 January",
+     "15 August"
+    ],
+    "ans": "A",
+    "exp": "It marks Vivekananda's birth anniversary, 12 January."
+   }
+  ],
+  "angles": [
+   "How relevant is Vivekananda's idea of man-making education today?",
+   "Vivekananda and the Indian renaissance: spiritual nationalism."
+  ],
+  "examples": [
+   "Chicago address of 1893: 'Sisters and Brothers of America'.",
+   "Swachhta, service and volunteering programmes built around National Youth Day."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Ramakrishna Mission",
+    "u": "https://rkmm.org/"
+   },
+   {
+    "t": "Ministry of Youth Affairs and Sports",
+    "u": "https://yas.nic.in/"
+   }
+  ]
+ },
+ {
+  "id": "0130-gandhi-assassination-1948",
+  "date": "1948-01-30",
+  "year": 1948,
+  "title": "Assassination of Mahatma Gandhi (Martyrs' Day)",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Gandhi was shot dead at Birla House, New Delhi, on 30 January 1948 by Nathuram Godse, ten days after a bomb attempt by Madanlal Pahwa. He had fasted from 13 to 18 January for communal harmony; the Rs 55 crore due to Pakistan was released during it.",
+  "facts": [
+   "Killed on 30 January 1948 at Birla House; the shooter was Nathuram Godse.",
+   "A bomb exploded at Birla House on 20 January 1948 (Madanlal Pahwa).",
+   "Last fast ran 13-18 January 1948, mainly for communal harmony; the Government decided during it to release the Rs 55 crore due to Pakistan (historians debate the fast's motive).",
+   "Godse and Narayan Apte were hanged on 15 November 1949 at Ambala (Wikipedia; other sources differ).",
+   "Kapur Commission (set up 21 November 1966, inquiry completed 1969) examined the conspiracy; the RSS was banned on 4 February 1948 and the ban lifted on 11 July 1949 (sources differ on 11 or 12 July)."
+  ],
+  "present": "Martyrs' Day is observed on 30 January; debates on communal harmony, hate speech and Gandhian values recur in the constitutional and ethics syllabus.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "ESSAY",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Gandhi in post-independence India",
+    "Communal harmony and partition aftermath",
+    "Ethics: Gandhian values"
+   ],
+   "psir": [
+    "Gandhi: Swaraj, nonviolence, trusteeship"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Significance of Gandhi's thoughts in present times",
+    "kind": "thematic",
+    "note": "Gandhian relevance"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Significance of Gandhian movements lay in the masses they mobilized",
+    "kind": "thematic",
+    "note": "Gandhi mass mobilisation"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR1",
+    "theme": "Gandhi's concept of Swaraj",
+    "kind": "thematic",
+    "note": "Gandhian thought"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "How different would Indian independence have been without Gandhi",
+    "kind": "thematic",
+    "note": "Gandhi role in freedom struggle"
+   },
+   {
+    "y": 2023,
+    "paper": "GS4",
+    "theme": "Gandhi quote: simplest acts of kindness more powerful than a thousand heads bowing in prayer",
+    "kind": "thematic",
+    "note": "Gandhi quotes recur in GS4"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Gandhi was assassinated on 30 January 1948 at Birla House, Delhi.",
+    "Martyrs' Day (Shaheed Diwas) is observed on 30 January.",
+    "Kapur Commission inquired into the assassination conspiracy (1966-69)."
+   ],
+   "traps": [
+    "Madanlal Pahwa's bomb attempt was on 20 January, ten days earlier.",
+    "Godse was executed in November 1949, not 1948."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Communal violence after Partition and Gandhi's moral intervention.",
+    "State response: ban on RSS, strengthening of intelligence and law and order.",
+    "Legacy: nonviolence, trusteeship and communal harmony versus contemporary polarisation."
+   ],
+   "way": [
+    "Apply Gandhian ethics to public service dilemmas (means and ends).",
+    "Strengthen constitutional morality and hate-speech enforcement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mahatma Gandhi's last fast in January 1948 was undertaken mainly for",
+    "opts": [
+     "Communal harmony",
+     "Swadeshi",
+     "Salt tax repeal",
+     "Untouchability law"
+    ],
+    "ans": "A",
+    "exp": "He fasted from 13 to 18 January 1948 for peace in Delhi and communal harmony."
+   },
+   {
+    "q": "Which Commission examined the conspiracy behind Gandhi's assassination?",
+    "opts": [
+     "Kapur Commission",
+     "Hunter Commission",
+     "Nanavati Commission",
+     "Shah Commission"
+    ],
+    "ans": "A",
+    "exp": "Justice Kapur Commission (1966-69) reviewed the conspiracy."
+   }
+  ],
+  "angles": [
+   "Gandhian ethics as a guide for public servants.",
+   "How relevant is Gandhi's idea of communal harmony in a plural India?"
+  ],
+  "examples": [
+   "Nehru's radio address: 'the light has gone out of our lives'.",
+   "Gandhi's Calcutta fast of 1947 restored peace in Bengal."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Assassination of Mahatma Gandhi",
+    "u": "https://en.wikipedia.org/wiki/Assassination_of_Mahatma_Gandhi"
+   },
+   {
+    "t": "Gandhi last fast (Tribune)",
+    "u": "https://www.tribuneindia.com/news/anniversary/mahatma-gandhis-last-fast-a-stand-for-communal-harmony"
+   }
+  ]
+ },
+ {
+  "id": "0126-republic-day-1950",
+  "date": "1950-01-26",
+  "year": 1950,
+  "title": "Constitution comes into force; Republic Day 2028 (79th)",
+  "cat": "Polity",
+  "age": 78,
+  "label": "78 years (79th Republic Day, scheduled)",
+  "bg": "The Constitution, adopted on 26 November 1949, came into force on 26 January 1950, the date chosen to recall Purna Swaraj Day of 1930. Dr Rajendra Prasad took oath as first President. The 2028 Republic Day parade will be the 79th; the chief guest is not yet announced; counting 1950 as the first, 2026 was the 77th.",
+  "facts": [
+   "Adopted 26 November 1949; certain articles (citizenship, elections, provisional Parliament) came into force immediately.",
+   "Commenced 26 January 1950; Rajendra Prasad was sworn in as President. (from memory)",
+   "Original Constitution: 395 Articles, 22 Parts and 8 Schedules. (from memory)",
+   "Purna Swaraj Day was observed on 26 January 1930 after the Lahore Congress resolution of December 1929. (from memory)",
+   "75 years of the Constitution were celebrated in 2024-25 as 'Samvidhan Gaurav'."
+  ],
+  "present": "Republic Day 2028 is the 79th; debates on federalism, delimitation, One Nation One Election and the basic structure keep the constitutional text in news. Chief guest of 2028: scheduled, not announced (scheduled; not confirmed).",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Making of the Constitution",
+    "Basic structure and amendments",
+    "Constitutional morality"
+   ],
+   "psir": [
+    "Indian Government and Politics: Constitution"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Constitutional morality and judicial independence versus accountability",
+    "kind": "thematic",
+    "note": "Core constitutional value"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Constituent Assembly completed drafting in three years",
+    "kind": "direct",
+    "note": "Making of the Constitution"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Objective Resolution of the Constituent Assembly",
+    "kind": "direct",
+    "note": "Foundational document"
+   },
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Judiciary and the basic structure doctrine",
+    "kind": "thematic",
+    "note": "Evolution since 1950"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Constitution came into force on 26 January 1950; adopted on 26 November 1949.",
+    "Original text: 395 Articles, 22 Parts, 8 Schedules.",
+    "Constitution Day (Samvidhan Divas) is 26 November."
+   ],
+   "traps": [
+    "26 November is Constitution Day (adoption); 26 January is Republic Day (commencement).",
+    "Some provisions (Arts 5-9, 60, 324 etc.) came into force on 26 November 1949 itself."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why 26 January: Purna Swaraj symbolism.",
+    "Constitution as a living document: amendments, judicial review, basic structure.",
+    "Stress points: federalism, Governor, delimitation and electoral reform."
+   ],
+   "way": [
+    "Rely on constitutional morality and cooperative federalism.",
+    "Revisit contested provisions through deliberation, not unilateral change."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Constitution of India came into force on",
+    "opts": [
+     "26 November 1949",
+     "26 January 1950",
+     "15 August 1947",
+     "30 January 1948"
+    ],
+    "ans": "B",
+    "exp": "Commencement on 26 January 1950; adoption on 26 November 1949."
+   },
+   {
+    "q": "Why was 26 January chosen as the date of commencement?",
+    "opts": [
+     "Anniversary of Purna Swaraj Day 1930",
+     "Date of Quit India",
+     "Gandhi's birthday",
+     "Date of Cabinet Mission"
+    ],
+    "ans": "A",
+    "exp": "It commemorated Purna Swaraj Day of 26 January 1930."
+   }
+  ],
+  "angles": [
+   "Evaluate the Constitution as a living document 78 years on.",
+   "Federal balance and the Governor's role."
+  ],
+  "examples": [
+   "Kesavananda Bharati (1973) basic structure.",
+   "Republic Day parade at Kartavya Path."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Constitution of India (Legislative Department)",
+    "u": "https://legislative.gov.in/constitution-of-india/"
+   }
+  ]
+ },
+ {
+  "id": "0125-eci-1950",
+  "date": "1950-01-25",
+  "year": 1950,
+  "title": "Election Commission of India established; National Voters' Day",
+  "cat": "Polity",
+  "age": 78,
+  "label": "78 years; National Voters' Day 2028",
+  "bg": "The Election Commission was established on 25 January 1950 under Article 324, a day before the Republic. Sukumar Sen was the first Chief Election Commissioner. National Voters' Day has been observed on 25 January since 2011. In 2023 the Supreme Court and Parliament changed the appointment method.",
+  "facts": [
+   "ECI came into being on 25 January 1950 under Article 324; Sukumar Sen was the first CEC.",
+   "National Voters' Day has been observed on 25 January since 2011.",
+   "The Commission became multi-member in October 1993 (CEC plus two ECs) (from memory).",
+   "Anoop Baranwal v UoI (March 2023) directed a selection committee of PM, Leader of Opposition and CJI until Parliament legislates.",
+   "The CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act 2023 (December 2023) replaced the CJI in the selection panel with a Union Cabinet Minister nominated by the PM; it is under challenge in the Supreme Court (outcome of reported December 2026 hearings not verified)."
+  ],
+  "present": "ECI's Special Intensive Revision of electoral rolls (Bihar 2025, then nationwide phases) and disputes over appointment and independence keep the Commission in focus; National Voters' Day 2028 falls on 25 January (18th edition).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Election Commission: powers, functions, independence",
+    "Electoral reforms",
+    "Model Code of Conduct"
+   ],
+   "psir": [
+    "Electoral process, ECI and reforms"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Right to vote and ECI's position in electoral roll revision",
+    "kind": "thematic",
+    "note": "SIR and franchise"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Procedure for appointment of CEC and Election Commissioners",
+    "kind": "direct",
+    "note": "Appointment debate: Baranwal and 2023 Act"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "ECI role and evolution of Model Code of Conduct",
+    "kind": "thematic",
+    "note": "ECI powers"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "Success of electoral democracy attributed to status of ECI",
+    "kind": "direct",
+    "note": "ECI status"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "EVM controversy and ECI challenges",
+    "kind": "thematic",
+    "note": "ECI credibility"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "ECI is a five-member body (statement, UPSC CSE 2017)",
+    "kind": "thematic",
+    "note": "ECI composition"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "ECI is a constitutional body under Article 324.",
+    "National Voters' Day is 25 January (since 2011).",
+    "Sukumar Sen was the first Chief Election Commissioner."
+   ],
+   "traps": [
+    "ECI conducts elections to Parliament, State Legislatures, President and Vice-President, not panchayat or municipal polls (State Election Commissions do).",
+    "Removal of CEC is on the Supreme Court judge pattern; ECs are removed only on CEC's recommendation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Independence: appointment method, tenure, removal protection.",
+    "Integrity of rolls: SIR versus exclusion fears; role of Aadhaar and documents.",
+    "Model Code of Conduct and enforcement powers."
+   ],
+   "way": [
+    "Statutory MCC and transparent appointment process.",
+    "Publish SIR criteria and appeals so that no eligible citizen is excluded."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Article provides for the Election Commission?",
+    "opts": [
+     "Article 280",
+     "Article 315",
+     "Article 324",
+     "Article 356"
+    ],
+    "ans": "C",
+    "exp": "Article 324 vests superintendence, direction and control of elections in the ECI."
+   },
+   {
+    "q": "National Voters' Day is observed on",
+    "opts": [
+     "25 January",
+     "26 January",
+     "23 January",
+     "15 January"
+    ],
+    "ans": "A",
+    "exp": "25 January, the ECI foundation day, since 2011."
+   }
+  ],
+  "angles": [
+   "Do recent changes weaken or strengthen ECI's independence?",
+   "Special Intensive Revision: voter inclusion versus integrity."
+  ],
+  "examples": [
+   "Anoop Baranwal judgment 2023.",
+   "Bihar SIR 2025."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Election Commission of India",
+    "u": "https://eci.gov.in/"
+   },
+   {
+    "t": "PIB: ECI constituted 25 January 1950",
+    "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026124767401.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0101-treaty-of-rome-1958",
+  "date": "1958-01-01",
+  "year": 1958,
+  "title": "Treaties of Rome enter into force (EEC and Euratom)",
+  "cat": "IR",
+  "age": 70,
+  "label": "70th (Platinum) anniversary",
+  "bg": "The Treaty establishing the European Economic Community, signed by Belgium, France, Italy, Luxembourg, Netherlands and West Germany on 25 March 1957, entered into force on 1 January 1958 along with Euratom. It created a customs union and common market, the root of today's European Union.",
+  "facts": [
+   "Treaty of Rome signed 25 March 1957; EEC and Euratom treaties in force 1 January 1958 (CVCE, European Parliament).",
+   "Six founders: Belgium, France, Italy, Luxembourg, Netherlands, West Germany.",
+   "The Maastricht Treaty (signed 1992) created the European Union, in force 1 November 1993 (from memory).",
+   "The Lisbon Treaty came into force on 1 December 2009. (from memory)",
+   "The UK left the EU on 31 January 2020, leaving 27 members. (from memory)"
+  ],
+  "present": "India and the EU concluded FTA negotiations on 27 January 2026 at the 16th India-EU Summit; signature, EU Parliament consent and Indian ratification follow, so 2028 is a follow-up year (status to be checked).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Regional groupings: EU",
+    "India-EU relations",
+    "Post-war European integration"
+   ],
+   "psir": [
+    "Regional organisations: EU"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "Mother of all deals: Indo-EU trade and new Security and Defence partnership",
+    "kind": "direct",
+    "note": "India-EU FTA concluded Jan 2026"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of EU as influential regional organisation",
+    "kind": "thematic",
+    "note": "EEC to EU"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "EU as most successful regional integration experiment",
+    "kind": "thematic",
+    "note": "Integration successes and challenges"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit and regionalisation",
+    "kind": "thematic",
+    "note": "EU integration limits"
+   },
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Statements on the European Union (earlier European Community; Maastricht) (UPSC CSE 1999)",
+    "kind": "thematic",
+    "note": "EU evolution tested"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Treaty of Rome was signed in 1957 and entered into force on 1 January 1958.",
+    "EU as an entity was created by the Maastricht Treaty (1992; in force 1993).",
+    "Euro notes and coins were launched in 2002."
+   ],
+   "traps": [
+    "Treaty of Rome (1957) is not the Maastricht Treaty (1992).",
+    "The European Coal and Steel Community (1951, Treaty of Paris) predates the EEC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Functionalism and neo-functionalism: integration through economic cooperation.",
+    "Supranationalism versus sovereignty: Brexit and populism.",
+    "India-EU: FTA, CBAM, security and defence partnership."
+   ],
+   "way": [
+    "Conclude India-EU FTA ratification with CBAM and standards safeguards.",
+    "Use EU as a technology and investment partner for strategic autonomy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Treaty of Rome establishing the EEC entered into force in",
+    "opts": [
+     "1951",
+     "1958",
+     "1973",
+     "1993"
+    ],
+    "ans": "B",
+    "exp": "Signed in 1957; in force on 1 January 1958."
+   },
+   {
+    "q": "The European Union as such was created by the",
+    "opts": [
+     "Maastricht Treaty",
+     "Treaty of Paris",
+     "Treaty of Rome",
+     "Schengen Agreement"
+    ],
+    "ans": "A",
+    "exp": "Maastricht (in force 1993) created the EU."
+   }
+  ],
+  "angles": [
+   "Does the EU's trajectory validate or challenge regional integration theory?",
+   "India-EU FTA: opportunity or constraint?"
+  ],
+  "examples": [
+   "Schengen area.",
+   "India-EU FTA concluded 27 January 2026."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "India-EU FTA conclusion",
+    "body": "Negotiations concluded 27 January 2026 at the 16th India-EU Summit in New Delhi (PIB); 13 agreements signed incl. a security and defence partnership. Coverage figures differ by source (PIB: over 99% of Indian exports by value get preferential access; Business Standard: 93% duty-free). Entry into force needs signature of final text, EP consent and Indian ratification; 2028 status not known.",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219065"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB: India-EU FTA",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219065"
+   },
+   {
+    "t": "European Union history",
+    "u": "https://european-union.europa.eu/principles-countries-history/history-eu_en"
+   }
+  ]
+ },
+ {
+  "id": "0101-gatt-1948",
+  "date": "1948-01-01",
+  "year": 1948,
+  "title": "GATT applied provisionally from 1 January 1948",
+  "cat": "Economy",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The General Agreement on Tariffs and Trade was signed by 23 nations in Geneva on 30 October 1947 and applied provisionally from 1 January 1948. It governed multilateral trade rules until the WTO took over on 1 January 1995.",
+  "facts": [
+   "Signed by 23 nations in Geneva on 30 October 1947 (WTO).",
+   "Applied provisionally from 1 January 1948 through the Protocol of Provisional Application (WTO).",
+   "India was an original contracting party (from memory).",
+   "The Uruguay Round (1986-94) created the WTO (from memory).",
+   "The WTO came into being on 1 January 1995 and GATT 1947 was superseded (WTO)."
+  ],
+  "present": "Tariff wars, the paralysed WTO Appellate Body and reciprocal-tariff threats make the GATT-WTO rules a live GS2 and PSIR theme; India's agriculture subsidy and food-security stands are tested in WTO talks.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS3"
+   ],
+   "micro": [
+    "International trade institutions",
+    "WTO and India"
+   ],
+   "psir": [
+    "India's economic diplomacy",
+    "IR institutions"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Return of trade barriers has diminished the spirit of GATT; decline of WTO",
+    "kind": "direct",
+    "note": "GATT spirit tested"
+   },
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Mandate of WTO and how binding its decisions are",
+    "kind": "thematic",
+    "note": "WTO"
+   },
+   {
+    "y": 1996,
+    "paper": "PRELIMS",
+    "theme": "Aims behind setting up of WTO (UPSC CSE 1996)",
+    "kind": "thematic",
+    "note": "WTO origins"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "GATT was provisionally applied from 1 January 1948; it was never a full organisation.",
+    "WTO started on 1 January 1995, replacing GATT.",
+    "GATT worked through reciprocal tariff cuts and MFN treatment."
+   ],
+   "traps": [
+    "GATT was signed in 1947 but applied from 1948.",
+    "GATT was an agreement, WTO is an organisation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Shift from agreement to rule-based organisation with dispute settlement.",
+    "Developing-country concerns on agriculture, TRIPS and special and differential treatment.",
+    "US unilateralism and the Appellate Body crisis."
+   ],
+   "way": [
+    "Reform of dispute settlement and decision-making.",
+    "India to build coalitions on food security and fisheries."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "GATT was applied provisionally from",
+    "opts": [
+     "1 January 1948",
+     "30 October 1947",
+     "1 January 1995",
+     "15 April 1994"
+    ],
+    "ans": "A",
+    "exp": "GATT was signed on 30 October 1947 and applied provisionally from 1 January 1948."
+   },
+   {
+    "q": "The WTO replaced GATT in",
+    "opts": [
+     "1980",
+     "1995",
+     "2001",
+     "2005"
+    ],
+    "ans": "B",
+    "exp": "WTO came into being on 1 January 1995."
+   }
+  ],
+  "angles": [
+   "Trace the journey from GATT to WTO and evaluate its relevance for developing countries."
+  ],
+  "examples": [
+   "Uruguay Round and the WTO Agreement on Agriculture.",
+   "US-China tariff war."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "WTO: GATT 1947 text",
+    "u": "https://www.wto.org/English/Docs_E/legal_e/gatt47_e.pdf"
+   },
+   {
+    "t": "WTO: Provisional application protocol",
+    "u": "https://www.wto.org/English/res_e/booksp_e/gatt_ai_e/prov_appl_gen_agree_e.pdf"
+   }
+  ]
+ }
+]

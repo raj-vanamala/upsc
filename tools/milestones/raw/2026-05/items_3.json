@@ -1,0 +1,700 @@
+[
+ {
+  "id": "0521-montenegro-referendum-2006",
+  "date": "2006-05-21",
+  "year": 2006,
+  "title": "Montenegro votes for independence from Serbia and Montenegro",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 21 May 2006 Montenegrins voted in a referendum with a 55 percent threshold; about 55.5 percent chose independence, ending the State Union of Serbia and Montenegro. Independence was declared on 3 June 2006 and it joined the UN that month.",
+  "facts": [
+   "Referendum held 21 May 2006 under EU-brokered rules requiring 55 percent yes. (Referendum date and threshold: from memory.)",
+   "Independence declared 3 June 2006; UN membership followed on 28 June 2006.",
+   "Montenegro joined NATO on 5 June 2017.",
+   "EU candidate since 2010; accession talks opened in 2012.",
+   "By November 2026 Montenegro had opened all 33 chapters and provisionally closed most of them (reported counts vary between 18 and 27 of 33 across sources); accession targeted around 2028 but may slip (PISM, Aug 2026)."
+  ],
+  "present": "Montenegro is the frontrunner in EU enlargement; chapter closures in 2026 test the EU's Western Balkans strategy against Russian and Chinese influence.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "EU enlargement and Western Balkans",
+    "Self-determination and secession"
+   ],
+   "psir": [
+    "Comparative politics; IR: regionalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of the European Union as an influential regional organisation",
+    "kind": "thematic",
+    "note": "Enlargement as EU success"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Montenegro capital: Podgorica; currency: euro (unilaterally adopted).",
+    "Montenegro is a NATO member since 2017 but not yet an EU member.",
+    "EU accession negotiations are organised in chapters of the acquis."
+   ],
+   "traps": [
+    "Montenegro uses the euro without being in the eurozone.",
+    "Provisional closure of chapters is not final until the whole agreement is signed."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Self-determination with high thresholds as a peaceful model.",
+    "EU enlargement as geopolitical tool.",
+    "Balkan stability and external actors."
+   ],
+   "way": [
+    "Tie enlargement to rule-of-law reform.",
+    "Offer credible timelines to avoid enlargement fatigue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Montenegro joined NATO in",
+    "opts": [
+     "2004",
+     "2009",
+     "2017",
+     "2020"
+    ],
+    "ans": "C",
+    "exp": "5 June 2017."
+   },
+   {
+    "q": "The Montenegro referendum of 2006 required a minimum of",
+    "opts": [
+     "50 percent",
+     "55 percent",
+     "60 percent",
+     "66 percent"
+    ],
+    "ans": "B",
+    "exp": "EU-brokered 55 percent threshold."
+   }
+  ],
+  "angles": [
+   "Self-determination by referendum: Montenegro 2006 vs Kosovo 2008.",
+   "EU enlargement in Western Balkans."
+  ],
+  "examples": [
+   "Kosovo 2008 declaration versus Montenegro's agreed referendum.",
+   "North Macedonia and Albania in EU talks."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Montenegro EU accession progress 2026",
+    "body": "25 of 33 chapters provisionally closed by 19 Nov 2026; treaty signing expected 2027, accession around 2028 per reports.",
+    "src": "https://europeanwesternbalkans.com/2026/11/19/montenegro-closes-two-more-chapters-with-eu-reaches-18-out-of-33-2/"
+   }
+  ],
+  "src": [
+   {
+    "t": "European Western Balkans: chapters closed",
+    "u": "https://europeanwesternbalkans.com/2026/11/19/montenegro-closes-two-more-chapters-with-eu-reaches-18-out-of-33-2/"
+   },
+   {
+    "t": "Council: EU and Montenegro close chapters (July 2026)",
+    "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/07/14/enlargement-eu-and-montenegro-close-accession-negotiations-on-competition-policy-and-customs-union/"
+   }
+  ]
+ },
+ {
+  "id": "0524-eritrea-1991",
+  "date": "1991-05-24",
+  "year": 1991,
+  "title": "Eritrean rebels capture Asmara; path to independence",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "After the Derg regime collapsed, the Eritrean People's Liberation Front took Asmara on 24 May 1991. A UN-observed referendum in April 1993 voted for independence, formally celebrated on 24 May 1993, leaving Ethiopia landlocked. Tension over Assab has revived in 2026.",
+  "facts": [
+   "EPLF entered Asmara on 24 May 1991 as Mengistu's government fell.",
+   "Referendum of 23-25 April 1993 (about 99.8 percent for independence); formal independence 24 May 1993.",
+   "Eritrea joined the UN on 28 May 1993.",
+   "Ethiopia-Eritrea war of 1998-2000 ended with the Algiers Agreement; the 2002 boundary commission awarded Badme to Eritrea.",
+   "Joint Declaration of July 2018 ended the state of war; Ethiopia's PM Abiy won the Nobel Peace Prize in 2019. (Nobel 2019 and 2018 declaration: from memory.)"
+  ],
+  "present": "Ethiopia-Eritrea tension over Red Sea access and the port of Assab persisted through 2026: Ethiopia wrote in February 2026 demanding Eritrean troop withdrawal, which Eritrea called false; analysts warn of war, but no open interstate fighting was found in sources checked.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation and state formation in Africa",
+    "Horn of Africa and Red Sea security"
+   ],
+   "psir": [
+    "Contemporary world: conflicts in Africa"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Amhara region in Ethiopia (regions in the news)",
+    "kind": "thematic",
+    "note": "Ethiopian conflicts"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Tigray conflict and Ethiopia",
+    "kind": "thematic",
+    "note": "Regional conflicts"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Eritrea gained independence in 1993 after a referendum.",
+    "Assab and Massawa are Eritrea's main ports.",
+    "Red Sea trade passes the Bab-el-Mandeb strait near Eritrea and Djibouti."
+   ],
+   "traps": [
+    "Eritrea is on the Red Sea, Ethiopia is landlocked since 1993.",
+    "Tigray war settlement (Pretoria, November 2022) is distinct from the 2018 Ethiopia-Eritrea peace."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Landlocked state's access to the sea.",
+    "Great-power rivalry in the Red Sea.",
+    "India's maritime and diaspora interests."
+   ],
+   "way": [
+    "Dialogue on port-access arrangements under African Union mediation.",
+    "Multilateral naval cooperation for shipping safety."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Eritrea became independent from Ethiopia after a referendum in",
+    "opts": [
+     "1991",
+     "1993",
+     "1998",
+     "2000"
+    ],
+    "ans": "B",
+    "exp": "Referendum April 1993."
+   },
+   {
+    "q": "The Abiy-Isaias peace declaration was signed in",
+    "opts": [
+     "2016",
+     "2018",
+     "2020",
+     "2022"
+    ],
+    "ans": "B",
+    "exp": "July 2018."
+   }
+  ],
+  "angles": [
+   "Landlocked states and sea access: the Assab question.",
+   "Red Sea security and India's trade."
+  ],
+  "examples": [
+   "Houthi attacks and Bab-el-Mandeb shipping.",
+   "India's anti-piracy deployments in Gulf of Aden."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Daily News Egypt: Ethiopia-Eritrea tensions",
+    "u": "https://africa.dailynewsegypt.com/ethiopia-eritrea-tensions-explained/"
+   },
+   {
+    "t": "Modern Diplomacy: Assab border war",
+    "u": "https://moderndiplomacy.eu/2026/12/15/ethiopia-eritrea-border-war-assab-red-sea-explained/"
+   }
+  ]
+ },
+ {
+  "id": "0531-south-africa-republic-1961",
+  "date": "1961-05-31",
+  "year": 1961,
+  "title": "South Africa becomes a republic and leaves the Commonwealth",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "After a whites-only referendum in October 1960, South Africa became a republic on 31 May 1961 under PM Verwoerd. Following Commonwealth criticism of apartheid (including from India) it withdrew its membership application and rejoined only in 1994.",
+  "facts": [
+   "Referendum of 5 October 1960 among white voters approved a republic with about 52 percent.",
+   "Republic took effect on 31 May 1961 (Verwoerd, PM, had withdrawn the Commonwealth application on 15 March 1961); South Africa rejoined the Commonwealth on 1 June 1994.",
+   "Sharpeville shooting occurred on 21 March 1960 before the referendum.",
+   "India broke trade relations with South Africa in 1946 and raised apartheid at the UN. (From memory.)",
+   "South Africa held the G20 presidency in 2025 (from memory)."
+  ],
+  "present": "Sixty-five years on, South Africa is a BRICS and IBSA partner; apartheid history shapes Global South solidarity and India-South Africa ties.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation and apartheid",
+    "India and Commonwealth",
+    "IBSA and BRICS"
+   ],
+   "psir": [
+    "Contemporary world: Africa; India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India's foreign policy objectives through IBSA",
+    "kind": "thematic",
+    "note": "India-South Africa partnership"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "BRICS as counterweight for the Global South",
+    "kind": "thematic",
+    "note": "South Africa as BRICS member"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "Commonwealth has no charter or constitution",
+    "kind": "thematic",
+    "note": "Commonwealth membership background"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "IBSA: India, Brazil, South Africa (2003 Brasilia Declaration).",
+    "South Africa joined BRICS in 2010.",
+    "India was an early opponent of apartheid at the UN."
+   ],
+   "traps": [
+    "Apartheid was legal from 1948; 1994 elections ended it.",
+    "Commonwealth readmission was 1994, not at the 1994 Mandela election date alone."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Apartheid, sanctions and decolonisation.",
+    "India's moral leadership.",
+    "Commonwealth norms on human rights."
+   ],
+   "way": [
+    "Use IBSA/BRICS to promote Global South priorities.",
+    "Deepen trade and energy ties with Africa."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "South Africa became a republic in",
+    "opts": [
+     "1948",
+     "1961",
+     "1976",
+     "1994"
+    ],
+    "ans": "B",
+    "exp": "31 May 1961."
+   },
+   {
+    "q": "IBSA includes India, Brazil and",
+    "opts": [
+     "Saudi Arabia",
+     "South Africa",
+     "Singapore",
+     "Sri Lanka"
+    ],
+    "ans": "B",
+    "exp": "IBSA Dialogue Forum."
+   }
+  ],
+  "angles": [
+   "India and apartheid: from the UN to IBSA.",
+   "Commonwealth and human rights norms."
+  ],
+  "examples": [
+   "Gandhi's Satyagraha origins in South Africa (1893-1914).",
+   "UN General Assembly anti-apartheid resolutions."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Apartheid (overview)",
+    "u": "https://en.wikipedia.org/wiki/Apartheid"
+   }
+  ]
+ },
+ {
+  "id": "0516-sykes-picot-1916",
+  "date": "1916-05-16",
+  "year": 1916,
+  "title": "Sykes-Picot Agreement concluded",
+  "cat": "IR",
+  "age": 110,
+  "label": "110th anniversary",
+  "bg": "Britain (Mark Sykes) and France (Georges-Picot), with Russian assent, secretly divided Ottoman Arab provinces into zones of control and influence through exchanged notes concluded on 16 May 1916. It conflicted with promises to Arabs and shaped Mandate borders.",
+  "facts": [
+   "Terms set out in a letter of 16 May 1916 from Sir Edward Grey to French ambassador Paul Cambon, with Russian assent; negotiated by Mark Sykes and Francois Georges-Picot (initialled 3 Jan 1916).",
+   "It allotted a French zone (Lebanon coast, Syria) and British zone (south Mesopotamia, Haifa) and an international zone in Palestine.",
+   "Bolsheviks published the secret treaty on 23 November 1917.",
+   "Balfour Declaration followed on 2 November 1917. (From memory.)",
+   "San Remo Conference (1920) allotted League of Nations Mandates; modern borders came from this, not from Sykes-Picot alone. (From memory.)"
+  ],
+  "present": "The 110th year is cited in debates on West Asia borders, Syria, Lebanon and Israel; commentators in 2026 point to renewed calls to redraw the map.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War I settlements",
+    "West Asia",
+    "Mandate system"
+   ],
+   "psir": [
+    "IR: West Asia; Contemporary world"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "India's relations with Israel",
+    "kind": "thematic",
+    "note": "West Asia context"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli relations and Palestinian statehood",
+    "kind": "thematic",
+    "note": "Palestine question origin"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Energy security and India's Middle East influence",
+    "kind": "thematic",
+    "note": "West Asia stability"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Sykes-Picot 1916 is a secret Anglo-French agreement.",
+    "Balfour Declaration 1917 promised a national home for Jews in Palestine.",
+    "Hussein-McMahon correspondence (1915-16) promised Arab independence."
+   ],
+   "traps": [
+    "Sykes-Picot did not create the final modern borders; the Mandates (San Remo 1920) did.",
+    "Treaty of Sevres (1920) was replaced by Lausanne (1923)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial arbitrary borders and ethnic fragmentation.",
+    "Mandate system versus self-determination.",
+    "Legacy in Syria, Iraq, Palestine."
+   ],
+   "way": [
+    "Prioritise inclusive governance rather than border redrawing.",
+    "Support UN-led settlement and regional diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Sykes-Picot Agreement was between",
+    "opts": [
+     "Britain and Russia",
+     "Britain and France",
+     "France and Germany",
+     "Britain and the US"
+    ],
+    "ans": "B",
+    "exp": "With Russia's assent."
+   },
+   {
+    "q": "The secret agreement was exposed by",
+    "opts": [
+     "Ottomans",
+     "Bolsheviks",
+     "League of Nations",
+     "Zionists"
+    ],
+    "ans": "B",
+    "exp": "Published in November 1917."
+   }
+  ],
+  "angles": [
+   "Colonial borders and conflict in West Asia.",
+   "Arbitrary borders as a source of instability in Africa and Asia."
+  ],
+  "examples": [
+   "Iraq-Syria border erased by ISIS in 2014 as a symbol.",
+   "Partition of India 1947 as a parallel colonial boundary legacy."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Kashmir Vision: 110 years after Sykes-Picot",
+    "u": "https://kashmirvision.in/2026/12/03/110-years-after-sykes-picot-why-west-asias-borders-survive-on-paper-but-not-on-the-ground/"
+   },
+   {
+    "t": "National Archives blog on Sykes-Picot",
+    "u": "https://blog.nationalarchives.gov.uk/dividing-bears-skin-bear-still-alive-1916-sykes-picot-agreement/"
+   }
+  ]
+ },
+ {
+  "id": "0525-kennedy-moon-1961",
+  "date": "1961-05-25",
+  "year": 1961,
+  "title": "Kennedy commits US to a Moon landing; Artemis II completes lunar flyby in 2026",
+  "cat": "S&T",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "On 25 May 1961 President Kennedy told Congress the US should land a man on the Moon and return him safely before the decade ended. Alan Shepard had flown on 5 May 1961. In April 2026 Artemis II carried four astronauts around the Moon.",
+  "facts": [
+   "Gagarin became the first human in space on 12 April 1961; Shepard's suborbital flight was 5 May 1961.",
+   "Kennedy's Special Message to Congress on Urgent National Needs, 25 May 1961, sought $531 million immediately and up to $9 billion more over five years; Shepard's suborbital flight was 5 May 1961.",
+   "Apollo 11 landed humans on the Moon on 20 July 1969.",
+   "Artemis II launched on 1 April 2026 and splashed down on 10 April 2026 in the Pacific off San Diego with four crew (Wiseman, Glover, Koch, Hansen).",
+   "Artemis II set a human distance record of about 252,756 miles (406,771 km) from Earth on 6 April 2026, beating Apollo 13; first crewed lunar mission in over 50 years."
+  ],
+  "present": "The Artemis programme, India's Gaganyaan plans and China's lunar and Mars missions define the new space race and space governance.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology: human spaceflight",
+    "Space diplomacy and Outer Space Treaty"
+   ],
+   "psir": [
+    "IR: space governance"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "Manned space missions: why India has not ventured and the plan",
+    "kind": "thematic",
+    "note": "Human spaceflight rationale"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Chandrayaan-3 task and countries that achieved it",
+    "kind": "thematic",
+    "note": "Lunar soft landing"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Axiom-4, SpaDeX, Gaganyaan microgravity research",
+    "kind": "thematic",
+    "note": "Human spaceflight programme"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Outer Space Treaty 1967 bans national appropriation of celestial bodies.",
+    "India signed the Artemis Accords in 2023.",
+    "Chandrayaan-3 landed near the lunar south pole region on 23 August 2023 (National Space Day)."
+   ],
+   "traps": [
+    "Artemis II was a crewed flyby, not a landing.",
+    "Gagarin's orbital flight preceded Shepard's suborbital flight."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Space race as geopolitics and technology spillover.",
+    "Commercial participation and norms.",
+    "India's human spaceflight and station plans."
+   ],
+   "way": [
+    "Develop a space law and norms diplomacy.",
+    "Strengthen private space sector via IN-SPACe."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Artemis II crew performed a",
+    "opts": [
+     "Lunar landing",
+     "Lunar flyby",
+     "Mars flyby",
+     "Space station docking"
+    ],
+    "ans": "B",
+    "exp": "Crewed lunar flyby, April 2026."
+   },
+   {
+    "q": "First human in space was",
+    "opts": [
+     "Alan Shepard",
+     "Yuri Gagarin",
+     "Neil Armstrong",
+     "Rakesh Sharma"
+    ],
+    "ans": "B",
+    "exp": "12 April 1961."
+   }
+  ],
+  "angles": [
+   "Moon race 2.0: Artemis, China's lunar plan and India's ambitions.",
+   "Space governance and the Outer Space Treaty."
+  ],
+  "examples": [
+   "Artemis Accords membership.",
+   "Gaganyaan human spaceflight preparations."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Scripps: Artemis II splashdown",
+    "u": "https://www.scrippsnews.com/science-and-tech/space/artemis-ii-crew-set-for-splashdown-after-historic-moon-mission"
+   },
+   {
+    "t": "NASA: Artemis II crew eclipses record",
+    "u": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight"
+   },
+   {
+    "t": "NASA: decision to go to the Moon",
+    "u": "https://www.nasa.gov/history/the-decision-to-go-to-the-moon"
+   }
+  ]
+ },
+ {
+  "id": "0514-zhurong-mars-2021",
+  "date": "2021-05-14",
+  "year": 2021,
+  "title": "China's Zhurong rover lands on Mars; Tianwen-2 samples an asteroid in 2026",
+  "cat": "S&T",
+  "age": 5,
+  "label": "5th anniversary",
+  "unverified": true,
+  "bg": "Tianwen-1 landed the Zhurong rover in Utopia Planitia around 14-15 May 2021 (date depends on time zone), making China the second country to land and operate a rover on Mars. Tianwen-2 later targeted asteroid Kamo'oalewa, and Tianwen-3 plans Mars sample return.",
+  "facts": [
+   "Tianwen-1 was launched in July 2020 (from memory) and entered Mars orbit on 10 February 2021.",
+   "Zhurong landed in Utopia Planitia on 14 May 2021 (23:18 UTC; 15 May Beijing time).",
+   "Tianwen-2 launched on 28 May 2025 UTC (from memory) to sample asteroid Kamo'oalewa.",
+   "Tianwen-2 touched down and collected sample material on 5 December 2026 (Planetary Society, Daily Galaxy); departure from the asteroid is expected in April 2027 with capsule return around November 2027.",
+   "Tianwen-3 Mars sample return targets a launch around 2028 (return around 2031 from memory)."
+  ],
+  "present": "China's deep-space missions contrast with India's Mangalyaan and planned Mars Lander mission, and with NASA's cancelled Mars sample return funding.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space missions and planetary exploration",
+    "India's space programme"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Mangalyaan/Mars Orbiter Mission statements",
+    "kind": "thematic",
+    "note": "India as Mars-orbiting country"
+   },
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "India's unmanned missions Chandrayaan and MOM",
+    "kind": "thematic",
+    "note": "Planetary missions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mars Orbiter Mission (2013-14) made India first to reach Mars orbit in first attempt.",
+    "Zhurong is named after a Chinese fire god.",
+    "Tianwen means questions to heaven."
+   ],
+   "traps": [
+    "Zhurong is a rover; Tianwen-1 is the mission with an orbiter, lander and rover.",
+    "China is second to operate a rover on Mars, after the US."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Space competition in Asia.",
+    "Deep-space capability and technology.",
+    "Cooperation norms."
+   ],
+   "way": [
+    "Prioritise India's Mars lander and sample missions.",
+    "Pursue international partnerships."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Zhurong rover belongs to which country's Mars mission?",
+    "opts": [
+     "India",
+     "China",
+     "UAE",
+     "Japan"
+    ],
+    "ans": "B",
+    "exp": "Tianwen-1."
+   },
+   {
+    "q": "India's Mars Orbiter Mission was launched in",
+    "opts": [
+     "2008",
+     "2013",
+     "2019",
+     "2023"
+    ],
+    "ans": "B",
+    "exp": "November 2013."
+   }
+  ],
+  "angles": [
+   "Asia's deep-space race: China, India, Japan, UAE.",
+   "Mars missions and scientific diplomacy."
+  ],
+  "examples": [
+   "UAE Hope orbiter (2021) as another Mars arrival.",
+   "NASA's Mars Sample Return left unfunded in January 2026."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Planetary Society: Tianwen-2 asteroid samples",
+    "u": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+   },
+   {
+    "t": "NSF: China roundup Sept 2026",
+    "u": "https://www.nasaspaceflight.com/2026/09/china-roundup-202609/"
+   }
+  ]
+ }
+]

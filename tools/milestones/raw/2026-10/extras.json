@@ -1,0 +1,200 @@
+{
+ "month": "2026-10",
+ "coverage": "high",
+ "note": "30 items. Dates and facts rechecked on the web in an accuracy pass (Dec 2026); items rest on search sources, with leftover memory-only details tagged \"from memory\" in the text. Oct 2026 current events added (RBI repo hike, CBD COP17, Nobel Peace, Cabinet resolution).",
+ "idx": {
+  "GS1": [
+   "1021-jana-sangh-1951",
+   "1014-ambedkar-conversion-1956",
+   "1001-simla-deputation-1906",
+   "1026-league-interim-govt-1946",
+   "1023-hungary-1956",
+   "1029-suez-1956",
+   "1006-gang-of-four-1976",
+   "1025-axis-1936",
+   "1026-dv-act-2006"
+  ],
+  "GS2": [
+   "1021-jana-sangh-1951",
+   "1025-first-election-1951",
+   "1014-ambedkar-conversion-1956",
+   "1026-dv-act-2006",
+   "1029-suez-1956",
+   "1001-nuremberg-1946",
+   "1025-unga-2758-1971",
+   "1030-madrid-conference-1991",
+   "1020-gaddafi-2011",
+   "1007-afghan-war-2001",
+   "1009-nk-test-2006",
+   "1006-sadat-1981",
+   "1011-reykjavik-1986",
+   "1023-paris-cambodia-1991",
+   "1015-brics-goa-2016",
+   "1007-modi-25-years-2001",
+   "1009-nobel-peace-2026"
+  ],
+  "GS3": [
+   "1002-paris-ratification-2016",
+   "1021-vaccination-100cr-2021",
+   "1017-calder-hall-1956",
+   "1030-tsar-bomba-1961",
+   "1015-kigali-2016",
+   "1004-madrid-protocol-1991",
+   "1007-rbi-repo-hike-2026",
+   "1019-cbd-cop17-2026"
+  ],
+  "GS4": [
+   "1014-ambedkar-conversion-1956",
+   "1026-dv-act-2006",
+   "1001-nuremberg-1946"
+  ],
+  "ESSAY": [
+   "1014-ambedkar-conversion-1956",
+   "1025-first-election-1951",
+   "1002-paris-ratification-2016",
+   "1011-reykjavik-1986",
+   "1007-modi-25-years-2001"
+  ],
+  "PSIR": [
+   "1021-jana-sangh-1951",
+   "1025-first-election-1951",
+   "1014-ambedkar-conversion-1956",
+   "1001-simla-deputation-1906",
+   "1026-league-interim-govt-1946",
+   "1023-hungary-1956",
+   "1029-suez-1956",
+   "1025-unga-2758-1971",
+   "1006-gang-of-four-1976",
+   "1011-reykjavik-1986",
+   "1030-madrid-conference-1991",
+   "1020-gaddafi-2011",
+   "1030-tsar-bomba-1961",
+   "1009-nk-test-2006",
+   "1007-afghan-war-2001",
+   "1025-axis-1936",
+   "1006-sadat-1981",
+   "1001-nuremberg-1946",
+   "1023-paris-cambodia-1991",
+   "1015-brics-goa-2016",
+   "1009-nobel-peace-2026"
+  ],
+  "PRELIMS": [
+   "1021-jana-sangh-1951",
+   "1025-first-election-1951",
+   "1014-ambedkar-conversion-1956",
+   "1026-league-interim-govt-1946",
+   "1002-paris-ratification-2016",
+   "1015-kigali-2016",
+   "1004-madrid-protocol-1991",
+   "1030-tsar-bomba-1961",
+   "1019-cbd-cop17-2026",
+   "1007-rbi-repo-hike-2026"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Supreme Court of India",
+   "year": 2026,
+   "title": "SIR judgment (27 May 2026, reported)",
+   "findings": "ECI has Article 324 power for Special Intensive Revision and may scrutinise citizenship during roll revision; deleted names over doubtful citizenship to be forwarded to Union.",
+   "status": "Phase III final rolls due by 23 Dec 2026 (reported)",
+   "src": "https://www.livelaw.in/top-stories/supreme-court-upholds-election-commissions-power-to-conduct-sir-of-electoral-rolls-535850"
+  },
+  {
+   "body": "Joint Parliamentary Committee",
+   "year": 2026,
+   "title": "One Nation One Election (129th Amendment Bill)",
+   "findings": "JPC has visited ten states and held 25 Delhi meetings; report unlikely before Winter Session; deadline extensions conflict across reports.",
+   "status": "Pending with JPC as of December 2026",
+   "src": "https://www.bozokmedia.com/en/national/2026/12/05/one-nation-one-election-report-unlikely-before-winter-session-466102/"
+  },
+  {
+   "body": "Registrar General and Census Commissioner",
+   "year": 2026,
+   "title": "Census 2027",
+   "findings": "Phase I houselisting largely done; Phase II with caste enumeration began 16 Nov 2026 self-enumeration in first states; reference date 1 March 2027 for rest of India (unofficial trackers).",
+   "status": "Verify on PIB/Census notices",
+   "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026425856601.pdf"
+  },
+  {
+   "body": "CBD Secretariat",
+   "year": 2026,
+   "title": "CBD COP17 Yerevan (19-31 Oct 2026)",
+   "findings": "First global review of Kunming-Montreal GBF: on course for one of 23 targets; Yerevan Pathway adopted; Cali Fund nearly empty; about USD 2 bn new pledges (secondary).",
+   "status": "COP18 follow-up",
+   "src": "https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Jana Sangh founded 21 Oct 1951 by S.P. Mookerjee; first general election polling began 25 Oct 1951.",
+   "Ambedkar converted 14 Oct 1956 at Nagpur.",
+   "Paris ratified by India 2 Oct 2016; in force 4 Nov 2016; net zero 2070.",
+   "Kigali Amendment adopted 15 Oct 2016; India freeze 2028.",
+   "UNGA 2758: 25 Oct 1971 seated PRC.",
+   "Madrid Protocol signed 4 Oct 1991, in force 1998.",
+   "RBI raised repo to 5.50% in Oct 2026 (first hike since Feb 2023).",
+   "Axis: Ciano-Neurath protocol 23 Oct 1936; named by Mussolini 1 Nov 1936."
+  ],
+  "traps": [
+   "PTBT 1963 is not CTBT 1996.",
+   "Simla Deputation (Oct 1906) preceded the League (Dec 1906).",
+   "Calder Hall was first commercial-scale, not first grid-connected plant."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Electoral integrity and roll revision",
+   "qs": [
+    "Is SIR consistent with universal adult franchise? Discuss.",
+    "Evaluate One Nation One Election."
+   ]
+  },
+  {
+   "theme": "Climate and ozone treaties",
+   "qs": [
+    "Assess India's NDC 3.0.",
+    "Kigali versus Paris: compare."
+   ]
+  },
+  {
+   "theme": "Cold War crises of 1956",
+   "qs": [
+    "Compare Suez and Hungary 1956 for the Cold War order."
+   ]
+  },
+  {
+   "theme": "Arms control collapse",
+   "qs": [
+    "After New START, can India shape nuclear norms?"
+   ]
+  }
+ ],
+ "essay": [
+  "Democracy is more than elections.",
+  "Conversion as protest: dignity and equality.",
+  "The commons: Antarctica, ozone and climate."
+ ],
+ "top": [
+  {
+   "id": "1025-first-election-1951",
+   "why": "ECI, SIR and ONOE are live GS2/PSIR themes"
+  },
+  {
+   "id": "1002-paris-ratification-2016",
+   "why": "NDC 3.0 plus recurring GS3 climate PYQs"
+  },
+  {
+   "id": "1029-suez-1956",
+   "why": "Direct PYQ 2014 plus 2026 Suez revenue"
+  },
+  {
+   "id": "1007-afghan-war-2001",
+   "why": "Repeated PSIR2 Afghanistan PYQs"
+  },
+  {
+   "id": "1014-ambedkar-conversion-1956",
+   "why": "Platinum anniversary; Ambedkar recurs"
+  }
+ ]
+}

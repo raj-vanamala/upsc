@@ -1,0 +1,702 @@
+[
+ {
+  "id": "0424-panchayati-raj-1993",
+  "date": "1993-04-24",
+  "year": 1993,
+  "title": "73rd Constitutional Amendment comes into force; Panchayati Raj Day",
+  "cat": "Polity",
+  "age": 34,
+  "label": "34 years (annual observance)",
+  "bg": "The 73rd Constitutional Amendment Act, 1992 came into force on 24 April 1993 and gave panchayats constitutional status. 24 April is observed as National Panchayati Raj Day.",
+  "facts": [
+   "Constitution (73rd Amendment) Act 1992 took effect on 24 April 1993; it added Part IX (Articles 243-243O) and the Eleventh Schedule.",
+   "Provides three-tier panchayats, five-yearly elections, State Election Commissions and State Finance Commissions.",
+   "Reserves one-third of seats for women; many States have raised this to 50 per cent (from memory).",
+   "The Eleventh Schedule lists 29 subjects.",
+   "National Panchayati Raj Day is observed on 24 April."
+  ],
+  "present": "Devolution of functions, funds and functionaries remains the central reform challenge.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Local self-government",
+    "73rd Amendment"
+   ],
+   "psir": [
+    "Indian Government and Politics: decentralisation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Unique features of the 73rd Amendment and women's empowerment",
+    "kind": "direct",
+    "note": "73rd Amendment"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "73rd and 74th amendments and women's empowerment",
+    "kind": "direct",
+    "note": "Women in panchayats"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "PRIs strengthened democratic decentralisation despite limits",
+    "kind": "direct",
+    "note": "PRI performance"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Importance of the Panchayat system as local government",
+    "kind": "direct",
+    "note": "Panchayat finance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "73rd Amendment in force 24 April 1993.",
+    "Part IX and Eleventh Schedule.",
+    "Three-tier structure with State Finance Commissions."
+   ],
+   "traps": [
+    "73rd concerns panchayats; the 74th concerns municipalities.",
+    "Panchayati Raj Day is 24 April, not 2 October."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "The 3Fs: functions, funds, functionaries.",
+    "Women's reservation versus proxy leadership.",
+    "PESA and Scheduled Areas."
+   ],
+   "way": [
+    "Strengthen State Finance Commissions.",
+    "Empower Gram Sabhas."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Eleventh Schedule contains:",
+    "opts": [
+     "18 subjects",
+     "29 subjects",
+     "12 subjects",
+     "7 subjects"
+    ],
+    "ans": "B",
+    "exp": "29 subjects for panchayats."
+   },
+   {
+    "q": "The 74th Amendment relates to:",
+    "opts": [
+     "Panchayats",
+     "Municipalities",
+     "GST",
+     "Anti-defection"
+    ],
+    "ans": "B",
+    "exp": "Part IXA."
+   }
+  ],
+  "angles": [
+   "Assess three decades of Panchayati Raj."
+  ],
+  "examples": [
+   "SVAMITVA scheme for property cards.",
+   "Kerala's People's Plan Campaign."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 73rd Amendment",
+    "u": "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India"
+   }
+  ]
+ },
+ {
+  "id": "0429-cwc-1997",
+  "date": "1997-04-29",
+  "year": 1997,
+  "title": "Chemical Weapons Convention enters into force; OPCW established",
+  "cat": "IR",
+  "age": 30,
+  "label": "30 years",
+  "bg": "The Chemical Weapons Convention (CWC) entered into force on 29 April 1997, 180 days after the 65th ratification. The Organisation for the Prohibition of Chemical Weapons (OPCW) was established in The Hague.",
+  "facts": [
+   "In force on 29 April 1997, 180 days after Hungary deposited the 65th ratification.",
+   "OPCW was set up in The Hague on the same date.",
+   "193 states are parties; Israel has signed but not ratified; Egypt, North Korea and South Sudan have neither signed nor acceded.",
+   "165 states had signed before entry into force.",
+   "OPCW received the Nobel Peace Prize in 2013."
+  ],
+  "present": "Chemical weapons use in Syria and poisoning incidents keep the CWC's verification and attribution under scrutiny.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "WMD regimes",
+    "Arms control"
+   ],
+   "psir": [
+    "IR: disarmament"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2011,
+    "paper": "PRE",
+    "theme": "Australia Group and Wassenaar Arrangement",
+    "kind": "thematic",
+    "note": "Export-control regimes"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Obstacles to disarmament",
+    "kind": "thematic",
+    "note": "Arms control"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Regional conflicts jeopardise progress on disarmament",
+    "kind": "thematic",
+    "note": "Disarmament"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "CWC in force 29 April 1997.",
+    "OPCW in The Hague.",
+    "OPCW Nobel Peace Prize 2013."
+   ],
+   "traps": [
+    "CWC has OPCW verification; BWC does not.",
+    "The CWC was signed in 1993; it entered into force in 1997."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Verification and challenge inspections.",
+    "Non-signatories.",
+    "Dual-use chemicals."
+   ],
+   "way": [
+    "Strengthen attribution mechanisms.",
+    "Universalise membership."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "OPCW is headquartered at:",
+    "opts": [
+     "Geneva",
+     "The Hague",
+     "Vienna",
+     "New York"
+    ],
+    "ans": "B",
+    "exp": "The Hague."
+   },
+   {
+    "q": "CWC entered into force in:",
+    "opts": [
+     "1993",
+     "1997",
+     "2001",
+     "2013"
+    ],
+    "ans": "B",
+    "exp": "29 April 1997."
+   }
+  ],
+  "angles": [
+   "Is the CWC the model for arms control?"
+  ],
+  "examples": [
+   "Syria's declared stockpile destruction 2013-14.",
+   "OPCW Nobel Peace Prize 2013."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "CWC fact sheet",
+    "body": "Arms Control Association: CWC entered into force 29 April 1997; 193 parties per NTI.",
+    "src": "https://www.armscontrol.org/factsheets/chemical-weapons-convention-cwc-glance-0"
+   }
+  ],
+  "src": [
+   {
+    "t": "Arms Control Association: CWC at a glance",
+    "u": "https://www.armscontrol.org/factsheets/chemical-weapons-convention-cwc-glance-0"
+   },
+   {
+    "t": "ICRC: CWC enters into force",
+    "u": "https://icrc.org/en/doc/resources/documents/article/other/57jnja.htm"
+   },
+   {
+    "t": "OPCW: eight years of implementation",
+    "u": "https://opcw.org/media-centre/news/2005/05/chemical-weapons-ban-eight-years-implementation"
+   },
+   {
+    "t": "Wikipedia: Chemical Weapons Convention",
+    "u": "https://en.wikipedia.org/wiki/Chemical_Weapons_Convention"
+   }
+  ]
+ },
+ {
+  "id": "0429-untouchability-1947",
+  "date": "1947-04-29",
+  "year": 1947,
+  "title": "Constituent Assembly takes up untouchability in Fundamental Rights",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80 years",
+  "bg": "On 29 April 1947 the Constituent Assembly took up the Advisory Committee report on Fundamental Rights, including the clause abolishing untouchability (from memory; the debate volume for that date exists but the clause was not re-read). The final Article 17 was adopted on 29 November 1948.",
+  "facts": [
+   "The Constituent Assembly debated on 29 April 1947 (CAD Vol. III); that the untouchability clause was adopted that day is from memory, unverified.",
+   "Article 17 abolishes untouchability and forbids its practice in any form.",
+   "Article 17 adoption on 29 November 1948 is from memory.",
+   "The Protection of Civil Rights Act, 1955 (originally the Untouchability (Offences) Act) and the SC/ST (Prevention of Atrocities) Act, 1989 give effect to it (from memory)."
+  ],
+  "present": "Caste atrocity data and discussions on caste census keep Article 17 relevant.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Fundamental Rights",
+    "Article 17",
+    "Social justice"
+   ],
+   "psir": [
+    "Indian Government and Politics: social justice"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PRE",
+    "theme": "All India Anti-Untouchability League",
+    "kind": "thematic",
+    "note": "Gandhi and untouchability"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 17 abolishes untouchability.",
+    "Article 17 adopted 29 November 1948.",
+    "PCR Act 1955 implements it."
+   ],
+   "traps": [
+    "Article 17 binds private individuals as well as the State.",
+    "The Untouchability (Offences) Act 1955 was later renamed the Protection of Civil Rights Act."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal abolition versus social practice.",
+    "Atrocities and data.",
+    "Reservation and dignity."
+   ],
+   "way": [
+    "Effective implementation of the atrocities law.",
+    "Social awareness."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 17 deals with:",
+    "opts": [
+     "Abolition of untouchability",
+     "Right to equality of opportunity",
+     "Titles",
+     "Freedom of religion"
+    ],
+    "ans": "A",
+    "exp": "Fundamental right against untouchability."
+   },
+   {
+    "q": "Protection of Civil Rights Act was enacted in:",
+    "opts": [
+     "1950",
+     "1955",
+     "1976",
+     "1989"
+    ],
+    "ans": "B",
+    "exp": "1955."
+   }
+  ],
+  "angles": [
+   "Has Article 17 delivered social equality?"
+  ],
+  "examples": [
+   "Dr. Ambedkar's role in framing safeguards.",
+   "SC/ST (PoA) Act 1989."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Constitution of India debates: 29 April 1947",
+    "u": "https://www.constitutionofindia.net/debates/29-apr-1947/"
+   },
+   {
+    "t": "Lok Sabha: CAD 29-04-1947",
+    "u": "https://eparlib.sansad.in/bitstream/123456789/762962/1/cad_29-04-1947.pdf"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0430-8th-cpc-2025",
+  "date": "2025-11-03",
+  "year": 2025,
+  "title": "Eighth Central Pay Commission: report due about May 2027",
+  "cat": "Economy",
+  "age": 2,
+  "label": "2 years (scheduled report)",
+  "bg": "The Cabinet approved the 8th CPC Terms of Reference on 28 October 2025 and they were notified on 3 November 2025, with 18 months to report. The deadline falls around early May 2027 (anticipated, not confirmed); report timing and implementation are separate.",
+  "facts": [
+   "Cabinet approved the ToR on 28 October 2025; ToR notified 3 November 2025 (Lok Sabha reply as reported). Chair: Justice Ranjana Prakash Desai (Business Today).",
+   "The 18-month clock puts submission around May 2027 (anticipated).",
+   "The Commission may issue interim reports; none is officially fixed.",
+   "Official release: recommendations would normally be expected from 1 January 2026; submission does not mean implementation.",
+   "The 7th Pay Commission took effect on 1 January 2016 (from memory)."
+  ],
+  "present": "Pay revision affects fiscal deficit, State finances and inflation expectations.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Fiscal impact of pay commissions",
+    "Centre-State finances"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Fiscal Health Index for State finances",
+    "kind": "thematic",
+    "note": "State fiscal burden"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Centre-State financial relations",
+    "kind": "thematic",
+    "note": "Fiscal federalism"
+   },
+   {
+    "y": 2014,
+    "paper": "PRE",
+    "theme": "Non-plan expenditure: salaries and interest",
+    "kind": "thematic",
+    "note": "Salary expenditure"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "8th CPC constituted 3 November 2025.",
+    "Report timeline about 18 months.",
+    "Recommendations are not binding."
+   ],
+   "traps": [
+    "Pay Commission recommendations are advisory.",
+    "Effective date is decided by the Government, not the Commission."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Fiscal deficit pressure.",
+    "State governments follow with revisions.",
+    "Pension liabilities."
+   ],
+   "way": [
+    "Link pay hikes to productivity.",
+    "Plan for State fiscal impacts."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 8th CPC has how many months to report?",
+    "opts": [
+     "12",
+     "18",
+     "24",
+     "36"
+    ],
+    "ans": "B",
+    "exp": "18 months from constitution."
+   },
+   {
+    "q": "Pay Commission recommendations are:",
+    "opts": [
+     "Binding",
+     "Advisory",
+     "Constitutional",
+     "Judicial"
+    ],
+    "ans": "B",
+    "exp": "Government decides."
+   }
+  ],
+  "angles": [
+   "Examine fiscal implications of pay commissions."
+  ],
+  "examples": [
+   "7th CPC (effective 2016).",
+   "State governments' follow-on pay revisions."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "8th Pay Commission timeline",
+    "body": "Business Today (Aug 2026): 18-month deadline ends May 2027; implementation separate.",
+    "src": "https://businesstoday.in/personal-finance/story/8th-pay-commission-18-month-deadline-ends-in-may-2027-what-happens-next-549222-2026-08-14"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Today: 8th Pay Commission deadline",
+    "u": "https://businesstoday.in/personal-finance/story/8th-pay-commission-18-month-deadline-ends-in-may-2027-what-happens-next-549222-2026-08-14"
+   },
+   {
+    "t": "PM India: Cabinet approves ToR of 8th CPC",
+    "u": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-terms-of-reference-of-8th-central-pay-commission"
+   }
+  ]
+ },
+ {
+  "id": "0406-rbi-mpc-2027",
+  "date": "2016-06-27",
+  "year": 2016,
+  "title": "RBI Monetary Policy Committee: first meeting of FY 2027-28 (scheduled)",
+  "cat": "Economy",
+  "age": 11,
+  "label": "11 years (scheduled meeting)",
+  "bg": "The statutory Monetary Policy Committee took effect on 27 June 2016 after the RBI Act was amended by the Finance Act 2016; its first meeting was in October 2016 (from memory). The first FY 2027-28 meeting is anticipated in April 2027; dates unconfirmed.",
+  "facts": [
+   "MPC was given statutory form by the Finance Act 2016 amendment of the RBI Act; effective 27 June 2016.",
+   "It has six members: three from RBI and three nominated by the Government.",
+   "The Governor has a casting vote.",
+   "The mandate is 4 per cent CPI inflation with a 2-6 per cent band, stated by Wikipedia to run until 31 March 2026; whether it was renewed is unconfirmed.",
+   "April 2027 meeting dates are unconfirmed and anticipated."
+  ],
+  "present": "Repo rate decisions affect inflation, growth and credit.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Monetary policy",
+    "Inflation targeting"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PRE",
+    "theme": "Statements on the Monetary Policy Committee",
+    "kind": "direct",
+    "note": "MPC structure"
+   },
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "High food inflation and monetary policy effectiveness",
+    "kind": "thematic",
+    "note": "Monetary policy"
+   },
+   {
+    "y": 2020,
+    "paper": "PRE",
+    "theme": "Expansionist monetary policy instruments",
+    "kind": "thematic",
+    "note": "Policy tools"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "MPC has six members.",
+    "Inflation target 4 per cent, band 2 to 6 per cent.",
+    "Governor holds a casting vote."
+   ],
+   "traps": [
+    "The Government sets the inflation target in consultation with RBI, not RBI alone.",
+    "The MPC decides the policy repo rate, not the CRR by itself."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Food inflation and rate effectiveness.",
+    "Growth-inflation trade-off.",
+    "Transmission to lenders."
+   ],
+   "way": [
+    "Improve transmission.",
+    "Review target periodically."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "MPC has how many members?",
+    "opts": [
+     "4",
+     "6",
+     "8",
+     "10"
+    ],
+    "ans": "B",
+    "exp": "Three RBI plus three Government nominees."
+   },
+   {
+    "q": "The inflation target is set by:",
+    "opts": [
+     "RBI alone",
+     "Government in consultation with RBI",
+     "NITI Aayog",
+     "SEBI"
+    ],
+    "ans": "B",
+    "exp": "Per RBI Act."
+   }
+  ],
+  "angles": [
+   "Is inflation targeting suited to food-price shocks?"
+  ],
+  "examples": [
+   "RBI policy rate decisions.",
+   "Global central bank cycles."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Monetary Policy Committee (India)",
+    "u": "https://en.wikipedia.org/wiki/Monetary_Policy_Committee_(India)"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0423-harshad-1992",
+  "date": "1992-04-23",
+  "year": 1992,
+  "title": "Harshad Mehta securities scam exposed",
+  "cat": "Economy",
+  "age": 35,
+  "label": "35 years",
+  "bg": "On 23 April 1992 journalist Sucheta Dalal exposed a banking-system loophole behind the Harshad Mehta scam, which involved a Rs 500 crore SBI irregularity. It exposed weak regulation of the securities market and led to stronger oversight.",
+  "facts": [
+   "Sucheta Dalal's report of 23 April 1992 exposed the scam (Wikipedia: 1992 in India).",
+   "It involved misuse of bank receipts and a Rs 500 crore SBI irregularity (as listed by Wikipedia).",
+   "SEBI was given statutory status by the SEBI Act 1992 (from memory).",
+   "A Joint Parliamentary Committee examined the scam (from memory).",
+   "The scam is a standard case study of regulatory gaps between banks and capital markets."
+  ],
+  "present": "Market-manipulation cases and SEBI's evolving powers keep the 1992 episode a reference point for regulation debates.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Capital market",
+    "SEBI",
+    "Financial regulation"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PRE",
+    "theme": "Markets: government bond, call money, treasury bill and stock market",
+    "kind": "thematic",
+    "note": "Tests market structure, not the scam itself"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Overlapping financial products and regulation",
+    "kind": "thematic",
+    "note": "Regulatory overlap among financial institutions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Scam exposed 23 April 1992.",
+    "SEBI got statutory powers through the SEBI Act 1992 (from memory).",
+    "Key issue: misuse of bank receipts in inter-bank securities deals."
+   ],
+   "traps": [
+    "Do not confuse 1992 (Harshad Mehta) with the 2001 Ketan Parekh scam.",
+    "SEBI existed before 1992 as a non-statutory body (from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Regulatory gaps between RBI, banks and securities market",
+    "Role of investigative journalism",
+    "Ethics of speculation and institutional failure"
+   ],
+   "way": [
+    "Clear regulatory mandates and information sharing among regulators",
+    "Strong surveillance and prompt enforcement"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Harshad Mehta scam was exposed in:",
+    "opts": [
+     "1989",
+     "1992",
+     "1996",
+     "2001"
+    ],
+    "ans": "B",
+    "exp": "Exposed on 23 April 1992."
+   },
+   {
+    "q": "Which journalist exposed the scam?",
+    "opts": [
+     "Sucheta Dalal",
+     "Barkha Dutt",
+     "Arun Shourie",
+     "N. Ram"
+    ],
+    "ans": "A",
+    "exp": "Sucheta Dalal's report of 23 April 1992."
+   }
+  ],
+  "angles": [
+   "How did the 1992 scam shape India's securities regulation?"
+  ],
+  "examples": [
+   "Ketan Parekh scam (2001) as a later parallel (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 1992 in India",
+    "u": "https://en.wikipedia.org/wiki/1992_in_India"
+   }
+  ]
+ }
+]

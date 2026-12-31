@@ -1,0 +1,906 @@
+[
+ {
+  "id": "0922-prakash-singh-2006",
+  "date": "2006-09-22",
+  "year": 2006,
+  "title": "Prakash Singh v Union of India: Supreme Court's seven police reform directives",
+  "cat": "Polity",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 22 September 2006 the Supreme Court, in a petition filed in 1996 by former DGPs Prakash Singh and N.K. Singh, issued seven binding directives for police reform to insulate police from political interference and improve accountability.",
+  "facts": [
+   "Seven directives: State Security Commission; merit-based DGP selection with two-year tenure; minimum two-year tenure for operational officers; separation of investigation from law and order; Police Establishment Board; Police Complaints Authorities; National Security Commission.",
+   "Bench of CJI Y.K. Sabharwal, Justice C.K. Thakker and Justice P.K. Balasubramanyan; directives operate under Article 142 until legislation; compliance deadline 3 January 2007.",
+   "Soli Sorabjee Committee drafted the Model Police Act 2006.",
+   "In July 2018 the Court modified DGP selection: UPSC panel of three, with six months' residual service and two-year tenure.",
+   "Police is a State List subject (Entry 2, Seventh Schedule); earlier reports: National Police Commission (1977-81), Ribeiro (1998), Padmanabhaiah (2000), Malimath."
+  ],
+  "present": "Twenty years on, compliance by states remains partial and uneven (CHRI, Bar & Bench reports); the case is central to debates on police accountability and federal competence.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Police reforms",
+    "Judicial directions (Vishaka-type)",
+    "Internal security"
+   ],
+   "psir": [
+    "Indian government: police and administration"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Judgment date: 22 September 2006.",
+    "Police and public order are State List subjects.",
+    "Model Police Act 2006 drafted by the Sorabjee Committee."
+   ],
+   "traps": [
+    "The Court's directives were issued under Article 32 and 142 to fill a legislative vacuum; they are not a statute.",
+    "The NPC (1977-81) predates the 2006 judgment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Political control over transfers and postings.",
+    "Federalism: Court directing states on a State List subject.",
+    "Rights: custodial violence and complaint mechanisms."
+   ],
+   "way": [
+    "Enact state police Acts consistent with the directives.",
+    "Create functional complaints authorities with independent members."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which of the following was NOT among the Prakash Singh directives?",
+    "opts": [
+     "State Security Commission",
+     "Police Complaints Authority",
+     "Lokpal for police",
+     "Separation of investigation and law and order"
+    ],
+    "ans": "C",
+    "exp": "There was no directive for a police Lokpal."
+   },
+   {
+    "q": "Prakash Singh v UoI was decided in:",
+    "opts": [
+     "1996",
+     "2006",
+     "2013",
+     "2018"
+    ],
+    "ans": "B",
+    "exp": "22 September 2006."
+   }
+  ],
+  "angles": [
+   "Judicial activism versus legislative inertia in police reform."
+  ],
+  "examples": [
+   "Model Police Act 2006.",
+   "2018 modification on DGP appointment."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Prakash Singh v UoI (2006) 8 SCC 1",
+    "body": "Seven directives; modified July 2018 (from memory). Compliance remains patchy per CHRI and Bar & Bench.",
+    "src": "https://main.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "CHRI: Supreme Court directives",
+    "u": "https://www.humanrightsinitiative.org/publication/police-accountability-too-important-to-neglect-too-urgent-to-delay-supreme-court-directives-on-police-reforms"
+   },
+   {
+    "t": "Prakash Singh case",
+    "u": "https://en.wikipedia.org/wiki/Prakash_Singh_v._Union_of_India"
+   }
+  ]
+ },
+ {
+  "id": "0922-gandhi-loincloth-1921",
+  "date": "1921-09-22",
+  "year": 1921,
+  "title": "Gandhi adopts the loincloth at Madurai during Non-Cooperation",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "bg": "On 22 September 1921 at Madurai, Gandhi gave up the kurta-dhoti for a loincloth and shawl, identifying with India's poor and the khadi and swadeshi campaign, after the foreign-cloth bonfire at Bombay (31 July 1921).",
+  "facts": [
+   "Non-Cooperation launched August 1920; Tilak Swaraj Fund of one crore collected by June 1921.",
+   "Foreign cloth bonfire at Elphinstone Mills ground, Bombay, 31 July 1921.",
+   "Moplah rebellion in Malabar broke out in August 1921.",
+   "Prince of Wales visit in November 1921 met a hartal.",
+   "Movement withdrawn after Chauri Chaura on 4 February 1922."
+  ],
+  "present": "Khadi, Swadeshi and 'Vocal for Local' echo this symbolism; Mains ethics essays use the simplicity theme.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Non-Cooperation Movement",
+    "Khadi and swadeshi",
+    "Gandhian simplicity"
+   ],
+   "psir": [
+    "Modern India: Gandhian movement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Constructive programmes of Gandhi in NCM and CDM",
+    "kind": "thematic",
+    "note": "Khadi and constructive work"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "How Swadeshi grew into demand for Swaraj",
+    "kind": "thematic",
+    "note": "Swadeshi continuity"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Loincloth adopted at Madurai, 22 September 1921.",
+    "Non-Cooperation withdrawn February 1922.",
+    "Tilak Swaraj Fund 1921."
+   ],
+   "traps": [
+    "Chauri Chaura (1922) ended Non-Cooperation; Civil Disobedience began in 1930.",
+    "Khilafat movement was linked but not identical to Non-Cooperation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Symbolic politics and mass identification.",
+    "Economic nationalism: khadi as boycott tool.",
+    "Limits: Muslim League and Moplah violence."
+   ],
+   "way": [
+    "Use as an example in essays on simplicity and leadership by example."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gandhi adopted the loincloth at:",
+    "opts": [
+     "Ahmedabad",
+     "Madurai",
+     "Wardha",
+     "Champaran"
+    ],
+    "ans": "B",
+    "exp": "Madurai, September 1921."
+   },
+   {
+    "q": "Non-Cooperation Movement was withdrawn after:",
+    "opts": [
+     "Jallianwala Bagh",
+     "Chauri Chaura",
+     "Moplah rebellion",
+     "Bardoli"
+    ],
+    "ans": "B",
+    "exp": "Chauri Chaura, February 1922."
+   }
+  ],
+  "angles": [
+   "Symbolism in Gandhian politics."
+  ],
+  "examples": [
+   "Khadi and Village Industries Commission."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Non-cooperation movement",
+    "u": "https://en.wikipedia.org/wiki/Non-cooperation_movement"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0924-quad-aukus-2021",
+  "date": "2021-09-24",
+  "year": 2021,
+  "title": "First in-person Quad Leaders' Summit at Washington; AUKUS announced (15 September)",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 15 September 2021 the US, UK and Australia announced AUKUS for nuclear-powered submarines. On 24 September the Quad leaders (Biden, Modi, Morrison, Suga) met in person at the White House, on vaccines, climate and technology.",
+  "facts": [
+   "Quad leaders' summit at Washington: 24 September 2021 (first in person; virtual first on 12 March 2021).",
+   "AUKUS: announced 15 September 2021; Australia to acquire nuclear-powered submarines; France's diesel submarine contract cancelled.",
+   "IPMDA launched at Tokyo, May 2022.",
+   "Quad revived in November 2017 at Manila (senior officials).",
+   "India is not an AUKUS member and not a treaty ally in the Quad."
+  ],
+  "present": "Five years on, the Quad's leaders' summit hosted by India remains a long-awaited item; whether one has been held in 2026 was not checked.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Quad",
+    "AUKUS",
+    "Indo-Pacific"
+   ],
+   "psir": [
+    "India's foreign policy: Indo-Pacific"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "AUKUS: will it supersede existing partnerships",
+    "kind": "direct",
+    "note": "Same event"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Quad turning into a trade bloc",
+    "kind": "direct",
+    "note": "Quad evolution"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Growing significance of QUAD",
+    "kind": "direct",
+    "note": "Quad"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "IPMDA, SAGAR and Quad's Indo-Pacific strategy",
+    "kind": "direct",
+    "note": "Recent Quad theme"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Quad members: India, US, Japan, Australia.",
+    "AUKUS: Australia, UK, US.",
+    "Pillar I of AUKUS covers nuclear submarines; Pillar II advanced technologies."
+   ],
+   "traps": [
+    "AUKUS is not a Quad subgroup and does not include India or Japan.",
+    "Quad is not a military alliance."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Balancing China without alliance entanglement.",
+    "Tech and supply chain cooperation, vaccine diplomacy.",
+    "Divergence over Russia and US tariffs."
+   ],
+   "way": [
+    "Anchor Quad in public goods: maritime domain awareness, critical minerals."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "AUKUS does NOT include:",
+    "opts": [
+     "US",
+     "UK",
+     "Australia",
+     "India"
+    ],
+    "ans": "D",
+    "exp": "India is not a member."
+   },
+   {
+    "q": "IPMDA is associated with:",
+    "opts": [
+     "BRICS",
+     "Quad",
+     "SCO",
+     "ASEAN"
+    ],
+    "ans": "B",
+    "exp": "Quad's maritime domain awareness initiative."
+   }
+  ],
+  "angles": [
+   "Quad and AUKUS: complementarity or overlap?"
+  ],
+  "examples": [
+   "Malabar exercise.",
+   "Quad Vaccine Partnership."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "White House fact sheet, Quad Leaders' Summit 24 Sept 2021",
+    "u": "https://www.whitehouse.gov/briefing-room/statements-releases/2021/09/24/fact-sheet-quad-leaders-summit/"
+   },
+   {
+    "t": "UK PM statement on AUKUS, 15 Sept 2021",
+    "u": "https://www.gov.uk/government/speeches/pm-statement-on-aukus-partnership-15-september-2021"
+   }
+  ]
+ },
+ {
+  "id": "0924-ctbt-1996",
+  "date": "1996-09-24",
+  "year": 1996,
+  "title": "CTBT opened for signature",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "UNGA adopted the Comprehensive Nuclear-Test-Ban Treaty on 10 September 1996, and it opened for signature on 24 September. India opposed it, objecting to the absence of time-bound disarmament and the entry-into-force clause naming India; India tested in May 1998.",
+  "facts": [
+   "Adopted 10 September 1996; opened for signature 24 September 1996.",
+   "Entry into force needs ratification by all 44 Annex 2 states.",
+   "India, Pakistan and North Korea have not signed; US, China, Egypt, Iran, Israel signed but have not ratified.",
+   "Russia de-ratified in November 2023.",
+   "CTBTO in Vienna runs the International Monitoring System."
+  ],
+  "present": "Thirty years on, talk of resuming nuclear tests by major powers renews pressure on the testing norm. By July 2026 about 188 states had signed and 179 ratified (secondary source).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Nuclear non-proliferation",
+    "CTBT",
+    "India's nuclear doctrine"
+   ],
+   "psir": [
+    "IR: nuclear disarmament",
+    "India's nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation post-Cold War",
+    "kind": "thematic",
+    "note": "CTBT within regime"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Parallel stand"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's persistent refusal on NPT",
+    "kind": "thematic",
+    "note": "Parallel stand"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "CTBT not yet in force.",
+    "India announced a voluntary moratorium on testing in 1998.",
+    "CTBTO headquarters: Vienna."
+   ],
+   "traps": [
+    "CTBT bans all nuclear explosions; NPT is a separate treaty.",
+    "India's no-first-use is doctrine, not CTBT obligation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Discrimination critique: nuclear haves and have-nots.",
+    "India's credible minimum deterrence.",
+    "Verification technology improvements."
+   ],
+   "way": [
+    "Maintain testing moratorium while keeping the policy option."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The CTBT will enter into force after ratification by:",
+    "opts": [
+     "All UN members",
+     "All 44 Annex 2 states",
+     "P5 only",
+     "Two-thirds of signatories"
+    ],
+    "ans": "B",
+    "exp": "Annex 2 states."
+   },
+   {
+    "q": "Which has NOT signed the CTBT?",
+    "opts": [
+     "US",
+     "China",
+     "India",
+     "Israel"
+    ],
+    "ans": "C",
+    "exp": "India has not signed."
+   }
+  ],
+  "angles": [
+   "India's CTBT stance: principle versus strategy."
+  ],
+  "examples": [
+   "1998 Pokhran II."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNODA: History of the CTBT",
+    "u": "https://disarmament.unoda.org/en/our-work/weapons-mass-destruction/nuclear-weapons/comprehensive-nuclear-test-ban-treaty"
+   },
+   {
+    "t": "CTBTO",
+    "u": "https://www.ctbto.org"
+   }
+  ]
+ },
+ {
+  "id": "0925-deendayal-upadhyaya-1916",
+  "date": "1916-09-25",
+  "year": 1916,
+  "title": "Birth of Pandit Deendayal Upadhyaya",
+  "cat": "Personality",
+  "age": 110,
+  "label": "110th birth anniversary",
+  "bg": "Deendayal Upadhyaya, born on 25 September 1916 at Nagla Chandrabhan (Mathura), was an ideologue of the Bharatiya Jana Sangh. His 'Integral Humanism' (1965) proposed an Indian model blending individual, society and nature, with Antyodaya as the goal.",
+  "facts": [
+   "Born 25 September 1916.",
+   "Integral Humanism: four lectures in Bombay, April 1965.",
+   "Jana Sangh president from December 1967 (Calicut session).",
+   "Found dead at Mughalsarai on 11 February 1968; the station was renamed in his honour in 2018.",
+   "25 September is observed as Antyodaya Diwas; schemes carry his name (DDU-GKY, DDUGJY)."
+  ],
+  "present": "Antyodaya Diwas and DDU-named schemes keep his ideas in policy discourse.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PSIR1"
+   ],
+   "micro": [
+    "Political ideologies of India",
+    "Antyodaya"
+   ],
+   "psir": [
+    "Indian political thought"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Integral Humanism: 1965.",
+    "Jana Sangh later became the BJP in 1980.",
+    "Antyodaya: last person first."
+   ],
+   "traps": [
+    "Antyodaya Anna Yojana (2000) differs from Antyodaya Diwas.",
+    "He was Jana Sangh general secretary before becoming president."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cultural nationalism and economic localism.",
+    "Critique of capitalism and communism.",
+    "Criticism: vague operational content."
+   ],
+   "way": [
+    "Evaluate on welfare delivery to the last mile."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Integral Humanism was articulated by:",
+    "opts": [
+     "Deendayal Upadhyaya",
+     "Savarkar",
+     "Golwalkar",
+     "Vinoba Bhave"
+    ],
+    "ans": "A",
+    "exp": "1965 lectures."
+   },
+   {
+    "q": "Antyodaya Diwas is observed on:",
+    "opts": [
+     "2 October",
+     "25 September",
+     "15 September",
+     "5 September"
+    ],
+    "ans": "B",
+    "exp": "Birth date of Deendayal Upadhyaya."
+   }
+  ],
+  "angles": [
+   "Integral Humanism as an alternative development philosophy."
+  ],
+  "examples": [
+   "DDU-GKY skilling scheme."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Deendayal Upadhyaya",
+    "u": "https://en.wikipedia.org/wiki/Deendayal_Upadhyaya"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0927-abdm-2021",
+  "date": "2021-09-27",
+  "year": 2021,
+  "title": "Ayushman Bharat Digital Mission launched nationwide",
+  "cat": "Society",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 27 September 2021 the Prime Minister launched the Ayushman Bharat Digital Mission nationwide after a 2020 pilot in six Union Territories. It creates a digital health ecosystem with ABHA numbers, health facility and professional registries and the Unified Health Interface.",
+  "facts": [
+   "Pilot announced 15 August 2020 as National Digital Health Mission in six UTs; nationwide launch 27 September 2021.",
+   "Implemented by the National Health Authority.",
+   "Cabinet approved Rs 1,600 crore over five years in February 2022 (from memory).",
+   "ABHA is a 14-digit health ID; participation is voluntary.",
+   "DPDP Act 2023 governs personal data processing."
+  ],
+  "present": "Five years in, interoperability, consent and data-privacy safeguards frame the debate; current registration figures were not checked.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Digital health",
+    "Health governance",
+    "Data privacy"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Statements on ABDM: mandatory adoption by hospitals; universal coverage",
+    "kind": "direct",
+    "note": "ABDM features"
+   },
+   {
+    "y": 2022,
+    "paper": "GS4",
+    "theme": "Telemedicine ethical dilemma",
+    "kind": "thematic",
+    "note": "Digital health ethics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "ABDM implemented by NHA.",
+    "ABHA: 14-digit health ID.",
+    "Unified Health Interface for interoperability."
+   ],
+   "traps": [
+    "ABDM is not the same as Ayushman Bharat PM-JAY insurance.",
+    "Adoption by private hospitals is voluntary."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Access and efficiency gains; portability.",
+    "Privacy and consent risks.",
+    "Digital divide."
+   ],
+   "way": [
+    "Strengthen consent architecture under the DPDP regime.",
+    "Support primary health centres in digital capacity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "ABDM is implemented by:",
+    "opts": [
+     "NITI Aayog",
+     "National Health Authority",
+     "ICMR",
+     "AIIMS"
+    ],
+    "ans": "B",
+    "exp": "NHA."
+   },
+   {
+    "q": "ABHA number has how many digits?",
+    "opts": [
+     "10",
+     "12",
+     "14",
+     "16"
+    ],
+    "ans": "C",
+    "exp": "14-digit."
+   }
+  ],
+  "angles": [
+   "Digital health public infrastructure: benefits and privacy risks."
+  ],
+  "examples": [
+   "CoWIN as precursor."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PIB: PM launches ABDM, 27 Sept 2021",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1758502"
+   },
+   {
+    "t": "ABDM",
+    "u": "https://abdm.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0930-census-houselisting-2026",
+  "date": "2026-09-30",
+  "year": 2026,
+  "title": "Census 2027: house-listing phase ends (1 April - 30 September 2026)",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Current (scheduled and ongoing)",
+  "bg": "India's first digital Census with caste enumeration has a house-listing phase from 1 April to 30 September 2026 (30-day window per state, self-enumeration beforehand), followed by population enumeration in February 2027. Caste enumeration was approved on 30 April 2025.",
+  "facts": [
+   "Last Census: 2011 (population 121.08 crore); 2021 round postponed due to COVID-19.",
+   "Houselisting window 1 April-30 September 2026, each state/UT doing its own 30-day operation (PIB, state notices); e.g. Goa self-enumeration 1-15 April, Kerala listing 1-30 July, Tamil Nadu 1-30 August.",
+   "Population enumeration scheduled for 9-28 February 2027 (Wikipedia/IASP note; official dates to be notified); reference date 1 March 2027, and 1 October 2026 for snow-bound areas (PIB backgrounder).",
+   "Caste enumeration approved by the Cabinet Committee on Political Affairs on 30 April 2025.",
+   "Delimitation is frozen until the first Census after 2026 (Articles 82, 170)."
+  ],
+  "present": "Per Wikipedia (official text not checked), the Constitution (132nd Amendment) Bill 2026 passed Lok Sabha on 1 December and Rajya Sabha on 3 December 2026, enabling delimitation and women's reservation on 2011 Census data after the 131st Amendment Bill failed in April-November 2026.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Census",
+    "Delimitation",
+    "Women's reservation",
+    "Caste enumeration"
+   ],
+   "psir": [
+    "Indian government: representation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Caste census and political aspirations",
+    "kind": "direct",
+    "note": "Caste census"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Census-2027 and delimitation debate",
+    "kind": "direct",
+    "note": "Delimitation"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Number of Delimitation Commissions constituted",
+    "kind": "thematic",
+    "note": "Delimitation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Census is on the Union List (Entry 69); Census Act 1948.",
+    "Delimitation Commission orders have the force of law and cannot be challenged in court.",
+    "Women's Reservation Act 2023 is the 106th Amendment."
+   ],
+   "traps": [
+    "SECC 2011 is distinct from the Census.",
+    "Delimitation freeze is based on 'first Census after 2026'."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federal fairness: southern states' fear of seat loss.",
+    "Caste data for targeting versus social division.",
+    "Digital census data protection."
+   ],
+   "way": [
+    "Adopt seat-sharing formula protecting states with demographic success.",
+    "Publish anonymised caste data transparently."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Census falls under which List?",
+    "opts": [
+     "Union",
+     "State",
+     "Concurrent",
+     "Residuary"
+    ],
+    "ans": "A",
+    "exp": "Union List Entry 69."
+   },
+   {
+    "q": "Delimitation orders:",
+    "opts": [
+     "Can be challenged in High Courts",
+     "Cannot be questioned in court",
+     "Need State approval",
+     "Are advisory"
+    ],
+    "ans": "B",
+    "exp": "Article 329 bars judicial review of such laws."
+   }
+  ],
+  "angles": [
+   "Census 2027: caste enumeration and delimitation."
+  ],
+  "examples": [
+   "Delimitation Commissions 1952, 1962, 1972, 2002."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Census 2027 schedule",
+    "body": "Houselisting 1 April-30 September 2026; population enumeration February 2027; PIB backgrounder and state schedules. Completion nationwide was not confirmed.",
+    "src": "https://censusindia.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB backgrounder",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+   },
+   {
+    "t": "2027 census of India",
+    "u": "https://en.wikipedia.org/wiki/2027_census_of_India"
+   }
+  ]
+ },
+ {
+  "id": "0922-unga81-general-debate-2026",
+  "date": "2026-09-22",
+  "year": 2026,
+  "title": "UNGA 81: session opens 8 September; high-level general debate from 22 September",
+  "cat": "IR",
+  "age": 0,
+  "label": "Current (happened)",
+  "bg": "The 81st UN General Assembly session opened on 8 September 2026 under President Khalilur Rahman of Bangladesh (elected 2 June 2026), theme 'Restoring Trust, Managing Transformation'. The general debate ran from 22 September (22-26 and 28 September).",
+  "facts": [
+   "Session opened 8 September 2026 and runs to 7 September 2027; President Khalilur Rahman (Bangladesh), elected 2 June 2026 from the Asia-Pacific Group, reportedly defeating Andreas Kakouris of Cyprus.",
+   "General debate opened on 22 September 2026; reports cite 194 speakers including 113 heads of State/Government.",
+   "EAM S. Jaishankar delivered India's statement on 26 September, criticising Pakistan as a 'serial practitioner of terrorism', calling attacks on shipping unacceptable and urging UN reform.",
+   "Guterres gave his final general-debate address before his term ends; AI, climate, war and inequality were his four 'tests' (Al Jazeera).",
+   "A closing high-level plenary on nuclear weapons was held on 29 September."
+  ],
+  "present": "UNSC reform, AI governance, Gaza and West Asia, and India's terrorism narrative dominated; the 2026 selection of the next Secretary-General adds to the stakes.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN General Assembly",
+    "UNSC reform",
+    "India and the UN"
+   ],
+   "psir": [
+    "IR: United Nations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Impediments in India's pursuit of a permanent UNSC seat",
+    "kind": "thematic",
+    "note": "UNGA is the main stage for India's reform pitch"
+   },
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Effectiveness of the UNSC Counter-Terrorism Committee",
+    "kind": "thematic",
+    "note": "terrorism language at UNGA"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UNGA regular session begins on the Tuesday of the third week of September in practice, with general debate after.",
+    "PGA is elected by the Assembly for one session on regional rotation.",
+    "Each of the 193 members has one vote in the Assembly."
+   ],
+   "traps": [
+    "UNGA resolutions are recommendatory except on internal budget and admission matters; UNSC decisions bind.",
+    "The PGA is not the Secretary-General."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Use of UNGA by India for terrorism and reform messaging.",
+    "UN legitimacy under US unilateralism and funding stress.",
+    "AI governance and Global South representation."
+   ],
+   "way": [
+    "Build a coalition (G4, L.69) for text-based IGN on UNSC reform.",
+    "Pair UNGA rhetoric with concrete UN financing and peacekeeping roles."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which body elects the President of the UN General Assembly?",
+    "opts": [
+     "Security Council",
+     "General Assembly",
+     "Secretary-General",
+     "ECOSOC"
+    ],
+    "ans": "B",
+    "exp": "The Assembly elects its President for each session on regional rotation."
+   },
+   {
+    "q": "The 81st UNGA session's President is from:",
+    "opts": [
+     "Cyprus",
+     "Bangladesh",
+     "Brazil",
+     "Kenya"
+    ],
+    "ans": "B",
+    "exp": "Khalilur Rahman of Bangladesh was elected on 2 June 2026."
+   }
+  ],
+  "angles": [
+   "UN reform and India's claim; terrorism diplomacy at multilateral forums."
+  ],
+  "examples": [
+   "Jaishankar's 26 September 2026 address; Guterres's final general debate."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN GA 81 meetings",
+    "u": "https://un.org/en/ga/81/meetings"
+   },
+   {
+    "t": "Al Jazeera: UNGA 81 takeaways",
+    "u": "https://www.aljazeera.com/news/2026/9/29/unga-81-five-key-takeaways-from-general-debate"
+   },
+   {
+    "t": "UN: election of PGA 81",
+    "u": "https://www.un.org/pga/80/election-of-the-president-of-the-united-nations-general-assembly-at-its-81st-session/"
+   }
+  ]
+ }
+]

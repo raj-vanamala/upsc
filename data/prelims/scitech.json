@@ -431,8 +431,8 @@
 "qid": "SCI-U1-017",
 "subject": "Science & Technology",
 "unit": "General Science",
-"exam": "UPSC CSE",
-"examTag": "UPSC CSE Pre. 2020",
+"exam": "Other",
+"examTag": "Source unverified (book says UPSC CSE 2020; not in the official paper)",
 "year": 2020,
 "n": 17,
 "stem": "Goldsmiths blow the outermost zone of a flame with a metallic blow-pipe for melting gold and silver. For which one of the following reasons do they use the outermost zone of the flame?",
@@ -463,8 +463,8 @@
 "qid": "SCI-U1-022",
 "subject": "Science & Technology",
 "unit": "General Science",
-"exam": "UPSC CSE",
-"examTag": "UPSC CSE Pre. 2018",
+"exam": "Other",
+"examTag": "Source unverified (book says UPSC CSE 2018; not in the official paper)",
 "year": 2018,
 "n": 22,
 "stem": "What is the reason for Non-Metals to be a bad conductor of electricity?",
@@ -37175,8 +37175,8 @@
 "c": "All three",
 "d": "None"
 },
-"answer": "c",
-"explanation": "All three are correct. Artisanal and small-scale gold mining, which uses mercury to extract gold, is the largest source of anthropogenic mercury emissions globally. Coal combustion in power plants is the next major source. WHO states that there is no known safe level of exposure to mercury, as even small amounts can cause serious health problems.",
+"answer": "b",
+"explanation": "UPSC's key gives (b), only two. Artisanal and small-scale gold mining, which uses mercury to extract gold, is the largest source of anthropogenic mercury emissions, and coal combustion in power plants is another major source, so 1 and 2 hold. The key therefore treats 3 as wrong: regulators do publish reference exposure limits for mercury (for example, tolerable weekly intakes). Note that 3 is disputed, because some health sources say no level of mercury exposure is known to be safe.\n\nAnswer checked against the published UPSC 2023 key (Set A).",
 "theme": "Waste Management & Hazardous Substances",
 "pattern": {
 "qtype": "How-many count",
@@ -37186,13 +37186,13 @@
 "no"
 ]
 },
-"longestOptionCorrect": true
+"longestOptionCorrect": false
 },
 "analysis": {
 "difficulty": "Medium",
-"trap": "Statement 3's 'no known safe level' looks like an absolute trap, but it's the WHO position.",
+"trap": "Statement 3 is an absolute ('no known safe level'). It sounds like a health warning you have read, but UPSC's key treats it as wrong.",
 "concept": "Minamata Convention (2013). Artisanal gold mining is the biggest source.",
-"approach": "An absolute that quotes WHO is true.",
+"approach": "1 and 2 are standard Minamata facts. Be wary of the absolute in 3: the key gives only two.",
 "tip": "Minamata disease (Japan)."
 },
 "needsReview": false
@@ -40442,8 +40442,8 @@
 "c": "All three",
 "d": "None"
 },
-"answer": "b",
-"explanation": "The Malabar civet is nocturnal, and the sambar deer is largely nocturnal/crepuscular (most active at dusk and night). The lion-tailed macaque is diurnal, active during the day in the canopy of the Western Ghats rainforests. Hence two of the three are generally nocturnal or most active after sunset.",
+"answer": "a",
+"explanation": "UPSC's key gives (a), only one. The Malabar civet is clearly nocturnal. The lion-tailed macaque is diurnal, active by day in the canopy of the Western Ghats rainforests. The key therefore does not count the sambar. This is disputed, because many sources describe sambar as mainly nocturnal or crepuscular.\n\nAnswer checked against the published UPSC 2023 key (Set A).",
 "theme": "Species, Fauna & Flora",
 "pattern": {
 "qtype": "How-many count",
@@ -40452,10 +40452,10 @@
 },
 "analysis": {
 "difficulty": "Medium",
-"trap": "The sambar is often seen by day in parks, so people count only the civet. Sambar are mainly nocturnal and crepuscular.",
+"trap": "Sambar are often described as nocturnal or crepuscular, which leads to (b). UPSC's key counts only the civet.",
 "concept": "Activity patterns.",
 "approach": "Primates like the macaque are diurnal.",
-"tip": "The book's key (a) is corrected to (b)."
+"tip": "Go with UPSC's key (a) here, even though wildlife sources differ on the sambar."
 },
 "needsReview": false
 },

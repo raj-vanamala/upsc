@@ -1,0 +1,812 @@
+[
+ {
+  "id": "1108-demonetisation-2016",
+  "date": "2016-11-08",
+  "year": 2016,
+  "title": "Demonetisation of Rs 500 and Rs 1000 notes",
+  "cat": "Economy",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 8 November 2016 the Prime Minister announced that Rs 500 and Rs 1000 notes would cease to be legal tender from midnight, citing black money, fake currency and terror financing. The Supreme Court upheld the decision 4:1 on 2 January 2023.",
+  "facts": [
+   "Announced 8 November 2016; the notes were about 86% of currency in circulation by value.",
+   "RBI's 2017-18 annual report said about 99.3% of the withdrawn notes (Rs 15.31 lakh crore of Rs 15.41 lakh crore) returned to the banking system.",
+   "New Rs 500 and Rs 2000 notes were issued; the Rs 2000 note was withdrawn from circulation in May 2023.",
+   "Vivek Narain Sharma v Union of India (2 January 2023): Constitution Bench upheld the notification by 4:1 under Section 26(2) of the RBI Act; Justice Nagarathna dissented.",
+   "The Specified Bank Notes (Cessation of Liabilities) Act 2017 dealt with the legacy notes."
+  ],
+  "present": "A decade later the debate is about digital payments (UPI), formalisation and tax compliance versus short-term disruption to informal sector and growth.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Black money and parallel economy",
+    "Digital payments",
+    "Role of RBI and legislation"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Which was not a stated objective of demonetisation",
+    "kind": "direct",
+    "note": "Stated objectives"
+   },
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Effects of black money creation",
+    "kind": "thematic",
+    "note": "Black money concept"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Date: 8 Nov 2016, announced by PM.",
+    "SC verdict: 2 Jan 2023, 4:1.",
+    "Rs 2000 note withdrawal announced May 2023."
+   ],
+   "traps": [
+    "Demonetisation is a policy of the Central Government on RBI recommendation under Section 26(2), not an Act of Parliament.",
+    "99.3% return does not mean the aim failed; it means the cash was reported, not necessarily clean."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Objectives versus outcomes: black money, counterfeit, digitalisation.",
+    "Informal sector and rural cash economy impacts.",
+    "Institutional: RBI independence and legislative delegation."
+   ],
+   "way": [
+    "Target black money via data analytics, benami law and GST.",
+    "Ensure inclusive digital infrastructure before sudden policy moves."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Supreme Court upheld demonetisation by:",
+    "opts": [
+     "5:0",
+     "4:1",
+     "3:2",
+     "3:0"
+    ],
+    "ans": "B",
+    "exp": "Justice Nagarathna dissented."
+   },
+   {
+    "q": "Demonetisation was undertaken under which provision?",
+    "opts": [
+     "Section 26(2) RBI Act",
+     "Article 360",
+     "FEMA",
+     "PMLA"
+    ],
+    "ans": "A",
+    "exp": "Power to declare any series of notes not legal tender."
+   }
+  ],
+  "angles": [
+   "Ten years after demonetisation: a balance sheet."
+  ],
+  "examples": [
+   "UPI transactions crossed 20 billion a month in 2025."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Vivek Narain Sharma v Union of India",
+    "body": "Supreme Court Constitution Bench, 2 January 2023, 4:1; upheld the 8 Nov 2016 notification.",
+    "src": "https://www.sci.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "RBI Annual Report 2017-18",
+    "u": "https://www.rbi.org.in"
+   }
+  ]
+ },
+ {
+  "id": "1109-cop31-antalya-2026",
+  "date": "2026-11-09",
+  "year": 2026,
+  "title": "COP31 at Antalya ends without the Antalya Pact (9-22 November 2026)",
+  "cat": "Environment",
+  "age": 0,
+  "label": "Current event (concluded)",
+  "bg": "COP31 was held in Antalya, Turkiye, from 9 to 22 November 2026, the first COP with a shared presidency: Turkiye as COP President and Australia's Chris Bowen as President of Negotiations. The overarching cover decision, the Antalya Pact, was rejected in the closing plenary and several issues were pushed to 2027.",
+  "facts": [
+   "Held 9-22 November 2026 in Antalya, Turkiye; the gavel fell at 7:33 pm on 22 November, about 50 hours late, the longest COP on record (Carbon Brief).",
+   "Cover decision (Antalya Pact) rejected at the closing plenary; at least 32 countries objected over weak fossil-fuel language, no adaptation-finance numbers and 1.5C overshoot.",
+   "Just transition mechanism deferred: functions to be defined at Bonn (SB66, 2027), agreement targeted at COP32 in Ethiopia, November 2027.",
+   "Agreed: Article 6.4 carbon market texts, Adaptation Fund board quotas by region, and an expert taskforce to refine the 59 Global Goal on Adaptation indicators.",
+   "Outside the negotiated text: about 80 nations backed a presidency '35 by 35' electrification pledge; fossil-fuel transition roadmaps reached 27 countries.",
+   "Pre-COP was held 5-8 October 2026 in Nadi (Fiji) with a leaders segment in Tuvalu."
+  ],
+  "present": "COP31 shows the finance and fossil-fuel fault lines. For India: equity, CBAM, adaptation finance and Article 6 carbon-market rules matter; COP32 (Ethiopia, Nov 2027) inherits the unresolved items.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "UNFCCC COPs",
+    "Climate finance"
+   ],
+   "psir": [
+    "Global environment and India"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Major outcomes of COP26",
+    "kind": "thematic",
+    "note": "COP outcomes"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "COP28 declarations India refrained from signing",
+    "kind": "thematic",
+    "note": "India's stand at COPs"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Role of UNFCCC and UN efforts on environmental crisis",
+    "kind": "thematic",
+    "note": "UNFCCC process"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "COP31: Antalya, Turkiye, 9-22 November 2026; Australia led negotiations.",
+    "COP32 will be in Ethiopia in November 2027.",
+    "Article 6.4 is the Paris Agreement's centrally supervised carbon market."
+   ],
+   "traps": [
+    "COP is of UNFCCC, not CBD or UNCCD.",
+    "Host (Turkiye) and President of Negotiations (Australia) were split for COP31.",
+    "The Antalya Pact was NOT adopted; do not treat it as a COP31 outcome."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Finance gap and equity.",
+    "CBAM and trade-linked climate measures.",
+    "India's NDC and domestic carbon market."
+   ],
+   "way": [
+    "Consolidate Global South coalition on finance.",
+    "Align domestic carbon market with Article 6."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "COP31 (November 2026) was held in:",
+    "opts": [
+     "Belem",
+     "Antalya",
+     "Baku",
+     "Dubai"
+    ],
+    "ans": "B",
+    "exp": "Antalya, Turkiye, 9-22 November 2026."
+   },
+   {
+    "q": "Which statement about COP31 is correct?",
+    "opts": [
+     "It adopted the Antalya Pact by consensus",
+     "It had a shared presidency between Turkiye and Australia",
+     "It was held in Ethiopia",
+     "It finalised the just transition mechanism"
+    ],
+    "ans": "B",
+    "exp": "The cover decision was rejected; the just transition mechanism was deferred; COP32 is in Ethiopia."
+   }
+  ],
+  "angles": [
+   "COP31 failure of the cover decision: finance, fossil fuels and the Global South."
+  ],
+  "examples": [
+   "Pacific small island states' pre-COP in Fiji and Tuvalu (Oct 2026).",
+   "Loss and damage pledges of about $342m against $2.8bn requested (Carbon Brief)."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Carbon Brief: COP31 key outcomes",
+    "body": "Cover decision rejected 22 Nov 2026; adaptation finance tripling to $120bn by 2035 absent from final text; UNEP estimates $305bn a year needed by 2035.",
+    "src": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-"
+   }
+  ],
+  "src": [
+   {
+    "t": "Carbon Brief: COP31 key outcomes",
+    "u": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-"
+   },
+   {
+    "t": "UNFCCC: COP31 outcome",
+    "u": "https://unfccc.int/node/665908"
+   },
+   {
+    "t": "CIDOB analysis",
+    "u": "https://www.cidob.org/en/publications/cop31-failure-antalya-pact-and-increasing-weight-geopolitics-climate-diplomacy"
+   }
+  ]
+ },
+ {
+  "id": "1110-doha-wto-2001",
+  "date": "2001-11-10",
+  "year": 2001,
+  "title": "WTO Doha Ministerial launches Development Agenda; China's accession approved",
+  "cat": "Economy",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "The WTO's Fourth Ministerial Conference at Doha (9-14 November 2001) launched the Doha Development Agenda and approved China's accession, which took effect on 11 December 2001. India resisted new issues (Singapore issues) and pressed for agriculture and TRIPS flexibility.",
+  "facts": [
+   "Doha Ministerial held 9-14 November 2001 in Qatar.",
+   "Accession terms for China were approved on 10 November 2001; China became the 143rd member on 11 December 2001.",
+   "Doha Declaration on TRIPS and Public Health affirmed flexibilities for access to medicines.",
+   "Round aimed at agricultural liberalisation and development; stalled over subsidies and special safeguard mechanism.",
+   "India defends public stockholding and MSP-based procurement at the WTO (Bali 2013 peace clause)."
+  ],
+  "present": "Agriculture, public stockholding and the WTO Dispute Settlement crisis (Appellate Body non-functional) remain India's concerns; MC14 context is relevant.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "WTO and India",
+    "Agricultural subsidies"
+   ],
+   "psir": [
+    "India and international economic institutions"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Doha round negotiations and WTO aims",
+    "kind": "direct",
+    "note": "Doha deadlock"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Reforms for WTO survival amid trade war",
+    "kind": "thematic",
+    "note": "WTO reform"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Farm subsidies and WTO issues",
+    "kind": "thematic",
+    "note": "AoA subsidies"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Doha Round launched in 2001.",
+    "China joined WTO on 11 December 2001.",
+    "Doha Declaration on TRIPS and public health, 2001."
+   ],
+   "traps": [
+    "Doha (2001) differs from Bali (2013), where peace clause arrived.",
+    "Marrakesh (1994) created WTO; Doha launched a negotiating round."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Development versus reciprocity.",
+    "Farm subsidies and food security.",
+    "Dispute settlement paralysis."
+   ],
+   "way": [
+    "Seek permanent solution on public stockholding.",
+    "Coalitions (G33, G20-agri)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Doha Development Agenda was launched in:",
+    "opts": [
+     "1994",
+     "1999",
+     "2001",
+     "2005"
+    ],
+    "ans": "C",
+    "exp": "November 2001."
+   },
+   {
+    "q": "China became a WTO member in:",
+    "opts": [
+     "1995",
+     "2001",
+     "2005",
+     "1999"
+    ],
+    "ans": "B",
+    "exp": "11 Dec 2001."
+   }
+  ],
+  "angles": [
+   "25 years of Doha: why has the round failed?"
+  ],
+  "examples": [
+   "Bali 2013 and Nairobi 2015 ministerial outcomes."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "WTO Doha Ministerial 2001",
+    "u": "https://www.wto.org/english/thewto_e/minist_e/min01_e/min01_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "1112-temple-entry-1936",
+  "date": "1936-11-12",
+  "year": 1936,
+  "title": "Travancore Temple Entry Proclamation",
+  "cat": "Society",
+  "age": 90,
+  "label": "90th anniversary (Ninetieth)",
+  "bg": "On 12 November 1936 Maharaja Chithira Thirunal Balarama Varma of Travancore issued the Temple Entry Proclamation, opening state temples to all Hindus irrespective of caste. It followed decades of reform including the Vaikom Satyagraha (1924-25).",
+  "facts": [
+   "Issued 12 November 1936 by Maharaja Chithira Thirunal, days after his 24th birthday.",
+   "Opened Travancore temples to all Hindus; the Cochin ruler and the Zamorin resisted similar reform.",
+   "Preceded by the Vaikom Satyagraha, Sree Narayana Guru's reforms and a 1932 committee.",
+   "Kerala marked the 90th anniversary on 12 November 2026; critics stress social struggle (Vaikom, SNDP) over royal generosity, as in the 2023 row when a Devaswom Board notice glorifying the royal family was withdrawn.",
+   "Anti-untouchability steps: Poona Pact (1932), Harijan Sevak Sangh and Temple Entry Acts of other provinces."
+  ],
+  "present": "Temple entry debates (Sabarimala, Indian Young Lawyers v State of Kerala 2018) continue; the anniversary highlighted who owns the credit for social reform.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Social reform movements in Kerala",
+    "Untouchability and caste"
+   ],
+   "psir": [
+    "Social movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Vaikom Satyagraha against untouchability",
+    "kind": "thematic",
+    "note": "Movement preceding the Proclamation"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Gandhi and Ambedkar on amelioration of the downtrodden",
+    "kind": "thematic",
+    "note": "Temple entry as strategy"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Gandhi on untouchables' improvement by temple entry",
+    "kind": "thematic",
+    "note": "Gandhian view"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Date: 12 Nov 1936; Travancore.",
+    "Vaikom Satyagraha: 1924-25.",
+    "Maharaja: Chithira Thirunal."
+   ],
+   "traps": [
+    "Proclamation applied to Travancore, not whole of Kerala.",
+    "Satyagraha at Vaikom preceded; the Proclamation was a royal decree."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of princely state vs British India.",
+    "Reformers versus state initiative.",
+    "Continuing inequalities of access."
+   ],
+   "way": [
+    "Enforce Article 17 and 25(2)(b).",
+    "Education and social mobilisation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Temple Entry Proclamation was issued in:",
+    "opts": [
+     "Mysore",
+     "Travancore",
+     "Baroda",
+     "Cochin"
+    ],
+    "ans": "B",
+    "exp": "Travancore, 1936."
+   },
+   {
+    "q": "Which preceded the Proclamation?",
+    "opts": [
+     "Vaikom Satyagraha",
+     "Quit India",
+     "Dandi March",
+     "Poona Pact"
+    ],
+    "ans": "A",
+    "exp": "1924-25."
+   }
+  ],
+  "angles": [
+   "Temple entry and caste reform in India."
+  ],
+  "examples": [
+   "Article 25(2)(b) allows opening Hindu religious institutions to all classes."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Temple Entry Proclamation",
+    "u": "https://en.wikipedia.org/wiki/Temple_Entry_Proclamation"
+   }
+  ]
+ },
+ {
+  "id": "1113-kabul-fall-2001",
+  "date": "2001-11-13",
+  "year": 2001,
+  "title": "Northern Alliance enters Kabul; Taliban regime collapses",
+  "cat": "IR",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "After the 9/11 attacks, US-led operations began on 7 October 2001. Northern Alliance forces entered Kabul on 13 November 2001. The Bonn conference (27 November-5 December) set up an interim authority under Hamid Karzai.",
+  "facts": [
+   "Operation Enduring Freedom began 7 October 2001.",
+   "Kabul fell on 13 November 2001.",
+   "Bonn Agreement signed 5 December 2001 established interim authority.",
+   "UNSC Resolution 1386 created ISAF in December 2001.",
+   "India reopened its embassy in Kabul in 2001-02 and became a major development partner."
+  ],
+  "present": "India re-engages with the Taliban administration since 2021, with technical mission upgraded to embassy-level; PSIR2 2026 asked about Pakistan-Afghanistan tensions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India's neighbourhood: Afghanistan",
+    "Terrorism and global order"
+   ],
+   "psir": [
+    "India's foreign policy: neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "India's options on Pakistan-Afghanistan tensions",
+    "kind": "direct",
+    "note": "Afghanistan policy"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "India regaining foothold in Afghanistan after Taliban",
+    "kind": "direct",
+    "note": "Re-engagement"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Taliban takeover and India's strategic interests",
+    "kind": "direct",
+    "note": "Strategic impact"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "ISAF withdrawal and regional security implications",
+    "kind": "direct",
+    "note": "Post-2014 security"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Bonn Agreement: Dec 2001.",
+    "ISAF created by UNSC 1386.",
+    "Zaranj-Delaram highway built by India."
+   ],
+   "traps": [
+    "Bonn Agreement 2001 differs from Bonn climate secretariat.",
+    "Taliban return in Aug 2021."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Security, connectivity and development.",
+    "Pakistan factor.",
+    "Chabahar access."
+   ],
+   "way": [
+    "Calibrated engagement and humanitarian aid.",
+    "Regional multilateral platforms."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Bonn Agreement 2001 related to:",
+    "opts": [
+     "Afghanistan",
+     "Iraq",
+     "Bosnia",
+     "Libya"
+    ],
+    "ans": "A",
+    "exp": "Interim authority."
+   },
+   {
+    "q": "Who headed the interim administration?",
+    "opts": [
+     "Karzai",
+     "Ghani",
+     "Rabbani",
+     "Najibullah"
+    ],
+    "ans": "A",
+    "exp": "Hamid Karzai."
+   }
+  ],
+  "angles": [
+   "Afghanistan after 25 years: lessons for India."
+  ],
+  "examples": [
+   "India built Afghan Parliament building (inaugurated 2015)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Bonn Agreement",
+    "u": "https://peacemaker.un.org"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1117-prince-of-wales-1921",
+  "date": "1921-11-17",
+  "year": 1921,
+  "title": "Boycott of Prince of Wales's visit; hartal in Bombay",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "bg": "During the Non-Cooperation Movement the Congress and Khilafat leaders boycotted the Prince of Wales's visit. He landed at Bombay on 17 November 1921 amid hartals and riots, and Gandhi's movement peaked before Chauri Chaura in February 1922.",
+  "facts": [
+   "Prince of Wales landed at Bombay on 17 November 1921.",
+   "Congress called a boycott; hartals were observed across the country.",
+   "Riots in Bombay on 17-20 November 1921 (about 58 dead) led Gandhi to fast from 19 November.",
+   "Non-Cooperation Movement was launched in 1920 and withdrawn after Chauri Chaura (February 1922).",
+   "Government of India Act 1919 dyarchy was the constitutional context."
+  ],
+  "present": "Study as a case of mass boycott and its violence control, relevant to peaceful protest ethics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Non-Cooperation Movement",
+    "Khilafat"
+   ],
+   "psir": [
+    "Nationalist movement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Gandhi's constructive programme in Non-Cooperation",
+    "kind": "thematic",
+    "note": "NCM"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Non-Cooperation movement and other movements",
+    "kind": "thematic",
+    "note": "Movement sequence"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Visit: Nov 1921.",
+    "NCM withdrawn: Feb 1922.",
+    "Khilafat linked."
+   ],
+   "traps": [
+    "Simon Commission boycott was 1928.",
+    "Prince of Wales visit differs from Duke of Connaught."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Mass mobilisation.",
+    "Hindu-Muslim unity.",
+    "Violence and Gandhian method."
+   ],
+   "way": [
+    "Peaceful protest ethics."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "NCM was withdrawn after:",
+    "opts": [
+     "Chauri Chaura",
+     "Dandi",
+     "Bardoli",
+     "Jallianwala"
+    ],
+    "ans": "A",
+    "exp": "1922."
+   },
+   {
+    "q": "Which visit was boycotted in 1921?",
+    "opts": [
+     "Prince of Wales",
+     "Simon",
+     "Cripps",
+     "Cabinet"
+    ],
+    "ans": "A",
+    "exp": "Hartal."
+   }
+  ],
+  "angles": [
+   "Boycott as a political tool."
+  ],
+  "examples": [
+   "Bardoli resolution 1922."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Non-Cooperation movement",
+    "u": "https://en.wikipedia.org/wiki/Non-cooperation_movement"
+   }
+  ]
+ },
+ {
+  "id": "1119-farm-laws-repeal-2021",
+  "date": "2021-11-19",
+  "year": 2021,
+  "title": "Government announces repeal of three farm laws",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 19 November 2021 the Prime Minister announced repeal of the three farm laws enacted in September 2020 after a year-long farmers' protest. Parliament passed the Farm Laws Repeal Act 2021 on 29 November 2021.",
+  "facts": [
+   "Laws: Farmers' Produce Trade and Commerce Act, Farmers (Empowerment and Protection) Agreement on Price Assurance and Farm Services Act, Essential Commodities (Amendment) Act, all 2020.",
+   "Supreme Court stayed implementation in January 2021 and set up an expert committee.",
+   "Repeal announced 19 November 2021; Repeal Act passed in Parliament 29 November 2021.",
+   "Protests centred on MSP legal guarantee and APMC mandis.",
+   "MSP committee was constituted in July 2022."
+  ],
+  "present": "Demand for a legal MSP guarantee persists; GS3 2026 and 2014 asked about APMC and agriculture technology missions.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "ESSAY"
+   ],
+   "micro": [
+    "Agricultural marketing reforms",
+    "MSP",
+    "Law-making"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "APMCs impeding agricultural development",
+    "kind": "thematic",
+    "note": "APMC reform"
+   },
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Technology missions in agriculture",
+    "kind": "thematic",
+    "note": "Agriculture reform context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Repeal Act: 29 Nov 2021.",
+    "Three farm laws: 2020.",
+    "Agriculture is a State subject."
+   ],
+   "traps": [
+    "Farm laws were repealed, not struck down by SC.",
+    "Essential Commodities amendment was one of the three."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism: agriculture is State subject.",
+    "Consultation in law-making.",
+    "MSP and market reform."
+   ],
+   "way": [
+    "Pre-legislative consultation.",
+    "Gradual market reforms with price support."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Farm Laws Repeal Act was passed in:",
+    "opts": [
+     "2020",
+     "2021",
+     "2022",
+     "2019"
+    ],
+    "ans": "B",
+    "exp": "29 Nov 2021."
+   },
+   {
+    "q": "Agriculture falls under:",
+    "opts": [
+     "State List",
+     "Union List",
+     "Concurrent",
+     "Residuary"
+    ],
+    "ans": "A",
+    "exp": "Entry 14."
+   }
+  ],
+  "angles": [
+   "Farm laws repeal: lessons for legislation."
+  ],
+  "examples": [
+   "Delhi border protests lasted about 13 months."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PRS: Farm Laws Repeal Bill 2021",
+    "u": "https://prsindia.org"
+   }
+  ]
+ }
+]

@@ -1,0 +1,176 @@
+{
+ "month": "2028-10",
+ "coverage": "medium",
+ "note": "24 items; 5-year-step anniversaries (Andhra 1953, LTBT 1963, Yom Kippur 1973, Lajpat Rai 1928) plus recent Mains hooks. Accuracy pass: dates checked on Wikipedia/PIB-linked search; facts tagged from memory remain unchecked. Scheduled Oct 2028 events (Nobel announcements, US election run-up) are anticipated, not confirmed.",
+ "idx": {
+  "GS1": [
+   "1001-andhra-state-1953",
+   "1002-guinea-independence-1958",
+   "1001-ussr-five-year-plan-1928",
+   "1002-bihar-caste-survey-2023",
+   "1014-amartya-sen-nobel-1998",
+   "1021-azad-hind-govt-1943",
+   "1012-cyclone-phailin-2013",
+   "1030-lajpat-rai-lathicharge-1928",
+   "1031-statue-of-unity-2018",
+   "1001-tuvalu-independence-1978",
+   "1017-supriyo-same-sex-2023"
+  ],
+  "GS2": [
+   "1001-andhra-state-1953",
+   "1001-ec-multimember-1993",
+   "1002-guinea-independence-1958",
+   "1007-pakistan-ayub-coup-1958",
+   "1002-bihar-caste-survey-2023",
+   "1006-yom-kippur-war-1973",
+   "1017-oil-embargo-1973",
+   "1007-hamas-attack-2023",
+   "1010-ltbt-1963",
+   "1010-india-us-123-2008",
+   "1012-nhrc-1993",
+   "1016-pinochet-arrest-1998",
+   "1017-supriyo-same-sex-2023",
+   "1023-wye-river-1998",
+   "1023-sino-japan-treaty-1978",
+   "1031-statue-of-unity-2018"
+  ],
+  "GS3": [
+   "1001-ussr-five-year-plan-1928",
+   "1017-oil-embargo-1973",
+   "1010-india-us-123-2008",
+   "1014-amartya-sen-nobel-1998",
+   "1015-shenzhou-5-2003",
+   "1022-chandrayaan-1-2008",
+   "1012-cyclone-phailin-2013",
+   "1001-tuvalu-independence-1978"
+  ],
+  "GS4": [
+   "1014-amartya-sen-nobel-1998",
+   "1016-pinochet-arrest-1998",
+   "1031-statue-of-unity-2018"
+  ],
+  "ESSAY": [
+   "1014-amartya-sen-nobel-1998",
+   "1015-shenzhou-5-2003",
+   "1012-cyclone-phailin-2013",
+   "1017-supriyo-same-sex-2023",
+   "1001-tuvalu-independence-1978"
+  ],
+  "PSIR": [
+   "1001-ec-multimember-1993",
+   "1002-guinea-independence-1958",
+   "1007-pakistan-ayub-coup-1958",
+   "1002-bihar-caste-survey-2023",
+   "1006-yom-kippur-war-1973",
+   "1007-hamas-attack-2023",
+   "1010-ltbt-1963",
+   "1010-india-us-123-2008",
+   "1012-nhrc-1993",
+   "1014-amartya-sen-nobel-1998",
+   "1015-shenzhou-5-2003",
+   "1016-pinochet-arrest-1998",
+   "1023-wye-river-1998",
+   "1023-sino-japan-treaty-1978",
+   "1001-tuvalu-independence-1978"
+  ],
+  "PRELIMS": [
+   "1001-andhra-state-1953",
+   "1001-ec-multimember-1993",
+   "1010-ltbt-1963",
+   "1012-nhrc-1993",
+   "1021-azad-hind-govt-1943",
+   "1022-chandrayaan-1-2008",
+   "1030-lajpat-rai-lathicharge-1928",
+   "1031-statue-of-unity-2018",
+   "1017-supriyo-same-sex-2023"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Government of Bihar",
+   "year": 2023,
+   "title": "Caste-based Survey",
+   "findings": "EBC 36.01%, OBC 27.13%, SC 19.65%; basis for later quota increase struck down in 2024.",
+   "status": "Census 2027 to enumerate castes",
+   "src": "https://state.bihar.gov.in"
+  },
+  {
+   "body": "Supreme Court",
+   "year": 2023,
+   "title": "Anoop Baranwal v Union of India",
+   "findings": "Interim panel for CEC and EC appointments; replaced by 2023 Act.",
+   "status": "Challenge to 2023 Act: status to be rechecked (from memory)",
+   "src": "https://www.sci.gov.in"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Andhra State: 1 Oct 1953, Kurnool, T. Prakasam.",
+   "LTBT in force 10 Oct 1963; bans atmosphere, space, underwater tests.",
+   "NHRC constituted 12 Oct 1993 under PHRA 1993.",
+   "Chandrayaan-1: 22 Oct 2008, PSLV-C11.",
+   "Azad Hind Government: 21 Oct 1943, Singapore.",
+   "Statue of Unity: 31 Oct 2018, 182 m."
+  ],
+  "traps": [
+   "Andhra State (1953) differs from Andhra Pradesh (1956).",
+   "LTBT allows underground tests; CTBT is not in force.",
+   "NHRC is statutory; ECI is constitutional.",
+   "Bihar caste survey was by the state, Census is a Union subject."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Federalism and reorganisation",
+   "qs": [
+    "Linguistic states strengthened Indian unity: critically examine.",
+    "Caste census and reservation ceiling: examine implications."
+   ]
+  },
+  {
+   "theme": "West Asia and energy",
+   "qs": [
+    "Evaluate India's balancing in West Asia since 2023.",
+    "Energy security lessons from the 1973 oil shock."
+   ]
+  },
+  {
+   "theme": "Institutions and rights",
+   "qs": [
+    "Is NHRC effective? Suggest reforms.",
+    "Independence of the Election Commission after the 2023 Act."
+   ]
+  }
+ ],
+ "essay": [
+  "Development as freedom",
+  "Space as the new frontier of national prestige",
+  "Courts, legislatures and social change"
+ ],
+ "top": [
+  {
+   "id": "1001-ec-multimember-1993",
+   "why": "Direct recent PSIR and GS2 hook; 2023 Act"
+  },
+  {
+   "id": "1002-bihar-caste-survey-2023",
+   "why": "Caste census in Census 2027; PSIR 2025 direct"
+  },
+  {
+   "id": "1007-hamas-attack-2023",
+   "why": "PSIR2 2024 direct; West Asia recurring"
+  },
+  {
+   "id": "1012-nhrc-1993",
+   "why": "Repeated PYQs across GS2, PSIR and Prelims"
+  },
+  {
+   "id": "1001-andhra-state-1953",
+   "why": "Linguistic states PYQ 2016 and 2026"
+  },
+  {
+   "id": "1021-azad-hind-govt-1943",
+   "why": "Frequent Prelims theme"
+  }
+ ]
+}

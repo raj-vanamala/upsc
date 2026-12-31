@@ -1,0 +1,181 @@
+{
+ "month": "2026-07",
+ "coverage": "medium",
+ "note": "27 items: 5-year-step anniversaries plus July 2026 events. Verified against PRS, LiveLaw, AIR, SC Observer, Wikipedia; remaining unflagged-memory facts are tagged (from memory) in the text.",
+ "idx": {
+  "GS1": [
+   "0701-cpc-1921",
+   "0702-vietnam-1976",
+   "0704-us-declaration-1776",
+   "0704-philippines-1946",
+   "0723-tilak-1856",
+   "0726-widow-remarriage-1856",
+   "0729-muslim-league-1946",
+   "0701-warsaw-start-1991",
+   "0726-suez-1956",
+   "0709-kissinger-1971",
+   "0709-south-sudan-2011",
+   "0701-census-houselisting-2026",
+   "0725-sarnath-whs-2026"
+  ],
+  "GS2": [
+   "0708-icj-nuclear-1996",
+   "0712-pca-south-china-sea-2016",
+   "0706-ministry-cooperation-2021",
+   "0724-vande-mataram-bill-2026",
+   "0730-public-exams-amendment-2026",
+   "0720-monsoon-session-sc-judges-2026",
+   "0701-india-japan-summit-2026",
+   "0707-nato-ankara-2026",
+   "0701-vbgramg-rules-2026",
+   "0701-census-houselisting-2026",
+   "0729-vanashakti-review-2026"
+  ],
+  "GS3": [
+   "0705-dolly-1996",
+   "0701-1991-reforms",
+   "0729-vanashakti-review-2026",
+   "0715-semicon-2-2026",
+   "0731-cabinet-package-2026",
+   "0701-vbgramg-rules-2026"
+  ],
+  "GS4": [
+   "0726-widow-remarriage-1856",
+   "0730-public-exams-amendment-2026",
+   "0729-vanashakti-review-2026",
+   "0705-dolly-1996"
+  ],
+  "ESSAY": [
+   "0701-1991-reforms",
+   "0726-widow-remarriage-1856",
+   "0730-public-exams-amendment-2026",
+   "0724-vande-mataram-bill-2026"
+  ],
+  "PSIR": [
+   "0701-cpc-1921",
+   "0702-vietnam-1976",
+   "0704-us-declaration-1776",
+   "0708-icj-nuclear-1996",
+   "0726-suez-1956",
+   "0729-muslim-league-1946",
+   "0709-kissinger-1971",
+   "0712-pca-south-china-sea-2016",
+   "0709-south-sudan-2011",
+   "0701-india-japan-summit-2026",
+   "0707-nato-ankara-2026",
+   "0701-warsaw-start-1991",
+   "0706-ministry-cooperation-2021",
+   "0720-monsoon-session-sc-judges-2026",
+   "0701-census-houselisting-2026"
+  ],
+  "PRELIMS": [
+   "0723-tilak-1856",
+   "0726-widow-remarriage-1856",
+   "0705-dolly-1996",
+   "0701-1991-reforms",
+   "0724-vande-mataram-bill-2026",
+   "0720-monsoon-session-sc-judges-2026",
+   "0715-semicon-2-2026",
+   "0731-cabinet-package-2026",
+   "0706-ministry-cooperation-2021",
+   "0729-muslim-league-1946",
+   "0725-sarnath-whs-2026"
+  ]
+ },
+ "banks": [
+  {
+   "body": "PRS Legislative Research",
+   "year": 2026,
+   "title": "Monsoon Session 2026 vital stats",
+   "findings": "Lok Sabha worked 15 per cent and Rajya Sabha 33 per cent of scheduled time (government says 19 and 39); 11 or 12 Bills passed depending on source.",
+   "status": "Session ended 13 August 2026",
+   "src": "https://prsindia.org/sessiontrack/monsoon-session-2026/vital-stats"
+  },
+  {
+   "body": "Ministry of Home Affairs",
+   "year": 2026,
+   "title": "Census 2027 houselisting notification",
+   "findings": "Phase I from 1 April to 30 September 2026; self-enumeration in 16 languages.",
+   "status": "Population enumeration expected February 2027",
+   "src": "https://www.business-standard.com/india-news/census-2027-centre-notifies-first-phase-house-listing-april-1-126010701331_1.html"
+  },
+  {
+   "body": "NATO",
+   "year": 2026,
+   "title": "Ankara Summit Declaration",
+   "findings": "Article 5 reaffirmed (ironclad commitment); about EUR 70 billion for Ukraine in 2026.",
+   "status": "Adopted 8 July 2026",
+   "src": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Suez nationalised 26 July 1956; Widow Remarriage Act 26 July 1856; Tilak born 23 July 1856.",
+   "Rupee devalued 1 and 3 July 1991; NIP 24 July 1991.",
+   "Dolly: SCNT, born 5 July 1996.",
+   "SC judges 33 to 37 excluding CJI (Act 14 of 2026).",
+   "Semicon 2.0: Rs 1,27,500 crore, approved 15 July 2026.",
+   "Ministry of Cooperation created 6 July 2021; Article 43B."
+  ],
+  "traps": [
+   "Advisory opinions of ICJ are non-binding.",
+   "Dolly was SCNT, not IVF.",
+   "Philippines independence from US 1946, not Spain.",
+   "Direct Action Day 16 August 1946 differs from Cabinet Mission plan date 16 May 1946."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Parliament, judiciary and legislative scrutiny",
+   "qs": [
+    "Does increasing Supreme Court strength solve pendency?",
+    "Assess the quality of legislative scrutiny in recent sessions."
+   ]
+  },
+  {
+   "theme": "Cold War and arms control",
+   "qs": [
+    "Evaluate whether NATO has outlived its purpose.",
+    "Examine the decline of arms control since 1991."
+   ]
+  },
+  {
+   "theme": "Reforms and industrial policy",
+   "qs": [
+    "Assess India's 1991 reforms 35 years on.",
+    "Can India become a semiconductor hub?"
+   ]
+  }
+ ],
+ "essay": [
+  "Law as an instrument of social change",
+  "Reforms: rescue in crisis or lasting transformation",
+  "Symbols, patriotism and freedom"
+ ],
+ "top": [
+  {
+   "id": "0720-monsoon-session-sc-judges-2026",
+   "why": "Polity-heavy, recent, direct prelims link"
+  },
+  {
+   "id": "0724-vande-mataram-bill-2026",
+   "why": "New Act, free speech and symbols"
+  },
+  {
+   "id": "0701-1991-reforms",
+   "why": "Core economy and essay anchor, 35 years"
+  },
+  {
+   "id": "0701-census-houselisting-2026",
+   "why": "Direct 2025 PSIR1 theme"
+  },
+  {
+   "id": "0707-nato-ankara-2026",
+   "why": "Matches 2026 PSIR2 question"
+  },
+  {
+   "id": "0712-pca-south-china-sea-2016",
+   "why": "UNCLOS and SCS PYQs"
+  }
+ ]
+}

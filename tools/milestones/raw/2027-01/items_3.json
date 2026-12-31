@@ -1,0 +1,892 @@
+[
+ {
+  "id": "0123-bose-1897",
+  "date": "1897-01-23",
+  "year": 1897,
+  "title": "Birth of Subhas Chandra Bose",
+  "cat": "Personality",
+  "age": 130,
+  "label": "130th birth anniversary",
+  "bg": "Born at Cuttack on 23 January 1897, Bose resigned from the ICS, became Congress president (1938-39), formed the Forward Bloc (1939) and led the Indian National Army with Japanese support. India marks the day as Parakram Diwas since 2021.",
+  "facts": [
+   "Born 23 January 1897 at Cuttack, Odisha.",
+   "Congress president 1938, re-elected 1939 against Gandhi's candidate (Haripura/Tripuri sessions from memory); resigned and founded Forward Bloc on 22 June 1939.",
+   "Left Calcutta in January 1941; took command of the INA on 4 July 1943; Provisional Government of Azad Hind 21 October 1943 (from memory).",
+   "Slogans: 'Jai Hind' and 'Dilli Chalo'.",
+   "Government notified 23 January as Parakram Diwas on 19 January 2021 (Bose's 125th anniversary)."
+  ],
+  "present": "Parakram Diwas 2027 and debates on INA's role and Bose's legacy feature each January.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Freedom struggle: radical streams, INA"
+   ],
+   "psir": [
+    "Indian political thought: nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Difference in approach of Bose and Gandhi in the freedom struggle",
+    "kind": "direct",
+    "note": "Personalities"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Factors contributing to formation of Forward Bloc by Bose in 1939",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 2026 tested Forward Bloc"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Bose born 23 January 1897 at Cuttack.",
+    "Azad Hind government formed 21 October 1943 in Singapore.",
+    "Forward Bloc founded 1939."
+   ],
+   "traps": [
+    "INA was first formed by Mohan Singh and Rash Behari Bose before Subhas took over.",
+    "Haripura (1938) and Tripuri (1939) are different sessions."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Militant versus non-violent strategies.",
+    "Role of Axis alliance.",
+    "INA trials 1945-46 and mutiny effects."
+   ],
+   "way": [
+    "Appreciate both streams of freedom struggle in answers.",
+    "Use INA trials as turning point."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Provisional Government of Free India was formed by Bose in:",
+    "opts": [
+     "1941",
+     "1943",
+     "1944",
+     "1945"
+    ],
+    "ans": "B",
+    "exp": "21 October 1943."
+   },
+   {
+    "q": "Parakram Diwas is observed on:",
+    "opts": [
+     "23 January",
+     "26 January",
+     "30 January",
+     "12 January"
+    ],
+    "ans": "A",
+    "exp": "Bose's birth anniversary."
+   }
+  ],
+  "angles": [
+   "Compare Bose and Gandhi on means and ends of freedom struggle."
+  ],
+  "examples": [
+   "INA trials at Red Fort 1945.",
+   "Forward Bloc founded 1939."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Subhas Chandra Bose",
+    "u": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
+   },
+   {
+    "t": "PIB: Parakram Diwas notification",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1741488"
+   }
+  ]
+ },
+ {
+  "id": "0123-tpp-withdrawal-2017",
+  "date": "2017-01-23",
+  "year": 2017,
+  "title": "US withdraws from the Trans-Pacific Partnership",
+  "cat": "Economy",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 23 January 2017, days after taking office, US President Donald Trump signed a memorandum withdrawing the US from the Trans-Pacific Partnership signed in February 2016; remaining members later concluded the CPTPP in 2018.",
+  "facts": [
+   "US withdrawal memorandum signed 23 January 2017 by President Trump, three days after his inauguration on 20 January.",
+   "TPP was signed on 4 February 2016 at Auckland by 12 countries including the US and Japan.",
+   "Remaining eleven concluded CPTPP; in force 30 December 2018.",
+   "India was not part of TPP. (from memory)",
+   "Marked a shift to bilateral trade deals. (from memory)"
+  ],
+  "present": "US tariffs of 2025-26 and the rise of bilateralism echo the 2017 pivot.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Trade blocs and protectionism"
+   ],
+   "psir": [
+    "IR: US foreign policy; globalisation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Protectionism and bilateralism versus free trade",
+    "kind": "thematic",
+    "note": "Trade policy"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Shift of global trade centre to Indo-Pacific",
+    "kind": "thematic",
+    "note": "Indo-Pacific"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "US withdrew 23 January 2017.",
+    "CPTPP in force 30 December 2018.",
+    "TPP signed 4 February 2016."
+   ],
+   "traps": [
+    "TPP is not RCEP; US not in RCEP.",
+    "India never joined TPP or CPTPP."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rise of economic nationalism.",
+    "China-led versus US-led trade rules.",
+    "Implications for India."
+   ],
+   "way": [
+    "Diversify via FTAs and supply-chain deals.",
+    "Engage IPEF selectively."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "US withdrew from TPP in:",
+    "opts": [
+     "2015",
+     "2017",
+     "2019",
+     "2021"
+    ],
+    "ans": "B",
+    "exp": "23 January 2017."
+   },
+   {
+    "q": "Successor to TPP after US exit:",
+    "opts": [
+     "RCEP",
+     "CPTPP",
+     "IPEF",
+     "APEC"
+    ],
+    "ans": "B",
+    "exp": "CPTPP."
+   }
+  ],
+  "angles": [
+   "Examine how US trade policy shifts affect India."
+  ],
+  "examples": [
+   "IPEF launched 2022.",
+   "CPTPP UK accession 2024."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Trans-Pacific Partnership",
+    "u": "https://en.wikipedia.org/wiki/Trans-Pacific_Partnership"
+   }
+  ]
+ },
+ {
+  "id": "0127-outer-space-treaty-1967",
+  "date": "1967-01-27",
+  "year": 1967,
+  "title": "Outer Space Treaty opened for signature",
+  "cat": "S&T",
+  "age": 60,
+  "label": "60th anniversary (Diamond)",
+  "bg": "The Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies, opened for signature in Moscow, London and Washington on 27 January 1967 and entered into force on 10 October 1967; it remains the basis of space law.",
+  "facts": [
+   "Opened for signature 27 January 1967; entered into force 10 October 1967.",
+   "Bans national appropriation of space and stationing of nuclear weapons or WMD in orbit.",
+   "India signed on 3 March 1967 and ratified on 18 January 1982 (UN treaty record).",
+   "States bear international responsibility for national activities, including private actors.",
+   "Followed by Rescue Agreement (1968), Liability (1972), Registration (opened 1975, in force 1976) and Moon (1979) agreements."
+  ],
+  "present": "IN-SPACe, the Space Activities Bill debate, Artemis Accords (India joined 2023) and space militarisation make updating space law relevant.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space law; space governance"
+   ],
+   "psir": [
+    "IR: arms control"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Opened for signature 27 January 1967; in force 10 October 1967.",
+    "Prohibits WMD in orbit, not all military use.",
+    "India signed 1967 and ratified 1982."
+   ],
+   "traps": [
+    "Treaty does not ban conventional weapons in space.",
+    "The Moon Agreement 1979 is different; India is a party but with limited global ratification."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Common heritage versus commercial appropriation.",
+    "Private space actors' liability.",
+    "Space militarisation and debris."
+   ],
+   "way": [
+    "India needs a comprehensive Space Activities law.",
+    "Support PAROS and space-traffic management norms."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Outer Space Treaty entered into force in:",
+    "opts": [
+     "1957",
+     "1967",
+     "1972",
+     "1979"
+    ],
+    "ans": "B",
+    "exp": "10 October 1967."
+   },
+   {
+    "q": "The treaty prohibits:",
+    "opts": [
+     "All military activity",
+     "Nuclear weapons in orbit",
+     "Satellite launches",
+     "Moon landings"
+    ],
+    "ans": "B",
+    "exp": "It bans WMD in orbit, not all military use."
+   }
+  ],
+  "angles": [
+   "Is the Outer Space Treaty adequate for the era of private space firms? Discuss."
+  ],
+  "examples": [
+   "Artemis Accords: India joined 2023.",
+   "Anti-satellite test 'Mission Shakti' 2019."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Outer Space Treaty status (India)",
+    "body": "UN treaty record: India signed 3 March 1967 and ratified 18 January 1982; treaty in force 10 October 1967.",
+    "src": "https://treaties.un.org/doc/Publication/UNTS/Volume%201297/volume-1297-A-8843-English_French.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "UN treaty record: Outer Space Treaty",
+    "u": "https://treaties.un.org/doc/Publication/UNTS/Volume%201297/volume-1297-A-8843-English_French.pdf"
+   },
+   {
+    "t": "Wikipedia: Outer Space Treaty",
+    "u": "https://en.wikipedia.org/wiki/Outer_Space_Treaty"
+   }
+  ]
+ },
+ {
+  "id": "0127-india-central-asia-2022",
+  "date": "2022-01-27",
+  "year": 2022,
+  "title": "First India-Central Asia Summit (virtual)",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 27 January 2022 Prime Minister Modi hosted the first India-Central Asia Summit virtually with the presidents of Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan, elevating the Dialogue (2019) to summit level and adopting the Delhi Declaration.",
+  "facts": [
+   "Held 27 January 2022 in virtual format with all five Central Asian presidents.",
+   "Institutionalised summit every two years; Delhi Declaration adopted.",
+   "India-Central Asia Dialogue began 2019 at foreign minister level. (from memory)",
+   "Connectivity via Chabahar port and INSTC; Connect Central Asia policy dates to 2012. (from memory)",
+   "The second India-Central Asia Summit is to be held in India in 2027, per MEA (UzDaily report, Aug 2026); date not announced."
+  ],
+  "present": "Central Asia's critical minerals and connectivity gain weight as India diversifies from China and Russia.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India's extended neighbourhood: Central Asia"
+   ],
+   "psir": [
+    "India's foreign policy: extended neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "India's relations with Central Asian Republics",
+    "kind": "direct",
+    "note": "CAR policy"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Outside powers in Central Asia; India joining SCO",
+    "kind": "thematic",
+    "note": "Central Asia"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "First summit 27 January 2022; virtual.",
+    "Five CARs: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan.",
+    "Connect Central Asia policy launched 2012."
+   ],
+   "traps": [
+    "Afghanistan is not part of the five-nation summit.",
+    "Chabahar is in Iran, not Central Asia."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Energy and minerals.",
+    "Connectivity gap: no direct land route.",
+    "Competition with China and Russia."
+   ],
+   "way": [
+    "Operationalise Chabahar and INSTC.",
+    "Expand people-to-people and development partnerships."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "How many Central Asian states attended the 2022 summit?",
+    "opts": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "ans": "C",
+    "exp": "Five presidents."
+   },
+   {
+    "q": "Connect Central Asia policy was launched in:",
+    "opts": [
+     "2005",
+     "2012",
+     "2019",
+     "2022"
+    ],
+    "ans": "B",
+    "exp": "2012."
+   }
+  ],
+  "angles": [
+   "Evaluate India's Central Asia strategy."
+  ],
+  "examples": [
+   "INSTC corridor.",
+   "Chabahar port."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA: India-Central Asia Summit",
+    "u": "https://www.mea.gov.in/"
+   },
+   {
+    "t": "UzDaily: India-Central Asia Summit to be held in 2027 (30 Aug 2026)",
+    "u": "https://www.uzdaily.uz/en/india-central-asia-summit-to-be-held-in-2027/"
+   }
+  ]
+ },
+ {
+  "id": "0127-india-eu-fta-2026",
+  "date": "2026-01-27",
+  "year": 2026,
+  "title": "India-EU FTA: concluded 27 Jan 2026, signed 16 Dec 2026; ratification pending",
+  "cat": "Economy",
+  "age": 1,
+  "label": "1st anniversary (follow-up)",
+  "bg": "India and the EU announced conclusion of FTA negotiations at the India-EU summit in New Delhi on 27 January 2026, a day after EU leaders were Republic Day chief guests. News reports say the agreement was signed in Brussels on 16 December 2026; ratification and entry into force remain pending.",
+  "facts": [
+   "Conclusion announced 27 January 2026 at New Delhi; negotiations began 2007, relaunched June 2022.",
+   "Signed 16 December 2026 in Brussels in the presence of Modi, von der Leyen and Costa (news reports; I did not read the text of the agreement).",
+   "Not yet in force: commerce secretary Rajesh Agrawal expects ratification to take 3-4 months plus about a month for implementation, i.e. around mid-2027 (expectation only).",
+   "EU Council authorised signing on 9 December 2026 (per report); EU Parliament consent is needed before entry into force (from memory).",
+   "EU leaders were Republic Day 2026 chief guests (von der Leyen and Costa)."
+  ],
+  "present": "Ratification during early 2027 and entry into force around mid-2027 (commerce secretary's expectation, not official schedule) would be a major trade development and ties into protectionism debates.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "India's FTAs; EU relations"
+   ],
+   "psir": [
+    "India's foreign policy: Europe"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Tariff threats pushing India and EU closer; evaluate partnership",
+    "kind": "direct",
+    "note": "India-EU partnership"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Protectionism challenges",
+    "kind": "thematic",
+    "note": "Trade"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Talks concluded 27 January 2026; agreement signed 16 December 2026; not yet in force.",
+    "Signing is separate from ratification and entry into force.",
+    "Relaunched June 2022 after earlier talks stalled."
+   ],
+   "traps": [
+    "Conclusion of negotiations is not signing or ratification.",
+    "EU Parliament consent is required before entry into force."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Market access versus sensitive sectors.",
+    "CBAM and standards.",
+    "Services and mobility."
+   ],
+   "way": [
+    "Seek CBAM flexibility.",
+    "Prepare MSMEs for compliance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India-EU FTA negotiations were relaunched in:",
+    "opts": [
+     "2013",
+     "2018",
+     "2022",
+     "2025"
+    ],
+    "ans": "C",
+    "exp": "Talks were relaunched in June 2022."
+   },
+   {
+    "q": "After signing, an FTA needs:",
+    "opts": [
+     "Only India's cabinet",
+     "Ratification and consent",
+     "UNGA nod",
+     "Nothing"
+    ],
+    "ans": "B",
+    "exp": "Ratification and EU parliamentary consent."
+   }
+  ],
+  "angles": [
+   "Evaluate the India-EU FTA's opportunities and challenges."
+  ],
+  "examples": [
+   "India-UK CETA.",
+   "EFTA TEPA 2024."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Onmanorama: India, EU sign FTA (16 Dec 2026)",
+    "u": "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html"
+   },
+   {
+    "t": "Asia News Network: signing in Brussels",
+    "u": "https://asianews.network/india-eu-sign-mother-of-all-deals-in-brussels-in-presence-of-pm-modi-top-eu-leaders/"
+   },
+   {
+    "t": "Business Today: talks concluded",
+    "u": "https://www.businesstoday.in/latest/economy/story/india-eu-fta-talks-concluded-pact-may-come-into-force-next-year-512897-2026-01-26"
+   }
+  ]
+ },
+ {
+  "id": "0129-india-israel-1992",
+  "date": "1992-01-29",
+  "year": 1992,
+  "title": "India and Israel establish full diplomatic relations",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 29 January 1992 India under P.V. Narasimha Rao established full diplomatic relations with Israel, ending decades of a consular-level link after recognition in 1950, in the post-Cold War context and after the Madrid conference.",
+  "facts": [
+   "Full diplomatic ties established 29 January 1992.",
+   "India recognised Israel in 1950 but opposed its UN membership earlier and kept consular ties. (from memory)",
+   "Narasimha Rao government; Cold War ended and Madrid Conference 1991. (from memory)",
+   "Modi became first Indian PM to visit Israel, July 2017. (from memory)",
+   "India continues to back a two-state solution. (from memory)"
+  ],
+  "present": "Defence, agriculture and technology cooperation, plus balancing the Gulf and Palestine, keep this central.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia; India's foreign policy"
+   ],
+   "psir": [
+    "India's foreign policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "India-Israel relations acquired depth and diversity",
+    "kind": "direct",
+    "note": "India-Israel"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli ties and Palestine",
+    "kind": "thematic",
+    "note": "Palestine"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Key sectors of India-Israel cooperation",
+    "kind": "thematic",
+    "note": "Cooperation"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "I2U2 grouping",
+    "kind": "thematic",
+    "note": "Minilaterals"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "29 January 1992: full diplomatic relations.",
+    "India recognised Israel in 1950.",
+    "Modi visit July 2017."
+   ],
+   "traps": [
+    "Recognition (1950) differs from full diplomatic ties (1992).",
+    "India voted against Israel's admission to the UN in 1949."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "De-hyphenation of Israel and Palestine.",
+    "Defence and technology.",
+    "Balancing Arab states."
+   ],
+   "way": [
+    "Maintain strategic autonomy.",
+    "Expand agri-tech and water cooperation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India-Israel full diplomatic relations began:",
+    "opts": [
+     "1950",
+     "1992",
+     "2003",
+     "2017"
+    ],
+    "ans": "B",
+    "exp": "29 January 1992."
+   },
+   {
+    "q": "Which PM first visited Israel?",
+    "opts": [
+     "Vajpayee",
+     "Modi",
+     "Rao",
+     "Manmohan"
+    ],
+    "ans": "B",
+    "exp": "Modi in July 2017."
+   }
+  ],
+  "angles": [
+   "Examine evolution of India's Israel policy."
+  ],
+  "examples": [
+   "I2U2 grouping.",
+   "Israeli defence supplies."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA: India-Israel relations",
+    "u": "https://www.mea.gov.in/"
+   },
+   {
+    "t": "UPI archive: India to establish ties with Israel",
+    "u": "https://www.upi.com/Archives/1992/01/29/India-to-establish-ties-with-Israel/4957696661200/"
+   }
+  ]
+ },
+ {
+  "id": "0131-unsc-summit-1992",
+  "date": "1992-01-31",
+  "year": 1992,
+  "title": "First-ever UN Security Council summit",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 31 January 1992 the Security Council met for the first time at heads-of-state level, set the post-Cold War tone and asked Secretary-General Boutros Boutros-Ghali for recommendations that produced 'An Agenda for Peace' (June 1992).",
+  "facts": [
+   "First Security Council meeting at heads of state and government level, held 31 January 1992 in New York; PM P.V. Narasimha Rao spoke for India.",
+   "Summit statement invited the Secretary-General to prepare an analysis for circulation by 1 July 1992; this became An Agenda for Peace (June 1992, date from memory).",
+   "Focus on collective security, peacekeeping and non-proliferation.",
+   "India sat on the Council in 1992 (S/PV.3046 lists India among members present); non-permanent status from memory.",
+   "Council reform remains stalled."
+  ],
+  "present": "Calls for UNSC reform and India's permanent seat claim make the summit a point of reference.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN Security Council and reform"
+   ],
+   "psir": [
+    "IR: United Nations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Impediments to India's permanent UNSC seat",
+    "kind": "thematic",
+    "note": "UNSC reform"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Impediments to Security Council permanent seat",
+    "kind": "thematic",
+    "note": "UNSC reform"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Uniting for Consensus (Coffee Club)",
+    "kind": "thematic",
+    "note": "UNSC reform"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Summit 31 January 1992.",
+    "An Agenda for Peace June 1992.",
+    "Boutros-Ghali was Secretary-General."
+   ],
+   "traps": [
+    "Summit did not expand the Council.",
+    "Agenda for Peace introduced peacebuilding and preventive diplomacy."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Post-Cold War collective security.",
+    "Interventions and sovereignty.",
+    "Reform deadlock."
+   ],
+   "way": [
+    "Pursue reform through IGN and G4 coalitions.",
+    "Strengthen peacekeeping contributions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "An Agenda for Peace was authored by:",
+    "opts": [
+     "Hammarskjold",
+     "Boutros-Ghali",
+     "Annan",
+     "Waldheim"
+    ],
+    "ans": "B",
+    "exp": "Boutros Boutros-Ghali."
+   },
+   {
+    "q": "The first UNSC summit was in:",
+    "opts": [
+     "1985",
+     "1992",
+     "2000",
+     "2005"
+    ],
+    "ans": "B",
+    "exp": "1992."
+   }
+  ],
+  "angles": [
+   "Assess UNSC reform prospects."
+  ],
+  "examples": [
+   "G4 grouping.",
+   "Uniting for Consensus."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: An Agenda for Peace",
+    "u": "https://en.wikipedia.org/wiki/An_Agenda_for_Peace"
+   },
+   {
+    "t": "UN Digital Library: Note by the President S/23500",
+    "u": "https://digitallibrary.un.org/record/196971"
+   }
+  ]
+ },
+ {
+  "id": "0126-republic-day-2027",
+  "date": "1950-01-26",
+  "year": 1950,
+  "title": "78th Republic Day 2027 (scheduled): Sri Lankan President reported chief guest",
+  "cat": "Polity",
+  "age": 77,
+  "label": "77 years of the Republic (78th celebration, scheduled)",
+  "bg": "The Constitution came into force on 26 January 1950, making India a Republic. Reports from December 2026 say Sri Lankan President Anura Kumara Dissanayake accepted the invitation to be chief guest on 26 January 2027, without official Government confirmation seen.",
+  "facts": [
+   "Constitution came into force 26 January 1950; adopted 26 November 1949. (from memory)",
+   "26 January chosen for Purna Swaraj Day 1930. (from memory)",
+   "Chief guest 2026: EU leaders von der Leyen and Costa.",
+   "Reported 2027 chief guest: Sri Lanka's President Anura Kumara Dissanayake (Sunday Times of Sri Lanka, citing sources, and Indian media from 13 Dec 2026 say he accepted; no official MEA announcement seen). Parade on Tuesday, 26 January 2027.",
+   "Republic Day chief guests mirror India's neighbourhood and strategic signalling."
+  ],
+  "present": "Choice of a neighbourhood leader signals Neighbourhood First and Sri Lanka's strategic importance.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Constitution; India's neighbourhood policy"
+   ],
+   "psir": [
+    "Indian Govt: Constitution"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Adjectives of 'Republic' in the Preamble",
+    "kind": "thematic",
+    "note": "Republic"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Constitution in force 26 January 1950.",
+    "Chief guest invitation is by MEA.",
+    "Purna Swaraj Day 26 January 1930."
+   ],
+   "traps": [
+    "Adoption (26 November 1949) differs from commencement (26 January 1950).",
+    "Not all provisions were commenced on 26 January 1950 (citizenship, elections earlier)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Symbolism of chief guest selection.",
+    "India-Sri Lanka ties.",
+    "Constitutional values."
+   ],
+   "way": [
+    "Use Republic Day for civic education.",
+    "Deepen neighbourhood diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Constitution came into force on:",
+    "opts": [
+     "26 Nov 1949",
+     "26 Jan 1950",
+     "15 Aug 1947",
+     "30 Jan 1948"
+    ],
+    "ans": "B",
+    "exp": "26 January 1950."
+   },
+   {
+    "q": "26 January was chosen because of:",
+    "opts": [
+     "Dandi March",
+     "Purna Swaraj Day",
+     "Quit India",
+     "Partition"
+    ],
+    "ans": "B",
+    "exp": "Purna Swaraj Day 1930."
+   }
+  ],
+  "angles": [
+   "Discuss how Republic Day chief guests reflect foreign policy priorities."
+  ],
+  "examples": [
+   "2026 EU leaders as chief guests.",
+   "2025 Indonesian President."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Outlook India: Dissanayake chief guest",
+    "u": "https://www.outlookindia.com/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-indias-republic-day-celebrations-2027"
+   }
+  ],
+  "unverified": true
+ }
+]

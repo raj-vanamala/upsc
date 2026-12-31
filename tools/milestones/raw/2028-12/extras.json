@@ -1,0 +1,208 @@
+{
+ "month": "2028-12",
+ "coverage": "medium",
+ "note": "25 items; verified by web search in a December 2026 pass (dates, ages, key facts); remaining unconfirmed details are tagged 'from memory' in the text. COP33 is scheduled/anticipated: host and dates not confirmed. Quiet on confirmed scheduled December 2028 events.",
+ "idx": {
+  "GS1": [
+   "1217-saunders-1928",
+   "1228-calcutta-congress-1928",
+   "1230-portblair-1943",
+   "1229-src-1953",
+   "1210-dar-jvp-1948",
+   "1220-mandal-1978",
+   "1201-nagaland-1963",
+   "1217-npc-1938"
+  ],
+  "GS2": [
+   "1210-udhr-1948",
+   "1211-art370-2023",
+   "1211-koushal-2013",
+   "1217-lokpal-2013",
+   "1218-91st-amendment-2003",
+   "1201-nagaland-1963",
+   "1229-src-1953",
+   "1210-dar-jvp-1948",
+   "1219-rajiv-china-1988",
+   "1220-mandal-1978",
+   "1203-bali-wto-2013",
+   "1209-genocide-conv-1948",
+   "1219-indira-expulsion-1978",
+   "1202-benazir-1988"
+  ],
+  "GS3": [
+   "1203-bali-wto-2013",
+   "1206-unga-climate-1988",
+   "1201-cop33-2028",
+   "1215-uruguay-1993",
+   "1220-vienna-narcotics-1988",
+   "1217-hahn-fission-1938",
+   "1218-chinese-plenum-1978",
+   "1221-apollo8-1968",
+   "1219-rajiv-china-1988"
+  ],
+  "GS4": [
+   "1210-udhr-1948",
+   "1211-koushal-2013",
+   "1217-lokpal-2013",
+   "1220-vienna-narcotics-1988"
+  ],
+  "ESSAY": [
+   "1210-udhr-1948",
+   "1221-apollo8-1968",
+   "1211-koushal-2013",
+   "1206-unga-climate-1988"
+  ],
+  "PSIR": [
+   "1210-udhr-1948",
+   "1203-bali-wto-2013",
+   "1215-uruguay-1993",
+   "1218-chinese-plenum-1978",
+   "1219-rajiv-china-1988",
+   "1217-hahn-fission-1938",
+   "1206-unga-climate-1988",
+   "1217-lokpal-2013",
+   "1218-91st-amendment-2003",
+   "1201-cop33-2028",
+   "1209-genocide-conv-1948",
+   "1219-indira-expulsion-1978",
+   "1202-benazir-1988"
+  ],
+  "PRELIMS": [
+   "1210-udhr-1948",
+   "1211-art370-2023",
+   "1211-koushal-2013",
+   "1217-lokpal-2013",
+   "1218-91st-amendment-2003",
+   "1228-calcutta-congress-1928",
+   "1230-portblair-1943",
+   "1217-saunders-1928",
+   "1229-src-1953",
+   "1220-mandal-1978",
+   "1201-nagaland-1963",
+   "1215-uruguay-1993",
+   "1209-genocide-conv-1948",
+   "1219-indira-expulsion-1978"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Ministry of Home Affairs / Registrar General",
+   "year": 2026,
+   "title": "Census 2027 (houselisting and population enumeration)",
+   "findings": "Houselisting Apr-Sep 2026; population enumeration Jan-Feb 2027 with caste enumeration; reference date 1 March 2027.",
+   "status": "Results and any delimitation timetable not confirmed in sources checked.",
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2337054&reg=48&lang=2"
+  },
+  {
+   "body": "UNFCCC / Asia-Pacific group",
+   "year": 2026,
+   "title": "COP33 host selection",
+   "findings": "India withdrew its bid in April 2026; host unassigned.",
+   "status": "Check UNFCCC for 2028 host.",
+   "src": "https://www.climatechangenews.com/2026/04/08/india-withdraws-bid-to-host-cop33-climate-talks/"
+  },
+  {
+   "body": "Government of India / ISRO",
+   "year": 2026,
+   "title": "Bharatiya Antariksh Station module BAS-1",
+   "findings": "First module targeted for launch by 2028; full station by 2035.",
+   "status": "Target, not firm date; unverified for December 2028.",
+   "src": "https://en.wikipedia.org/wiki/Bharatiya_Antariksh_Station"
+  },
+  {
+   "body": "G20",
+   "year": 2026,
+   "title": "G20 2028 presidency",
+   "findings": "South Korea reported as 2028 host.",
+   "status": "Summit date not confirmed.",
+   "src": "https://www.koreaherald.com/article/10621655"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "UDHR adopted 10 December 1948; Human Rights Day.",
+   "Article 370 verdict: 11 December 2023; elections by 30 Sept 2024.",
+   "Koushal 2013 upheld S.377; Johar 2018 overruled.",
+   "Lokpal Act: assent 1 Jan 2014; in force 16 Jan 2014.",
+   "91st Amendment: ministers cap 15%; Tenth Schedule split deleted.",
+   "Nagaland: 16th State, 1 Dec 1963, Article 371A.",
+   "Mandal: 27% OBC; Indra Sawhney 1992.",
+   "Uruguay Round concluded 15 Dec 1993; WTO 1 Jan 1995.",
+   "Apollo 8: first crewed lunar orbit, Dec 1968.",
+   "Genocide Convention: adopted 9 Dec 1948, in force 12 Jan 1951."
+  ],
+  "traps": [
+   "UDHR is a declaration, not a treaty.",
+   "Dar Commission (Dec 1948) and JVP (Apr 1949) deferred linguistic states; SRC (1955) accepted language with other factors.",
+   "Nehru Report rejected separate electorates.",
+   "TFA (Bali) is not the Doha outcome.",
+   "Purna Swaraj was Lahore 1929, not Calcutta 1928.",
+   "Political groups are not protected under the Genocide Convention."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Federalism and reorganisation of states",
+   "qs": [
+    "Linguistic reorganisation: bulwark or threat to unity?",
+    "Does asymmetric federalism strengthen Indian unity? Cite Article 371A and 370."
+   ]
+  },
+  {
+   "theme": "Rights and constitutional morality",
+   "qs": [
+    "From Koushal to Johar: constitutional morality and LGBTQ rights.",
+    "Is the UDHR still relevant at 80?"
+   ]
+  },
+  {
+   "theme": "Climate and trade diplomacy",
+   "qs": [
+    "Evaluate India's COP33 withdrawal and climate leadership.",
+    "India's stance on public stockholding at WTO."
+   ]
+  },
+  {
+   "theme": "Accountability institutions and anti-defection",
+   "qs": [
+    "Effectiveness of Lokpal after a decade.",
+    "Reforming the Tenth Schedule after the 91st Amendment."
+   ]
+  }
+ ],
+ "essay": [
+  "Human rights: universal ideals, local realities",
+  "Space exploration: aspiration or priority",
+  "Federalism: unity in diversity"
+ ],
+ "top": [
+  {
+   "id": "1218-91st-amendment-2003",
+   "why": "Direct Prelims PYQ plus anti-defection mains theme"
+  },
+  {
+   "id": "1210-udhr-1948",
+   "why": "Direct Prelims PYQs; 80th anniversary; GS2/GS4/PSIR"
+  },
+  {
+   "id": "1211-art370-2023",
+   "why": "Direct GS2 PYQ lineage; high-yield polity judgment"
+  },
+  {
+   "id": "1217-lokpal-2013",
+   "why": "Direct Prelims 2024 and 2025"
+  },
+  {
+   "id": "1229-src-1953",
+   "why": "Direct GS1 2016 and 2026 linguistic states"
+  },
+  {
+   "id": "1211-koushal-2013",
+   "why": "Direct Prelims 2018, 2022"
+  },
+  {
+   "id": "1203-bali-wto-2013",
+   "why": "PSIR2 2026 agriculture at WTO"
+  }
+ ]
+}

@@ -53,6 +53,10 @@ New subject: add it to `UNITS_BY`/`PFX` in `parse2.py` and `SUBJECTS` in `build_
 - **Groups tab**: every question (all exams) is grouped by the entities it mentions, two levels deep: type → entity (international organisations, treaties, ministries, bodies, committees, cases, schemes, Acts, Articles, Amendments/Schedules, indices, protected areas, species, rivers, countries, personalities, dynasties, movements, religions, economic concepts, defence, space, culture). Each group shows its count and a per-year sparkline, and opens its questions (with a practice button). Question review cards show their groups as chips.
 - Rebuild after editing `tools/prelims/groups/entities.py`: `python -X utf8 tools/prelims/groups/build_groups.py` → `public/data/groups.json`. Curated entities use alias regexes (`CS:` prefix = case-sensitive); Acts, Articles, Amendments, committees, schemes, parks and indices are also found by pattern when 2+ questions mention them.
 
+## PSIR 2 IR tab (PSIR-2 · IR, or open `/#paper=PSIR2&tab=ir`)
+Month-wise tables of 2026 events (May to December) for Paper II, mapped to syllabus units and real PYQs.
+Rows are in `tools/ir/raw/m*.py`, sources in `tools/ir/raw/sources.json`. Rebuild: `python -X utf8 tools/ir/build.py` → `public/data/psir2_ir.json` (rejects unknown PYQ ids, units and sources).
+
 ## Mains Keywords (sidebar: Mains · Keywords, or open `/#keywords`)
 Every keyword asked in GS1-GS4 (2013-2026), Essay and PSIR I-II (2016-2026): concepts, cases/judgments, organisations, schemes, Acts, Articles,
 bodies, committees, places, persons, thinkers, political/IR theory and quoted terms. About 780 keywords cover 98% of the 1,820 questions.
@@ -98,3 +102,7 @@ All 148 topic notes written. New notes: compact sources in tools/notes/src/*.txt
 
 ## Reports tab (2026-12-16)
 Sidebar "Reports" (Current affairs group): 180 national and international reports, indices, surveys and committees, by paper (Prelims, GS1-4, Essay, PSIR-1/2) and subject (18 subjects). Views: By subject, Syllabus map (syllabus line -> reports), Asked in exam (PYQ evidence), Data bank (one-line figures for Mains/interview), Release calendar. Filters: National/International, search. Source: tools/reports/src_*.py (add a report with R(...)), build with `python -X utf8 tools/reports/build.py` -> public/data/reports.json; UI in public/reports.js. All figures are from memory, not live-checked; items with "verify" in a data point get a verify pill. PYQ evidence was matched against the Prelims bank and the GS Mains banks.
+
+## Mann Ki Baat tab
+
+Month-wise Prelims, Mains and quiz notes (May to December 2026). Content: `tools/mkb/c05_08.py`, `tools/mkb/c09_12.py`; official texts: `tools/mkb/text/`; interface: `public/mkb.js`. Rebuild with `python -X utf8 tools/mkb/build.py`, which also checks every number against the official text.

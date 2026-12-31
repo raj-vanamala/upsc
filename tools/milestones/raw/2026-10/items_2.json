@@ -1,0 +1,858 @@
+[
+ {
+  "id": "1023-hungary-1956",
+  "date": "1956-10-23",
+  "year": 1956,
+  "title": "Hungarian Revolution begins",
+  "cat": "IR",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "A student demonstration in Budapest on 23 October 1956 grew into a nationwide uprising against Soviet-backed rule. Imre Nagy formed a government and announced Hungary's exit from the Warsaw Pact, but Soviet forces crushed the revolt from 4 November.",
+  "facts": [
+   "Uprising began 23 October 1956 in Budapest.",
+   "Imre Nagy became Prime Minister and declared withdrawal from the Warsaw Pact on 1 November.",
+   "Soviet tanks re-entered on 4 November 1956.",
+   "Thousands were killed and about 200,000 fled; Nagy was executed in 1958.",
+   "The revolt coincided with the Suez Crisis, diluting Western attention."
+  ],
+  "present": "Hungary's 12 April 2026 election saw Peter Magyar's Tisza defeat Viktor Orban after 16 years (reported 138-141 of 199 seats), a reminder of contested democracy within the EU.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Cold War events",
+    "Soviet satellite states"
+   ],
+   "psir": [
+    "Comparative politics: Cold War; IR: Eastern Europe"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "Suez Crisis 1956 events and impact on Britain (same-month Cold War context)",
+    "kind": "thematic",
+    "note": "Concurrent crisis"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Countries sharing land border with Ukraine, including Hungary",
+    "kind": "thematic",
+    "note": "Hungary geography"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Uprising: 23 October 1956; Soviet suppression from 4 November.",
+    "Imre Nagy was the Prime Minister.",
+    "Hungary was a Warsaw Pact member (formed 1955)."
+   ],
+   "traps": [
+    "Hungary 1956 is distinct from Prague Spring 1968.",
+    "Hungary withdrew from the Warsaw Pact only in 1991 formally."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Limits of Cold War spheres of influence.",
+    "Non-intervention and double standards.",
+    "Indian response criticised as muted."
+   ],
+   "way": [
+    "Evaluate Hungary 1956 alongside Suez as Cold War turning points."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who led the 1956 Hungarian government that announced leaving Warsaw Pact?",
+    "opts": [
+     "A. Kadar",
+     "B. Imre Nagy",
+     "C. Tito",
+     "D. Gomulka"
+    ],
+    "ans": "B",
+    "exp": "Imre Nagy."
+   },
+   {
+    "q": "Warsaw Pact was formed in:",
+    "opts": [
+     "A. 1949",
+     "B. 1955",
+     "C. 1961",
+     "D. 1968"
+    ],
+    "ans": "B",
+    "exp": "1955."
+   }
+  ],
+  "angles": [
+   "Contrast the Soviet action in Hungary with Western action at Suez."
+  ],
+  "examples": [
+   "Hungary's 2026 election result."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Hungarian Revolution of 1956",
+    "u": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956"
+   },
+   {
+    "t": "2026 Hungarian election",
+    "u": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
+   }
+  ]
+ },
+ {
+  "id": "1029-suez-1956",
+  "date": "1956-10-29",
+  "year": 1956,
+  "title": "Suez Crisis: Israel invades Sinai",
+  "cat": "IR",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "Israel invaded Sinai on 29 October 1956, followed by an Anglo-French ultimatum and landings, after Nasser nationalised the Suez Canal Company on 26 July 1956. US and Soviet pressure forced a withdrawal, exposing the decline of British and French power.",
+  "facts": [
+   "Nasser nationalised the Suez Canal Company on 26 July 1956.",
+   "Israel attacked on 29 October; Britain and France landed 5-6 November.",
+   "UN General Assembly created the first UN Emergency Force (UNEF I).",
+   "Ceasefire 6 November under US pressure; Eden resigned in January 1957.",
+   "India backed Egypt and criticised the intervention."
+  ],
+  "present": "The Suez Canal's 2026 revenue rebounded; the Suez Canal Authority chairman projected about US$6.4 billion for 2026 (announced 17 December 2026, reported), as Hormuz disruption rerouted ships.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War crises",
+    "Non-Aligned Movement",
+    "Sea lanes of communication"
+   ],
+   "psir": [
+    "IR: NAM, Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "Events that led to the Suez Crisis in 1956; blow to Britain's image",
+    "kind": "direct",
+    "note": "Direct PYQ"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nationalisation: 26 July 1956.",
+    "Israeli invasion: 29 October 1956.",
+    "UNEF I: first armed UN peacekeeping force."
+   ],
+   "traps": [
+    "Suez Crisis 1956 is different from the 1973 war and the 1967 closure of the canal.",
+    "UNEF I was proposed by Lester Pearson (Canada)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "End of British imperial primacy.",
+    "NAM and Afro-Asian solidarity.",
+    "Energy chokepoints and trade."
+   ],
+   "way": [
+    "Diversify routes; strengthen India's maritime diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first UN peacekeeping force UNEF was formed after:",
+    "opts": [
+     "A. Korean War",
+     "B. Suez Crisis",
+     "C. Congo",
+     "D. Cyprus"
+    ],
+    "ans": "B",
+    "exp": "Suez 1956."
+   },
+   {
+    "q": "Who nationalised the Suez Canal?",
+    "opts": [
+     "A. Sadat",
+     "B. Nasser",
+     "C. Naguib",
+     "D. Mubarak"
+    ],
+    "ans": "B",
+    "exp": "Nasser."
+   }
+  ],
+  "angles": [
+   "Suez 1956 and its legacy for the post-colonial world order."
+  ],
+  "examples": [
+   "Red Sea rerouting costs for Indian exporters."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Suez Canal revenue 2026",
+    "body": "SCA projected about US$6.4 billion for 2026; monthly figures vary across sources; check SCA/CAPMAS.",
+    "src": "https://www.maritimegateway.com/suez-canal-revenue-projected-to-reach-us6-4-billion-in-2026-as-shipping-lines-return/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Suez Crisis",
+    "u": "https://en.wikipedia.org/wiki/Suez_Crisis"
+   },
+   {
+    "t": "Suez 2026 revenue",
+    "u": "https://www.maritimegateway.com/suez-canal-revenue-projected-to-reach-us6-4-billion-in-2026-as-shipping-lines-return/"
+   }
+  ]
+ },
+ {
+  "id": "1001-nuremberg-1946",
+  "date": "1946-10-01",
+  "year": 1946,
+  "title": "Nuremberg verdicts and the principles of international criminal law",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The International Military Tribunal delivered its judgment on 30 September-1 October 1946; death sentences were carried out on 16 October. Nuremberg established individual criminal responsibility for crimes against peace, war crimes and crimes against humanity.",
+  "facts": [
+   "Judgment delivered 30 September-1 October 1946.",
+   "12 sentenced to death (Bormann in absentia), 3 life imprisonment, 4 long terms, 3 acquitted.",
+   "Ten were hanged on 16 October 1946; Goering died by suicide hours before.",
+   "Nuremberg Principles formulated by the ILC in 1950.",
+   "Tokyo Tribunal: Indian judge Radhabinod Pal dissented (not at Nuremberg)."
+  ],
+  "present": "Debates on ICC, universal jurisdiction and accountability in current conflicts keep Nuremberg relevant; India is not a party to the Rome Statute.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS4"
+   ],
+   "micro": [
+    "International criminal law",
+    "ICC"
+   ],
+   "psir": [
+    "IR: international law"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "IMT sat at Nuremberg; verdict 1 October 1946.",
+    "Radhabinod Pal sat at Tokyo, not Nuremberg.",
+    "Genocide Convention 1948 followed."
+   ],
+   "traps": [
+    "Nuremberg judges were from the four Allied powers; India had no judge there.",
+    "Rome Statute 1998 is distinct from Nuremberg."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Victor's justice critique.",
+    "Superior orders defence.",
+    "India and ICC."
+   ],
+   "way": [
+    "Strengthen accountability through ICC reform."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Dissenting judge at Tokyo Tribunal from India:",
+    "opts": [
+     "A. Pal",
+     "B. Sen",
+     "C. Mukherjee",
+     "D. Das"
+    ],
+    "ans": "A",
+    "exp": "Radhabinod Pal."
+   },
+   {
+    "q": "Nuremberg Principles were formulated by:",
+    "opts": [
+     "A. ICJ",
+     "B. ILC",
+     "C. UNSC",
+     "D. IAEA"
+    ],
+    "ans": "B",
+    "exp": "ILC 1950."
+   }
+  ],
+  "angles": [
+   "Nuremberg's legacy for global justice."
+  ],
+  "examples": [
+   "Rome Statute Article 5 crimes."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nuremberg trials",
+    "u": "https://en.wikipedia.org/wiki/Nuremberg_trials"
+   },
+   {
+    "t": "USHMM: verdicts of the IMT",
+    "u": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/after-1945/verdicts-international-military-tribunal"
+   }
+  ]
+ },
+ {
+  "id": "1025-unga-2758-1971",
+  "date": "1971-10-25",
+  "year": 1971,
+  "title": "UNGA Resolution 2758 seats the People's Republic of China",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 25 October 1971 the UN General Assembly recognised the PRC's representatives as the only legitimate representatives of China to the UN and expelled Chiang Kai-shek's representatives. The PRC took China's Security Council permanent seat.",
+  "facts": [
+   "Resolution 2758 adopted 25 October 1971; 76 for, 35 against, 17 abstentions (UN record).",
+   "PRC took the permanent UNSC seat from the Republic of China.",
+   "India recognised the PRC in December 1949 and set up relations on 1 April 1950 (from memory); it supported PRC seating.",
+   "The resolution did not address Taiwan's sovereignty explicitly.",
+   "US shift followed Kissinger's July 1971 visit to Beijing (from memory)."
+  ],
+  "present": "Interpretation of 2758 is contested in Taiwan debates; it is also relevant to UNSC reform arguments, where India continues to press for permanent-category expansion at the IGN.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "UN system",
+    "UNSC reform",
+    "India-China"
+   ],
+   "psir": [
+    "IR: UN and reform"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India as semi-permanent UNSC member versus permanent without veto",
+    "kind": "thematic",
+    "note": "UNSC reform"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Significance and urgency of UNSC reforms",
+    "kind": "thematic",
+    "note": "UNSC reform"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Resolution 2758 (1971) gave China's UN seat to the PRC.",
+    "Permanent members: US, UK, France, Russia, China.",
+    "India remains outside the permanent category."
+   ],
+   "traps": [
+    "The resolution did not declare Taiwan part of the PRC.",
+    "The ROC was not a veto-less member; it held a permanent seat before 1971."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legitimacy of UNSC composition.",
+    "Cold War diplomacy.",
+    "Taiwan question."
+   ],
+   "way": [
+    "Press for time-bound IGN negotiations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which resolution seated PRC at UN?",
+    "opts": [
+     "A. 1514",
+     "B. 2758",
+     "C. 242",
+     "D. 1325"
+    ],
+    "ans": "B",
+    "exp": "2758."
+   },
+   {
+    "q": "Resolution 2758 was adopted by the UN General Assembly in:",
+    "opts": [
+     "A. 1950",
+     "B. 1971",
+     "C. 1979",
+     "D. 1945"
+    ],
+    "ans": "B",
+    "exp": "25 October 1971, session XXVI."
+   }
+  ],
+  "angles": [
+   "Examine the case for UNSC reform."
+  ],
+  "examples": [
+   "IGN talks on reform."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNGA Resolution 2758",
+    "u": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2758"
+   },
+   {
+    "t": "UN Ask: Resolution 2758 vote",
+    "u": "https://ask.un.org/faq/320138"
+   }
+  ]
+ },
+ {
+  "id": "1006-gang-of-four-1976",
+  "date": "1976-10-06",
+  "year": 1976,
+  "title": "Arrest of the Gang of Four ends the Cultural Revolution",
+  "cat": "IR",
+  "age": 50,
+  "label": "50th anniversary (Golden)",
+  "bg": "Within a month of Mao Zedong's death on 9 September 1976, Hua Guofeng and allies arrested Jiang Qing, Zhang Chunqiao, Yao Wenyuan and Wang Hongwen on 6 October 1976. This is taken as the end of the Cultural Revolution (1966-76).",
+  "facts": [
+   "Arrest date: 6 October 1976.",
+   "Mao died 9 September 1976.",
+   "Cultural Revolution began 1966.",
+   "Deng Xiaoping's reforms followed from 1978.",
+   "The Gang was tried from November 1980 to January 1981 (sources differ on exact dates)."
+  ],
+  "present": "China's reform trajectory and India-China relations (post-2020 thaw) are linked to leadership changes in 1976-78.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Communist China",
+    "Post-Mao reforms"
+   ],
+   "psir": [
+    "Comparative politics: China"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Gang of Four included Mao's widow Jiang Qing.",
+    "Reform era began Dec 1978."
+   ],
+   "traps": [
+    "The Gang of Four arrest preceded Deng's return to power."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Politics of succession.",
+    "Reform and opening.",
+    "Effect on India."
+   ],
+   "way": [
+    "Compare Chinese and Indian reform paths."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Gang of Four was arrested in:",
+    "opts": [
+     "A. 1971",
+     "B. 1976",
+     "C. 1978",
+     "D. 1989"
+    ],
+    "ans": "B",
+    "exp": "Oct 1976."
+   },
+   {
+    "q": "Chinese reforms started in:",
+    "opts": [
+     "A. 1966",
+     "B. 1978",
+     "C. 1989",
+     "D. 1992"
+    ],
+    "ans": "B",
+    "exp": "Third Plenum."
+   }
+  ],
+  "angles": [
+   "Evaluate post-Mao China."
+  ],
+  "examples": [
+   "Special economic zones."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Gang of Four",
+    "u": "https://en.wikipedia.org/wiki/Gang_of_Four"
+   },
+   {
+    "t": "Smashing the Gang of Four",
+    "u": "https://en.wikipedia.org/wiki/Smashing_the_Gang_of_Four"
+   }
+  ]
+ },
+ {
+  "id": "1011-reykjavik-1986",
+  "date": "1986-10-11",
+  "year": 1986,
+  "title": "Reykjavik Summit: Reagan and Gorbachev",
+  "cat": "IR",
+  "age": 40,
+  "label": "40th anniversary (Ruby)",
+  "bg": "On 11-12 October 1986 Reagan and Gorbachev discussed deep cuts and even abolition of nuclear weapons. The summit failed over the US Strategic Defense Initiative but paved the way for the INF Treaty (1987).",
+  "facts": [
+   "Summit held 11-12 October 1986 in Reykjavik.",
+   "SDI was the sticking point.",
+   "INF Treaty signed 8 December 1987.",
+   "US withdrew from the INF Treaty on 2 August 2019 (from memory).",
+   "New START expired at midnight on 5 February 2026 with no successor; Russia offered informal one-year adherence, US sought a new treaty including China."
+  ],
+  "present": "With New START expired and no replacement, arms-control architecture is thinning; the US seeks multilateral talks including China.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Arms control",
+    "Cold War end"
+   ],
+   "psir": [
+    "IR: arms control"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Non-proliferation of nuclear weapons in the post-Cold War period",
+    "kind": "thematic",
+    "note": "Arms control"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Cold War end"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Reykjavik 1986; INF 1987.",
+    "India's Rajiv Gandhi Action Plan 1988 proposed disarmament in phases."
+   ],
+   "traps": [
+    "Reykjavik did not produce a treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Nuclear abolition idea.",
+    "SDI and deterrence.",
+    "India's disarmament stance."
+   ],
+   "way": [
+    "Back multilateral arms control."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "INF Treaty was signed in:",
+    "opts": [
+     "A. 1986",
+     "B. 1987",
+     "C. 1991",
+     "D. 2010"
+    ],
+    "ans": "B",
+    "exp": "1987."
+   },
+   {
+    "q": "Sticking point at Reykjavik:",
+    "opts": [
+     "A. SDI",
+     "B. NATO",
+     "C. Berlin",
+     "D. Afghanistan"
+    ],
+    "ans": "A",
+    "exp": "SDI."
+   }
+  ],
+  "angles": [
+   "Arms control in a multipolar world."
+  ],
+  "examples": [
+   "Rajiv Gandhi Action Plan 1988."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "New START expiry",
+    "body": "Treaty expired 5 Feb 2026; no replacement; US seeks multilateral talks (Arms Control Association).",
+    "src": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty"
+   }
+  ],
+  "src": [
+   {
+    "t": "Reykjavik Summit",
+    "u": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Summit"
+   },
+   {
+    "t": "New START expires",
+    "u": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty"
+   },
+   {
+    "t": "FAS: expiration of New START",
+    "u": "https://fas.org/publication/the-expiration-of-new-start/"
+   }
+  ]
+ },
+ {
+  "id": "1030-madrid-conference-1991",
+  "date": "1991-10-30",
+  "year": 1991,
+  "title": "Madrid Peace Conference",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "The Madrid Conference, opened on 30 October 1991 and co-sponsored by the US and USSR, brought Israel, Arab states and Palestinians together for the first time in direct talks, and led to the Oslo process in 1993. India established full diplomatic ties with Israel in January 1992.",
+  "facts": [
+   "Opened 30 October 1991 in Madrid.",
+   "Co-sponsors: US and USSR.",
+   "Palestinians took part inside a joint Jordanian-Palestinian delegation.",
+   "Multilateral tracks followed.",
+   "India-Israel full diplomatic ties established 29 January 1992 (from memory; not in fetched sources)."
+  ],
+  "present": "India's Palestine policy debates continue amid the Israel-Hamas war; two-state solution remains India's stated position.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia peace process",
+    "India-Israel"
+   ],
+   "psir": [
+    "IR: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's Palestine policy continuity and change in Israel-Hamas war",
+    "kind": "thematic",
+    "note": "Palestine policy"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India-Israel closeness and Palestine",
+    "kind": "thematic",
+    "note": "Policy"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli relations and Palestinian statehood",
+    "kind": "thematic",
+    "note": "Policy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Madrid Conference 1991 preceded Oslo 1993.",
+    "India-Israel full ties: 29 January 1992."
+   ],
+   "traps": [
+    "Oslo Accords came after, not at, Madrid."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peace process architecture.",
+    "India's balancing.",
+    "Gaza war."
+   ],
+   "way": [
+    "Back two-state solution diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India-Israel full diplomatic ties began in:",
+    "opts": [
+     "A. 1950",
+     "B. 1992",
+     "C. 2003",
+     "D. 2017"
+    ],
+    "ans": "B",
+    "exp": "1992."
+   },
+   {
+    "q": "Madrid Conference was co-sponsored by:",
+    "opts": [
+     "A. US and USSR",
+     "B. UK and France",
+     "C. EU and Arab League",
+     "D. UN and OIC"
+    ],
+    "ans": "A",
+    "exp": "US and USSR."
+   }
+  ],
+  "angles": [
+   "India's evolving West Asia policy."
+  ],
+  "examples": [
+   "I2U2, IMEC."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Madrid Conference of 1991",
+    "u": "https://en.wikipedia.org/wiki/Madrid_Conference_of_1991"
+   },
+   {
+    "t": "US State Dept Office of the Historian",
+    "u": "https://history.state.gov/milestones/1989-1992/madrid-conference"
+   }
+  ]
+ },
+ {
+  "id": "1020-gaddafi-2011",
+  "date": "2011-10-20",
+  "year": 2011,
+  "title": "Muammar Gaddafi killed in Sirte",
+  "cat": "IR",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "Gaddafi was killed on 20 October 2011 after NATO-backed rebels captured Sirte, ending 42 years of rule. The UNSC Resolution 1973 (March 2011) authorising force saw India abstain.",
+  "facts": [
+   "Killed 20 October 2011 in Sirte.",
+   "UNSC Resolution 1973 (17 March 2011); India abstained.",
+   "NATO air campaign supported rebels.",
+   "Libya then split into rival governments.",
+   "30 Aug 2026: rival Libyan factions signed a UN-backed election roadmap at UNSMIL, Tripoli, for elections within 24 months; chambers had one month to approve (outcome after that not found)."
+  ],
+  "present": "Libya remains divided between Tripoli (Dbeibah) and the east (Haftar); the UN roadmap's implementation is doubtful, per reports.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Arab Spring",
+    "R2P"
+   ],
+   "psir": [
+    "IR: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Arab Spring originated in Tunisia",
+    "kind": "thematic",
+    "note": "Arab Spring"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "1973: India abstained.",
+    "Libya has oil reserves."
+   ],
+   "traps": [
+    "Resolution 1973 did not authorise regime change explicitly."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "R2P misuse.",
+    "State collapse.",
+    "Indian evacuation."
+   ],
+   "way": [
+    "Support UN-led political process."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India on Resolution 1973:",
+    "opts": [
+     "A. For",
+     "B. Against",
+     "C. Abstained",
+     "D. Absent"
+    ],
+    "ans": "C",
+    "exp": "Abstained."
+   },
+   {
+    "q": "Arab Spring began in:",
+    "opts": [
+     "A. Egypt",
+     "B. Tunisia",
+     "C. Libya",
+     "D. Syria"
+    ],
+    "ans": "B",
+    "exp": "Tunisia."
+   }
+  ],
+  "angles": [
+   "Intervention and R2P after Libya."
+  ],
+  "examples": [
+   "Operation Safe Homecoming 2011."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Killing of Muammar Gaddafi",
+    "u": "https://en.wikipedia.org/wiki/Killing_of_Muammar_Gaddafi"
+   },
+   {
+    "t": "Libya 2026 deal",
+    "u": "https://www.aljazeera.com/news/2026/9/1/could-44-make-1-in-libya-un-backed-agreement-looks-to-unite-rival-camps"
+   },
+   {
+    "t": "Al Jazeera 30 Aug 2026",
+    "u": "https://www.aljazeera.com/news/2026/8/30/rival-libya-factions-sign-deal-to-hold-national-elections-within-two-years"
+   }
+  ]
+ }
+]

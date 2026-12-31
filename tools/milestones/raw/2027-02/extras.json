@@ -1,0 +1,195 @@
+{
+"month": "2027-02",
+"coverage": "medium",
+"note": "25 items. Accuracy pass: 6 formerly flagged items verified from fetched sources; 3 remain unverified (1937 election counts, Budget 2027-28 date, assembly poll dates). Scheduled events are anticipated, not certain.",
+"idx": {
+"GS1": [
+"0204-chauri-chaura-1922",
+"0210-brussels-lai-1927",
+"0201-provincial-elections-1937",
+"0220-attlee-statement-1947",
+"0221-bengali-language-movement-1952",
+"0220-mizoram-arunachal-statehood-1987",
+"0227-godhra-2002",
+"0228-census-enumeration-2027",
+"0228-egypt-unilateral-independence-1922",
+"0219-deng-xiaoping-death-1997"
+],
+"GS2": [
+"0201-provincial-elections-1937",
+"0224-second-general-election-1957",
+"0214-tlatelolco-1967",
+"0217-fourth-general-election-1967",
+"0227-golaknath-1967",
+"0221-nixon-china-1972",
+"0202-congress-for-democracy-1977",
+"0220-mizoram-arunachal-statehood-1987",
+"0207-maastricht-1992",
+"0227-godhra-2002",
+"0202-2g-verdict-2012",
+"0224-ukraine-invasion-2022",
+"0201-union-budget-2027-28",
+"0228-census-enumeration-2027",
+"0215-assembly-elections-2027",
+"0211-fakhruddin-ali-ahmed-death-1977"
+],
+"GS3": [
+"0202-ipcc-ar4-2007",
+"0222-dolly-1997",
+"0215-pslv-c37-2017",
+"0202-2g-verdict-2012",
+"0201-union-budget-2027-28",
+"0227-godhra-2002"
+],
+"GS4": [
+"0222-dolly-1997",
+"0202-2g-verdict-2012",
+"0224-ukraine-invasion-2022",
+"0227-godhra-2002"
+],
+"ESSAY": [
+"0221-bengali-language-movement-1952",
+"0227-golaknath-1967",
+"0202-ipcc-ar4-2007",
+"0224-ukraine-invasion-2022"
+],
+"PSIR": [
+"0210-brussels-lai-1927",
+"0224-second-general-election-1957",
+"0214-tlatelolco-1967",
+"0217-fourth-general-election-1967",
+"0227-golaknath-1967",
+"0221-nixon-china-1972",
+"0202-congress-for-democracy-1977",
+"0207-maastricht-1992",
+"0224-ukraine-invasion-2022",
+"0228-census-enumeration-2027",
+"0215-assembly-elections-2027",
+"0221-bengali-language-movement-1952",
+"0219-deng-xiaoping-death-1997",
+"0211-fakhruddin-ali-ahmed-death-1977",
+"0228-egypt-unilateral-independence-1922"
+],
+"PRELIMS": [
+"0204-chauri-chaura-1922",
+"0201-provincial-elections-1937",
+"0220-attlee-statement-1947",
+"0221-bengali-language-movement-1952",
+"0224-second-general-election-1957",
+"0227-golaknath-1967",
+"0220-mizoram-arunachal-statehood-1987",
+"0215-pslv-c37-2017",
+"0228-census-enumeration-2027",
+"0211-fakhruddin-ali-ahmed-death-1977"
+]
+},
+"banks": [
+{
+"body": "Office of the Registrar General and Census Commissioner / MHA",
+"year": 2026,
+"title": "Census 2027 two-phase design",
+"findings": "Digital census with self-enumeration 10-24 Jan 2027; reference date 1 March 2027; caste enumeration in Phase II; five poll-bound States excluded from the main window.",
+"status": "Census house-to-house 25 Jan-28 Feb 2027 notified 30 Oct 2026 (news report; Gazette not read)",
+"src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+},
+{
+"body": "Ministry of Finance",
+"year": 2026,
+"title": "Economic Survey 2025-26",
+"findings": "Projected FY27 real growth of 6.8 to 7.2 per cent.",
+"status": "Economic Survey 2026-27 expected around late January 2027, unconfirmed",
+"src": "https://www.onmanorama.com/news/business/2026/01/29/economic-survey-economy-to-grow-in-fy27.amp.html"
+},
+{
+"body": "Election Commission of India (reported)",
+"year": 2026,
+"title": "Preparedness visits for five 2027 assembly polls",
+"findings": "Teams visited Punjab, Uttarakhand, Manipur and UP; dates expected January 2027.",
+"status": "No schedule announced in sources checked",
+"src": "https://www.oneindia.com/india/eci-likely-to-announce-election-dates-for-up-punjab-goa-manipur-and-uttarakhand-in-january-2027-8255079.html"
+}
+],
+"revision": {
+"facts": [
+"Chauri Chaura 4 Feb 1922; Bardoli resolution 12 Feb 1922.",
+"LAI founded Brussels Feb 1927; Nehru attended.",
+"Attlee statement 20 Feb 1947: June 1948 deadline; Mountbatten to replace Wavell.",
+"International Mother Language Day: 21 Feb (UNESCO, 1999).",
+"Golaknath 27 Feb 1967: 6:5; overruled in Kesavananda 1973.",
+"Tlatelolco 14 Feb 1967: first populated NWFZ.",
+"Mizoram 23rd, Arunachal 24th State on 20 Feb 1987; Articles 371G and 371H.",
+"Maastricht 7 Feb 1992, in force 1 Nov 1993.",
+"PSLV-C37 15 Feb 2017: 104 satellites."
+],
+"traps": [
+"Basic structure is Kesavananda, not Golaknath.",
+"Mother Language Day is UNESCO, not UNICEF.",
+"Goa is 25th State (May 1987), not Arunachal.",
+"Shanghai Communique 1972 did not create formal US-China ties (1979).",
+"Census reference date 1 March 2027; houselisting and enumeration are separate phases; main enumeration window 25 Jan-28 Feb 2027."
+]
+},
+"themes": [
+{
+"theme": "Amending power and judicial review",
+"qs": [
+"Trace the Golaknath to Kesavananda journey and assess its relevance today."
+]
+},
+{
+"theme": "Election cycles and party system",
+"qs": [
+"Elections of 1957 and 1967 as markers in party-system change."
+]
+},
+{
+"theme": "Census, delimitation and federal balance",
+"qs": [
+"How does Census 2027 reopen the delimitation debate?"
+]
+},
+{
+"theme": "Great-power realignment",
+"qs": [
+"Nixon's China visit and its lessons for India's strategic autonomy."
+]
+},
+{
+"theme": "Language and nation-building",
+"qs": [
+"Language movements in South Asia: Dhaka 1952 versus India's linguistic states."
+]
+}
+],
+"essay": [
+"Language is the soul of a nation",
+"The Constitution as a living document: limits on power",
+"Numbers and nationhood: what a census tells a country"
+],
+"top": [
+{
+"id": "0228-census-enumeration-2027",
+"why": "Notified in-window event (25 Jan-28 Feb) and a direct 2025 PSIR1 PYQ link on delimitation"
+},
+{
+"id": "0227-golaknath-1967",
+"why": "Recurrent amending-power theme across GS2 and PSIR1"
+},
+{
+"id": "0217-fourth-general-election-1967",
+"why": "Party-system change is a repeated PSIR1 theme"
+},
+{
+"id": "0221-bengali-language-movement-1952",
+"why": "Direct Prelims 2021 question"
+},
+{
+"id": "0201-union-budget-2027-28",
+"why": "Scheduled event; GS3 relevance"
+},
+{
+"id": "0220-mizoram-arunachal-statehood-1987",
+"why": "Article 371 and Northeast accords"
+}
+]
+}

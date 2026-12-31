@@ -1,0 +1,878 @@
+[
+ {
+  "id": "0224-marbury-v-madison-1803",
+  "date": "1803-02-24",
+  "year": 1803,
+  "title": "Marbury v. Madison establishes judicial review",
+  "cat": "Polity",
+  "age": 225,
+  "label": "225th anniversary",
+  "bg": "On 24 February 1803 the US Supreme Court under Chief Justice John Marshall held Section 13 of the Judiciary Act 1789 unconstitutional, asserting the power of judicial review over legislation.",
+  "facts": [
+   "Decided 24 February 1803, Chief Justice John Marshall.",
+   "William Marbury sought a writ of mandamus for his judicial commission from Secretary of State James Madison.",
+   "Court held Section 13 of the Judiciary Act 1789 expanded original jurisdiction beyond Article III.",
+   "The US Constitution has no express judicial review clause; the power was inferred.",
+   "India's Articles 13, 32 and 226 expressly confer review; Kesavananda Bharati (1973) developed basic structure."
+  ],
+  "present": "Debates on judicial overreach, collegium and NJAC invoke the review power in India.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Judicial review",
+    "Basic structure"
+   ],
+   "psir": [
+    "Indian Government and Politics: judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Coelho case and judicial review as basic feature",
+    "kind": "thematic",
+    "note": "Judicial review in India"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Basic structure and judicial review power",
+    "kind": "thematic",
+    "note": "Expanded power"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Meaning of judicial review in India",
+    "kind": "thematic",
+    "note": "Concept"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Judicial review safeguards liberties",
+    "kind": "thematic",
+    "note": "Concept"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Marbury v Madison: 1803, USA.",
+    "Article 13 India: laws inconsistent with Fundamental Rights are void.",
+    "Judicial review is part of basic structure (L. Chandra Kumar 1997)."
+   ],
+   "traps": [
+    "Marbury did not give Marbury his commission.",
+    "Indian review is express; US review is implied."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Counter-majoritarian difficulty.",
+    "Judicial activism versus overreach.",
+    "Separation of powers."
+   ],
+   "way": [
+    "Judicial restraint and legislative quality.",
+    "Clear process for judicial appointments."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Marbury v. Madison concerned",
+    "opts": [
+     "federalism",
+     "judicial review",
+     "slavery",
+     "commerce clause"
+    ],
+    "ans": "B",
+    "exp": "Review of legislation."
+   },
+   {
+    "q": "Which Indian Article empowers High Courts to issue writs?",
+    "opts": [
+     "32",
+     "226",
+     "131",
+     "136"
+    ],
+    "ans": "B",
+    "exp": "Art 226."
+   }
+  ],
+  "angles": [
+   "Compare judicial review in India and the USA."
+  ],
+  "examples": [
+   "Kesavananda Bharati 1973.",
+   "NJAC struck down in 2015."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Oyez: Marbury v. Madison",
+    "u": "https://www.oyez.org/cases/1789-1850/5us137"
+   }
+  ]
+ },
+ {
+  "id": "0228-dna-structure-1953",
+  "date": "1953-02-28",
+  "year": 1953,
+  "title": "Watson and Crick work out the double helix of DNA",
+  "cat": "S&T",
+  "age": 75,
+  "label": "75th anniversary",
+  "bg": "James Watson and Francis Crick at the Cavendish Laboratory, Cambridge, worked out the double-helix structure of DNA in February-March 1953 (28 February is the traditional date, from memory), using X-ray data from Rosalind Franklin and Maurice Wilkins. Their paper appeared in Nature on 25 April 1953.",
+  "facts": [
+   "Traditionally dated 28 February 1953 (from memory); physical model completed in early March 1953 (from memory); Nature paper 25 April 1953 (confirmed).",
+   "Franklin's Photo 51 was crucial evidence (from memory).",
+   "Nobel Prize in Physiology or Medicine 1962: Watson, Crick and Wilkins (confirmed).",
+   "Human Genome Project declared complete in April 2003.",
+   "India's GenomeIndia project sequenced 10,000 genomes; reported completed January 2025 (not independently verified)."
+  ],
+  "present": "Genomics, gene editing and DNA forensics all rest on this; India's DNA Technology Regulation Bill debates.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Biotechnology",
+    "Genomics"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2001,
+    "paper": "PRELIMS",
+    "theme": "DNA features suited for storing information",
+    "kind": "direct",
+    "note": "DNA structure"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Microsatellite DNA / eDNA",
+    "kind": "thematic",
+    "note": "Applied genomics"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Biotechnology and clean energy",
+    "kind": "thematic",
+    "note": "Applied biotech"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "DNA double helix: Watson and Crick, 1953.",
+    "Chargaff's rules: A=T, G=C.",
+    "Nobel 1962."
+   ],
+   "traps": [
+    "Franklin did not share the Nobel (died 1958).",
+    "Nature paper published 25 April 1953; the structure was worked out earlier that year."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ethics of genetic data.",
+    "Biotech for agriculture and health.",
+    "Privacy and forensic use."
+   ],
+   "way": [
+    "Robust data protection for genomic data.",
+    "Public-private genomics partnerships."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Structure of DNA was proposed by",
+    "opts": [
+     "Watson and Crick",
+     "Mendel",
+     "Darwin",
+     "Avery"
+    ],
+    "ans": "A",
+    "exp": "1953."
+   },
+   {
+    "q": "Chargaff's rule states",
+    "opts": [
+     "A=T and G=C",
+     "A=G",
+     "T=C",
+     "A=U"
+    ],
+    "ans": "A",
+    "exp": "Base pairing."
+   }
+  ],
+  "angles": [
+   "Discuss ethical issues of genome editing."
+  ],
+  "examples": [
+   "CRISPR babies controversy 2018.",
+   "DNA fingerprinting in criminal cases."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nobel Prize 1962 Medicine",
+    "u": "https://www.nobelprize.org/prizes/medicine/1962/summary/"
+   }
+  ]
+ },
+ {
+  "id": "0219-haripura-congress-1938",
+  "date": "1938-02-19",
+  "year": 1938,
+  "title": "Haripura session of the Indian National Congress",
+  "cat": "History",
+  "age": 90,
+  "label": "90th anniversary",
+  "bg": "The 51st INC session was held at Haripura (Gujarat), 19-21 February 1938, with Subhas Chandra Bose as president. It debated opposition to the federal scheme of the 1935 Act and set up planning for national development.",
+  "facts": [
+   "Session held 19-22 February 1938 under Subhas Chandra Bose; Nandalal Bose made posters/art at Gandhi's request.",
+   "Congress opposed the federation proposed under the Government of India Act 1935.",
+   "National Planning Committee set up in October 1938 under Nehru at Bose's initiative.",
+   "Bose was re-elected at Tripuri (1939) defeating Gandhi's nominee Pattabhi Sitaramayya, then resigned and formed Forward Bloc.",
+   "Session held after Congress ministries took office in 1937."
+  ],
+  "present": "Early planning debates connect to NITI Aayog and the Viksit Bharat discourse.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Nationalist politics 1937-39"
+   ],
+   "psir": [
+    "Modern India"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Approach of Bose and Gandhi to freedom struggle",
+    "kind": "thematic",
+    "note": "Differences"
+   },
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Party founded by Bose in 1939",
+    "kind": "thematic",
+    "note": "Forward Bloc"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Haripura 1938: Bose president.",
+    "Tripuri 1939: Bose re-elected; Forward Bloc formed May 1939.",
+    "National Planning Committee 1938, chair Nehru."
+   ],
+   "traps": [
+    "Haripura is not Tripuri.",
+    "Bose presided over two successive sessions."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Gandhi-Bose differences.",
+    "Planning and industrialisation.",
+    "Opposition to federation."
+   ],
+   "way": [
+    "Learn from inner-party democracy debates."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who presided over the 1938 Haripura session?",
+    "opts": [
+     "Nehru",
+     "Bose",
+     "Patel",
+     "Azad"
+    ],
+    "ans": "B",
+    "exp": "Subhas Bose."
+   },
+   {
+    "q": "National Planning Committee 1938 was chaired by",
+    "opts": [
+     "Nehru",
+     "Bose",
+     "Visvesvaraya",
+     "Patel"
+    ],
+    "ans": "A",
+    "exp": "Nehru."
+   }
+  ],
+  "angles": [
+   "Compare Gandhian and Bose approaches to freedom."
+  ],
+  "examples": [
+   "Bose's idea of Planning Commission.",
+   "Nandalal Bose's Haripura posters."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "INC session history",
+    "u": "https://en.wikipedia.org/wiki/Haripura_Congress_Session"
+   }
+  ]
+ },
+ {
+  "id": "0210-gandhi-fast-1943",
+  "date": "1943-02-10",
+  "year": 1943,
+  "title": "Gandhi's 21-day fast at Aga Khan Palace",
+  "cat": "History",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "Gandhi, detained since August 1942, began a 21-day fast on 10 February 1943 against government repression after Quit India, ending on 3 March. It prompted resignations from the Viceroy's Executive Council.",
+  "facts": [
+   "Began 10 February 1943 at the Aga Khan Palace, Pune; ended 3 March 1943 (per 1943 in India timeline).",
+   "Executive Council members Aney, Sarkar and Mody resigned.",
+   "Linlithgow refused release.",
+   "Kasturba Gandhi died there on 22 February 1944 (from memory); Mahadev Desai on 15 August 1942 (confirmed).",
+   "The 1943 Bengal famine killed an estimated 2-3 million."
+  ],
+  "present": "Hunger strike as political tool is relevant in debates on protest rights.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "GS4"
+   ],
+   "micro": [
+    "Quit India and after",
+    "Bengal famine"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS1",
+    "theme": "Events leading to Quit India and results",
+    "kind": "thematic",
+    "note": "Quit India"
+   },
+   {
+    "y": 2022,
+    "paper": "GS1",
+    "theme": "Famines in colonial India",
+    "kind": "thematic",
+    "note": "Bengal famine"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Gandhi fast unto death 1932",
+    "kind": "thematic",
+    "note": "Fast history"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Fast 10 Feb-3 Mar 1943.",
+    "Venue Aga Khan Palace.",
+    "Viceroy Linlithgow."
+   ],
+   "traps": [
+    "1932 fast (Poona Pact) differs from 1943 fast."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Moral force and coercion.",
+    "Colonial repression.",
+    "Famine politics."
+   ],
+   "way": [
+    "Peaceful protest rights."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gandhi's 1943 fast took place at",
+    "opts": [
+     "Yerwada",
+     "Aga Khan Palace",
+     "Sabarmati",
+     "Sevagram"
+    ],
+    "ans": "B",
+    "exp": "Pune palace."
+   },
+   {
+    "q": "The Poona Pact (1932) followed",
+    "opts": [
+     "Quit India",
+     "Gandhi's fast",
+     "Dandi",
+     "Rowlatt"
+    ],
+    "ans": "B",
+    "exp": "1932 fast."
+   }
+  ],
+  "angles": [
+   "Fasting as a political method: ethics and efficacy."
+  ],
+  "examples": [
+   "Irom Sharmila fast.",
+   "Anna Hazare fast 2011."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica Gandhi",
+    "u": "https://www.britannica.com/biography/Mahatma-Gandhi"
+   }
+  ]
+ },
+ {
+  "id": "0227-reichstag-fire-1933",
+  "date": "1933-02-27",
+  "year": 1933,
+  "title": "Reichstag fire and Decree for Protection of People and State",
+  "cat": "IR",
+  "age": 95,
+  "label": "95th anniversary",
+  "bg": "The Reichstag was set on fire on 27 February 1933; the Reichstag Fire Decree next day suspended civil liberties, and the Enabling Act of 23 March gave Hitler dictatorial powers.",
+  "facts": [
+   "Fire on night of 27 February 1933; Marinus van der Lubbe arrested.",
+   "Decree of 28 February 1933 suspended Weimar Constitution rights under Article 48.",
+   "Hitler became Chancellor on 30 January 1933.",
+   "Enabling Act passed 23 March 1933.",
+   "Led to one-party state."
+  ],
+  "present": "Emergency powers debates relate to Article 352 and preventive detention.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "GS2"
+   ],
+   "micro": [
+    "Rise of Nazism"
+   ],
+   "psir": [
+    "Comparative politics: fascism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Fascism and parliamentary democracy",
+    "kind": "thematic",
+    "note": "Fascism"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Italian and German fascism",
+    "kind": "thematic",
+    "note": "Comparison"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Arendt on totalitarianism",
+    "kind": "thematic",
+    "note": "Totalitarianism"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Enabling Act March 1933.",
+    "Article 48 Weimar.",
+    "Hitler Chancellor Jan 1933."
+   ],
+   "traps": [
+    "Fire occurred after Hitler became Chancellor."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal route to dictatorship.",
+    "Role of emergency powers.",
+    "Media control."
+   ],
+   "way": [
+    "Safeguards against emergency abuse."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Enabling Act of 1933 was passed in",
+    "opts": [
+     "Italy",
+     "Germany",
+     "Spain",
+     "Austria"
+    ],
+    "ans": "B",
+    "exp": "Germany."
+   },
+   {
+    "q": "Weimar Article 48 related to",
+    "opts": [
+     "emergency powers",
+     "federalism",
+     "elections",
+     "minorities"
+    ],
+    "ans": "A",
+    "exp": "Emergency decree."
+   }
+  ],
+  "angles": [
+   "How do emergency powers threaten democracy?"
+  ],
+  "examples": [
+   "Indian Emergency 1975.",
+   "Hungary 2020 emergency law."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "US Holocaust Memorial Museum",
+    "u": "https://encyclopedia.ushmm.org/content/en/article/reichstag-fire"
+   }
+  ]
+ },
+ {
+  "id": "0201-uar-formation-1958",
+  "date": "1958-02-01",
+  "year": 1958,
+  "title": "United Arab Republic formed by Egypt and Syria",
+  "cat": "IR",
+  "age": 70,
+  "label": "Platinum jubilee",
+  "bg": "Egypt and Syria agreed union on 1 February 1958; plebiscites on 21 February approved it and the United Arab Republic under Nasser was formally declared on 22 February 1958, a high point of pan-Arabism. Syria seceded on 28 September 1961.",
+  "facts": [
+   "Union pact signed 1 February 1958; plebiscites 21 February; Nasser declared president 22 February 1958.",
+   "Iraq-Jordan formed Arab Federation on 14 February 1958 in response; it collapsed in July after the Iraqi revolution.",
+   "Syria seceded in September 1961.",
+   "Egypt kept the UAR name until 1971 (renamed Arab Republic of Egypt in September 1971).",
+   "Nasser co-founded the Non-Aligned Movement with Nehru and Tito."
+  ],
+  "present": "Pan-Arabism contrasts with present West Asia fragmentation.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Post-war West Asia"
+   ],
+   "psir": [
+    "IR: regional integration"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS1",
+    "theme": "Suez crisis 1956",
+    "kind": "thematic",
+    "note": "Nasser era"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UAR 1958-61.",
+    "Nasser president.",
+    "Syria withdrew 1961."
+   ],
+   "traps": [
+    "UAE is different from UAR."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Pan-Arabism.",
+    "Cold war.",
+    "Why unions fail."
+   ],
+   "way": [
+    "Regional organisations through consensual integration."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UAR consisted of",
+    "opts": [
+     "Egypt and Syria",
+     "Egypt and Libya",
+     "Iraq and Syria",
+     "Jordan and Egypt"
+    ],
+    "ans": "A",
+    "exp": "1958."
+   },
+   {
+    "q": "Syria left UAR in",
+    "opts": [
+     "1958",
+     "1961",
+     "1967",
+     "1971"
+    ],
+    "ans": "B",
+    "exp": "1961."
+   }
+  ],
+  "angles": [
+   "Why did pan-Arab unity fail?"
+  ],
+  "examples": [
+   "Arab League.",
+   "Gulf Cooperation Council."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica UAR",
+    "u": "https://www.britannica.com/place/United-Arab-Republic"
+   }
+  ]
+ },
+ {
+  "id": "0218-mundhra-affair-1958",
+  "date": "1958-02-18",
+  "year": 1958,
+  "title": "Mundhra scandal: T. T. Krishnamachari resigns",
+  "cat": "Polity",
+  "age": 70,
+  "label": "Platinum jubilee",
+  "bg": "LIC invested about Rs 1.24 crore in Haridas Mundhra's companies in 1957. Feroze Gandhi raised it in Lok Sabha (16 December 1957). The one-man Chagla inquiry followed and Finance Minister T. T. Krishnamachari resigned on 18 February 1958.",
+  "facts": [
+   "LIC investment was made in 1957 (about Rs 1.24 crore; exact month not confirmed).",
+   "Feroze Gandhi raised it in Parliament, 16 December 1957.",
+   "One-man Chagla Commission (Justice M. C. Chagla) inquired; hearings took 24 days.",
+   "TTK resigned on 18 February 1958.",
+   "Mundhra was arrested and imprisoned; sentence details not confirmed here.",
+   "Early test case of ministerial responsibility."
+  ],
+  "present": "Link to public-sector investment governance and Lokpal.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Accountability",
+    "Corruption"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Lokpal and immorality in public affairs",
+    "kind": "thematic",
+    "note": "Accountability"
+   },
+   {
+    "y": 2023,
+    "paper": "GS4",
+    "theme": "Corruption and failure of values",
+    "kind": "thematic",
+    "note": "Ethics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chagla inquiry.",
+    "Feroze Gandhi.",
+    "LIC."
+   ],
+   "traps": [
+    "Not same as Bofors."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ministerial responsibility.",
+    "PSU governance.",
+    "Parliamentary watchdog."
+   ],
+   "way": [
+    "Independent oversight."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mundhra scandal involved",
+    "opts": [
+     "LIC",
+     "SBI",
+     "RBI",
+     "UTI"
+    ],
+    "ans": "A",
+    "exp": "LIC investments."
+   },
+   {
+    "q": "Who exposed it in Parliament?",
+    "opts": [
+     "Feroze Gandhi",
+     "Nehru",
+     "Lohia",
+     "Kripalani"
+    ],
+    "ans": "A",
+    "exp": "Feroze Gandhi."
+   }
+  ],
+  "angles": [
+   "Ministerial responsibility with the Mundhra case."
+  ],
+  "examples": [
+   "Bofors.",
+   "2G."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Mundhra scandal (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Mundhra_scandal"
+   },
+   {
+    "t": "T. T. Krishnamachari (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/T._T._Krishnamachari"
+   }
+  ]
+ },
+ {
+  "id": "0218-nellie-massacre-1983",
+  "date": "1983-02-18",
+  "year": 1983,
+  "title": "Nellie massacre during Assam Agitation",
+  "cat": "Security",
+  "age": 45,
+  "label": "45th anniversary",
+  "bg": "On 18 February 1983, during elections boycotted by Assam Agitation leaders, villages around Nellie were attacked over about seven hours. Deaths are put at 2,000-3,000 in sources (official figure about 1,800, from memory). The Tiwari Commission report stayed confidential for decades.",
+  "facts": [
+   "Occurred 18 February 1983 amid the Assam Agitation (1979-85); deaths 2,000-3,000 per Wikipedia.",
+   "Illegal Migrants (Determination by Tribunals) Act 1983 was enacted; Supreme Court struck it down in 2005 (Sarbananda Sonowal v UoI, three-judge bench).",
+   "Assam Accord signed in 1985 (15 August, from memory).",
+   "Tiwari Commission report was submitted in 1984 and kept secret; press reports say it was circulated in the Assam Assembly in November 2025 (not from a fetched page).",
+   "Section 6A of the Citizenship Act (Assam Accord) was upheld by a 5-judge bench, 4:1, on 17 October 2024 (Justice Pardiwala dissenting)."
+  ],
+  "present": "Immigration, NRC and CAA continue the theme.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Illegal migration",
+    "Assam Accord"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "Illegal transborder migration and security",
+    "kind": "thematic",
+    "note": "Migration"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "NE peace accords",
+    "kind": "thematic",
+    "note": "Accords"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Assam Accord 1985.",
+    "IMDT Act struck down 2005.",
+    "Section 6A upheld 17 Oct 2024 (4:1)."
+   ],
+   "traps": [
+    "Section 6A(3) cut-off is 24/25 March 1971 (sources use both; Operation Searchlight began 25 March 1971)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Identity politics.",
+    "State failure.",
+    "Migration."
+   ],
+   "way": [
+    "Justice and reconciliation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Assam Accord was signed in",
+    "opts": [
+     "1983",
+     "1985",
+     "1987",
+     "1990"
+    ],
+    "ans": "B",
+    "exp": "1985."
+   },
+   {
+    "q": "Cut-off date for detection under Assam Accord",
+    "opts": [
+     "1951",
+     "1966",
+     "1971",
+     "1985"
+    ],
+    "ans": "C",
+    "exp": "25 March 1971."
+   }
+  ],
+  "angles": [
+   "Assess the Assam Accord."
+  ],
+  "examples": [
+   "NRC Assam 2019.",
+   "CAA 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nellie massacre (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Nellie_massacre"
+   },
+   {
+    "t": "SC Observer: Section 6A judgment",
+    "u": "https://www.scobserver.in/reports/supreme-court-upholds-constitutionality-of-section-6a-of-the-citizenship-act-judgement-pronouncement-constitution-bench-in-re-section-6a-of-citizenship-act/"
+   }
+  ]
+ }
+]

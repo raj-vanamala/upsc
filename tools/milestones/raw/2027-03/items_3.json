@@ -1,0 +1,679 @@
+[
+ {
+  "id": "0329-article50-brexit-2017",
+  "date": "2017-03-29",
+  "year": 2017,
+  "title": "UK triggers Article 50: formal start of Brexit",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 29 March 2017 Prime Minister Theresa May's letter to European Council President Donald Tusk notified the UK's intention to leave the EU under Article 50 TEU, starting a two-year clock. The deadline was extended several times and the UK left on 31 January 2020.",
+  "facts": [
+   "Notification delivered on 29 March 2017; original exit date 29 March 2019.",
+   "The European Council agreed extensions in 2019 after the House of Commons vote in March 2019.",
+   "UK left the EU on 31 January 2020 under the Withdrawal Agreement; the transition ended on 31 December 2020.",
+   "The EU-UK Trade and Cooperation Agreement applies from 1 January 2021.",
+   "The 2016 referendum (23 June) had 51.9 per cent voting Leave."
+  ],
+  "present": "A decade on, Brexit informs India-UK ties (India-UK CETA signed in July 2025), EU integration debates and the politics of referendums.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "EU and Brexit",
+    "India-UK and India-EU relations"
+   ],
+   "psir": [
+    "IR: regionalism; India's foreign policy: Europe"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "How has Brexit affected the regionalisation process initiated by the EU",
+    "kind": "direct",
+    "note": "Brexit and regional integration"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "India's relations with the EU in the context of Brexit",
+    "kind": "direct",
+    "note": "India-EU after Brexit"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of the EU as a regional organisation",
+    "kind": "thematic",
+    "note": "EU evolution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 50 of the Treaty on European Union provides the exit procedure.",
+    "UK left the EU on 31 January 2020.",
+    "The Brexit referendum was held on 23 June 2016."
+   ],
+   "traps": [
+    "Triggering Article 50 (2017) is distinct from the actual exit (2020) and the end of transition (2020).",
+    "Brexit did not affect UK's membership of NATO or the Commonwealth."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sovereignty versus integration.",
+    "Economic impacts on trade and the Irish border.",
+    "Implications for India: FTA, mobility, investment."
+   ],
+   "way": [
+    "India should pursue separate FTAs with the UK and the EU.",
+    "Draw lessons on integration depth for regional bodies."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The procedure for a member state to leave the EU is in",
+    "opts": [
+     "Article 49 TEU",
+     "Article 50 TEU",
+     "Article 51 TFEU",
+     "Article 100 TFEU"
+    ],
+    "ans": "B",
+    "exp": "Article 50 TEU."
+   },
+   {
+    "q": "The UK formally left the EU on",
+    "opts": [
+     "29 March 2019",
+     "31 January 2020",
+     "31 December 2020",
+     "23 June 2016"
+    ],
+    "ans": "B",
+    "exp": "The Withdrawal Agreement took effect on 31 January 2020."
+   }
+  ],
+  "angles": [
+   "Brexit: causes and consequences for EU and India.",
+   "Does Brexit signal the reversal of regional integration?"
+  ],
+  "examples": [
+   "India-UK Comprehensive Economic and Trade Agreement signed July 2025.",
+   "Northern Ireland Protocol as a flashpoint."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "European Commission: notification under Article 50 (29 March 2017)",
+    "u": "https://commission.europa.eu/news-and-media/news/notification-article-50-teu-united-kingdom-2017-03-29_en"
+   },
+   {
+    "t": "House of Commons Library: Brexit timeline",
+    "u": "https://researchbriefings.files.parliament.uk/documents/CBP-7960/CBP-7960.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0312-truman-doctrine-1947",
+  "date": "1947-03-12",
+  "year": 1947,
+  "title": "Truman Doctrine announced: containment begins",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "unverified": false,
+  "bg": "On 12 March 1947 US President Harry Truman asked Congress for 400 million dollars of aid for Greece and Turkey, pledging support to free peoples resisting subjugation. It began the policy of containment and the Cold War, followed by the Marshall Plan in June 1947.",
+  "facts": [
+   "Speech to a joint session of Congress on 12 March 1947.",
+   "Aid of 400 million dollars to Greece (civil war) and Turkey.",
+   "Followed Britain's announcement it could no longer support Greece.",
+   "Marshall Plan (European Recovery Program) was announced on 5 June 1947 (from memory); Congress approved Greece-Turkey aid in May 1947.",
+   "Cominform (1947) and the Berlin Blockade (1948) followed; NATO was founded in 1949."
+  ],
+  "present": "Bloc politics and containment logic resurface in US-China competition and NATO debates; India's non-alignment began in this context.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War origins",
+    "Containment, Marshall Plan, NATO"
+   ],
+   "psir": [
+    "IR: Cold War, alliances"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Origins of the Cold War"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "NAM as a third force in the Cold War",
+    "kind": "thematic",
+    "note": "Bloc politics context"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "NATO as a collective security system",
+    "kind": "thematic",
+    "note": "Western alliance system"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Truman Doctrine (1947) pledged aid to Greece and Turkey.",
+    "Marshall Plan was announced in June 1947.",
+    "NATO was founded in April 1949."
+   ],
+   "traps": [
+    "Truman Doctrine is political-military; Marshall Plan is economic.",
+    "Containment was articulated by George Kennan in the 'Long Telegram' (1946)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ideological and strategic roots of containment.",
+    "European reconstruction and division of Europe.",
+    "India's reaction: non-alignment."
+   ],
+   "way": [
+    "Study the Cold War as context for India's strategic autonomy.",
+    "Compare with today's multipolar competition."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Truman Doctrine of 1947 provided aid to",
+    "opts": [
+     "Greece and Turkey",
+     "France and Italy",
+     "Korea and Japan",
+     "Poland and Hungary"
+    ],
+    "ans": "A",
+    "exp": "Greece and Turkey."
+   },
+   {
+    "q": "The Marshall Plan was a programme of",
+    "opts": [
+     "Military alliance",
+     "Economic aid for European recovery",
+     "Nuclear sharing",
+     "Decolonisation"
+    ],
+    "ans": "B",
+    "exp": "European Recovery Program."
+   }
+  ],
+  "angles": [
+   "Assess the Truman Doctrine as the starting point of the Cold War.",
+   "Compare containment with the strategy toward China today."
+  ],
+  "examples": [
+   "NATO 1949 and Warsaw Pact 1955.",
+   "Kennan's Long Telegram."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Truman Doctrine (overview)",
+    "u": "https://en.wikipedia.org/wiki/Truman_Doctrine"
+   }
+  ]
+ },
+ {
+  "id": "0302-unea-plastics-2022",
+  "date": "2022-03-02",
+  "year": 2022,
+  "title": "UNEA-5.2 launches negotiations for a global plastics treaty",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5th anniversary",
+  "unverified": true,
+  "bg": "On 2 March 2022 the UN Environment Assembly (UNEA-5.2, Nairobi) adopted resolution 5/14 to end plastic pollution and set up an Intergovernmental Negotiating Committee for a legally binding instrument. INC-5.2 (Geneva, August 2025) ended without agreement; INC-5.3 (7 February 2026) reportedly only elected a new chair, Julio Cordano of Chile (from memory).",
+  "facts": [
+   "Resolution 5/14 adopted on 2 March 2022 at UNEA-5.2 in Nairobi.",
+   "Mandate covers the full life cycle of plastics, aiming for a binding treaty.",
+   "INC-5.2 in Geneva (August 2025) closed without agreement on life-cycle coverage.",
+   "INC-5.3 on 7 February 2026 is reported (from memory) to have elected Ambassador Julio Cordano of Chile as Chair; not re-checked.",
+   "A further session INC-5.4 is reported for 13-24 March 2027 (provisional, not confirmed on UNEP pages)."
+  ],
+  "present": "If INC-5.4 meets (scheduled/anticipated, provisional) in March 2027 it is the next test for production caps versus waste management; India favours a waste-focused and national-circumstance approach.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Plastic pollution and treaties",
+    "India's plastic waste management rules"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "UNEA is the governing body of UNEP, which is headquartered in Nairobi.",
+    "India banned identified single-use plastic items from 1 July 2022.",
+    "Plastic Waste Management Rules 2016 and amendments introduced EPR."
+   ],
+   "traps": [
+    "UNEA is not the same as UNFCCC COP.",
+    "The plastics treaty is under negotiation and not yet in force."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Production caps versus recycling focus.",
+    "Developed-developing divide, finance and technology.",
+    "Petrochemical lobbying."
+   ],
+   "way": [
+    "Support binding global rules with differentiated responsibilities.",
+    "Strengthen EPR and circular economy domestically."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The negotiating body for the global plastics treaty is called",
+    "opts": [
+     "INC",
+     "SBSTA",
+     "IPCC",
+     "GEF"
+    ],
+    "ans": "A",
+    "exp": "Intergovernmental Negotiating Committee."
+   },
+   {
+    "q": "UNEA was created under",
+    "opts": [
+     "UNEP",
+     "UNDP",
+     "WHO",
+     "UNCTAD"
+    ],
+    "ans": "A",
+    "exp": "UNEA is UNEP's governing body."
+   }
+  ],
+  "angles": [
+   "Should a plastics treaty cap production? Discuss with India's position.",
+   "Plastic governance: global treaty versus national rules."
+  ],
+  "examples": [
+   "India's single-use plastic ban of July 2022.",
+   "EU Single-Use Plastics Directive."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "UNEP INC session 5.3",
+    "body": "UNEP: INC-5.3 held 7 February 2026 to elect officers; Julio Cordano elected Chair; no substantive negotiation.",
+    "src": "https://www.unep.org/inc-plastic-pollution/session-5.3"
+   }
+  ],
+  "src": [
+   {
+    "t": "UNEP INC-5.3 page",
+    "u": "https://www.unep.org/inc-plastic-pollution/session-5.3"
+   }
+  ]
+ },
+ {
+  "id": "0301-census-2027-reference-date",
+  "date": "2027-03-01",
+  "year": 2027,
+  "title": "Census 2027 reference date: India's first digital and caste-enumerating census",
+  "cat": "Society",
+  "age": 0,
+  "label": "Scheduled (March 2027)",
+  "bg": "Population Enumeration, Phase II of Census 2027, follows Houselisting (April-September 2026). The reference date is 00:00 hours of 1 March 2027 for most of India, with 5 January 2027 for Goa, Punjab, UP and non-snow-bound Uttarakhand, and 1 October 2026 for snow-bound areas. Caste is enumerated for the first time since 1931.",
+  "facts": [
+   "Reference date for all States and UTs is 00:00 hours on 1 March 2027, except Ladakh and snow-bound non-synchronous areas of J&K, Himachal Pradesh and Uttarakhand.",
+   "Door-to-door enumeration in most of India is reported as 25 January to 28 February 2027, with self-enumeration from 10 to 24 January (PIB-based; check gazette).",
+   "Goa, Punjab, Uttar Pradesh and non-snow-bound Uttarakhand used 5 January 2027 as reference date.",
+   "It is India's first digital census with self-enumeration, and Phase II includes caste enumeration as decided by the Cabinet Committee on Political Affairs.",
+   "Legal basis is the Census Act 1948 and Census Rules 1990; the Union list entry 69 covers census."
+  ],
+  "present": "Results will drive debates on delimitation (freeze until the first census after 2026), women's reservation (to take effect after delimitation), caste-based quotas and welfare targeting.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Census: demography and caste enumeration",
+    "Delimitation and women's reservation",
+    "Digital governance"
+   ],
+   "psir": [
+    "Indian government and politics: caste, delimitation, representation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Population Census-2027 reopening the debate on delimitation",
+    "kind": "direct",
+    "note": "Census 2027 and delimitation"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Caste census addressing aspirations of people",
+    "kind": "direct",
+    "note": "Caste enumeration and politics"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Number of Delimitation Commissions constituted till December 2023",
+    "kind": "thematic",
+    "note": "Delimitation facts"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Delimitation Commission statements",
+    "kind": "thematic",
+    "note": "Orders not challengeable in court"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Census 2027 has two phases: Houselisting and Population Enumeration.",
+    "Reference date for most of India is 1 March 2027.",
+    "The last caste enumeration across the whole population was in 1931; 2011 had SECC separately."
+   ],
+   "traps": [
+    "Reference date is not the same as the enumeration period.",
+    "Snow-bound areas use an earlier reference date (1 October 2026), not 1 March 2027."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Caste data for targeted policy versus entrenchment of identities.",
+    "Delimitation: north-south fiscal and political balance.",
+    "Data privacy and digital divide in self-enumeration."
+   ],
+   "way": [
+    "Publish disaggregated data with privacy safeguards.",
+    "Build a consensus on delimitation formula protecting southern states."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The reference date of Census 2027 for most of India is",
+    "opts": [
+     "1 January 2027",
+     "1 March 2027",
+     "1 April 2027",
+     "1 October 2026"
+    ],
+    "ans": "B",
+    "exp": "00:00 hours of 1 March 2027."
+   },
+   {
+    "q": "Census is a subject in the",
+    "opts": [
+     "State List",
+     "Union List",
+     "Concurrent List",
+     "Residuary"
+    ],
+    "ans": "B",
+    "exp": "Entry 69, Union List."
+   }
+  ],
+  "angles": [
+   "Census 2027 and delimitation: will it alter the federal balance?",
+   "Evaluate the case for caste enumeration."
+  ],
+  "examples": [
+   "Bihar caste survey 2023.",
+   "SECC 2011 as earlier socio-economic data."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Census 2027 (Registrar General of India)",
+    "body": "Two-phase digital census; Phase I Houselisting April-September 2026; Phase II Population Enumeration with caste, reference date 1 March 2027; PIB schedule of November 2026 reports.",
+    "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255461&reg=48&lang=2"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB: Census 2027, first digital enumeration exercise",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255461&reg=48&lang=2"
+   },
+   {
+    "t": "PIB: Field operation for Population Enumeration commences in Goa, Punjab, UP, Uttarakhand",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344487&reg=48&lang=2"
+   }
+  ]
+ },
+ {
+  "id": "0312-indentured-labour-1917",
+  "date": "1917-03-12",
+  "year": 1917,
+  "title": "Government of India stops recruitment of indentured labour",
+  "cat": "History",
+  "age": 110,
+  "label": "110th anniversary",
+  "unverified": true,
+  "bg": "After campaigns by Gandhi, Gokhale, Madan Mohan Malaviya and C. F. Andrews, the Government of India prohibited emigration of indentured labour in 1917 (March, from memory and unconfirmed) under the Defence of India Rules; the system was ended formally on 1 January 1920. It had taken Indians to Mauritius, Fiji, Natal, the Caribbean and elsewhere since 1834.",
+  "facts": [
+   "Indenture began after the abolition of slavery in 1833-34, supplying labour to Mauritius, Natal, Fiji, Trinidad and Guyana.",
+   "Gokhale's 1912 resolution in the Imperial Legislative Council called for abolition.",
+   "Emigration of indentured labour was prohibited in 1917 (exact order date and instrument NOT confirmed; March 1917 is from memory).",
+   "The system formally ended on 1 January 1920.",
+   "The Emigration Act 1922 later regulated skilled and unskilled emigration."
+  ],
+  "present": "The Indian diaspora (about 35 million) and Pravasi Bharatiya Divas draw on this history; migrant worker protections (eMigrate, Kafala issues) continue.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Indentured labour and diaspora",
+    "Colonial economic policy"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Why indentured labour was taken from India and whether cultural identity was preserved",
+    "kind": "direct",
+    "note": "Indenture and diaspora identity"
+   },
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Gandhi's role in abolishing indentured labour system (statement)",
+    "kind": "direct",
+    "note": "Abolition of indenture"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Indentured labour system was abolished in 1920.",
+    "Gokhale moved the abolition resolution in 1912.",
+    "Pravasi Bharatiya Divas is observed on 9 January."
+   ],
+   "traps": [
+    "Indenture is not slavery, though conditions were similar; slavery in Britain was abolished in 1833.",
+    "Gandhi campaigned but the abolition was by the colonial government after wartime pressure."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial labour demand after slavery abolition.",
+    "Conditions: contracts, gender imbalance, exploitation.",
+    "Diaspora identity and cultural preservation."
+   ],
+   "way": [
+    "Use diaspora engagement for development and soft power.",
+    "Strengthen protections for contemporary migrant workers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The indentured labour system from India was formally abolished in",
+    "opts": [
+     "1833",
+     "1917",
+     "1920",
+     "1947"
+    ],
+    "ans": "C",
+    "exp": "1 January 1920."
+   },
+   {
+    "q": "Who moved the 1912 resolution to abolish indenture in the Imperial Legislative Council?",
+    "opts": [
+     "Tilak",
+     "Gokhale",
+     "Naoroji",
+     "Malaviya"
+    ],
+    "ans": "B",
+    "exp": "G. K. Gokhale."
+   }
+  ],
+  "angles": [
+   "Examine the causes and consequences of the indentured labour system.",
+   "Role of Indian leaders in ending indenture."
+  ],
+  "examples": [
+   "Girmitiyas in Fiji.",
+   "Mauritius and Trinidad Indian communities."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Indian indenture system (overview)",
+    "u": "https://en.wikipedia.org/wiki/Indian_indenture_system"
+   }
+  ]
+ },
+ {
+  "id": "0302-khizar-resigns-1947",
+  "date": "1947-03-02",
+  "year": 1947,
+  "title": "Khizar Hayat Tiwana resigns as Punjab Premier: Punjab heads toward partition",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "unverified": true,
+  "bg": "On 2 March 1947 Punjab Premier Malik Khizar Hayat Tiwana of the Unionist Party resigned after Muslim League civil disobedience boycotts against his coalition. The collapse of Unionist rule removed the cross-communal buffer in Punjab, and communal violence followed in March 1947.",
+  "facts": [
+   "Khizar Hayat Tiwana resigned as Punjab Premier on 2 March 1947 amid Muslim League boycotts (confirmed).",
+   "The Unionist Party had won a majority in Punjab in 1937 under Sikandar Hayat Khan (per local Prelims data explanation).",
+   "The Muslim League was the largest party in the 1946 Punjab election but Khizar formed a coalition with Congress and Akalis (from memory).",
+   "Communal violence in Rawalpindi and other districts followed in March 1947 (from memory).",
+   "Congress Working Committee called for partition of Punjab in March 1947 (from memory, date not checked)."
+  ],
+  "present": "Punjab's 1947 breakdown explains the logic of dividing Punjab and Bengal in the 3 June Plan and the scale of Partition violence.",
+  "link": {
+   "papers": [
+    "GS1"
+   ],
+   "micro": [
+    "Partition and communal politics 1946-47"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Province where Congress ministry was not formed under the 1935 Act (Unionist Punjab context)",
+    "kind": "thematic",
+    "note": "Background to Unionist dominance in 1937 Punjab"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Unionist Party dominated Punjab politics from 1937; leader Sikandar Hayat Khan, then Khizar Hayat Tiwana.",
+    "Khizar resigned on 2 March 1947.",
+    "Punjab was partitioned in August 1947 by the Radcliffe Award."
+   ],
+   "traps": [
+    "Unionist Party was not the Muslim League; it was a cross-communal landlord party.",
+    "Resignation of March 1947 preceded the 3 June Plan."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Collapse of cross-communal politics",
+    "Role of Muslim League civil disobedience",
+    "Violence as a driver of partition acceptance"
+   ],
+   "way": [
+    "Study Partition through provincial case studies",
+    "Use Punjab 1947 to discuss the limits of power-sharing without trust"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which party led the Punjab ministry until its Premier resigned in March 1947?",
+    "opts": [
+     "Muslim League",
+     "Unionist Party",
+     "Akali Dal",
+     "Krishak Praja Party"
+    ],
+    "ans": "B",
+    "exp": "Khizar Hayat Tiwana of the Unionist Party resigned on 2 March 1947."
+   },
+   {
+    "q": "Khizar Hayat Tiwana resigned as Premier of which province in 1947?",
+    "opts": [
+     "Bengal",
+     "Sindh",
+     "Punjab",
+     "NWFP"
+    ],
+    "ans": "C",
+    "exp": "He was Punjab Premier."
+   }
+  ],
+  "angles": [
+   "How did the fall of the Unionist government shape the Partition of Punjab?"
+  ],
+  "examples": [
+   "Rawalpindi violence of March 1947 (from memory).",
+   "Radcliffe Award, August 1947."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Khizar Hayat Tiwana (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Khizar_Hayat_Tiwana"
+   }
+  ]
+ }
+]

@@ -1,0 +1,208 @@
+{
+ "month": "2026-05",
+ "coverage": "medium",
+ "note": "20 items; most facts now web-checked in the accuracy pass; remaining unverified items rest partly on memory and are tagged in text; quiet on landmark Indian Acts in May.",
+ "idx": {
+  "GS1": [
+   "0516-cabinet-mission-1946",
+   "0524-eritrea-1991",
+   "0531-south-africa-republic-1961",
+   "0516-sykes-picot-1916",
+   "0517-cyclone-tauktae-2021"
+  ],
+  "GS2": [
+   "0516-cabinet-mission-1946",
+   "0519-muslim-women-act-1986",
+   "0521-rajiv-assassination-1991",
+   "0516-vajpayee-13-day-1996",
+   "0504-assembly-results-2026",
+   "0505-maratha-quota-verdict-2021",
+   "0523-chabahar-2016",
+   "0518-nepal-monarchy-curbed-2006",
+   "0521-montenegro-referendum-2006",
+   "0524-eritrea-1991",
+   "0531-south-africa-republic-1961",
+   "0516-sykes-picot-1916",
+   "0502-bin-laden-2011",
+   "0507-op-sindoor-2025",
+   "0501-ujjwala-2016",
+   "0510-tn-vijay-government-2026"
+  ],
+  "GS3": [
+   "0528-ibc-2016",
+   "0501-ujjwala-2016",
+   "0517-cyclone-tauktae-2021",
+   "0502-bin-laden-2011",
+   "0507-op-sindoor-2025",
+   "0521-rajiv-assassination-1991",
+   "0525-kennedy-moon-1961",
+   "0514-zhurong-mars-2021"
+  ],
+  "GS4": [
+   "0519-muslim-women-act-1986",
+   "0521-rajiv-assassination-1991"
+  ],
+  "ESSAY": [
+   "0525-kennedy-moon-1961",
+   "0507-op-sindoor-2025",
+   "0501-ujjwala-2016"
+  ],
+  "PSIR": [
+   "0516-cabinet-mission-1946",
+   "0516-vajpayee-13-day-1996",
+   "0504-assembly-results-2026",
+   "0507-op-sindoor-2025",
+   "0505-maratha-quota-verdict-2021",
+   "0523-chabahar-2016",
+   "0518-nepal-monarchy-curbed-2006",
+   "0521-montenegro-referendum-2006",
+   "0531-south-africa-republic-1961",
+   "0516-sykes-picot-1916",
+   "0502-bin-laden-2011",
+   "0510-tn-vijay-government-2026"
+  ],
+  "PRELIMS": [
+   "0516-cabinet-mission-1946",
+   "0519-muslim-women-act-1986",
+   "0528-ibc-2016",
+   "0501-ujjwala-2016",
+   "0505-maratha-quota-verdict-2021",
+   "0518-nepal-monarchy-curbed-2006",
+   "0525-kennedy-moon-1961",
+   "0514-zhurong-mars-2021",
+   "0510-tn-vijay-government-2026"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Parliament of India",
+   "year": 2026,
+   "title": "Insolvency and Bankruptcy Code (Amendment) Act 2026",
+   "findings": "Adds creditor-initiated CIRP, group and cross-border insolvency; 90 percent CoC approval for withdrawal.",
+   "status": "Assent 6 April 2026; partial commencement reported 26 May 2026",
+   "src": "https://ibclaw.in/president-assents-to-insolvency-and-bankruptcy-code-amendment-act-2026/"
+  },
+  {
+   "body": "Ministry of Petroleum and Natural Gas / Cabinet",
+   "year": 2025,
+   "title": "PMUY targeted subsidy FY 2025-26",
+   "findings": "Rs 12,000 crore approved; Rs 300 per 14.2 kg cylinder; about 10.5 crore connections by April 2026.",
+   "status": "Refill cap reported differently across sources",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154117&reg=48&lang=2"
+  },
+  {
+   "body": "US Treasury (OFAC)",
+   "year": 2025,
+   "title": "Conditional sanctions waiver for Chabahar",
+   "findings": "Issued 28 Oct 2025, valid to 26 Apr 2026.",
+   "status": "Reported lapsed; renewal unconfirmed",
+   "src": "https://www.drishtiias.com/daily-updates/daily-news-analysis/us-waiver-ends-on-chabahar-port"
+  },
+  {
+   "body": "Supreme Court of India",
+   "year": 2021,
+   "title": "Jaishri Patil v Chief Minister, Maharashtra",
+   "findings": "Maratha quota quashed; 50 percent cap kept; 102nd Amendment upheld.",
+   "status": "Followed by 105th Amendment 2021",
+   "src": "https://www.scobserver.in/reports/jaishri-laxmanrao-patil-v-chief-minister-of-maharashtra-maratha-reservations-judgment-matrix/"
+  },
+  {
+   "body": "European Commission / Council",
+   "year": 2026,
+   "title": "Montenegro accession negotiations",
+   "findings": "25 of 33 chapters provisionally closed by 19 Nov 2026.",
+   "status": "Treaty signing expected 2027, accession around 2028",
+   "src": "https://europeanwesternbalkans.com/2026/11/19/montenegro-closes-two-more-chapters-with-eu-reaches-18-out-of-33-2/"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Cabinet Mission Plan: 16 May 1946; Union with Groups A, B, C; CA of 389.",
+   "Muslim Women Act 1986 upheld in Danial Latifi (2001); Samad (2024) applies Section 125 CrPC.",
+   "IBC 2016: assent 28 May 2016; CIRP cap 330 days; Entry 9 Concurrent List.",
+   "PMUY launched 1 May 2016 at Ballia.",
+   "Chabahar agreements 23 May 2016; India-Iran-Afghanistan.",
+   "Nepal secular and king's powers curtailed 18 May 2006; republic 28 May 2008.",
+   "Montenegro referendum 21 May 2006, 55 percent threshold; NATO 2017.",
+   "Sykes-Picot 16 May 1916; Balfour 2 Nov 1917.",
+   "Operation Sindoor 7 May 2025; ceasefire 10 May 2025.",
+   "105th Amendment 2021 restored state power over SEBC lists.",
+   "Tamil Nadu 2026: TVK 108 of 234; Vijay sworn in 10 May 2026 with 120 MLAs' support.",
+   "Assembly 2026 CMs: Adhikari (WB, 9 May), Vijay (TN, 10 May), Himanta (Assam, 12 May), Rangasamy (Puducherry, 13 May), Satheesan (Kerala, 18 May)."
+  ],
+  "traps": [
+   "Cabinet Mission (1946) is not the Cripps Mission (1942).",
+   "102nd (NCBC), 103rd (EWS) and 105th (state SEBC lists) Amendments are distinct.",
+   "Sykes-Picot did not draw final borders; Mandates did.",
+   "Provisional closure of EU chapters is not final accession.",
+   "Nepal became a republic in 2008, not 2006."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Hung assemblies and Governor discretion",
+   "qs": [
+    "Examine the role of the Governor in government formation after a hung verdict."
+   ]
+  },
+  {
+   "theme": "Reservation jurisprudence and federalism",
+   "qs": [
+    "Discuss how the 102nd and 105th Amendments reshaped Centre-state power over backward class lists."
+   ]
+  },
+  {
+   "theme": "Strategic autonomy and sanctions",
+   "qs": [
+    "Assess the challenges to Chabahar in the light of US secondary sanctions."
+   ]
+  },
+  {
+   "theme": "Personal law and gender justice",
+   "qs": [
+    "Trace the evolution from Shah Bano to the 2024 Samad ruling."
+   ]
+  },
+  {
+   "theme": "Counter-terror doctrine",
+   "qs": [
+    "Evaluate India's post-Pahalgam deterrence doctrine."
+   ]
+  }
+ ],
+ "essay": [
+  "Sovereignty, borders and the legacy of colonial lines",
+  "From access to empowerment: clean energy and women",
+  "Courage in times of crisis: leadership and accountability"
+ ],
+ "top": [
+  {
+   "id": "0504-assembly-results-2026",
+   "why": "Fresh mandate; hung-house and federal questions"
+  },
+  {
+   "id": "0507-op-sindoor-2025",
+   "why": "Doctrine, IWT, direct PSIR2 2025 link"
+  },
+  {
+   "id": "0505-maratha-quota-verdict-2021",
+   "why": "Reservation and federalism staple"
+  },
+  {
+   "id": "0528-ibc-2016",
+   "why": "Decade plus 2026 Amendment Act"
+  },
+  {
+   "id": "0516-cabinet-mission-1946",
+   "why": "Repeated Prelims and GS1 base"
+  },
+  {
+   "id": "0519-muslim-women-act-1986",
+   "why": "UCC and gender justice link"
+  },
+  {
+   "id": "0523-chabahar-2016",
+   "why": "Live sanctions and connectivity issue"
+  }
+ ]
+}

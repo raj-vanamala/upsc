@@ -64,7 +64,7 @@
   "tip": "Exception-based truths are UPSC's way of punishing over-generalisation."}
 },
 "ECO-U3-009": {
- "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2021", "year": 2021, "stem": "In India, which of the following can trade in Corporate Bonds and Government Securities?\n1. Insurance Companies\n2. Pension Funds\n3. Retail Investors\nSelect the correct answer using the code given below:"},
+ "fix": {"exam": "UPSC CSE", "examTag": "UPSC CSE Pre 2024", "year": 2024, "stem": "In India, which of the following can trade in Corporate Bonds and Government Securities?\n1. Insurance Companies\n2. Pension Funds\n3. Retail Investors\nSelect the correct answer using the code given below:"},
  "analysis": {"difficulty": "Easy",
   "trap": "Retail investors seem excluded from bond markets, which historically was largely true. They can trade via exchanges, NDS-OM, and since 2021 the RBI Retail Direct scheme.",
   "concept": "Bond participants: banks, insurers, pension and provident funds, mutual funds, FPIs, and retail investors via exchanges and RBI Retail Direct.",

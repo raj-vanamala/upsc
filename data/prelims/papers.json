@@ -5140,19 +5140,19 @@
 "c": "Fair application of law",
 "d": "Equality before law"
 },
-"answer": "c",
-"explanation": "Due process (American concept) means a law must be fair, just and reasonable, both in procedure and in substance. 'Procedure established by law' (Article 21, from Japan) only requires a valid law. Since Maneka Gandhi (1978) Indian courts read due-process-like fairness into Article 21.\n\nAnswer key: worked out for this app (the question-paper PDF has no key); check the official UPSC key if it disagrees.",
+"answer": "a",
+"explanation": "UPSC's key gives (a), the principle of natural justice: no one may be deprived of life, liberty or property without a fair hearing before an impartial authority. Due process (an American concept) tests whether the law and the procedure are fair, just and reasonable, while 'procedure established by law' (Article 21, from Japan) only requires a valid law. Since Maneka Gandhi (1978) Indian courts read due-process-like fairness into Article 21.\n\nAnswer checked against the published UPSC 2023 key (Set A).",
 "theme": "Fundamental Rights",
 "pattern": {
 "qtype": "Single-fact",
 "statements": 0,
-"longestOptionCorrect": false
+"longestOptionCorrect": true
 },
 "analysis": {
 "difficulty": "Medium",
-"trap": "(a) natural justice is part of due process but not its essence. (b) is the Indian alternative it is contrasted with.",
+"trap": "(c) 'Fair application of law' sounds right, and many keys chose it, but UPSC's answer is (a). Fair application covers only how a law is applied; due process also questions the law itself. (b) is the Indian alternative it is contrasted with.",
 "concept": "Article 21: 'procedure established by law'. Maneka Gandhi required that procedure to be fair, just and reasonable, close to substantive due process.",
-"approach": "Due process asks whether the law and its application are fair, so (c).",
+"approach": "'In essence' asks for the underlying principle, not a description of the process: natural justice, so (a).",
 "tip": "Know the contrast: due process (USA) against procedure established by law (Japan, India)."
 },
 "needsReview": false
@@ -5173,7 +5173,7 @@
 "d": "86th Amendment"
 },
 "answer": "a",
-"explanation": "The First Amendment (1951) responded to court rulings: Romesh Thappar (free speech), Kameshwar Singh (zamindari abolition) and Champakam Dorairajan (reservation). It added 'reasonable restrictions' in Article 19(2), Article 15(4), and Articles 31A, 31B and the Ninth Schedule to protect land reform laws from FR challenges.\n\nAnswer key: worked out for this app (the question-paper PDF has no key); check the official UPSC key if it disagrees.",
+"explanation": "The First Amendment (1951) responded to court rulings: Romesh Thappar (free speech), Kameshwar Singh (zamindari abolition) and Champakam Dorairajan (reservation). It added 'reasonable restrictions' in Article 19(2), Article 15(4), and Articles 31A, 31B and the Ninth Schedule to protect land reform laws from FR challenges.\n\nDropped by UPSC in the published 2023 key (Set A, Q34), so it has no official answer and is not scored here.",
 "theme": "Amendment & Basic Structure",
 "pattern": {
 "qtype": "Single-fact",
@@ -5185,9 +5185,10 @@
 "trap": "The 42nd Amendment (1976) is famous for curbing the courts, so it seems the natural answer. The question asks which amendment was enacted to overcome judicial interpretations of FRs, and the first was the original case.",
 "concept": "The 24th, 25th and 42nd Amendments also reacted to judgements (Golaknath, Bank Nationalisation, Kesavananda), but the 1st is the textbook example.",
 "approach": "Recall the trio of 1950-51 cases leading to the First Amendment.",
-"tip": "First Amendment: Article 15(4), 19(2) additions, 31A, 31B, the Ninth Schedule."
+"tip": "First Amendment: Article 15(4), 19(2) additions, 31A, 31B, the Ninth Schedule. UPSC dropped this question, so treat (a) as the likely intended answer, not an official one."
 },
-"needsReview": false
+"needsReview": false,
+"dropped": true
 },
 {
 "qid": "PYQ-2023-Q038",
@@ -5621,6 +5622,38 @@
 "concept": "2020-23 coups: Mali, Chad, Guinea, Sudan, Burkina Faso, Niger, Gabon.",
 "approach": "Guinea rules out desertification. Coups are the common thread.",
 "tip": "See PYQ-2024-Q091 (Sahel), asked again the next year."
+},
+"needsReview": false
+},
+{
+"qid": "PYQ-2023-Q099",
+"subject": "Environment & Ecology",
+"unit": "From the official question paper",
+"exam": "UPSC CSE",
+"examTag": "UPSC CSE Pre 2023",
+"year": 2023,
+"n": 99,
+"stem": "Consider the following heavy industries:\n1. Fertilizer plants\n2. Oil refineries\n3. Steel plants\nGreen hydrogen is expected to play a significant role in decarbonizing how many of the above industries?",
+"options": {
+"a": "Only one",
+"b": "Only two",
+"c": "All three",
+"d": "None"
+},
+"answer": "c",
+"explanation": "Fertilizer plants: hydrogen is the feedstock for ammonia, and today it comes mostly from natural gas; green hydrogen can replace it. Oil refineries: hydrogen is used for desulphurisation and hydrocracking, again mostly made from fossil fuels. Steel plants: hydrogen can replace coking coal or natural gas as the reducing agent in direct reduced iron (DRI). So all three can be decarbonised. Checked against the published 2023 key (Set A, Q99): (c).\n\nAnswer checked against the published UPSC 2023 key (Set A).",
+"theme": "Greenhouse Gases, Global Warming & Climate Science",
+"pattern": {
+"qtype": "How-many count",
+"statements": 3,
+"longestOptionCorrect": true
+},
+"analysis": {
+"difficulty": "Easy",
+"trap": "Steel looks like a coal-only industry, so 'Only two' is tempting. Hydrogen can also reduce iron ore.",
+"concept": "Green hydrogen (electrolysis with renewable power) suits hard-to-abate sectors: ammonia, refining, steel, shipping.",
+"approach": "Ask where hydrogen is a feedstock (ammonia, refining) or can replace carbon as a reducing agent (steel).",
+"tip": "National Green Hydrogen Mission (2023) targets these same sectors. See SCI-U6-008, from the same paper."
 },
 "needsReview": false
 },

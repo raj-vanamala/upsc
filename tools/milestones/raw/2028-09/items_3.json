@@ -1,0 +1,962 @@
+[
+ {
+  "id": "0917-hyderabad-1948",
+  "date": "1948-09-17",
+  "year": 1948,
+  "title": "Operation Polo and integration of Hyderabad",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Indian forces moved into Hyderabad on 13 September 1948 (Operation Polo, about 108 hours) and the Hyderabad forces surrendered on 17 September (some accounts: formal ceremony 18 September). Sardar Patel led integration of the largest princely state.",
+  "facts": [
+   "Operation Polo (police action) began 4 am on 13 September 1948; Hyderabad forces under El Edroos surrendered on 17 September.",
+   "Hyderabad signed a Standstill Agreement with India in November 1947 (from memory).",
+   "Razakars under Qasim Razvi were the Nizam militia.",
+   "Major General J.N. Chaudhuri was Military Governor of Hyderabad from September 1948 to December 1949.",
+   "Hyderabad State was split in the 1956 States Reorganisation among Andhra Pradesh, Bombay State (Marathwada) and Mysore (from memory)."
+  ],
+  "present": "The Centre has marked 17 September as Hyderabad Liberation Day since 2022 and formally designated it an annual observance in March 2024; Telangana government calls it Praja Palana Dinotsavam. It features in federalism and communal-memory debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Integration of princely states",
+    "Post-independence consolidation"
+   ],
+   "psir": [
+    "Indian Government and Politics: nation-building"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2007,
+    "paper": "PRE",
+    "theme": "Author of The Story of the Integration of the Indian States",
+    "kind": "thematic",
+    "note": "V.P. Menon"
+   },
+   {
+    "y": 2024,
+    "paper": "GS4",
+    "theme": "Sardar Patel quotation on faith and strength",
+    "kind": "thematic",
+    "note": "Patel as leader"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Operation Polo 13-17 September 1948.",
+    "Standstill Agreement November 1947 (from memory).",
+    "Razakars led by Qasim Razvi."
+   ],
+   "traps": [
+    "Hyderabad did not accede in 1947 unlike most states; Junagadh was integrated by plebiscite.",
+    "Operation Polo is not the same as Operation Vijay (Goa 1961)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Nizam sovereignty claims versus popular movement.",
+    "Role of Patel, V.P. Menon and Nehru.",
+    "Communal violence and Sundarlal Committee report."
+   ],
+   "way": [
+    "Teach integration history through balanced scholarship.",
+    "Use it to link with cooperative federalism."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Polo was related to",
+    "opts": [
+     "Junagadh",
+     "Hyderabad",
+     "Goa",
+     "Kashmir"
+    ],
+    "ans": "B",
+    "exp": "Hyderabad 1948."
+   },
+   {
+    "q": "Which book deals with integration of princely states?",
+    "opts": [
+     "The Story of the Integration of the Indian States",
+     "Discovery of India",
+     "India Wins Freedom",
+     "Glimpses"
+    ],
+    "ans": "A",
+    "exp": "By V.P. Menon."
+   }
+  ],
+  "angles": [
+   "Princely states and national integration."
+  ],
+  "examples": [
+   "Junagadh 1947.",
+   "Goa 1961."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Sundarlal Committee report",
+    "body": "Appointed by Nehru to inquire into 1948 violence; report not made public (from memory; status unverified).",
+    "src": "https://www.nmml.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "NMML",
+    "u": "https://www.nmml.gov.in"
+   },
+   {
+    "t": "PIB: Hyderabad Liberation Day",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2166585"
+   },
+   {
+    "t": "ThePrint: Centre to celebrate 17 Sept annually",
+    "u": "https://theprint.in/india/centre-decides-to-celebrate-sept-17-every-year-as-hyderabad-liberation-day/1998617"
+   },
+   {
+    "t": "GKToday: Integration of Hyderabad",
+    "u": "https://www.gktoday.in/integration-of-hyderabad-into-india/"
+   }
+  ]
+ },
+ {
+  "id": "0916-malaysia-1963",
+  "date": "1963-09-16",
+  "year": 1963,
+  "title": "Formation of Malaysia",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "Malaya, Singapore, North Borneo (Sabah) and Sarawak formed Malaysia on 16 September 1963. Singapore left in August 1965, becoming an independent republic.",
+  "facts": [
+   "Formation date 16 September 1963, postponed from 31 August 1963 to allow a UN mission to assess Sabah and Sarawak opinion.",
+   "Founding units: Federation of Malaya, Singapore, North Borneo (Sabah) and Sarawak.",
+   "Brunei declined to join (from memory).",
+   "Indonesia opposed it (Konfrontasi) and the Philippines claimed Sabah (both from memory).",
+   "Singapore separated 9 August 1965; Independence of Singapore Agreement signed 7 August 1965."
+  ],
+  "present": "Malaysia is an ASEAN member and India Act East partner; Singapore and Malaysia remain key to the Strait of Malacca and trade.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation",
+    "ASEAN",
+    "Act East"
+   ],
+   "psir": [
+    "Comparative: decolonisation; India and neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "ASEAN Plus Three effectiveness",
+    "kind": "thematic",
+    "note": "ASEAN"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Success of ASEAN as regional organisation",
+    "kind": "thematic",
+    "note": "ASEAN"
+   },
+   {
+    "y": 2026,
+    "paper": "PRE",
+    "theme": "India-ASEAN connectivity projects",
+    "kind": "thematic",
+    "note": "Connectivity"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Formed 16 September 1963.",
+    "Malaysia day celebrated on 16 September.",
+    "Singapore left in 1965."
+   ],
+   "traps": [
+    "Malaysia gained independence in 1957 (Malaya) and the federation formed in 1963.",
+    "Brunei never joined."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism in Malaysia.",
+    "Ethnic Malay-Chinese politics.",
+    "ASEAN founding in 1967."
+   ],
+   "way": [
+    "Strengthen India-Malaysia strategic partnership.",
+    "Link with Indo-Pacific."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which was NOT part of Malaysia in 1963?",
+    "opts": [
+     "Sabah",
+     "Sarawak",
+     "Brunei",
+     "Singapore"
+    ],
+    "ans": "C",
+    "exp": "Brunei stayed out."
+   },
+   {
+    "q": "Malaysia formed in",
+    "opts": [
+     "1957",
+     "1963",
+     "1965",
+     "1967"
+    ],
+    "ans": "B",
+    "exp": "1963."
+   }
+  ],
+  "angles": [
+   "ASEAN and Indo-Pacific: India Act East."
+  ],
+  "examples": [
+   "Malaysia Day 2028 is 65th."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Malaysia profile",
+    "body": "Official Malaysia government record 1963.",
+    "src": "https://www.malaysia.gov.my"
+   }
+  ],
+  "src": [
+   {
+    "t": "Government of Malaysia",
+    "u": "https://www.malaysia.gov.my"
+   },
+   {
+    "t": "Wikipedia: Malaysia Day",
+    "u": "https://en.wikipedia.org/wiki/Malaysia_Day"
+   },
+   {
+    "t": "NLB Singapore Infopedia: separation",
+    "u": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2020-08-03_151233.html"
+   }
+  ]
+ },
+ {
+  "id": "0911-chile-coup-1973",
+  "date": "1973-09-11",
+  "year": 1973,
+  "title": "Military coup in Chile",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "General Augusto Pinochet overthrew the democratically elected socialist government of Salvador Allende on 11 September 1973 with US-backed pressure, beginning a 17-year dictatorship and neoliberal Chicago Boys reforms.",
+  "facts": [
+   "Coup on 11 September 1973; Allende died in La Moneda palace (circumstances from memory).",
+   "Pinochet ruled until 1990 after losing the 1988 plebiscite (from memory).",
+   "Chicago Boys introduced free-market reforms (from memory).",
+   "Rettig Commission (set up 1990 by President Aylwin) published its report on 9 February 1991 on deaths and disappearances 1973-90.",
+   "US covert role documented by the Church Committee (from memory)."
+  ],
+  "present": "The case informs debates on democratic backsliding, military in politics and truth commissions; Chile recent constitutional referendum failures (2022 and 2023) show the legacy.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War",
+    "Democratic breakdown",
+    "Truth commissions"
+   ],
+   "psir": [
+    "Comparative Politics: military and democracy; political economy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Marxist aspect of political economy in comparative politics",
+    "kind": "thematic",
+    "note": "Allende socialism"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Coup 11 September 1973.",
+    "Pinochet in power until 1990.",
+    "Allende elected 1970."
+   ],
+   "traps": [
+    "Chile 1973 is not the same as Argentina 1976 coup.",
+    "Plebiscite of 1988 ended rule."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War interventions.",
+    "Authoritarian economic reform.",
+    "Transitional justice."
+   ],
+   "way": [
+    "Strengthen civilian control.",
+    "Truth and reconciliation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Allende was overthrown in",
+    "opts": [
+     "1970",
+     "1973",
+     "1976",
+     "1990"
+    ],
+    "ans": "B",
+    "exp": "1973."
+   },
+   {
+    "q": "Chicago Boys are associated with",
+    "opts": [
+     "Chile",
+     "Argentina",
+     "Brazil",
+     "Peru"
+    ],
+    "ans": "A",
+    "exp": "Chile neoliberal reforms."
+   }
+  ],
+  "angles": [
+   "Democracy and military in comparative politics."
+  ],
+  "examples": [
+   "Argentina 1976.",
+   "Brazil 1964."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Rettig Commission 1991",
+    "body": "Truth commission on human-rights violations under Pinochet.",
+    "src": "https://www.usip.org"
+   }
+  ],
+  "src": [
+   {
+    "t": "USIP truth commission digital collection",
+    "u": "https://www.usip.org"
+   },
+   {
+    "t": "USIP: Chile truth commission",
+    "u": "https://usip.org/publications/1990/05/truth-commission-chile-90"
+   },
+   {
+    "t": "Wikipedia: Rettig Report",
+    "u": "https://en.wikipedia.org/wiki/Rettig_Report"
+   }
+  ]
+ },
+ {
+  "id": "0911-vivekananda-chicago-1893",
+  "date": "1893-09-11",
+  "year": 1893,
+  "title": "Swami Vivekananda at the Parliament of the World Religions, Chicago",
+  "cat": "History",
+  "age": 135,
+  "label": "135th anniversary",
+  "bg": "Swami Vivekananda addressed the World Parliament of Religions in Chicago on 11 September 1893, presenting Vedanta and religious tolerance. The speech opened with Sisters and Brothers of America.",
+  "facts": [
+   "Opening address 11 September 1893 at the World Parliament of Religions, on the site of today Art Institute of Chicago.",
+   "He represented Hinduism; the Maharaja of Khetri funded his trip and suggested the name Vivekananda.",
+   "Ramakrishna Mission formally founded in 1897 (1 May 1897 per most accounts; some sources say 1892).",
+   "Delivered more speeches on universal tolerance and the harmony of religions.",
+   "National Youth Day on 12 January marks his birth (from memory)."
+  ],
+  "present": "Vivekananda anniversaries inform youth, character-building and religious harmony discourse in ethics and essay papers.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "ESSAY"
+   ],
+   "micro": [
+    "Socio-religious reform",
+    "Neo-Vedanta"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS4",
+    "theme": "Strength of society in morality of its people",
+    "kind": "direct",
+    "note": "Vivekananda quote"
+   },
+   {
+    "y": 2024,
+    "paper": "GS4",
+    "theme": "Learn everything good from others, absorb in your own way",
+    "kind": "direct",
+    "note": "Vivekananda quote"
+   },
+   {
+    "y": 2023,
+    "paper": "GS4",
+    "theme": "Do not hate anybody, love comes back",
+    "kind": "direct",
+    "note": "Vivekananda quote"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chicago address 11 September 1893.",
+    "Ramakrishna Mission founded 1897.",
+    "Birth 12 January 1863."
+   ],
+   "traps": [
+    "Ramakrishna Mission differs from Ramakrishna Math in 1886.",
+    "Chicago was Parliament of Religions, not a UN event."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Universalism and tolerance.",
+    "Service as worship.",
+    "Nation building through youth."
+   ],
+   "way": [
+    "Integrate value education in schools.",
+    "Promote inter-faith dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Vivekananda attended the Parliament of Religions at",
+    "opts": [
+     "London",
+     "Chicago",
+     "Paris",
+     "Geneva"
+    ],
+    "ans": "B",
+    "exp": "Chicago 1893."
+   },
+   {
+    "q": "Ramakrishna Mission was founded in",
+    "opts": [
+     "1886",
+     "1893",
+     "1897",
+     "1905"
+    ],
+    "ans": "C",
+    "exp": "1897."
+   }
+  ],
+  "angles": [
+   "Vivekananda and ethical leadership."
+  ],
+  "examples": [
+   "Quote in GS4 2021-2025."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Ramakrishna Mission",
+    "body": "Founded 1897 at Belur Math.",
+    "src": "https://belurmath.org"
+   }
+  ],
+  "src": [
+   {
+    "t": "Belur Math",
+    "u": "https://belurmath.org"
+   },
+   {
+    "t": "Art Institute of Chicago: Swami Vivekananda",
+    "u": "https://www.artic.edu/about-us/mission-and-history/swami-vivekananda"
+   }
+  ]
+ },
+ {
+  "id": "0905-radhakrishnan-1888",
+  "date": "1888-09-05",
+  "year": 1888,
+  "title": "Birth of Sarvepalli Radhakrishnan (Teachers Day)",
+  "cat": "Personality",
+  "age": 140,
+  "label": "140th anniversary",
+  "bg": "Sarvepalli Radhakrishnan, philosopher, first Vice-President (1952-62) and second President (1962-67) of India, was born on 5 September 1888 at Tiruttani. His birthday is celebrated as Teachers Day.",
+  "facts": [
+   "Born 5 September 1888 at Tiruttani, Madras Presidency.",
+   "Vice-President 1952-62 and President 1962-67 (terms from memory).",
+   "Chaired the University Education Commission 1948-49 (from memory).",
+   "Bharat Ratna in 1954.",
+   "Birthday observed as Teachers Day since 1962."
+  ],
+  "present": "Teachers Day links with NEP 2020, teacher education and education in the essay and ethics papers.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "ESSAY"
+   ],
+   "micro": [
+    "Education policy",
+    "Personalities"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Born 5 September 1888.",
+    "University Education Commission 1948-49.",
+    "Bharat Ratna 1954."
+   ],
+   "traps": [
+    "Radhakrishnan Commission is on university education, not secondary (Mudaliar).",
+    "Teachers Day is not the National Education Day (11 November)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Philosopher-statesman.",
+    "Higher education reform.",
+    "Teacher quality."
+   ],
+   "way": [
+    "Improve teacher training.",
+    "Autonomy in universities."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Teachers Day is celebrated on",
+    "opts": [
+     "5 September",
+     "11 November",
+     "14 November",
+     "2 October"
+    ],
+    "ans": "A",
+    "exp": "Radhakrishnan birth."
+   },
+   {
+    "q": "University Education Commission 1948 was headed by",
+    "opts": [
+     "Mudaliar",
+     "Radhakrishnan",
+     "Kothari",
+     "Yash Pal"
+    ],
+    "ans": "B",
+    "exp": "Radhakrishnan."
+   }
+  ],
+  "angles": [
+   "Teachers role in nation building."
+  ],
+  "examples": [
+   "NEP 2020 teacher targets."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "University Education Commission 1948-49",
+    "body": "Radhakrishnan Commission; recommendations on university education.",
+    "src": "https://www.education.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Ministry of Education",
+    "u": "https://www.education.gov.in"
+   },
+   {
+    "t": "Wikipedia: Radhakrishnan",
+    "u": "https://en.wikipedia.org/wiki/Sarvepalli_Radhakrishnan"
+   }
+  ]
+ },
+ {
+  "id": "0910-wto-cancun-2003",
+  "date": "2003-09-10",
+  "year": 2003,
+  "title": "WTO Cancun Ministerial collapse",
+  "cat": "Economy",
+  "age": 25,
+  "label": "Silver Jubilee",
+  "bg": "The fifth WTO Ministerial at Cancun (10-14 September 2003) ended without agreement, the immediate trigger being the Singapore issues, with agriculture and cotton subsidies also unresolved. The G20 developing-country bloc, with India prominent, resisted Northern agricultural subsidies.",
+  "facts": [
+   "Held 10-14 September 2003 in Cancun, Mexico.",
+   "Collapsed over the Singapore issues (investment, competition, procurement transparency, trade facilitation), with agriculture and cotton subsidies unresolved.",
+   "G20 developing-country bloc (initially G-22) led by Brazil, India, China and South Africa (from memory).",
+   "Doha Development Round began in 2001 (from memory).",
+   "Bali Package 2013 and Nairobi 2015 followed on public stockholding and export subsidies (from memory)."
+  ],
+  "present": "India defends public stockholding and MSP at WTO; recent ministerials (MC13, MC14) and tariff wars keep agriculture issues alive.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "WTO and agriculture",
+    "Doha Round"
+   ],
+   "psir": [
+    "International Politics: WTO"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "India objections to WTO agricultural negotiations",
+    "kind": "direct",
+    "note": "WTO agriculture"
+   },
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Agriculture subsidies and WTO",
+    "kind": "thematic",
+    "note": "Subsidies"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "GATT spirit and trade barriers",
+    "kind": "thematic",
+    "note": "Trade regime"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Cancun Ministerial 10-14 September 2003.",
+    "Doha Round began 2001.",
+    "G20 developing bloc formed at Cancun."
+   ],
+   "traps": [
+    "G20 of Cancun is different from the leaders G20 (2008).",
+    "Cancun is a WTO ministerial, not a climate COP (COP16 Cancun was 2010)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "North-South divide.",
+    "Food security versus subsidies.",
+    "Multilateralism versus plurilateral."
+   ],
+   "way": [
+    "Seek permanent solution on public stockholding.",
+    "Coalitions with Global South."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Cancun ministerial collapsed in",
+    "opts": [
+     "2001",
+     "2003",
+     "2005",
+     "2009"
+    ],
+    "ans": "B",
+    "exp": "2003."
+   },
+   {
+    "q": "The Cancun bloc of developing countries was",
+    "opts": [
+     "G20",
+     "G77",
+     "G8",
+     "G7"
+    ],
+    "ans": "A",
+    "exp": "G20 developing countries (G-22)."
+   }
+  ],
+  "angles": [
+   "WTO and India farm policy."
+  ],
+  "examples": [
+   "Bali 2013 peace clause."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "WTO ministerial record",
+    "body": "WTO: Fifth Ministerial Conference, Cancun 2003.",
+    "src": "https://www.wto.org"
+   }
+  ],
+  "src": [
+   {
+    "t": "WTO",
+    "u": "https://www.wto.org"
+   },
+   {
+    "t": "WTO: Fifth Ministerial Conference",
+    "u": "https://www.wto.org/English/thewto_e/minist_e/min03_e/min03_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "0919-unga83-2028",
+  "date": "2028-09-19",
+  "year": 2028,
+  "title": "UNGA 83rd session (scheduled to open 5 September 2028; General Debate from 19 September)",
+  "cat": "IR",
+  "age": 0,
+  "label": "Scheduled event",
+  "bg": "The 83rd session of the UN General Assembly is scheduled to open on Tuesday 5 September 2028 in New York, with the General Debate from Tuesday 19 September. The Secretary-General selected in 2026 takes office on 1 January 2027, so UNGA 82 (2027) is the first full session under the new SG.",
+  "facts": [
+   "UN forthcoming-sessions listing (via UN Research Guides) gives UNGA 83 opening Tuesday 5 September 2028 and General Debate Tuesday 19 September 2028; IISD calls them provisional.",
+   "UNGA 81 opened 8 September 2026; its high-level week ran 18-28 September 2026 (UN).",
+   "UNGA 84 is listed to open 11 September 2029 with General Debate on 25 September 2029.",
+   "Secretary-General selection in 2026 is for a term from 1 January 2027 (from memory).",
+   "UNSC reform is discussed through the Intergovernmental Negotiations (from memory)."
+  ],
+  "present": "The agenda will test UNSC reform, Pact for the Future follow-up and SDG progress with 2030 approaching; India will use the platform for Global South and reform.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN reform",
+    "UNSC permanent seat"
+   ],
+   "psir": [
+    "International Politics: UN; India's Foreign Policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India as semi-permanent member of UNSC",
+    "kind": "thematic",
+    "note": "UNSC reform"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "UNSC reforms and proposals",
+    "kind": "thematic",
+    "note": "UN reform"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Measures for UN reform",
+    "kind": "thematic",
+    "note": "UN reform"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UNGA opens in September each year.",
+    "General Debate follows in high-level week.",
+    "India has pressed for UNSC permanent membership since 1990s."
+   ],
+   "traps": [
+    "UNGA resolutions are not binding.",
+    "UNSC permanent seat requires Charter amendment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "UNSC reform versus G4.",
+    "Global South voice.",
+    "Financing of UN."
+   ],
+   "way": [
+    "Pursue text-based negotiations.",
+    "Coalition of G4 and L69."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Charter amendment needs two-thirds of UNGA and",
+    "opts": [
+     "All P5",
+     "Ratification by two-thirds including P5",
+     "Simple majority",
+     "Secretary-General"
+    ],
+    "ans": "B",
+    "exp": "Article 108."
+   },
+   {
+    "q": "G4 comprises India and",
+    "opts": [
+     "Brazil, Germany, Japan",
+     "China, Russia, USA",
+     "Italy, Spain, Egypt",
+     "Pakistan, Turkey, Korea"
+    ],
+    "ans": "A",
+    "exp": "Brazil, Germany, Japan."
+   }
+  ],
+  "angles": [
+   "UN at 83: reform or relevance."
+  ],
+  "examples": [
+   "Pact for the Future 2024."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "UNGA83 provisional dates",
+    "body": "UN Secretariat lists 5 September 2028 opening and 19 September General Debate; IISD marks dates provisional. Confirm closer to the date.",
+    "src": "https://sdg.iisd.org/events/83rd-session-of-the-un-general-assembly-unga-83"
+   }
+  ],
+  "src": [
+   {
+    "t": "IISD UNGA83",
+    "u": "https://sdg.iisd.org/events/83rd-session-of-the-un-general-assembly-unga-83"
+   },
+   {
+    "t": "UN Research Guides: General Debate dates",
+    "u": "https://research.un.org/en/docs/ga/generaldebate"
+   },
+   {
+    "t": "UN: High-level week 2026",
+    "u": "https://www.un.org/high-level-week-2026"
+   }
+  ]
+ },
+ {
+  "id": "0908-hsra-1928",
+  "date": "1928-09-09",
+  "year": 1928,
+  "title": "Hindustan Republican Association reorganised as Hindustan Socialist Republican Association (Feroz Shah Kotla, Delhi)",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Revolutionaries met at Feroz Shah Kotla, Delhi, in early September 1928 and added Socialist to the name of the Hindustan Republican Association, after the Kakori setback. Bhagat Singh, Chandrashekhar Azad and others adopted socialism as an aim.",
+  "facts": [
+   "Meeting at Feroz Shah Kotla ruins, Delhi, on 8-9 September 1928 (sources differ: 8-9 or 9-10 September).",
+   "Hindustan Republican Association (HRA) was the earlier body, weakened after the Kakori case (1925, executions 1927).",
+   "Bhagat Singh, Sukhdev and Bhagwati Charan Vohra were among those present; Chandrashekhar Azad led the military wing (from memory).",
+   "Name change added Socialist; credit is attributed mainly to Bhagat Singh in some accounts, to a collective decision in others.",
+   "HSRA later carried out the Saunders killing (December 1928) and the Assembly bomb (April 1929) (from memory)."
+  ],
+  "present": "Revolutionary socialism and Bhagat Singh remain staples of GS1 modern history and of PSIR Indian-thought questions; the centenary falls in 2028.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Revolutionary movements",
+    "Bhagat Singh and socialism"
+   ],
+   "psir": [
+    "Indian national movement: revolutionary stream"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "Role of militant and revolutionary movements in the Indian national movement",
+    "kind": "thematic",
+    "note": "Revolutionary stream covered"
+   },
+   {
+    "y": 1995,
+    "paper": "PRE",
+    "theme": "Barrah dacoity as first major venture of revolutionary terrorists",
+    "kind": "thematic",
+    "note": "Revolutionary activism question"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "HRA became HSRA at Feroz Shah Kotla, Delhi, September 1928.",
+    "Kakori case 1925 preceded the reorganisation.",
+    "Saunders killing came in December 1928 (from memory)."
+   ],
+   "traps": [
+    "HSRA is distinct from the Ghadar Party and Anushilan Samiti.",
+    "The Saunders killing came after, not before, the renaming."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Shift from individual terror to mass-based socialist ideology.",
+    "Relationship with the Gandhian mainstream and Congress.",
+    "Role of Bhagat Singh's writings on atheism and socialism."
+   ],
+   "way": [
+    "Teach revolutionaries as ideological actors, not only martyrs.",
+    "Use primary writings for value-addition in answers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Hindustan Republican Association was renamed Hindustan Socialist Republican Association in",
+    "opts": [
+     "1925",
+     "1928",
+     "1931",
+     "1942"
+    ],
+    "ans": "B",
+    "exp": "Reorganised at Feroz Shah Kotla in September 1928."
+   },
+   {
+    "q": "The 1928 meeting that added Socialist to the HRA name was held at",
+    "opts": [
+     "Lahore",
+     "Kanpur",
+     "Feroz Shah Kotla, Delhi",
+     "Allahabad"
+    ],
+    "ans": "C",
+    "exp": "Feroz Shah Kotla ruins, Delhi."
+   }
+  ],
+  "angles": [
+   "Revolutionary nationalism and the socialist turn of 1928."
+  ],
+  "examples": [
+   "Bhagat Singh essay Why I am an Atheist (1930) (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "GKToday: HSRA",
+    "u": "https://www.gktoday.in/hindustan-socialist-republican-association"
+   },
+   {
+    "t": "Wikipedia: HSRA",
+    "u": "https://en.wikipedia.org/wiki/Hindustan_Socialist_Republican_Association"
+   }
+  ]
+ }
+]

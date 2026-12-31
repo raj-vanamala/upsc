@@ -1,0 +1,899 @@
+[
+ {
+  "id": "0401-project-tiger-1973",
+  "date": "1973-04-01",
+  "year": 1973,
+  "title": "Launch of Project Tiger at Jim Corbett National Park",
+  "cat": "Environment",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Project Tiger was launched on 1 April 1973 as a Centrally Sponsored Scheme after the 1972 census counted only 1,827 tigers. It began with nine reserves and became the template for landscape-level species conservation in India.",
+  "facts": [
+   "Launched 1 April 1973 by the Department of Environment, Government of India; Corbett National Park is commonly cited as the launch site (from memory); Kailash Sankhala was the first director (from memory).",
+   "Nine initial reserves (from memory): Corbett, Palamau, Simlipal, Sundarbans, Manas, Ranthambore, Kanha, Melghat, Bandipur.",
+   "The National Tiger Conservation Authority (NTCA) was formed in 2006 under the Wildlife (Protection) Amendment Act 2006.",
+   "All India Tiger Estimation 2022: 3,682 tigers (average; range 3,167 to 3,925, range from memory); 58 tiger reserves as of March 2025.",
+   "The next estimation cycle is expected to report around 2026-27; exact timing unconfirmed (scheduled/anticipated, from memory)."
+  ],
+  "present": "April 2028 falls after the expected 2026-27 estimation cycle (anticipated, not confirmed); debates on human-tiger conflict, relocation, prey base and reserve management remain live.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS",
+    "GS1"
+   ],
+   "micro": [
+    "Conservation: Project Tiger, NTCA, protected areas",
+    "Human-wildlife conflict"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Which of Bandipur, Bhitarkanika, Manas, Sunderbans are Tiger Reserves",
+    "kind": "direct",
+    "note": "Tiger reserve identification"
+   },
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Statements on Animal Welfare Board and National Tiger Conservation Authority",
+    "kind": "direct",
+    "note": "NTCA/statutory status"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Tiger reserve with largest Critical Tiger Habitat area",
+    "kind": "thematic",
+    "note": "Tiger reserve geography"
+   },
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Dampa Tiger Reserve: Mizoram pair",
+    "kind": "thematic",
+    "note": "Tiger reserve location"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Project Tiger started 1 April 1973; NTCA is statutory since 2006 (WPA 1972 amendment).",
+    "Tiger reserves are notified by the State under Section 38V of the Wildlife (Protection) Act on NTCA advice.",
+    "AITE 2022: 3,682 tigers (average); 58 tiger reserves (March 2025)."
+   ],
+   "traps": [
+    "Project Tiger began in 1973, one year after the Wildlife (Protection) Act 1972.",
+    "NTCA is under MoEFCC and statutory; it is not constitutional, and Project Tiger is not a Biological Diversity Act body."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Success: recovery from 1,827 (1972) to 3,682 (2022) yet spatial concentration and low-density landscapes.",
+    "Conflict and displacement: relocation of forest dwellers versus Forest Rights Act 2006 safeguards.",
+    "Beyond tigers: ecosystem services, corridors, linear infrastructure and mining pressure."
+   ],
+   "way": [
+    "Protect corridors and prey base; use NTCA-backed voluntary, rights-compliant relocation.",
+    "Compensation and rapid response to reduce retaliatory killing; community stewardship."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Project Tiger was launched in which year and at which park?",
+    "opts": [
+     "1972, Kanha",
+     "1973, Corbett",
+     "1973, Ranthambore",
+     "1975, Bandipur"
+    ],
+    "ans": "B",
+    "exp": "Launched 1 April 1973 at Corbett National Park."
+   },
+   {
+    "q": "The National Tiger Conservation Authority became a statutory body through an amendment to which Act?",
+    "opts": [
+     "Forest Conservation Act 1980",
+     "Wildlife (Protection) Act 1972",
+     "Biological Diversity Act 2002",
+     "Environment (Protection) Act 1986"
+    ],
+    "ans": "B",
+    "exp": "The 2006 amendment to the WPA 1972 created NTCA."
+   }
+  ],
+  "angles": [
+   "Evaluate Project Tiger at 55: success story or conservation-versus-livelihood conflict?",
+   "Discuss how corridors and prey base decide the future of tiger conservation."
+  ],
+  "examples": [
+   "AITE 2022 estimate: 3,682 tigers across 58 reserves.",
+   "Madhav National Park notified as a tiger reserve (asked in Prelims 2026)."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "All India Tiger Estimation 2022",
+    "body": "NTCA and Wildlife Institute of India; average 3,682 tigers; India holds a majority of the world's wild tigers. Next cycle timing unconfirmed (from memory).",
+    "src": "https://en.wikipedia.org/wiki/Project_Tiger"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB: Status of tigers 2022",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1943922"
+   },
+   {
+    "t": "PIB backgrounder on tiger conservation, July 2026",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2290935"
+   }
+  ]
+ },
+ {
+  "id": "0403-marshall-plan-1948",
+  "date": "1948-04-03",
+  "year": 1948,
+  "title": "Marshall Plan enacted: Economic Cooperation Act signed",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 3 April 1948 US President Truman signed the Economic Cooperation Act, launching the European Recovery Program (Marshall Plan) announced in June 1947. About 13 billion dollars flowed to 16 West European states, tying reconstruction to US-led Cold War economic order.",
+  "facts": [
+   "Marshall's Harvard speech was on 5 June 1947; the Economic Cooperation Act was signed 3 April 1948.",
+   "The OEEC was formed in April 1948 (16 April, from memory) to allocate aid; it became the OECD in 1961.",
+   "About 13 billion dollars was disbursed over 1948 to 1952 to 16 countries.",
+   "The USSR rejected the plan and pressured Eastern European states (including Czechoslovakia) to refuse it; Comecon followed in 1949.",
+   "Companion to the Truman Doctrine (1947) and the containment strategy; NATO was founded on 4 April 1949."
+  ],
+  "present": "Calls for a Marshall Plan for Ukraine and for Africa and the Global South, and discussions on conditionality of aid, make the model a recurring reference in debates on reconstruction financing and geoeconomics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War: Truman Doctrine, Marshall Plan, Comecon",
+    "Post-war reconstruction and Bretton Woods"
+   ],
+   "psir": [
+    "IR: Cold War, Post-Cold War",
+    "Comparative Politics: Political economy of development"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "World Bank and IMF as Bretton Woods institutions",
+    "kind": "thematic",
+    "note": "Post-war economic order; Marshall Plan a parallel US-led arrangement"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Cold War economic-political blocs"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "NAM as third force during the Cold War",
+    "kind": "thematic",
+    "note": "Bloc politics context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Marshall Plan = European Recovery Program; Economic Cooperation Act signed 3 April 1948.",
+    "OEEC (1948) later became OECD (1961).",
+    "Comecon (1949) was the Soviet response."
+   ],
+   "traps": [
+    "The Truman Doctrine (March 1947, aid to Greece and Turkey) is distinct from the Marshall Plan.",
+    "NATO (1949) is a military alliance; the Marshall Plan was economic aid."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Economic recovery versus political leverage: aid as instrument of containment.",
+    "European integration: OEEC, later European Payments Union and ECSC.",
+    "Division of Europe: Soviet rejection and the hardening of blocs."
+   ],
+   "way": [
+    "Modern reconstruction aid should combine grants, private capital and local ownership.",
+    "Use for case-study framing: conditionality, anchoring and burden-sharing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The OEEC established in 1948 to administer Marshall aid later became",
+    "opts": [
+     "IMF",
+     "OECD",
+     "WTO",
+     "NATO"
+    ],
+    "ans": "B",
+    "exp": "OEEC became OECD in 1961."
+   },
+   {
+    "q": "Which was the Soviet-led response to the Marshall Plan?",
+    "opts": [
+     "Warsaw Pact 1955",
+     "Comecon 1949",
+     "Cominform 1947 only",
+     "Molotov Plan 1955"
+    ],
+    "ans": "B",
+    "exp": "Comecon (1949) was the economic counter to the Marshall Plan; Warsaw Pact is the military bloc of 1955."
+   }
+  ],
+  "angles": [
+   "Compare Marshall Plan with contemporary Chinese BRI financing as geo-economic tools.",
+   "How did aid shape the Cold War bifurcation of Europe?"
+  ],
+  "examples": [
+   "About 13 billion dollars to 16 countries (1948 to 1952).",
+   "Ukraine reconstruction conferences using the Marshall analogy."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "US State Department Office of the Historian: Marshall Plan",
+    "u": "https://history.state.gov/milestones/1945-1952/marshall-plan"
+   }
+  ]
+ },
+ {
+  "id": "0404-nato-finland-2023",
+  "date": "2023-04-04",
+  "year": 2023,
+  "title": "Finland joins NATO as 31st member",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 4 April 2023 Finland became NATO's 31st member after ratification by all allies, reversing decades of military non-alignment after Russia's 2022 invasion of Ukraine. Sweden followed on 7 March 2024 as the 32nd.",
+  "facts": [
+   "Finland formally joined NATO on 4 April 2023 (as 31st member, from memory); Hungary's parliament approved on 27 March and Turkey's on 31 March 2023.",
+   "Finland and Sweden applied in May 2022 (from memory) after Russia's invasion of Ukraine.",
+   "Finland shares a roughly 1,340 km border with Russia, doubling NATO's land border with Russia (doubling from memory).",
+   "Sweden became NATO's 32nd member on 7 March 2024.",
+   "The North Atlantic (Washington) Treaty was signed 4 April 1949; Article 5 is collective defence."
+  ],
+  "present": "Fifth anniversary coincides with NATO's burden-sharing strains, transatlantic transactional pressure and Russia-Ukraine war outcomes; April also marks NATO's 79th birthday.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR2"
+   ],
+   "micro": [
+    "NATO enlargement",
+    "India and Russia-Ukraine war"
+   ],
+   "psir": [
+    "IR: Military alliances, collective security",
+    "India's foreign policy: strategic autonomy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Expansion of NATO and US-Europe partnership works well for India",
+    "kind": "direct",
+    "note": "NATO expansion and India"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "USA uses NATO as tool of hegemony",
+    "kind": "direct",
+    "note": "NATO as US instrument"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "NATO facing transactional coercion from its leader",
+    "kind": "direct",
+    "note": "NATO cohesion"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "How many of Austria, Bulgaria, Croatia, Serbia, Sweden, North Macedonia are NATO members",
+    "kind": "direct",
+    "note": "NATO membership including Sweden"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Finland became the 31st NATO member on 4 April 2023; Sweden the 32nd on 7 March 2024.",
+    "NATO HQ is in Brussels; Article 5 is collective defence.",
+    "NATO was founded 4 April 1949 at Washington."
+   ],
+   "traps": [
+    "Finland's accession followed Turkey and Hungary's ratification; Sweden's was delayed until March 2024.",
+    "NATO is not an EU body; Finland joined the EU in 1995, NATO in 2023."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Security dilemma: enlargement as response versus cause of Russian aggression.",
+    "Impact on India: Russia ties, arms supplies, strategic autonomy and the Indo-Pacific.",
+    "Arctic and Baltic geopolitics, defence spending."
+   ],
+   "way": [
+    "India should keep issue-based engagement with both sides and push dialogue and diplomacy.",
+    "Diversify defence sourcing while preserving strategic autonomy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which was the 32nd member of NATO?",
+    "opts": [
+     "Finland",
+     "Sweden",
+     "Montenegro",
+     "North Macedonia"
+    ],
+    "ans": "B",
+    "exp": "Sweden joined on 7 March 2024; Finland was 31st."
+   },
+   {
+    "q": "Article 5 of the Washington Treaty relates to",
+    "opts": [
+     "Collective defence",
+     "Economic cooperation",
+     "Admission of new members",
+     "Nuclear sharing"
+    ],
+    "ans": "A",
+    "exp": "An armed attack on one is considered an attack on all."
+   }
+  ],
+  "angles": [
+   "Does NATO enlargement strengthen or undermine European security? Implications for India.",
+   "Transatlantic burden-sharing and what it means for the multipolar order."
+  ],
+  "examples": [
+   "Finland border with Russia about 1,340 km.",
+   "Sweden accession March 2024."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NATO: Finland joins",
+    "u": "https://www.nato.int/cps/en/natohq/topics_49594.htm"
+   }
+  ]
+ },
+ {
+  "id": "0404-mlk-assassination-1968",
+  "date": "1968-04-04",
+  "year": 1968,
+  "title": "Assassination of Martin Luther King Jr.",
+  "cat": "Personality",
+  "age": 60,
+  "label": "60th anniversary (Diamond)",
+  "bg": "Martin Luther King Jr., Nobel Peace laureate (1964) and Gandhian leader of the US civil rights movement, was shot in Memphis on 4 April 1968 while supporting striking sanitation workers. His death triggered national unrest.",
+  "facts": [
+   "Shot on 4 April 1968 at the Lorraine Motel, Memphis, Tennessee.",
+   "Led the Montgomery Bus Boycott (1955 to 1956) and the 1963 March on Washington ('I Have a Dream').",
+   "Won the Nobel Peace Prize in 1964; Civil Rights Act 1964 and Voting Rights Act 1965 followed his campaigns.",
+   "Visited India in 1959 and called it a pilgrimage to the land of Gandhi, on nonviolent resistance.",
+   "Fair Housing Act was signed on 11 April 1968, a week after his death."
+  ],
+  "present": "Debates on racial justice, voting rights and policing keep his legacy current; Gandhian methods of nonviolent protest are referenced in India's own protest-law debates.",
+  "link": {
+   "papers": [
+    "GS4",
+    "ESSAY",
+    "GS1"
+   ],
+   "micro": [
+    "Contributions of moral thinkers: nonviolence",
+    "Civil rights movements worldwide"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "MLK received the Nobel Peace Prize in 1964.",
+    "He visited India in February to March 1959.",
+    "Montgomery Bus Boycott began December 1955."
+   ],
+   "traps": [
+    "Malcolm X was assassinated in 1965, not 1968.",
+    "Civil Rights Act 1964 (public accommodations) differs from Voting Rights Act 1965."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Gandhian method applied outside India: satyagraha, civil disobedience, moral suasion.",
+    "Intersection of race, poverty and labour in his final campaign.",
+    "Ethical leadership: courage, nonviolence and integrity under threat."
+   ],
+   "way": [
+    "Use as an example in ethics and essays on peaceful dissent and inclusive citizenship.",
+    "Link to constitutional guarantees against discrimination in Articles 14 to 17."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Martin Luther King Jr. was awarded the Nobel Peace Prize in",
+    "opts": [
+     "1960",
+     "1964",
+     "1968",
+     "1970"
+    ],
+    "ans": "B",
+    "exp": "He received the 1964 prize."
+   },
+   {
+    "q": "Which movement did King lead in 1955 to 1956?",
+    "opts": [
+     "Selma March",
+     "Montgomery Bus Boycott",
+     "Poor People's Campaign",
+     "Freedom Rides"
+    ],
+    "ans": "B",
+    "exp": "The Montgomery Bus Boycott launched his national leadership."
+   }
+  ],
+  "angles": [
+   "Nonviolence as moral and political strategy: Gandhi to King.",
+   "Can protest be a vehicle for social justice in a constitutional democracy?"
+  ],
+  "examples": [
+   "March on Washington, August 1963.",
+   "Gandhi-King link: 1959 India visit."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nobel Prize: Martin Luther King Jr.",
+    "u": "https://www.nobelprize.org/prizes/peace/1964/king/facts/"
+   }
+  ]
+ },
+ {
+  "id": "0406-industrial-policy-resolution-1948",
+  "date": "1948-04-06",
+  "year": 1948,
+  "title": "Industrial Policy Resolution, 1948",
+  "cat": "Economy",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "India's first industrial policy, announced 6 April 1948 by Industry Minister Syama Prasad Mookerjee, set the mixed-economy framework: public sector in core areas, regulated private enterprise elsewhere, and assured no nationalisation for ten years.",
+  "facts": [
+   "Announced 6 April 1948 by Industry Minister Syama Prasad Mookerjee in the Dominion Parliament (Constituent Assembly (Legislative), from memory).",
+   "Four categories (details from memory; sources vary): State monopoly (arms, atomic energy, railways); State-initiated key industries; regulated industries; open private sector.",
+   "Existing private units were assured about ten years without nationalisation.",
+   "Followed by the Industrial (Development and Regulation) Act 1951 and the Industrial Policy Resolution 1956.",
+   "Reforms replaced licence-raj features with the New Industrial Policy 1991."
+  ],
+  "present": "Eighty years on, debates on PSU disinvestment, strategic sector policy (2021), PLI schemes and Make in India continue to rework the state-versus-market balance.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Industrial policy evolution: IPR 1948, 1956, 1991",
+    "Mixed economy and planning"
+   ],
+   "psir": [
+    "Comparative Politics: Political economy of development"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "Why Government of India disinvests in CPSEs",
+    "kind": "thematic",
+    "note": "Public sector role; origin in IPR 1948 mixed economy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "IPR 1948 announced 6 April 1948 by Syama Prasad Mookerjee.",
+    "IPR 1956 widened Schedule A (17 industries) and is called the economic constitution of India.",
+    "IDRA 1951 introduced licensing."
+   ],
+   "traps": [
+    "IPR 1948 predates the Constitution and the Planning Commission (1950).",
+    "IPR 1956 (Schedule A, B, C) is distinct from IPR 1948 (four categories)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Origins of the mixed economy and Nehruvian state-led industrialisation.",
+    "Strengths: infrastructure and base industries; weaknesses: licence-permit raj, inefficiency.",
+    "Continuities with strategic sectors policy of 2021."
+   ],
+   "way": [
+    "Calibrate state role to strategic sectors and market contestability.",
+    "Strengthen regulatory capacity and ease of doing business."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Industrial Policy Resolution 1948 was announced by",
+    "opts": [
+     "T. T. Krishnamachari",
+     "Syama Prasad Mookerjee",
+     "John Mathai",
+     "C. D. Deshmukh"
+    ],
+    "ans": "B",
+    "exp": "Mookerjee was Industry and Supply Minister."
+   },
+   {
+    "q": "IPR 1948 assured private industry freedom from nationalisation for",
+    "opts": [
+     "5 years",
+     "10 years",
+     "15 years",
+     "20 years"
+    ],
+    "ans": "B",
+    "exp": "A ten-year assurance was given."
+   }
+  ],
+  "angles": [
+   "Trace the evolution of Indian industrial policy from 1948 to 2021.",
+   "Was the mixed economy model of 1948 a necessity or a constraint?"
+  ],
+  "examples": [
+   "IPR 1956 Schedule A (17 industries).",
+   "Strategic sector disinvestment policy 2021."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Department for Promotion of Industry and Internal Trade: policies",
+    "u": "https://www.dpiit.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0407-who-1948",
+  "date": "1948-04-07",
+  "year": 1948,
+  "title": "WHO Constitution enters into force (World Health Day)",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The WHO Constitution came into force on 7 April 1948, after the 26th UN member ratified it, creating the UN's health agency in Geneva. India was an early member and hosts the South-East Asia regional office in New Delhi.",
+  "facts": [
+   "Constitution adopted July 1946 (International Health Conference, New York); in force 7 April 1948.",
+   "First World Health Assembly met in Geneva in June-July 1948 (ended 24 July); formal operations began 1 September 1948; World Health Day is 7 April.",
+   "Smallpox eradication declared 1979 and certified 1980; polio-free certification of the SEAR in 2014 (from memory).",
+   "The Pandemic Agreement was adopted by the World Health Assembly in May 2025; its PABS annex negotiations were ongoing in 2026.",
+   "The US gave withdrawal notice on 20 January 2025; formal withdrawal reported in January 2026 (exact date from memory)."
+  ],
+  "present": "WHO faces funding gaps after the US exit, reform of the International Health Regulations and the pandemic agreement's pathogen access and benefit-sharing annex, while India pushes Global South health equity.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "International institutions: WHO",
+    "Health governance"
+   ],
+   "psir": [
+    "IR: UN and specialised agencies",
+    "India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Role of WHO in global health security during Covid-19",
+    "kind": "direct",
+    "note": "WHO role"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "US withdrawal from WHO and its far-reaching effects",
+    "kind": "direct",
+    "note": "WHO funding and governance"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Alma-Ata Declaration: healthcare pair",
+    "kind": "thematic",
+    "note": "WHO-linked declaration"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "WHO Air Quality Guidelines PM2.5 limits",
+    "kind": "thematic",
+    "note": "WHO guidelines"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "WHO Constitution in force 7 April 1948; HQ Geneva; 6 regional offices (SEARO at New Delhi).",
+    "World Health Day: 7 April.",
+    "Pandemic Agreement adopted May 2025; enters into force after 60 ratifications."
+   ],
+   "traps": [
+    "WHO is a UN specialised agency but headquartered in Geneva, not New York.",
+    "World Health Day (7 April) is distinct from World Health Assembly (May)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Funding model: assessed versus voluntary contributions and dependence on few donors.",
+    "Pandemic preparedness: IHR amendments, vaccine equity and PABS.",
+    "India: vaccine maitri, traditional medicine centre at Jamnagar, regional leadership."
+   ],
+   "way": [
+    "Make WHO financing predictable through higher assessed contributions.",
+    "Operationalise equitable access and benefit sharing in the pandemic agreement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The WHO Regional Office for South-East Asia is located at",
+    "opts": [
+     "Bangkok",
+     "New Delhi",
+     "Colombo",
+     "Dhaka"
+    ],
+    "ans": "B",
+    "exp": "SEARO is in New Delhi."
+   },
+   {
+    "q": "The WHO Pandemic Agreement enters into force after how many ratifications?",
+    "opts": [
+     "30",
+     "40",
+     "60",
+     "100"
+    ],
+    "ans": "C",
+    "exp": "It requires 60 ratifications after the annex is adopted."
+   }
+  ],
+  "angles": [
+   "Reforming WHO after Covid and the US withdrawal.",
+   "India's role in global health diplomacy."
+  ],
+  "examples": [
+   "Smallpox eradication 1980.",
+   "WHO Global Centre for Traditional Medicine at Jamnagar (2022 agreement)."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "US withdrawal from WHO",
+    "body": "Notice given 20 January 2025; formal exit reported January 2026 (from memory). Board/Assembly consideration unconfirmed.",
+    "src": "https://en.wikipedia.org/wiki/World_Health_Organization"
+   }
+  ],
+  "src": [
+   {
+    "t": "WHO statement on US withdrawal",
+    "u": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states"
+   }
+  ]
+ },
+ {
+  "id": "0409-fall-of-baghdad-2003",
+  "date": "2003-04-09",
+  "year": 2003,
+  "title": "Fall of Baghdad in the US-led invasion of Iraq",
+  "cat": "IR",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "On 9 April 2003 US forces entered central Baghdad, toppling Saddam Hussein's regime after the invasion launched on 20 March without explicit UN Security Council authorisation. No weapons of mass destruction were found, and the occupation fuelled insurgency.",
+  "facts": [
+   "Invasion began 20 March 2003; Baghdad was formally occupied by coalition forces on 9 April 2003.",
+   "The US cited prior Security Council resolutions (1441 of 2002); UN Secretary-General Kofi Annan later called the invasion illegal under international law.",
+   "Saddam Hussein was captured in 2003 and executed in 2006 (December dates from memory).",
+   "The Coalition Provisional Authority dissolved the Iraqi army and deepened de-Baathification, fuelling instability (from memory).",
+   "India's Parliament unanimously adopted a resolution deploring the war in April 2003 (reported 8 April) and did not send troops."
+  ],
+  "present": "Twenty-five years on, the war is a reference point in debates on preventive war, sovereignty and humanitarian intervention, regional order in West Asia and Iraq-India energy ties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS1"
+   ],
+   "micro": [
+    "West Asia and India",
+    "Use of force and UN"
+   ],
+   "psir": [
+    "IR: UN, sovereignty, use of force",
+    "India's foreign policy: West Asia"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Baghdad fell on 9 April 2003; invasion began 20 March 2003.",
+    "UNSC resolution 1441 (2002) gave Iraq a final chance to disarm.",
+    "Iraq was among India's top crude suppliers."
+   ],
+   "traps": [
+    "Gulf War (1991, Kuwait) differs from the 2003 invasion.",
+    "The 2003 invasion lacked an explicit UNSC mandate."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legality: unilateralism, preventive war and the limits of Article 51.",
+    "Regional consequences: sectarianism, rise of ISIS.",
+    "India's interests: energy, diaspora, strategic autonomy."
+   ],
+   "way": [
+    "Reaffirm UN-centred rule-based order in India's diplomacy.",
+    "Diversify energy sources and protect diaspora via contingency planning."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2003 invasion of Iraq began on",
+    "opts": [
+     "20 March 2003",
+     "9 April 2003",
+     "17 January 1991",
+     "11 September 2001"
+    ],
+    "ans": "A",
+    "exp": "Operation Iraqi Freedom began 20 March 2003."
+   },
+   {
+    "q": "Iraq 2003 was primarily criticised because",
+    "opts": [
+     "It was authorised by the UN",
+     "It lacked explicit UNSC authorisation",
+     "India sent troops",
+     "NATO invoked Article 5"
+    ],
+    "ans": "B",
+    "exp": "No explicit UNSC mandate."
+   }
+  ],
+  "angles": [
+   "Assess implications of preventive war for the UN-based order.",
+   "How did the Iraq war reshape India's West Asia policy?"
+  ],
+  "examples": [
+   "Parliament resolution of April 2003 condemning the invasion.",
+   "Iraq's WMD claim found unsubstantiated."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN: Security Council resolution 1441",
+    "u": "https://www.un.org/securitycouncil/content/resolutions"
+   }
+  ]
+ },
+ {
+  "id": "0410-good-friday-agreement-1998",
+  "date": "1998-04-10",
+  "year": 1998,
+  "title": "Good Friday (Belfast) Agreement",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "Signed on 10 April 1998, the Good Friday Agreement ended the main phase of the Troubles in Northern Ireland through power-sharing, North-South and East-West institutions and decommissioning. It was endorsed by referendums on 22 May 1998.",
+  "facts": [
+   "Signed 10 April 1998 in Belfast; US Senator George Mitchell chaired the talks.",
+   "Referendums on 22 May 1998: 71.11 percent yes in Northern Ireland, 94.39 percent yes in the Republic.",
+   "Created the NI Assembly and Executive (power-sharing), the North/South Ministerial Council and the British-Irish Council.",
+   "Irish constitutional claim to the North (Articles 2 and 3) was amended to consent-based unity (from memory).",
+   "John Hume and David Trimble received the 1998 Nobel Peace Prize (from memory)."
+  ],
+  "present": "The 30th anniversary arrives amid post-Brexit tensions over the Windsor Framework and debates on consent-based reunification; a model for conflict resolution cited in Kashmir and Northeast contexts.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Conflict resolution and power-sharing",
+    "UK and Ireland"
+   ],
+   "psir": [
+    "Comparative Politics: Consociationalism",
+    "IR: Peace processes"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Great Britain versus UK composition including Northern Ireland",
+    "kind": "thematic",
+    "note": "UK territorial composition"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Signed 10 April 1998; referendums 22 May 1998.",
+    "Devolved Assembly at Stormont uses power-sharing (d'Hondt).",
+    "Nobel Peace Prize 1998: John Hume and David Trimble."
+   ],
+   "traps": [
+    "Great Britain excludes Northern Ireland; UK includes it.",
+    "The Agreement is not the same as the 2007 St Andrews Agreement that restored devolution."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Consociational design: cross-community consent and mutual vetoes.",
+    "Fragility: suspension episodes and Brexit border issues.",
+    "Lessons for managing insurgencies through accommodation."
+   ],
+   "way": [
+    "Combine security, political inclusion and economic development.",
+    "Preserve institutional guarantees and external guarantor roles."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Good Friday Agreement 1998 relates to",
+    "opts": [
+     "Scotland devolution",
+     "Northern Ireland peace",
+     "Brexit",
+     "Irish partition 1921"
+    ],
+    "ans": "B",
+    "exp": "It ended the Troubles via power-sharing."
+   },
+   {
+    "q": "Nobel Peace Prize 1998 was shared by",
+    "opts": [
+     "Mitchell and Blair",
+     "Hume and Trimble",
+     "Adams and Paisley",
+     "Ahern and Blair"
+    ],
+    "ans": "B",
+    "exp": "John Hume and David Trimble."
+   }
+  ],
+  "angles": [
+   "Evaluate consociational power-sharing as a conflict-resolution tool.",
+   "Lessons of the Belfast Agreement for India's internal conflicts."
+  ],
+  "examples": [
+   "22 May 1998 referendums.",
+   "Windsor Framework (2023) after Brexit."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UK Government: Good Friday Agreement",
+    "u": "https://www.gov.uk/government/publications/the-belfast-agreement"
+   }
+  ]
+ }
+]

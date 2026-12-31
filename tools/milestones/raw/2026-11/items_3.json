@@ -1,0 +1,845 @@
+[
+ {
+  "id": "1121-nepal-cpa-2006",
+  "date": "2006-11-21",
+  "year": 2006,
+  "title": "Nepal Comprehensive Peace Agreement ends the Maoist conflict",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 21 November 2006 Prime Minister G.P. Koirala and Maoist chairman Prachanda signed the Comprehensive Peace Agreement, ending a decade-long insurgency. It paved the way for a Constituent Assembly, abolition of monarchy (2008) and a federal republic.",
+  "facts": [
+   "Signed 21 November 2006 at Kathmandu between the Government and CPN (Maoist).",
+   "12-point understanding (New Delhi, November 2005) between SPA and Maoists preceded it.",
+   "Arms and armies monitoring agreement (AMMAA) followed on 8 December 2006 (some sources report 6 December).",
+   "Monarchy abolished in May 2008; Nepal's Constitution promulgated 20 September 2015.",
+   "Nepal's 2025 Gen Z protests and change of government reopened questions on political stability."
+  ],
+  "present": "Indo-Nepal ties: boundary (Lipulekh), connectivity and a possible India-China-Nepal engagement (PSIR2 2025).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Nepal relations",
+    "Peace processes"
+   ],
+   "psir": [
+    "India's neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Indo-Nepal relations amid new Nepalese map",
+    "kind": "thematic",
+    "note": "Boundary and politics"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-China-Nepal trilateral economic engagement",
+    "kind": "thematic",
+    "note": "Nepal strategy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Peace accord: 21 Nov 2006.",
+    "Constitution: 2015.",
+    "Republic: 2008."
+   ],
+   "traps": [
+    "Treaty of Peace and Friendship 1950 is India-Nepal.",
+    "12-point understanding (2005) differs from CPA 2006."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "India's mediation role.",
+    "Federal restructuring.",
+    "China factor."
+   ],
+   "way": [
+    "Support inclusive politics.",
+    "Connectivity and hydropower."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nepal's CPA was signed in:",
+    "opts": [
+     "2005",
+     "2006",
+     "2008",
+     "2015"
+    ],
+    "ans": "B",
+    "exp": "21 Nov 2006."
+   },
+   {
+    "q": "Monarchy in Nepal abolished in:",
+    "opts": [
+     "2006",
+     "2008",
+     "2015",
+     "2001"
+    ],
+    "ans": "B",
+    "exp": "May 2008."
+   }
+  ],
+  "angles": [
+   "Nepal's transition and India's interests."
+  ],
+  "examples": [
+   "Pashupatinath and Lumbini cultural links."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Comprehensive Peace Agreement text",
+    "u": "https://peacemaker.un.org"
+   }
+  ]
+ },
+ {
+  "id": "1121-garibpur-1971",
+  "date": "1971-11-21",
+  "year": 1971,
+  "title": "Battle of Garibpur, first direct India-Pakistan clash of 1971",
+  "cat": "Security",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Indian troops (14 Punjab with tanks of 45 Cavalry) crossed near Boyra and took Garibpur around 20 November 1971 with Mukti Bahini support; Pakistan's 107 Brigade counterattacked on 21 November. The war formally began 3 December.",
+  "facts": [
+   "Indian advance began 20 November 1971 and main fighting was on 21 November (some sources say 21-22 November) in the Boyra salient, East Pakistan.",
+   "14 Punjab and a squadron of 45 Cavalry led the action.",
+   "Considered the first direct engagement of the 1971 war, before formal declaration on 3 December.",
+   "Pakistan surrendered at Dhaka on 16 December 1971.",
+   "Indo-Soviet Treaty of Peace, Friendship and Cooperation was signed in August 1971."
+  ],
+  "present": "Armed Forces and Bangladesh relations; Vijay Diwas on 16 December follows.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Bangladesh liberation",
+    "India's military history"
+   ],
+   "psir": [
+    "India-Pakistan relations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Compulsions behind India's role in emergence of Bangladesh",
+    "kind": "thematic",
+    "note": "1971 context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Surrender: 16 Dec 1971.",
+    "Treaty with USSR: Aug 1971.",
+    "Formal war: 3 Dec 1971."
+   ],
+   "traps": [
+    "Garibpur precedes the formal war.",
+    "Simla Agreement is 1972."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Refugee crisis.",
+    "Military strategy.",
+    "Great-power context."
+   ],
+   "way": [
+    "Bilateral ties with Bangladesh."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Pakistan surrendered at Dhaka on:",
+    "opts": [
+     "3 Dec",
+     "16 Dec",
+     "21 Nov",
+     "26 Mar"
+    ],
+    "ans": "B",
+    "exp": "1971."
+   },
+   {
+    "q": "Indo-Soviet Treaty year:",
+    "opts": [
+     "1971",
+     "1965",
+     "1962",
+     "1972"
+    ],
+    "ans": "A",
+    "exp": "August 1971."
+   }
+  ],
+  "angles": [
+   "Strategic lessons of 1971."
+  ],
+  "examples": [
+   "Indira Gandhi mentioned Garibpur in Parliament."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Battle of Garibpur",
+    "u": "https://en.wikipedia.org/wiki/Battle_of_Garibpur"
+   }
+  ]
+ },
+ {
+  "id": "1124-fdi-retail-2011",
+  "date": "2011-11-24",
+  "year": 2011,
+  "title": "Cabinet approves FDI in multi-brand retail (51%) and 100% single-brand",
+  "cat": "Economy",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "On 24 November 2011 the Union Cabinet allowed 51% FDI in multi-brand retail and 100% in single-brand retail, with local sourcing conditions. Political opposition led to suspension; a revised policy was approved in September 2012.",
+  "facts": [
+   "Decision 24 November 2011; 51% multi-brand and 100% single-brand.",
+   "At least 30% of goods to be sourced from local small units.",
+   "Suspended after opposition and allies' objections; re-approved September 2012.",
+   "FDI policy is decided by the Union Cabinet and DPIIT; States decide whether to allow it.",
+   "Single-brand cap has since been relaxed with automatic route."
+  ],
+  "present": "E-commerce FDI rules and quick commerce raise retail competition questions.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "FDI policy",
+    "Retail and supply chain"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "FDI in multi-trade retail and supply chain",
+    "kind": "direct",
+    "note": "Impact on supply chain"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "FDI route: government or automatic.",
+    "Cap 51% in 2011.",
+    "DPIIT frames policy."
+   ],
+   "traps": [
+    "Retail FDI approval needs state consent to operate."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Farmers' prices and wastage.",
+    "Small retailers.",
+    "Consumer benefits."
+   ],
+   "way": [
+    "Safeguards for kirana stores."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "FDI cap approved for multi-brand retail in 2011:",
+    "opts": [
+     "26%",
+     "49%",
+     "51%",
+     "74%"
+    ],
+    "ans": "C",
+    "exp": "51%."
+   },
+   {
+    "q": "Single-brand cap approved:",
+    "opts": [
+     "51%",
+     "74%",
+     "100%",
+     "26%"
+    ],
+    "ans": "C",
+    "exp": "100%."
+   }
+  ],
+  "angles": [
+   "FDI in retail: opportunities and risks."
+  ],
+  "examples": [
+   "Walmart-Flipkart (2018)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Cabinet nod for 51% FDI in multi-brand retail",
+    "u": "https://www.domain-b.com/industry/Retail/20111124_multi_brand.html"
+   }
+  ]
+ },
+ {
+  "id": "1126-constitution-day-1949",
+  "date": "1949-11-26",
+  "year": 1949,
+  "title": "Constitution adopted by the Constituent Assembly; Samvidhan Divas",
+  "cat": "Polity",
+  "age": 77,
+  "label": "Constitution Day (77th)",
+  "bg": "The Constituent Assembly adopted the Constitution on 26 November 1949; it came fully into force on 26 January 1950. 26 November has been observed as Constitution Day since 2015, marking Ambedkar's 125th birth year.",
+  "facts": [
+   "Adopted 26 November 1949; certain articles (citizenship, elections, provisional Parliament) took effect immediately.",
+   "Commenced 26 January 1950.",
+   "Drafting Committee chaired by B.R. Ambedkar; Constituent Assembly took about 2 years 11 months.",
+   "Constitution Day notified by the Government in 2015.",
+   "The GS1 and PSIR1 2026 papers asked about Preamble and secularism."
+  ],
+  "present": "Debates on Preamble amendments, basic structure and constitutional morality continue; Vande Mataram's 150-year commemoration closed days earlier.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Constitutional history",
+    "Preamble and basic structure"
+   ],
+   "psir": [
+    "Indian Constitution"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Adjectives attached to Republic in the Preamble",
+    "kind": "thematic",
+    "note": "Preamble"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "Constitution was secular before the word was inserted",
+    "kind": "direct",
+    "note": "Preamble and secularism"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Preamble as social contract",
+    "kind": "thematic",
+    "note": "Preamble"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Adopted 26 Nov 1949.",
+    "In force 26 Jan 1950.",
+    "Constitution Day since 2015."
+   ],
+   "traps": [
+    "Adoption date differs from commencement."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutional morality.",
+    "Amendment and basic structure.",
+    "Social justice."
+   ],
+   "way": [
+    "Civic education on the Constitution."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Constitution Day is observed on:",
+    "opts": [
+     "26 Jan",
+     "26 Nov",
+     "15 Aug",
+     "14 Apr"
+    ],
+    "ans": "B",
+    "exp": "Since 2015."
+   },
+   {
+    "q": "Constitution came into force on:",
+    "opts": [
+     "26 Nov 1949",
+     "26 Jan 1950",
+     "15 Aug 1947",
+     "9 Dec 1946"
+    ],
+    "ans": "B",
+    "exp": "Republic day."
+   }
+  ],
+  "angles": [
+   "Constitutional morality today."
+  ],
+  "examples": [
+   "Reading of the Preamble in institutions."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Constitution of India",
+    "u": "https://legislative.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "1128-pucl-food-2001",
+  "date": "2001-11-28",
+  "year": 2001,
+  "title": "Supreme Court's interim order in PUCL v Union of India (Right to Food)",
+  "cat": "Society",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "On 28 November 2001 the Supreme Court, in PUCL v Union of India (WP(C) 196 of 2001), directed that cooked mid-day meals be provided in government and aided primary schools, converting eight food schemes into legal entitlements under Article 21.",
+  "facts": [
+   "Interim order 28 November 2001; case was filed in April 2001 during drought-time food stock surpluses.",
+   "Direction: cooked meal with at least 300 calories and 8-12 g protein, starting within six months.",
+   "Eight schemes (PDS, ICDS, Antyodaya, midday meal etc.) made entitlements.",
+   "Right to food derived from Article 21 (right to life).",
+   "National Food Security Act 2013 later codified entitlements."
+  ],
+  "present": "PM POSHAN continues the scheme; NFSA coverage and breakfast schemes are debated.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Welfare schemes",
+    "Right to food",
+    "Judicial activism"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "NFSA 2013 features",
+    "kind": "thematic",
+    "note": "Statutory outcome of PUCL"
+   },
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Food Security Bill apprehensions",
+    "kind": "thematic",
+    "note": "Food security debates"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mid-day meal: 2001 SC order.",
+    "NFSA 2013.",
+    "Article 21."
+   ],
+   "traps": [
+    "Right to food is not a Fundamental Right text but read under Art 21."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Judicial activism.",
+    "Nutrition outcomes.",
+    "Leakages."
+   ],
+   "way": [
+    "Digitised PDS and nutrition audits."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The right to food case is:",
+    "opts": [
+     "PUCL v UoI",
+     "Kesavananda",
+     "Maneka Gandhi",
+     "Vishaka"
+    ],
+    "ans": "A",
+    "exp": "2001."
+   },
+   {
+    "q": "Mid-day meal now named:",
+    "opts": [
+     "PM POSHAN",
+     "ICDS",
+     "SABLA",
+     "Saksham"
+    ],
+    "ans": "A",
+    "exp": "Renamed 2021."
+   }
+  ],
+  "angles": [
+   "Judiciary and welfare entitlements."
+  ],
+  "examples": [
+   "Over 11 crore children covered by midday meal (check)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "HRLN: PUCL v UoI",
+    "u": "https://www.hrln.org/litigation/2001-pucl-vs-union-of-india-and-others-civil-writ-petition-196-of-2001"
+   }
+  ]
+ },
+ {
+  "id": "1130-sachar-2006",
+  "date": "2006-11-30",
+  "year": 2006,
+  "title": "Sachar Committee report tabled in Parliament",
+  "cat": "Society",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "The Justice Rajinder Sachar Committee (2005) reported on the social, economic and educational status of Muslims; submitted 17 November 2006 and tabled in both Houses on 30 November 2006. It found Muslims lagging on education, employment and credit.",
+  "facts": [
+   "Committee constituted March 2005 under Justice Rajinder Sachar.",
+   "Report submitted 17 November 2006; tabled 30 November 2006.",
+   "2001 Census: Muslims were about 13.4% of the population.",
+   "Recommended an Equal Opportunity Commission and diversity index.",
+   "Led to Prime Minister's 15-point programme follow-up and Ministry of Minority Affairs schemes."
+  ],
+  "present": "Debate on minority welfare, scholarship schemes and data on exclusion.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Minorities",
+    "Welfare schemes"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Role of National Commission for Minorities in protecting minority rights",
+    "kind": "thematic",
+    "note": "Minority institutions and welfare follow-up of Sachar"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chair: Rajinder Sachar.",
+    "Tabled Nov 2006.",
+    "Ranganath Misra Commission is separate (2007)."
+   ],
+   "traps": [
+    "Sachar is on Muslims; Misra Commission on religious and linguistic minorities."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Socio-economic exclusion.",
+    "Affirmative action.",
+    "Data gaps."
+   ],
+   "way": [
+    "Equal Opportunity Commission and skilling."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Sachar Committee studied:",
+    "opts": [
+     "Muslim community status",
+     "Tribals",
+     "Backward classes",
+     "Women"
+    ],
+    "ans": "A",
+    "exp": "2006."
+   },
+   {
+    "q": "Chair of the committee:",
+    "opts": [
+     "Rajinder Sachar",
+     "Misra",
+     "Kelkar",
+     "Rangarajan"
+    ],
+    "ans": "A",
+    "exp": "Justice Sachar."
+   }
+  ],
+  "angles": [
+   "Minority development 20 years after Sachar."
+  ],
+  "examples": [
+   "Post-Sachar scholarships."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Sachar Committee report",
+    "body": "Prime Minister's High Level Committee 2006; Muslim population 13.4% (2001); findings on education, employment, credit.",
+    "src": "https://prsindia.org:443/files/policy/policy_committee_reports/1242304423--Summary of Sachar Committee Report.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS summary of Sachar report",
+    "u": "https://prsindia.org:443/files/policy/policy_committee_reports/1242304423--Summary of Sachar Committee Report.pdf"
+   }
+  ]
+ },
+ {
+  "id": "1103-us-midterms-2026",
+  "date": "2026-11-03",
+  "year": 2026,
+  "title": "US midterm elections: Democrats win both chambers of Congress",
+  "cat": "IR",
+  "age": 0,
+  "label": "Current event",
+  "bg": "On 3 November 2026 US voters elected all 435 House members and a third of the Senate. Democrats captured both chambers, ending unified Republican control and creating divided government for the second half of Trump's term.",
+  "facts": [
+   "Held 3 November 2026; Democrats won control of both House and Senate (NPR, AP calls).",
+   "Senate: Democrats flipped seven Republican seats (Kansas, Iowa, Texas, Ohio, Maine, North Carolina, South Carolina); Republicans had entered with a 53-47 majority.",
+   "Hakeem Jeffries is poised to become Speaker and Chuck Schumer Senate Majority Leader when the new Congress convenes on 3 January 2027.",
+   "Over 124 million ballots were cast, according to the University of Florida Election Lab.",
+   "Final seat tallies varied across early reports; check certified results before quoting exact numbers.",
+   "Trump said he would act as 'Mr. Veto' against Democratic legislation."
+  ],
+  "present": "A Democratic Congress can investigate the administration and hold appropriations and tariff/foreign-policy oversight; relevant to India-US trade, H-1B and defence ties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Effect of policies of developed countries on India",
+    "US political system"
+   ],
+   "psir": [
+    "Comparative Politics: US presidential system",
+    "India's foreign policy: India-US"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Separation of powers in India versus rigid US presidential model",
+    "kind": "thematic",
+    "note": "US separation of powers and checks and balances"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "India-US ties and Washington's strategy for India",
+    "kind": "thematic",
+    "note": "India-US relations"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "US midterms are held two years into a presidential term.",
+    "The House has 435 members, elected every 2 years; the Senate 100, one-third renewed every 2 years.",
+    "The new US Congress convenes on 3 January 2027."
+   ],
+   "traps": [
+    "Speaker is elected by the whole House, not automatically the majority leader.",
+    "Midterms do not change the President; they change Congress."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Divided government: gridlock versus checks and balances.",
+    "Impact on tariffs, immigration and defence policy toward India.",
+    "Comparison with India's parliamentary fusion of powers."
+   ],
+   "way": [
+    "Engage both parties in Congress on trade and technology partnership.",
+    "Diversify strategic partnerships while securing a stable bilateral trade deal."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "In the US, a midterm election is held:",
+    "opts": [
+     "Every 2 years in the middle of the Senate term only",
+     "Two years after a presidential election",
+     "Only when Congress is dissolved",
+     "Every 6 years"
+    ],
+    "ans": "B",
+    "exp": "Held midway through the 4-year presidential term; all House seats and a third of Senate seats are contested."
+   },
+   {
+    "q": "Which seat count correctly describes the US Senate?",
+    "opts": [
+     "50, 2 per state",
+     "100, 2 per state",
+     "435, by population",
+     "100, by population"
+    ],
+    "ans": "B",
+    "exp": "Each state has two senators; 100 in all."
+   }
+  ],
+  "angles": [
+   "Divided US government and implications for India-US relations."
+  ],
+  "examples": [
+   "Trump's 'Mr. Veto' remark after the midterms (NPR, Nov 2026).",
+   "Pappas's Senate win in New Hampshire reported by several outlets."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NPR (via KUOW): Democrats win full control of Congress",
+    "u": "https://www.kuow.org/npr-news/2026-11-03/democrats-win-full-control-of-congress-ushering-in-a-new-era-of-divided-government"
+   }
+  ]
+ },
+ {
+  "id": "1130-special-sitting-delimitation-2026",
+  "date": "2026-11-30",
+  "year": 2026,
+  "title": "Parliament special sitting from 30 November on delimitation and women's reservation (Constitution 132nd Amendment Bill)",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Current event",
+  "bg": "Parliament reconvened on 30 November 2026, extending the Monsoon Session that had been adjourned sine die on 13 August, for a special sitting on a Constitution amendment linked to delimitation and 33% women's reservation. An earlier amendment failed in the Lok Sabha in April 2026. No regular session was held in November.",
+  "facts": [
+   "Lok Sabha reconvened Monday 30 November 2026 and Rajya Sabha on 2 December; the Monsoon Session (began 20 July) was adjourned sine die on 13 August and prorogued only on 4 December.",
+   "Bills: Constitution (132nd Amendment) Bill, Delimitation (Second) Bill and Union Territories Laws (Amendment) Second Bill, all 2026.",
+   "Earlier Constitution (131st Amendment) Bill was defeated in the Lok Sabha in the April 2026 special sitting; a constitutional amendment needs a special majority.",
+   "Lok Sabha passed the 132nd Amendment Bill on 1 December 2026 by 363 votes to 166; the companion bills passed by voice vote (reports).",
+   "The proposal links 33% women's reservation to delimitation and a larger Lok Sabha (reported up to 850 seats) before 2029.",
+   "Winter Session announced for 21-30 December 2026 (Rijiju, 5 December)."
+  ],
+  "present": "Passage reshapes representation, federal balance (southern states and delimitation) and the timeline for women's reservation by 2029; opposition raised SIR and vote-theft allegations.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Parliament and State Legislatures",
+    "Constitutional amendment procedure",
+    "Women's reservation"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Parliament, federalism, women's representation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Evolution of women's reservation from local bodies to Parliament",
+    "kind": "thematic",
+    "note": "Women's reservation background"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "73rd Amendment and women's empowerment in panchayats",
+    "kind": "thematic",
+    "note": "Women's political representation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Constitutional amendments under Article 368 need a special majority of Parliament.",
+    "A session ends with adjournment sine die; prorogation is done by the President.",
+    "Delimitation is carried out by the Delimitation Commission."
+   ],
+   "traps": [
+    "Adjournment sine die does not prorogue the House.",
+    "Special majority means two-thirds of members present and voting plus a majority of total membership."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Women's representation versus delimitation fears of southern states.",
+    "Federal balance and a larger Lok Sabha.",
+    "Parliamentary process, opposition cooperation and electoral roll controversies."
+   ],
+   "way": [
+    "Build consensus on a fair delimitation formula protecting states with demographic success.",
+    "Ensure transparent implementation timeline and rotation of reserved seats."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which statement is correct about a House's session?",
+    "opts": [
+     "Adjournment sine die means prorogation",
+     "Prorogation is done by the President",
+     "The Speaker prorogues the Lok Sabha",
+     "A session cannot be extended after sine die"
+    ],
+    "ans": "B",
+    "exp": "The President prorogues; adjournment sine die ends a sitting without fixing a date."
+   },
+   {
+    "q": "A Constitution amendment under Article 368 requires:",
+    "opts": [
+     "Simple majority",
+     "Special majority of Parliament",
+     "Only Lok Sabha approval",
+     "Presidential ordinance"
+    ],
+    "ans": "B",
+    "exp": "A special majority in each House (and state ratification in some cases)."
+   }
+  ],
+  "angles": [
+   "Women's reservation, delimitation and federal balance."
+  ],
+  "examples": [
+   "April 2026 defeat of the 131st Amendment Bill in the Lok Sabha.",
+   "Southern states' delimitation concerns."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Daily Pioneer: special session from 30 November",
+    "u": "https://dailypioneer.com/page1/special-parliament-session-from-november-30-amid-bill-buzz"
+   },
+   {
+    "t": "AIR News: Lok Sabha passes Constitution 132nd Amendment Bill",
+    "u": "https://newsonair.gov.in/lok-sabha-passes-constitution-132nd-amendment-bill-providing-33-reservation-for-women-also-passes-uts-laws-amendment-2nd-bill-delimitation-2nd-bill-2026-by-voice-vote/"
+   }
+  ]
+ }
+]

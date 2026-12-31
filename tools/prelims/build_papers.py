@@ -34,10 +34,11 @@ def build():
             expl = clean_text(v.get("explanation", ""))
             rec = {"qid": qid, "subject": v["subject"], "unit": UNIT, "exam": "UPSC CSE", "examTag": f"UPSC CSE Pre {year}",
                    "year": year, "n": n, "stem": clean_text(v["stem"]), "options": opts, "answer": v["answer"],
-                   "explanation": (expl + "\n\n" if expl else "") + KEYNOTE, "theme": v["theme"]}
+                   "explanation": (expl + "\n\n" if expl else "") + v.get("keynote", KEYNOTE), "theme": v["theme"]}
             rec["pattern"] = pattern(rec)
             if "analysis" in v: rec["analysis"] = v["analysis"]
             rec["needsReview"] = False
+            if v.get("dropped"): rec["dropped"] = True   # dropped by UPSC: shown, never scored
             out.append(rec)
     out.sort(key=lambda r: (-r["year"], r["n"]))
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

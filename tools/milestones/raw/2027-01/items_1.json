@@ -1,0 +1,892 @@
+[
+ {
+  "id": "0101-un-declaration-1942",
+  "date": "1942-01-01",
+  "year": 1942,
+  "title": "Declaration by United Nations signed in Washington",
+  "cat": "IR",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "On 1-2 January 1942 twenty-six Allied governments pledged to Atlantic Charter aims and to fight the Axis without separate peace. Roosevelt proposed the name 'United Nations'. It became the base for the UN Charter signed at San Francisco in 1945.",
+  "facts": [
+   "Dated 1 January 1942, Washington DC: the 'Big Four' (US, UK, USSR, China) signed on 1 January; 22 other governments signed on 2 January, making 26.",
+   "Signatories pledged full military and economic resources and no separate armistice or peace. (from memory)",
+   "The name 'United Nations' was suggested by US President Franklin D. Roosevelt.",
+   "The Government of India, British-appointed and not independent, was among the 22 signing on 2 January 1942.",
+   "UN Charter signed 26 June 1945, in force 24 October 1945 (from memory)."
+  ],
+  "present": "UN reform debates, especially Security Council composition frozen in 1945 terms, keep this origin story relevant for India's permanent-seat case.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "UN: origin, organs, reform",
+    "India and the UN"
+   ],
+   "psir": [
+    "IR: United Nations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Does the UN need major changes in structure and functioning?",
+    "kind": "thematic",
+    "note": "UN structure rooted in the wartime alliance"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Measures undertaken by the UN for its reforms",
+    "kind": "thematic",
+    "note": "UN reform background"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Declaration by United Nations (1942) preceded the UN Charter (1945).",
+    "Roosevelt coined 'United Nations'.",
+    "26 original signatories (Big Four on 1 Jan, 22 others on 2 Jan) included India (under British rule)."
+   ],
+   "traps": [
+    "The Atlantic Charter (1941) is not the same as the Declaration by United Nations (1942).",
+    "The UN as an organisation did not exist in 1942; it came into force in 1945."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Wartime alliance to institution: power-politics roots of the P5 structure.",
+    "Colonial India's signature versus its later role as UN founding member and peacekeeper.",
+    "Legitimacy deficit of a 1945 order in a multipolar world."
+   ],
+   "way": [
+    "Press for Security Council reform via IGN while keeping UN-centred multilateralism.",
+    "Tie India's claim to peacekeeping contribution and Global South voice."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Declaration by United Nations was signed in:",
+    "opts": [
+     "1939",
+     "1942",
+     "1945",
+     "1948"
+    ],
+    "ans": "B",
+    "exp": "Signed 1-2 January 1942 by 26 Allied governments."
+   },
+   {
+    "q": "Who is credited with coining the term 'United Nations'?",
+    "opts": [
+     "Churchill",
+     "Stalin",
+     "Roosevelt",
+     "Chiang Kai-shek"
+    ],
+    "ans": "C",
+    "exp": "Franklin D. Roosevelt suggested the name."
+   }
+  ],
+  "angles": [
+   "Evaluate how the wartime Allied order shaped the UN Security Council and why reform has stalled."
+  ],
+  "examples": [
+   "India among the 1942 signatories and later a founding UN member in 1945.",
+   "India's repeated Security Council terms and its G4 bid."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN history: Declaration by United Nations",
+    "u": "https://www.un.org/en/about-us/history-of-the-un/declaration-by-united-nations"
+   },
+   {
+    "t": "Wikipedia: Declaration by United Nations",
+    "u": "https://en.wikipedia.org/wiki/Declaration_by_United_Nations"
+   }
+  ]
+ },
+ {
+  "id": "0101-delhi-durbar-1877",
+  "date": "1877-01-01",
+  "year": 1877,
+  "title": "Delhi Durbar proclaims Queen Victoria Empress of India",
+  "cat": "History",
+  "age": 150,
+  "label": "150th anniversary",
+  "bg": "Viceroy Lord Lytton staged a grand Imperial Assembly at Delhi on 1 January 1877 to proclaim Queen Victoria Kaiser-i-Hind, following the Royal Titles Act 1876, during the Great Famine of 1876-78.",
+  "facts": [
+   "Held 1 January 1877 under Viceroy Lord Lytton to proclaim Queen Victoria Empress of India; Royal Titles Act 1876 enabled the title (Act from memory).",
+   "Held amid the Great Famine of 1876-78 that killed millions in Madras, Bombay and Mysore.",
+   "Lytton is also linked to the Vernacular Press Act 1878 and Arms Act 1878 (from memory).",
+   "Later durbars: 1903 (Curzon; coronation of Edward VII) and 1911 (George V attended; capital shift to Delhi announced on 12 Dec and Bengal partition annulled).",
+   "Lytton pursued a forward policy leading to the Second Afghan War 1878-80. (from memory)"
+  ],
+  "present": "The durbar remains a staple of colonial economic and political critique (extravagance during famine, drain of wealth) in GS1 and essays.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "British policy after 1857",
+    "Famines and colonial economy"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Viceroy who enacted Vernacular Press Act 1878 (Lytton) repealed by Ripon",
+    "kind": "thematic",
+    "note": "Tests Lytton-era measures"
+   },
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Forward policy toward Afghanistan associated with Lytton",
+    "kind": "thematic",
+    "note": "Lytton's foreign policy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Proclamation took place 1 January 1877 under Lytton.",
+    "Vernacular Press Act 1878 was enacted by Lytton and repealed by Ripon in 1882.",
+    "Delhi Durbar 1911 announced capital move and annulled Bengal partition."
+   ],
+   "traps": [
+    "1877 durbar was not held by Curzon; Curzon's was in 1903.",
+    "Queen's Proclamation (1858) is different from the 1877 Empress proclamation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial spectacle versus famine suffering: moral economy of empire.",
+    "Political purpose: win princely loyalty after 1857.",
+    "Nationalist critique and the 1885 INC context."
+   ],
+   "way": [
+    "Link durbar extravagance to Dadabhai Naoroji's drain theory in answers.",
+    "Contrast colonial famine policy with modern food security law."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Queen Victoria was proclaimed Empress of India at Delhi under which Viceroy?",
+    "opts": [
+     "Lord Ripon",
+     "Lord Lytton",
+     "Lord Curzon",
+     "Lord Dufferin"
+    ],
+    "ans": "B",
+    "exp": "Lytton held the 1877 Imperial Assembly."
+   },
+   {
+    "q": "The Vernacular Press Act, 1878 was repealed by:",
+    "opts": [
+     "Ripon",
+     "Lytton",
+     "Curzon",
+     "Minto"
+    ],
+    "ans": "A",
+    "exp": "Ripon repealed it in 1882."
+   }
+  ],
+  "angles": [
+   "Examine how Lytton's policies deepened colonial disaffection in the 1870s."
+  ],
+  "examples": [
+   "Great Famine 1876-78 and Famine Commission 1880 under Richard Strachey.",
+   "Lytton's Arms Act 1878."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Delhi Durbar",
+    "u": "https://en.wikipedia.org/wiki/Delhi_Durbar"
+   }
+  ]
+ },
+ {
+  "id": "0101-euro-cash-2002",
+  "date": "2002-01-01",
+  "year": 2002,
+  "title": "Euro notes and coins enter circulation in 12 EU states",
+  "cat": "Economy",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "On 1 January 2002 euro banknotes and coins replaced national currencies in 12 EU states, completing the third stage of the Economic and Monetary Union begun at Maastricht (1992); the euro had existed as accounting currency since 1999.",
+  "facts": [
+   "Euro notes and coins entered circulation on 1 January 2002 in 12 states (Austria, Belgium, Finland, France, Germany, Greece, Ireland, Italy, Luxembourg, Netherlands, Portugal, Spain); euro launched electronically in 1999.",
+   "Maastricht Treaty (signed 7 February 1992, in force 1 November 1993) set convergence criteria and created EMU (from memory).",
+   "European Central Bank (Frankfurt) was set up in 1998 to run euro monetary policy (from memory); euro became sole legal tender in the euro area on 1 March 2002.",
+   "Eurozone has 21 members after Bulgaria's accession on 1 January 2026.",
+   "Euro is the second most-used reserve currency after the US dollar. (from memory)"
+  ],
+  "present": "The euro's 25th year coincides with de-dollarisation debates, EU strategic autonomy and the India-EU FTA; India is exploring local-currency settlement.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Regional groupings: EU",
+    "Currency unions and monetary integration"
+   ],
+   "psir": [
+    "Comparative Politics: regional organisations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Maastricht Treaty and Single European Act as milestones of EU",
+    "kind": "thematic",
+    "note": "EU integration facts"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of EU as influential regional organisation",
+    "kind": "thematic",
+    "note": "Economic integration"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Euro cash from 1 January 2002; electronic from 1999.",
+    "ECB is headquartered at Frankfurt.",
+    "Maastricht Treaty created the European Union (in force 1993)."
+   ],
+   "traps": [
+    "Not all EU members use the euro (Denmark has an opt-out; Sweden and others outside).",
+    "Euro 1999 launch was non-cash; cash arrived in 2002."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Monetary union without fiscal union: eurozone debt crisis lessons.",
+    "Reserve currency politics and dollar dominance.",
+    "India-EU trade and rupee-euro settlement possibilities."
+   ],
+   "way": [
+    "Draw lessons for SAARC/ASEAN: sequencing of economic integration.",
+    "Balance sovereignty versus common currency discipline."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Euro banknotes and coins entered circulation in:",
+    "opts": [
+     "1992",
+     "1999",
+     "2002",
+     "2007"
+    ],
+    "ans": "C",
+    "exp": "Cash circulated from 1 January 2002; 1999 was electronic."
+   },
+   {
+    "q": "The euro currency is administered by:",
+    "opts": [
+     "IMF",
+     "ECB",
+     "BIS",
+     "European Commission"
+    ],
+    "ans": "B",
+    "exp": "The European Central Bank sets eurozone monetary policy."
+   }
+  ],
+  "angles": [
+   "Is a common currency without fiscal union sustainable? Discuss with reference to the eurozone."
+  ],
+  "examples": [
+   "Greek debt crisis 2010-12.",
+   "Denmark's opt-out from the euro."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ECB: The euro",
+    "u": "https://www.ecb.europa.eu/euro/html/index.en.html"
+   },
+   {
+    "t": "ECB: 2002 cash changeover",
+    "u": "https://ecb.europa.eu/euro/changeover/2002/html/index.en.html"
+   }
+  ]
+ },
+ {
+  "id": "0101-rcep-2022",
+  "date": "2022-01-01",
+  "year": 2022,
+  "title": "RCEP enters into force; India stays out",
+  "cat": "Economy",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "The Regional Comprehensive Economic Partnership, the world's largest trading bloc by GDP and population at launch, entered into force on 1 January 2022 for the first ratifying states; India quit negotiations in November 2019 citing trade deficit and unprotected sectors.",
+  "facts": [
+   "RCEP entered into force 1 January 2022 for ten first ratifiers: Australia, Brunei, Cambodia, China, Japan, Laos, New Zealand, Singapore, Thailand, Vietnam; others followed.",
+   "Signed 15 November 2020 by 15 states: ASEAN 10 plus China, Japan, South Korea, Australia, New Zealand.",
+   "India withdrew at the Bangkok summit, 4 November 2019, over trade deficit with China and safeguards (date from memory).",
+   "Covers roughly 30 per cent of world GDP and population (about 2.2 billion people).",
+   "India's concerns: dairy, agriculture, steel and a rising bilateral deficit with China. (from memory)"
+  ],
+  "present": "As protectionism grows, India relies on bilateral FTAs (UK, EFTA, EU concluded) instead; rejoining RCEP is a periodic debate.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Regional trade agreements",
+    "India and ASEAN"
+   ],
+   "psir": [
+    "IR: regionalism; India's foreign policy: Act East"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Challenges as world moves from free trade to protectionism and bilateralism",
+    "kind": "thematic",
+    "note": "Trade-policy choices"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "RCEP appears in news in context of which group of countries",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 2016 tested RCEP membership"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "RCEP in force 1 January 2022; India not a member.",
+    "Signed November 2020 at the virtual ASEAN summit.",
+    "Largest members: China, Japan, South Korea."
+   ],
+   "traps": [
+    "India left RCEP negotiations before signing, not after joining.",
+    "RCEP is not the CPTPP; different membership and standards."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Domestic industry protection versus supply-chain integration.",
+    "China factor and trade deficit.",
+    "Pivot to bilateral FTAs and plurilateral frameworks."
+   ],
+   "way": [
+    "Negotiate sector-wise safeguards; deepen ASEAN FTA (AITIGA) review.",
+    "Build competitiveness before opening up."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which country withdrew from RCEP negotiations in 2019?",
+    "opts": [
+     "Japan",
+     "India",
+     "Australia",
+     "Vietnam"
+    ],
+    "ans": "B",
+    "exp": "India exited at Bangkok in November 2019."
+   },
+   {
+    "q": "RCEP agreement came into force on:",
+    "opts": [
+     "1 Jan 2020",
+     "1 Jan 2021",
+     "1 Jan 2022",
+     "1 Jan 2023"
+    ],
+    "ans": "C",
+    "exp": "It entered into force on 1 January 2022 for the first ratifiers."
+   }
+  ],
+  "angles": [
+   "Should India re-engage with RCEP? Critically examine."
+  ],
+  "examples": [
+   "India-ASEAN trade-in-goods agreement review ongoing.",
+   "India-UK CETA concluded 2025."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: RCEP",
+    "u": "https://en.wikipedia.org/wiki/Regional_Comprehensive_Economic_Partnership"
+   }
+  ]
+ },
+ {
+  "id": "0101-eu-enlargement-2007",
+  "date": "2007-01-01",
+  "year": 2007,
+  "title": "Bulgaria and Romania join the European Union",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "Bulgaria and Romania joined the EU on 1 January 2007 in its fifth enlargement, after the 2004 eastern wave; the EU stood at 27 members until Croatia in 2013 and Brexit in 2020.",
+  "facts": [
+   "Accession on 1 January 2007 took EU to 27 members.",
+   "Largest enlargement was 1 May 2004, adding ten states (exact day from memory).",
+   "Croatia joined in 2013; UK left on 31 January 2020 (day from memory) after the 2016 referendum.",
+   "Accession needs Copenhagen criteria (1993): democratic, market economy, acquis (from memory).",
+   "Bulgaria adopted the euro on 1 January 2026."
+  ],
+  "present": "Enlargement now centres on Ukraine, Moldova and the Western Balkans; security logic after Russia's 2022 invasion.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "EU: enlargement and Brexit"
+   ],
+   "psir": [
+    "Comparative Politics: regional organisations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit's effect on EU regionalisation",
+    "kind": "thematic",
+    "note": "EU's expansion and contraction"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of EU as influential regional organisation",
+    "kind": "thematic",
+    "note": "Enlargement"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Bulgaria and Romania entered 1 January 2007.",
+    "Copenhagen criteria 1993.",
+    "UK exit effective 31 January 2020."
+   ],
+   "traps": [
+    "2004 enlargement added ten; 2007 added two.",
+    "Croatia (2013) came after Romania, not before."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Normative power versus enlargement fatigue.",
+    "Rule-of-law backsliding in some new members.",
+    "Geopolitical dimension post-2022."
+   ],
+   "way": [
+    "Gradual integration and merit-based accession.",
+    "Tie enlargement to democratic safeguards."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "EU enlarged to 27 members with the accession of Bulgaria and Romania in:",
+    "opts": [
+     "2004",
+     "2007",
+     "2013",
+     "2020"
+    ],
+    "ans": "B",
+    "exp": "They joined 1 January 2007."
+   },
+   {
+    "q": "Copenhagen criteria relate to:",
+    "opts": [
+     "EU accession",
+     "Euro adoption",
+     "NATO entry",
+     "WTO accession"
+    ],
+    "ans": "A",
+    "exp": "They set accession conditions."
+   }
+  ],
+  "angles": [
+   "Discuss the limits of EU enlargement after Brexit."
+  ],
+  "examples": [
+   "Ukraine and Moldova candidate status 2022.",
+   "Croatia 2013."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "EU enlargement",
+    "u": "https://enlargement.ec.europa.eu/"
+   },
+   {
+    "t": "Wikipedia: 2007 enlargement of the EU",
+    "u": "https://en.wikipedia.org/wiki/2007_enlargement_of_the_European_Union"
+   }
+  ]
+ },
+ {
+  "id": "0102-abhiram-singh-2017",
+  "date": "2017-01-02",
+  "year": 2017,
+  "title": "Abhiram Singh case: seeking votes on religion is a corrupt practice",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "A seven-judge Constitution Bench of the Supreme Court held 4:3 on 2 January 2017 that appeals for votes on the religion, race, caste, community or language of the candidate, the voter or their agent amount to corrupt practice under Section 123(3) of the Representation of the People Act 1951.",
+  "facts": [
+   "Decided 2 January 2017 by a 4:3 majority; seven-judge bench headed by Chief Justice T.S. Thakur.",
+   "Majority opinion by Justices Lokur and L. Nageswara Rao; Justice Bobde and CJI Thakur concurred separately.",
+   "Majority read 'his' in Section 123(3) RPA 1951 purposively: appeal on religion, race, caste, community or language is corrupt practice whether by candidate, agent or on voter's identity.",
+   "Justices Chandrachud, Goel and Lalit dissented, reading the provision more narrowly (candidate-centred).",
+   "Ties to the Manohar Joshi (1995) case on 'Hindutva' as way of life. (from memory)"
+  ],
+  "present": "Debates on hate speech, model code of conduct and religion-based campaigning in the early-2027 state elections renew relevance.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Electoral reforms; RPA 1951; secularism"
+   ],
+   "psir": [
+    "Indian Govt: elections and electoral reforms"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Corrupt practices under RPA 1951",
+    "kind": "thematic",
+    "note": "Electoral malpractice"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "Grounds for setting aside election of returned candidate under RPA",
+    "kind": "thematic",
+    "note": "Election law"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Disqualification procedure for corrupt practice",
+    "kind": "thematic",
+    "note": "Electoral integrity"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Section 123(3) RPA covers appeals on religion, race, caste, community or language.",
+    "Decision by seven-judge bench 4:3.",
+    "Earlier Manohar Joshi (1995) read 'Hindutva' as way of life."
+   ],
+   "traps": [
+    "Judgment widened 'his' to include voters; it did not ban religion in politics generally.",
+    "Section 123(3) is under RPA, not Article 324."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Secularism as basic structure in electoral practice.",
+    "Freedom of speech (Art 19) versus electoral integrity.",
+    "Enforcement through ECI and election petitions."
+   ],
+   "way": [
+    "Strengthen ECI powers and timely disposal of election petitions.",
+    "Define hate speech clearly in statute."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Seeking votes on grounds of religion is a corrupt practice under:",
+    "opts": [
+     "Sec 123(3) RPA 1951",
+     "Sec 8 RPA 1951",
+     "Art 324",
+     "Art 326"
+    ],
+    "ans": "A",
+    "exp": "Section 123(3) deals with it."
+   },
+   {
+    "q": "Abhiram Singh case was decided by a bench of:",
+    "opts": [
+     "3 judges",
+     "5 judges",
+     "7 judges",
+     "9 judges"
+    ],
+    "ans": "C",
+    "exp": "A seven-judge Constitution Bench."
+   }
+  ],
+  "angles": [
+   "Does religion-based campaigning undermine free and fair elections? Discuss with Abhiram Singh."
+  ],
+  "examples": [
+   "Manohar Joshi case 1995.",
+   "Bommai (1994) on secularism."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in/"
+   },
+   {
+    "t": "SC Observer: judgment in plain English",
+    "u": "https://www.scobserver.in/court-case/electoral-appeals-case/judgement-of-the-supreme-court-in-plain-english-c1647303-648f-474f-980b-8495b8946462"
+   }
+  ]
+ },
+ {
+  "id": "0104-gandhi-arrest-1932",
+  "date": "1932-01-04",
+  "year": 1932,
+  "title": "Gandhi arrested; Civil Disobedience resumed",
+  "cat": "History",
+  "age": 95,
+  "label": "95th anniversary",
+  "bg": "After the Second Round Table Conference failed, Willingdon's government arrested Gandhi on 4 January 1932 and banned the Congress, crushing the resumed Civil Disobedience Movement within months.",
+  "facts": [
+   "Gandhi arrested at Bombay in the early hours of 4 January 1932 and lodged in Yerwada without trial under a provisional regulation of 1827 (Bombay Regulation XXV; number from memory, one source says XXXV).",
+   "Congress declared illegal; ordinances gave sweeping powers (from memory).",
+   "Gandhi-Irwin Pact (5 March 1931) had paused the movement; Second RTC was in 1931. (from memory)",
+   "Communal Award 16 August 1932 led to Gandhi's fast and Poona Pact on 24 September 1932. (from memory)",
+   "Movement formally suspended in 1934. (from memory)"
+  ],
+  "present": "The anniversary invites reflection on satyagraha as a protest model and on state response to civil disobedience.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Gandhian phase: CDM, RTCs, Poona Pact"
+   ],
+   "psir": [
+    "Indian political thought: Gandhi"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Constructive programmes of Gandhi during NCM and CDM",
+    "kind": "thematic",
+    "note": "CDM"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Satyagraha and Indian Nationalism",
+    "kind": "thematic",
+    "note": "Gandhian method"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Arrest on 4 January 1932 under Viceroy Willingdon.",
+    "Gandhi-Irwin Pact: 5 March 1931.",
+    "Poona Pact 1932 followed the Communal Award."
+   ],
+   "traps": [
+    "Second RTC (1931) is not the third (1932).",
+    "Arrest of 1932 differs from the Dandi phase of 1930."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "State repression versus mass participation.",
+    "Gandhi's Harijan and constructive turn.",
+    "Communal question undermined unity."
+   ],
+   "way": [
+    "Study civil disobedience as a legitimate democratic tool with limits.",
+    "Link to Ambedkar's constitutional-morality warning."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gandhi was arrested in January 1932 under Viceroy:",
+    "opts": [
+     "Irwin",
+     "Willingdon",
+     "Linlithgow",
+     "Wavell"
+    ],
+    "ans": "B",
+    "exp": "Willingdon was Viceroy 1931-36."
+   },
+   {
+    "q": "Poona Pact was signed in:",
+    "opts": [
+     "1930",
+     "1931",
+     "1932",
+     "1934"
+    ],
+    "ans": "C",
+    "exp": "24 September 1932."
+   }
+  ],
+  "angles": [
+   "Evaluate the Civil Disobedience Movement's gains and limits."
+  ],
+  "examples": [
+   "Poona Pact reserved seats for Depressed Classes.",
+   "Yerwada jail fast 1932."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Civil Disobedience Movement",
+    "u": "https://en.wikipedia.org/wiki/Civil_disobedience_movement"
+   },
+   {
+    "t": "Sources: contemporary press and Gandhi Memorial sites",
+    "u": "https://www.mkgandhi.org/articles/Gandhi-in-jail.php"
+   }
+  ]
+ },
+ {
+  "id": "0110-mujib-return-1972",
+  "date": "1972-01-10",
+  "year": 1972,
+  "title": "Sheikh Mujibur Rahman returns to Dhaka",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Released from Pakistani prison, Mujib flew via London and Delhi and reached Dhaka on 10 January 1972, taking charge of independent Bangladesh and becoming Prime Minister soon after.",
+  "facts": [
+   "Mujib returned to Dhaka on 10 January 1972 after about 290 days in Pakistani custody; freed 8 January, flew via London and New Delhi.",
+   "Pakistan's army surrendered at Dhaka on 16 December 1971 (from memory).",
+   "India-Bangladesh Treaty of Friendship, Cooperation and Peace followed in March 1972 and Indian troops withdrew by 12 March 1972 (from memory).",
+   "India recognised Bangladesh on 6 December 1971 (from memory).",
+   "Mujib became PM on 12 January 1972 (parliamentary system); his term ran to 25 January 1975."
+  ],
+  "present": "India-Bangladesh ties after the 2024 transition and the 2026 Bangladesh election keep the 1971 legacy politically sensitive.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India's neighbourhood: Bangladesh",
+    "Post-independence South Asia"
+   ],
+   "psir": [
+    "India's foreign policy: neighbours"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Compulsions behind India's decisive role in the emergence of Bangladesh",
+    "kind": "thematic",
+    "note": "Background to Mujib's return"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "China's growing footprint in Bangladesh weakening India's leverage",
+    "kind": "thematic",
+    "note": "Present-day India-Bangladesh ties"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "India recognised Bangladesh 6 December 1971.",
+    "1972 treaty was a 25-year Friendship treaty.",
+    "Indian forces left 12 March 1972."
+   ],
+   "traps": [
+    "Simla Agreement is with Pakistan (July 1972), not Bangladesh.",
+    "Mujib was PM in 1972, President later (1975)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Liberation war and Indian role.",
+    "Linguistic nationalism in South Asia.",
+    "Bilateral irritants: Teesta, border, migration."
+   ],
+   "way": [
+    "Reset ties via connectivity and water-sharing agreements.",
+    "People-centred diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Bangladesh was recognised by India on:",
+    "opts": [
+     "6 Dec 1971",
+     "16 Dec 1971",
+     "10 Jan 1972",
+     "26 Mar 1971"
+    ],
+    "ans": "A",
+    "exp": "India recognised on 6 December 1971."
+   },
+   {
+    "q": "Mujib returned to Dhaka in:",
+    "opts": [
+     "Dec 1971",
+     "Jan 1972",
+     "Mar 1972",
+     "Aug 1972"
+    ],
+    "ans": "B",
+    "exp": "10 January 1972."
+   }
+  ],
+  "angles": [
+   "Assess India's role in the 1971 liberation and its present diplomatic challenges."
+  ],
+  "examples": [
+   "Treaty of Friendship 1972.",
+   "Land Boundary Agreement 2015."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Sheikh Mujibur Rahman",
+    "u": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman"
+   },
+   {
+    "t": "Daily Star: The return of the hope",
+    "u": "https://www.thedailystar.net/supplements/news/the-return-the-hope-1851850"
+   }
+  ]
+ }
+]

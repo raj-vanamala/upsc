@@ -1,0 +1,101 @@
+[
+ {
+  "id": "0707-tpnw",
+  "date": "2017-07-07",
+  "year": 2017,
+  "title": "UN adopts Treaty on the Prohibition of Nuclear Weapons",
+  "cat": "IR",
+  "age": 10,
+  "label": "10 years",
+  "bg": "On 7 July 2017 a UN conference adopted the TPNW by 122 votes to 1 (Netherlands), with Singapore abstaining. It opened for signature on 20 September 2017 and entered into force on 22 January 2021.",
+  "facts": [
+   "Adopted 7 July 2017: 122 in favour, 1 against (Netherlands), 1 abstention (Singapore).",
+   "Opened for signature 20 September 2017 at UN Headquarters.",
+   "Entered into force 22 January 2021 (50th ratification).",
+   "Nuclear-armed states and most of their allies stayed out; India did not participate in the negotiations (from memory).",
+   "About 75 states were parties per Wikipedia (check the UN treaty record for the current number)."
+  ],
+  "present": "The treaty remains a normative challenge to deterrence; India's nuclear doctrine, NPT stance and strategic ties are tested in review debates.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Disarmament",
+    "India nuclear policy"
+   ],
+   "psir": [
+    "IR: Nuclear order"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Evolution of India's role in the global nuclear order",
+    "kind": "thematic",
+    "note": "India and non-proliferation regime"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "TPNW adopted 7 July 2017, in force 22 January 2021",
+    "Nuclear-weapon states did not join",
+    "Different from NPT (1968) and CTBT (1996)"
+   ],
+   "traps": [
+    "Adoption, signature opening and entry into force are three different dates",
+    "TPNW is not the NPT"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Humanitarian versus deterrence-based security",
+    "India's discriminatory-regime critique",
+    "Impact on disarmament norms"
+   ],
+   "way": [
+    "Engage on risk reduction and no-first-use dialogue",
+    "Keep strategic autonomy while supporting universal disarmament"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The TPNW entered into force on",
+    "opts": [
+     "7 July 2017",
+     "20 September 2017",
+     "22 January 2021",
+     "1 July 2022"
+    ],
+    "ans": "C",
+    "exp": "Entry into force 22 January 2021."
+   },
+   {
+    "q": "Which state voted against TPNW adoption?",
+    "opts": [
+     "Singapore",
+     "Netherlands",
+     "India",
+     "Japan"
+    ],
+    "ans": "B",
+    "exp": "Netherlands alone voted against; Singapore abstained."
+   }
+  ],
+  "angles": [
+   "Nuclear disarmament versus deterrence: India's position"
+  ],
+  "examples": [
+   "122-1-1 vote in 2017"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: TPNW",
+    "u": "https://en.wikipedia.org/wiki/Treaty_on_the_Prohibition_of_Nuclear_Weapons"
+   }
+  ]
+ }
+]

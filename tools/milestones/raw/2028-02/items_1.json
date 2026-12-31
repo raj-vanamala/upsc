@@ -1,0 +1,921 @@
+[
+ {
+  "id": "0201-union-budget-2028",
+  "date": "2028-02-01",
+  "year": 2028,
+  "title": "Union Budget 2028-29 (scheduled) and the 16th Finance Commission cycle",
+  "cat": "Economy",
+  "age": 0,
+  "label": "Scheduled event",
+  "unverified": true,
+  "bg": "Since 2017 the Union Budget is presented on 1 February and the Railway Budget is merged with it. 2028 is not a general-election year (Lok Sabha due 2029), so a full Budget for 2028-29 is expected, not a vote on account.",
+  "facts": [
+   "Article 112 requires the Annual Financial Statement to be laid before Parliament each year.",
+   "Budget date moved from the last working day of February to 1 February from 2017, and the separate Railway Budget was merged in 2017.",
+   "The 16th Finance Commission (chair Arvind Panagariya) covers 2026-27 to 2030-31; it submitted its report to the President on 17 November 2025 (confirmed via news reports).",
+   "FRBM Act 2003 sets the fiscal discipline framework; a debt-to-GDP anchor from 2026-27 was announced in Budget 2025-26 (from memory).",
+   "Exact 2028 date and contents are not announced; 1 February 2028 (a Tuesday) is the expected date by convention. Scheduled, not certain."
+  ],
+  "present": "Budget 2028-29 will be the third year of the 16th FC award period and the last full Budget before the 2029 general election, so fiscal consolidation versus welfare spending is the likely debate.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Union Budget and FRBM",
+    "Finance Commission and fiscal federalism"
+   ],
+   "psir": [
+    "Indian Government and Politics: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Capital Budget versus Revenue Budget",
+    "kind": "direct",
+    "note": "Budget components asked directly"
+   },
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "14th Finance Commission and State fiscal position",
+    "kind": "thematic",
+    "note": "FC devolution and State finances"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Constitution and terms of reference of the recent Finance Commission",
+    "kind": "thematic",
+    "note": "FC composition and mandate"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Public expenditure management in post-liberalisation budget making",
+    "kind": "thematic",
+    "note": "Budget process"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Budget is presented on 1 February since 2017.",
+    "Finance Commission is constituted under Article 280 every five years.",
+    "Consolidated Fund of India is Article 266; Contingency Fund Article 267."
+   ],
+   "traps": [
+    "Finance Commission is a constitutional body (Art 280); NITI Aayog is not.",
+    "A vote on account is used in an election year; it is not a full Budget."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Fiscal federalism: vertical devolution share, horizontal criteria, cess and surcharge outside the divisible pool.",
+    "Quality of expenditure: capital outlay versus revenue and subsidy spending.",
+    "Debt-to-GDP anchor versus deficit targets as a fiscal rule."
+   ],
+   "way": [
+    "Bring cess and surcharge into a transparent framework shared with States.",
+    "Strengthen outcome budgeting and independent fiscal council."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Annual Financial Statement of the Union is required to be laid before Parliament under which Article?",
+    "opts": [
+     "Article 110",
+     "Article 112",
+     "Article 114",
+     "Article 280"
+    ],
+    "ans": "B",
+    "exp": "Article 112 mandates the annual financial statement; Art 110 defines Money Bills."
+   },
+   {
+    "q": "Which of the following is correct about the Finance Commission?",
+    "opts": [
+     "It is a statutory body",
+     "It is constituted every five years under Article 280",
+     "It is chaired by the Finance Minister",
+     "It decides Plan allocations"
+    ],
+    "ans": "B",
+    "exp": "It is a constitutional body under Art 280, appointed by the President."
+   }
+  ],
+  "angles": [
+   "Has the Finance Commission remained an effective equaliser in the era of cesses and GST? Discuss.",
+   "Examine how the Union Budget reflects the balance between fiscal prudence and welfare."
+  ],
+  "examples": [
+   "Cess and surcharge are excluded from the divisible pool, shrinking effective devolution.",
+   "GST Council shows cooperative federalism alongside the FC process."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "16th Finance Commission report",
+    "body": "Constituted December 2023 (from memory); chair Arvind Panagariya; report submitted to the President on 17 November 2025; award period 2026-31. Recommendations not summarised here.",
+    "src": "https://fincomindia.nic.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Union Budget portal",
+    "u": "https://www.indiabudget.gov.in"
+   },
+   {
+    "t": "16th Finance Commission",
+    "u": "https://fincomindia.nic.in"
+   }
+  ]
+ },
+ {
+  "id": "0203-simon-commission-1928",
+  "date": "1928-02-03",
+  "year": 1928,
+  "title": "Simon Commission lands in Bombay amid boycott",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "The all-white Indian Statutory Commission under Sir John Simon was set up in November 1927, two years before the schedule, to review the Government of India Act 1919. It reached Bombay on 3 February 1928 to hartals and black flags under 'Simon Go Back'.",
+  "facts": [
+   "Announced on 8 November 1927; seven British MPs, no Indian member.",
+   "Congress Madras session (December 1927) resolved to boycott it; Muslim League split (Jinnah faction boycotted, Shafi faction cooperated).",
+   "Arrived Bombay on 3 February 1928; hartals in Lahore, Madras, Calcutta; Lala Lajpat Rai was lathi-charged at Lahore on 30 October 1928 and died on 17 November.",
+   "Nehru Report (August 1928) was the Indian reply; Lord Birkenhead had challenged Indians to frame a constitution.",
+   "Commission report (1930) recommended ending dyarchy, provincial autonomy and a federation; it fed the Round Table Conferences and the Government of India Act 1935."
+  ],
+  "present": "The boycott illustrates exclusion of the governed from constitution making, a recurring Mains point on legitimacy and consultative constitutionalism.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Nationalist politics 1927-30",
+    "Constitutional developments to 1935"
+   ],
+   "psir": [
+    "Modern India: nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Events including visit of Simon Commission",
+    "kind": "direct",
+    "note": "Chronology of nationalist events"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Demonstrations against Simon Commission coincided with Rowlatt Satyagraha",
+    "kind": "direct",
+    "note": "Statement trap on timing"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Why Indians agitated against Simon Commission",
+    "kind": "direct",
+    "note": "Cause of boycott"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "Simon Commission recommendations",
+    "kind": "direct",
+    "note": "Recommendations"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chairman: Sir John Simon; commission had seven members including Clement Attlee.",
+    "Appointed under the Government of India Act 1919 provision for a review after ten years.",
+    "'Simon Go Back' slogan was popularised by Yusuf Meherally in Bombay."
+   ],
+   "traps": [
+    "Simon Commission (1927-30) is not the Cripps Mission or Cabinet Mission.",
+    "Nehru Report 1928 was Indian reply; Simon Report 1930 recommended no dominion status."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Racial exclusion and the politics of legitimacy.",
+    "Communal divisions exposed in the boycott response.",
+    "Link to Government of India Act 1935 and federation."
+   ],
+   "way": [
+    "Use as evidence for inclusive constitution making.",
+    "Compare with the Constituent Assembly's participatory approach."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Simon Commission was boycotted by Indians mainly because",
+    "opts": [
+     "it recommended partition",
+     "it had no Indian member",
+     "it supported dyarchy",
+     "it was appointed by Congress"
+    ],
+    "ans": "B",
+    "exp": "All seven members were British."
+   },
+   {
+    "q": "The Nehru Report of 1928 was a response to",
+    "opts": [
+     "Cripps Mission",
+     "Birkenhead's challenge",
+     "Cabinet Mission",
+     "Wavell Plan"
+    ],
+    "ans": "B",
+    "exp": "Birkenhead challenged Indians to produce an agreed constitution."
+   }
+  ],
+  "angles": [
+   "Evaluate the Simon Commission boycott as a turning point in the nationalist movement.",
+   "How did the Simon Commission and Nehru Report shape the road to 1935?"
+  ],
+  "examples": [
+   "Lajpat Rai's remark that every blow would be a nail in the coffin of British rule.",
+   "Young leaders such as Nehru and Bose rose in the 1928 agitations."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Indian Statutory Commission",
+    "u": "https://en.wikipedia.org/wiki/Simon_Commission"
+   }
+  ]
+ },
+ {
+  "id": "0228-raman-effect-1928",
+  "date": "1928-02-28",
+  "year": 1928,
+  "title": "C. V. Raman discovers inelastic scattering of light (Raman effect)",
+  "cat": "S&T",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "C. V. Raman and K. S. Krishnan, at the Indian Association for the Cultivation of Science, Calcutta, discovered the change in wavelength of scattered light in February 1928; 28 February is the traditional date (National Science Day), though Wikipedia gives 16 February for the first report. Nobel Prize in Physics 1930.",
+  "facts": [
+   "Traditionally dated 28 February 1928 (basis of National Science Day); Wikipedia gives 16 February 1928 for the first report; sources differ. Reported in Indian Journal of Physics (A new radiation) in 1928.",
+   "Raman received the Nobel Prize in Physics in 1930, the first Asian to win a science Nobel.",
+   "National Science Day has been celebrated on 28 February since 1987 on the proposal of NCSTC.",
+   "Raman spectroscopy is used in chemical identification, materials, forensics and pharmaceuticals.",
+   "Raman founded the Raman Research Institute, Bengaluru (1948); he received Bharat Ratna in 1954."
+  ],
+  "present": "The centenary will anchor National Science Day 2028; links to India's research funding (ANRF), quantum and photonics missions.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Scientific achievements of Indians",
+    "Science and technology developments"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS3",
+    "theme": "Work of S. N. Bose on Bose-Einstein statistics",
+    "kind": "thematic",
+    "note": "Indian scientists' contribution; same type of question"
+   },
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Nobel-winning invention (blue LED) and its impact",
+    "kind": "thematic",
+    "note": "Basic science to application"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Raman effect concerns inelastic scattering of light by molecules.",
+    "National Science Day: 28 February.",
+    "Raman Nobel year: 1930."
+   ],
+   "traps": [
+    "Raman effect is not the Compton effect or the photoelectric effect.",
+    "Raman won the Nobel in 1930, not 1928."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Frugal science: Raman worked with indigenous equipment.",
+    "Basic research versus applied innovation in India's R&D ecosystem.",
+    "Gender and institutional inclusion in science."
+   ],
+   "way": [
+    "Raise R&D to a higher share of GDP with private participation.",
+    "Strengthen university research and mentor networks."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "National Science Day in India commemorates",
+    "opts": [
+     "Raman effect discovery",
+     "Bose's radio",
+     "Pokhran test",
+     "ISRO's founding"
+    ],
+    "ans": "A",
+    "exp": "28 February 1928 discovery of the Raman effect."
+   },
+   {
+    "q": "The Raman effect is based on",
+    "opts": [
+     "inelastic scattering of light",
+     "reflection of light",
+     "diffraction of X-rays",
+     "emission of electrons"
+    ],
+    "ans": "A",
+    "exp": "Scattered light shows shifted wavelengths."
+   }
+  ],
+  "angles": [
+   "Why does India produce few Nobel-level discoveries despite a large scientific workforce?",
+   "Discuss the role of basic science in national development."
+  ],
+  "examples": [
+   "Raman spectroscopy was used on Chandrayaan-era and Mars rover instruments for mineral analysis.",
+   "IACS Kolkata remains a research institute linked to the discovery."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nobel Prize: Raman biography",
+    "u": "https://www.nobelprize.org/prizes/physics/1930/raman/biographical/"
+   }
+  ]
+ },
+ {
+  "id": "0212-bardoli-satyagraha-1928",
+  "date": "1928-02-12",
+  "year": 1928,
+  "title": "Bardoli Satyagraha begins under Vallabhbhai Patel",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Peasants of Bardoli taluka, Surat district, refused to pay an enhanced land revenue from 12 February 1928 under Vallabhbhai Patel. The no-tax campaign ended in August 1928 after an inquiry and agreement, and gave Patel the title 'Sardar'.",
+  "facts": [
+   "Began on 12 February 1928 against a revenue hike (22 per cent in most accounts; the Bombay government's figure was higher).",
+   "The Maxwell-Broomfield inquiry later set a much smaller increase (reported 6.03 per cent).",
+   "Settlement restored seized land and property and cancelled the year's payment; movement ended by August 1928.",
+   "Women of Bardoli reportedly gave Patel the title 'Sardar'.",
+   "Kunwarji Mehta, Kalyanji Mehta, Jugatram Dave and Swami Anandanand were associated organisers."
+  ],
+  "present": "The campaign is a model of disciplined local satyagraha and links with farmer movements and MSP debates; Patel's 150th birth anniversary year was 2025.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Peasant movements in the Gandhian phase",
+    "Role of Sardar Patel"
+   ],
+   "psir": [
+    "Modern India: social movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Statement on Eka Movement and Bardoli Satyagraha (Congress involvement)",
+    "kind": "direct",
+    "note": "UPSC CSE Prelims 2026 tested Bardoli directly; Bardoli began independent of Congress and was supported by it only at the end."
+   },
+   {
+    "y": 2019,
+    "paper": "GS1",
+    "theme": "Voices that enriched nationalism in Gandhian phase",
+    "kind": "thematic",
+    "note": "Peasant mobilisation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Bardoli is in Surat district, Gujarat.",
+    "Patel led the 1928 Bardoli Satyagraha; Kheda was 1918.",
+    "Maxwell-Broomfield committee reviewed the revenue increase."
+   ],
+   "traps": [
+    "Bardoli 1928 is different from Kheda 1918 and Champaran 1917.",
+    "The 'Sardar' title came from Bardoli women, not from Gandhi (as the 1997 Prelims option tempts)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peasant participation and women's role.",
+    "Gandhian methods: no-tax and constructive work.",
+    "Contrast with Civil Disobedience (1930) which was wider."
+   ],
+   "way": [
+    "Use as a case for local organisation and negotiated settlement.",
+    "Draw lessons for present farmer-state dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Bardoli Satyagraha (1928) was led by",
+    "opts": [
+     "Mahatma Gandhi",
+     "Vallabhbhai Patel",
+     "Rajendra Prasad",
+     "J. B. Kripalani"
+    ],
+    "ans": "B",
+    "exp": "Patel organised the no-tax campaign."
+   },
+   {
+    "q": "Bardoli taluka belongs to which district?",
+    "opts": [
+     "Kheda",
+     "Surat",
+     "Ahmedabad",
+     "Broach"
+    ],
+    "ans": "B",
+    "exp": "Bardoli is in Surat district."
+   }
+  ],
+  "angles": [
+   "Examine the Bardoli Satyagraha as a model of non-violent peasant resistance.",
+   "Compare Bardoli with Champaran and Kheda."
+  ],
+  "examples": [
+   "Women activists such as Maniben Patel and Mithuben Petit were involved.",
+   "A press and 'Bardoli Satyagraha Patrika' mobilised opinion."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Bardoli Satyagraha",
+    "u": "https://en.wikipedia.org/wiki/Bardoli_Satyagraha"
+   }
+  ]
+ },
+ {
+  "id": "0221-draft-constitution-1948",
+  "date": "1948-02-21",
+  "year": 1948,
+  "title": "Drafting Committee submits the Draft Constitution",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "B. R. Ambedkar's Drafting Committee submitted the Draft Constitution of India to Constituent Assembly President Rajendra Prasad on 21 February 1948. It was circulated for public comment for eight months before discussion from November 1948.",
+  "facts": [
+   "Drafting Committee was set up on 29 August 1947 with Ambedkar as chairman.",
+   "The draft had 243 articles and 13 schedules (from memory).",
+   "Based on B. N. Rau's draft of October 1947 prepared as Constitutional Adviser (from memory).",
+   "Draft debated clause-by-clause from 4 November 1948 (from memory); adopted 26 November 1949.",
+   "Constitution came into force on 26 January 1950."
+  ],
+  "present": "Debates on Constitution's basic structure, secular preamble and federalism trace back to choices made in the draft.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Making of the Constitution",
+    "Drafting Committee"
+   ],
+   "psir": [
+    "Indian Government and Politics: Constitution"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Drafting Committee under Ambedkar (statement-based)",
+    "kind": "thematic",
+    "note": "Constitution Day statements on the Constituent Assembly and Drafting Committee."
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Experience gained in earlier legislative bodies helping Constituent Assembly",
+    "kind": "thematic",
+    "note": "Continuity in constitution making"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Drafting Committee had seven members under Ambedkar.",
+    "Draft Constitution was submitted on 21 February 1948.",
+    "B. N. Rau was Constitutional Adviser."
+   ],
+   "traps": [
+    "Drafting Committee set up 29 Aug 1947, not 26 Nov 1949.",
+    "Objectives Resolution was moved by Nehru in December 1946."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Borrowings and original features.",
+    "Role of committees and public consultation.",
+    "Gender and minority representation in the Assembly."
+   ],
+   "way": [
+    "Revisit Assembly debates in interpreting constitutional morality.",
+    "Strengthen civic education on constitutional values."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Drafting Committee was headed by",
+    "opts": [
+     "B. N. Rau",
+     "B. R. Ambedkar",
+     "Rajendra Prasad",
+     "K. M. Munshi"
+    ],
+    "ans": "B",
+    "exp": "Ambedkar was chairman."
+   },
+   {
+    "q": "The Draft Constitution was submitted to the Constituent Assembly President in",
+    "opts": [
+     "December 1946",
+     "February 1948",
+     "November 1949",
+     "January 1950"
+    ],
+    "ans": "B",
+    "exp": "21 February 1948."
+   }
+  ],
+  "angles": [
+   "How far was the Indian Constitution a document of continuity with colonial law?",
+   "Evaluate the role of Ambedkar in the making of the Constitution."
+  ],
+  "examples": [
+   "The Assembly sat 2 years 11 months 18 days.",
+   "Draft invited public comment; Rau toured the USA, Canada, Ireland and UK in 1947."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Constituent Assembly debates (Lok Sabha)",
+    "u": "https://eparlib.nic.in/handle/123456789/762994"
+   }
+  ]
+ },
+ {
+  "id": "0204-ceylon-independence-1948",
+  "date": "1948-02-04",
+  "year": 1948,
+  "title": "Ceylon (Sri Lanka) becomes independent",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Ceylon became a self-governing dominion on 4 February 1948 under the Ceylon Independence Act 1947, with D. S. Senanayake as first Prime Minister. It became the Republic of Sri Lanka in 1972.",
+  "facts": [
+   "Independence on 4 February 1948 as a dominion within the Commonwealth.",
+   "Soulbury Commission (1944-45) laid the constitutional basis.",
+   "Ceylon Citizenship Act of November 1948 left many Indian-origin Tamils stateless.",
+   "Sirimavo-Shastri Pact (1964) and Sirimavo-Indira Pact (1974) addressed their status.",
+   "Indo-Sri Lanka Accord signed 29 July 1987; 13th Amendment created provincial councils."
+  ],
+  "present": "India-Sri Lanka ties after the 2022 economic crisis involve debt restructuring, fishermen disputes and Chinese presence.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India and neighbours: Sri Lanka",
+    "Decolonisation in Asia"
+   ],
+   "psir": [
+    "India's foreign policy: neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "India's role in the Sri Lanka crisis",
+    "kind": "thematic",
+    "note": "Neighbourhood first"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Domestic factors in India-Sri Lanka policy",
+    "kind": "thematic",
+    "note": "Tamil Nadu factor"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "China's influence in Sri Lanka and strains",
+    "kind": "thematic",
+    "note": "Contemporary strains"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Ceylon independent 4 Feb 1948.",
+    "Republic in 1972, renamed Sri Lanka.",
+    "13th Amendment to Sri Lankan Constitution (1987) devolved power."
+   ],
+   "traps": [
+    "Dominion status 1948 is not the republic (1972).",
+    "Indo-Lanka Accord 1987 differs from Sirimavo-Shastri Pact 1964."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peaceful transfer of power versus Indian partition.",
+    "Ethnic politics and Tamil question.",
+    "Great-power competition in the Indian Ocean."
+   ],
+   "way": [
+    "Support full devolution under the 13th Amendment.",
+    "Deepen economic and energy links with Sri Lanka."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Sri Lanka became a republic in",
+    "opts": [
+     "1948",
+     "1956",
+     "1972",
+     "1987"
+    ],
+    "ans": "C",
+    "exp": "Republic of Sri Lanka in 1972."
+   },
+   {
+    "q": "Which pact addressed status of Indian-origin Tamils in Sri Lanka?",
+    "opts": [
+     "Tashkent",
+     "Sirimavo-Shastri",
+     "Simla",
+     "Panchsheel"
+    ],
+    "ans": "B",
+    "exp": "1964 pact."
+   }
+  ],
+  "angles": [
+   "Assess the trajectory of India-Sri Lanka relations since 1948.",
+   "How has the Tamil question shaped India's Sri Lanka policy?"
+  ],
+  "examples": [
+   "Katchatheevu agreement 1974.",
+   "India's USD 4 billion assistance in 2022."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA India-Sri Lanka brief",
+    "u": "https://www.mea.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0221-communist-manifesto-1848",
+  "date": "1848-02-21",
+  "year": 1848,
+  "title": "Communist Manifesto and the February Revolution in France",
+  "cat": "History",
+  "age": 180,
+  "label": "180th anniversary",
+  "bg": "Marx and Engels' Manifesto of the Communist Party was published in London in February 1848 for the Communist League. In France the February Revolution (22-24 Feb 1848) overthrew Louis-Philippe and founded the Second Republic, starting the 1848 revolutions across Europe.",
+  "facts": [
+   "Manifesto published in German in London in February 1848; commonly dated 21 February.",
+   "February Revolution toppled the July Monarchy on 24 February 1848.",
+   "Revolutions of 1848 spread to Germany, Austria, Hungary and Italy.",
+   "Louis Napoleon was elected President of the Second Republic in December 1848.",
+   "Opening line: 'A spectre is haunting Europe'; it ends with 'Workers of all countries, unite'."
+  ],
+  "present": "Debates on inequality, labour and capitalism recur in Indian PSIR and Essay themes.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Revolutions of 1848",
+    "Marxism"
+   ],
+   "psir": [
+    "Political theory: Marxism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Marx on human essence and alienation",
+    "kind": "thematic",
+    "note": "Marx"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR1",
+    "theme": "Contemporary relevance of Marxism",
+    "kind": "thematic",
+    "note": "Relevance"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "Marx's concept of class",
+    "kind": "thematic",
+    "note": "Class"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Marxism as political theory of action",
+    "kind": "thematic",
+    "note": "Praxis"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Manifesto authors: Karl Marx and Friedrich Engels.",
+    "Das Kapital vol. 1 published 1867.",
+    "1848 is called the 'Springtime of Peoples'."
+   ],
+   "traps": [
+    "Manifesto (1848) predates Das Kapital (1867).",
+    "1848 revolutions largely failed in the short run."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Class struggle and historical materialism.",
+    "Nationalism and liberalism in 1848.",
+    "Critique: economic determinism."
+   ],
+   "way": [
+    "Read Marx alongside Gramsci and Ambedkar for India.",
+    "Balance market and welfare."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Communist Manifesto was written by",
+    "opts": [
+     "Lenin and Trotsky",
+     "Marx and Engels",
+     "Mao and Zhou",
+     "Proudhon and Bakunin"
+    ],
+    "ans": "B",
+    "exp": "Marx and Engels."
+   },
+   {
+    "q": "The February Revolution of 1848 occurred in",
+    "opts": [
+     "Germany",
+     "France",
+     "Italy",
+     "Austria"
+    ],
+    "ans": "B",
+    "exp": "France."
+   }
+  ],
+  "angles": [
+   "Marx's relevance in a world of rising inequality.",
+   "Why did the 1848 revolutions fail yet matter?"
+  ],
+  "examples": [
+   "Piketty's data on wealth concentration.",
+   "Ambedkar's engagement with Marx in 'Buddha or Karl Marx'."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Revolutions of 1848",
+    "u": "https://www.britannica.com/event/Revolutions-of-1848"
+   }
+  ]
+ },
+ {
+  "id": "0206-franco-american-alliance-1778",
+  "date": "1778-02-06",
+  "year": 1778,
+  "title": "Franco-American Treaty of Alliance",
+  "cat": "History",
+  "age": 250,
+  "label": "250th anniversary",
+  "bg": "After the British defeat at Saratoga (October 1777), France signed a Treaty of Amity and Commerce and a Treaty of Alliance with the United States on 6 February 1778, bringing France into the war and internationalising the American Revolution.",
+  "facts": [
+   "Signed in Paris on 6 February 1778; Benjamin Franklin led the American commission.",
+   "France recognised American independence and committed no separate peace.",
+   "Spain (1779) and the Netherlands (1780) later joined against Britain.",
+   "Treaty of Paris (1783) ended the war.",
+   "French intervention also affected British resources in India (Second Anglo-Mysore War, 1780-84)."
+  ],
+  "present": "Shows how great-power rivalry shapes anti-colonial movements.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "American Revolution"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "American Revolution as an economic revolt against mercantilism",
+    "kind": "thematic",
+    "note": "Causes of the Revolution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Alliance signed 6 Feb 1778.",
+    "Saratoga was the turning point.",
+    "Treaty of Paris 1783."
+   ],
+   "traps": [
+    "Declaration of Independence (1776) preceded the alliance.",
+    "Treaty of Paris 1783 is not the Treaty of Paris 1763."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of foreign aid in revolutions.",
+    "Mercantilism and taxation without representation.",
+    "Impact on Indian theatre."
+   ],
+   "way": [
+    "Compare with later anti-colonial struggles.",
+    "Lessons on diplomacy for weaker actors."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which battle led France to ally with the American colonies?",
+    "opts": [
+     "Bunker Hill",
+     "Saratoga",
+     "Yorktown",
+     "Trenton"
+    ],
+    "ans": "B",
+    "exp": "Saratoga, 1777."
+   },
+   {
+    "q": "Who negotiated the Franco-American alliance?",
+    "opts": [
+     "Jefferson",
+     "Franklin",
+     "Hamilton",
+     "Adams"
+    ],
+    "ans": "B",
+    "exp": "Franklin in Paris."
+   }
+  ],
+  "angles": [
+   "Assess the global dimension of the American Revolution."
+  ],
+  "examples": [
+   "Lafayette and Rochambeau.",
+   "Battle of Yorktown with French fleet."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "US State Department: Treaty of Alliance",
+    "u": "https://history.state.gov/milestones/1776-1783/french-alliance"
+   }
+  ]
+ }
+]

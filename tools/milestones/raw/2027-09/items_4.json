@@ -1,30 +1,450 @@
 [
-{"id":"0928-pfi-ban","date":"2022-09-28","year":2022,"title":"Ban on Popular Front of India under UAPA (five-year term ends)","cat":"Security","age":5,"label":"5th anniversary; ban term lapses",
-"bg":"The Centre declared the PFI and eight associates unlawful associations under UAPA by a notification of 27-28 September 2022 for five years. The term ends in late September 2027 unless the Centre renews or re-notifies.",
-"facts":["Notification on the night of 27 September 2022 (reported 28 September); five years under Section 3 UAPA.","Associates included Rehab India Foundation and Campus Front of India; eight in all.","The UAPA Tribunal headed by Justice Dinesh Kumar Sharma confirmed the ban on 21 March 2023.","Delhi High Court on 13 October 2025 held PFI's challenge to the tribunal order maintainable and issued notice.","Ban recommended by UP, Karnataka and Gujarat governments per MHA."],
-"present":"The five-year period lapses around 27-28 September 2027; the Centre must decide on renewal and a fresh tribunal confirmation; the pending High Court challenge may also be decided.",
-"link":{"papers":["GS3","GS2"],"micro":["Internal security","UAPA","Banning of organisations and civil liberties"],"psir":[]},
-"pyq":[{"y":2019,"paper":"GS3","theme":"Amendments to UAPA and NIA Act: analyse the changes","kind":"thematic","note":"UAPA provisions and safeguards."},{"y":2025,"paper":"GS3","theme":"Terrorism manifestations and state's counter measures","kind":"thematic","note":"Organisational bans."}],
-"pre":{"facts":["Section 3 UAPA declares an association unlawful.","Tribunal headed by a High Court judge must confirm within six months.","Banned in 2001: SIMI under UAPA.","Article 19(4) permits restrictions on association."],"traps":["Ban is under UAPA, not POTA.","Ban is time-limited; it is not permanent."]},
-"mains":{"dims":["Security versus freedom of association.","Judicial review through tribunal.","Radicalisation and de-radicalisation."],"way":["Evidence-based bans with periodic review.","Community outreach and counter-radicalisation."]},
-"mcq":[{"q":"An association is declared unlawful under which UAPA section?","opts":["Section 3","Section 10","Section 43D","Section 15"],"ans":"A","exp":"Section 3 empowers declaration, confirmed by the Tribunal."},{"q":"The UAPA Tribunal is headed by:","opts":["Supreme Court judge","High Court judge","District judge","Retired CJI"],"ans":"B","exp":"A sitting High Court judge."}],
-"angles":["Banning organisations: due process and security (GS3)."],
-"examples":["SIMI ban 2001 and renewals.","Tribunal confirmation 2023."],
-"data":[{"type":"judgment","title":"UAPA Tribunal order on PFI","body":"Justice Dinesh Kumar Sharma, 21 March 2023: confirmed the notification declaring PFI and affiliates unlawful for five years.","src":"https://www.barandbench.com/news/litigation/uapa-tribunal-headed-justice-dinesh-kumar-sharma-upholds-central-government-decision-ban-pfi"}],
-"src":[{"t":"ThePrint: Centre bans PFI","u":"https://theprint.in/india/centre-bans-popular-front-of-india-its-affiliates-for-terror-links/1145904"},{"t":"Bar and Bench: tribunal upholds ban","u":"https://www.barandbench.com/news/litigation/uapa-tribunal-headed-justice-dinesh-kumar-sharma-upholds-central-government-decision-ban-pfi"}]},
-
-{"id":"0928-bhagat-singh","date":"1907-09-28","year":1907,"title":"Birth of Bhagat Singh","cat":"Personality","age":120,"label":"120th birth anniversary",
-"bg":"Bhagat Singh, revolutionary and socialist thinker of the Hindustan Socialist Republican Association, was born on 28 September 1907 (commonly cited; some sources say 27 September) in Banga, Lyallpur district, now Pakistan. He was hanged on 23 March 1931.",
-"facts":["Born 28 September 1907 per common record; birthplace Banga, Lyallpur.","Founded Naujawan Bharat Sabha (1926) and joined HSRA, 1928.","Killed J. P. Saunders in December 1928 to avenge Lala Lajpat Rai.","Threw bombs in the Central Legislative Assembly on 8 April 1929, protesting Public Safety and Trade Disputes bills.","Hanged with Sukhdev and Rajguru on 23 March 1931 (Lahore)."],
-"present":"28 September is observed as Shaheed Bhagat Singh Jayanti; Chandigarh airport is named after him; historiography debates his socialist ideas.",
-"link":{"papers":["GS1","ESSAY","PSIR1","PRELIMS"],"micro":["Revolutionary nationalism","Freedom struggle phases"],"psir":["Indian national movement: revolutionary stream"]},
-"pyq":[{"y":2020,"paper":"PSIR1","theme":"Role of militant and revolutionary movements in Indian national movement","kind":"thematic","note":"HSRA and Bhagat Singh central."},{"y":1996,"paper":"PRE","theme":"Anarchical and Revolutionary Crime Act 1919 (Rowlatt)","kind":"thematic","note":"Colonial repression context."}],
-"pre":{"facts":["HSRA formed in 1928 at Feroz Shah Kotla.","Slogan Inquilab Zindabad.","Assembly bomb 8 April 1929.","Lahore Conspiracy Case."],"traps":["Hanging date 23 March 1931.","The Assembly bombs were not intended to kill."]},
-"mains":{"dims":["Ideological shift from terrorism to socialism.","Relation with Gandhi's non-violence.","Memory and politics."],"way":["Teach full intellectual legacy.","Avoid selective appropriation."]},
-"mcq":[{"q":"Bhagat Singh and Batukeshwar Dutt threw bombs in the Central Legislative Assembly in:","opts":["1928","1929","1930","1931"],"ans":"B","exp":"8 April 1929."},{"q":"HSRA was formed in:","opts":["1924","1928","1930","1931"],"ans":"B","exp":"At Feroz Shah Kotla, Delhi."}],
-"angles":["Revolutionary stream and ideology (GS1/PSIR1)."],
-"examples":["Why I Am an Atheist (1930).","Naujawan Bharat Sabha."],
-"data":[],
-"unverified":true,
-"src":[{"t":"PM India tributes on Bhagat Singh birth anniversary","u":"https://www.narendramodi.in/pm-bows-to-shaheed-bhagat-singh-on-his-birth-anniversary-28-09-2016-532301"}]}
+ {
+  "id": "0928-pfi-ban",
+  "date": "2022-09-28",
+  "year": 2022,
+  "title": "Ban on Popular Front of India under UAPA (five-year term ends)",
+  "cat": "Security",
+  "age": 5,
+  "label": "5th anniversary; ban term lapses",
+  "bg": "The Centre declared the PFI and eight associates unlawful associations under UAPA by a notification of 27-28 September 2022 for five years. The term ends in late September 2027 unless the Centre renews or re-notifies.",
+  "facts": [
+   "Ban notification on 27-28 September 2022 (Wikipedia gives 28 September); five years under Section 3 UAPA.",
+   "Associates included Rehab India Foundation and Campus Front of India; eight in all.",
+   "The UAPA Tribunal headed by Justice Dinesh Kumar Sharma confirmed the ban on 21 March 2023.",
+   "Delhi High Court on 13 October 2025 held PFI's challenge to the tribunal order maintainable and issued notice.",
+   "Ban recommended by several states (UP, Karnataka, Gujarat reported; from memory)."
+  ],
+  "present": "The five-year period lapses around 27-28 September 2027; whether the Centre re-notifies is not announced (anticipated, not certain); the Delhi High Court challenge remains pending.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Internal security",
+    "UAPA",
+    "Banning of organisations and civil liberties"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Amendments to UAPA and NIA Act: analyse the changes",
+    "kind": "thematic",
+    "note": "UAPA provisions and safeguards."
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Terrorism manifestations and state's counter measures",
+    "kind": "thematic",
+    "note": "Organisational bans."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Section 3 UAPA declares an association unlawful.",
+    "Tribunal headed by a High Court judge must confirm within six months.",
+    "Banned in 2001: SIMI under UAPA.",
+    "Article 19(4) permits restrictions on association."
+   ],
+   "traps": [
+    "Ban is under UAPA, not POTA.",
+    "Ban is time-limited; it is not permanent."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Security versus freedom of association.",
+    "Judicial review through tribunal.",
+    "Radicalisation and de-radicalisation."
+   ],
+   "way": [
+    "Evidence-based bans with periodic review.",
+    "Community outreach and counter-radicalisation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "An association is declared unlawful under which UAPA section?",
+    "opts": [
+     "Section 3",
+     "Section 10",
+     "Section 43D",
+     "Section 15"
+    ],
+    "ans": "A",
+    "exp": "Section 3 empowers declaration, confirmed by the Tribunal."
+   },
+   {
+    "q": "The UAPA Tribunal is headed by:",
+    "opts": [
+     "Supreme Court judge",
+     "High Court judge",
+     "District judge",
+     "Retired CJI"
+    ],
+    "ans": "B",
+    "exp": "A sitting High Court judge."
+   }
+  ],
+  "angles": [
+   "Banning organisations: due process and security (GS3)."
+  ],
+  "examples": [
+   "SIMI ban 2001 and renewals.",
+   "Tribunal confirmation 2023."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "UAPA Tribunal order on PFI",
+    "body": "Justice Dinesh Kumar Sharma, 21 March 2023: confirmed the notification declaring PFI and affiliates unlawful for five years.",
+    "src": "https://www.barandbench.com/news/litigation/uapa-tribunal-headed-justice-dinesh-kumar-sharma-upholds-central-government-decision-ban-pfi"
+   }
+  ],
+  "src": [
+   {
+    "t": "ThePrint: Centre bans PFI",
+    "u": "https://theprint.in/india/centre-bans-popular-front-of-india-its-affiliates-for-terror-links/1145904"
+   },
+   {
+    "t": "Bar and Bench: tribunal upholds ban",
+    "u": "https://www.barandbench.com/news/litigation/uapa-tribunal-headed-justice-dinesh-kumar-sharma-upholds-central-government-decision-ban-pfi"
+   }
+  ]
+ },
+ {
+  "id": "0928-bhagat-singh",
+  "date": "1907-09-28",
+  "year": 1907,
+  "title": "Birth of Bhagat Singh",
+  "cat": "Personality",
+  "age": 120,
+  "label": "120th birth anniversary",
+  "bg": "Bhagat Singh, revolutionary and socialist thinker of the Hindustan Socialist Republican Association, was born on 28 September 1907 (commonly cited; some sources say 27 September) in Banga, Lyallpur district, now Pakistan. He was hanged on 23 March 1931.",
+  "facts": [
+   "Born 28 September 1907 per Indian government observance; Wikipedia gives 27 September 1907; birthplace Banga, Lyallpur.",
+   "Naujawan Bharat Sabha (1926, from memory); the Hindustan Republican Association was renamed HSRA in 1928.",
+   "Killed J. P. Saunders in December 1928 to avenge Lala Lajpat Rai.",
+   "Threw bombs in the Central Legislative Assembly on 8 April 1929, protesting Public Safety and Trade Disputes bills.",
+   "Hanged with Sukhdev and Rajguru on 23 March 1931 (Lahore)."
+  ],
+  "present": "28 September is observed as Shaheed Bhagat Singh Jayanti; Chandigarh airport is named after him; historiography debates his socialist ideas.",
+  "link": {
+   "papers": [
+    "GS1",
+    "ESSAY",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Revolutionary nationalism",
+    "Freedom struggle phases"
+   ],
+   "psir": [
+    "Indian national movement: revolutionary stream"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "Role of militant and revolutionary movements in Indian national movement",
+    "kind": "thematic",
+    "note": "HSRA and Bhagat Singh central."
+   },
+   {
+    "y": 1996,
+    "paper": "PRE",
+    "theme": "Anarchical and Revolutionary Crime Act 1919 popularly known as the Rowlatt Act",
+    "kind": "thematic",
+    "note": "Colonial repression the revolutionaries opposed."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "HSRA formed in 1928 at Feroz Shah Kotla.",
+    "Slogan Inquilab Zindabad.",
+    "Assembly bomb 8 April 1929.",
+    "Lahore Conspiracy Case."
+   ],
+   "traps": [
+    "Hanging date 23 March 1931.",
+    "The Assembly bombs were not intended to kill."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ideological shift from terrorism to socialism.",
+    "Relation with Gandhi's non-violence.",
+    "Memory and politics."
+   ],
+   "way": [
+    "Teach full intellectual legacy.",
+    "Avoid selective appropriation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Bhagat Singh and Batukeshwar Dutt threw bombs in the Central Legislative Assembly in:",
+    "opts": [
+     "1928",
+     "1929",
+     "1930",
+     "1931"
+    ],
+    "ans": "B",
+    "exp": "8 April 1929."
+   },
+   {
+    "q": "HSRA was formed in:",
+    "opts": [
+     "1924",
+     "1928",
+     "1930",
+     "1931"
+    ],
+    "ans": "B",
+    "exp": "At Feroz Shah Kotla, Delhi."
+   }
+  ],
+  "angles": [
+   "Revolutionary stream and ideology (GS1/PSIR1)."
+  ],
+  "examples": [
+   "Why I Am an Atheist (1930).",
+   "Naujawan Bharat Sabha."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PM India tributes on Bhagat Singh birth anniversary",
+    "u": "https://www.narendramodi.in/pm-bows-to-shaheed-bhagat-singh-on-his-birth-anniversary-28-09-2016-532301"
+   },
+   {
+    "t": "Bhagat Singh (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Bhagat_Singh"
+   }
+  ]
+ },
+ {
+  "id": "0926-saffron-revolution",
+  "date": "2007-09-26",
+  "year": 2007,
+  "title": "Myanmar Saffron Revolution crackdown",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "After a fuel-subsidy removal on 15 August 2007 raised fuel prices sharply, protests in Myanmar grew into monk-led marches in September. The junta imposed curfews and cracked down on 26-27 September 2007.",
+  "facts": [
+   "Fuel price rise on 15 August 2007 (66 to 100 percent per Wikipedia) triggered protests from 19 August.",
+   "Monks' demonstrations began 18 September; 30,000 to 100,000 marched in Yangon on 24 September.",
+   "Curfews from 26 September; troops attacked protesters at Shwedagon Pagoda; monasteries raided on 27 September.",
+   "Death toll estimates range 13 to 31; the junta claimed 10.",
+   "UN Security Council issued a statement on 11 October 2007 backing envoy Ibrahim Gambari's mission."
+  ],
+  "present": "Myanmar's post-2021 coup crisis and India's Myanmar border policy (Free Movement Regime scrapped 2024) make the junta-democracy question central to Act East.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and neighbourhood: Myanmar",
+    "Democratisation and military rule"
+   ],
+   "psir": [
+    "India's foreign policy",
+    "Comparative politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Regime change and political crisis in Myanmar and regional security",
+    "kind": "thematic",
+    "note": "Myanmar's military rule and its regional effects."
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Ethnic conflicts and cross-border migration along India-Myanmar and India-Bangladesh borders",
+    "kind": "thematic",
+    "note": "Myanmar instability spills across the border."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Myanmar's earlier 1988 uprising was also crushed; the 2007 protests are called the Saffron Revolution.",
+    "India shares a land border with Myanmar in Arunachal, Nagaland, Manipur and Mizoram.",
+    "Kaladan project links Kolkata and Sittwe to Mizoram."
+   ],
+   "traps": [
+    "The 2021 coup is separate from the 2007 crackdown.",
+    "Saffron refers to the monks' robes, not a party."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Authoritarian resilience and sanctions versus engagement",
+    "India's balance between democracy and strategic interests (China, insurgents, energy)",
+    "Role of the UN envoy and ASEAN non-interference"
+   ],
+   "way": [
+    "Calibrated engagement with civil society and humanitarian access",
+    "Border management with refugee protocol and connectivity safeguards"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2007 monk-led protests in Myanmar were triggered mainly by:",
+    "opts": [
+     "Presidential election fraud",
+     "Removal of fuel subsidies",
+     "A military coup",
+     "A Rohingya citizenship law"
+    ],
+    "ans": "B",
+    "exp": "The fuel-subsidy removal on 15 August 2007 raised prices and triggered protests."
+   },
+   {
+    "q": "Which UN envoy visited Myanmar after the 2007 crackdown?",
+    "opts": [
+     "Kofi Annan",
+     "Ibrahim Gambari",
+     "Ban Ki-moon",
+     "Lakhdar Brahimi"
+    ],
+    "ans": "B",
+    "exp": "Ibrahim Gambari was the UN special envoy who met Aung San Suu Kyi in September-October 2007."
+   }
+  ],
+  "angles": [
+   "Evaluate India's policy of engagement with the Myanmar military since 2007."
+  ],
+  "examples": [
+   "Kaladan Multimodal Project.",
+   "India-Myanmar Free Movement Regime scrapped 2024."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2007 Burmese anti-government protests (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/2007_Burmese_anti-government_protests"
+   }
+  ]
+ },
+ {
+  "id": "0917-pyongyang-declaration",
+  "date": "2002-09-17",
+  "year": 2002,
+  "title": "Japan-DPRK Pyongyang Declaration",
+  "cat": "IR",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "On 17 September 2002 Japanese PM Junichiro Koizumi and Kim Jong-il signed the Pyongyang Declaration after a summit, agreeing to resume normalisation talks. Kim acknowledged abductions of Japanese citizens, a key legacy issue.",
+  "facts": [
+   "Signed 17 September 2002 at Pyongyang by Koizumi and Kim Jong-il (MOFA Japan).",
+   "Sides agreed to restart normalisation talks; Japan expressed remorse for colonial rule (1910-45).",
+   "North Korea extended its missile-launch moratorium beyond 2003.",
+   "Kim acknowledged the abductions and apologised; five abductees returned in October 2002.",
+   "Normalisation never happened; the nuclear issue and abductions stalled it, and Japan imposed sanctions after 2006 missile launches."
+  ],
+  "present": "Japan-North Korea relations remain frozen; abductions and North Korea's nuclear and missile programme are central to Indo-Pacific security and Quad statements.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Korean peninsula",
+    "Japan and Indo-Pacific"
+   ],
+   "psir": [
+    "IR: nuclear proliferation",
+    "India-Japan relations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Trump-Kim Singapore Summit and denuclearisation of the Korean Peninsula",
+    "kind": "thematic",
+    "note": "Korean peninsula diplomacy."
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "North Korean missile and nuclear threat and American hegemony in the region",
+    "kind": "thematic",
+    "note": "North Korea as a regional security driver."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Pyongyang Declaration: Koizumi and Kim Jong-il, 2002.",
+    "Six-Party Talks began in 2003 (from memory).",
+    "Abduction issue is Japan's core bilateral grievance."
+   ],
+   "traps": [
+    "The Singapore summit (2018) was US-DPRK, not Japan-DPRK.",
+    "The declaration did not lead to diplomatic relations."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Abductions versus denuclearisation sequencing",
+    "Japan's normalisation and reparations offer",
+    "Role of China, US and South Korea"
+   ],
+   "way": [
+    "Multilateral talks with abduction issue integrated",
+    "Sanctions with humanitarian channels"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Pyongyang Declaration of 2002 was signed between:",
+    "opts": [
+     "US and North Korea",
+     "Japan and North Korea",
+     "South Korea and North Korea",
+     "China and Japan"
+    ],
+    "ans": "B",
+    "exp": "Koizumi and Kim Jong-il signed it on 17 September 2002."
+   },
+   {
+    "q": "Which issue did Kim Jong-il acknowledge at the 2002 summit?",
+    "opts": [
+     "Nuclear tests",
+     "Abductions of Japanese citizens",
+     "Border dispute",
+     "Fishing rights"
+    ],
+    "ans": "B",
+    "exp": "He acknowledged and apologised for abductions."
+   }
+  ],
+  "angles": [
+   "Why has normalisation between Japan and North Korea failed since 2002?"
+  ],
+  "examples": [
+   "Six-Party Talks.",
+   "Quad statements on North Korea denuclearisation (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MOFA Japan: Japan-DPRK Pyongyang Declaration",
+    "u": "https://www.mofa.go.jp/region/asia-paci/n_korea/pmv0209/pyongyang.html"
+   }
+  ]
+ }
 ]

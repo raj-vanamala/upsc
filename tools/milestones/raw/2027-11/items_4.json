@@ -1,0 +1,436 @@
+[
+ {
+  "id": "1127-g20-manchester-2027",
+  "date": "2027-11-27",
+  "year": 2027,
+  "title": "G20 Leaders' Summit, Manchester (scheduled)",
+  "cat": "IR",
+  "age": 0,
+  "label": "Scheduled event",
+  "bg": "The UK takes the G20 presidency for 2027 after the US-hosted Miami summit (14-15 December 2026) and will host the 22nd Leaders' Summit in Manchester. Dates may change; treat as scheduled, not certain.",
+  "facts": [
+   "UK government announced on 23 September 2026 that the Leaders' Summit will be on 27-28 November 2027 at Manchester Central.",
+   "The presidency passed to the UK at the close of the Miami summit on 15 December 2026.",
+   "Reported rotation: UK (2027), South Korea (2028), Mexico (2029), Saudi Arabia (2030).",
+   "Priorities named so far: global economic stability and growth; the PM has reportedly called for an AI focus (press reports).",
+   "India held the G20 presidency in 2023 (New Delhi Summit, 9-10 September 2023; African Union admitted)."
+  ],
+  "present": "Scheduled event: India will use the summit for trade, tariffs, debt and technology positioning; outcomes are unknown until the summit happens.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Global groupings",
+    "India and multilateral forums"
+   ],
+   "psir": [
+    "IR: global governance"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "Prelims",
+    "theme": "G-20 originally finance ministers' platform; DPI as India's priority",
+    "kind": "direct",
+    "note": "G20 basics tested."
+   },
+   {
+    "y": 2022,
+    "paper": "Prelims",
+    "theme": "G20 Common Framework for debt treatment",
+    "kind": "thematic",
+    "note": "G20 debt architecture."
+   },
+   {
+    "y": 2020,
+    "paper": "Prelims",
+    "theme": "Countries that are all G20 members",
+    "kind": "direct",
+    "note": "Membership."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "G20 has 19 countries plus the EU and, since 2023, the African Union.",
+    "Presidency rotates annually; India held it in 2023.",
+    "Summit date: 27-28 November 2027, Manchester (scheduled)."
+   ],
+   "traps": [
+    "Presidency passes at summit end, not at calendar year end.",
+    "G20 has no permanent secretariat; troika system is used."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Reform of global governance and the Global South voice.",
+    "Debt restructuring and Common Framework.",
+    "Trade tensions and WTO.",
+    "AI governance."
+   ],
+   "way": [
+    "Build coalitions on debt and climate finance.",
+    "Keep DPI and Global South agenda alive beyond the Indian presidency."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which country is scheduled to host the G20 Leaders' Summit in November 2027?",
+    "opts": [
+     "South Korea",
+     "United Kingdom",
+     "Mexico",
+     "Saudi Arabia"
+    ],
+    "ans": "B",
+    "exp": "UK presidency 2027, Manchester (scheduled 27-28 Nov 2027)."
+   },
+   {
+    "q": "Which regional organisation became a permanent G20 member in 2023?",
+    "opts": [
+     "ASEAN",
+     "African Union",
+     "SAARC",
+     "BRICS"
+    ],
+    "ans": "B",
+    "exp": "AU admitted at the New Delhi Summit."
+   }
+  ],
+  "angles": [
+   "How does India project Global South priorities in a G20 led by a developed-country host?"
+  ],
+  "examples": [
+   "India's 2023 presidency: New Delhi Leaders' Declaration, AU admission."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UK government announcement",
+    "u": "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit"
+   }
+  ]
+ },
+ {
+  "id": "1108-unsc-1441",
+  "date": "2002-11-08",
+  "year": 2002,
+  "title": "UNSC Resolution 1441 on Iraq",
+  "cat": "IR",
+  "age": 25,
+  "label": "Silver (25)",
+  "bg": "Resolution 1441 gave Iraq a 'final opportunity' to comply with disarmament obligations and found it in material breach of Resolution 687; it set up tougher UNMOVIC/IAEA inspections.",
+  "facts": [
+   "Adopted unanimously, 15-0, on 8 November 2002.",
+   "Found Iraq in material breach of the ceasefire terms of Resolution 687.",
+   "Gave Iraq a final opportunity to comply; required cooperation with UNMOVIC and IAEA.",
+   "The text never explicitly authorised war; the US and UK later cited it, France/Russia disputed this.",
+   "The US-led invasion began in March 2003 without a further explicit UNSC authorisation (from memory)."
+  ],
+  "present": "Debates on unilateral force, UNSC legitimacy and veto politics recur in later crises (Ukraine, Gaza).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN Security Council",
+    "Use of force"
+   ],
+   "psir": [
+    "IR: UN and global governance"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Significance and urgency of UNSC reforms",
+    "kind": "thematic",
+    "note": "Legitimacy debate after Iraq."
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "UN reform unresolved amid East-West confrontation",
+    "kind": "thematic",
+    "note": "UNSC paralysis."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Resolution 1441: 8 Nov 2002, 15-0.",
+    "Builds on Resolution 687 (1991 ceasefire).",
+    "UNMOVIC replaced UNSCOM."
+   ],
+   "traps": [
+    "1441 did not use the words authorising 'all necessary means'.",
+    "It was adopted unanimously, not by a split vote."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legality of pre-emptive force.",
+    "Role of veto powers.",
+    "Credibility of intelligence.",
+    "Impact on India's position on sovereignty."
+   ],
+   "way": [
+    "Strengthen UNSC accountability and reform.",
+    "Insist on explicit authorisation for force."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNSC Resolution 1441 (2002) concerned:",
+    "opts": [
+     "Iran",
+     "Iraq",
+     "Libya",
+     "Syria"
+    ],
+    "ans": "B",
+    "exp": "Iraq disarmament; final opportunity."
+   },
+   {
+    "q": "Resolution 1441 was adopted by:",
+    "opts": [
+     "13-2",
+     "14-1",
+     "15-0",
+     "12-3"
+    ],
+    "ans": "C",
+    "exp": "Unanimous."
+   }
+  ],
+  "angles": [
+   "Does 1441 show the limits of UNSC legitimacy in authorising force?"
+  ],
+  "examples": [
+   "Iraq 2003 as a case of contested authorisation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: UNSC Resolution 1441",
+    "u": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1441"
+   }
+  ]
+ },
+ {
+  "id": "1108-xi-18th-party-congress",
+  "date": "2012-11-08",
+  "year": 2012,
+  "title": "18th CPC Congress and Xi Jinping's rise",
+  "cat": "IR",
+  "age": 15,
+  "label": "15 years",
+  "bg": "The 18th National Congress of the Chinese Communist Party ran 8-14 November 2012 in Beijing; Xi Jinping succeeded Hu Jintao as General Secretary (Standing Committee formed 15 November 2012).",
+  "facts": [
+   "Congress held 8-14 November 2012 at the Great Hall of the People, Beijing.",
+   "Hu Jintao gave up the General Secretary post; Xi took over.",
+   "Politburo Standing Committee was cut from nine to seven members.",
+   "Xi's 'Chinese Dream' became the leading slogan afterward (from memory).",
+   "Term limit on the presidency was removed in 2018 (from memory)."
+  ],
+  "present": "Xi's long tenure shapes India-China talks (SR talks round 25 held in Beijing on 25 August 2026).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-China relations",
+    "China's political system"
+   ],
+   "psir": [
+    "Comparative politics: China"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Consequences of Trump's America First and Xi's Chinese Dream",
+    "kind": "thematic",
+    "note": "Xi's ideology."
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "Chinese influence across South Asia and India's challenge",
+    "kind": "thematic",
+    "note": "China's external policy."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "18th Congress: 8-14 Nov 2012.",
+    "Standing Committee reduced from 9 to 7.",
+    "General Secretary heads the CPC."
+   ],
+   "traps": [
+    "The Party Congress is held every five years.",
+    "General Secretary, President and CMC chair are separate posts held by Xi."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Centralisation of power.",
+    "Foreign policy assertiveness.",
+    "Implications for India.",
+    "Comparative party-state model."
+   ],
+   "way": [
+    "Calibrated engagement and deterrence.",
+    "Use SR mechanism for border management."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 18th CPC Congress was held in:",
+    "opts": [
+     "2007",
+     "2012",
+     "2017",
+     "2022"
+    ],
+    "ans": "B",
+    "exp": "8-14 Nov 2012."
+   },
+   {
+    "q": "The Politburo Standing Committee was reduced after the 18th Congress to:",
+    "opts": [
+     "Five",
+     "Seven",
+     "Nine",
+     "Eleven"
+    ],
+    "ans": "B",
+    "exp": "From nine to seven."
+   }
+  ],
+  "angles": [
+   "How has Xi-era centralisation changed China's foreign policy?"
+  ],
+  "examples": [
+   "BRI launched after 2013 (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 18th CPC Congress",
+    "u": "https://en.wikipedia.org/wiki/18th_National_Congress_of_the_Chinese_Communist_Party"
+   }
+  ]
+ },
+ {
+  "id": "1104-bangladesh-constitution-1972",
+  "date": "1972-11-04",
+  "year": 1972,
+  "title": "Bangladesh's Constitution adopted",
+  "cat": "Polity",
+  "age": 55,
+  "label": "55 years",
+  "bg": "The Constituent Assembly of Bangladesh adopted the Constitution on 4 November 1972; it came into effect on 16 December 1972, the first anniversary of Victory Day.",
+  "facts": [
+   "Adopted by the Constituent Assembly on 4 November 1972.",
+   "Came into effect on 16 December 1972.",
+   "Original fundamental principles: nationalism, socialism, democracy and secularism.",
+   "The 1975 amendment introduced a one-party state and presidential government.",
+   "The 15th Amendment (2011) abolished the caretaker government system."
+  ],
+  "present": "Post-2024 political transition and constitutional reform debates make this history relevant to India-Bangladesh ties (from memory; check current status).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India's neighbourhood",
+    "Bangladesh politics"
+   ],
+   "psir": [
+    "IR: India's neighbours"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Compulsions behind India's decisive role in the emergence of Bangladesh",
+    "kind": "thematic",
+    "note": "Liberation background."
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "China's footprint in Bangladesh weakens India's leverage",
+    "kind": "thematic",
+    "note": "Present-day Bangladesh politics."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Adopted 4 Nov 1972; effective 16 Dec 1972.",
+    "Four state principles in original text.",
+    "Caretaker system abolished by 15th Amendment (2011)."
+   ],
+   "traps": [
+    "Adoption date differs from commencement date.",
+    "The caretaker system was introduced in 1996 and scrapped in 2011 (from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Secularism versus Islamic identity.",
+    "Presidential versus parliamentary swings.",
+    "Implications for India's border and minority concerns."
+   ],
+   "way": [
+    "Engage all political forces.",
+    "Protect people-to-people ties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Bangladesh's Constitution came into effect on:",
+    "opts": [
+     "26 March 1971",
+     "4 November 1972",
+     "16 December 1972",
+     "15 August 1975"
+    ],
+    "ans": "C",
+    "exp": "Adopted 4 Nov, effective 16 Dec 1972."
+   },
+   {
+    "q": "Which was NOT an original state principle?",
+    "opts": [
+     "Nationalism",
+     "Socialism",
+     "Federalism",
+     "Secularism"
+    ],
+    "ans": "C",
+    "exp": "Four: nationalism, socialism, democracy, secularism."
+   }
+  ],
+  "angles": [
+   "How do constitutional changes in Bangladesh shape India's policy?"
+  ],
+  "examples": [
+   "1975 amendment; 2011 amendment."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Constitution of Bangladesh",
+    "u": "https://en.wikipedia.org/wiki/Constitution_of_Bangladesh"
+   }
+  ]
+ }
+]

@@ -141,8 +141,8 @@
   "label": "Centenary",
   "bg": "At the second Mahad conference of the Depressed Classes, a copy of the Manusmriti was publicly burnt on the night of 25 December 1927 as a protest against caste hierarchy. It followed the Mahad (Chavdar tank) Satyagraha of March 1927 for equal access to public water.",
   "facts": [
-   "The Mahad Satyagraha began in March 1927 to assert the right of untouchables to draw water from the Chavdar tank in Mahad, Kolaba (Raigad).",
-   "The Manusmriti was burnt on the night of 25 December 1927; sources credit the resolution to G. N. Sahastrabuddhe, seconded by P. N. Rajbhoj.",
+   "The Mahad Satyagraha began on 20 March 1927 to assert the right of untouchables to draw water from the Chavdar tank in Mahad, Kolaba (Raigad).",
+   "The Manusmriti was burnt on 25 December 1927 by G. N. Sahasrabuddhe under Ambedkar's guidance; P. N. Rajbhoj's role is from memory.",
    "Ambedkar compared the burning to Gandhi's bonfires of foreign cloth, calling it a symbolic rejection of the text justifying caste.",
    "Sources differ on the conference dates (24 Dec versus 26-27 Dec); the night of 25 December is the commemorated date.",
    "25 December is observed by Ambedkarites as Manusmriti Dahan Din; Ambedkar later led Kalaram temple entry (1930) and wrote Annihilation of Caste (1936)."
@@ -557,9 +557,9 @@
   "bg": "Act 37 of 1967, assented on 30 December 1967, was passed to enforce the reasonable restrictions on sovereignty and integrity brought by the Sixteenth Amendment. Later amended in 2004, 2008, 2012 and 2019, it is India's principal anti-terror law.",
   "facts": [
    "UAPA is Act No. 37 of 1967, administered by the Ministry of Home Affairs; assent 30 December 1967.",
-   "Originally it dealt with unlawful associations and secession; terrorism provisions were added in 2004 after POTA repeal.",
-   "2019 amendment empowered the Centre to designate individuals as terrorists and widened NIA powers.",
-   "Section 43D(5) restricts bail if the court finds the accusations prima facie true; the 2019 Watali ruling read this strictly, while KA Najeeb (2021) allowed bail on delay.",
+   "Originally it dealt with unlawful associations and secession; the 2004 amendment re-incorporated most POTA provisions and the 2008 amendment strengthened them after the Mumbai attacks.",
+   "The 2019 amendment (assent 8 August 2019) let the Centre designate individuals, not only organisations, as terrorists and widened NIA powers.",
+   "Section 43D(5) restricts bail if accusations are prima facie true; Watali (2019) read it strictly, KA Najeeb (2021) allowed bail on delay (both cases from memory).",
    "UAPA is cited in debates on civil liberties, bail jurisprudence and NIA investigation."
   ],
   "present": "Six decades on, UAPA cases face scrutiny over low conviction rates and prolonged pre-trial detention; Supreme Court bail rulings and any amendments will matter for Mains answers on internal security and rights.",
@@ -691,12 +691,12 @@
   "bg": "On 3 December 1967 (night of 2/3 December), a team led by Christiaan Barnard at Groote Schuur Hospital, Cape Town, transplanted a heart into Louis Washkansky. It opened modern transplant medicine and fed later ethics and legal frameworks, including India's 1994 transplant law.",
   "facts": [
    "Surgery by Barnard's team at Groote Schuur Hospital, Cape Town, on 3 December 1967 (some sources say 2 December).",
-   "Recipient Louis Washkansky, 53, a grocer with chronic heart disease; donor Denise Darvall, 25, killed in a road accident.",
+   "Recipient Louis Washkansky, a grocer with chronic heart disease, aged 53-54 (sources differ); donor Denise Darvall, a young woman killed in a road accident.",
    "Washkansky survived 18 days and died of pneumonia linked to immunosuppression.",
    "Success later depended on immunosuppressants such as ciclosporin, which made long survival routine.",
    "India enacted the Transplantation of Human Organs Act 1994, recognising brain-stem death; amended 2011."
   ],
-  "present": "Organ donation rates in India remain low; NOTTO and the 'One Nation One Policy' on allocation are recurring themes. The 60th anniversary is a hook for bioethics (brain death, organ trade) answers.",
+  "present": "Organ donation rates in India remain low; NOTTO and national organ-allocation policy are recurring themes. The 60th anniversary is a hook for bioethics (brain death, organ trade) answers.",
   "link": {
    "papers": [
     "GS3",
@@ -716,13 +716,6 @@
     "theme": "Stem cell therapy: regulation and ethics",
     "kind": "thematic",
     "note": "Medical-biotech ethics link"
-   },
-   {
-    "y": 2023,
-    "paper": "GS4",
-    "theme": "Case: colleague's father needs urgent heart surgery",
-    "kind": "thematic",
-    "note": "Healthcare ethics case; no direct transplant question"
    }
   ],
   "pre": {
@@ -780,7 +773,6 @@
    "NOTTO and Jeevandan-type State programmes"
   ],
   "data": [],
-  "unverified": true,
   "src": [
    {
     "t": "First heart transplant - History.com",
@@ -800,11 +792,11 @@
   "cat": "Environment",
   "age": 60,
   "label": "Diamond",
-  "bg": "A magnitude 6.3 earthquake (USGS) struck the Koyna region of Maharashtra on 11 December 1967 (10 December UTC), killing roughly 177-200 people. Located near the Koyna reservoir filled from 1962, it is a textbook case of reservoir-induced seismicity.",
+  "bg": "A magnitude 6.3 earthquake (USGS) struck the Koyna region of Maharashtra on 11 December 1967 (10 December UTC), killing roughly 177-200 people (most counts 177-180). Located near the Koyna reservoir filled from 1962, it is a textbook case of reservoir-induced seismicity.",
   "facts": [
-   "Event on 11 December 1967 (22:51 UTC on 10 December); USGS gives M 6.3, other catalogues 6.4-6.6.",
-   "Death toll estimates range from about 177 to 200.",
-   "Koyna reservoir (Satara, Maharashtra) was impounded from 1962; earthquakes have continued for decades.",
+   "Event on 11 December 1967 local time (22:51 UTC on 10 December); magnitude catalogued between 6.3 (USGS) and 6.6.",
+   "Death toll is usually given as about 177-180, with some accounts saying up to 200; over 2,000 injured.",
+   "Koyna reservoir (Satara, Maharashtra) was impounded from 1962 (from memory); earthquakes have continued for decades.",
    "Dam suffered minor cracks that were quickly repaired.",
    "Koyna is regarded as the most prolific reservoir-triggered seismicity site in the world; project officials have disputed the link."
   ],
@@ -934,7 +926,7 @@
   "label": "75th anniversary",
   "bg": "Potti Sriramulu died on 15 December 1952 after a fast of about 58 days for a separate Telugu state. Violence followed; Nehru announced Andhra State on 19 December and it was formed on 1 October 1953, the first linguistic state, triggering the States Reorganisation Commission.",
   "facts": [
-   "Sriramulu died on 15 December 1952 after fasting since 19 October 1952 for Andhra State.",
+   "Sriramulu died on the night of 15-16 December 1952 (commemorated 15 December) after fasting since 19 October 1952 for Andhra State.",
    "Nehru announced the decision to create Andhra State on 19 December 1952.",
    "Andhra State came into being on 1 October 1953 from Telugu districts of Madras State, with Kurnool as capital.",
    "The Fazl Ali States Reorganisation Commission was appointed in December 1953 and reported in 1955.",

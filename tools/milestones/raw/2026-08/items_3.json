@@ -1,0 +1,825 @@
+[
+ {
+  "id": "0803-gst-101st-2016",
+  "date": "2016-08-03",
+  "year": 2016,
+  "title": "101st Constitutional Amendment (GST) passes Parliament",
+  "cat": "Economy",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "Rajya Sabha passed the Constitution (122nd Amendment) Bill on 3 August 2016 and Lok Sabha on 8 August; after ratification by States it became the 101st Amendment Act, assented on 8 September 2016. GST rolled out on 1 July 2017.",
+  "facts": [
+   "Rajya Sabha passed GST Bill on 3 August 2016; Lok Sabha on 8 August 2016.",
+   "Article 279A created the GST Council, chaired by the Union Finance Minister.",
+   "Ratified by more than half of State legislatures; President assent 8 September 2016.",
+   "Compensation for 5 years for revenue loss; GST (Compensation to States) Act 2017.",
+   "GST launched 1 July 2017 with multiple slabs; rates were rationalised in September 2025 to mainly 5 and 18 percent (from memory)."
+  ],
+  "present": "Tenth anniversary invites review of GST: revenue buoyancy, federal bargaining in the Council, compensation cess end, and tax-structure simplification.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "GST: constitutional basis, GST Council, cooperative federalism"
+   ],
+   "psir": [
+    "Indian Government and Politics: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Significance of 101st Amendment Act and accommodative federalism",
+    "kind": "direct",
+    "note": "The very Act"
+   },
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Rationale for GST and delays in rollout",
+    "kind": "direct",
+    "note": "GST rationale"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Indirect taxes subsumed in GST and revenue implications",
+    "kind": "direct",
+    "note": "GST design"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "GST and NEET as challenges to federalism",
+    "kind": "direct",
+    "note": "Federal tension"
+   },
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "GST Compensation Act and COVID effect",
+    "kind": "direct",
+    "note": "Compensation issue"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Likely advantages of implementing GST",
+    "kind": "direct",
+    "note": "Statements on GST"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "GST Council is established under Article 279A.",
+    "Parliament and State legislatures have concurrent power to make laws on GST (Article 246A).",
+    "Five petroleum products excluded from GST initially."
+   ],
+   "traps": [
+    "Constitution (101st) Amendment is not the 122nd; the 122nd was the Bill number.",
+    "GST Council decisions need three-fourths weighted vote; Centre has one-third weight."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism: shared sovereignty over taxes; States lost fiscal autonomy.",
+    "Revenue: buoyancy, compliance, GST compensation shortfall and cess.",
+    "Impact on MSMEs and informal sector.",
+    "Unfinished items: petroleum, alcohol, real estate, an appellate tribunal."
+   ],
+   "way": [
+    "Bring petroleum and electricity into GST with revenue neutrality.",
+    "Operationalise GST Appellate Tribunal and simplify rates."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "GST Council is established under Article:",
+    "opts": [
+     "246A",
+     "269A",
+     "279A",
+     "280"
+    ],
+    "ans": "C",
+    "exp": "Article 279A, inserted by the 101st Amendment."
+   },
+   {
+    "q": "Voting in the GST Council requires:",
+    "opts": [
+     "Simple majority",
+     "Two-thirds",
+     "Three-fourths of weighted votes",
+     "Consensus only"
+    ],
+    "ans": "C",
+    "exp": "Centre one-third and States two-thirds weight."
+   }
+  ],
+  "angles": [
+   "GST is a case of cooperative federalism. Critically evaluate ten years after passage."
+  ],
+  "examples": [
+   "GST gross collection about Rs 22 lakh crore in FY25 (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 101st Amendment",
+    "u": "https://en.wikipedia.org/wiki/One_Hundred_and_First_Amendment_to_the_Constitution_of_India"
+   },
+   {
+    "t": "GKToday: 101st Amendment",
+    "u": "https://www.gktoday.in/constitution-101st-amendment-act-2016/"
+   }
+  ]
+ },
+ {
+  "id": "0811-105th-amendment-2021",
+  "date": "2021-08-11",
+  "year": 2021,
+  "title": "105th Constitutional Amendment: States regain power to list OBCs",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Parliament passed the Constitution (127th Amendment) Bill (Lok Sabha 10 August, Rajya Sabha 11 August 2021), notified as the 105th Amendment. It restored State power to prepare their own OBC lists after the Maratha judgment.",
+  "facts": [
+   "Maratha reservation case (Jaishri Laxmanrao Patil, May 2021) held that after the 102nd Amendment only the President can notify SEBCs.",
+   "The 105th Amendment amended Articles 342A and 366(26C).",
+   "It lets States and UTs prepare and maintain their own SEBC lists.",
+   "Constitution (127th Amendment) Bill passed Lok Sabha 10 August 2021 (385-0) and Rajya Sabha 11 August 2021 without a vote against; the 50 percent cap was not changed.",
+   "Became the 105th Amendment Act after assent later in August 2021 (date from memory)."
+  ],
+  "present": "Five years on, caste census and sub-categorisation (Rohini Commission) debates continue; State lists vs the central list remain contested.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Reservations, SEBCs, Articles 338B/342A"
+   ],
+   "psir": [
+    "Indian Government and Politics: reservations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "NCSC and enforcement of reservation",
+    "kind": "thematic",
+    "note": "Reservation institutions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "102nd Amendment inserted Articles 338B and 342A and created National Commission for Backward Classes as a constitutional body.",
+    "105th Amendment restored State list power.",
+    "Indra Sawhney (1992) fixed the 50 percent ceiling."
+   ],
+   "traps": [
+    "State SEBC list differs from Central OBC list; both can exist.",
+    "The 50 percent cap was not removed by the 105th Amendment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism and welfare politics.",
+    "Judicial review vs legislative override.",
+    "Sub-categorisation of OBCs (Rohini Commission, 2017).",
+    "Need for caste data."
+   ],
+   "way": [
+    "Empirical caste data through census/surveys.",
+    "Maintain the 50 percent ceiling except extraordinary cases."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Articles 342A was inserted by:",
+    "opts": [
+     "101st Amendment",
+     "102nd Amendment",
+     "103rd Amendment",
+     "105th Amendment"
+    ],
+    "ans": "B",
+    "exp": "102nd Amendment 2018."
+   },
+   {
+    "q": "105th Amendment concerns:",
+    "opts": [
+     "EWS quota",
+     "State list of SEBCs",
+     "GST",
+     "Anti-defection"
+    ],
+    "ans": "B",
+    "exp": "Restored State power."
+   }
+  ],
+  "angles": [
+   "Reservation federalism: who decides the backward classes list?"
+  ],
+  "examples": [
+   "Maratha quota struck down in 2021 but spurred this amendment."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Bar and Bench: 127th Amendment passed",
+    "u": "https://www.barandbench.com/news/litigation/parliament-passes-constitution-127th-amendment-bill-to-empower-states-to-identify-sebcs"
+   },
+   {
+    "t": "PRS: Monsoon Session 2021 Day 16",
+    "u": "https://prsindia.org/media/media-updates/monsoon-session-2021-day-16-aug-10-2021"
+   }
+  ]
+ },
+ {
+  "id": "0816-anna-hazare-2011",
+  "date": "2011-08-16",
+  "year": 2011,
+  "title": "Anna Hazare fast and the Lokpal movement",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "Social activist Anna Hazare was arrested on 16 August 2011 before his fast demanding a strong Jan Lokpal. After mass support at Ramlila Maidan, Parliament passed a Sense of the House resolution on 27 August; Lokpal and Lokayuktas Act 2013 followed.",
+  "facts": [
+   "Hazare was detained on 16 August 2011 before his Ramlila Maidan fast; held in Tihar; fast ended 28 August 2011.",
+   "On 27 August 2011 Parliament debated (Rule 193) and adopted a non-binding Sense of the House on Lokpal; Pranab Mukherjee moved the statement.",
+   "India Against Corruption movement; Jan Lokpal Bill drafted by Santosh Hegde, Prashant Bhushan, Arvind Kejriwal (from memory).",
+   "Parliament passed the Lokpal and Lokayuktas Act in December 2013; assent 1 January 2014 (from memory).",
+   "Lokpal appointed only in March 2019 (Justice P.C. Ghose first Chairperson); Act mandates Lokayuktas in all States within one year."
+  ],
+  "present": "Fifteen years on, debate on anti-corruption institutions, the Lokpal record and civil society movements persists.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Lokpal and Lokayukta; accountability",
+    "Civil society and movements"
+   ],
+   "psir": [
+    "Indian Government and Politics: movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "A national Lokpal cannot resolve immorality in public affairs",
+    "kind": "direct",
+    "note": "Lokpal debate"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Lokpal appointed by President on selection committee",
+    "kind": "direct",
+    "note": "Selection process"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Lokpal jurisdiction over public servants abroad",
+    "kind": "direct",
+    "note": "Scope of Lokpal"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Lokpal and Lokayuktas Act 2013 is the legal basis.",
+    "Lokpal consists of a chairperson and up to eight members.",
+    "First ARC (1966) recommended Lokpal."
+   ],
+   "traps": [
+    "Sense of the House resolution is not a legislative act.",
+    "Lokpal covers PM with safeguards, not the judiciary."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of civil society in legislative agenda-setting.",
+    "Corruption control: independent agencies vs state capture.",
+    "Lokpal under-use: few prosecutions.",
+    "Ethical dimension: integrity and transparency."
+   ],
+   "way": [
+    "Strengthen Lokpal investigation wing and prosecution independence.",
+    "Pair Lokpal with whistleblower protection."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Lokpal Act was passed in:",
+    "opts": [
+     "2011",
+     "2013",
+     "2014",
+     "2019"
+    ],
+    "ans": "B",
+    "exp": "December 2013 and in force from January 2014."
+   },
+   {
+    "q": "The first Lokpal Chairperson was:",
+    "opts": [
+     "Santosh Hegde",
+     "P.C. Ghose",
+     "Anna Hazare",
+     "Kiran Bedi"
+    ],
+    "ans": "B",
+    "exp": "Appointed 2019."
+   }
+  ],
+  "angles": [
+   "Civil-society movements and legislative accountability: the Lokpal case."
+  ],
+  "examples": [
+   "Second ARC and Santhanam Committee also recommended anti-corruption institutions."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Al Jazeera: Indian activist ends hunger strike",
+    "u": "https://www.aljazeera.com/news/2011/8/28/indian-activist-ends-hunger-strike"
+   },
+   {
+    "t": "Deccan Herald: Anna bill bends govt will",
+    "u": "https://www.deccanherald.com/india/anna-bill-bends-govt-will-2438813"
+   }
+  ]
+ },
+ {
+  "id": "0815-kabul-2021",
+  "date": "2021-08-15",
+  "year": 2021,
+  "title": "Taliban take Kabul: five years on",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "The Taliban entered Kabul on 15 August 2021 as the Ghani government collapsed after US withdrawal. India has since built a pragmatic non-recognition engagement: embassy upgrade (Oct 2025) and a Taliban-appointed charge d'affaires in Delhi (Jan 2026).",
+  "facts": [
+   "US withdrawal completed on 30-31 August 2021; US-Taliban Doha Agreement signed February 2020.",
+   "Russia is the only state reported to have formally recognised the Taliban government (reports of late 2025).",
+   "India upgraded its Kabul technical mission to an embassy in October 2025 (announced during Muttaqi's Delhi visit); says this is not formal recognition.",
+   "Mufti Noor Ahmad Noor took charge as Taliban-appointed charge d'affaires of Afghanistan's embassy in Delhi in January 2026.",
+   "Pakistan struck Afghanistan in October 2025 alleging TTP hosting; India-Taliban ties grew amid Kabul-Islamabad tension."
+  ],
+  "present": "Pakistan-Taliban tensions push India-Taliban engagement; relevance for Chabahar, Central Asian connectivity and counter-terror.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Afghanistan relations",
+    "Taliban and regional security"
+   ],
+   "psir": [
+    "India Foreign Policy: neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "How does Taliban takeover impact India strategic interests?",
+    "kind": "direct",
+    "note": "Core question"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Steps India took to regain foothold in Afghanistan since Taliban takeover",
+    "kind": "direct",
+    "note": "Post-2021 policy"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "Strategic options for India amid Pakistan-Afghanistan tension",
+    "kind": "direct",
+    "note": "Current theme"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "India capacity building in Afghanistan and Pakistan strategic space",
+    "kind": "thematic",
+    "note": "Earlier policy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Afghan Delaram-Zaranj highway and Salma Dam (Afghan-India Friendship Dam) are Indian projects.",
+    "India reopened a technical mission in Kabul in June 2022.",
+    "Durand Line is the disputed Afghan-Pakistan border."
+   ],
+   "traps": [
+    "Engagement is not recognition.",
+    "India did not send troops to Afghanistan."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic autonomy and the Pakistan factor.",
+    "Terrorism: TTP, Al-Qaeda, ISKP concerns.",
+    "Connectivity: Chabahar and INSTC.",
+    "Humanitarian and women rights concerns."
+   ],
+   "way": [
+    "Continue calibrated engagement with conditions on inclusivity and terror.",
+    "Humanitarian aid with transparent channels."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Salma Dam in Afghanistan is also known as:",
+    "opts": [
+     "India-Afghanistan Friendship Dam",
+     "Kajaki",
+     "Bagram",
+     "Zaranj"
+    ],
+    "ans": "A",
+    "exp": "Built with Indian assistance in Herat."
+   },
+   {
+    "q": "The Doha Agreement (2020) was between:",
+    "opts": [
+     "US and Taliban",
+     "India and Taliban",
+     "UN and Taliban",
+     "Pakistan and Taliban"
+    ],
+    "ans": "A",
+    "exp": "Paved way for US withdrawal."
+   }
+  ],
+  "angles": [
+   "How should India balance engagement with the Taliban against democratic values?"
+  ],
+  "examples": [
+   "Afghanistan-Pakistan conflict (Oct 2025 onward) and India's aid and diplomatic outreach."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ThePrint: India upgrades Kabul mission to embassy",
+    "u": "https://theprint.in/diplomacy/india-upgrades-technical-mission-in-kabul-to-embassy-with-immediate-effect-amid-taliban-pakistan-rift/2767982/"
+   },
+   {
+    "t": "Dawn: Taliban appoint first envoy to New Delhi",
+    "u": "https://www.dawn.com/news/1966729"
+   }
+  ]
+ },
+ {
+  "id": "0829-lemoa-2016",
+  "date": "2016-08-29",
+  "year": 2016,
+  "title": "India-US LEMOA signed",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "India and the US signed the Logistics Exchange Memorandum of Agreement (LEMOA) on 29 August 2016 allowing reciprocal access to each other military facilities for supplies and refuelling, a step in the foundational agreements series.",
+  "facts": [
+   "Signed in Washington by Defence Minister Manohar Parrikar and US Secretary Ashton Carter.",
+   "LEMOA is a version of the US Logistics Support Agreement (LSA).",
+   "Other foundational agreements: GSOMIA (2002), COMCASA (2018), BECA (2020).",
+   "Does not mean basing of US troops; access is case by case.",
+   "US designated India a Major Defence Partner in 2016."
+  ],
+  "present": "Foundation for deeper interoperability; Indo-US ties now face trade-tariff friction (2025-26).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-US defence cooperation"
+   ],
+   "psir": [
+    "India Foreign Policy: US"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "US-India friction and strategic position",
+    "kind": "thematic",
+    "note": "Relationship context"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "India-US strategic interests dovetailing",
+    "kind": "thematic",
+    "note": "Strategic convergence"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "LEMOA signed 29 August 2016.",
+    "BECA signed October 2020 for geospatial cooperation.",
+    "COMCASA signed September 2018."
+   ],
+   "traps": [
+    "LEMOA is not a military basing agreement.",
+    "COMCASA is about communications security, not logistics."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic autonomy vs interoperability.",
+    "Indo-Pacific and China balancing.",
+    "Defence industrial cooperation.",
+    "Domestic criticism of dependence."
+   ],
+   "way": [
+    "Reciprocity and Indian-made content in logistics.",
+    "Keep multi-alignment with Russia, France and others."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "LEMOA stands for:",
+    "opts": [
+     "Logistics Exchange Memorandum of Agreement",
+     "Land Exchange Military Agreement",
+     "Logistics Equipment Memorandum",
+     "Liaison Exchange"
+    ],
+    "ans": "A",
+    "exp": "Signed in 2016."
+   },
+   {
+    "q": "Which was signed in 2020?",
+    "opts": [
+     "LEMOA",
+     "COMCASA",
+     "BECA",
+     "GSOMIA"
+    ],
+    "ans": "C",
+    "exp": "BECA October 2020."
+   }
+  ],
+  "angles": [
+   "Assess LEMOA and other foundational agreements for strategic autonomy."
+  ],
+  "examples": [
+   "Joint exercises: Malabar, Yudh Abhyas; US Major Defence Partner status."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "The Diplomat: LEMOA what you need to know",
+    "u": "https://thediplomat.com/2016/08/india-us-sign-logistics-exchange-agreement-what-you-need-to-know"
+   },
+   {
+    "t": "SCC Online: LEMOA signed",
+    "u": "https://www.scconline.com/blog/post/2016/08/30/logistics-exchange-memorandum-of-agreement-lemoa-signed-between-india-and-the-united-states/"
+   }
+  ]
+ },
+ {
+  "id": "0820-ctbt-india-1996",
+  "date": "1996-08-20",
+  "year": 1996,
+  "title": "India blocks CTBT in Conference on Disarmament",
+  "cat": "IR",
+  "age": 30,
+  "label": "Pearl (30th)",
+  "bg": "In August 1996 India opposed the draft CTBT text at the Conference on Disarmament, Geneva (statement by Arundhati Ghose, plenary of 20 August), objecting to the lack of a time-bound disarmament commitment and to the entry-into-force clause naming India. The UNGA approved the treaty on 10 September 1996 (158-3, India against).",
+  "facts": [
+   "India objected to Article XIV entry into force requiring ratification by 44 listed states, including India.",
+   "India sought a time-bound nuclear disarmament framework; the CD could not adopt the text by consensus, so it went to the UNGA (from memory).",
+   "UNGA approved the CTBT on 10 September 1996 by 158 votes to 3; it opened for signature on 24 September 1996.",
+   "India conducted Pokhran-II in May 1998 and declared a unilateral test moratorium.",
+   "CTBT has not entered into force; India, Pakistan and North Korea have not signed."
+  ],
+  "present": "Shapes India nuclear diplomacy: NSG, NPT refusal and the credible minimum deterrence doctrine, now amid renewed testing talk globally.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Nuclear non-proliferation regimes"
+   ],
+   "psir": [
+    "India Foreign Policy: nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Reasons for India refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Similar regime refusal"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India persistent refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Nuclear regime"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation post-Cold War",
+    "kind": "thematic",
+    "note": "Includes CTBT era"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Consequences of NSG membership",
+    "kind": "thematic",
+    "note": "Non-proliferation bodies"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "CTBT bans all nuclear explosions; it was adopted by UNGA in September 1996.",
+    "Arundhati Ghose was India ambassador at Geneva who delivered the stand (reported).",
+    "Entry into force needs 44 Annex 2 states."
+   ],
+   "traps": [
+    "India is not an NPT signatory and has not signed CTBT; it is not a party to the NPT as a nuclear-weapon state.",
+    "CTBTO is in Vienna."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Discriminatory regime logic: P5 vs rest.",
+    "Credible minimum deterrence and testing moratorium.",
+    "Technology access: NSG waiver 2008.",
+    "Strategic autonomy."
+   ],
+   "way": [
+    "Keep voluntary moratorium and join regimes on equitable terms.",
+    "Push for global nuclear disarmament framework."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India refused to sign the CTBT mainly because:",
+    "opts": [
+     "Lack of time-bound disarmament and discriminatory clauses",
+     "It banned peaceful uses",
+     "It is a trade treaty",
+     "It was bilateral"
+    ],
+    "ans": "A",
+    "exp": "India raised objections at CD in 1996."
+   },
+   {
+    "q": "CTBTO is headquartered in:",
+    "opts": [
+     "Geneva",
+     "Vienna",
+     "New York",
+     "The Hague"
+    ],
+    "ans": "B",
+    "exp": "Vienna."
+   }
+  ],
+  "angles": [
+   "Examine India nuclear diplomacy since 1996."
+  ],
+  "examples": [
+   "US Senate rejected CTBT ratification in 1999."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: CTBT",
+    "u": "https://en.wikipedia.org/wiki/Comprehensive_Nuclear-Test-Ban_Treaty"
+   },
+   {
+    "t": "Arms Control Association: CTBT",
+    "u": "https://www.armscontrol.org/node/795"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0809-irom-sharmila-2016",
+  "date": "2016-08-09",
+  "year": 2016,
+  "title": "Irom Sharmila ends 16-year fast against AFSPA",
+  "cat": "Security",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 9 August 2016 Irom Sharmila ended her fast against the Armed Forces (Special Powers) Act, begun 5 November 2000 after the Malom killings in Manipur, saying she would enter electoral politics.",
+  "facts": [
+   "Fast began 5 November 2000 after the alleged killing of 10 civilians at Malom by Assam Rifles.",
+   "Ended 9 August 2016 in Imphal with honey and water, after a court appearance.",
+   "She said she would fight AFSPA democratically as a lawmaker.",
+   "AFSPA, 1958 gives armed forces special powers in disturbed areas.",
+   "Amnesty International said the end of the fast offered a chance to reopen the AFSPA debate."
+  ],
+  "present": "AFSPA remains in force in parts of the North-East and J&K; debate on repeal and Supreme Court scrutiny of encounters continues.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Internal security in North-East",
+    "Civil disobedience and ethics of protest"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "AFSPA seen as draconian; need to review",
+    "kind": "direct",
+    "note": "AFSPA critique asked in GS3 2015"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "AFSPA was enacted in 1958.",
+    "Irom Sharmila is called the Iron Lady of Manipur.",
+    "Her fast began in November 2000."
+   ],
+   "traps": [
+    "AFSPA applies in notified disturbed areas, not whole States by default.",
+    "Fast ending is not repeal of AFSPA."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Human rights vs security needs.",
+    "Gandhian methods in a security state.",
+    "Justice Jeevan Reddy Committee (2005) recommended repeal.",
+    "Role of civil society."
+   ],
+   "way": [
+    "Calibrated review of disturbed-area notifications.",
+    "Accountability for violations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Irom Sharmila's fast was directed against:",
+    "opts": [
+     "Armed Forces (Special Powers) Act",
+     "UAPA",
+     "NSA",
+     "POTA"
+    ],
+    "ans": "A",
+    "exp": "She protested AFSPA, 1958."
+   },
+   {
+    "q": "Irom Sharmila ended her fast in:",
+    "opts": [
+     "2012",
+     "2014",
+     "2016",
+     "2018"
+    ],
+    "ans": "C",
+    "exp": "9 August 2016."
+   }
+  ],
+  "angles": [
+   "Evaluate AFSPA in light of human rights and security needs."
+  ],
+  "examples": [
+   "Jeevan Reddy Committee 2005 recommended repealing AFSPA (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NPR: India's Iron Lady ends 16-year hunger strike",
+    "u": "https://www.npr.org/sections/thetwo-way/2016/08/09/489316600/indias-iron-lady-ends-16-year-hunger-strike-plans-to-run-for-office"
+   },
+   {
+    "t": "Amnesty: End of fast an opportunity to repeal AFSPA",
+    "u": "https://www.amnesty.org/en/latest/news/2016/08/india-end-of-irom-sharmila-hunger-strike-an-opportunity-to-repeal-afspa/"
+   }
+  ]
+ }
+]

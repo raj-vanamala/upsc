@@ -1,0 +1,727 @@
+[
+ {
+  "id": "0805-sc-judges-2026",
+  "date": "2026-08-05",
+  "year": 2026,
+  "title": "Supreme Court (Number of Judges) Amendment Act: strength raised to 38",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Current event (Aug 2026)",
+  "bg": "Parliament cleared the Supreme Court (Number of Judges) Amendment Bill, 2026 on 5 August 2026, lifting sanctioned strength from 34 to 38 including the CJI (33 to 37 excluding the CJI). It replaced a 16 May 2026 ordinance and is the first increase since 2019.",
+  "facts": [
+   "Bill introduced in Lok Sabha on 20 July 2026; Lok Sabha passed it on 3 August; Rajya Sabha returned it by voice vote on 5 August amid an Opposition walkout.",
+   "It amends the Supreme Court (Number of Judges) Act, 1956: 33 judges other than the CJI becomes 37 (34 to 38 including the CJI).",
+   "It is deemed in force from 16 May 2026, the date of the ordinance, and repeals that ordinance while protecting actions taken under it; assent was reported by 12 August 2026.",
+   "Article 124(1) lets Parliament fix the number of judges by law; the Constitution originally provided the CJI plus not more than 7 other judges.",
+   "Law Minister told Rajya Sabha the Bill followed the CJI's letter to the PM; previous increase was 2019 (30 to 33 excluding CJI)."
+  ],
+  "present": "Raises the question whether more judges or structural reform (appeal courts, case management) cut pendency. Sanctioned strength rose 8 (1950), 11 (1956), 14 (1960), 18 (1977), 26 (1986), 31 (2008), 34 (2019), 38 (2026) including the CJI (earlier steps from memory).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Supreme Court: composition, jurisdiction, judicial reforms",
+    "Judicial pendency and vacancies"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Authority vested with power to increase number of Supreme Court judges",
+    "kind": "direct",
+    "note": "Parliament by law under Article 124(1)"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Need for tribunals vs courts; reforms to reduce burden",
+    "kind": "thematic",
+    "note": "Court burden and alternative forums"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Parliament, not the President or CJI, fixes the number of SC judges under Article 124(1).",
+    "Sanctioned strength 38 includes the Chief Justice of India (37 plus CJI).",
+    "The Number of Judges Act was first passed in 1956."
+   ],
+   "traps": [
+    "Sanctioned strength is not working strength; vacancies are filled by the collegium and appointment, not by this Act.",
+    "The 2026 Act is retrospective only from 16 May 2026 (ordinance date), not from the date of Parliament passing."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Pendency: 92,000 cases; but root causes include adjournments, government litigation and appeals as of right.",
+    "Collegium vs executive: more seats raise appointment friction and the National Judicial Appointments Commission debate.",
+    "Federal and regional representation on the Bench; diversity of gender and caste.",
+    "Constitution Benches need more judges; larger benches slow single-judge disposal."
+   ],
+   "way": [
+    "Fill vacancies in High Courts and trial courts first, where most pendency lies.",
+    "Adopt case-flow management, curb frivolous SLPs and government appeals, and use e-courts/AI for listing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who has the power to change the number of judges of the Supreme Court?",
+    "opts": [
+     "President",
+     "Parliament by law",
+     "Collegium",
+     "Chief Justice of India"
+    ],
+    "ans": "B",
+    "exp": "Article 124(1) leaves the number to Parliament."
+   },
+   {
+    "q": "The 2026 Amendment raised sanctioned strength of the SC (including CJI) to:",
+    "opts": [
+     "34",
+     "36",
+     "38",
+     "40"
+    ],
+    "ans": "C",
+    "exp": "37 judges plus CJI = 38, replacing the May 2026 ordinance."
+   }
+  ],
+  "angles": [
+   "More judges alone cannot cure judicial pendency. Discuss.",
+   "Examine the role of Parliament and the executive in the working strength of the higher judiciary."
+  ],
+  "examples": [
+   "Strength history: 8 (1950) to 34 (2019); Law Commission 120th Report (1987) recommended about 50 judges per million population (from memory)."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Supreme Court (Number of Judges) Amendment Act, 2026",
+    "body": "Parliament, 2026: raises sanctioned strength to 37 plus CJI; replaces Ordinance of 16 May 2026; deemed in force from 16 May 2026. Lok Sabha 3 Aug, Rajya Sabha 5 Aug 2026 (SCC Online, LiveLaw, PRS).",
+    "src": "https://www.scconline.com/blog/post/2026/08/03/lok-sabha-passes-supreme-court-number-of-judges-amendment-bill-2026/"
+   }
+  ],
+  "src": [
+   {
+    "t": "SCC Online: Lok Sabha passes SC judges Bill",
+    "u": "https://www.scconline.com/blog/post/2026/08/03/lok-sabha-passes-supreme-court-number-of-judges-amendment-bill-2026/"
+   },
+   {
+    "t": "LiveLaw: President assents, strength 38",
+    "u": "https://www.livelaw.in/top-stories/president-grants-assent-to-law-increasing-strength-of-supreme-court-judges-to-38-545405"
+   }
+  ]
+ },
+ {
+  "id": "0810-tribunals-reforms-2026",
+  "date": "2026-08-10",
+  "year": 2026,
+  "title": "Tribunals Reforms Act 2026 and National Tribunals Commission",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Current event (Aug 2026)",
+  "bg": "Parliament passed the Tribunals Reforms Bill, 2026 (Lok Sabha 10 August, Rajya Sabha 11 August); President gave assent on 13 August and the Act was notified in force on 25 August 2026. It creates a National Tribunals Commission and responds to Madras Bar Association rulings that struck down parts of the 2021 Act.",
+  "facts": [
+   "Introduced and passed by Lok Sabha on 10 August 2026 (voice vote, without debate, amid protests); Rajya Sabha passed on 11 August.",
+   "President Murmu assented on 13 August 2026; Law Ministry notified commencement on 25 August 2026.",
+   "It sets up a National Tribunals Commission and covers about 16 tribunals (e.g. CAT, NGT, NCLAT).",
+   "It replaces the Tribunals Reforms Act, 2021, whose provisions the Supreme Court had partly struck down in Madras Bar Association cases.",
+   "Commentary says the Commission's start date is to be fixed by the Centre and warns of fresh litigation (SC Observer, SCC Online)."
+  ],
+  "present": "Tribunal independence is a recurring fight between the legislature and judiciary on separation of powers; the new Commission tests whether executive control over appointments really ends.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Tribunals: Articles 323A and 323B",
+    "Separation of powers; judicial independence"
+   ],
+   "psir": [
+    "Indian Government and Politics: judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Need for administrative tribunals vs courts; impact of recent tribunal reforms and rationalisation",
+    "kind": "direct",
+    "note": "Exactly the reforms line"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Do tribunals curtail jurisdiction of ordinary courts? Constitutional validity",
+    "kind": "direct",
+    "note": "L. Chandra Kumar line"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "Central Administrative Tribunal functioning",
+    "kind": "thematic",
+    "note": "CAT as a tribunal"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Part XIV-A (Articles 323A, 323B) was inserted by the 42nd Amendment.",
+    "Article 323A: administrative tribunals; Article 323B: other tribunals.",
+    "L. Chandra Kumar (1997): tribunal decisions are subject to High Court review under Articles 226/227."
+   ],
+   "traps": [
+    "Tribunals are not courts of law under Article 124 and members are not judges.",
+    "Madras Bar Association is a series of cases (2014, 2020, 2021, later), not one judgment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Independence: executive role in appointment and tenure vs judicial insulation.",
+    "Efficiency: pendency in NCLT, ITAT, SAT, AFT and other tribunals.",
+    "Federalism and access to justice: benches in few cities.",
+    "Judicial review versus legislative override of Supreme Court directions."
+   ],
+   "way": [
+    "Independent Commission with judicial majority and fixed tenures, financial autonomy.",
+    "Common service rules and regular performance audit of tribunals."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Administrative tribunals are provided for in which Article?",
+    "opts": [
+     "323A",
+     "324",
+     "262",
+     "226"
+    ],
+    "ans": "A",
+    "exp": "Article 323A in Part XIV-A."
+   },
+   {
+    "q": "In L. Chandra Kumar (1997) the Supreme Court held that tribunal orders are subject to review by:",
+    "opts": [
+     "Parliament",
+     "High Courts",
+     "President",
+     "Law Commission"
+    ],
+    "ans": "B",
+    "exp": "High Court writ jurisdiction under Articles 226/227 is part of the basic structure."
+   }
+  ],
+  "angles": [
+   "Tribunals should help, not weaken, judicial independence. Examine the 2026 reforms.",
+   "Is legislative overruling of Supreme Court directions on tribunals consistent with separation of powers?"
+  ],
+  "examples": [
+   "Tribunals Reforms Act 2021: 4-year tenure and 50-year minimum age struck down by the Supreme Court (from memory).",
+   "The Supreme Court directed a National Tribunals Commission in Madras Bar Association litigation; the 2026 Act is the legislative response."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Tribunals Reforms Act, 2026",
+    "body": "Passed 10-11 Aug 2026, assent 13 Aug, commenced 25 Aug 2026; creates National Tribunals Commission, data grid, uniform appointment rules; repeals 2021 Act.",
+    "src": "https://www.scconline.com/blog/post/2026/08/27/tribunals-reforms-act-2026-comes-into-force/"
+   }
+  ],
+  "src": [
+   {
+    "t": "SCC Online: Act comes into force",
+    "u": "https://www.scconline.com/blog/post/2026/08/27/tribunals-reforms-act-2026-comes-into-force/"
+   },
+   {
+    "t": "Bar and Bench: assent",
+    "u": "https://www.barandbench.com/news/tribunals-reforms-act-2026-gets-presidents-assent"
+   }
+  ]
+ },
+ {
+  "id": "0811-keralam-2026",
+  "date": "2026-08-11",
+  "year": 2026,
+  "title": "Kerala (Alteration of Name) Act: Kerala becomes Keralam",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Current event (Aug 2026)",
+  "bg": "Parliament passed the Kerala (Alteration of Name) Bill (Lok Sabha 11 August, Rajya Sabha 12 August); Act No. 18 of 2026 was notified to come into force on 25 August 2026. The First Schedule of the Constitution now reads Keralam.",
+  "facts": [
+   "Union Cabinet approved renaming in February 2026 after the Kerala Assembly's unanimous resolution; Lok Sabha passed the Bill on 11 August and Rajya Sabha on 12 August 2026.",
+   "Presidential assent: Rashtrapati Bhavan records cited by media give 14 August 2026 (some reports say 17-18 August); Act No. 18 of 2026.",
+   "Home Ministry notified commencement on 25 August 2026 under Section 1(2).",
+   "The Act amends the First Schedule so the State is named Keralam, with consequential changes elsewhere in the Constitution.",
+   "Renaming under Articles 3 and 4 is not an amendment under Article 368, requiring only a simple majority."
+  ],
+  "present": "Continues the series of renamings (Madras to Tamil Nadu 1969, Uttaranchal to Uttarakhand 2007, Orissa to Odisha 2011). Raises language, identity and centre-state questions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Articles 3 and 4: alteration of names and boundaries",
+    "Formation of states"
+   ],
+   "psir": [
+    "Indian Government and Politics: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Powers of Parliament under Article 3",
+    "kind": "direct",
+    "note": "Alter name and boundary of State by law"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation of states driven by popular pressure",
+    "kind": "thematic",
+    "note": "Link to state formation"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Has linguistic states formation strengthened unity?",
+    "kind": "thematic",
+    "note": "Identity and unity"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 3 empowers Parliament to alter the name of any State by law.",
+    "The President must refer the Bill to the State legislature for its views, which are not binding.",
+    "A Bill under Article 3 needs the President recommendation before introduction."
+   ],
+   "traps": [
+    "Article 3 laws are not constitutional amendments under Article 368 (Article 4).",
+    "The State legislature views are not binding on Parliament (Babulal Parante, 1960)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism: Union power to alter States unilaterally (India as an indestructible Union of destructible States).",
+    "Cultural identity and Dravidian heritage; Chera and Malayalam linkages.",
+    "Administrative cost of renaming vs symbolism.",
+    "Regional politics; Kerala Assembly resolutions in 2023-24."
+   ],
+   "way": [
+    "Keep consultation with State legislatures substantive.",
+    "Prefer a single national policy on transliteration of names."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under Article 3, the name of a State can be altered by:",
+    "opts": [
+     "Constitutional amendment under Article 368",
+     "Parliament by simple majority law",
+     "President order",
+     "Governor"
+    ],
+    "ans": "B",
+    "exp": "Article 4 says such laws are not Article 368 amendments."
+   },
+   {
+    "q": "Which Schedule lists the States and Union Territories?",
+    "opts": [
+     "Second",
+     "Fifth",
+     "First",
+     "Seventh"
+    ],
+    "ans": "C",
+    "exp": "The First Schedule."
+   }
+  ],
+  "angles": [
+   "Examine the constitutional process for renaming States and its federal implications."
+  ],
+  "examples": [
+   "Madras became Tamil Nadu in 1969; Uttaranchal became Uttarakhand in 2007; Orissa became Odisha in 2011 (Oriya to Odia in the Eighth Schedule by a separate amendment)."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Kerala (Alteration of Name) Act, 2026",
+    "body": "Passed 11-12 Aug 2026, assent about 14 Aug, in force 25 Aug 2026 by MHA notification.",
+    "src": "https://www.onmanorama.com/news/kerala/2026/08/26/its-official-kerala-is-now-keralam-as-centre-notifies-name-change.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "Onmanorama: Kerala now Keralam",
+    "u": "https://www.onmanorama.com/news/kerala/2026/08/26/its-official-kerala-is-now-keralam-as-centre-notifies-name-change.html"
+   },
+   {
+    "t": "GKToday: Kerala renamed Keralam",
+    "u": "https://www.gktoday.in/kerala-officially-renamed-keralam/"
+   }
+  ]
+ },
+ {
+  "id": "0813-monsoon-session-2026",
+  "date": "2026-08-13",
+  "year": 2026,
+  "title": "Monsoon Session 2026 ends: 12 Bills, low productivity",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Current event (Aug 2026)",
+  "bg": "The Monsoon Session ran from 20 July to 13 August 2026 with 19 sittings. PIB counts 12 Bills passed by both Houses (Business Standard counts 12 introduced, 11 passed); only one got real Lok Sabha debate. Productivity was 19 percent in Lok Sabha and 39 percent in Rajya Sabha.",
+  "facts": [
+   "Both Houses adjourned sine die on 13 August 2026 after 19 sittings over 25 days; disruptions centred on the NEET leak protests.",
+   "Only the Public Examination (Prevention of Unfair Means) Amendment Bill, 2026 was discussed in the Lok Sabha (Outlook).",
+   "Bills passed include Tribunals Reforms, Supreme Court Judges, Kerala name change, MSME, MMDR Amendment, Registration of Births and Deaths and Prevention of Insults to National Honour (Amendment).",
+   "Business Standard: Indian Statistical Institute Bill 2026 stayed pending; counts differ (PIB 12 passed, BS 11 of 12).",
+   "Foreign Contribution (Regulation) Amendment Bill 2026 was sent to a Joint Parliamentary Committee on the penultimate day."
+  ],
+  "present": "Passing Bills with minimal debate weakens legislative scrutiny; connects to committee referral rates, ordinance dependence and disruption debate. Business Standard said formal prorogation was delayed after 13 August.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Parliament: functioning, legislative process, committees, ordinances"
+   ],
+   "psir": [
+    "Indian Government and Politics: legislature"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Public Examinations (Prevention of Unfair Means) Act 2024 aims",
+    "kind": "direct",
+    "note": "The Act amended by the 2026 Bill"
+   },
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Ordinances and separation of powers",
+    "kind": "thematic",
+    "note": "Two 2026 Bills replaced ordinances"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "Re-promulgation of ordinances; legislative powers of Governor",
+    "kind": "thematic",
+    "note": "Ordinance law"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Parliament must meet at least twice a year, with no gap above six months (Article 85).",
+    "An ordinance must be laid before Parliament and lapses six weeks after reassembly (Article 123).",
+    "Public Examinations (Prevention of Unfair Means) Act 2024 targets organised cheating in public exams."
+   ],
+   "traps": [
+    "Voice vote without debate is not a defect in validity; it is a quality-of-scrutiny concern.",
+    "Productivity is a Rajya Sabha/Lok Sabha measure of hours worked, not of Bills passed."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Disruption versus government unwillingness to debate; role of Speaker and Chair.",
+    "Standing committee referral rates have fallen compared with the 15th Lok Sabha.",
+    "Ordinance route used for Supreme Court and Income-Tax laws.",
+    "Quality of legislation: anti-paper-leak penalties may hit students and fall short of root-cause reform."
+   ],
+   "way": [
+    "Mandatory committee scrutiny of Bills and fixed pre-legislative consultation.",
+    "Opposition-government agreement on a minimum debate time per Bill."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "An ordinance lapses after how long from reassembly of Parliament?",
+    "opts": [
+     "Four weeks",
+     "Six weeks",
+     "Six months",
+     "Immediately"
+    ],
+    "ans": "B",
+    "exp": "Article 123(2): six weeks, unless disapproved earlier."
+   },
+   {
+    "q": "Parliamentary productivity in the Monsoon Session 2026 was about 19 percent in:",
+    "opts": [
+     "Lok Sabha",
+     "Rajya Sabha",
+     "Both equally",
+     "Joint sitting"
+    ],
+    "ans": "A",
+    "exp": "Reported 19 percent in LS and 39 percent in RS."
+   }
+  ],
+  "angles": [
+   "Declining quality of parliamentary debate is a threat to deliberative democracy. Discuss."
+  ],
+  "examples": [
+   "PRS: about 16 percent of Bills went to committees in the 17th Lok Sabha versus 71 percent in the 15th (from memory)."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Monsoon Session 2026 outcome",
+    "body": "PIB / Parliamentary Affairs: 12 Bills passed by both Houses; LS productivity 19%, RS 39% (media).",
+    "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298901"
+   },
+   {
+    "type": "report",
+    "title": "PRS: Bills referred to committees",
+    "body": "PRS Legislative Research: about 16% of Bills referred to committees in 17th Lok Sabha vs 71% in 15th (from memory, not re-checked).",
+    "src": "https://prsindia.org"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB: Monsoon Session 2026",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298901"
+   },
+   {
+    "t": "Outlook: 19 sittings, 12 Bills",
+    "u": "https://www.outlookindia.com/national/19-sittings-12-bills-little-debate-inside-parliaments-disrupted-monsoon-session"
+   }
+  ]
+ },
+ {
+  "id": "0805-rbi-mpc-2026",
+  "date": "2026-08-05",
+  "year": 2026,
+  "title": "RBI MPC holds repo rate at 5.25 percent (August 2026)",
+  "cat": "Economy",
+  "age": 0,
+  "label": "Current event (Aug 2026)",
+  "bg": "The Monetary Policy Committee (3-5 August 2026, 62nd meeting) unanimously kept the repo rate at 5.25 percent and the neutral stance. RBI projected FY27 GDP growth at 6.7 percent and CPI inflation at 5.0 percent.",
+  "facts": [
+   "Repo 5.25 percent; SDF 5.00 percent; MSF and Bank Rate 5.50 percent.",
+   "All six members voted to hold: Malhotra, Poonam Gupta, Nagesh Kumar, Saugata Bhattacharya, Ram Singh, Indranil Bhattacharyya.",
+   "FY27 real GDP forecast 6.7 percent (Q1 7.0, Q2 6.4, Q3 6.5, Q4 6.8) and CPI 5.0 percent.",
+   "CPI path projected Q2 4.7, Q3 5.9 (peak), Q4 5.5 percent; CPI was 4.4 percent in June 2026 after 16 months below target.",
+   "Minutes published 19 August 2026; next MPC meeting 5-7 October 2026."
+  ],
+  "present": "Inflation target is 4 percent with a 2 to 6 band (FIT, 2016); the MPC pause balances growth and food-price risk, rupee pressure and imported fuel.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Monetary policy: repo, stance, MPC, inflation targeting"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "MPC has 6 members: 3 from RBI and 3 external appointed by the Centre.",
+    "Inflation targeting framework: 4 percent CPI, plus or minus 2 percent.",
+    "Repo is the rate at which RBI lends to banks; SDF is the floor of the corridor."
+   ],
+   "traps": [
+    "SDF rate is below repo; MSF and Bank Rate are above repo.",
+    "The Governor has a casting vote only in a tie."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Growth vs inflation; supply-side food inflation is not easily cured by repo.",
+    "Transmission to lending rates; external-benchmark loans.",
+    "Rupee and capital flows; oil shocks.",
+    "Fiscal-monetary coordination; Centre sets the inflation target every five years."
+   ],
+   "way": [
+    "Supply-side measures: buffer stocks, calibrated imports, storage.",
+    "Review of inflation target before the next five-year term (March 2026 review)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "MPC decisions on policy rates are taken by:",
+    "opts": [
+     "RBI Governor alone",
+     "Majority of members with Governor casting vote on tie",
+     "Finance Minister",
+     "Cabinet"
+    ],
+    "ans": "B",
+    "exp": "RBI Act Section 45ZI."
+   },
+   {
+    "q": "Repo rate after August 2026 MPC:",
+    "opts": [
+     "5.00",
+     "5.25",
+     "5.50",
+     "5.75"
+    ],
+    "ans": "B",
+    "exp": "Unchanged at 5.25 percent."
+   }
+  ],
+  "angles": [
+   "Is flexible inflation targeting suited to supply-driven inflation in India?"
+  ],
+  "examples": [
+   "Repo cut cycle: 6.50 percent early 2025 to 5.25 percent by December 2025 (from memory)."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "RBI Monetary Policy Statement, 5 Aug 2026",
+    "body": "MPC unanimous hold; GDP FY27 6.7%, CPI 5.0%, peak 5.9% in Q3; risks: oil, El Nino, trade policy.",
+    "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63403"
+   }
+  ],
+  "src": [
+   {
+    "t": "RBI press release / MPC statement",
+    "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63403"
+   },
+   {
+    "t": "SCC Online: repo unchanged Aug 2026",
+    "u": "https://www.scconline.com/blog/post/2026/08/10/rbi-repo-rate-unchanged-august-2026-neutral-stance/"
+   }
+  ]
+ },
+ {
+  "id": "0815-independence-day-80th-2026",
+  "date": "1947-08-15",
+  "year": 1947,
+  "title": "80th Independence Day: Red Fort address and 79 years of independence",
+  "cat": "History",
+  "age": 79,
+  "label": "80th Independence Day (79 years)",
+  "bg": "India observed the 80th Independence Day on 15 August 2026 (79 years since 1947). PM Modi's 13th consecutive Red Fort address announced AI skilling for one crore youth, a 100 GW nuclear target by 2047, a sports talent hunt toward the 2036 Olympics, and the Shakti ki Sapt Dhara framework.",
+  "facts": [
+   "Indian Independence Act 1947 created two dominions on 15 August 1947; Radcliffe Award published 17 August.",
+   "Partition Horrors Remembrance Day is observed on 14 August (declared 2021).",
+   "Modi's 2026 address: 13th consecutive speech from the Red Fort; Vande Mataram sung at the Red Fort for the first time (media reports).",
+   "Announcements: 1 crore youth AI training, free online coaching for competitive exams, 100 GW nuclear by 2047, 50 Indian firms in Fortune 500, talent hunt for children aged 5-15 (PMO).",
+   "He urged all parties to back 33 percent women's reservation, said armed Naxalism has ended, and cited hosting CWG 2030 and the 2036 Olympics bid."
+  ],
+  "present": "Independence Day speeches set the policy narrative; 2026 stresses Viksit Bharat 2047, technology and youth skilling. Past-linked: transfer of power, dominion status, integration of states.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "ESSAY"
+   ],
+   "micro": [
+    "Independence and partition",
+    "Government policies announced on national days"
+   ],
+   "psir": [
+    "Modern India: freedom struggle, transfer of power"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Mountbatten Plan 1947 and referendum",
+    "kind": "thematic",
+    "note": "Transfer-of-power facts"
+   },
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Partition Council representatives",
+    "kind": "thematic",
+    "note": "Partition administration"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "First to demand dominion status for India",
+    "kind": "thematic",
+    "note": "Dominion concept"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Indian Independence Act 1947 ended Crown rule, created Dominions of India and Pakistan.",
+    "Mountbatten was the last Viceroy and first Governor-General of independent India.",
+    "India became a Republic on 26 January 1950."
+   ],
+   "traps": [
+    "Independence on 15 August 1947 is not the same as Republic Day, 26 January 1950.",
+    "Radcliffe Line announced on 17 August 1947, two days after independence."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "From tryst with destiny to Viksit Bharat 2047; continuity and change in state aims.",
+    "Partition memory politics versus inclusive nationalism.",
+    "Skill and AI missions: feasibility, quality and employment.",
+    "Federal states and princely integration as state-building lessons."
+   ],
+   "way": [
+    "Link announcements to budget lines and timelines through Cabinet approvals.",
+    "Third-party evaluation of past national-day announcements."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Indian Independence Act 1947 came into effect on:",
+    "opts": [
+     "26 Jan 1947",
+     "15 Aug 1947",
+     "3 June 1947",
+     "1 Nov 1947"
+    ],
+    "ans": "B",
+    "exp": "The Act got assent 18 July and the Dominions were created on 15 August 1947."
+   },
+   {
+    "q": "Partition Horrors Remembrance Day is observed on:",
+    "opts": [
+     "14 August",
+     "15 August",
+     "16 August",
+     "9 August"
+    ],
+    "ans": "A",
+    "exp": "Declared in 2021."
+   }
+  ],
+  "angles": [
+   "Independence Day speeches as instruments of policy signalling. Discuss."
+  ],
+  "examples": [
+   "Shakti ki Sapt Dhara: seven focus areas including manufacturing, agri-food processing, technology, Gati Shakti, Raksha Shakti, green and blue economy, soft power."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "PM address on 80th Independence Day",
+    "body": "PMO text: Sapt Dhara roadmap, AI skilling, 100 GW nuclear by 2047, Fortune 500 target, semiconductor plants.",
+    "src": "https://www.pmindia.gov.in/en/news_updates/pm-gives-clarion-calls-for-indias-next-leap-towards-viksit-bharat-in-80th-independence-day-address/"
+   }
+  ],
+  "src": [
+   {
+    "t": "PMO: 80th Independence Day address",
+    "u": "https://www.pmindia.gov.in/en/news_updates/pm-gives-clarion-calls-for-indias-next-leap-towards-viksit-bharat-in-80th-independence-day-address/"
+   },
+   {
+    "t": "Daily Pioneer: 10 key takeaways",
+    "u": "https://www.dailypioneer.com/news/pm-modi-independence-day-speech-2026-10-key-takeaways"
+   }
+  ]
+ }
+]

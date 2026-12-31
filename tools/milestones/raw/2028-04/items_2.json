@@ -1,0 +1,946 @@
+[
+ {
+  "id": "0410-nepal-ca-election-2008",
+  "date": "2008-04-10",
+  "year": 2008,
+  "title": "Nepal's first Constituent Assembly election",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 10 April 2008 Nepal voted for a Constituent Assembly after the 2006 Comprehensive Peace Agreement ended the Maoist insurgency. The Maoists emerged largest; the CA abolished the monarchy on 28 May 2008 and Nepal became a federal democratic republic.",
+  "facts": [
+   "Held 10 April 2008; the CPN (Maoist) won about 220 of 575 elected seats, the largest bloc.",
+   "The Constituent Assembly declared Nepal a Federal Democratic Republic on 28 May 2008, ending 240 years of monarchy.",
+   "Comprehensive Peace Agreement signed November 2006 ended a decade-long insurgency.",
+   "The first CA failed to deliver a constitution and was dissolved in 2012; a second CA's constitution was promulgated on 20 September 2015.",
+   "Nepal held parliamentary elections on 5 March 2026 after the September 2025 youth-led uprising; the Rastriya Swatantra Party led by Balendra Shah won a majority (about 182 of 275 seats per Election Commission reports). Swearing-in details not confirmed here."
+  ],
+  "present": "Nepal's politics turned over after the 2025 protests and March 2026 election; India-Nepal ties (Lipulekh, hydropower, trade, open border) face a new generation of leaders.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India and neighbours: Nepal",
+    "Constitution-making in neighbourhood"
+   ],
+   "psir": [
+    "IR: India's neighbourhood",
+    "Comparative: Constitution-making"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Indo-Nepal relations after Nepal's new political map",
+    "kind": "thematic",
+    "note": "Bilateral irritants"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India's role in trilateral economic engagement (Nepal-Bangladesh)",
+    "kind": "thematic",
+    "note": "Neighbourhood economics"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Constituent Assembly's historic task of drafting Constitution",
+    "kind": "thematic",
+    "note": "Constitution-making comparisons"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nepal's CA election: 10 April 2008; monarchy abolished 28 May 2008.",
+    "Present Constitution promulgated 20 September 2015; federal with 7 provinces.",
+    "Nepal is a member of BIMSTEC, SAARC and BBIN."
+   ],
+   "traps": [
+    "The 2008 CA differs from the second CA (2013) that finalised the constitution.",
+    "The Nepal 2026 poll was for the House of Representatives, not a Constituent Assembly."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Transition from monarchy to republic via negotiated peace.",
+    "Instability: frequent government changes, ethnic Madhesi demands.",
+    "India's interests: security, water, trade and balance with China."
+   ],
+   "way": [
+    "Engage with all political forces and youth; avoid perceived interference.",
+    "Fast-track hydropower and connectivity projects with transparency."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nepal was declared a federal democratic republic in",
+    "opts": [
+     "2006",
+     "2008",
+     "2012",
+     "2015"
+    ],
+    "ans": "B",
+    "exp": "28 May 2008 by the first CA."
+   },
+   {
+    "q": "Nepal's present Constitution was promulgated on",
+    "opts": [
+     "28 May 2008",
+     "20 September 2015",
+     "1 January 2007",
+     "26 June 2012"
+    ],
+    "ans": "B",
+    "exp": "20 September 2015."
+   }
+  ],
+  "angles": [
+   "Assess challenges of constitutional consolidation in Nepal and India's role.",
+   "What does the 2025-26 political upheaval mean for India-Nepal relations?"
+  ],
+  "examples": [
+   "Comprehensive Peace Agreement 2006.",
+   "March 2026 election: RSP majority."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Al Jazeera: Nepal election results 2026",
+    "u": "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory"
+   }
+  ]
+ },
+ {
+  "id": "0414-geneva-accords-1988",
+  "date": "1988-04-14",
+  "year": 1988,
+  "title": "Geneva Accords on Afghanistan",
+  "cat": "IR",
+  "age": 40,
+  "label": "40th anniversary (Ruby)",
+  "bg": "On 14 April 1988 Afghanistan and Pakistan signed the Geneva Accords with the US and USSR as guarantors, paving the way for Soviet troop withdrawal from Afghanistan, completed in February 1989, though they left civil war unresolved.",
+  "facts": [
+   "Signed 14 April 1988 under UN auspices, mediated by Diego Cordovez.",
+   "Four instruments: Afghanistan-Pakistan non-interference, US-USSR guarantees, voluntary refugee return, and interrelationships.",
+   "Soviet withdrawal began 15 May 1988 and ended 15 February 1989.",
+   "Najibullah's government continued; mujahideen were not party, and US/Pakistan aid continued.",
+   "Najibullah's regime collapsed in April 1992 (from memory), after Soviet withdrawal."
+  ],
+  "present": "India upgraded its Kabul mission to an embassy in October 2025 and has not formally recognised the Taliban (both from memory; not re-checked); Pakistan-Afghanistan clashes continue.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and Afghanistan",
+    "Cold War endgame"
+   ],
+   "psir": [
+    "IR: India's neighbourhood, Cold War end"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "ISAF withdrawal from Afghanistan in 2014 and India",
+    "kind": "thematic",
+    "note": "Withdrawal consequences"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Taliban takeover and India's strategic interests",
+    "kind": "thematic",
+    "note": "Afghanistan policy"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "India's steps to regain foothold in Afghanistan",
+    "kind": "thematic",
+    "note": "Engagement"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "India's options on Pakistan-Afghanistan tensions",
+    "kind": "thematic",
+    "note": "Current dynamics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Geneva Accords signed 14 April 1988; Soviet withdrawal completed 15 February 1989.",
+    "UN mediator: Diego Cordovez.",
+    "India built Zaranj-Delaram highway and Afghan Parliament building."
+   ],
+   "traps": [
+    "Geneva Accords 1988 differ from Doha Agreement (US-Taliban, February 2020).",
+    "The Taliban were not party in 1988; the mujahideen were absent."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War withdrawal without political settlement.",
+    "Regional spillovers: Pakistan's role, refugees, jihadism.",
+    "India's calibrated engagement: development aid and humanitarian assistance."
+   ],
+   "way": [
+    "Continue humanitarian and development engagement while seeking inclusive governance and counter-terror guarantees.",
+    "Use regional platforms (Moscow format, SCO) for coordination."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Soviet troops completed withdrawal from Afghanistan in",
+    "opts": [
+     "1988",
+     "February 1989",
+     "1992",
+     "1979"
+    ],
+    "ans": "B",
+    "exp": "15 February 1989."
+   },
+   {
+    "q": "Geneva Accords 1988 guarantors were",
+    "opts": [
+     "India and Pakistan",
+     "USA and USSR",
+     "UK and USSR",
+     "China and USA"
+    ],
+    "ans": "B",
+    "exp": "US and USSR guaranteed the accords."
+   }
+  ],
+  "angles": [
+   "Why did the Geneva Accords fail to bring peace to Afghanistan?",
+   "Evaluate India's Afghanistan policy after 2021."
+  ],
+  "examples": [
+   "India's embassy upgrade in Kabul, October 2025.",
+   "Doha Agreement 2020."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Dawn: India restores embassy in Afghanistan",
+    "u": "https://www.dawn.com/news/1950392/india-restores-embassy-in-afghanistan-as-ties-improve"
+   }
+  ]
+ },
+ {
+  "id": "0414-human-genome-project-2003",
+  "date": "2003-04-14",
+  "year": 2003,
+  "title": "Human Genome Project declared complete",
+  "cat": "S&T",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "On 14 April 2003 the International Human Genome Sequencing Consortium announced completion of the Human Genome Project, begun in 1990, with about 99 percent of the euchromatic sequence at 99.99 percent accuracy, two years ahead of schedule and 50 years after the DNA double helix.",
+  "facts": [
+   "HGP launched 1990; rough draft announced June 2000 and published February 2001.",
+   "Completion announced 14 April 2003, close to the 50th anniversary of the DNA structure paper.",
+   "The genome has about 3.1 billion base pairs; protein-coding genes early estimated at about 22,300, later revised to roughly 19,000-20,000.",
+   "In April 2022 the T2T consortium published a complete sequence of the non-Y chromosomes, covering the roughly 8 percent the HGP had not sequenced.",
+   "GenomeIndia project (DBT) released data of 10,000 genomes in early 2025 (from memory)."
+  ],
+  "present": "Genomics now drives precision medicine, CRISPR therapies (Casgevy approved in 2023) and India's GenomeIndia, Genome Sequencing for pathogens, and DPDP-linked data governance.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Biotechnology: genomics, gene editing",
+    "Bioethics and genetic data"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Statements on GenomeIndia Project",
+    "kind": "direct",
+    "note": "GenomeIndia project"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Genome sequencing in agriculture",
+    "kind": "thematic",
+    "note": "Genome sequencing"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Genetic changes in egg/sperm cells, embryo editing",
+    "kind": "thematic",
+    "note": "Genome editing"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "HGP: 1990 to 2003; completion announced 14 April 2003.",
+    "GenomeIndia is run by DBT; first phase 10,000 genomes.",
+    "Human genome has about 3 billion base pairs."
+   ],
+   "traps": [
+    "Draft sequence (2000 to 2001) is not the completion (2003).",
+    "Genome sequencing is distinct from genome editing (CRISPR)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Medical benefits: diagnostics, pharmacogenomics, rare disease.",
+    "Ethics: privacy, discrimination, consent and data ownership.",
+    "Capacity and access: costs and equity."
+   ],
+   "way": [
+    "Enforce genetic data protection and ethical oversight.",
+    "Expand population genomic databases for local diseases like sickle cell."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Human Genome Project completion was announced in",
+    "opts": [
+     "1990",
+     "2001",
+     "2003",
+     "2012"
+    ],
+    "ans": "C",
+    "exp": "14 April 2003."
+   },
+   {
+    "q": "GenomeIndia project is led by",
+    "opts": [
+     "ICMR",
+     "DBT",
+     "CSIR",
+     "DST"
+    ],
+    "ans": "B",
+    "exp": "Department of Biotechnology."
+   }
+  ],
+  "angles": [
+   "Discuss ethical challenges of large-scale genomic databases.",
+   "How can genomics transform public health in India?"
+  ],
+  "examples": [
+   "Casgevy sickle-cell therapy approval, 2023.",
+   "National Sickle Cell Anaemia Elimination Mission."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NHGRI: Human Genome Project",
+    "u": "https://www.genome.gov/human-genome-project"
+   }
+  ]
+ },
+ {
+  "id": "0415-sudan-war-2023",
+  "date": "2023-04-15",
+  "year": 2023,
+  "title": "Outbreak of war in Sudan between SAF and RSF",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Fighting broke out on 15 April 2023 between the Sudanese Armed Forces under Gen. Burhan and the Rapid Support Forces under Gen. Hemedti over integration of forces and the transition to civilian rule, creating one of the world's largest displacement crises.",
+  "facts": [
+   "War began 15 April 2023 in Khartoum between the SAF and RSF, who had jointly staged the October 2021 coup.",
+   "UN News (April 2026): about 14 million people displaced (UNHCR operational data gave nearly 12 million, counting methods differ).",
+   "About 33.7 million people expected to need humanitarian aid in 2026 (OCHA).",
+   "India's Operation Kaveri (24 April to 5 May 2023) evacuated about 3,862 Indians (17 IAF flights and naval sorties).",
+   "A Quad (US, Saudi Arabia, UAE, Egypt) humanitarian truce plan was backed by the UN; no confirmed signed truce found as of the latest checked reports."
+  ],
+  "present": "By April 2028 the war enters its sixth year; famine, drone strikes and outside backers (UAE, Egypt, Turkey and others) define the stalemate, with Africa and Red Sea security implications for India.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR2"
+   ],
+   "micro": [
+    "Africa conflicts and India",
+    "Humanitarian crises, evacuation operations"
+   ],
+   "psir": [
+    "IR: Regional conflicts, Africa"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Pairs: Sudan and reason for being in news",
+    "kind": "direct",
+    "note": "Sudan conflict"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Coups in Chad, Guinea, Mali, Sudan",
+    "kind": "direct",
+    "note": "Military takeovers in Africa"
+   },
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Region in news: Darfur",
+    "kind": "thematic",
+    "note": "Darfur is in Sudan"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "War began 15 April 2023; parties: SAF (Burhan) and RSF (Hemedti).",
+    "Operation Kaveri evacuated Indians from Sudan, 2023.",
+    "Darfur lies in Sudan; South Sudan seceded in 2011."
+   ],
+   "traps": [
+    "Darfur is in Sudan, not Mali.",
+    "Sudan 2021 coup and 2023 war are separate events."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Roots: security-sector fragmentation, resource and gold economy, external patrons.",
+    "Humanitarian: famine, displacement, aid access.",
+    "India: diaspora evacuation, Africa outreach, Red Sea security."
+   ],
+   "way": [
+    "Support African Union and UN-led mediation and humanitarian corridors.",
+    "Prepare standing evacuation protocols; use India's Africa ties for aid."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Kaveri was India's evacuation operation from",
+    "opts": [
+     "Ukraine",
+     "Sudan",
+     "Afghanistan",
+     "Yemen"
+    ],
+    "ans": "B",
+    "exp": "2023 evacuation from Sudan."
+   },
+   {
+    "q": "The Sudan war began between",
+    "opts": [
+     "SAF and RSF",
+     "SPLA and SAF",
+     "Janjaweed and Government",
+     "Egypt and SAF"
+    ],
+    "ans": "A",
+    "exp": "Sudanese Armed Forces and Rapid Support Forces."
+   }
+  ],
+  "angles": [
+   "Analyse the Sudan war's external dimensions and regional implications.",
+   "India's evacuation diplomacy: lessons from Operation Kaveri."
+  ],
+  "examples": [
+   "Operation Kaveri 2023.",
+   "El Fasher siege and famine reports."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Sudan displacement and need",
+    "body": "UN News April 2026: 14 million displaced; OCHA: 33.7 million need aid in 2026; no confirmed signed truce.",
+    "src": "https://news.un.org/en/story/2026/04/1167281"
+   }
+  ],
+  "src": [
+   {
+    "t": "Al Jazeera: Sudan three years of war",
+    "u": "https://www.aljazeera.com/news/2026/4/16/after-three-years-of-war-sudan-army-and-rsf-locked-in-military-impasse"
+   }
+  ]
+ },
+ {
+  "id": "0419-warsaw-ghetto-uprising-1943",
+  "date": "1943-04-19",
+  "year": 1943,
+  "title": "Warsaw Ghetto Uprising",
+  "cat": "History",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "On 19 April 1943, on the eve of Passover, Jewish fighters of the ZOB and ZZW rose against Nazi liquidation of the Warsaw Ghetto. It was the largest single Jewish revolt of the Holocaust and was crushed by mid-May.",
+  "facts": [
+   "Began 19 April 1943; the ZOB's commander Mordechai Anielewicz died in the final battle at 18 Mila Street.",
+   "Grossaktion Warsaw (23 July to 21 September 1942) sent roughly 254,000 to 300,000 ghetto residents to Treblinka (sources vary).",
+   "SS commander Jurgen Stroop led the final assault; the uprising ended on 16 May 1943.",
+   "The uprising inspired resistance elsewhere in occupied Europe (from memory).",
+   "International Holocaust Remembrance Day is 27 January, marking Auschwitz liberation in 1945."
+  ],
+  "present": "Holocaust memory, antisemitism and genocide-prevention debates remain central; the uprising is cited in discussions of resistance and human dignity under extreme oppression.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "ESSAY"
+   ],
+   "micro": [
+    "World War II and the Holocaust",
+    "Human rights and genocide"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Warsaw Ghetto Uprising began 19 April 1943.",
+    "Genocide Convention adopted 1948.",
+    "International Holocaust Remembrance Day: 27 January."
+   ],
+   "traps": [
+    "The Warsaw Uprising (August 1944, Polish Home Army) differs from the 1943 Ghetto Uprising.",
+    "Warsaw Pact (1955) is unrelated."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Resistance under extreme asymmetry; moral courage.",
+    "Role of bystanders, collaboration and state propaganda.",
+    "Legacy: Genocide Convention, Nuremberg principles."
+   ],
+   "way": [
+    "Education on genocide prevention and tolerance.",
+    "Strengthen international criminal justice and early warning mechanisms."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Warsaw Ghetto Uprising began in",
+    "opts": [
+     "1939",
+     "1941",
+     "1943",
+     "1944"
+    ],
+    "ans": "C",
+    "exp": "19 April 1943."
+   },
+   {
+    "q": "Which was distinct from the 1943 uprising?",
+    "opts": [
+     "Warsaw Uprising 1944",
+     "ZOB revolt",
+     "Ghetto liquidation 1943",
+     "Treblinka deportations"
+    ],
+    "ans": "A",
+    "exp": "The 1944 Warsaw Uprising was a Polish Home Army revolt."
+   }
+  ],
+  "angles": [
+   "How do acts of resistance shape collective memory and ethics?",
+   "Genocide prevention: lessons for the international system."
+  ],
+  "examples": [
+   "Mordechai Anielewicz.",
+   "Genocide Convention 1948."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "USHMM: Warsaw Ghetto Uprising",
+    "u": "https://encyclopedia.ushmm.org/content/en/article/warsaw-ghetto-uprising"
+   }
+  ]
+ },
+ {
+  "id": "0420-cji-impeachment-notice-2018",
+  "date": "2018-04-20",
+  "year": 2018,
+  "title": "Opposition notice to remove CJI Dipak Misra",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 20 April 2018 seven opposition parties submitted a notice with 64 Rajya Sabha signatures to remove CJI Dipak Misra. Chairman Venkaiah Naidu rejected it on 23 April 2018, a first for a Chief Justice, testing the removal procedure under Articles 124(4) and 124(5).",
+  "facts": [
+   "Notice moved 20 April 2018; rejected 23 April 2018 by the Rajya Sabha Chairman.",
+   "Removal needs notice by 100 LS or 50 RS members, an inquiry under the Judges (Inquiry) Act 1968, and a special majority in each House.",
+   "Grounds: Article 124(4): proved misbehaviour or incapacity.",
+   "Justice Yashwant Varma cash-discovery case: the inquiry committee under the Judges (Inquiry) Act 1968 submitted its report to the LS Speaker on 18 May 2026; reports say Varma resigned in April 2026 and that the report, laid before Parliament on 12 August 2026 (single-source report), found all three charges proved.",
+   "No Indian judge has ever been removed; Justice V. Ramaswami (1993) survived a failed motion."
+  ],
+  "present": "The Varma inquiry made the statutory procedure live (he resigned before removal); process questions on in-house inquiry versus statutory removal, accountability and the collegium (NJAC struck 2015) remain debated.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Judiciary: removal, independence, accountability",
+    "Judges Inquiry Act 1968"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Judicial system, accountability"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Impeachment of Supreme Court judge: motion cannot be rejected by Speaker",
+    "kind": "direct",
+    "note": "Procedure"
+   },
+   {
+    "y": 2007,
+    "paper": "PRELIMS",
+    "theme": "Removal of High Court judge same as SC judge",
+    "kind": "direct",
+    "note": "Art 217 and 124"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Safeguards to autonomy of the Supreme Court",
+    "kind": "thematic",
+    "note": "Judicial independence"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Constitutional morality; judicial independence and accountability",
+    "kind": "thematic",
+    "note": "Balance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Art 124(4): removal needs address by both Houses by special majority and presence of majority of total membership.",
+    "Judges (Inquiry) Act 1968 governs the process.",
+    "Notice: 100 LS or 50 RS members."
+   ],
+   "traps": [
+    "Presiding officer may admit or reject a notice at admission stage (2018 rejection).",
+    "Impeachment applies to judges; the President is impeached under Article 61."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Balance between independence and accountability.",
+    "In-house procedure has no statutory backing.",
+    "Political misuse risk of removal motions."
+   ],
+   "way": [
+    "Introduce a transparent statutory mechanism for lesser misconduct and complaints.",
+    "Reform collegium transparency without politicising judiciary."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "A notice for removal of an SC judge in the Rajya Sabha requires at least",
+    "opts": [
+     "25 members",
+     "50 members",
+     "100 members",
+     "one-tenth members"
+    ],
+    "ans": "B",
+    "exp": "50 RS members or 100 LS members."
+   },
+   {
+    "q": "The Judges (Inquiry) Act was enacted in",
+    "opts": [
+     "1950",
+     "1968",
+     "1974",
+     "1993"
+    ],
+    "ans": "B",
+    "exp": "1968."
+   }
+  ],
+  "angles": [
+   "Is the Constitutional removal process adequate to ensure judicial accountability?",
+   "Evaluate the in-house inquiry versus statutory removal."
+  ],
+  "examples": [
+   "Justice V. Ramaswami 1993 motion.",
+   "Justice Varma inquiry 2025 to 2026."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Judges Inquiry Committee on Justice Yashwant Varma",
+    "body": "Report submitted to LS Speaker 18 May 2026; reports say Varma resigned April 2026 and all three charges were found proved (August 2026 tabling reported by one source). Removal otherwise needs special majority in both Houses.",
+    "src": "https://www.scconline.com/blog/post/2026/05/19/justice-varma-judges-inquiry-report-submitted-to-lok-sabha-speaker/"
+   }
+  ],
+  "src": [
+   {
+    "t": "SCC Online: Justice Varma report",
+    "u": "https://www.scconline.com/blog/post/2026/05/19/justice-varma-judges-inquiry-report-submitted-to-lok-sabha-speaker/"
+   }
+  ]
+ },
+ {
+  "id": "0424-kesavananda-bharati-1973",
+  "date": "1973-04-24",
+  "year": 1973,
+  "title": "Kesavananda Bharati judgment: basic structure doctrine",
+  "cat": "Polity",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 24 April 1973 a 13-judge bench ruled 7:6 that Parliament may amend any part of the Constitution under Article 368 but cannot destroy its basic structure. It reconciled Golak Nath (1967) and curbed constitutional majoritarianism.",
+  "facts": [
+   "Delivered 24 April 1973 by a 13-judge bench headed by CJI S. M. Sikri, after 68 days of hearing; verdict 7:6.",
+   "Petitioner: Swami Kesavananda Bharati of Edneer Mutt, Kerala, challenging Kerala land reform laws.",
+   "The Court reversed Golak Nath (1967), which had held Parliament cannot amend Fundamental Rights; the 24th Amendment was upheld and part of the 25th (from memory).",
+   "Struck down the second part of Article 31C; A. N. Ray superseded three senior judges and became CJI on 26 April 1973.",
+   "Later cases: Indira Gandhi v. Raj Narain (1975), Minerva Mills (1980), I. R. Coelho (2007), NJAC verdict (2015)."
+  ],
+  "present": "The doctrine is invoked in debates over judicial appointments, Article 370, the 2024 to 2026 One Nation One Election bill and delimitation; the 55th anniversary revives the Parliament versus judiciary debate.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Constitutional amendment, basic structure",
+    "Judicial review"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Constitution, judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1994,
+    "paper": "PRELIMS",
+    "theme": "Basic structure theory implies certain features cannot be abrogated",
+    "kind": "direct",
+    "note": "Basic structure"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Constitution defines Basic Structure? Judicial review statements",
+    "kind": "direct",
+    "note": "Basic structure not defined in text"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "Parliament's amending power is limited",
+    "kind": "direct",
+    "note": "Limits on Article 368"
+   },
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Judiciary proactive role starting from inventing basic structure doctrine",
+    "kind": "direct",
+    "note": "Judicial activism"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Basic structure and judicial review",
+    "kind": "direct",
+    "note": "Doctrine and judicial review"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR1",
+    "theme": "Basic structure doctrine implicit in Constitution",
+    "kind": "direct",
+    "note": "Doctrine"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Article 368 does not enable altering basic structure",
+    "kind": "direct",
+    "note": "Amending power"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kesavananda Bharati v. State of Kerala, 24 April 1973; 7:6; 13 judges.",
+    "Basic structure not defined exhaustively; includes judicial review, federalism, secularism.",
+    "Golak Nath (1967) was overruled."
+   ],
+   "traps": [
+    "Minerva Mills (1980) is separate; it struck down parts of the 42nd Amendment.",
+    "Basic structure is not written in the Constitution; it is a judicial doctrine."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Supremacy of Constitution versus parliamentary sovereignty.",
+    "Critique: judicial overreach; support: guard against majoritarian erosion.",
+    "Evolution through cases and amendments."
+   ],
+   "way": [
+    "Maintain dialogue and restraint between organs.",
+    "Codify clarity through reasoned judgments on contested features."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Kesavananda Bharati verdict was delivered by a bench of",
+    "opts": [
+     "9 judges",
+     "11 judges",
+     "13 judges",
+     "15 judges"
+    ],
+    "ans": "C",
+    "exp": "13-judge bench; 7:6."
+   },
+   {
+    "q": "Kesavananda Bharati overruled",
+    "opts": [
+     "Shankari Prasad",
+     "Golak Nath",
+     "Minerva Mills",
+     "Sajjan Singh"
+    ],
+    "ans": "B",
+    "exp": "Golak Nath (1967) was overruled."
+   }
+  ],
+  "angles": [
+   "Critically examine the basic structure doctrine at 55.",
+   "Does the doctrine strengthen or weaken democracy?"
+  ],
+  "examples": [
+   "Minerva Mills 1980.",
+   "NJAC verdict 2015."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Supreme Court of India: Kesavananda Bharati",
+    "u": "https://www.sci.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0424-chipko-movement-1973",
+  "date": "1973-04-24",
+  "year": 1973,
+  "title": "Chipko Movement's first action at Mandal",
+  "cat": "Environment",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 24 April 1973 villagers of Mandal near Gopeshwar in Chamoli (then UP, now Uttarakhand), led by Chandi Prasad Bhatt's Dasholi Gram Swarajya Sangh, stopped contractors from felling ash trees. Chipko became the symbol of Indian community forest protection and ecofeminism.",
+  "facts": [
+   "First action at Mandal near Gopeshwar, 24 April 1973, led by Chandi Prasad Bhatt's Dasholi Gram Swarajya Sangh (founded 1964) against a sports goods company's felling allotment of ash trees.",
+   "Gaura Devi led women at Reni on 25-26 March 1974 (sources differ).",
+   "Sunderlal Bahuguna spread the movement via padyatras (from memory).",
+   "In 1980 Indira Gandhi's government banned tree felling in the Himalayan region for 15 years.",
+   "The Forest Conservation Act 1980 followed (from memory); Chipko received the Right Livelihood Award in 1987."
+  ],
+  "present": "Himalayan fragility, Char Dham road project, Joshimath subsidence and forest rights debates echo Chipko's concerns about community stewardship.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Environmental movements",
+    "Community forest management"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Social movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PSIR1",
+    "theme": "Significance of the Chipko Movement",
+    "kind": "direct",
+    "note": "Movement significance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chipko: Mandal, Chamoli, 24 April 1973; Gaura Devi at Reni 1974.",
+    "Leaders: Chandi Prasad Bhatt, Sunderlal Bahuguna.",
+    "Forest Conservation Act 1980."
+   ],
+   "traps": [
+    "Appiko (Karnataka, 1983) and Silent Valley are different movements.",
+    "Narmada Bachao Andolan relates to dams, not tree-hugging."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Livelihood-driven ecology: environmentalism of the poor.",
+    "Women's leadership and Gandhian methods.",
+    "Policy impact: forest laws, Forest Rights Act 2006."
+   ],
+   "way": [
+    "Empower gram sabhas under FRA and PESA in forest governance.",
+    "Balance development with Himalayan carrying capacity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Chipko Movement began in which district?",
+    "opts": [
+     "Chamoli",
+     "Tehri",
+     "Uttarkashi",
+     "Pithoragarh"
+    ],
+    "ans": "A",
+    "exp": "Mandal village near Gopeshwar, Chamoli."
+   },
+   {
+    "q": "Gaura Devi is associated with",
+    "opts": [
+     "Appiko",
+     "Chipko",
+     "Silent Valley",
+     "Narmada Bachao"
+    ],
+    "ans": "B",
+    "exp": "Reni, 1974."
+   }
+  ],
+  "angles": [
+   "Chipko as environmentalism of the poor.",
+   "Relevance of Chipko in Himalayan development debates."
+  ],
+  "examples": [
+   "Reni 1974.",
+   "Joshimath subsidence 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Right Livelihood: Chipko",
+    "u": "https://rightlivelihood.org"
+   }
+  ]
+ }
+]

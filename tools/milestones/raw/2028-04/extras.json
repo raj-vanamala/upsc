@@ -1,0 +1,246 @@
+{
+ "month": "2028-04",
+ "coverage": "medium",
+ "note": "25 items after accuracy pass: dates, ages and core facts web-checked for 22 items; Rana Plaza follow-up figures and several side facts are tagged from memory. Future month: Panchayati Raj Day 24 April, tiger estimation and Census follow-ups are anticipated, not confirmed.",
+ "idx": {
+  "GS1": [
+   "0403-marshall-plan-1948",
+   "0419-warsaw-ghetto-uprising-1943",
+   "0424-chipko-movement-1973",
+   "0427-saur-revolution-1978",
+   "0404-mlk-assassination-1968",
+   "0414-geneva-accords-1988",
+   "0406-industrial-policy-resolution-1948",
+   "0403-jeju-uprising-1948"
+  ],
+  "GS2": [
+   "0424-kesavananda-bharati-1973",
+   "0424-73rd-amendment-1993",
+   "0420-cji-impeachment-notice-2018",
+   "0407-who-1948",
+   "0404-nato-finland-2023",
+   "0410-nepal-ca-election-2008",
+   "0414-geneva-accords-1988",
+   "0415-sudan-war-2023",
+   "0427-wuhan-summit-2018",
+   "0427-panmunjom-declaration-2018",
+   "0409-fall-of-baghdad-2003",
+   "0410-good-friday-agreement-1998",
+   "0427-saur-revolution-1978"
+  ],
+  "GS3": [
+   "0401-project-tiger-1973",
+   "0424-chipko-movement-1973",
+   "0406-industrial-policy-resolution-1948",
+   "0414-human-genome-project-2003",
+   "0425-dna-double-helix-1953",
+   "0428-pslv-c9-2008",
+   "0424-rana-plaza-2013",
+   "0407-who-1948",
+   "0406-ghauri-test-1998"
+  ],
+  "GS4": [
+   "0404-mlk-assassination-1968",
+   "0419-warsaw-ghetto-uprising-1943",
+   "0420-cji-impeachment-notice-2018",
+   "0424-rana-plaza-2013"
+  ],
+  "ESSAY": [
+   "0404-mlk-assassination-1968",
+   "0424-kesavananda-bharati-1973",
+   "0424-chipko-movement-1973",
+   "0425-dna-double-helix-1953",
+   "0410-good-friday-agreement-1998"
+  ],
+  "PSIR": [
+   "0424-73rd-amendment-1993",
+   "0424-kesavananda-bharati-1973",
+   "0404-nato-finland-2023",
+   "0407-who-1948",
+   "0414-geneva-accords-1988",
+   "0427-saur-revolution-1978",
+   "0410-nepal-ca-election-2008",
+   "0427-wuhan-summit-2018",
+   "0427-panmunjom-declaration-2018",
+   "0410-good-friday-agreement-1998",
+   "0403-marshall-plan-1948",
+   "0409-fall-of-baghdad-2003",
+   "0415-sudan-war-2023",
+   "0424-chipko-movement-1973",
+   "0420-cji-impeachment-notice-2018",
+   "0403-jeju-uprising-1948",
+   "0406-ghauri-test-1998"
+  ],
+  "PRELIMS": [
+   "0401-project-tiger-1973",
+   "0424-kesavananda-bharati-1973",
+   "0424-73rd-amendment-1993",
+   "0424-chipko-movement-1973",
+   "0407-who-1948",
+   "0420-cji-impeachment-notice-2018",
+   "0404-nato-finland-2023",
+   "0415-sudan-war-2023",
+   "0428-pslv-c9-2008",
+   "0414-human-genome-project-2003",
+   "0406-industrial-policy-resolution-1948",
+   "0403-marshall-plan-1948",
+   "0414-geneva-accords-1988"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Ministry of Panchayati Raj",
+   "year": 2026,
+   "title": "National Panchayati Raj Day 2026 highlights and Devolution Index",
+   "findings": "16th FC rural local body allocation of Rs 4.35 lakh crore for 2026 to 31 (84 percent above 15th FC); 15th FC releases reached 94.98 percent; Devolution Index report released July 2026.",
+   "status": "Panchayati Raj Day 24 April 2028 likely to review devolution; check MoPR for 2028 theme",
+   "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026424855701.pdf"
+  },
+  {
+   "body": "NTCA / MoEFCC",
+   "year": 2026,
+   "title": "All India Tiger Estimation 2022 and 2026 cycle",
+   "findings": "3,682 tigers (average), 58 reserves; assessment found prey or habitat issues in about two thirds of reserves; sixth cycle underway with report expected around 2027.",
+   "status": "Result may be released around or before April 2028; verify",
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2290935"
+  },
+  {
+   "body": "Registrar General and Census Commissioner",
+   "year": 2026,
+   "title": "Census 2027 phases",
+   "findings": "Houselisting April to September 2026 with 33 questions; population enumeration with reference date 1 March 2027 (Feb 2027), caste enumeration included; 40 questions.",
+   "status": "Data releases and delimitation debates likely in 2028; verify progress",
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+  },
+  {
+   "body": "Lok Sabha Secretariat / Judges Inquiry Committee",
+   "year": 2026,
+   "title": "Justice Yashwant Varma inquiry",
+   "findings": "Committee reported 18 May 2026; reported charges proved; removal requires special majority in both Houses.",
+   "status": "Parliamentary vote outcome not confirmed in sources checked",
+   "src": "https://www.scconline.com/blog/post/2026/05/19/justice-varma-judges-inquiry-report-submitted-to-lok-sabha-speaker/"
+  },
+  {
+   "body": "WHO / World Health Assembly",
+   "year": 2026,
+   "title": "Pandemic Agreement and PABS annex",
+   "findings": "Agreement adopted May 2025; opens for signature after PABS annex adoption; needs 60 ratifications; US withdrawal effective January 2026.",
+   "status": "PABS annex outcome at WHA79 (May 2026) not confirmed",
+   "src": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Project Tiger: 1 April 1973; NTCA statutory since 2006; 58 reserves; AITE 2022: 3,682.",
+   "Kesavananda Bharati: 24 April 1973, 13 judges, 7:6; overruled Golak Nath.",
+   "Chipko: Mandal, Chamoli, 24 April 1973; Gaura Devi at Reni 1974.",
+   "73rd Amendment: in force 24 April 1993; Part IX; Eleventh Schedule 29 subjects; 74th in force 1 June 1993.",
+   "WHO Constitution in force 7 April 1948; SEARO at New Delhi.",
+   "Finland 31st NATO member (4 April 2023); Sweden 32nd (7 March 2024).",
+   "Geneva Accords 14 April 1988; Soviet withdrawal completed 15 February 1989.",
+   "Nepal CA election 10 April 2008; monarchy abolished 28 May 2008; Constitution 20 September 2015.",
+   "IPR 1948 on 6 April 1948 by Syama Prasad Mookerjee.",
+   "PSLV-C9 launched ten satellites on 28 April 2008."
+  ],
+  "traps": [
+   "Basic structure is a judicial doctrine, not a textual provision; Golak Nath (1967) was overruled in 1973.",
+   "73rd Amendment (Part IX, Eleventh Schedule) is rural; 74th (Part IXA, Twelfth Schedule) is urban.",
+   "Saur Revolution (1978) precedes Soviet invasion (1979); Geneva Accords (1988) differ from Doha (2020).",
+   "Wuhan (2018) was the first informal summit; Mamallapuram (2019) the second.",
+   "Warsaw Ghetto Uprising (1943) differs from the Warsaw Uprising (1944)."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Judicial independence, accountability and constitutionalism",
+   "qs": [
+    "Critically examine the basic structure doctrine on its 55th anniversary.",
+    "Is the statutory removal process for judges adequate? Discuss in light of recent inquiries."
+   ]
+  },
+  {
+   "theme": "Decentralisation and local governance",
+   "qs": [
+    "Three decades after the 73rd Amendment, why does devolution of functions, funds and functionaries remain incomplete?",
+    "Assess women's reservation and the problem of proxy leadership in panchayats."
+   ]
+  },
+  {
+   "theme": "Afghanistan, Nepal and neighbourhood policy",
+   "qs": [
+    "Trace India's Afghanistan policy from 1978 to the present.",
+    "Evaluate challenges in consolidating democracy in Nepal and India's role."
+   ]
+  },
+  {
+   "theme": "Environment, movements and conservation",
+   "qs": [
+    "Evaluate the success and limits of Project Tiger after 55 years.",
+    "Chipko as environmentalism of the poor: relevance for Himalayan development."
+   ]
+  },
+  {
+   "theme": "Global order: alliances, conflict and institutions",
+   "qs": [
+    "Does NATO enlargement strengthen or undermine European security?",
+    "Reform of WHO after Covid and the US withdrawal: implications for India."
+   ]
+  },
+  {
+   "theme": "Science and technology milestones",
+   "qs": [
+    "Discuss genomics and ethical governance of genetic data in India.",
+    "Role of commercial launches and private players in India's space economy."
+   ]
+  }
+ ],
+ "essay": [
+  "Courts, constitutions and the limits of power",
+  "Grassroots democracy: promise and performance",
+  "Nonviolence in a violent world",
+  "Conservation versus livelihood: can both survive?",
+  "From decoding DNA to designing life"
+ ],
+ "top": [
+  {
+   "id": "0424-kesavananda-bharati-1973",
+   "why": "Highest PYQ density across Prelims, GS2 and PSIR1; 55th anniversary on 24 April."
+  },
+  {
+   "id": "0424-73rd-amendment-1993",
+   "why": "Repeated direct PSIR1 and GS2 questions; National Panchayati Raj Day falls in the month."
+  },
+  {
+   "id": "0401-project-tiger-1973",
+   "why": "Prelims and environment staple with a pending tiger estimate."
+  },
+  {
+   "id": "0407-who-1948",
+   "why": "Recent PSIR2 2025 and GS2 2020 questions; US withdrawal and pandemic treaty live."
+  },
+  {
+   "id": "0414-geneva-accords-1988",
+   "why": "Afghanistan features nearly every year in PSIR2 and GS2; India reopened embassy."
+  },
+  {
+   "id": "0420-cji-impeachment-notice-2018",
+   "why": "Repeated Prelims removal procedure questions plus Varma inquiry."
+  },
+  {
+   "id": "0404-nato-finland-2023",
+   "why": "NATO asked in GS2 2023, PSIR2 2024 and 2026."
+  },
+  {
+   "id": "0424-chipko-movement-1973",
+   "why": "Direct PSIR1 2019 question; essay and ethics value."
+  },
+  {
+   "id": "0415-sudan-war-2023",
+   "why": "Sudan repeatedly asked in Prelims 2023 and 2024."
+  },
+  {
+   "id": "0427-saur-revolution-1978",
+   "why": "Golden anniversary with Afghanistan policy link."
+  }
+ ]
+}

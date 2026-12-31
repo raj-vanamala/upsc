@@ -1,0 +1,924 @@
+[
+ {
+  "id": "0410-bwc-1972",
+  "date": "1972-04-10",
+  "year": 1972,
+  "title": "Biological Weapons Convention opened for signature",
+  "cat": "IR",
+  "age": 55,
+  "label": "55 years",
+  "bg": "The Biological Weapons Convention (BWC) was opened for signature on 10 April 1972. It bans development, production and stockpiling of biological and toxin weapons but has no verification body.",
+  "facts": [
+   "Opened for signature on 10 April 1972; entered into force 26 March 1975.",
+   "It was the first multilateral treaty banning an entire class of weapons of mass destruction (from memory).",
+   "It has no formal verification mechanism; negotiations on a verification protocol collapsed in July 2001.",
+   "An Implementation Support Unit was created by the Sixth Review Conference (2006) and is housed in the UN Office for Disarmament Affairs, Geneva.",
+   "Review Conferences are held every five years; 189 parties as of May 2025."
+  ],
+  "present": "Biosecurity, synthetic biology and the lessons of pandemics revive calls for a verification mechanism.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Arms control",
+    "Biosecurity",
+    "WMD regimes"
+   ],
+   "psir": [
+    "IR: disarmament, non-proliferation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Socio-economic impacts of arms race; obstacles to disarmament",
+    "kind": "thematic",
+    "note": "Disarmament regimes"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT's failure to achieve global nuclear disarmament",
+    "kind": "thematic",
+    "note": "Arms control critique"
+   },
+   {
+    "y": 2011,
+    "paper": "PRE",
+    "theme": "India's membership in Australia Group and Wassenaar Arrangement",
+    "kind": "thematic",
+    "note": "Export control regimes"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "BWC opened 10 April 1972; in force 26 March 1975.",
+    "No verification regime.",
+    "Bans development, production, stockpiling."
+   ],
+   "traps": [
+    "BWC lacks an OPCW-like organisation, unlike the CWC.",
+    "BWC is separate from the Australia Group, an export-control regime."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Verification gap and dual-use research.",
+    "Great power compliance concerns.",
+    "Pandemic biosecurity."
+   ],
+   "way": [
+    "Strengthen confidence-building measures.",
+    "Negotiate a verification mechanism."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which treaty lacks a formal verification body?",
+    "opts": [
+     "CWC",
+     "BWC",
+     "NPT",
+     "CTBT"
+    ],
+    "ans": "B",
+    "exp": "BWC has no verification regime."
+   },
+   {
+    "q": "The BWC entered into force in:",
+    "opts": [
+     "1972",
+     "1975",
+     "1993",
+     "1997"
+    ],
+    "ans": "B",
+    "exp": "26 March 1975."
+   }
+  ],
+  "angles": [
+   "Why has the BWC failed to develop verification?"
+  ],
+  "examples": [
+   "Soviet Biopreparat programme exposed after 1992.",
+   "COVID-19 origin debates revived biosecurity concerns."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Biological Weapons Convention",
+    "u": "https://en.wikipedia.org/wiki/Biological_Weapons_Convention"
+   }
+  ]
+ },
+ {
+  "id": "0411-phule-1827",
+  "date": "1827-04-11",
+  "year": 1827,
+  "title": "Jotirao Phule born: bicentenary",
+  "cat": "Personality",
+  "age": 200,
+  "label": "Bicentenary",
+  "bg": "Jotirao (Jyotiba) Phule was born on 11 April 1827. A social reformer who founded the Satyashodhak Samaj and opened schools for girls with Savitribai Phule, he is being honoured with a two-year national commemoration (April 2026 to April 2028).",
+  "facts": [
+   "Born 11 April 1827 in Pune; Savitribai Phule was his wife and collaborator.",
+   "Founded the Satyashodhak Samaj in 1873 to challenge Brahmanical dominance and caste hierarchy.",
+   "Wrote Gulamgiri (1873), a critique of caste and slavery.",
+   "Opened schools for girls and for the depressed castes in Pune in 1848.",
+   "The Government launched a two-year commemoration from 11 April 2026 to 11 April 2028 led by a High-Level Committee under the Prime Minister."
+  ],
+  "present": "The bicentenary commemorates anti-caste thought and ties to today's debates on caste census and social justice.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PSIR1"
+   ],
+   "micro": [
+    "Social reform movements",
+    "Caste and anti-caste thought",
+    "Women's education"
+   ],
+   "psir": [
+    "Indian political thought: Phule"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS1",
+    "theme": "Phule's writings and reforms touched all subaltern classes",
+    "kind": "direct",
+    "note": "Phule's contribution"
+   },
+   {
+    "y": 2020,
+    "paper": "GS4",
+    "theme": "Gender inequality and contribution of Savitribai Phule",
+    "kind": "direct",
+    "note": "Savitribai Phule"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Phule was born on 11 April 1827.",
+    "Satyashodhak Samaj was founded in 1873.",
+    "Gulamgiri (1873) is his critique of caste and slavery."
+   ],
+   "traps": [
+    "Phule founded the Satyashodhak Samaj; the Self-Respect Movement was Periyar's.",
+    "Phule's circle is distinct from Prarthana Samaj, founded by Atmaram Pandurang."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Caste, education and gender as one critique.",
+    "Peasant and Shudra perspectives.",
+    "Contrast with elite social reform."
+   ],
+   "way": [
+    "Mainstream anti-caste thought in curricula.",
+    "Universalise girls' education."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Satyashodhak Samaj was founded by:",
+    "opts": [
+     "Jotirao Phule",
+     "Dayananda Saraswati",
+     "Ranade",
+     "Vivekananda"
+    ],
+    "ans": "A",
+    "exp": "Founded in 1873."
+   },
+   {
+    "q": "Gulamgiri was written by:",
+    "opts": [
+     "Jotirao Phule",
+     "Ambedkar",
+     "Periyar",
+     "Tilak"
+    ],
+    "ans": "A",
+    "exp": "1873 text."
+   }
+  ],
+  "angles": [
+   "Critically assess Phule's contribution to Indian social reform."
+  ],
+  "examples": [
+   "Savitribai Phule as India's first woman teacher in a girls' school.",
+   "Dr. Ambedkar acknowledged Phule as a guru."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Two-year Phule commemoration",
+    "body": "Government of India (Ministry of Social Justice and Empowerment, Ambedkar Foundation): two-year programme from 11 April 2026 to 11 April 2028 with a PM-chaired High-Level Committee of 126 members.",
+    "src": "https://theprint.in/india/bicentenary-of-jyotiba-phule-two-year-nationwide-celebrations-launched/2902682"
+   }
+  ],
+  "src": [
+   {
+    "t": "ThePrint: bicentenary celebrations launched",
+    "u": "https://theprint.in/india/bicentenary-of-jyotiba-phule-two-year-nationwide-celebrations-launched/2902682"
+   },
+   {
+    "t": "PIB: commemoration",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2251208"
+   },
+   {
+    "t": "PIB: Phule commemoration",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2251060"
+   }
+  ]
+ },
+ {
+  "id": "0413-macau-1987",
+  "date": "1987-04-13",
+  "year": 1987,
+  "title": "Sino-Portuguese Joint Declaration on Macau signed",
+  "cat": "IR",
+  "age": 40,
+  "label": "40 years (Ruby)",
+  "bg": "China and Portugal signed the Joint Declaration on the Question of Macau in Beijing on 13 April 1987. It set the handover for 20 December 1999 under 'one country, two systems'.",
+  "facts": [
+   "Initialled in Beijing on 26 March 1987 and formally signed there on 13 April 1987 by the Prime Ministers of China and Portugal.",
+   "Instruments of ratification were exchanged on 15 January 1988, when it took effect.",
+   "Macau returned to China on 20 December 1999.",
+   "Macau became a Special Administrative Region keeping its system unchanged for a minimum of 50 years after the transfer.",
+   "The Basic Law was adopted in 1993 (from memory); the pattern follows the 1984 Sino-British Declaration on Hong Kong (from memory)."
+  ],
+  "present": "Hong Kong's 2020 national security law reopened debate on how autonomy under 'one country, two systems' has fared.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "China's territorial policy",
+    "SARs"
+   ],
+   "psir": [
+    "Comparative politics: China"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Macau handed over on 20 December 1999.",
+    "SAR autonomy guaranteed for 50 years.",
+    "Hong Kong handover was 1 July 1997."
+   ],
+   "traps": [
+    "Macau was Portuguese, Hong Kong British.",
+    "The Joint Declaration was signed in 1987; the handover in 1999."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Autonomy versus Beijing's control.",
+    "Casino economy and dependence.",
+    "Lessons for Taiwan."
+   ],
+   "way": [
+    "Rule-of-law safeguards.",
+    "Economic diversification."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Macau was returned to China on:",
+    "opts": [
+     "1 July 1997",
+     "20 December 1999",
+     "13 April 1987",
+     "1 January 2000"
+    ],
+    "ans": "B",
+    "exp": "End of Portuguese administration."
+   },
+   {
+    "q": "The model applied is:",
+    "opts": [
+     "One country, two systems",
+     "Federal union",
+     "Protectorate",
+     "Condominium"
+    ],
+    "ans": "A",
+    "exp": "Deng Xiaoping's formula."
+   }
+  ],
+  "angles": [
+   "Is 'one country, two systems' eroding?"
+  ],
+  "examples": [
+   "Hong Kong Basic Law (1990).",
+   "Taiwan's response to the formula."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "China MFA: Macao question",
+    "u": "https://www.mfa.gov.cn/mfa_eng/zy/wjls/3604_665547/202405/t20240531_11367581.html"
+   },
+   {
+    "t": "Wikipedia: Sino-Portuguese Joint Declaration",
+    "u": "https://en.wikipedia.org/wiki/Sino-Portuguese_Joint_Declaration"
+   }
+  ]
+ },
+ {
+  "id": "0416-bofors-1987",
+  "date": "1987-04-16",
+  "year": 1987,
+  "title": "Swedish Radio breaks the Bofors story",
+  "cat": "Polity",
+  "age": 40,
+  "label": "40 years (Ruby)",
+  "bg": "On 16 April 1987 Swedish Radio alleged that AB Bofors paid kickbacks in the howitzer deal with India. The scandal shaped the 1989 election and ended in 2026 with the Supreme Court closing the last appeal.",
+  "facts": [
+   "Swedish Radio broadcast the allegations on 16 April 1987; the contract was signed on 24 March 1986 for 410 155 mm howitzers (about $285 million).",
+   "A Joint Parliamentary Committee examined the case in 1987-88 (from memory).",
+   "The Delhi High Court dismissed the allegations against the Hindujas on 31 May 2005.",
+   "In November 2018 the Supreme Court dismissed the CBI appeal for a 4,522-day delay.",
+   "On 6 August 2026 (some reports say 7 August) a bench of Justices J. B. Pardiwala and K. Vinod Chandran dismissed advocate Ajay Agrawal's last pending appeal, ending the litigation."
+  ],
+  "present": "The case endures as a lesson on defence procurement transparency, delay in prosecution and political accountability.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Corruption",
+    "Defence procurement",
+    "Lokpal"
+   ],
+   "psir": [
+    "Indian Government and Politics: accountability"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "A national Lokpal cannot resolve immorality in public affairs",
+    "kind": "thematic",
+    "note": "Anti-corruption institutions"
+   },
+   {
+    "y": 2022,
+    "paper": "GS4",
+    "theme": "Corruption and societal members",
+    "kind": "thematic",
+    "note": "Ethics of corruption"
+   },
+   {
+    "y": 2023,
+    "paper": "GS4",
+    "theme": "Corruption as failure of core values",
+    "kind": "thematic",
+    "note": "Values and corruption"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Allegations aired 16 April 1987.",
+    "HC quashed charges 31 May 2005.",
+    "SC closed last appeal in August 2026."
+   ],
+   "traps": [
+    "The CBI appeal failed on delay in 2018; the 2026 dismissal concerned a private appellant's petition.",
+    "Bofors guns were FH-77B howitzers, later used in Kargil."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Delay and institutional weaknesses.",
+    "Defence deals and middlemen.",
+    "Electoral impact in 1989."
+   ],
+   "way": [
+    "Transparent procurement and Lokpal enforcement.",
+    "Time-bound trials."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Swedish Radio revealed Bofors in:",
+    "opts": [
+     "1985",
+     "1987",
+     "1989",
+     "1991"
+    ],
+    "ans": "B",
+    "exp": "16 April 1987."
+   },
+   {
+    "q": "Bofors was a deal for:",
+    "opts": [
+     "Howitzers",
+     "Fighter jets",
+     "Submarines",
+     "Tanks"
+    ],
+    "ans": "A",
+    "exp": "FH-77B howitzers."
+   }
+  ],
+  "angles": [
+   "What does Bofors teach about defence procurement reform?"
+  ],
+  "examples": [
+   "Lokpal and Lokayuktas Act 2013.",
+   "Defence Acquisition Procedure reforms."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Bofors judicial closure",
+    "body": "Delhi High Court 2005 quashed charges; CBI appeal dismissed 2018 (4,522-day delay); last appeal dismissed in 2026 by bench of Justices Pardiwala and K. Vinod Chandran.",
+    "src": "https://www.outlookindia.com/national/supreme-court-dismisses-final-bofors-appeal-ends-decades-long-litigation"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: Bofors scandal",
+    "u": "https://en.wikipedia.org/wiki/Bofors_scandal"
+   },
+   {
+    "t": "Outlook: SC dismisses final Bofors appeal",
+    "u": "https://www.outlookindia.com/national/supreme-court-dismisses-final-bofors-appeal-ends-decades-long-litigation"
+   },
+   {
+    "t": "Business Standard: charges quashed 2005",
+    "u": "https://business-standard.com/article/economy-policy/charges-against-bofors-hindujas-quashed-105060101066_1.html"
+   }
+  ]
+ },
+ {
+  "id": "0417-canada-1982",
+  "date": "1982-04-17",
+  "year": 1982,
+  "title": "Canada patriates its Constitution: Constitution Act 1982",
+  "cat": "Polity",
+  "age": 45,
+  "label": "45 years",
+  "bg": "The Constitution Act, 1982 was proclaimed in Ottawa on 17 April 1982. It ended the need for British legislation to amend Canada's constitution and added the Charter of Rights and Freedoms.",
+  "facts": [
+   "Proclaimed on 17 April 1982 by Queen Elizabeth II (signed with PM Pierre Trudeau).",
+   "Patriated the Constitution from the United Kingdom.",
+   "Added the Canadian Charter of Rights and Freedoms and an amending formula with five procedures.",
+   "Section 33, the notwithstanding clause, lets legislatures override some Charter rights (from memory).",
+   "Quebec has never formally approved the Act; the Supreme Court held its consent was not legally necessary."
+  ],
+  "present": "Quebec's use of the notwithstanding clause in language and secularism laws keeps the federal tension live.",
+  "link": {
+   "papers": [
+    "PSIR1",
+    "GS2"
+   ],
+   "micro": [
+    "Comparative constitutions",
+    "Federalism"
+   ],
+   "psir": [
+    "Comparative politics: constitutionalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Indian federation from cooperative to competitive",
+    "kind": "thematic",
+    "note": "Federalism comparison"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Doctrine of Basic Structure and judicial review",
+    "kind": "thematic",
+    "note": "Rights and judicial review"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Constitution Act 1982 proclaimed 17 April 1982.",
+    "Section 33 is the notwithstanding clause.",
+    "Quebec has not signed."
+   ],
+   "traps": [
+    "Canada's Charter has a legislative override; India's Constitution has none.",
+    "Patriation is not independence; Canada became a dominion in 1867."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rights and parliamentary sovereignty.",
+    "Quebec's distinct society.",
+    "Federal bargaining."
+   ],
+   "way": [
+    "Dialogue between courts and legislatures."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Canada's notwithstanding clause is in:",
+    "opts": [
+     "Section 33",
+     "Section 7",
+     "Section 1",
+     "Section 52"
+    ],
+    "ans": "A",
+    "exp": "Section 33 of the Charter."
+   },
+   {
+    "q": "Canada patriated its Constitution in:",
+    "opts": [
+     "1867",
+     "1931",
+     "1982",
+     "1992"
+    ],
+    "ans": "C",
+    "exp": "17 April 1982."
+   }
+  ],
+  "angles": [
+   "Compare constitutional amendment and rights protection in India and Canada."
+  ],
+  "examples": [
+   "Quebec Bill 21 (secularism) uses section 33.",
+   "Statute of Westminster 1931."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Constitution Act, 1982",
+    "u": "https://en.wikipedia.org/wiki/Constitution_Act,_1982"
+   }
+  ]
+ },
+ {
+  "id": "0419-agni5-2012",
+  "date": "2012-04-19",
+  "year": 2012,
+  "title": "First flight test of the Agni-V ICBM-class missile",
+  "cat": "Security",
+  "age": 15,
+  "label": "15 years",
+  "bg": "India first test-fired the Agni-V from the Integrated Test Range off Odisha on 19 April 2012. With a range above 5,000 km it moved India into the long-range missile class.",
+  "facts": [
+   "First flight test on 19 April 2012 from Abdul Kalam (Wheeler) Island, Odisha (Wikipedia; some accounts report 20 April).",
+   "Launch log lists 5,000+ km; the government classes it an IRBM above 5,500 km, while experts estimate about 8,000 km.",
+   "On 11 March 2024 Mission Divyastra was the first flight test of Agni-V with MIRV technology; media described India as joining an elite group of MIRV nations.",
+   "Agni-V is a DRDO programme and part of the nuclear triad's land leg.",
+   "India follows a No First Use doctrine and credible minimum deterrence."
+  ],
+  "present": "Agni-V and MIRV capability feed India's deterrence debate against China and Pakistan.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Missile programme",
+    "Nuclear doctrine",
+    "Defence technology"
+   ],
+   "psir": [
+    "India's foreign policy: nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Need to change India's No First Use policy",
+    "kind": "thematic",
+    "note": "Nuclear doctrine"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Efficacy of the 'no first use' policy",
+    "kind": "thematic",
+    "note": "Nuclear doctrine"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "North Korean missile technology challenging US hegemony",
+    "kind": "thematic",
+    "note": "Missile proliferation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Agni-V was first tested in April 2012.",
+    "MIRV test: Mission Divyastra, 11 March 2024.",
+    "India has NFU and credible minimum deterrence."
+   ],
+   "traps": [
+    "Agni-V range is above 5,000 km but India does not call itself an ICBM state officially.",
+    "MIRV carries multiple warheads on one missile, not multiple missiles."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Deterrence and strategic stability.",
+    "China factor and arms race.",
+    "Indigenous capability and MTCR norms."
+   ],
+   "way": [
+    "Keep transparency in doctrine.",
+    "Pursue risk-reduction measures."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mission Divyastra tested:",
+    "opts": [
+     "MIRV on Agni-V",
+     "Brahmos ER",
+     "Pralay",
+     "Astra"
+    ],
+    "ans": "A",
+    "exp": "11 March 2024."
+   },
+   {
+    "q": "Agni-V was developed by:",
+    "opts": [
+     "DRDO",
+     "ISRO",
+     "HAL",
+     "BEL"
+    ],
+    "ans": "A",
+    "exp": "DRDO."
+   }
+  ],
+  "angles": [
+   "Does MIRV capability alter South Asia's strategic stability?"
+  ],
+  "examples": [
+   "Agni-I to Agni-IV as the earlier series.",
+   "India joined the small group of MIRV-capable states (media description, not an official ranking)."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Agni-V profile",
+    "body": "CSIS Missile Threat: over 5,000 km range, solid-fuelled; MIRV test March 2024 (MoD).",
+    "src": "https://missilethreat.csis.org/missile/agni-5/"
+   }
+  ],
+  "src": [
+   {
+    "t": "CSIS Missile Threat: Agni-5",
+    "u": "https://missilethreat.csis.org/missile/agni-5/"
+   },
+   {
+    "t": "GlobalSecurity: 2012 test report",
+    "u": "https://www.globalsecurity.org/wmd/library/news/india/2012/india-120419-irna01.htm"
+   },
+   {
+    "t": "Tribune: MIRV test",
+    "u": "https://www.tribuneindia.com/news/india/india-tests-agni-v-with-mirv-tech-sixth-to-enter-elite-club-599529"
+   },
+   {
+    "t": "Wikipedia: Agni-V",
+    "u": "https://en.wikipedia.org/wiki/Agni-V"
+   }
+  ]
+ },
+ {
+  "id": "0421-gujral-1997",
+  "date": "1997-04-21",
+  "year": 1997,
+  "title": "I. K. Gujral sworn in as Prime Minister",
+  "cat": "Polity",
+  "age": 30,
+  "label": "30 years",
+  "bg": "Inder Kumar Gujral was sworn in as India's 12th Prime Minister on 21 April 1997 after Congress withdrew support from H. D. Deve Gowda's United Front government. As External Affairs Minister he had articulated the Gujral Doctrine for neighbours.",
+  "facts": [
+   "Sworn in on 21 April 1997 as the 12th Prime Minister.",
+   "Deve Gowda stepped down on 11 April 1997 and the United Front chose Gujral on 19 April (both dates from memory).",
+   "Congress supported the government from outside.",
+   "The Gujral Doctrine (1996), set out at Chatham House in September 1996, stressed non-reciprocal concessions to smaller neighbours.",
+   "Congress withdrew support on 28 November 1997 and his term ended on 19 March 1998."
+  ],
+  "present": "Gujral Doctrine remains the reference for India's neighbourhood-first policy and its limits.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Coalition politics",
+    "India's neighbourhood policy",
+    "Gujral Doctrine"
+   ],
+   "psir": [
+    "India's foreign policy: neighbourhood",
+    "Indian Government and Politics: coalition"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "What is the Gujral doctrine and its relevance today",
+    "kind": "direct",
+    "note": "Gujral Doctrine"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "From one-party dominant system to coalition politics",
+    "kind": "thematic",
+    "note": "Coalition era"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "Multiple stakeholders of power; coalition governance",
+    "kind": "thematic",
+    "note": "Coalition governance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Gujral took office 21 April 1997.",
+    "Gujral Doctrine: non-reciprocity with neighbours.",
+    "Ganga water treaty with Bangladesh signed December 1996."
+   ],
+   "traps": [
+    "Gujral was the 12th PM; Deve Gowda was the 11th.",
+    "The doctrine applied to neighbours, not to Pakistan only."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Non-reciprocity and regional goodwill.",
+    "Coalition instability.",
+    "Limits of the doctrine on security issues."
+   ],
+   "way": [
+    "Pair goodwill with reciprocity on security.",
+    "Institutionalise regional connectivity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gujral became PM in:",
+    "opts": [
+     "1996",
+     "1997",
+     "1998",
+     "1999"
+    ],
+    "ans": "B",
+    "exp": "21 April 1997."
+   },
+   {
+    "q": "The Gujral Doctrine emphasises:",
+    "opts": [
+     "Non-reciprocity with neighbours",
+     "Reciprocal tariff",
+     "Containment",
+     "Nuclear deterrence"
+    ],
+    "ans": "A",
+    "exp": "Five principles on neighbourhood policy."
+   }
+  ],
+  "angles": [
+   "Is the Gujral Doctrine relevant to India's neighbourhood challenges?"
+  ],
+  "examples": [
+   "Ganga Water Treaty (1996).",
+   "Bhutan, Nepal and Bangladesh engagement."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PMO India: I. K. Gujral",
+    "u": "https://www.pmindia.gov.in/en/former_pm/shri-inder-kumar-gujral/"
+   },
+   {
+    "t": "Wikipedia: Gujral ministry",
+    "u": "https://en.wikipedia.org/wiki/Gujral_ministry"
+   }
+  ]
+ },
+ {
+  "id": "0421-greek-coup-1967",
+  "date": "1967-04-21",
+  "year": 1967,
+  "title": "Greek military coup establishes the Colonels' junta",
+  "cat": "IR",
+  "age": 60,
+  "label": "60 years (Diamond)",
+  "bg": "A group of army colonels seized power in Greece on 21 April 1967. The dictatorship ended on 24 July 1974 after the Cyprus crisis; a December 1974 referendum chose a republic.",
+  "facts": [
+   "The coup was carried out on 21 April 1967 by Colonels Georgios Papadopoulos and Nikolaos Makarezos and Brigadier Stylianos Pattakos.",
+   "Papadopoulos became the strongman; he was overthrown by Dimitrios Ioannidis in November 1973.",
+   "The junta fell on 24 July 1974 after the Turkish invasion of Cyprus; Karamanlis was sworn in as PM.",
+   "A referendum on 8 December 1974 abolished the monarchy (69.18 per cent for a republic).",
+   "Greece's transition is cited as a model of democratic consolidation (analytical claim)."
+  ],
+  "present": "Military takeovers and democratic backsliding remain live themes in comparative politics.",
+  "link": {
+   "papers": [
+    "PSIR1",
+    "GS2"
+   ],
+   "micro": [
+    "Military rule",
+    "Democratic transition"
+   ],
+   "psir": [
+    "Comparative politics: regimes"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "The junta ruled 1967-74.",
+    "It ended after the Cyprus crisis.",
+    "Greece joined the EEC in 1981."
+   ],
+   "traps": [
+    "The coup was in 1967, not in 1974.",
+    "The junta is not the same as the 1941 occupation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War context.",
+    "Military legitimacy.",
+    "Transition and accountability."
+   ],
+   "way": [
+    "Civilian control of the military."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Greek junta ruled during:",
+    "opts": [
+     "1967-74",
+     "1950-60",
+     "1981-90",
+     "1941-45"
+    ],
+    "ans": "A",
+    "exp": "April 1967 to July 1974."
+   },
+   {
+    "q": "The junta ended after:",
+    "opts": [
+     "The Cyprus crisis",
+     "Oil crisis",
+     "Suez",
+     "Berlin blockade"
+    ],
+    "ans": "A",
+    "exp": "July 1974."
+   }
+  ],
+  "angles": [
+   "How do military regimes end?"
+  ],
+  "examples": [
+   "Portugal's Carnation Revolution (1974).",
+   "Spain's democratisation after Franco."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 1967 Greek coup",
+    "u": "https://en.wikipedia.org/wiki/1967_Greek_coup_d%27%C3%A9tat"
+   },
+   {
+    "t": "Wikipedia: 1974 Greek republic referendum",
+    "u": "https://en.wikipedia.org/wiki/1974_Greek_republic_referendum"
+   }
+  ]
+ }
+]

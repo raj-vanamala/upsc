@@ -1,0 +1,181 @@
+{
+ "month": "2026-08",
+ "coverage": "medium",
+ "note": "27 items: Aug 2026 events (Monsoon Session, SC strength, Tribunals, Keralam, RBI, I-Day) and anniversaries web-checked in a December 2026 accuracy pass; facts tagged 'from memory' are not re-checked; CTBT item still unverified.",
+ "idx": {
+  "GS1": [
+   "0815-independence-day-80th-2026",
+   "0820-moplah-1921",
+   "0829-gandhi-rtc-1931",
+   "0807-tagore-1941",
+   "0816-direct-action-1946",
+   "0831-sra-1956",
+   "0811-dnh-10th-amendment-1961",
+   "0814-atlantic-charter-1941",
+   "0813-berlin-wall-1961",
+   "0824-soviet-collapse-1991",
+   "0808-cultural-revolution-1966",
+   "0831-durban-wcar-2001"
+  ],
+  "GS2": [
+   "0805-sc-judges-2026",
+   "0810-tribunals-reforms-2026",
+   "0811-keralam-2026",
+   "0813-monsoon-session-2026",
+   "0815-independence-day-80th-2026",
+   "0831-sra-1956",
+   "0811-dnh-10th-amendment-1961",
+   "0803-gst-101st-2016",
+   "0811-105th-amendment-2021",
+   "0816-anna-hazare-2011",
+   "0815-kabul-2021",
+   "0829-lemoa-2016",
+   "0820-ctbt-india-1996",
+   "0809-indo-soviet-1971",
+   "0815-nixon-shock-1971",
+   "0824-soviet-collapse-1991",
+   "0811-unscr-1701-2006",
+   "0831-durban-wcar-2001"
+  ],
+  "GS3": [
+   "0805-rbi-mpc-2026",
+   "0803-gst-101st-2016",
+   "0815-nixon-shock-1971",
+   "0809-irom-sharmila-2016"
+  ],
+  "GS4": [
+   "0807-tagore-1941",
+   "0816-anna-hazare-2011",
+   "0831-durban-wcar-2001",
+   "0809-irom-sharmila-2016"
+  ],
+  "ESSAY": [
+   "0815-independence-day-80th-2026",
+   "0807-tagore-1941"
+  ],
+  "PRELIMS": [
+   "0805-sc-judges-2026",
+   "0811-keralam-2026",
+   "0805-rbi-mpc-2026",
+   "0820-moplah-1921",
+   "0829-gandhi-rtc-1931",
+   "0816-direct-action-1946",
+   "0831-sra-1956",
+   "0811-dnh-10th-amendment-1961",
+   "0816-anna-hazare-2011",
+   "0814-atlantic-charter-1941",
+   "0809-indo-soviet-1971",
+   "0815-nixon-shock-1971",
+   "0809-irom-sharmila-2016"
+  ],
+  "PSIR": [
+   "0829-gandhi-rtc-1931",
+   "0816-direct-action-1946",
+   "0803-gst-101st-2016",
+   "0811-105th-amendment-2021",
+   "0808-cultural-revolution-1966",
+   "0810-tribunals-reforms-2026",
+   "0813-monsoon-session-2026",
+   "0815-kabul-2021",
+   "0829-lemoa-2016",
+   "0820-ctbt-india-1996",
+   "0814-atlantic-charter-1941",
+   "0809-indo-soviet-1971",
+   "0813-berlin-wall-1961",
+   "0824-soviet-collapse-1991",
+   "0811-unscr-1701-2006"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Parliament / Ministry of Law",
+   "year": 2026,
+   "title": "Supreme Court (Number of Judges) Amendment Act 2026",
+   "findings": "Strength 34 to 38 including CJI; deemed in force 16 May 2026; LS 3 Aug, RS 5 Aug",
+   "status": "Assent reported by 12 Aug 2026",
+   "src": "https://www.scconline.com/blog/post/2026/08/03/lok-sabha-passes-supreme-court-number-of-judges-amendment-bill-2026/"
+  },
+  {
+   "body": "Supreme Court",
+   "year": 2026,
+   "title": "Madras Bar Association tribunal cases",
+   "findings": "Independence, tenure and appointments of tribunal members",
+   "status": "Tribunals Reforms Act 2026 assent 13 Aug, in force 25 Aug 2026",
+   "src": "https://www.scconline.com/blog/post/2026/08/27/tribunals-reforms-act-2026-comes-into-force/"
+  },
+  {
+   "body": "RBI MPC",
+   "year": 2026,
+   "title": "August 2026 policy",
+   "findings": "Repo 5.25%, neutral, unanimous; FY27 GDP 6.7%, CPI 5.0% (peak 5.9% Q3)",
+   "status": "Next MPC Oct 2026",
+   "src": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63403"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "SC sanctioned strength 38 incl CJI (Aug 2026), Article 124(1)",
+   "Kerala renamed Keralam: Act in force 25 Aug 2026; Articles 3-4 not Art 368",
+   "Direct Action Day 16 Aug 1946; Atlantic Charter 14 Aug 1941; Indo-Soviet Treaty 9 Aug 1971",
+   "Nixon shock 15 Aug 1971; Berlin Wall 13 Aug 1961; SRA 1956 in force 1 Nov 1956",
+   "GST Council Article 279A; 101st Amendment"
+  ],
+  "traps": [
+   "Atlantic Charter 1941 vs UN Charter 1945",
+   "Poona Pact vs Communal Award",
+   "Retrospective effect of SC Act from 16 May 2026 (ordinance date)",
+   "Engagement with Taliban is not recognition"
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Judicial reform and tribunals",
+   "qs": [
+    "More judges alone cannot cure pendency. Discuss.",
+    "Evaluate Tribunals Reforms Act 2026 against separation of powers."
+   ]
+  },
+  {
+   "theme": "Federalism and state formation",
+   "qs": [
+    "Renaming and reorganising States: constitutional process and federal implications."
+   ]
+  },
+  {
+   "theme": "Cold War and post-war order",
+   "qs": [
+    "Indo-Soviet Treaty 1971 and strategic autonomy."
+   ]
+  }
+ ],
+ "essay": [
+  "Quality of parliamentary debate and deliberative democracy",
+  "Self-determination and the post-war order"
+ ],
+ "top": [
+  {
+   "id": "0810-tribunals-reforms-2026",
+   "why": "Direct 2025 GS2 link"
+  },
+  {
+   "id": "0831-sra-1956",
+   "why": "GS1 2026 and 2016 PYQs"
+  },
+  {
+   "id": "0815-kabul-2021",
+   "why": "Repeated PSIR2 theme"
+  },
+  {
+   "id": "0803-gst-101st-2016",
+   "why": "Many PYQs"
+  },
+  {
+   "id": "0805-sc-judges-2026",
+   "why": "Current polity"
+  },
+  {
+   "id": "0811-keralam-2026",
+   "why": "Articles 3-4"
+  }
+ ]
+}

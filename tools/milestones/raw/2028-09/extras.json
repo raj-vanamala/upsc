@@ -1,0 +1,254 @@
+{
+ "month": "2028-09",
+ "coverage": "medium",
+ "note": "26 items; web-checked on dates, years and ages (Dec 2026). Strong on Sept 2018 SC verdicts, 2023 events and 5-year-step IR anniversaries; some secondary facts are tagged from memory; UNGA83 dates are provisional.",
+ "idx": {
+  "GS1": [
+   "0928-sabarimala-2018",
+   "0928-nari-shakti-2023",
+   "0926-rfctlarr-2013",
+   "0930-latur-1993",
+   "0917-hyderabad-1948",
+   "0916-malaysia-1963",
+   "0911-chile-coup-1973",
+   "0911-vivekananda-chicago-1893",
+   "0905-radhakrishnan-1888",
+   "0908-hsra-1928",
+   "0911-jinnah-1948",
+   "0930-munich-1938"
+  ],
+  "GS2": [
+   "0906-sec377-2018",
+   "0926-aadhaar-2018",
+   "0928-sabarimala-2018",
+   "0923-pmjay-2018",
+   "0906-comcasa-2plus2-2018",
+   "0928-nari-shakti-2023",
+   "0909-g20-delhi-imec-2023",
+   "0927-nota-2013",
+   "0926-rfctlarr-2013",
+   "0906-nsg-waiver-2008",
+   "0915-lehman-2008",
+   "0913-oslo-1993",
+   "0912-alma-ata-1978",
+   "0917-camp-david-1978",
+   "0917-hyderabad-1948",
+   "0916-malaysia-1963",
+   "0905-radhakrishnan-1888",
+   "0910-wto-cancun-2003",
+   "0919-unga83-2028",
+   "0911-jinnah-1948",
+   "0930-munich-1938"
+  ],
+  "GS3": [
+   "0926-aadhaar-2018",
+   "0923-pmjay-2018",
+   "0909-g20-delhi-imec-2023",
+   "0902-aditya-l1-2023",
+   "0926-rfctlarr-2013",
+   "0906-nsg-waiver-2008",
+   "0915-lehman-2008",
+   "0930-latur-1993",
+   "0910-wto-cancun-2003"
+  ],
+  "GS4": [
+   "0906-sec377-2018",
+   "0911-vivekananda-chicago-1893"
+  ],
+  "ESSAY": [
+   "0906-sec377-2018",
+   "0928-sabarimala-2018",
+   "0923-pmjay-2018",
+   "0928-nari-shakti-2023",
+   "0927-nota-2013",
+   "0911-vivekananda-chicago-1893",
+   "0905-radhakrishnan-1888"
+  ],
+  "PSIR": [
+   "0906-sec377-2018",
+   "0926-aadhaar-2018",
+   "0928-sabarimala-2018",
+   "0906-comcasa-2plus2-2018",
+   "0928-nari-shakti-2023",
+   "0909-g20-delhi-imec-2023",
+   "0927-nota-2013",
+   "0906-nsg-waiver-2008",
+   "0915-lehman-2008",
+   "0913-oslo-1993",
+   "0917-camp-david-1978",
+   "0917-hyderabad-1948",
+   "0916-malaysia-1963",
+   "0911-chile-coup-1973",
+   "0910-wto-cancun-2003",
+   "0919-unga83-2028",
+   "0908-hsra-1928",
+   "0911-jinnah-1948",
+   "0930-munich-1938"
+  ],
+  "PRELIMS": [
+   "0906-sec377-2018",
+   "0926-aadhaar-2018",
+   "0928-sabarimala-2018",
+   "0923-pmjay-2018",
+   "0906-comcasa-2plus2-2018",
+   "0928-nari-shakti-2023",
+   "0909-g20-delhi-imec-2023",
+   "0902-aditya-l1-2023",
+   "0927-nota-2013",
+   "0926-rfctlarr-2013",
+   "0906-nsg-waiver-2008",
+   "0915-lehman-2008",
+   "0913-oslo-1993",
+   "0930-latur-1993",
+   "0912-alma-ata-1978",
+   "0917-camp-david-1978",
+   "0917-hyderabad-1948",
+   "0916-malaysia-1963",
+   "0911-chile-coup-1973",
+   "0911-vivekananda-chicago-1893",
+   "0905-radhakrishnan-1888",
+   "0910-wto-cancun-2003",
+   "0919-unga83-2028",
+   "0908-hsra-1928",
+   "0911-jinnah-1948",
+   "0930-munich-1938"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Registrar General of India",
+   "year": 2026,
+   "title": "Census 2027 schedule",
+   "findings": "Houselisting April-September 2026; population enumeration reference date 1 March 2027; first comprehensive caste enumeration since Independence.",
+   "status": "Results timing not announced; drives delimitation and women reservation rollout",
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+  },
+  {
+   "body": "National Health Authority / PIB",
+   "year": 2026,
+   "title": "AB PM-JAY progress",
+   "findings": "Over 50 crore cards, 14 crore plus admissions, 39,728 hospitals, 70+ cover from Oct 2024.",
+   "status": "Ongoing",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290627"
+  },
+  {
+   "body": "OECD",
+   "year": 2026,
+   "title": "Measuring connectivity across IMEC",
+   "findings": "Maps infrastructure and policy constraints for IMEC; April 2026 G7 corridor approach mentions IMEC.",
+   "status": "Corridor not operational",
+   "src": "https://www.oecd.org/en/publications/measuring-connectivity-across-the-india-middle-east-europe-corridor_0117c321-en/full-report/introduction_8ee19268.html"
+  },
+  {
+   "body": "Department of Space",
+   "year": 2026,
+   "title": "Aditya-L1 results reply",
+   "findings": "NUV solar flare imagery; peer-reviewed results; 37 TB public data by Oct 2026.",
+   "status": "Mission life to about 2028-29",
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2288304"
+  },
+  {
+   "body": "Supreme Court of India",
+   "year": 2026,
+   "title": "Sabarimala reference (nine-judge bench)",
+   "findings": "Heard from 7 April 2026; judgment reserved 14 May 2026 after 16 days of hearing.",
+   "status": "Verdict pending as of Dec 2026",
+   "src": "https://www.barandbench.com/news/supreme-court-reserves-verdict-in-sabarimala-reference-case-after-16-day-long-hearing"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Navtej Singh Johar 6 Sep 2018 read down Section 377; Aadhaar verdict 26 Sep 2018 (4:1); Sabarimala 28 Sep 2018 (4:1).",
+   "PM-JAY launched 23 Sep 2018 at Ranchi; cover Rs 5 lakh.",
+   "COMCASA signed 6 Sep 2018 at first 2+2; BECA Oct 2020.",
+   "106th Amendment inserts Articles 330A, 332A, 334A.",
+   "G20 Delhi 9-10 Sep 2023; AU permanent member; IMEC announced.",
+   "Aditya-L1 launched 2 Sep 2023; halo orbit at L1 on 6 Jan 2024.",
+   "NOTA from PUCL 27 Sep 2013; RFCTLARR assent 26 Sep 2013, in force 1 Jan 2014.",
+   "NSG waiver 6 Sep 2008; Lehman 15 Sep 2008.",
+   "Oslo I 13 Sep 1993; Latur earthquake 30 Sep 1993.",
+   "Alma-Ata 12 Sep 1978; Camp David 17 Sep 1978.",
+   "Operation Polo 13-17 Sep 1948; Malaysia 16 Sep 1963.",
+   "HSRA formed at Feroz Shah Kotla, Delhi, Sep 1928 (centenary).",
+   "Munich Agreement 29/30 Sep 1938; Jinnah died 11 Sep 1948."
+  ],
+  "traps": [
+   "Navtej did not recognise same-sex marriage.",
+   "Aadhaar upheld overall; only Section 57 and some linking struck down.",
+   "NOTA is not a right to reject.",
+   "Waiver is not NSG membership.",
+   "Oslo I is the Declaration of Principles; Oslo II created Areas A, B, C.",
+   "Alma-Ata 1978 versus Astana 2018."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Judicial activism and constitutional morality",
+   "qs": [
+    "Evaluate the role of constitutional morality in Navtej and Sabarimala.",
+    "Discuss how the Court balanced privacy and welfare in the Aadhaar case."
+   ]
+  },
+  {
+   "theme": "Women representation and delimitation",
+   "qs": [
+    "Critically examine the Nari Shakti Vandan Adhiniyam and its dependence on census and delimitation."
+   ]
+  },
+  {
+   "theme": "India global role",
+   "qs": [
+    "Assess the outcomes of the New Delhi G20 and IMEC for India.",
+    "Why is India foundational pact network with the US significant?"
+   ]
+  },
+  {
+   "theme": "Health and welfare",
+   "qs": [
+    "Evaluate PM-JAY against Alma-Ata principles of primary health care."
+   ]
+  },
+  {
+   "theme": "West Asia peace",
+   "qs": [
+    "Trace the Camp David to Oslo to Gaza trajectory and India approach."
+   ]
+  }
+ ],
+ "essay": [
+  "Dignity and the Constitution: courts as engines of social change",
+  "Health for all: promise and practice",
+  "Women in power: reservation to representation",
+  "Land, development and displacement"
+ ],
+ "top": [
+  {
+   "id": "0928-nari-shakti-2023",
+   "why": "Act in force from 16 April 2026; quota awaits Census 2027 and delimitation; PSIR1 2025 question adjacent"
+  },
+  {
+   "id": "0906-sec377-2018",
+   "why": "Constitutional morality recurs in GS2, GS4 and PSIR1"
+  },
+  {
+   "id": "0926-aadhaar-2018",
+   "why": "Privacy and DBT questions recur 2018-2026"
+  },
+  {
+   "id": "0909-g20-delhi-imec-2023",
+   "why": "Global South, IMEC and connectivity; verified status"
+  },
+  {
+   "id": "0923-pmjay-2018",
+   "why": "Verified current data; health policy staple"
+  },
+  {
+   "id": "0906-nsg-waiver-2008",
+   "why": "Direct Prelims PYQ on NSG; nuclear regime"
+  },
+  {
+   "id": "0912-alma-ata-1978",
+   "why": "Direct Prelims and GS2 PYQs on primary care"
+  }
+ ]
+}

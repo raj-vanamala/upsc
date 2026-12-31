@@ -1,0 +1,882 @@
+[
+ {
+  "id": "0828-delhi-agreement-1973",
+  "date": "1973-08-28",
+  "year": 1973,
+  "title": "Delhi Agreement on repatriation of 1971 prisoners",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "India and Pakistan, with Bangladesh's concurrence, signed the Delhi Agreement on 28 August 1973 to repatriate about 93,000 Pakistani prisoners of war and civilian internees and exchange Bengalis stranded in Pakistan. It followed the Simla Agreement of 1972.",
+  "facts": [
+   "Signed 28 August 1973 in New Delhi; ICRC describes it as an India-Pakistan agreement with Bangladesh's concurrence.",
+   "Repatriation under it began on 19 September 1973 (ICRC casebook; Daily Star gives 18 September).",
+   "Around 93,000 Pakistani prisoners were in Indian custody; 195 accused of war crimes were held pending Bangladesh's decision.",
+   "Pakistan recognised Bangladesh in February 1974, enabling the tripartite meeting; the 9 April 1974 tripartite agreement allowed the 195 to return.",
+   "India completed repatriation of prisoners and internees by 30 April 1974 with ICRC assistance (date from memory)."
+  ],
+  "present": "A case study in conflict termination and humanitarian diplomacy, cited when discussing Simla Agreement bilateralism and India's strained ties with Pakistan.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Pakistan relations",
+    "Bangladesh Liberation War aftermath"
+   ],
+   "psir": [
+    "India and her neighbours"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "India's decisive role in emergence of Bangladesh",
+    "kind": "thematic",
+    "note": "1971 context"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Cross-border terrorism and Pakistan interference",
+    "kind": "thematic",
+    "note": "Current India-Pakistan strain"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Delhi Agreement: 28 August 1973; India-Pakistan with Bangladesh concurrence.",
+    "Simla Agreement: 2 July 1972.",
+    "Pakistan recognised Bangladesh in February 1974."
+   ],
+   "traps": [
+    "The 1973 Delhi Agreement differs from the 1952 Delhi Agreement on J&K autonomy.",
+    "The 195 accused war criminals were handled in the 1974 tripartite agreement, not the 1973 text."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Humanitarian settlement versus accountability for war crimes.",
+    "Recognition of Bangladesh as a condition.",
+    "India's magnanimity and bilateralism principle."
+   ],
+   "way": [
+    "Use as a model of post-war confidence-building.",
+    "Link to Simla principle of bilateral settlement of disputes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Pakistan recognised Bangladesh in:",
+    "opts": [
+     "1972",
+     "February 1974",
+     "1976",
+     "1971"
+    ],
+    "ans": "B",
+    "exp": "Recognition followed the Delhi Agreement process."
+   },
+   {
+    "q": "The 195 Pakistani POWs were allowed to return under:",
+    "opts": [
+     "Simla Agreement",
+     "1974 tripartite agreement",
+     "Tashkent Declaration",
+     "Lahore Declaration"
+    ],
+    "ans": "B",
+    "exp": "Agreed on 9 April 1974."
+   }
+  ],
+  "angles": [
+   "Assess India's handling of 93,000 POWs as a diplomatic strategy.",
+   "Did Simla and Delhi settle the 1971 legacy?"
+  ],
+  "examples": [
+   "Geneva Conventions on POWs.",
+   "ICRC's role in repatriation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ICRC Casebook: Bangladesh/India/Pakistan 1974 Agreement",
+    "u": "https://casebook.icrc.org/print/20809"
+   },
+   {
+    "t": "Delhi Agreement (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Delhi_Agreement"
+   }
+  ]
+ },
+ {
+  "id": "0812-sino-japan-treaty-1978",
+  "date": "1978-08-12",
+  "year": 1978,
+  "title": "China-Japan Treaty of Peace and Friendship",
+  "cat": "IR",
+  "age": 50,
+  "label": "Golden",
+  "bg": "China and Japan signed the Treaty of Peace and Friendship in Beijing on 12 August 1978, setting the post-1972 relationship on a treaty base and including an anti-hegemony clause. It opened the way for Japanese investment in China.",
+  "facts": [
+   "Signed in Beijing on 12 August 1978 by Foreign Ministers Huang Hua and Sunao Sonoda (verified, UN Treaty Series).",
+   "Entered into force 23 October 1978 on exchange of ratifications at Tokyo, coinciding with Deng Xiaoping's visit to Japan (verified).",
+   "Article 2 anti-hegemony clause: neither party seeks hegemony in Asia-Pacific or elsewhere; read as aimed at the Soviet Union (the Soviet reading is widely held; the clause text is verified).",
+   "The 1972 Joint Communique had normalised diplomatic ties (from memory).",
+   "Territorial dispute over the Senkaku/Diaoyu islands was set aside (from memory)."
+  ],
+  "present": "Relations remain strained over Taiwan, Senkaku and history; the treaty is a reference when assessing Asian balance, relevant to India-Japan-China triangle.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Japan and Asia",
+    "India-Japan strategic partnership"
+   ],
+   "psir": [
+    "Cold War and Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "China's assertiveness and Indo-Japan relations",
+    "kind": "thematic",
+    "note": "Asian order"
+   },
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "India-Japan global strategic partnership",
+    "kind": "thematic",
+    "note": "Bilateral context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "China-Japan Treaty of Peace and Friendship: 12 August 1978.",
+    "1972: diplomatic normalisation.",
+    "Anti-hegemony clause targeted Soviet influence."
+   ],
+   "traps": [
+    "The 1978 treaty is not the 1951 San Francisco Peace Treaty.",
+    "It did not settle the Senkaku/Diaoyu issue."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War triangle: China-Japan-USSR.",
+    "Economic engagement and Japan's ODA to China.",
+    "Persisting disputes."
+   ],
+   "way": [
+    "India should deepen Quad and economic ties with Japan while engaging China.",
+    "Support rule-based maritime order."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The China-Japan Treaty of Peace and Friendship was signed in:",
+    "opts": [
+     "1972",
+     "1978",
+     "1985",
+     "1992"
+    ],
+    "ans": "B",
+    "exp": "Signed on 12 August 1978."
+   },
+   {
+    "q": "Its anti-hegemony clause was directed at:",
+    "opts": [
+     "USA",
+     "USSR",
+     "India",
+     "Korea"
+    ],
+    "ans": "B",
+    "exp": "It reflected Sino-Soviet rivalry."
+   }
+  ],
+  "angles": [
+   "Evaluate the role of treaties in managing China-Japan rivalry.",
+   "What does Asia's balance mean for India?"
+  ],
+  "examples": [
+   "Japan's ODA to China from 1979.",
+   "Quad (India, Japan, USA, Australia)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Sino-Japanese Treaty of Peace and Friendship (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_between_Japan_and_the_People%27s_Republic_of_China"
+   }
+  ]
+ },
+ {
+  "id": "0820-iran-iraq-ceasefire-1988",
+  "date": "1988-08-20",
+  "year": 1988,
+  "title": "Iran-Iraq War ceasefire takes effect",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby",
+  "bg": "After eight years of war, the ceasefire under UN Security Council Resolution 598 (20 July 1987) took effect on 20 August 1988, once Iran accepted it in July 1988. The war left enormous casualties and shaped Gulf security.",
+  "facts": [
+   "War began on 22 September 1980 with Iraq's invasion of Iran (verified).",
+   "UNSC Resolution 598 was adopted unanimously on 20 July 1987; Iraq accepted it within days.",
+   "Iran accepted by a letter of 17 July 1988; the ceasefire took effect at 3 AM on 20 August 1988 (verified).",
+   "UN observer mission UNIIMOG monitored the truce and stayed on the border until 1991.",
+   "Chemical weapons were used, including at Halabja in March 1988 (from memory)."
+  ],
+  "present": "Gulf security, Hormuz shipping and sectarian rivalry trace back to this war; India's energy imports and 9 million diaspora are exposed to Gulf instability.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia conflicts",
+    "India and Gulf energy security"
+   ],
+   "psir": [
+    "Regional conflicts"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "US-Iran standoff and energy security",
+    "kind": "thematic",
+    "note": "Gulf and India"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear controversy and India",
+    "kind": "thematic",
+    "note": "India's interests"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Iran-Iraq War: 1980-1988; ceasefire 20 August 1988.",
+    "UNSC Resolution 598 (1987).",
+    "UNIIMOG monitored the ceasefire."
+   ],
+   "traps": [
+    "The Iran-Iraq War is different from the Gulf War of 1990-91.",
+    "Ceasefire did not produce a formal peace treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sectarian and territorial roots: Shatt al-Arab.",
+    "Role of great powers and arms trade.",
+    "Indian expatriates and oil supply."
+   ],
+   "way": [
+    "India should keep diversified energy sourcing and diaspora evacuation plans.",
+    "Support UN-led mediation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Ceasefire in the Iran-Iraq War followed:",
+    "opts": [
+     "UNSC Resolution 598",
+     "UNSC Resolution 242",
+     "Camp David Accords",
+     "Algiers Accord 1975"
+    ],
+    "ans": "A",
+    "exp": "Resolution 598 demanded a ceasefire."
+   },
+   {
+    "q": "The Iran-Iraq War began in:",
+    "opts": [
+     "1978",
+     "1980",
+     "1982",
+     "1985"
+    ],
+    "ans": "B",
+    "exp": "Iraq invaded on 22 September 1980."
+   }
+  ],
+  "angles": [
+   "Assess the legacy of the Iran-Iraq War for Gulf security.",
+   "How exposed is India to a Gulf conflict?"
+  ],
+  "examples": [
+   "Operation Sindhu-type evacuations from West Asia.",
+   "Strait of Hormuz energy chokepoint."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Iran-Iraq War (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War"
+   }
+  ]
+ },
+ {
+  "id": "0807-embassy-bombings-1998",
+  "date": "1998-08-07",
+  "year": 1998,
+  "title": "Al-Qaeda bombs US embassies in Nairobi and Dar es Salaam",
+  "cat": "Security",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "Truck bombs hit the US embassies in Nairobi and Dar es Salaam on 7 August 1998, killing over 220 and injuring thousands. The attacks announced al-Qaeda to the world and prompted US missile strikes and global sanctions on the Taliban.",
+  "facts": [
+   "Simultaneous truck bombs on 7 August 1998 at the US embassies in Nairobi and Dar es Salaam (verified).",
+   "224 people were killed: 213 in Nairobi and 11 in Dar es Salaam; over 4,000 injured in Nairobi (verified).",
+   "US responded on 20 August 1998 with cruise missile strikes in Sudan and Afghanistan (Operation Infinite Reach).",
+   "UNSC Resolution 1189 (1998) condemned the attacks; Resolution 1267 (15 October 1999) created the Taliban/al-Qaeda sanctions regime (verified).",
+   "Osama bin Laden was killed on 2 May 2011 at Abbottabad (verified)."
+  ],
+  "present": "The attacks are a milestone in transnational terrorism; India's argument for a comprehensive convention on international terrorism and listing of terrorists at UN rests on this lineage.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Terrorism and international cooperation",
+    "UN sanctions and 1267 listing"
+   ],
+   "psir": [
+    "Global terrorism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Effectiveness of UNSC Counter Terrorism Committee",
+    "kind": "thematic",
+    "note": "UN counter-terror architecture"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "UAPA and NIA Act amendments",
+    "kind": "thematic",
+    "note": "Counter-terror laws"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "7 August 1998: Nairobi and Dar es Salaam embassy bombings.",
+    "UNSC 1267 committee: al-Qaeda and Taliban sanctions.",
+    "Al-Qaeda leader bin Laden killed 2011."
+   ],
+   "traps": [
+    "The 1998 bombings are not the 9/11 attacks of 2001.",
+    "Resolution 1267 is separate from Resolution 1373 on terror financing."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Non-state actors and transnational networks.",
+    "Sovereignty versus unilateral strikes.",
+    "Terror financing and sanctions."
+   ],
+   "way": [
+    "Press for CCIT adoption at UN.",
+    "Strengthen financial intelligence and intelligence sharing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 1998 US embassy bombings occurred in:",
+    "opts": [
+     "Nairobi and Dar es Salaam",
+     "Cairo and Riyadh",
+     "Beirut and Tehran",
+     "Kabul and Islamabad"
+    ],
+    "ans": "A",
+    "exp": "East Africa."
+   },
+   {
+    "q": "The UNSC 1267 regime targets:",
+    "opts": [
+     "Iran",
+     "Taliban and al-Qaeda",
+     "North Korea",
+     "Libya"
+    ],
+    "ans": "B",
+    "exp": "Established by Resolution 1267 (1999)."
+   }
+  ],
+  "angles": [
+   "Evolution of transnational terrorism since 1998.",
+   "India and the push for a comprehensive terrorism convention."
+  ],
+  "examples": [
+   "Listing of Masood Azhar under 1267 (2019).",
+   "FATF grey listing as pressure tool."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "1998 US embassy bombings (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/1998_United_States_embassy_bombings"
+   }
+  ]
+ },
+ {
+  "id": "0825-mumbai-blasts-2003",
+  "date": "2003-08-25",
+  "year": 2003,
+  "title": "Mumbai twin car bombings at Gateway of India and Zaveri Bazaar",
+  "cat": "Security",
+  "age": 25,
+  "label": "Silver",
+  "bg": "Two car bombs exploded at the Gateway of India and Zaveri Bazaar in Mumbai on 25 August 2003, blamed on Lashkar-e-Taiba. A special POTA court convicted three accused in 2009. POTA was repealed in 2004 (from memory).",
+  "facts": [
+   "Twin car bombs in parked taxis at the Gateway of India and Zaveri Bazaar on 25 August 2003 (verified).",
+   "52-54 people were killed and over 240 injured (Wikipedia gives 52 and 54 in different places, 244 and 300 injured).",
+   "Attributed to Lashkar-e-Taiba; Mohammed Haneef Sayed, Fahmeeda Sayed and Ashrat Ansari were convicted by a special POTA court in July 2009 and sentenced to death; the Bombay High Court upheld the sentences in February 2012.",
+   "POTA was repealed in 2004 and its provisions folded into the UAPA (from memory); the NIA was created in 2008 after 26/11.",
+   "UAPA amended in 2019 to allow designation of individuals as terrorists (from memory)."
+  ],
+  "present": "Mumbai remains a repeated target; the case illustrates evolution from POTA to UAPA, NIA and the 2019 amendment tested in GS3.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Terrorism and counter-terror laws",
+    "Urban security"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Strengthened UAPA and NIA Act: analyse",
+    "kind": "thematic",
+    "note": "Counter-terror law evolution"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Terrorism in India and countermeasures",
+    "kind": "thematic",
+    "note": "Contemporary terror"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "25 August 2003: Mumbai blasts at Gateway of India and Zaveri Bazaar.",
+    "POTA repealed 2004; NIA Act 2008.",
+    "Lashkar-e-Taiba is a Pakistan-based group."
+   ],
+   "traps": [
+    "The 2003 blasts differ from the 2006 train blasts and 26/11.",
+    "POTA is not the same as the TADA (repealed 1995)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Preventive detention laws and civil liberties.",
+    "Intelligence coordination.",
+    "Cross-border terror links."
+   ],
+   "way": [
+    "Strengthen NIA, NATGRID and coastal and urban security.",
+    "Ensure due-process safeguards in terror laws."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Prevention of Terrorism Act was repealed in:",
+    "opts": [
+     "1995",
+     "2004",
+     "2008",
+     "2019"
+    ],
+    "ans": "B",
+    "exp": "Repealed in 2004."
+   },
+   {
+    "q": "The NIA was set up after:",
+    "opts": [
+     "26/11 attacks",
+     "2001 Parliament attack",
+     "Kargil",
+     "1993 blasts"
+    ],
+    "ans": "A",
+    "exp": "NIA Act 2008."
+   }
+  ],
+  "angles": [
+   "Compare POTA, TADA and UAPA.",
+   "Are special terror laws necessary?"
+  ],
+  "examples": [
+   "26/11 Mumbai attacks in 2008.",
+   "UAPA 2019 amendment."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2003 Mumbai bombings (Wikipedia disambiguation)",
+    "u": "https://en.wikipedia.org/wiki/2003_Mumbai_bombings"
+   }
+  ]
+ },
+ {
+  "id": "0818-kosi-flood-2008",
+  "date": "2008-08-18",
+  "year": 2008,
+  "title": "Kosi embankment breach floods Bihar",
+  "cat": "Environment",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 18 August 2008 the Kosi's eastern embankment breached near Kusaha in Nepal's Sunsari district, shifting the river and flooding seven Bihar districts. Millions were displaced in one of Bihar's worst disasters.",
+  "facts": [
+   "Breach on 18 August 2008 at Kusaha, Sunsari district, Nepal.",
+   "Over 2.3 million were affected; some accounts say nearly 3 million displaced.",
+   "Supaul, Araria, Saharsa, Madhepura, Bhagalpur, Khagaria and Purnia were affected; Supaul worst.",
+   "Estimates of deaths range from about 250 to 434.",
+   "The Prime Minister declared a national calamity on 28 August and earmarked US$230 million; the World Bank contributes US$220 million to the later Kosi reconstruction programme (agreement January 2011)."
+  ],
+  "present": "The Kosi, the 'Sorrow of Bihar', illustrates Himalayan sediment, embankment limits and India-Nepal river management; Bihar floods recur annually.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Floods and river management",
+    "Disaster management",
+    "India-Nepal water cooperation"
+   ],
+   "psir": [
+    "India and her neighbours"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Major cities vulnerable to floods",
+    "kind": "thematic",
+    "note": "Floods"
+   },
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "Disaster management: shift from reactive approach",
+    "kind": "thematic",
+    "note": "Policy shift"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Future of Indo-Nepal relations",
+    "kind": "thematic",
+    "note": "Cross-border rivers"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kosi flood 2008: breach at Kusaha, Nepal.",
+    "Kosi called Sorrow of Bihar.",
+    "Kosi Agreement with Nepal 1954."
+   ],
+   "traps": [
+    "The breach occurred in Nepal, not Bihar.",
+    "Kosi is a tributary of the Ganga, not Brahmaputra."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Siltation and shifting course.",
+    "Embankment governance and Indo-Nepal coordination.",
+    "Relief, rehabilitation and flood-plain zoning."
+   ],
+   "way": [
+    "Adopt flood-plain zoning and early warning with Nepal.",
+    "Shift from embankment-only to basin management."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2008 Kosi flood resulted from a breach in:",
+    "opts": [
+     "Nepal",
+     "Bihar",
+     "Assam",
+     "Uttar Pradesh"
+    ],
+    "ans": "A",
+    "exp": "Kusaha, Nepal."
+   },
+   {
+    "q": "The Kosi is a tributary of the:",
+    "opts": [
+     "Brahmaputra",
+     "Ganga",
+     "Yamuna",
+     "Mahanadi"
+    ],
+    "ans": "B",
+    "exp": "It joins the Ganga in Bihar."
+   }
+  ],
+  "angles": [
+   "Why are Bihar floods recurrent?",
+   "Role of India-Nepal cooperation in flood control."
+  ],
+  "examples": [
+   "Kosi Treaty 1954 and Barrage at Bhimnagar.",
+   "NDMA guidelines on floods."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2008 Bihar flood (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/2008_Bihar_flood"
+   }
+  ]
+ },
+ {
+  "id": "0829-companies-act-2013",
+  "date": "2013-08-29",
+  "year": 2013,
+  "title": "Companies Act 2013 receives Presidential assent",
+  "cat": "Economy",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "The Companies Act, 2013 received assent on 29 August 2013, replacing the 1956 Act. It introduced mandatory CSR, independent directors, a woman director, class action suits and stronger fraud investigation.",
+  "facts": [
+   "Assent on 29 August 2013; Section 1 effective 30 August 2013.",
+   "98 sections took effect on 12 September 2013; the remaining sections from 1 April 2014. (from memory)",
+   "Section 135 requires eligible companies to spend at least 2 per cent of average net profit on CSR through a CSR committee. (from memory)",
+   "NFRA was constituted on 1 October 2018 (Cabinet approval 1 March 2018) to oversee audit professionals.",
+   "The Act replaced the Companies Act 1956."
+  ],
+  "present": "CSR spend and corporate governance remain active policy areas; a decade-plus on, the Act is the foundation of India's corporate regulation (MCA, IBC and NFRA).",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Corporate governance and CSR",
+    "Inclusive growth",
+    "Ethics in business"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "New Companies Bill 2013 makes CSR indirectly mandatory: challenges",
+    "kind": "direct",
+    "note": "CSR mandate"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Statements on CSR rules in India",
+    "kind": "thematic",
+    "note": "Section 135 specifics"
+   },
+   {
+    "y": 2017,
+    "paper": "GS4",
+    "theme": "CSR makes companies more profitable and sustainable",
+    "kind": "thematic",
+    "note": "Ethics of CSR"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Companies Act 2013: assent 29 August 2013.",
+    "CSR under Section 135; 2 per cent of average net profit.",
+    "NFRA set up in 2018."
+   ],
+   "traps": [
+    "The 2013 Act replaced the 1956 Act, not the 2002 Competition Act.",
+    "CSR obligation applies to companies meeting thresholds, not all companies."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Mandatory versus voluntary CSR.",
+    "Governance: independent directors, women board members.",
+    "Enforcement via NFRA and SFIO."
+   ],
+   "way": [
+    "Improve CSR impact assessment and focus on aspirational districts.",
+    "Strengthen audit quality via NFRA."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "CSR obligations in India arise from Section __ of the Companies Act 2013:",
+    "opts": [
+     "129",
+     "135",
+     "149",
+     "166"
+    ],
+    "ans": "B",
+    "exp": "Section 135 covers CSR."
+   },
+   {
+    "q": "The Companies Act 2013 replaced:",
+    "opts": [
+     "Companies Act 1956",
+     "Competition Act 2002",
+     "SEBI Act 1992",
+     "IBC 2016"
+    ],
+    "ans": "A",
+    "exp": "1956 Act was replaced."
+   }
+  ],
+  "angles": [
+   "Evaluate India's mandatory CSR experiment.",
+   "Corporate governance reforms since 2013."
+  ],
+  "examples": [
+   "Unspent CSR amounts moved to an account after 2019 changes.",
+   "Aspirational districts programme."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Companies Act, 2013 (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Companies_Act,_2013"
+   }
+  ]
+ },
+ {
+  "id": "0829-larr-act-2013",
+  "date": "2013-08-29",
+  "year": 2013,
+  "title": "Lok Sabha passes the Land Acquisition (LARR) Bill",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "The Lok Sabha passed the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Bill on 29 August 2013. Rajya Sabha followed on 4 September, assent on 27 September 2013, and the Act commenced on 1 January 2014, replacing the 1894 Act.",
+  "facts": [
+   "Bill introduced in Lok Sabha on 7 September 2011; standing committee report on 17 May 2012.",
+   "Lok Sabha passed it on 29 August 2013; Rajya Sabha on 4 September 2013.",
+   "Assent 27 September 2013; commenced 1 January 2014.",
+   "Consent of 80 per cent of affected families for private projects and 70 per cent for public-private projects.",
+   "The 2014-15 ordinances to dilute consent lapsed after Rajya Sabha did not pass the amendment."
+  ],
+  "present": "Land remains a contested resource for infrastructure; states have brought their own amendments and the debate on consent and SIA continues.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Land reforms and acquisition",
+    "Rehabilitation and resettlement",
+    "Infrastructure"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "LARR Act 2013 effective 1 January 2014: what change",
+    "kind": "direct",
+    "note": "Provisions and implications"
+   },
+   {
+    "y": 2018,
+    "paper": "GS4",
+    "theme": "Case on advance knowledge of road projects and land",
+    "kind": "thematic",
+    "note": "Ethics in land deals"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "LARR Act 2013: commenced 1 January 2014.",
+    "Replaced the Land Acquisition Act 1894.",
+    "Consent: 80 per cent (private) and 70 per cent (PPP)."
+   ],
+   "traps": [
+    "Passage in Lok Sabha (August 2013) differs from assent (27 September 2013).",
+    "Consent is not required for government's own public-purpose projects."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Fair compensation and R and R.",
+    "Delay and project cost versus farmer rights.",
+    "Social impact assessment."
+   ],
+   "way": [
+    "Streamline SIA while retaining consent.",
+    "Digitise land records and use land pooling."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The LARR Act 2013 came into force on:",
+    "opts": [
+     "29 August 2013",
+     "27 September 2013",
+     "1 January 2014",
+     "1 April 2014"
+    ],
+    "ans": "C",
+    "exp": "Commenced 1 January 2014."
+   },
+   {
+    "q": "The Act replaced:",
+    "opts": [
+     "Land Acquisition Act 1894",
+     "Forest Rights Act",
+     "PESA Act",
+     "FRA 2006"
+    ],
+    "ans": "A",
+    "exp": "1894 Act was repealed."
+   }
+  ],
+  "angles": [
+   "Balancing development and farmers' rights under LARR.",
+   "Why did the 2015 amendment fail?"
+  ],
+  "examples": [
+   "Singur and Nandigram controversies earlier.",
+   "Supreme Court Indore Development Authority v Manoharlal (2020) on lapse."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "LARR Act 2013 (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Right_to_Fair_Compensation_and_Transparency_in_Land_Acquisition,_Rehabilitation_and_Resettlement_Act,_2013"
+   }
+  ]
+ }
+]

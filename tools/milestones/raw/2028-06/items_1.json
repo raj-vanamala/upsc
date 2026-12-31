@@ -1,0 +1,884 @@
+[
+ {
+  "id": "0607-gandhi-pietermaritzburg-1893",
+  "date": "1893-06-07",
+  "year": 1893,
+  "title": "Gandhi thrown off train at Pietermaritzburg",
+  "cat": "Personality",
+  "age": 135,
+  "label": "135 years",
+  "bg": "A 23-year-old barrister, Mohandas Gandhi, was removed from a first-class compartment at Pietermaritzburg, Natal, for refusing to move to the van compartment. The episode is traditionally treated as the spark of his encounter with racial discrimination and later satyagraha.",
+  "facts": [
+   "Incident dated night of 7 June 1893 (SA History Online and other accounts); Gandhi was in South Africa for a legal case of Dada Abdulla and Co.",
+   "He travelled Durban to Pretoria with a first-class ticket (from memory).",
+   "Natal Indian Congress was founded by him in 1894.",
+   "Satyagraha was first adopted at a Johannesburg mass meeting on 11 September 1906 against the Asiatic Registration (Black) Act (Wikipedia; Act name from memory).",
+   "He returned to India in 1915 at Gokhale's request (January from memory)."
+  ],
+  "present": "Gandhi's South African phase is the template for non-violent resistance and is cited in debates on discrimination, migrants' rights and civil disobedience.",
+  "link": {
+   "papers": [
+    "GS1",
+    "ESSAY",
+    "PSIR1"
+   ],
+   "micro": [
+    "Gandhian thought",
+    "Freedom struggle: Gandhi's early phase"
+   ],
+   "psir": [
+    "Political Theory: Gandhi"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Satyagraha and Indian nationalism",
+    "kind": "thematic",
+    "note": "Concept of satyagraha traced to South Africa"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Phoenix Settlement (1904, from memory) and Tolstoy Farm (1910, with Kallenbach) were Gandhi's South African communes.",
+    "Indian Opinion was the journal started in 1903.",
+    "Gandhi-Smuts agreement of 1914 followed the satyagraha (from memory)."
+   ],
+   "traps": [
+    "Gandhi did not launch satyagraha in 1893; it began in 1906.",
+    "Natal Indian Congress is not the Indian National Congress."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Racial discrimination as a trigger for political awakening.",
+    "Evolution from petitioning to mass non-violent resistance.",
+    "Diaspora as a resource for nationalism."
+   ],
+   "way": [
+    "Teach Gandhian methods through case studies.",
+    "Link to present India-South Africa ties and Pravasi Bharatiya Divas (9 January)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Natal Indian Congress was founded by:",
+    "opts": [
+     "Dadabhai Naoroji",
+     "M. K. Gandhi",
+     "G. K. Gokhale",
+     "Annie Besant"
+    ],
+    "ans": "B",
+    "exp": "Founded in 1894."
+   },
+   {
+    "q": "Satyagraha in South Africa was first launched in:",
+    "opts": [
+     "1893",
+     "1906",
+     "1914",
+     "1919"
+    ],
+    "ans": "B",
+    "exp": "Against the Asiatic Registration Act in 1906."
+   }
+  ],
+  "angles": [
+   "How did the South African experience shape Gandhi's technique of mass mobilisation?"
+  ],
+  "examples": [
+   "Pravasi Bharatiya Divas marks his 1915 return.",
+   "Mandela acknowledged Gandhian influence."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Gandhi in South Africa",
+    "u": "https://www.britannica.com/biography/Mahatma-Gandhi"
+   },
+   {
+    "t": "South African History Online: 7 June 1893",
+    "u": "https://sahistory.org.za/node/11151"
+   }
+  ]
+ },
+ {
+  "id": "0624-tilak-arrest-1908",
+  "date": "1908-06-24",
+  "year": 1908,
+  "title": "Bal Gangadhar Tilak arrested for sedition",
+  "cat": "History",
+  "age": 120,
+  "label": "120 years",
+  "bg": "Tilak was arrested in Bombay over articles in his paper Kesari written after the Muzaffarpur bombing. He was convicted under Section 124A and 153A IPC and sent to Mandalay, Burma. The case is a landmark in colonial curbs on the press.",
+  "facts": [
+   "Arrested in Bombay on 24 June 1908 after the complaint was filed that day (LiveLaw; contemporary Spectator report of arrest on Wednesday evening).",
+   "Charges: sedition (Section 124A) and Section 153A IPC over Kesari articles of 12 May and 9 June 1908 (LiveLaw).",
+   "Trial before Justice Davar with a special jury in July 1908; jury convicted by seven to two (Wikipedia gives 1909, which is wrong; date from memory).",
+   "Sentence: six years' transportation to Mandalay and a fine of Rs 1,000 (Wikipedia).",
+   "Released 16 June 1914 (Wikipedia); co-founded the Home Rule League in 1916 with Besant and Khaparde."
+  ],
+  "present": "Section 124A sedition remains under Supreme Court review since the 2022 stay; BNS section 152 replaced it in 2024, so the Tilak trials remain a reference point.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Extremist phase of nationalism",
+    "Press freedom and sedition law"
+   ],
+   "psir": [
+    "Indian nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1998,
+    "paper": "PRELIMS",
+    "theme": "Sequence: Tilak's Home Rule League, Komagata Maru, Gandhi's arrival in India",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 1998 tested Tilak Home Rule League chronology"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tilak coined 'Swaraj is my birthright' and edited Kesari and Mahratta.",
+    "Gita Rahasya was written in Mandalay prison.",
+    "Lucknow Pact 1916 reunited moderates, extremists and the Muslim League."
+   ],
+   "traps": [
+    "Tilak was not convicted for the Muzaffarpur bombing itself.",
+    "Tilak was jailed in 1908; Gandhi's sedition trial was in 1922."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial law as a tool of repression.",
+    "Press freedom and the limits of dissent.",
+    "Extremists versus moderates."
+   ],
+   "way": [
+    "Balance national security with free speech.",
+    "Narrow the definition of sedition-type offences to incitement of violence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Tilak was tried in 1908 for articles in:",
+    "opts": [
+     "Kesari",
+     "Young India",
+     "Harijan",
+     "Bande Mataram"
+    ],
+    "ans": "A",
+    "exp": "Kesari."
+   },
+   {
+    "q": "Tilak founded Home Rule League in:",
+    "opts": [
+     "1905",
+     "1916",
+     "1920",
+     "1908"
+    ],
+    "ans": "B",
+    "exp": "1916."
+   }
+  ],
+  "angles": [
+   "Examine the role of the press in the freedom struggle."
+  ],
+  "examples": [
+   "Kesari Trust continues in Pune."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Hansard: sentence on Mr Tilak",
+    "u": "https://api.parliament.uk/historic-hansard/commons/1908/jul/28/the-sentence-on-mr-tilak"
+   },
+   {
+    "t": "LiveLaw: Tilak sedition trials",
+    "u": "https://www.livelaw.in/a-look-back-at-tilaks-sedition-trials/"
+   }
+  ]
+ },
+ {
+  "id": "0618-rani-lakshmibai-1858",
+  "date": "1858-06-18",
+  "year": 1858,
+  "title": "Death of Rani Lakshmibai of Jhansi",
+  "cat": "History",
+  "age": 170,
+  "label": "170 years",
+  "bg": "The Rani of Jhansi died fighting British forces near Gwalior. Jhansi had been annexed under the Doctrine of Lapse after her husband's death, making her a symbol of the 1857 revolt.",
+  "facts": [
+   "Died 18 June 1858 at Kotah-ki-Serai near Gwalior (Wikipedia infobox; exact circumstances uncertain).",
+   "Raja Gangadhar Rao died 21 November 1853; Jhansi lapsed to the Company in 1854 under the Doctrine of Lapse.",
+   "Hugh Rose attacked Jhansi on 22 March 1858 and took it in early April; she escaped and reached Kalpi.",
+   "Rebels including Tantia Tope took Gwalior fort in late May 1858; Rose retook Gwalior on 19 June 1858.",
+   "Dalhousie introduced the Doctrine of Lapse; the Revolt led to the Government of India Act 1858."
+  ],
+  "present": "1857 historiography (Sepoy Mutiny versus First War of Independence) and women icons of history remain exam staples.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "1857 revolt",
+    "British annexation policies"
+   ],
+   "psir": [
+    "Indian nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS1",
+    "theme": "1857 as culmination of local rebellions",
+    "kind": "thematic",
+    "note": "Causes of 1857"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "1857 as watershed in British policy",
+    "kind": "thematic",
+    "note": "Aftermath"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Sepoy Mutiny or First War of Independence",
+    "kind": "thematic",
+    "note": "Historiography"
+   },
+   {
+    "y": 2004,
+    "paper": "PRELIMS",
+    "theme": "Chronological order of annexation: Jhansi, Sambalpur, Satara",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2004 on Doctrine of Lapse annexations"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Doctrine of Lapse applied to Satara 1848, Jhansi 1854, Nagpur 1854.",
+    "Government of India Act 1858 ended Company rule.",
+    "Queen Victoria's Proclamation of 1 November 1858."
+   ],
+   "traps": [
+    "Doctrine of Lapse was Dalhousie's policy, not Wellesley's Subsidiary Alliance.",
+    "The Revolt did not spread across all of India."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Annexation grievances of rulers.",
+    "Role of women in 1857.",
+    "Historiography of the revolt."
+   ],
+   "way": [
+    "Treat the revolt as a multi-causal event.",
+    "Use local memory, museums and archives to teach plural history."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Doctrine of Lapse was associated with:",
+    "opts": [
+     "Wellesley",
+     "Dalhousie",
+     "Canning",
+     "Curzon"
+    ],
+    "ans": "B",
+    "exp": "Governor-General Dalhousie."
+   },
+   {
+    "q": "Rani of Jhansi's allies in Gwalior included:",
+    "opts": [
+     "Tantia Tope",
+     "Bahadur Shah",
+     "Nana Sahib alone",
+     "Kunwar Singh"
+    ],
+    "ans": "A",
+    "exp": "She joined Tantia Tope."
+   }
+  ],
+  "angles": [
+   "Why did 1857 fail despite wide participation?"
+  ],
+  "examples": [
+   "Rani Lakshmibai Central Agricultural University, Jhansi."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Lakshmi Bai",
+    "u": "https://www.britannica.com/biography/Lakshmi-Bai"
+   },
+   {
+    "t": "Wikipedia: Rani of Jhansi",
+    "u": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+   }
+  ]
+ },
+ {
+  "id": "0621-rajaji-governor-general-1948",
+  "date": "1948-06-21",
+  "year": 1948,
+  "title": "C. Rajagopalachari becomes Governor-General of India",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80 years",
+  "bg": "Mountbatten left office and Rajagopalachari became the last Governor-General and the only Indian to hold the post. He served until the Constitution came into force on 26 January 1950.",
+  "facts": [
+   "Took over on 21 June 1948 and served to 26 January 1950 (Wikipedia infobox).",
+   "Mountbatten was the first Governor-General of independent India from 15 August 1947.",
+   "Post replaced by the President on 26 January 1950; Rajendra Prasad took over.",
+   "Premier of Madras 1937-39, Chief Minister 1952-54 (Wikipedia).",
+   "Founded the Swatantra Party in 1959; Bharat Ratna in 1954 (Wikipedia)."
+  ],
+  "present": "The Governor-General episode illustrates the dominion phase between 1947 and 1950 and the constitutional transition to a republic.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Transition to republic",
+    "Constitutional office of head of state"
+   ],
+   "psir": [
+    "Indian government and politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2010,
+    "paper": "PRE",
+    "theme": "Rajaji's pamphlet The Way Out",
+    "kind": "thematic",
+    "note": "Rajaji after Quit India"
+   },
+   {
+    "y": 2023,
+    "paper": "PRE",
+    "theme": "Act designating Governor General of India",
+    "kind": "thematic",
+    "note": "Offices under constitutional acts"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Indian Independence Act 1947 made India a dominion.",
+    "Constitution adopted on 26 November 1949 and in force 26 January 1950.",
+    "Rajaji earlier proposed the CR Formula 1944."
+   ],
+   "traps": [
+    "Rajaji was the last, not the first, Governor-General.",
+    "Mountbatten was also Viceroy until 15 August 1947."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Dominion status versus republic.",
+    "Role of ceremonial head of state.",
+    "Rajaji's political range."
+   ],
+   "way": [
+    "Study the transition through Constituent Assembly records.",
+    "Contrast the Governor-General with the President."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Last Governor-General of India was:",
+    "opts": [
+     "Mountbatten",
+     "C. Rajagopalachari",
+     "Rajendra Prasad",
+     "Lord Wavell"
+    ],
+    "ans": "B",
+    "exp": "1948-1950."
+   },
+   {
+    "q": "The office of Governor-General ended on:",
+    "opts": [
+     "15 Aug 1947",
+     "26 Jan 1950",
+     "26 Nov 1949",
+     "21 June 1948"
+    ],
+    "ans": "B",
+    "exp": "Replaced by the President."
+   }
+  ],
+  "angles": [
+   "How did the 1947-50 period shape India's constitutional order?"
+  ],
+  "examples": [
+   "CR Formula 1944 and Swatantra Party."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Rajagopalachari",
+    "u": "https://www.britannica.com/biography/Chakravarti-Rajagopalachari"
+   },
+   {
+    "t": "Wikipedia: C. Rajagopalachari",
+    "u": "https://en.wikipedia.org/wiki/Chakravarti_Rajagopalachari"
+   }
+  ]
+ },
+ {
+  "id": "0624-berlin-blockade-1948",
+  "date": "1948-06-24",
+  "year": 1948,
+  "title": "Berlin Blockade begins",
+  "cat": "IR",
+  "age": 80,
+  "label": "80 years",
+  "bg": "The Soviet Union cut road, rail and canal access to West Berlin after Western powers introduced a new currency. The Western airlift that followed was an early crisis of the Cold War.",
+  "facts": [
+   "Blockade began 24 June 1948 and ended 12 May 1949; airlift began 26 June 1948 and ran to 30 September 1949 (Wikipedia).",
+   "Trigger: Deutsche Mark announced 18 June and introduced in the western zones around 20-21 June 1948; Soviets refused it in Berlin.",
+   "The Allies supplied West Berlin by airlift.",
+   "NATO was formed in April 1949 during the crisis (from memory).",
+   "West Germany (FRG) emerged in May 1949 and East Germany (GDR) in October 1949 (from memory)."
+  ],
+  "present": "Cold War flashpoints remain relevant for the Russia-NATO confrontation and discussions on spheres of influence.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War",
+    "Division of Germany"
+   ],
+   "psir": [
+    "Comparative politics and IR: Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Cold War crises"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Truman Doctrine 1947 and Marshall Plan 1948 preceded it.",
+    "Warsaw Pact formed in 1955.",
+    "Berlin Wall built in 1961 and fell in 1989."
+   ],
+   "traps": [
+    "Berlin Wall (1961) is different from the blockade (1948-49).",
+    "NATO was formed after the blockade began, not before."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Containment and Soviet response.",
+    "Role of currency in geopolitics.",
+    "Division of Germany."
+   ],
+   "way": [
+    "Use diplomacy and deterrence to manage flashpoints.",
+    "Learn from airlift logistics for humanitarian response."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Berlin blockade began in:",
+    "opts": [
+     "1945",
+     "1948",
+     "1953",
+     "1961"
+    ],
+    "ans": "B",
+    "exp": "1948."
+   },
+   {
+    "q": "NATO was formed in:",
+    "opts": [
+     "1947",
+     "1949",
+     "1955",
+     "1961"
+    ],
+    "ans": "B",
+    "exp": "April 1949."
+   }
+  ],
+  "angles": [
+   "Cold War crises as precursors of present great-power rivalry."
+  ],
+  "examples": [
+   "Berlin airlift as logistical feat."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Berlin blockade",
+    "u": "https://www.britannica.com/event/Berlin-blockade"
+   },
+   {
+    "t": "Wikipedia: Berlin Blockade",
+    "u": "https://en.wikipedia.org/wiki/Berlin_Blockade"
+   }
+  ]
+ },
+ {
+  "id": "0628-tito-stalin-split-1948",
+  "date": "1948-06-28",
+  "year": 1948,
+  "title": "Cominform expels Yugoslavia: Tito-Stalin split",
+  "cat": "IR",
+  "age": 80,
+  "label": "80 years",
+  "bg": "The Cominform resolution of June 1948 condemned the Yugoslav communist leadership under Josip Broz Tito. The split showed that communist states could pursue independent paths and later fed non-alignment.",
+  "facts": [
+   "Cominform resolution on the Yugoslav party dated 28 June 1948 (Wikipedia: Tito-Stalin split).",
+   "Cominform had been set up in September 1947 (Wikipedia).",
+   "Yugoslavia stayed communist but outside the Soviet bloc.",
+   "Tito, Nehru and Nasser were founders of the Non-Aligned Movement (from memory).",
+   "First NAM summit: Belgrade, 1961 (from memory)."
+  ],
+  "present": "Debates on strategic autonomy and non-alignment 2.0 draw on the experience of independent-minded states.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War",
+    "Non-Aligned Movement"
+   ],
+   "psir": [
+    "IR: NAM, India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Cold War blocs"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tito led Yugoslavia from 1945 to 1980.",
+    "NAM held first summit in Belgrade in 1961.",
+    "Bandung Conference 1955 preceded NAM."
+   ],
+   "traps": [
+    "Yugoslavia was communist but not in the Warsaw Pact.",
+    "Cominform is different from Comintern."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Bloc discipline versus national communism.",
+    "Origins of non-alignment.",
+    "India-Yugoslavia ties."
+   ],
+   "way": [
+    "Revisit strategic autonomy in a multipolar order.",
+    "Use plurilateralism rather than blocs."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "First NAM summit was held at:",
+    "opts": [
+     "Bandung",
+     "Belgrade",
+     "Cairo",
+     "Havana"
+    ],
+    "ans": "B",
+    "exp": "1961."
+   },
+   {
+    "q": "Tito's Yugoslavia was expelled from:",
+    "opts": [
+     "Warsaw Pact",
+     "Cominform",
+     "NATO",
+     "Comecon alone"
+    ],
+    "ans": "B",
+    "exp": "Cominform, 1948."
+   }
+  ],
+  "angles": [
+   "Is non-alignment relevant in a multipolar world?"
+  ],
+  "examples": [
+   "India's multi-alignment policy."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Tito",
+    "u": "https://www.britannica.com/biography/Josip-Broz-Tito"
+   },
+   {
+    "t": "Wikipedia: Tito-Stalin split",
+    "u": "https://en.wikipedia.org/wiki/Tito%E2%80%93Stalin_split"
+   }
+  ]
+ },
+ {
+  "id": "0623-spm-death-1953",
+  "date": "1953-06-23",
+  "year": 1953,
+  "title": "Death of Syama Prasad Mookerjee in custody",
+  "cat": "Polity",
+  "age": 75,
+  "label": "75 years",
+  "bg": "Mookerjee, founder of the Bharatiya Jana Sangh, was arrested for entering Jammu and Kashmir without a permit during the Praja Parishad agitation and died in detention in Srinagar. His death shaped debate on the state's special status.",
+  "facts": [
+   "Arrested 11 May 1953 at Lakhanpur and died 23 June 1953 in Srinagar (sources checked).",
+   "He travelled to protest the permit system and special status of the state.",
+   "He founded the Bharatiya Jana Sangh in 1951 and had been Industry minister in Nehru's cabinet.",
+   "Sheikh Abdullah was dismissed as PM within two months of the death.",
+   "Article 370 was abrogated on 5 August 2019."
+  ],
+  "present": "The J&K Reorganisation Act 2019 and the 2019-2024 changes recall the 1953 slogan 'one constitution, one flag'; sources on his death are partisan, no independent inquiry is established.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Kashmir integration",
+    "Article 370"
+   ],
+   "psir": [
+    "Indian federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "How temporary is Article 370",
+    "kind": "thematic",
+    "note": "Special status"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "J&K assembly after 2019 Act",
+    "kind": "thematic",
+    "note": "Present status"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 370 is in Part XXI (temporary provisions).",
+    "Permit system for entering J&K was later abolished.",
+    "Jana Sangh became BJP in 1980."
+   ],
+   "traps": [
+    "Permit system was not under Article 370 itself.",
+    "Mookerjee died in 1953, not 1950."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism and asymmetry.",
+    "Partisan history and evidence.",
+    "Integration of princely states."
+   ],
+   "way": [
+    "Rely on archival evidence over partisan claims.",
+    "Complete democratic restoration in J&K."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Jana Sangh was founded in:",
+    "opts": [
+     "1947",
+     "1951",
+     "1957",
+     "1964"
+    ],
+    "ans": "B",
+    "exp": "1951."
+   },
+   {
+    "q": "Article 370 was abrogated in:",
+    "opts": [
+     "2015",
+     "2019",
+     "2021",
+     "2024"
+    ],
+    "ans": "B",
+    "exp": "5 August 2019."
+   }
+  ],
+  "angles": [
+   "Evaluate the integration of Jammu and Kashmir since 1947."
+  ],
+  "examples": [
+   "J&K assembly elections held in 2024."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Deccan Chronicle report",
+    "u": "https://www.deccanchronicle.com/nation/bjp-questions-sheikh-abdullahs-role-in-syama-prasad-mookerjees-1953-death-in-kashmir-1965781"
+   },
+   {
+    "t": "ThePrint explainer",
+    "u": "https://theprint.in/india/how-syama-prasad-mookerjee-launched-first-nationwide-campaign-on-jk-and-paid-with-his-life/446397"
+   }
+  ]
+ },
+ {
+  "id": "0612-npt-unga-1968",
+  "date": "1968-06-12",
+  "year": 1968,
+  "title": "UNGA commends the Nuclear Non-Proliferation Treaty",
+  "cat": "IR",
+  "age": 60,
+  "label": "Diamond (60)",
+  "bg": "The UN General Assembly endorsed the NPT text, which opened for signature on 1 July 1968 and entered into force in 1970. India refused to sign as it divides states into nuclear haves and have-nots.",
+  "facts": [
+   "UNGA resolution 2373 (XXII) of 12 June 1968 on the NPT, adopted 95-4-21 (UN digital library and voting records).",
+   "Opened for signature 1 July 1968; in force 5 March 1970.",
+   "Nuclear-weapon states are those that exploded a device before 1 January 1967 (Wikipedia).",
+   "Extended indefinitely in May 1995 (Wikipedia).",
+   "India, Israel, Pakistan and South Sudan remain outside; North Korea acceded 1985 and announced withdrawal in 2003 (Wikipedia).",
+   "The 2026 Review Conference (ended 22 May 2026) failed to adopt a consensus outcome document, the third straight failure; the next conference is set for 2031 (Arms Control Association)."
+  ],
+  "present": "India's NPT stance and NSG debate continue; the 2026 NPT Review Conference ended without consensus on 22 May 2026, so the 2028 anniversary falls in a weakened regime.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Nuclear non-proliferation",
+    "India's nuclear doctrine"
+   ],
+   "psir": [
+    "IR: nuclear order"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT failed to achieve disarmament",
+    "kind": "direct",
+    "note": "Deficiencies of NPT"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign NPT",
+    "kind": "direct",
+    "note": "Reasons"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's persistent refusal to sign NPT",
+    "kind": "direct",
+    "note": "Reasons"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "India calls NPT discriminatory.",
+    "Review conferences are held every five years.",
+    "CTBT was adopted in 1996 and is not in force."
+   ],
+   "traps": [
+    "India is not an NPT party but has a no-first-use doctrine.",
+    "NPT is not the same as CTBT."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Discrimination of haves and have-nots.",
+    "Disarmament versus non-proliferation.",
+    "India's de facto nuclear status."
+   ],
+   "way": [
+    "Pursue India-specific safeguards.",
+    "Support FMCT and credible minimum deterrence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "NPT entered into force in:",
+    "opts": [
+     "1968",
+     "1970",
+     "1975",
+     "1995"
+    ],
+    "ans": "B",
+    "exp": "1970."
+   },
+   {
+    "q": "States defined as nuclear-weapon states by NPT tested before:",
+    "opts": [
+     "1 Jan 1945",
+     "1 Jan 1967",
+     "1 Jan 1974",
+     "1 Jan 1998"
+    ],
+    "ans": "B",
+    "exp": "Before 1 January 1967."
+   }
+  ],
+  "angles": [
+   "Why does India refuse to sign the NPT?"
+  ],
+  "examples": [
+   "1974 Pokhran and 1998 tests."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN Office for Disarmament Affairs: NPT",
+    "u": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+   },
+   {
+    "t": "Arms Control Association: 2026 NPT RevCon",
+    "u": "https://www.armscontrol.org/act/2026-06/news/2026-npt-review-conference-stymied-disputes"
+   },
+   {
+    "t": "UN Digital Library: A/RES/2373(XXII)",
+    "u": "https://digitallibrary.un.org/record/671966"
+   }
+  ]
+ }
+]

@@ -1,0 +1,965 @@
+[
+ {
+  "id": "1101-queens-proclamation-1858",
+  "date": "1858-11-01",
+  "year": 1858,
+  "title": "Queen Victoria's Proclamation read at Allahabad",
+  "cat": "History",
+  "age": 170,
+  "label": "170th anniversary",
+  "bg": "After the Government of India Act 1858 (2 August) transferred power from the East India Company to the Crown, Lord Canning read Queen Victoria's Proclamation at Allahabad on 1 November 1858. It announced direct Crown rule and promised policy on princes, religion and public service.",
+  "facts": [
+   "Read by Lord Canning at a durbar in Allahabad on 1 November 1858; Canning became the first Viceroy.",
+   "Promised no further annexation of Indian States and respect for the rights, dignity and honour of princes.",
+   "Promised non-interference in religious belief and worship of Indian subjects.",
+   "Declared equal and impartial admission to public service irrespective of race or creed, subject to ability.",
+   "Government of India Act 1858 created the Secretary of State for India and the Council of India (15 members), abolishing the Board of Control."
+  ],
+  "present": "The 170th year is a standard prompt for the debate on how far post-1857 Crown rule kept its promises, and for the roots of the divide-and-rule and martial-race policies.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Consequences of the Revolt of 1857",
+    "Colonial administrative policy",
+    "Princely States and paramountcy"
+   ],
+   "psir": [
+    "Modern India: colonial legacy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Objects of Queen Victoria's Proclamation (1858)",
+    "kind": "direct",
+    "note": "Non-annexation, religious tolerance, public service eligibility"
+   },
+   {
+    "y": 2006,
+    "paper": "PRELIMS",
+    "theme": "Statements on Charter Acts and Government of India Act 1858",
+    "kind": "thematic",
+    "note": "Chronology of constitutional Acts"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "1857 as watershed in evolution of British policies",
+    "kind": "thematic",
+    "note": "Policy shift after 1857 includes the Proclamation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Proclamation read at Allahabad on 1 November 1858 by Lord Canning.",
+    "The 1858 Act ended the Company's rule and created the Secretary of State for India with a Council.",
+    "It promised equal eligibility for public service irrespective of race or creed."
+   ],
+   "traps": [
+    "Government of India Act 1858 (August) and the Proclamation (1 November) are different instruments.",
+    "The Proclamation promised no annexation; the Doctrine of Lapse was dropped, but paramountcy continued."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Continuity: Crown rule changed the form, not the extractive economic logic of the colonial state.",
+    "Princes and army: loyal princes were protected, the army was reorganised on a divide-and-balance basis.",
+    "Promises versus practice on equal service and religious neutrality (ICS exam held in London)."
+   ],
+   "way": [
+    "Teach the Proclamation alongside the 1861 Councils Act and the 1892 Act as a step in constitutional evolution.",
+    "Use it as a source-based example of how colonial promises were used by moderate nationalists."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Queen Victoria's Proclamation of 1858 was read at:",
+    "opts": [
+     "Calcutta",
+     "Allahabad",
+     "Delhi",
+     "Bombay"
+    ],
+    "ans": "B",
+    "exp": "Lord Canning read it at Allahabad on 1 November 1858."
+   },
+   {
+    "q": "Which of the following was promised in the Proclamation of 1858?",
+    "opts": [
+     "No further annexation of Indian States",
+     "Universal adult franchise",
+     "Abolition of the Indian Civil Service",
+     "Legislative assembly for India"
+    ],
+    "ans": "A",
+    "exp": "It promised no further territorial expansion and respect for princely rights."
+   }
+  ],
+  "angles": [
+   "Did the Queen's Proclamation of 1858 mark a real change in British policy toward India?",
+   "Discuss the impact of 1857 on British policy toward princes, army and social reform."
+  ],
+  "examples": [
+   "Moderate leaders later cited the Proclamation's equal service promise to demand simultaneous ICS exams.",
+   "The Indian Councils Act 1861 followed, restoring legislative devolution and nominating Indians to the Viceroy's council."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "British Library: Queen Victoria's Proclamation 1858",
+    "u": "https://www.bl.uk/collection-items/queen-victorias-proclamation-1858"
+   },
+   {
+    "t": "Britannica: Government of India Act 1858",
+    "u": "https://www.britannica.com/topic/Government-of-India-Act-1858"
+   }
+  ]
+ },
+ {
+  "id": "1101-karnataka-renamed-1973",
+  "date": "1973-11-01",
+  "year": 1973,
+  "title": "Mysore State renamed Karnataka",
+  "cat": "Polity",
+  "age": 55,
+  "label": "55 years",
+  "bg": "Mysore State, formed on 1 November 1956 by merging Kannada-speaking areas under the States Reorganisation Act 1956, was renamed Karnataka on 1 November 1973. The change under Chief Minister D. Devaraj Urs reflected the Kannada identity movement and is celebrated as Karnataka Rajyotsava.",
+  "facts": [
+   "Mysore State was formed on 1 November 1956, merging Kannada-speaking areas of Bombay, Hyderabad, Madras and Coorg with old Mysore.",
+   "Renamed Karnataka on 1 November 1973 under Chief Minister D. Devaraj Urs.",
+   "Mysore State (Alteration of Name) Act, 1973 (Act 31 of 1973) took effect 1 November 1973; sources differ on parliamentary passage dates (Lok Sabha July-August 1973).",
+   "Kannada got Classical Language status in 2008 (from memory).",
+   "Article 3 allows Parliament to alter name of any State by a simple majority after the President refers the bill to the State legislature."
+  ],
+  "present": "The 55th year ties to the language-identity debate seen in the three-language policy, delimitation and Kannada signage and reservation controversies in Karnataka.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Linguistic reorganisation of States",
+    "Article 3 and State names",
+    "Regional identity"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Regionalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation of Indian States driven by pressure from below",
+    "kind": "thematic",
+    "note": "Language politics behind State formation"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Has the formation of linguistic states strengthened Indian unity",
+    "kind": "thematic",
+    "note": "Evaluation of linguistic States"
+   },
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Formation of new States and economy",
+    "kind": "thematic",
+    "note": "New States debate"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mysore became Karnataka on 1 November 1973.",
+    "State boundaries and names can be changed by Parliament under Article 3 by simple majority.",
+    "Karnataka Rajyotsava is observed on 1 November."
+   ],
+   "traps": [
+    "Mysore State (1956) and Karnataka (1973) are two steps; the State was formed in 1956, not 1973.",
+    "An Article 3 change is not an amendment under Article 368, though Article 4 clarifies this."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Language and identity as an organising principle after the States Reorganisation Commission (1955).",
+    "Name change shows federal flexibility under Article 3 with the State's views being advisory only.",
+    "Tension between regional language pride and national integration, migrants and Hindi."
+   ],
+   "way": [
+    "Balance Kannada promotion with inclusive language policy for migrants.",
+    "Settle name and boundary issues through consultation, not agitation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mysore State was renamed Karnataka in:",
+    "opts": [
+     "1956",
+     "1969",
+     "1973",
+     "1980"
+    ],
+    "ans": "C",
+    "exp": "The change took effect on 1 November 1973."
+   },
+   {
+    "q": "Under which Article can Parliament change the name of a State?",
+    "opts": [
+     "Article 2",
+     "Article 3",
+     "Article 4",
+     "Article 368"
+    ],
+    "ans": "B",
+    "exp": "Article 3 covers altering areas, boundaries and names of States."
+   }
+  ],
+  "angles": [
+   "Evaluate linguistic reorganisation of States, with Karnataka as an example.",
+   "How does Article 3 make India an indestructible union of destructible States?"
+  ],
+  "examples": [
+   "Madras State became Tamil Nadu in 1969, a parallel renaming.",
+   "Odisha replaced Orissa in 2011 (Constitution 96th Amendment, for Oriya to Odia)."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Karnataka Government: Karnataka Rajyotsava",
+    "u": "https://www.karnataka.gov.in"
+   },
+   {
+    "t": "Britannica: Karnataka",
+    "u": "https://www.britannica.com/place/Karnataka"
+   },
+   {
+    "t": "Deccan Herald / Parliament debates 1973 (search result)",
+    "u": "https://www.deccanherald.com/specials/united-by-a-new-name-2741727"
+   }
+  ]
+ },
+ {
+  "id": "1101-maastricht-1993",
+  "date": "1993-11-01",
+  "year": 1993,
+  "title": "Maastricht Treaty enters into force; European Union created",
+  "cat": "IR",
+  "age": 35,
+  "label": "35 years",
+  "bg": "The Treaty on European Union, signed at Maastricht on 7 February 1992, entered into force on 1 November 1993. It created the European Union, set out Economic and Monetary Union with a path to a single currency, and added common foreign and justice policy pillars to the European Communities.",
+  "facts": [
+   "Signed 7 February 1992 at Maastricht; in force 1 November 1993 (confirmed).",
+   "Established the EU with three pillars: European Communities, Common Foreign and Security Policy, Justice and Home Affairs. (from memory)",
+   "Laid the path to Economic and Monetary Union and the euro; euro launched in 1999 and notes and coins in 2002. (from memory)",
+   "Introduced citizenship of the Union. (from memory)",
+   "Later changed by the Amsterdam (1997), Nice (2001) and Lisbon (2007, in force 2009) treaties. (from memory)"
+  ],
+  "present": "Renewed interest in EU strategic autonomy, defence spending and enlargement, and in India-EU trade and security cooperation, make the Maastricht base a recurring PSIR2 theme.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "EU and regional groupings",
+    "India-EU relations"
+   ],
+   "psir": [
+    "IR: Regional organisations - EU"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Statements on the European Union and its earlier name",
+    "kind": "direct",
+    "note": "Origin of the EU"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of the EU as influential regional organisation",
+    "kind": "direct",
+    "note": "Institutional evolution of the EU"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit and regionalisation initiated by the EU",
+    "kind": "thematic",
+    "note": "Limits of EU integration"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-EU partnership under tariff threats",
+    "kind": "thematic",
+    "note": "Present India-EU ties"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Maastricht Treaty is formally the Treaty on European Union.",
+    "It came into force on 1 November 1993; signed in 1992.",
+    "Euro was introduced as accounting currency in 1999."
+   ],
+   "traps": [
+    "Treaty of Rome (1957) created the EEC; Maastricht created the EU.",
+    "Not every EU member is in the eurozone; Denmark had an opt-out and others have not met convergence criteria."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Deepening versus widening: single currency, Schengen and enlargement.",
+    "Democratic deficit and Euroscepticism leading to Brexit.",
+    "Strategic autonomy and the shift to defence and economic security after Ukraine."
+   ],
+   "way": [
+    "India should pursue trade, technology and defence partnership with the EU without being drawn into blocs.",
+    "Study the EU as a model for regional integration for SAARC and BIMSTEC discussions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The European Union was formally established by:",
+    "opts": [
+     "Treaty of Rome",
+     "Maastricht Treaty",
+     "Treaty of Lisbon",
+     "Treaty of Paris"
+    ],
+    "ans": "B",
+    "exp": "Maastricht Treaty (in force 1 November 1993) created the EU."
+   },
+   {
+    "q": "The euro was launched as a currency (accounting form) in:",
+    "opts": [
+     "1993",
+     "1999",
+     "2002",
+     "2009"
+    ],
+    "ans": "B",
+    "exp": "1999 for electronic use; notes and coins followed in 2002."
+   }
+  ],
+  "angles": [
+   "Evaluate the EU as a model of regional integration after Brexit.",
+   "Does the EU's pursuit of strategic autonomy open space for India?"
+  ],
+  "examples": [
+   "Brexit (2016 referendum, 2020 exit) shows the limit of deepening.",
+   "Croatia joined the eurozone on 1 January 2023."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "EU: The Maastricht Treaty",
+    "u": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99/treaty-maastricht_en"
+   },
+   {
+    "t": "Britannica: Maastricht Treaty",
+    "u": "https://www.britannica.com/event/Maastricht-Treaty"
+   }
+  ]
+ },
+ {
+  "id": "1103-operation-cactus-1988",
+  "date": "1988-11-03",
+  "year": 1988,
+  "title": "Operation Cactus: Indian military helps foil coup in Maldives",
+  "cat": "Security",
+  "age": 40,
+  "label": "Ruby Jubilee",
+  "bg": "On 3 November 1988 mercenaries of the Sri Lankan Tamil group PLOTE tried to overthrow Maldivian President Maumoon Abdul Gayoom. At his request, India airlifted paratroopers from Agra to Hulule within hours, restored order and intercepted the fleeing hijackers at sea.",
+  "facts": [
+   "Coup attempt began on 3 November 1988 by PLOTE mercenaries (estimates vary from about 80 to 200) backed by Maldivian businessman Abdullah Luthufee against President Gayoom.",
+   "Operation Cactus: India's Cabinet approved on 3 November; 50th Independent Parachute Brigade was airlifted in IL-76s, a second wave arrived on 4 November.",
+   "Indian Navy frigates INS Godavari and INS Betwa (and INS Tir) intercepted the hijacked freighter MV Progress Light; MARCOS commandos boarded it and captured mercenaries.",
+   "Rajiv Gandhi was Prime Minister; no Indian casualties in the operation, hostages were killed by mercenaries.",
+   "India and Maldives established diplomatic relations in 1965 (from memory)."
+  ],
+  "present": "The 40th year comes as India-Maldives ties swing between friction and cooperation after the 2023 election; PSIR2 2026 already asked about sixty years of diplomatic ties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India and its neighbourhood: Maldives",
+    "Indian Ocean security"
+   ],
+   "psir": [
+    "India's Foreign Policy: neighbourhood, Indian Ocean"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "Factors of India-Maldives relations on the eve of sixty years of ties",
+    "kind": "direct",
+    "note": "Maldives relations evaluation"
+   },
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Geopolitical importance of Maldives for India, trade and energy",
+    "kind": "direct",
+    "note": "Strategic value of Maldives"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Political developments in Maldives and concern for India",
+    "kind": "direct",
+    "note": "Domestic politics of Maldives"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Operation Cactus was launched in 1988 under PM Rajiv Gandhi.",
+    "Beneficiary: President Maumoon Abdul Gayoom of Maldives.",
+    "Maldives lies in the Indian Ocean on the 8-degree and 1.5-degree channels near Lakshadweep."
+   ],
+   "traps": [
+    "Operation Cactus (Maldives, 1988) differs from Operation Pawan (IPKF, Sri Lanka, 1987).",
+    "India intervened at the invitation of the Maldivian government, so it was not an invasion."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Doctrine of limited, invited intervention in the neighbourhood.",
+    "Strategic geography: sea lanes, Lakshadweep proximity and Chinese presence.",
+    "Domestic politics of the Maldives: India Out versus India First swings."
+   ],
+   "way": [
+    "Back development finance (credit lines, currency swap) with people-centred projects.",
+    "Keep security cooperation institutional through Colombo Security Conclave and joint exercises."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Cactus (1988) was an Indian military operation in:",
+    "opts": [
+     "Sri Lanka",
+     "Maldives",
+     "Seychelles",
+     "Mauritius"
+    ],
+    "ans": "B",
+    "exp": "India helped foil a coup against President Gayoom."
+   },
+   {
+    "q": "Which Indian PM ordered Operation Cactus?",
+    "opts": [
+     "V.P. Singh",
+     "Rajiv Gandhi",
+     "Indira Gandhi",
+     "P.V. Narasimha Rao"
+    ],
+    "ans": "B",
+    "exp": "Rajiv Gandhi was PM in November 1988."
+   }
+  ],
+  "angles": [
+   "Assess India's role as a net security provider with the example of Operation Cactus.",
+   "How should India manage competing great-power influence in the Maldives?"
+  ],
+  "examples": [
+   "Operation Sukoon (2006) and Operation Raahat (2015) show India's later evacuation operations.",
+   "Male water crisis 2014: India sent water by air and ship (Operation Neer)."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Britannica: Maldives history",
+    "u": "https://www.britannica.com/place/Maldives/History"
+   },
+   {
+    "t": "MEA: India-Maldives relations",
+    "u": "https://www.mea.gov.in/Portal/ForeignRelation/Maldives_January_2025.pdf"
+   },
+   {
+    "t": "Wikipedia: 1988 Maldives coup attempt",
+    "u": "https://en.wikipedia.org/wiki/1988_Maldives_coup_attempt"
+   }
+  ]
+ },
+ {
+  "id": "1104-draft-constitution-1948",
+  "date": "1948-11-04",
+  "year": 1948,
+  "title": "Ambedkar introduces the Draft Constitution in the Constituent Assembly",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80 years",
+  "bg": "On 4 November 1948 Dr B.R. Ambedkar, Chairman of the Drafting Committee, moved the motion to consider the Draft Constitution in the Constituent Assembly. General discussion followed to 9 November, and clause-by-clause consideration ran from 15 November 1948 to 17 October 1949.",
+  "facts": [
+   "Drafting Committee was appointed on 29 August 1947 with Ambedkar as Chairman.",
+   "The draft was submitted to the Assembly President Rajendra Prasad in February 1948 and published for comment.",
+   "Ambedkar moved the motion on 4 November 1948; first reading continued till 9 November.",
+   "Second reading (clause by clause) ran from 15 November 1948 to 17 October 1949; third reading began 14 November 1949.",
+   "Constitution was adopted on 26 November 1949 and came into force on 26 January 1950."
+  ],
+  "present": "The 80th year sits near Constitution Day (26 November) and the 79th anniversary of adoption; debates on basic structure, federalism and constitutional morality keep Ambedkar's speeches live.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Making of the Constitution",
+    "Constituent Assembly committees",
+    "Ambedkar's constitutional ideas"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Constitution"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Statements on Constitution Day and the Drafting Committee",
+    "kind": "direct",
+    "note": "Adoption date and Constitution Day"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Political democracy cannot last unless social democracy lies at its base",
+    "kind": "thematic",
+    "note": "Ambedkar's 25 November 1949 warning"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "Ambedkar's ideas on constitutionalism",
+    "kind": "thematic",
+    "note": "Constitutional morality"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Drafting Committee set up on 29 August 1947, Ambedkar its Chairman.",
+    "Constitution adopted on 26 November 1949 and in force 26 January 1950.",
+    "Constituent Assembly sat for 2 years, 11 months and 18 days."
+   ],
+   "traps": [
+    "Date of adoption (26 November 1949) differs from commencement (26 January 1950).",
+    "B.N. Rau was constitutional adviser and prepared the first draft; Ambedkar chaired the Drafting Committee."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Process: debates were inclusive, borrowing from many constitutions with Indian adaptation.",
+    "Ambedkar's warnings: social democracy, hero worship, grammar of anarchy.",
+    "Critiques: Gandhian, federal and tribal voices that were thinly represented."
+   ],
+   "way": [
+    "Use Constitution Day for civic education on rights and duties.",
+    "Link constitutional morality to institutional restraint in debates over Governors, ordinances and judicial appointments."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who was the Chairman of the Drafting Committee of the Constituent Assembly?",
+    "opts": [
+     "Rajendra Prasad",
+     "B.R. Ambedkar",
+     "B.N. Rau",
+     "Jawaharlal Nehru"
+    ],
+    "ans": "B",
+    "exp": "Ambedkar chaired the seven-member Drafting Committee."
+   },
+   {
+    "q": "Ambedkar introduced the Draft Constitution for consideration on:",
+    "opts": [
+     "13 December 1946",
+     "4 November 1948",
+     "26 November 1949",
+     "24 January 1950"
+    ],
+    "ans": "B",
+    "exp": "The motion to consider the draft was moved on 4 November 1948."
+   }
+  ],
+  "angles": [
+   "Ambedkar's 25 November 1949 speech as a charter for constitutional morality.",
+   "How far did the Constituent Assembly balance unity and diversity?"
+  ],
+  "examples": [
+   "Ambedkar called Article 32 the 'heart and soul' of the Constitution.",
+   "Constitution Day has been observed on 26 November since 2015."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Constitution of India: Constituent Assembly debates",
+    "u": "https://www.constitutionofindia.net/constitution-of-india/"
+   },
+   {
+    "t": "Rajya Sabha: Making of the Constitution",
+    "u": "https://rajyasabha.nic.in"
+   }
+  ]
+ },
+ {
+  "id": "1107-us-election-2028",
+  "date": "2028-11-07",
+  "year": 2028,
+  "title": "United States presidential election (scheduled, 7 November 2028; not yet held)",
+  "cat": "IR",
+  "age": 0,
+  "label": "Scheduled",
+  "bg": "By federal law, the US presidential election falls on the Tuesday after the first Monday in November, which in 2028 is 7 November. Electors then meet in December and the winner is inaugurated on 20 January 2029. The 22nd Amendment bars the incumbent from a third term, so an open race is expected.",
+  "facts": [
+   "Election day 7 November 2028 (Tuesday after first Monday).",
+   "538 electors in the Electoral College; 270 needed to win.",
+   "Inauguration is on 20 January 2029 under the 20th Amendment.",
+   "The 22nd Amendment (1951) limits a person to two elected terms as President.",
+   "Electors vote in December; Congress counts the votes on 6 January 2029.",
+   "22nd Amendment bars anyone from being elected President more than twice, so Donald Trump is ineligible for a third term; candidates are still only at exploratory/declaration stage as of late 2026."
+  ],
+  "present": "Foreign policy of the next US administration (tariffs, Indo-Pacific, Quad, H-1B and Russia policy) will shape India's strategy; the campaign will run through 2027-28.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India and USA",
+    "Effect of policies of developed countries on India"
+   ],
+   "psir": [
+    "IR: US foreign policy; India's Foreign Policy: India-US"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Trump's return pushes the EU to invest in its own defence",
+    "kind": "thematic",
+    "note": "US policy change and allies"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Consequences of Trump's America First and Xi's Chinese Dream",
+    "kind": "thematic",
+    "note": "US presidency and world politics"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Trump's proposal to withdraw from NAFTA",
+    "kind": "thematic",
+    "note": "Trade policy shifts"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "US President is chosen through the Electoral College, not by direct vote.",
+    "Winner needs 270 of 538 electoral votes.",
+    "Two terms maximum (22nd Amendment)."
+   ],
+   "traps": [
+    "A candidate can win the popular vote and lose the Electoral College (2000, 2016).",
+    "Maine and Nebraska split electoral votes by district; others are winner-takes-all."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Continuity and change in US policy toward India (Quad, trade, technology, defence).",
+    "Tariffs, migration and the India-US trade deal.",
+    "Domestic polarisation and effects on multilateralism."
+   ],
+   "way": [
+    "Diversify partners while deepening India-US critical technology and defence ties.",
+    "Engage both parties and Congress, not just the executive."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "What number of electoral votes is needed to win the US presidency?",
+    "opts": [
+     "218",
+     "270",
+     "300",
+     "538"
+    ],
+    "ans": "B",
+    "exp": "A majority of the 538 electors, so 270."
+   },
+   {
+    "q": "The two-term limit for a US President comes from the:",
+    "opts": [
+     "12th Amendment",
+     "20th Amendment",
+     "22nd Amendment",
+     "25th Amendment"
+    ],
+    "ans": "C",
+    "exp": "22nd Amendment, ratified in 1951."
+   }
+  ],
+  "angles": [
+   "How may the 2028 US election affect India's strategic autonomy?",
+   "Discuss the continuity in India-US relations across US administrations."
+  ],
+  "examples": [
+   "Quad leaders' summits show cross-party US support for Indo-Pacific policy.",
+   "Election cycles of 2016 and 2024 changed trade and tariff stance sharply."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "US National Archives: Electoral College calendar",
+    "u": "https://www.archives.gov/electoral-college/key-dates"
+   },
+   {
+    "t": "Wikipedia: 2028 US presidential election",
+    "u": "https://en.wikipedia.org/wiki/2028_United_States_presidential_election"
+   }
+  ]
+ },
+ {
+  "id": "1105-mangalyaan-2013",
+  "date": "2013-11-05",
+  "year": 2013,
+  "title": "Launch of India's Mars Orbiter Mission (Mangalyaan)",
+  "cat": "S&T",
+  "age": 15,
+  "label": "15 years",
+  "bg": "ISRO launched the Mars Orbiter Mission on 5 November 2013 from Sriharikota aboard PSLV-C25. It entered Mars orbit on 24 September 2014 in its first attempt, making India the first Asian country to reach Mars orbit, at a cost of about Rs 450 crore. Contact was lost in April 2022.",
+  "facts": [
+   "Launched 5 November 2013 by PSLV-C25 from Sriharikota.",
+   "Mars orbit insertion on 24 September 2014; India became the first country to succeed in its first attempt (from memory; the Wikipedia page confirms the insertion date).",
+   "Cost about Rs 450 crore; planned for six months, but last contact came in April 2022 and ISRO later declared the orbiter dead.",
+   "Five instruments, including Mars Colour Camera and Methane Sensor for Mars.",
+   "Mangalyaan-2 (Mars lander mission) is planned but not launched; target year reported variously (Wikipedia: 2027; other reports: about 2030), so treat as unconfirmed."
+  ],
+  "present": "The 15th anniversary falls amid India's plans for Gaganyaan, the Bharatiya Antariksh Station and a follow-on Mars mission, under the 2023 space policy and IN-SPACe.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology",
+    "ISRO missions",
+    "Indian space policy"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Statements on Mangalyaan and Mars Orbiter Mission",
+    "kind": "direct",
+    "note": "Facts on MOM"
+   },
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "India's achievements in unmanned missions incl. Chandrayaan and Mars Orbiter Mission",
+    "kind": "direct",
+    "note": "Applications and benefits"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "MOM was launched by PSLV-C25 on 5 November 2013.",
+    "Mars orbit insertion happened on 24 September 2014.",
+    "Mission instruments included Methane Sensor for Mars and Mars Colour Camera."
+   ],
+   "traps": [
+    "MOM is a Mars orbiter; it did not land on Mars.",
+    "India is the first Asian nation to reach Mars orbit, and the first globally to do so on its first attempt."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cost-effective innovation (jugaad engineering) and soft power.",
+    "Scientific outputs: Mars exosphere and dust storm imagery.",
+    "Link to private participation and commercial launch services."
+   ],
+   "way": [
+    "Back long-term planetary exploration funding under the space policy.",
+    "Use MOM-style frugal missions to partner with developing countries."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mangalyaan was launched using:",
+    "opts": [
+     "GSLV Mk III",
+     "PSLV-C25",
+     "SLV-3",
+     "GSLV-D5"
+    ],
+    "ans": "B",
+    "exp": "PSLV-C25 carried it from Sriharikota."
+   },
+   {
+    "q": "India achieved Mars orbit insertion of MOM on:",
+    "opts": [
+     "5 November 2013",
+     "24 September 2014",
+     "22 July 2019",
+     "23 August 2023"
+    ],
+    "ans": "B",
+    "exp": "Orbit insertion took place on 24 September 2014."
+   }
+  ],
+  "angles": [
+   "Assess how frugal space missions strengthen India's soft power.",
+   "Examine India's roadmap for deep-space missions after Mangalyaan."
+  ],
+  "examples": [
+   "Chandrayaan-3 (23 August 2023) was the first soft landing near the Lunar south pole.",
+   "Aditya-L1 (2023) studies the Sun."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "ISRO: Mars Orbiter Mission",
+    "u": "https://www.isro.gov.in/Mars.html"
+   },
+   {
+    "t": "Business Today: Mangalyaan-2 plan (Nov 2025)",
+    "u": "https://www.businesstoday.in/india/story/from-orbit-to-landing-isro-gears-up-for-mangalyaan-2-mission-to-mars-in-2030-500986-2025-11-06"
+   }
+  ]
+ },
+ {
+  "id": "1107-raman-born-1888",
+  "date": "1888-11-07",
+  "year": 1888,
+  "title": "Birth of C.V. Raman, Nobel laureate in Physics",
+  "cat": "Personality",
+  "age": 140,
+  "label": "140th birth anniversary",
+  "bg": "Chandrasekhara Venkata Raman was born on 7 November 1888 at Tiruchirappalli. He discovered the scattering effect named after him on 28 February 1928 (observed as National Science Day) and won the 1930 Nobel Prize in Physics, the first Asian to win a science Nobel.",
+  "facts": [
+   "Born 7 November 1888 at Tiruchirappalli; died 21 November 1970.",
+   "Raman effect announced 28 February 1928, celebrated as National Science Day.",
+   "Nobel Prize in Physics 1930 for work on scattering of light.",
+   "Founded the Indian Academy of Sciences (1933-34; sources differ) and Raman Research Institute (1948).",
+   "Received the Bharat Ratna in 1954."
+  ],
+  "present": "The 140th birth anniversary comes as India debates research funding, the Anusandhan National Research Foundation and a science-led Viksit Bharat agenda.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Indian scientists",
+    "Science and nation-building"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 1998,
+    "paper": "PRELIMS",
+    "theme": "Matching outstanding Indian scientists with specialised areas",
+    "kind": "thematic",
+    "note": "Indian scientists and their fields"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Raman effect was discovered in 1928; Nobel awarded in 1930.",
+    "National Science Day is observed on 28 February.",
+    "Raman won the Bharat Ratna in 1954."
+   ],
+   "traps": [
+    "Raman is not the first Indian Nobel laureate; Tagore (Literature, 1913) was.",
+    "Raman effect relates to inelastic scattering of light, not diffraction or polarisation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Science in colonial India with indigenous institutions (IACS, IISc).",
+    "Frugal experimentation and national pride.",
+    "Present challenges: R&D spend near 0.65 per cent of GDP."
+   ],
+   "way": [
+    "Raise R&D spending and private participation.",
+    "Strengthen university research culture."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "National Science Day in India commemorates the discovery of:",
+    "opts": [
+     "Raman effect",
+     "Bose-Einstein statistics",
+     "Saha ionisation",
+     "Meissner effect"
+    ],
+    "ans": "A",
+    "exp": "28 February 1928."
+   },
+   {
+    "q": "C.V. Raman received the Nobel Prize in Physics in:",
+    "opts": [
+     "1913",
+     "1930",
+     "1947",
+     "1954"
+    ],
+    "ans": "B",
+    "exp": "Awarded in 1930."
+   }
+  ],
+  "angles": [
+   "Role of homegrown science in nation building: lessons from C.V. Raman.",
+   "Why does India struggle to convert scientific talent into scientific output?"
+  ],
+  "examples": [
+   "Raman used a spectrograph and sunlight in 1928.",
+   "Subrahmanyan Chandrasekhar, his nephew, won the 1983 Nobel Prize in Physics."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "NobelPrize.org: C.V. Raman biography",
+    "u": "https://www.nobelprize.org/prizes/physics/1930/raman/biographical/"
+   },
+   {
+    "t": "Wikipedia: C. V. Raman",
+    "u": "https://en.wikipedia.org/wiki/C._V._Raman"
+   }
+  ]
+ }
+]

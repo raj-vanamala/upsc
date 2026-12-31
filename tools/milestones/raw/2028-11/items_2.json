@@ -1,0 +1,899 @@
+[
+ {
+  "id": "1111-azad-born-1888",
+  "date": "1888-11-11",
+  "year": 1888,
+  "title": "Birth of Maulana Abul Kalam Azad",
+  "cat": "Personality",
+  "age": 140,
+  "label": "140th birth anniversary",
+  "bg": "Abul Kalam Azad, born on 11 November 1888 at Mecca, became a leading nationalist journalist, Congress President and independent India's first Education Minister (1947-58). His birthday is observed as National Education Day since 2008.",
+  "facts": [
+   "Born 11 November 1888 at Mecca; died 22 February 1958.",
+   "Edited Al-Hilal (1912) and Al-Balagh, which promoted nationalism and the Khilafat cause.",
+   "Youngest Congress President in 1923; again President 1940-46.",
+   "As Education Minister the University Grants Commission was set up in 1953 (statutory 1956, from memory) and the first IIT (Kharagpur) in 1951; Sangeet Natak and Sahitya Akademi also date from his tenure (from memory).",
+   "Bharat Ratna posthumously in 1992; author of India Wins Freedom."
+  ],
+  "present": "National Education Day (11 November) ties to NEP 2020 implementation, higher education regulation (HECI/Viksit Bharat Shiksha Adhishthan proposals) and communal harmony debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Freedom struggle personalities",
+    "Education policy in independent India",
+    "Composite nationalism"
+   ],
+   "psir": [
+    "Modern India: nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Contributions of Maulana Abul Kalam Azad to pre- and post-independent India",
+    "kind": "direct",
+    "note": "Nationalist and education minister roles"
+   },
+   {
+    "y": 2008,
+    "paper": "PRELIMS",
+    "theme": "Journal brought out by Abul Kalam Azad",
+    "kind": "direct",
+    "note": "Al-Hilal"
+   },
+   {
+    "y": 1993,
+    "paper": "PRELIMS",
+    "theme": "Objectives of Khilafat Movement",
+    "kind": "thematic",
+    "note": "Azad's association with Khilafat"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Azad edited Al-Hilal and Al-Balagh.",
+    "He was independent India's first Education Minister.",
+    "National Education Day is observed on 11 November."
+   ],
+   "traps": [
+    "Azad opposed Partition and the two-nation theory, unlike the Muslim League.",
+    "UGC was set up in 1953 but given statutory status by the UGC Act 1956."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Composite nationalism and Hindu-Muslim unity.",
+    "Education as nation-building: free and compulsory education, technical institutions.",
+    "Role in constitutional debates and Congress strategy (Cabinet Mission)."
+   ],
+   "way": [
+    "Revive his emphasis on universal elementary education and science.",
+    "Use his approach to build inclusive curricula."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Maulana Abul Kalam Azad was independent India's first:",
+    "opts": [
+     "Home Minister",
+     "Education Minister",
+     "Finance Minister",
+     "Law Minister"
+    ],
+    "ans": "B",
+    "exp": "He served as Education Minister from 1947 to 1958."
+   },
+   {
+    "q": "Which journal was edited by Abul Kalam Azad?",
+    "opts": [
+     "Young India",
+     "Al-Hilal",
+     "Kesari",
+     "Harijan"
+    ],
+    "ans": "B",
+    "exp": "Al-Hilal (1912)."
+   }
+  ],
+  "angles": [
+   "Assess Azad's contribution to composite nationalism and education.",
+   "How relevant is Azad's vision to NEP 2020?"
+  ],
+  "examples": [
+   "IIT Kharagpur (1951) was the first IIT.",
+   "National Education Day was declared in 2008 by the MHRD."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Ministry of Education: National Education Day",
+    "u": "https://www.education.gov.in"
+   },
+   {
+    "t": "Britannica: Abul Kalam Azad",
+    "u": "https://www.britannica.com/biography/Abul-Kalam-Azad"
+   },
+   {
+    "t": "Wikipedia: Maulana Abul Kalam Azad",
+    "u": "https://en.wikipedia.org/wiki/Maulana_Abul_Kalam_Azad"
+   }
+  ]
+ },
+ {
+  "id": "1109-kristallnacht-1938",
+  "date": "1938-11-09",
+  "year": 1938,
+  "title": "Kristallnacht: Nazi pogrom against Jews",
+  "cat": "IR",
+  "age": 90,
+  "label": "90 years",
+  "bg": "On the night of 9-10 November 1938, Nazi-led mobs across Germany and Austria attacked Jewish homes, shops and synagogues after Herschel Grynszpan shot a German diplomat in Paris. The pogrom marked a shift from discrimination to open violence on the road to the Holocaust.",
+  "facts": [
+   "Pogrom of 9-10 November 1938; trigger: Herschel Grynszpan shot Ernst vom Rath in Paris on 7 November; vom Rath died on 9 November.",
+   "Early reports counted 91 Jewish deaths; modern estimates are much higher once suicides and later maltreatment are included.",
+   "More than 30,000 Jewish men were arrested and sent mainly to Dachau, Buchenwald and Sachsenhausen.",
+   "Over 1,400 synagogues and prayer rooms were destroyed or damaged (sources differ).",
+   "Nuremberg Laws of 1935 had stripped German Jews of citizenship; Evian Conference was held in July 1938 (both from memory)."
+  ],
+  "present": "Holocaust memory and rising antisemitism and hate speech worldwide revive debates on the limits of free speech and state responsibility to protect minorities.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War II causes",
+    "Fascism and Nazism",
+    "Persecution and refugees"
+   ],
+   "psir": [
+    "Political Theory: Fascism; IR: Inter-war period"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Fascism's ambivalent stance toward parliamentary democracy",
+    "kind": "thematic",
+    "note": "Nature of fascism"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Difference between Italian and German fascism",
+    "kind": "thematic",
+    "note": "Nazism's racial ideology"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kristallnacht means Night of Broken Glass (9-10 November 1938).",
+    "It followed the Nuremberg Laws (1935).",
+    "It occurred in Germany and annexed Austria."
+   ],
+   "traps": [
+    "Kristallnacht was before WWII began in 1939.",
+    "It was state-orchestrated, though presented as spontaneous."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Racial ideology of the Nazi state.",
+    "Failure of appeasement and of international refugee policy.",
+    "Lessons for minority protection and hate speech laws."
+   ],
+   "way": [
+    "Strengthen early-warning mechanisms through UN Responsibility to Protect.",
+    "Teach history of genocide to prevent denial."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Kristallnacht took place in:",
+    "opts": [
+     "1933",
+     "1935",
+     "1938",
+     "1941"
+    ],
+    "ans": "C",
+    "exp": "9-10 November 1938."
+   },
+   {
+    "q": "Which law of 1935 deprived German Jews of citizenship?",
+    "opts": [
+     "Enabling Act",
+     "Nuremberg Laws",
+     "Weimar Constitution",
+     "Reichstag Fire Decree"
+    ],
+    "ans": "B",
+    "exp": "The Nuremberg Laws."
+   }
+  ],
+  "angles": [
+   "How did Nazi ideology convert discrimination into genocide?",
+   "Lessons of the 1930s for minority rights."
+  ],
+  "examples": [
+   "The Genocide Convention was adopted in 1948.",
+   "27 January is International Holocaust Remembrance Day."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "US Holocaust Memorial Museum: Kristallnacht",
+    "u": "https://encyclopedia.ushmm.org/content/en/article/kristallnacht"
+   },
+   {
+    "t": "Wikipedia: Kristallnacht",
+    "u": "https://en.wikipedia.org/wiki/Kristallnacht"
+   }
+  ]
+ },
+ {
+  "id": "1112-tokyo-tribunal-1948",
+  "date": "1948-11-12",
+  "year": 1948,
+  "title": "Tokyo war crimes tribunal delivers sentences; Justice Pal dissents",
+  "cat": "IR",
+  "age": 80,
+  "label": "80 years",
+  "bg": "The International Military Tribunal for the Far East delivered its judgment in November 1948; sentences were pronounced on 12 November. Seven leaders including Hideki Tojo were sentenced to death. Indian judge Radhabinod Pal dissented and would have acquitted all accused.",
+  "facts": [
+   "Tribunal (IMTFE) was created by MacArthur's proclamation of 19 January 1946, convened 29 April 1946, with 11 judges; 28 leaders were indicted.",
+   "Sentences read on 12 November 1948: seven to death, 16 to life imprisonment, and two to terms (20 and 7 years).",
+   "Seven condemned men, including Tojo, were hanged on 23 December 1948 at Sugamo Prison.",
+   "India's Justice Radhabinod Pal was the only judge to vote to acquit all defendants on all counts; he rejected 'victors' justice'.",
+   "Emperor Hirohito was not prosecuted (from memory)."
+  ],
+  "present": "The Rome Statute (1998) reaches 30 years, and ICC and ICJ proceedings on Ukraine and Gaza reopen debates on victors' justice, aggression and immunity.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "International law and tribunals",
+    "ICC and aggression"
+   ],
+   "psir": [
+    "IR: International law, UN"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Tokyo Tribunal is the IMTFE; Nuremberg Tribunal dealt with European Axis leaders.",
+    "India's judge was Radhabinod Pal.",
+    "Seven death sentences were carried out on 23 December 1948."
+   ],
+   "traps": [
+    "Tokyo and Nuremberg tribunals were ad hoc; the ICC is permanent.",
+    "Pal's dissent was not a plea for Japan's innocence of atrocities but a legal objection to retroactive law."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Victors' justice versus accountability.",
+    "Evolution of crimes: war crimes, crimes against peace, crimes against humanity.",
+    "India's stance: sovereign equality, wary of ICC without Security Council checks."
+   ],
+   "way": [
+    "Build consensus for universal jurisdiction through treaties.",
+    "Reform Security Council referral and veto limits."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Indian judge sat on the Tokyo war crimes tribunal?",
+    "opts": [
+     "B.N. Rau",
+     "Radhabinod Pal",
+     "H.J. Kania",
+     "Nagendra Singh"
+    ],
+    "ans": "B",
+    "exp": "Radhabinod Pal dissented."
+   },
+   {
+    "q": "The Tokyo tribunal tried:",
+    "opts": [
+     "Nazi leaders",
+     "Japanese leaders",
+     "Italian leaders",
+     "Rwandan leaders"
+    ],
+    "ans": "B",
+    "exp": "IMTFE tried Japanese leaders."
+   }
+  ],
+  "angles": [
+   "Do ad hoc tribunals deliver justice or victors' justice?",
+   "Why has India stayed outside the Rome Statute?"
+  ],
+  "examples": [
+   "ICTY (1993) and ICTR (1994) followed the Nuremberg model.",
+   "India is not a party to the Rome Statute."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Britannica: Tokyo Trials",
+    "u": "https://www.britannica.com/event/Tokyo-Trials"
+   },
+   {
+    "t": "Wikipedia: IMTFE",
+    "u": "https://en.wikipedia.org/wiki/International_Military_Tribunal_for_the_Far_East"
+   }
+  ]
+ },
+ {
+  "id": "1109-cambodia-independence-1953",
+  "date": "1953-11-09",
+  "year": 1953,
+  "title": "Cambodia gains independence from France",
+  "cat": "IR",
+  "age": 75,
+  "label": "Platinum Jubilee",
+  "bg": "King Norodom Sihanouk's 'royal crusade' led France to transfer remaining powers and Cambodia became independent on 9 November 1953. The 1954 Geneva Conference then formalised its sovereignty alongside Laos and Vietnam's division.",
+  "facts": [
+   "Cambodia's protectorate ended on 9 November 1953; celebrated annually as Independence Day.",
+   "Led by King Norodom Sihanouk, who campaigned in 1953 for full independence.",
+   "The 1954 Geneva Accords recognised Cambodia's sovereignty (from memory).",
+   "India's delegation chaired the International Commission for Supervision and Control in Cambodia, Laos and Vietnam, with Canada and Poland (confirmed).",
+   "Cambodia joined ASEAN in 1999 (from memory)."
+  ],
+  "present": "Cambodia matters through Mekong-Ganga Cooperation, India's Act East and BIMSTEC-ASEAN ties, and the 2025 Thailand-Cambodia border tensions.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation in Southeast Asia",
+    "India and Southeast Asia"
+   ],
+   "psir": [
+    "IR: Decolonisation; India's Foreign Policy: Act East"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Mekong-Ganga Cooperation members",
+    "kind": "thematic",
+    "note": "Cambodia in MGC"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Cambodia became independent on 9 November 1953.",
+    "Norodom Sihanouk led the independence campaign.",
+    "India chaired the ICSC under the 1954 Geneva Agreements."
+   ],
+   "traps": [
+    "Geneva Conference 1954 ended French Indochina but Vietnam was divided at the 17th parallel.",
+    "Mekong-Ganga Cooperation has six members (India, Cambodia, Laos, Myanmar, Thailand, Vietnam); Cambodia is one, China is not."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decolonisation and non-alignment: Sihanouk's neutrality.",
+    "Cold War spillovers: Vietnam War, Khmer Rouge genocide (1975-79).",
+    "India's Buddhist and civilisational links, Angkor Wat conservation."
+   ],
+   "way": [
+    "Deepen Mekong-Ganga and ASEAN connectivity.",
+    "Use development partnerships (quick impact projects) to counter dependence on one power."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Cambodia attained independence from France in:",
+    "opts": [
+     "1945",
+     "1953",
+     "1954",
+     "1975"
+    ],
+    "ans": "B",
+    "exp": "9 November 1953."
+   },
+   {
+    "q": "India chaired which Indochina body in 1954?",
+    "opts": [
+     "SEATO",
+     "ICSC",
+     "ASEAN",
+     "Colombo Plan"
+    ],
+    "ans": "B",
+    "exp": "International Commission for Supervision and Control."
+   }
+  ],
+  "angles": [
+   "Role of India in Indochina after the 1954 Geneva Conference.",
+   "Cambodia's strategic location in India's Act East policy."
+  ],
+  "examples": [
+   "India restored parts of Angkor Wat (ASI).",
+   "Cambodia hosted ASEAN chair in 2022."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Britannica: Cambodia independence",
+    "u": "https://www.britannica.com/place/Cambodia/History"
+   },
+   {
+    "t": "Wikipedia: Cambodia-France relations",
+    "u": "https://en.wikipedia.org/wiki/Cambodia%E2%80%93France_relations"
+   }
+  ]
+ },
+ {
+  "id": "1115-trnc-1983",
+  "date": "1983-11-15",
+  "year": 1983,
+  "title": "Turkish Cypriot unilateral declaration of the TRNC",
+  "cat": "IR",
+  "age": 45,
+  "label": "45 years",
+  "bg": "On 15 November 1983 the Turkish Cypriot leadership unilaterally declared the Turkish Republic of Northern Cyprus. The UN Security Council called the move legally invalid, and only Turkey recognises the entity. Cyprus remains divided since the 1974 Turkish intervention.",
+  "facts": [
+   "Declared 15 November 1983 under Rauf Denktash.",
+   "UNSC Resolution 541 (1983) deemed the declaration legally invalid and called for withdrawal.",
+   "Cyprus had become independent in 1960; Turkey intervened in July 1974.",
+   "Annan Plan 2004: about 65% of Turkish Cypriots voted yes, about 76% of Greek Cypriots no; Cyprus joined the EU as a divided island.",
+   "India recognises only the Republic of Cyprus (from memory)."
+  ],
+  "present": "UN-sponsored efforts for a settlement continue; India-Cyprus ties expanded on the Prime Minister's June 2025 visit, while Turkey's alignment with Pakistan complicates India's stance.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Secessionism and recognition",
+    "India's relations with Cyprus and Turkey"
+   ],
+   "psir": [
+    "IR: Sovereignty, recognition, UN"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "TRNC declared independence on 15 November 1983.",
+    "Only Turkey recognises it.",
+    "UNSC Resolution 541 (1983) condemned the declaration."
+   ],
+   "traps": [
+    "Cyprus joined the EU in 2004 as a whole island in law, but acquis is suspended in the north.",
+    "The Green Line is the UN buffer zone dividing the island."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Recognition and statehood under international law.",
+    "Turkey-Pakistan axis versus India-Cyprus-Greece ties.",
+    "Eastern Mediterranean gas politics."
+   ],
+   "way": [
+    "Support a UN-based bizonal bicommunal federation settlement.",
+    "Quietly build economic and defence ties with Cyprus and Greece."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which country alone recognises the TRNC?",
+    "opts": [
+     "Pakistan",
+     "Turkey",
+     "Azerbaijan",
+     "Greece"
+    ],
+    "ans": "B",
+    "exp": "Only Turkey recognises it."
+   },
+   {
+    "q": "UNSC Resolution 541 (1983) concerned:",
+    "opts": [
+     "Cyprus",
+     "Kashmir",
+     "Palestine",
+     "Kuwait"
+    ],
+    "ans": "A",
+    "exp": "It called the TRNC declaration legally invalid."
+   }
+  ],
+  "angles": [
+   "How does the Cyprus question illustrate the limits of declaratory statehood?",
+   "India's balancing of Turkey and Cyprus."
+  ],
+  "examples": [
+   "Kosovo (2008) is a comparison on unilateral secession.",
+   "UNFICYP has operated since 1964."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "UN: Security Council Resolution 541 (1983)",
+    "u": "https://undocs.org/S/RES/541(1983)"
+   },
+   {
+    "t": "Wikipedia: Northern Cyprus",
+    "u": "https://en.wikipedia.org/wiki/Northern_Cyprus"
+   }
+  ]
+ },
+ {
+  "id": "1115-palestine-declaration-1988",
+  "date": "1988-11-15",
+  "year": 1988,
+  "title": "PLO declares the State of Palestine at Algiers",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby Jubilee",
+  "bg": "At the Palestinian National Council in Algiers on 15 November 1988, Yasser Arafat proclaimed the State of Palestine and accepted UN Security Council Resolutions 242 and 338. India recognised the State of Palestine soon after, on 18 November 1988.",
+  "facts": [
+   "Proclaimed by Yasser Arafat at the closing of the 19th Palestinian National Council session, Algiers, 15 November 1988.",
+   "The accompanying political statement was based on UNSC Resolution 242; the US treated it with Arafat's Geneva statements as implicit recognition of Israel.",
+   "India recognised the State of Palestine around 18 November 1988, among the first (exact date from memory; sources conflict).",
+   "Oslo Accords (1993) set up the Palestinian Authority. (from memory)",
+   "UNGA granted Palestine non-member observer State status on 29 November 2012. (from memory)"
+  ],
+  "present": "The Gaza war and two-state solution diplomacy since 2023 keep India's Palestine policy in focus; several countries moved to recognise Palestine in 2025.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Israel-Palestine",
+    "India's West Asia policy"
+   ],
+   "psir": [
+    "India's Foreign Policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Continuity and change in India's Palestine policy after Israel-Hamas war",
+    "kind": "direct",
+    "note": "India's Palestine policy"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India-Israel closeness will strengthen Palestine's cause",
+    "kind": "direct",
+    "note": "De-hyphenation"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli ties and India's stand on Palestinian statehood",
+    "kind": "direct",
+    "note": "Statehood stance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Declaration was at Algiers in 1988.",
+    "India recognised Palestine in 1988.",
+    "Palestine got non-member observer State status in the UN in 2012."
+   ],
+   "traps": [
+    "India recognised Palestine in 1988 and Israel only in 1992.",
+    "Observer status is not full UN membership."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "India's shift from solidarity to de-hyphenation.",
+    "Two-state solution versus ground realities.",
+    "Energy, diaspora and IMEC interests."
+   ],
+   "way": [
+    "Support a two-state solution via talks with humanitarian priority.",
+    "Engage both Israel and Palestinian Authority and Arab partners."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India recognised the State of Palestine in:",
+    "opts": [
+     "1974",
+     "1988",
+     "1992",
+     "2012"
+    ],
+    "ans": "B",
+    "exp": "18 November 1988."
+   },
+   {
+    "q": "Palestine became a UN non-member observer State in:",
+    "opts": [
+     "1988",
+     "1993",
+     "2012",
+     "2024"
+    ],
+    "ans": "C",
+    "exp": "UNGA Resolution 67/19."
+   }
+  ],
+  "angles": [
+   "Trace the evolution of India's Palestine policy since 1947.",
+   "Is a two-state solution still viable?"
+  ],
+  "examples": [
+   "India opened a Representative Office in Gaza in 1996 (now in Ramallah).",
+   "IMEC announced at G20 2023."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "MEA: India-Palestine relations",
+    "u": "https://www.mea.gov.in/Portal/ForeignRelation/Palestine_Sep_2024.pdf"
+   },
+   {
+    "t": "Wikipedia: Palestinian Declaration of Independence",
+    "u": "https://en.wikipedia.org/wiki/Palestinian_Declaration_of_Independence"
+   }
+  ]
+ },
+ {
+  "id": "1117-lajpat-rai-1928",
+  "date": "1928-11-17",
+  "year": 1928,
+  "title": "Death of Lala Lajpat Rai after Simon Commission lathi-charge",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Lala Lajpat Rai led a silent march against the all-white Simon Commission at Lahore on 30 October 1928 and was struck in a police lathi-charge. He died on 17 November 1928. Revolutionaries avenged him by killing J.P. Saunders on 17 December 1928.",
+  "facts": [
+   "Simon Commission was announced in November 1927 with no Indian member.",
+   "Lahore protest on 30 October 1928 met a lathi-charge led by Superintendent James A. Scott.",
+   "Lajpat Rai died on 17 November 1928.",
+   "Bhagat Singh, Rajguru and others of the HSRA shot J.P. Saunders on 17 December 1928.",
+   "Associated with Punjab National Bank's early management (1894) and founded the Servants of the People Society (1921)."
+  ],
+  "present": "The centenary revives the discussion on policing of protests, the right to assemble and the revolutionary strand of the freedom struggle.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Simon Commission and Nehru Report",
+    "Revolutionary nationalism"
+   ],
+   "psir": [
+    "Modern India: Nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Why people agitated against arrival of Simon Commission",
+    "kind": "direct",
+    "note": "No Indian member"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "Recommendations of Simon Commission",
+    "kind": "direct",
+    "note": "Recommendations"
+   },
+   {
+    "y": 2001,
+    "paper": "PRELIMS",
+    "theme": "Arya Samaj and Lajpat Rai statements",
+    "kind": "thematic",
+    "note": "Lajpat Rai's role"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Lajpat Rai was called Punjab Kesari.",
+    "He died on 17 November 1928 after the Lahore lathi-charge.",
+    "Simon Commission arrived in 1928 and had no Indian member."
+   ],
+   "traps": [
+    "Saunders (not Scott) was shot by mistake on 17 December 1928.",
+    "Lal-Bal-Pal: Lajpat Rai, Tilak, Bipin Chandra Pal."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rise of revolutionary groups after the non-cooperation lull.",
+    "Boycott of the Simon Commission and Nehru Report (1928).",
+    "Link to Lahore Congress 1929 and Purna Swaraj."
+   ],
+   "way": [
+    "Teach the history of the Simon boycott as peaceful protest facing state force.",
+    "Link to police reforms on crowd control."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Lala Lajpat Rai was injured while protesting against:",
+    "opts": [
+     "Rowlatt Act",
+     "Simon Commission",
+     "Cripps Mission",
+     "Cabinet Mission"
+    ],
+    "ans": "B",
+    "exp": "Lahore, 30 October 1928."
+   },
+   {
+    "q": "J.P. Saunders was shot in:",
+    "opts": [
+     "1919",
+     "1928",
+     "1930",
+     "1931"
+    ],
+    "ans": "B",
+    "exp": "17 December 1928."
+   }
+  ],
+  "angles": [
+   "Role of the Simon Commission boycott in reviving nationalism.",
+   "Assess Lajpat Rai's contribution."
+  ],
+  "examples": [
+   "Slogan 'Simon Go Back' was coined by Yusuf Meherally.",
+   "Punjab National Bank was one of the first Indian-owned banks."
+  ],
+  "data": [],
+  "unverified": false,
+  "src": [
+   {
+    "t": "Britannica: Lala Lajpat Rai",
+    "u": "https://www.britannica.com/biography/Lala-Lajpat-Rai"
+   },
+   {
+    "t": "Wikipedia: Lala Lajpat Rai",
+    "u": "https://en.wikipedia.org/wiki/Lala_Lajpat_Rai"
+   }
+  ]
+ },
+ {
+  "id": "1119-lakshmibai-1828",
+  "date": "1828-11-19",
+  "year": 1828,
+  "title": "Rani Lakshmibai of Jhansi: traditional birth date 19 November (year disputed)",
+  "cat": "Personality",
+  "age": 200,
+  "label": "Traditional bicentenary (birth year disputed)",
+  "bg": "Rani Lakshmibai, born Manikarnika at Varanasi (traditionally 19 November 1828; some historians prefer 1835), married the Raja of Jhansi and fought the British after the Doctrine of Lapse denied her adopted son succession. She died in battle in June 1858.",
+  "facts": [
+   "Born Manikarnika Tambe at Varanasi; 19 November is the traditional date, but the year is disputed (British sources 1827, Indian sources 1835, some historians 1828-1830).",
+   "Married Raja Gangadhar Rao around 1842; after his death in November 1853 the British refused Damodar Rao's succession and annexed Jhansi under the Doctrine of Lapse (1854).",
+   "Governed Jhansi after the 1857 mutiny; Hugh Rose's Central India Field Force captured it in March-April 1858; she then fought at Kalpi and Gwalior.",
+   "She died fighting at Gwalior on 18 June 1858.",
+   "The Rani of Jhansi Regiment was the women's unit of the INA under Capt. Lakshmi Sehgal (1943)."
+  ],
+  "present": "The bicentenary (on traditional dating) revives debate on women's role in the revolt and nationalist memory.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Revolt of 1857 leaders",
+    "Women in freedom struggle"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2004,
+    "paper": "PRELIMS",
+    "theme": "Princely States Jhansi, Sambalpur, Satara",
+    "kind": "thematic",
+    "note": "Doctrine of Lapse"
+   },
+   {
+    "y": 2019,
+    "paper": "GS1",
+    "theme": "1857 as culmination of local rebellions",
+    "kind": "thematic",
+    "note": "Role of 1857 leaders"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Jhansi was annexed under the Doctrine of Lapse after 1853.",
+    "Sir Hugh Rose led the British force against Jhansi.",
+    "She died near Gwalior in June 1858."
+   ],
+   "traps": [
+    "Doctrine of Lapse was introduced by Dalhousie, not Canning.",
+    "Birth year is disputed (1828 or 1835); UPSC would avoid it."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Doctrine of Lapse as a political cause of 1857.",
+    "Women's leadership in revolt.",
+    "Historical memory and folk narratives."
+   ],
+   "way": [
+    "Present balanced history with sources.",
+    "Use women icons in curricula."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Jhansi was annexed under:",
+    "opts": [
+     "Subsidiary Alliance",
+     "Doctrine of Lapse",
+     "Permanent Settlement",
+     "Wood's Despatch"
+    ],
+    "ans": "B",
+    "exp": "Dalhousie's Doctrine of Lapse."
+   },
+   {
+    "q": "The Rani of Jhansi Regiment belonged to:",
+    "opts": [
+     "INA",
+     "Ghadar Party",
+     "HSRA",
+     "Swaraj Party"
+    ],
+    "ans": "A",
+    "exp": "INA, formed in 1943."
+   }
+  ],
+  "angles": [
+   "Role of Lakshmibai and the Doctrine of Lapse in 1857.",
+   "Women in the Indian freedom struggle."
+  ],
+  "examples": [
+   "Begum Hazrat Mahal at Lucknow was another woman leader.",
+   "Capt. Lakshmi Sehgal commanded the INA unit."
+  ],
+  "data": [],
+  "unverified": true,
+  "src": [
+   {
+    "t": "Britannica: Lakshmi Bai",
+    "u": "https://www.britannica.com/biography/Lakshmi-Bai"
+   },
+   {
+    "t": "Wikipedia: Rani Lakshmibai",
+    "u": "https://en.wikipedia.org/wiki/Rani_Lakshmibai"
+   }
+  ]
+ }
+]

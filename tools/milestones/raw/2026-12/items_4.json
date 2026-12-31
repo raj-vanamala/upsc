@@ -1,0 +1,287 @@
+[
+ {
+  "id": "1202-uae-formation-1971",
+  "date": "1971-12-02",
+  "year": 1971,
+  "title": "Formation of the United Arab Emirates",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "Six emirates (Abu Dhabi, Dubai, Sharjah, Ajman, Umm al-Quwain, Fujairah) formed the UAE on 2 December 1971 after Britain left the Gulf; Ras al-Khaimah joined in February 1972.",
+  "facts": [
+   "2 Dec 1971 formation.",
+   "Sheikh Zayed first president.",
+   "Ras al-Khaimah joined 10 February 1972.",
+   "India-UAE CEPA signed February 2022 (from memory).",
+   "Large Indian diaspora (about 3.5 million, from memory)."
+  ],
+  "present": "UAE is a key partner in energy, remittances and I2U2.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia",
+    "Gulf"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "I2U2 grouping",
+    "kind": "thematic",
+    "note": "India-UAE linkage"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Seven emirates.",
+    "Zayed.",
+    "Federation.",
+    "Capital Abu Dhabi.",
+    "British withdrawal."
+   ],
+   "traps": [
+    "RAK came later.",
+    "Not Bahrain."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Energy.",
+    "Diaspora.",
+    "Security."
+   ],
+   "way": [
+    "Deepen CEPA."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UAE formed:",
+    "opts": [
+     "1961",
+     "1971",
+     "1981",
+     "1991"
+    ],
+    "ans": "B",
+    "exp": "1971."
+   },
+   {
+    "q": "First president:",
+    "opts": [
+     "Zayed",
+     "Rashid",
+     "Khalifa",
+     "Maktoum"
+    ],
+    "ans": "A",
+    "exp": "Zayed."
+   }
+  ],
+  "angles": [
+   "India-UAE ties."
+  ],
+  "examples": [
+   "CEPA 2022."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Date",
+    "body": "2 December 1971.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica",
+    "u": "https://www.britannica.com/place/United-Arab-Emirates"
+   }
+  ]
+ },
+ {
+  "id": "1206-anglo-irish-treaty-1921",
+  "date": "1921-12-06",
+  "year": 1921,
+  "title": "Anglo-Irish Treaty signed",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "bg": "The Anglo-Irish Treaty signed on 6 December 1921 created the Irish Free State as a dominion and partitioned Ireland, leading to civil war. Irish provisions influenced the Indian Constitution.",
+  "facts": [
+   "Signed 6 Dec 1921.",
+   "Free State came into being 6 Dec 1922.",
+   "Led to Irish civil war.",
+   "Directive Principles borrowed from Ireland.",
+   "Nomination to Rajya Sabha also from Ireland."
+  ],
+  "present": "Comparative constitutionalism.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Dominion status",
+    "Constitution sources"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "6 Dec 1921.",
+    "Dominion.",
+    "Partition.",
+    "Michael Collins.",
+    "Dail."
+   ],
+   "traps": [
+    "Not independence.",
+    "Not 1916."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Dominion status.",
+    "Partition.",
+    "Borrowing."
+   ],
+   "way": [
+    "Study sources of Constitution."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Ireland influenced:",
+    "opts": [
+     "DPSP",
+     "FR",
+     "Judicial review",
+     "Federalism"
+    ],
+    "ans": "A",
+    "exp": "DPSP."
+   },
+   {
+    "q": "Free State:",
+    "opts": [
+     "1921",
+     "1922",
+     "1937",
+     "1949"
+    ],
+    "ans": "B",
+    "exp": "1922."
+   }
+  ],
+  "angles": [
+   "Constitutional borrowing."
+  ],
+  "examples": [
+   "DPSP."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Date",
+    "body": "6 December 1921.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica",
+    "u": "https://www.britannica.com/event/Anglo-Irish-Treaty"
+   }
+  ]
+ },
+ {
+  "id": "1221-winter-session-2026",
+  "date": "2026-12-21",
+  "year": 2026,
+  "title": "Winter Session of Parliament 2026 (scheduled 21-30 December)",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Scheduled, December 2026",
+  "bg": "Parliament's Winter Session was announced for 21-30 December 2026 after the President approved summoning both Houses, per Parliamentary Affairs Minister Kiren Rijiju. It follows the passage of the delimitation package earlier in December.",
+  "facts": [
+   "Scheduled 21 to 30 December 2026; this is a future event as of 19 December and has not yet begun.",
+   "Reports describe it as seven sittings, the shortest winter session since 2004; opposition criticised the short schedule.",
+   "Reported as the ninth session of the 18th Lok Sabha.",
+   "Dates were announced around 5 December 2026 after the President approved summoning both Houses (Article 85).",
+   "The Monsoon Session had ended after a record four months, per one report."
+  ],
+  "present": "The session follows the 132nd Amendment and delimitation package (1 and 3 December). State ratification and the Delimitation Commission now matter, and the short session raises questions about legislative scrutiny. Business transacted is not yet known.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Parliament sessions and summoning",
+    "Legislative functioning"
+   ],
+   "psir": [
+    "Indian Government and Politics"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "President summons each House under Article 85; gap between two sessions cannot exceed six months.",
+    "Parliament has no fixed calendar; three sessions (Budget, Monsoon, Winter) are by convention."
+   ],
+   "traps": [
+    "Sessions are summoned by the President on the Government's advice, not by the Speaker.",
+    "Prorogation is by the President; adjournment sine die is by the presiding officer."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decline in sitting days and legislative scrutiny",
+    "Role of committees and Business Advisory Committee",
+    "Government versus opposition on agenda-setting"
+   ],
+   "way": [
+    "Statutory minimum sitting days (Venkatachaliah Commission suggested 120 for Lok Sabha, from memory)",
+    "Refer major Bills to committees"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Article empowers the President to summon each House of Parliament?",
+    "opts": [
+     "Article 83",
+     "Article 85",
+     "Article 87",
+     "Article 108"
+    ],
+    "ans": "B",
+    "exp": "Article 85 deals with sessions, prorogation and dissolution; the gap between two sessions cannot exceed six months."
+   }
+  ],
+  "angles": [
+   "Is the declining number of sitting days weakening parliamentary accountability?"
+  ],
+  "examples": [
+   "Seven sittings in Winter Session 2026, shortest since 2004 (per Deccan Herald report)"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "News on AIR: Winter session from December 21 to 30",
+    "u": "https://newsonair.gov.in/parliaments-winter-session-scheduled-from-december-21-to-30/"
+   },
+   {
+    "t": "Deccan Herald: shortest winter session since 2004",
+    "u": "https://www.deccanherald.com/india/2026-will-see-the-shortest-winter-session-of-parliament-since-2004-4243884"
+   }
+  ]
+ }
+]

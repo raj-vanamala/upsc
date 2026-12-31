@@ -1,0 +1,929 @@
+[
+ {
+  "id": "0314-vernacular-press-act-1878",
+  "date": "1878-03-14",
+  "year": 1878,
+  "title": "Vernacular Press Act, 1878",
+  "cat": "History",
+  "age": 150,
+  "label": "150th anniversary (sesquicentennial)",
+  "bg": "Lord Lytton's government passed the Act in one sitting to gag the Indian-language press that criticised the Second Afghan War and the famine response. English-language papers were exempt, making it openly discriminatory. Ripon repealed it in 1882.",
+  "facts": [
+   "Passed on 14 March 1878 under Viceroy Lord Lytton, through the Governor-General's Council in a single sitting.",
+   "It required Indian-language newspaper owners to give a bond not to publish 'seditious' material; magistrates could demand security and confiscate presses.",
+   "English-language papers were exempt, so the Act was racially discriminatory; Amrita Bazar Patrika turned itself into an English weekly overnight to escape it.",
+   "Surendranath Banerjee, Sisir Kumar Ghosh and the Indian Association campaigned against it; it is counted among the causes of the rise of organised nationalism.",
+   "Lord Ripon repealed it in 1882, the same era as the Ilbert Bill controversy (1883) and the first local self-government resolution (1882)."
+  ],
+  "present": "Press freedom, sedition law (BNS Section 152) and online speech controls remain live debates; the 150th year invites a comparison of colonial gag laws with IT Rules, Article 19(2) restrictions and the Supreme Court's 2022 abeyance of Section 124A.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Press policy under the British: VPA 1878, Press Act 1910, repeal",
+    "Rise of Indian nationalism: early associations"
+   ],
+   "psir": [
+    "Modern India: press and nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Who repealed the Vernacular Press Act of 1878 (Ripon)",
+    "kind": "direct",
+    "note": "Viceroy-level fact"
+   },
+   {
+    "y": 2007,
+    "paper": "PRELIMS",
+    "theme": "Who introduced the Vernacular Press Act (Lytton)",
+    "kind": "direct",
+    "note": "Same Act, introducing Viceroy"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "VPA: Indian press failed to protest; introduced by Lytton against counsel of his Law Member",
+    "kind": "direct",
+    "note": "Statement-based test on VPA; only statement 2 was correct"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Chronological order of VPA, Rowlatt Act, ban on Sati, Woods Despatch",
+    "kind": "thematic",
+    "note": "Sequencing of colonial measures"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "VPA passed 14 March 1878; Viceroy Lytton; repealed 1882 by Ripon.",
+    "Applied only to vernacular (Indian-language) papers, not English papers.",
+    "Vernacular Press Act is distinct from the Press Act 1910 and Indian Press (Emergency Powers) Act 1931."
+   ],
+   "traps": [
+    "VPA was repealed by Ripon, not Curzon or Lytton (Lytton introduced it).",
+    "Do not confuse VPA 1878 with the Arms Act 1878, passed the same year, which also discriminated against Indians."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial logic: law as an instrument of racial discrimination between English and vernacular press.",
+    "Reaction: sharpened political consciousness, newspaper networks and the Indian Association.",
+    "Continuity: sedition, security-bond and licensing powers survive in modified form in later laws."
+   ],
+   "way": [
+    "Judge speech laws on proportionality, not on colonial convenience.",
+    "Strengthen self-regulation and judicial review of blocking orders."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who among the following repealed the Vernacular Press Act of 1878?",
+    "opts": [
+     "Lord Ripon",
+     "Lord Lytton",
+     "Lord Curzon",
+     "Lord Dufferin"
+    ],
+    "ans": "A",
+    "exp": "Ripon repealed it in 1882; Lytton had introduced it."
+   },
+   {
+    "q": "The Vernacular Press Act 1878 exempted which category of papers?",
+    "opts": [
+     "Bengali papers",
+     "English-language papers",
+     "Urdu papers",
+     "Government gazettes only"
+    ],
+    "ans": "B",
+    "exp": "English-language papers were exempt, hence its discriminatory character."
+   }
+  ],
+  "angles": [
+   "Did colonial press laws shape the Indian nationalist press more than they restrained it?",
+   "Compare the Vernacular Press Act with present-day restrictions on online speech."
+  ],
+  "examples": [
+   "Amrita Bazar Patrika's overnight switch to English in 1878.",
+   "Supreme Court's May 2022 order keeping Section 124A in abeyance."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Vernacular Press Act, Britannica",
+    "u": "https://www.britannica.com/event/Vernacular-Press-Act"
+   }
+  ]
+ },
+ {
+  "id": "0323-enabling-act-1933",
+  "date": "1933-03-23",
+  "year": 1933,
+  "title": "Enabling Act: Hitler gains dictatorial powers in Germany",
+  "cat": "IR",
+  "age": 95,
+  "label": "95th anniversary",
+  "bg": "After the Reichstag fire (27 February 1933) and the emergency decree suspending civil liberties, the Reichstag passed the Enabling Act, letting the Cabinet legislate without the Reichstag or President. It converted a constitutional chancellorship into a dictatorship through legal forms.",
+  "facts": [
+   "Passed on 23 March 1933, in the Kroll Opera House, Berlin, by 444 votes to 94 (some sources, including the contemporary press, give 441); only the Social Democrats voted against.",
+   "Formally the 'Law to Remedy the Distress of People and Reich'; it allowed laws, even departing from the Weimar Constitution, to be enacted by the Cabinet for four years.",
+   "Communist deputies were barred or arrested, and SA and SS men surrounded the hall; the Catholic Centre Party voted for it.",
+   "The Act was renewed in 1937 and 1939 and effectively remained the legal basis of the Nazi state until 1945.",
+   "It followed the Reichstag Fire Decree of 28 February 1933, which suspended civil liberties."
+  ],
+  "present": "The 95th year speaks to democratic backsliding: emergency powers, legislative delegation and 'legal' authoritarianism are recurring themes in debates on Article 352/356 and executive overreach.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Rise of Fascism and Nazism; world between the wars",
+    "Emergency powers and democratic erosion"
+   ],
+   "psir": [
+    "Comparative politics: fascism, totalitarianism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Difference between Italian and German brands of fascism",
+    "kind": "thematic",
+    "note": "Nazi consolidation of power"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Fascism's ambivalent stance toward parliamentary democracy",
+    "kind": "thematic",
+    "note": "Enabling Act is the textbook case"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Hannah Arendt on ideology in totalitarian regimes",
+    "kind": "thematic",
+    "note": "Totalitarian rule evolving from legal means"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Enabling Act: 23 March 1933, Germany; Hitler was appointed Chancellor on 30 January 1933.",
+    "Reichstag fire: 27 February 1933; Fire Decree on 28 February.",
+    "Weimar Constitution Article 48 gave the President emergency powers."
+   ],
+   "traps": [
+    "Hitler did not seize power by a coup in 1933; he was appointed Chancellor by President Hindenburg and then used legal means.",
+    "Enabling Act (March 1933) is distinct from the Nuremberg Laws (1935)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal route to dictatorship: emergency decree, intimidation, parliamentary vote.",
+    "Weimar's weaknesses: proportional representation, Article 48, economic crisis.",
+    "Lessons for constitutional safeguards: basic structure, judicial review, federalism."
+   ],
+   "way": [
+    "Entrench rights that cannot be suspended in emergencies.",
+    "Judicial and media independence as early-warning institutions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Enabling Act of 1933 in Germany was passed on:",
+    "opts": [
+     "30 January 1933",
+     "27 February 1933",
+     "23 March 1933",
+     "2 August 1934"
+    ],
+    "ans": "C",
+    "exp": "It was passed on 23 March 1933 after the Reichstag fire."
+   },
+   {
+    "q": "Which party alone voted against the Enabling Act in the Reichstag?",
+    "opts": [
+     "Communist Party",
+     "Social Democratic Party",
+     "Centre Party",
+     "Nationalist Party"
+    ],
+    "ans": "B",
+    "exp": "SPD deputies voted against; Communists were already barred."
+   }
+  ],
+  "angles": [
+   "Can democracies be destroyed by legal means? Discuss with the Weimar example.",
+   "Constitutional emergency provisions: safeguard or Trojan horse?"
+  ],
+  "examples": [
+   "India's 44th Amendment (1978) tightened Article 352 after the 1975 Emergency.",
+   "Hungary and Turkey recent emergency-power debates."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Enabling Act, Britannica",
+    "u": "https://www.britannica.com/event/Enabling-Act"
+   }
+  ]
+ },
+ {
+  "id": "0312-anschluss-1938",
+  "date": "1938-03-12",
+  "year": 1938,
+  "title": "Anschluss: Germany annexes Austria",
+  "cat": "IR",
+  "age": 90,
+  "label": "90th anniversary",
+  "bg": "German troops entered Austria on 12 March 1938 and Hitler proclaimed union (Anschluss) on 13 March. It violated the Treaty of Versailles and Saint-Germain, and the West's non-response encouraged the Munich Agreement months later.",
+  "facts": [
+   "German troops crossed into Austria on 12 March 1938 after Chancellor Schuschnigg's resignation under pressure.",
+   "The union was proclaimed on 13 March 1938; a plebiscite on 10 April claimed over 99 percent approval, held under Nazi control.",
+   "Prohibited by the Treaty of Versailles and the Treaty of Saint-Germain (1919).",
+   "Britain and France protested but took no action, reflecting appeasement under Neville Chamberlain.",
+   "Next step: Munich Agreement (September 1938) over the Sudetenland, then Czechoslovakia (March 1939)."
+  ],
+  "present": "The 90th year is a reference case for territorial annexation and the failure of collective security; relevant to the Crimea 2014 and Ukraine 2022 debates and to 'sovereignty and territorial integrity' language in IR answers.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War II: causes, appeasement",
+    "Collective security and League of Nations"
+   ],
+   "psir": [
+    "IR theory: realism, collective security"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War (background of interwar failure)",
+    "kind": "thematic",
+    "note": "Interwar system and WW2 causes"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Sovereign nationalism in post-Cold War world",
+    "kind": "thematic",
+    "note": "Annexation and sovereignty claims"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Anschluss: 12-13 March 1938; Austrian-born Hitler; Chancellor Kurt Schuschnigg.",
+    "Munich Agreement, 29-30 September 1938: Britain, France, Italy, Germany.",
+    "Appeasement is associated with Neville Chamberlain."
+   ],
+   "traps": [
+    "Anschluss (Austria 1938) is separate from the occupation of the Sudetenland (October 1938) and Prague (March 1939).",
+    "Germany-Austria union was banned in 1919, so the Anschluss violated treaties."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Failure of the League of Nations and collective security.",
+    "Role of ethnic nationalism and revisionism in German foreign policy.",
+    "Appeasement versus deterrence debate."
+   ],
+   "way": [
+    "Credible collective defence plus early diplomatic costs.",
+    "Respect for territorial integrity in the UN Charter Article 2(4)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Appeasement policy before World War II is associated with:",
+    "opts": [
+     "Winston Churchill",
+     "Neville Chamberlain",
+     "Clement Attlee",
+     "Georges Clemenceau"
+    ],
+    "ans": "B",
+    "exp": "Chamberlain led Britain's appeasement of Hitler."
+   },
+   {
+    "q": "The Anschluss refers to the union of Germany with:",
+    "opts": [
+     "Czechoslovakia",
+     "Poland",
+     "Austria",
+     "Hungary"
+    ],
+    "ans": "C",
+    "exp": "Germany annexed Austria in March 1938."
+   }
+  ],
+  "angles": [
+   "Appeasement and Anschluss: lessons for the modern international order.",
+   "Territorial integrity versus self-determination: where is the line?"
+  ],
+  "examples": [
+   "Crimea 2014 as a modern annexation parallel.",
+   "India's stance on Crimea and Ukraine: strategic autonomy."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Anschluss, Britannica",
+    "u": "https://www.britannica.com/event/Anschluss"
+   }
+  ]
+ },
+ {
+  "id": "0317-brussels-treaty-1948",
+  "date": "1948-03-17",
+  "year": 1948,
+  "title": "Brussels Treaty: Western Europe's mutual defence pact",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Britain, France, Belgium, the Netherlands and Luxembourg signed the Treaty of Brussels on 17 March 1948, pledging automatic mutual assistance. It was the seed of NATO (1949) and the Western European Union.",
+  "facts": [
+   "Signed on 17 March 1948 in Brussels by Britain, France, Belgium, the Netherlands and Luxembourg; entered into force on 25 August 1948.",
+   "Article IV committed automatic military aid if any party was attacked in Europe.",
+   "It was a response to Soviet pressure, the Czechoslovak coup of February 1948 and the Marshall Plan era.",
+   "In 1954 it was modified to include West Germany and Italy and became the Western European Union (WEU).",
+   "The Washington Treaty creating NATO followed on 4 April 1949."
+  ],
+  "present": "As NATO enlarges to Finland and Sweden and debates about European defence autonomy grow, the 80th year of the treaty that began NATO's lineage matters for Mains questions on transatlantic ties and India's stance on Ukraine.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War origins and military blocs",
+    "NATO and European security"
+   ],
+   "psir": [
+    "Cold War; regional organisations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Expansion and strengthening of NATO and US-Europe partnership: works well for India?",
+    "kind": "thematic",
+    "note": "NATO's origins and present role"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Bloc formation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Treaty of Brussels: 17 March 1948; five parties; precursor to NATO (4 April 1949).",
+    "Revised in 1954 as the Modified Brussels Treaty creating the WEU.",
+    "WEU functions were transferred to the EU and WEU was wound up in 2011."
+   ],
+   "traps": [
+    "NATO was created by the Washington Treaty, not the Brussels Treaty.",
+    "The Warsaw Pact (1955) was the Soviet response to West Germany's entry into NATO."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Security dilemma and bloc politics after 1945.",
+    "Europe's search for autonomy versus dependence on the US.",
+    "Implications for India: strategic autonomy, balancing."
+   ],
+   "way": [
+    "Strengthen European strategic autonomy with NATO compatibility.",
+    "India to keep issue-based engagement with both blocs."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Brussels Treaty of 1948 was precursor to:",
+    "opts": [
+     "SEATO",
+     "NATO",
+     "CENTO",
+     "OSCE"
+    ],
+    "ans": "B",
+    "exp": "It led to NATO in 1949."
+   },
+   {
+    "q": "Which of the following joined the Brussels Treaty in 1954 to form the WEU?",
+    "opts": [
+     "Spain",
+     "West Germany and Italy",
+     "Greece and Turkey",
+     "Norway"
+    ],
+    "ans": "B",
+    "exp": "West Germany and Italy joined in 1954."
+   }
+  ],
+  "angles": [
+   "Trace the evolution from the Brussels Treaty to NATO and assess its relevance for India.",
+   "Do military blocs enhance or reduce global security?"
+  ],
+  "examples": [
+   "Finland joined NATO in 2023, Sweden in 2024.",
+   "European Defence Fund and SAFE debates after 2022."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Treaty of Brussels, NATO history",
+    "u": "https://www.nato.int/cps/en/natohq/declassified_139339.htm"
+   }
+  ]
+ },
+ {
+  "id": "0305-stalin-death-1953",
+  "date": "1953-03-05",
+  "year": 1953,
+  "title": "Death of Joseph Stalin",
+  "cat": "Personality",
+  "age": 75,
+  "label": "75th anniversary (Platinum+)",
+  "bg": "Stalin died on 5 March 1953 after a stroke at his Kuntsevo dacha. His death opened the post-Stalin thaw under Khrushchev and ultimately the 1956 secret speech denouncing the cult of personality.",
+  "facts": [
+   "Died on 5 March 1953; the stroke occurred on 1 March and the death was announced on 6 March.",
+   "Succession struggle among Malenkov, Beria, Molotov and Khrushchev; Beria was executed in December 1953.",
+   "Khrushchev's 'Secret Speech' (February 1956) at the 20th Party Congress denounced Stalin's crimes.",
+   "Soviet policy shifted to 'peaceful coexistence', which also eased relations with Nehru's India and began Soviet aid for Bhilai.",
+   "Stalin led the USSR from the mid-1920s, in WW2 and the early Cold War."
+  ],
+  "present": "The 75th year invites an assessment of leader-centric regimes and personality cults versus institutions; the Russian historical politics debate on Stalin continues.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Soviet model; Cold War",
+    "Communism and totalitarian rule"
+   ],
+   "psir": [
+    "Comparative politics: communism, totalitarianism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Hannah Arendt on ideology in totalitarian regimes",
+    "kind": "thematic",
+    "note": "Stalinism as a totalitarian case"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet disintegration on developing nations",
+    "kind": "thematic",
+    "note": "Soviet legacy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Stalin died 5 March 1953; succeeded by a collective leadership then Khrushchev.",
+    "Secret Speech: 25 February 1956, 20th Party Congress of the CPSU.",
+    "Soviet-India: Bhilai steel plant agreement was in 1955."
+   ],
+   "traps": [
+    "De-Stalinisation began in 1956, not in 1953 itself.",
+    "Khrushchev, not Malenkov, delivered the Secret Speech."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Personality cult, terror and planned industrialisation.",
+    "Impact on the global communist movement and decolonised states.",
+    "Legacy in Russian politics today."
+   ],
+   "way": [
+    "Balanced historiography of leaders.",
+    "Institutional checks against personalised power."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Secret Speech denouncing Stalin was delivered by:",
+    "opts": [
+     "Malenkov",
+     "Khrushchev",
+     "Brezhnev",
+     "Beria"
+    ],
+    "ans": "B",
+    "exp": "Khrushchev, at the 20th Party Congress in 1956."
+   },
+   {
+    "q": "Stalin died in:",
+    "opts": [
+     "1950",
+     "1953",
+     "1956",
+     "1948"
+    ],
+    "ans": "B",
+    "exp": "5 March 1953."
+   }
+  ],
+  "angles": [
+   "Stalin's legacy for world communism and the Third World.",
+   "Personality cults and the health of democracy."
+  ],
+  "examples": [
+   "Mao's cult and Great Leap Forward as parallel.",
+   "Soviet aid to India's heavy industry in the 1950s."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Joseph Stalin, Britannica",
+    "u": "https://www.britannica.com/biography/Joseph-Stalin"
+   }
+  ]
+ },
+ {
+  "id": "0302-sino-pak-boundary-1963",
+  "date": "1963-03-02",
+  "year": 1963,
+  "title": "China-Pakistan boundary agreement (Shaksgam Valley)",
+  "cat": "Security",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "On 2 March 1963 China and Pakistan signed a provisional boundary agreement in Peking, demarcating the boundary in areas under Pakistani control in Kashmir. Pakistan ceded about 5,180 sq km of the Shaksgam Valley; India calls this illegal.",
+  "facts": [
+   "Signed 2 March 1963 in Peking by foreign ministers Chen Yi and Zulfikar Ali Bhutto.",
+   "India's MEA states Pakistan ceded about 5,180 sq km (other estimates about 5,300 sq km) of the Trans-Karakoram Tract (Shaksgam Valley) to China.",
+   "The agreement was provisional, pending a final settlement of the Kashmir dispute.",
+   "India has repeatedly rejected it, stating that Pakistan has no locus in J&K territory.",
+   "The Karakoram Highway and China-Pakistan Economic Corridor pass through Pakistan-occupied territory linked to this boundary."
+  ],
+  "present": "India objects to CPEC and Chinese activity in the Shaksgam area, where Chinese road work was noted; the 65th year highlights the link between border legacies and present India-China tensions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and neighbours: China, Pakistan",
+    "Border management"
+   ],
+   "psir": [
+    "India's foreign policy: India-China, India-Pakistan"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Shaksgam Valley: part of PoK; India protested Chinese infrastructure there",
+    "kind": "direct",
+    "note": "Both statements were correct (answer: both)"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "India-China standoff at LAC and foreign policy options",
+    "kind": "thematic",
+    "note": "Border legacies and diplomacy"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Impact of Belt and Road Initiative on India-China relations",
+    "kind": "thematic",
+    "note": "CPEC linkage"
+   },
+   {
+    "y": 2018,
+    "paper": "ESSAY",
+    "theme": "Management of Indian border disputes",
+    "kind": "thematic",
+    "note": "Boundary settlement frameworks"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Sino-Pakistan Boundary Agreement: 2 March 1963.",
+    "Shaksgam Valley area about 5,180 sq km.",
+    "India-China war occurred in October-November 1962, months before this."
+   ],
+   "traps": [
+    "The Shaksgam Valley is in the Trans-Karakoram Tract; Aksai Chin is a different area occupied by China since 1950s.",
+    "CPEC was launched in 2015, long after the 1963 agreement."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legality: territory ceded by a country without sovereignty is void.",
+    "Strategic: CPEC and KKH link China to Arabian Sea.",
+    "India's responses: protests, infrastructure, diplomatic."
+   ],
+   "way": [
+    "Border infrastructure and ties through multilateral forums.",
+    "Assert claims consistently while engaging China."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Shaksgam Valley was transferred to China by Pakistan under the agreement of:",
+    "opts": [
+     "1950",
+     "1963",
+     "1971",
+     "1988"
+    ],
+    "ans": "B",
+    "exp": "The 1963 China-Pakistan boundary agreement."
+   },
+   {
+    "q": "Which highway links China and Pakistan through Karakoram?",
+    "opts": [
+     "Grand Trunk Road",
+     "Karakoram Highway",
+     "Silk Highway",
+     "Ledo Road"
+    ],
+    "ans": "B",
+    "exp": "KKH links Xinjiang and Pakistan."
+   }
+  ],
+  "angles": [
+   "How do the 1963 China-Pakistan agreement and CPEC affect India's security calculus?",
+   "Border settlement versus management in India's neighbourhood."
+  ],
+  "examples": [
+   "BRI/CPEC as contested project.",
+   "India-China 2024 patrolling arrangement at Depsang and Demchok."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Sino-Pakistan Boundary Agreement, 1963",
+    "u": "https://www.mea.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0312-mauritius-independence-1968",
+  "date": "1968-03-12",
+  "year": 1968,
+  "title": "Mauritius becomes independent",
+  "cat": "IR",
+  "age": 60,
+  "label": "Diamond (60th)",
+  "bg": "Mauritius became an independent Commonwealth realm on 12 March 1968; it became a republic on 12 March 1992. Its large Indian-origin population makes it one of India's closest partners, and the Chagos dispute links it to decolonisation law.",
+  "facts": [
+   "Independence took effect on 12 March 1968 (UK Mauritius Independence Act 1968) under Seewoosagur Ramgoolam. A popular claim links the date to Gandhi's Dandi March (12 March 1930), but no primary source confirms it.",
+   "Became a republic on 12 March 1992 within the Commonwealth.",
+   "The UK detached the Chagos Archipelago in 1965 before independence to form the British Indian Ocean Territory.",
+   "The ICJ advisory opinion of 25 February 2019 held the separation unlawful; UNGA endorsed it in May 2019.",
+   "UK-Mauritius treaty on Chagos was signed on 22 May 2025; ratification stalled in 2026 after the UK said it would not proceed without US support; not in force as of October 2026."
+  ],
+  "present": "The 60th year highlights Mauritius's role in India's Indian Ocean strategy (Agalega facilities, tax treaty/GIFT links, SAGAR/MAHASAGAR) and the unresolved UK-US-Mauritius Chagos arrangements.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation; Indian Ocean region",
+    "India and Indian Ocean neighbours"
+   ],
+   "psir": [
+    "India's foreign policy: Indian Ocean; international law"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2002,
+    "paper": "PRELIMS",
+    "theme": "Map of Indian Ocean islands including Chagos and Mauritius",
+    "kind": "thematic",
+    "note": "Location of Chagos and Mauritius"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Independence: 12 March 1968; republic on 12 March 1992.",
+    "Chagos separated in 1965; ICJ advisory opinion on 25 February 2019.",
+    "India-Mauritius Agalega airstrip and jetty inaugurated in February 2024."
+   ],
+   "traps": [
+    "Mauritius became a republic in 1992, not at independence.",
+    "Diego Garcia is the largest island of Chagos Archipelago, not of Mauritius mainland."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decolonisation and illegal detachment of territory.",
+    "Indian Ocean geopolitics: US base, China's presence.",
+    "Indian diaspora and diplomatic ties."
+   ],
+   "way": [
+    "Support the legal position while securing base arrangements.",
+    "Deepen blue economy cooperation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mauritius gained independence on:",
+    "opts": [
+     "12 March 1968",
+     "15 August 1947",
+     "26 January 1950",
+     "12 March 1992"
+    ],
+    "ans": "A",
+    "exp": "Independence on 12 March 1968."
+   },
+   {
+    "q": "The ICJ advisory opinion of 2019 concerned:",
+    "opts": [
+     "Kashmir",
+     "Chagos Archipelago",
+     "Western Sahara",
+     "Falklands"
+    ],
+    "ans": "B",
+    "exp": "It held the separation of Chagos unlawful."
+   }
+  ],
+  "angles": [
+   "Chagos and India's Indian Ocean strategy.",
+   "Decolonisation incomplete: lessons from Chagos."
+  ],
+  "examples": [
+   "Agalega facilities built by India.",
+   "UN General Assembly resolution of May 2019."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "ICJ advisory opinion on Chagos",
+    "body": "ICJ, 25 February 2019: decolonisation of Mauritius was not lawfully completed; UK to end administration of Chagos as rapidly as possible. UNGA endorsed on 22 May 2019. UK-Mauritius treaty signed 22 May 2025; as of late 2026 entry into force reported stalled over US consent.",
+    "src": "https://www.icj-cij.org/case/169"
+   }
+  ],
+  "src": [
+   {
+    "t": "ICJ Chagos advisory opinion",
+    "u": "https://www.icj-cij.org/case/169"
+   },
+   {
+    "t": "Al Jazeera on Chagos deal (Oct 2026)",
+    "u": "https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays"
+   }
+  ]
+ },
+ {
+  "id": "0302-northeast-assembly-polls-2023",
+  "date": "2023-03-02",
+  "year": 2023,
+  "title": "Tripura, Meghalaya and Nagaland Assembly election results (counting day)",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Votes were counted on 2 March 2023 for the Tripura (polled 16 February), Meghalaya and Nagaland (both polled 27 February) Assemblies. The BJP retained Tripura and its alliance returned to power in Nagaland; the NPP-led coalition formed the Meghalaya government. The Assemblies' five-year terms end around March 2028.",
+  "facts": [
+   "Counting for all three states was held on 2 March 2023; Tripura polled on 16 February and Meghalaya and Nagaland on 27 February.",
+   "Tripura (60 seats): BJP 32, IPFT 1, Tipra Motha 13, CPI(M) 11, INC 3; Manik Saha remained Chief Minister.",
+   "Nagaland (60): NDPP 25, BJP 12, NCP 7, NPP 5; Neiphiu Rio remained Chief Minister; the Assembly got its first two women MLAs.",
+   "Meghalaya (60 final): NPP 26, UDP 12, AITC 5, INC 5, VPP 4; Conrad Sangma remained Chief Minister (one seat polled later, on 10 May).",
+   "In Nagaland, a BJP candidate in Akuluto was elected unopposed after the Congress candidate withdrew."
+  ],
+  "present": "SCHEDULED/ANTICIPATED, not confirmed: the three Assemblies elected in 2023 complete five-year terms around March 2028 (exact dates to be checked), so the Election Commission's schedule could fall in or near this month. Issues to watch: Tipra Motha's 'Greater Tipraland' demand, Naga political settlement talks and tribal-council politics.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Elections and electoral system",
+    "Regionalism and politics of the northeast",
+    "Internal security in the North-East"
+   ],
+   "psir": [
+    "Party system, regionalism, state politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Challenges to internal security and peace process in the North-Eastern States; peace accords",
+    "kind": "thematic",
+    "note": "Political-security context of the three states"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Ethnic conflicts in North-East India",
+    "kind": "thematic",
+    "note": "Ethnic and tribal politics shaping results"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Ethnicity as the underlying cause of problems in the North-East",
+    "kind": "thematic",
+    "note": "Identity politics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Results of Tripura, Meghalaya and Nagaland Assembly elections: 2 March 2023.",
+    "Tripura BJP won 32 of 60; Nagaland NDPP-BJP alliance won 37; Meghalaya NPP won 26.",
+    "Nagaland elected its first two women MLAs in 2023."
+   ],
+   "traps": [
+    "Polling dates differed (Tripura 16 February; Meghalaya and Nagaland 27 February); counting was common.",
+    "In Meghalaya no party had a majority; the NPP formed a coalition government."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Spread of national parties in the North-East and the role of regional and tribal parties.",
+    "Coalition-making, defections and post-poll alliances in small Assemblies.",
+    "Women's representation: Nagaland's first women MLAs."
+   ],
+   "way": [
+    "Strengthen inclusive political settlements through Sixth Schedule institutions and peace accords.",
+    "Encourage women's participation through party tickets and local-body reservation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "In the 2023 Tripura Assembly election, which party won the second-highest number of seats after the BJP?",
+    "opts": [
+     "CPI(M)",
+     "Tipra Motha",
+     "INC",
+     "IPFT"
+    ],
+    "ans": "B",
+    "exp": "Tipra Motha won 13 seats, ahead of CPI(M) with 11."
+   },
+   {
+    "q": "Nagaland elected its first women MLAs in the Assembly election of:",
+    "opts": [
+     "2018",
+     "2023",
+     "2013",
+     "2008"
+    ],
+    "ans": "B",
+    "exp": "The 2023 election produced the first two women MLAs in Nagaland."
+   }
+  ],
+  "angles": [
+   "Examine the changing party system of the North-East after the 2023 Assembly elections.",
+   "Why do small northeastern Assemblies see frequent post-poll coalition changes?"
+  ],
+  "examples": [
+   "Tipra Motha's rise on the 'Greater Tipraland' demand.",
+   "Nagaland's first women MLAs, 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2023 Tripura Legislative Assembly election, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/2023_Tripura_Legislative_Assembly_election"
+   },
+   {
+    "t": "2023 Meghalaya Legislative Assembly election, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/2023_Meghalaya_Legislative_Assembly_election"
+   },
+   {
+    "t": "2023 Nagaland Legislative Assembly election, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/2023_Nagaland_Legislative_Assembly_election"
+   }
+  ]
+ }
+]

@@ -1,0 +1,199 @@
+[
+{
+"id": "0211-fakhruddin-ali-ahmed-death-1977",
+"date": "1977-02-11",
+"year": 1977,
+"title": "Death in office of President Fakhruddin Ali Ahmed",
+"cat": "Polity",
+"age": 50,
+"label": "Golden jubilee",
+"bg": "Fakhruddin Ali Ahmed, fifth President of India (24 August 1974 to 11 February 1977), died of a heart attack at Rashtrapati Bhavan on 11 February 1977. He had signed the Emergency proclamation under Article 352 late on 25 June 1975 on the PM's advice.",
+"facts": [
+"Fifth President of India; term 24 August 1974 to 11 February 1977.",
+"Died in New Delhi aged 71 of a heart attack.",
+"Signed the Emergency proclamation late on 25 June 1975 under Article 352 on the advice of PM Indira Gandhi.",
+"The 44th Amendment (1978) later required written Cabinet advice for Emergency proclamation (from memory).",
+"After his death Vice-President B. D. Jatti acted as President until the election of N. Sanjiva Reddy in July 1977 (from memory)."
+],
+"present": "The Emergency and the President's role remain a staple for Article 352, 74 and Cabinet-advice questions.",
+"link": {
+"papers": [
+"GS2",
+"PRELIMS",
+"PSIR1"
+],
+"micro": [
+"President: powers and role in Emergency",
+"Emergency provisions"
+],
+"psir": [
+"Indian government and politics: Emergency"
+]
+},
+"pyq": [
+{
+"y": 2009,
+"paper": "PRELIMS",
+"theme": "Five Year Plan during Emergency and Janata win",
+"kind": "thematic",
+"note": "Emergency context of 1975-77"
+}
+],
+"pre": {
+"facts": [
+"Fakhruddin Ali Ahmed was the second Muslim President of India (from memory).",
+"Emergency proclaimed 25 June 1975 under Article 352."
+],
+"traps": [
+"Vice-President acts as President on death of the President; he does not become President.",
+"Emergency proclamation needs written Cabinet advice only after the 44th Amendment."
+]
+},
+"mains": {
+"dims": [
+"Constitutional role of the President: bound by Cabinet advice.",
+"Emergency provisions and their abuse.",
+"Safeguards added by the 44th Amendment."
+],
+"way": [
+"Strengthen safeguards: written Cabinet advice, parliamentary approval within one month.",
+"Teach the Emergency as constitutional-morality lesson."
+]
+},
+"mcq": [
+{
+"q": "Fakhruddin Ali Ahmed, who signed the 1975 Emergency proclamation, was the",
+"opts": [
+"Third President",
+"Fourth President",
+"Fifth President",
+"Sixth President"
+],
+"ans": "C",
+"exp": "Fifth President (1974-77)."
+},
+{
+"q": "National Emergency on grounds of internal disturbance is proclaimed under",
+"opts": [
+"Article 352",
+"Article 356",
+"Article 360",
+"Article 365"
+],
+"ans": "A",
+"exp": "Article 352; after 1978 'armed rebellion' replaced 'internal disturbance'."
+}
+],
+"angles": [
+"How far was the President a mere formal signatory in the Emergency of 1975?"
+],
+"examples": [
+"Prelims 2009 asked the plan period of the Emergency (Sixth Plan context)."
+],
+"data": [],
+"src": [
+{
+"t": "Fakhruddin Ali Ahmed (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Fakhruddin_Ali_Ahmed"
+}
+]
+},
+{
+"id": "0228-egypt-unilateral-independence-1922",
+"date": "1922-02-28",
+"year": 1922,
+"title": "Britain's unilateral declaration of Egyptian independence",
+"cat": "History",
+"age": 105,
+"label": "105th anniversary",
+"bg": "On 28 February 1922 the UK issued a Unilateral Declaration of Egyptian Independence, ending the protectorate but reserving four matters: communications, defence against foreign aggression, protection of foreign interests and minorities, and Sudan. Egypt did not consent to these reservations.",
+"facts": [
+"Declaration issued 28 February 1922 by the United Kingdom.",
+"Four reserved points: communications, defence, foreign interests and minorities, and Sudan.",
+"Egypt did not accept the reservations; the 1923 Constitution later recognised them.",
+"The 1936 Anglo-Egyptian treaty removed the four limits, but British troops stayed in the Suez Canal Zone.",
+"The Suez Crisis of 1956 ended British dominance (from memory)."
+],
+"present": "Shows how nominal independence with reserved powers shaped decolonisation; useful for comparing with India's dominion status debates.",
+"link": {
+"papers": [
+"GS1",
+"PSIR2"
+],
+"micro": [
+"Decolonisation; West Asia",
+"Suez Crisis"
+],
+"psir": [
+"IR: decolonisation"
+]
+},
+"pyq": [
+{
+"y": 2014,
+"paper": "GS1",
+"theme": "Events leading to the Suez Crisis 1956 and effect on Britain",
+"kind": "thematic",
+"note": "Suez as culmination of Anglo-Egyptian dispute"
+}
+],
+"pre": {
+"facts": [
+"Egypt's 1922 independence was unilateral and conditional.",
+"Four reserved points included Sudan."
+],
+"traps": [
+"The 1922 declaration did not end British military presence in Egypt.",
+"Egypt's formal independence is not the same as 1952 revolution or 1956 Suez."
+]
+},
+"mains": {
+"dims": [
+"Conditional independence and continued control.",
+"Nationalism (Wafd) pressure on Britain.",
+"Strategic Suez Canal interest."
+],
+"way": [
+"Compare with India's Dominion Status vs Purna Swaraj debate.",
+"Use as a case of reserved-subjects decolonisation."
+]
+},
+"mcq": [
+{
+"q": "The 1922 British declaration on Egypt reserved which of the following?",
+"opts": [
+"Taxation and railways only",
+"Communications, defence, foreigners' interests and Sudan",
+"Only Sudan",
+"Only the Suez Canal's ownership"
+],
+"ans": "B",
+"exp": "Four reserved points."
+},
+{
+"q": "The Suez Crisis occurred in",
+"opts": [
+"1948",
+"1956",
+"1967",
+"1973"
+],
+"ans": "B",
+"exp": "1956."
+}
+],
+"angles": [
+"How did conditional independence in Egypt differ from the Indian path to independence?"
+],
+"examples": [
+"Anglo-Egyptian Treaty 1936."
+],
+"data": [],
+"src": [
+{
+"t": "Unilateral Declaration of Egyptian Independence (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Egyptian_Declaration_of_Independence"
+}
+]
+}
+]

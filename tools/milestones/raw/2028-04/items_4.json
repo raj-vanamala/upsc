@@ -1,0 +1,108 @@
+[
+ {
+  "id": "0403-jeju-uprising-1948",
+  "date": "1948-04-03",
+  "year": 1948,
+  "title": "Jeju Uprising begins in US-occupied South Korea",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 3 April 1948 the Workers' Party of South Korea launched coordinated attacks on police stations on Jeju island, opposing separate elections in the US-occupied south that would make Korea's division permanent. The suppression lasted until May 1949.",
+  "facts": [
+   "Dated to 3 April 1948 when the WPSK attacked police stations and right-wing targets.",
+   "Linked to the 10 May 1948 election; Jeju's two Assembly seats stayed vacant after disruption.",
+   "The truth commission counted 14,373 victims, 86 percent killed by security forces; estimates of deaths range 14,000 to 30,000.",
+   "Suppressed by 13 May 1949; President Roh Moo-hyun apologised in 2003.",
+   "Koreas split into separate states in August-September 1948 (from memory)."
+  ],
+  "present": "Transitional-justice and state-violence memory debates, Korean division and the 80th anniversary of the peninsula's separate-state formation.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War flashpoints",
+    "Korean division"
+   ],
+   "psir": [
+    "Comparative politics: state violence and memory"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Trump-Kim Singapore Summit and denuclearisation of the Korean Peninsula",
+    "kind": "thematic",
+    "note": "Korean peninsula politics"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Cold War division of Korea"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Jeju Uprising began 3 April 1948.",
+    "Triggered by opposition to separate southern elections of 10 May 1948.",
+    "Roh Moo-hyun apologised in 2003."
+   ],
+   "traps": [
+    "Jeju Uprising (1948) differs from the Korean War (1950-53).",
+    "Apology came from Roh Moo-hyun (2003), not at the time of the event."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War division and state violence.",
+    "Truth commissions and transitional justice.",
+    "Local grievance versus ideology."
+   ],
+   "way": [
+    "Institutionalise truth-telling and reparations.",
+    "Teach contested histories in education."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Jeju Uprising began in",
+    "opts": [
+     "1945",
+     "1948",
+     "1950",
+     "1953"
+    ],
+    "ans": "B",
+    "exp": "3 April 1948."
+   },
+   {
+    "q": "Which South Korean president apologised for Jeju in 2003?",
+    "opts": [
+     "Roh Moo-hyun",
+     "Kim Dae-jung",
+     "Park Chung-hee",
+     "Moon Jae-in"
+    ],
+    "ans": "A",
+    "exp": "Roh Moo-hyun in 2003."
+   }
+  ],
+  "angles": [
+   "Cold War partition and domestic violence in Korea."
+  ],
+  "examples": [
+   "Truth commission count of 14,373 victims."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Jeju uprising",
+    "u": "https://en.wikipedia.org/wiki/Jeju_uprising"
+   }
+  ]
+ }
+]

@@ -1,0 +1,959 @@
+[
+ {
+  "id": "1219-goa-liberation-1961",
+  "date": "1961-12-19",
+  "year": 1961,
+  "title": "Liberation of Goa, Daman and Diu (Operation Vijay)",
+  "cat": "History",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "After Portugal refused negotiation, India launched Operation Vijay on 17-18 December 1961; the Portuguese governor-general surrendered on 19 December, ending about 451 years of rule in Goa, Daman and Diu.",
+  "facts": [
+   "Operation Vijay lasted about 36 hours with Army, Navy and Air Force; sources differ on start between 17 and 18 December.",
+   "Governor-General Manuel Antonio Vassalo e Silva surrendered on 19 December 1961.",
+   "Goa, Daman and Diu became a Union Territory; the 12th Amendment (1962) added them to the First Schedule.",
+   "Goa became the 25th state on 30 May 1987; Daman and Diu stayed a UT, later merged with Dadra and Nagar Haveli (2020).",
+   "Portugal had held Goa since 1510."
+  ],
+  "present": "Goa Liberation Day falls on 19 December 2026, the 65th anniversary.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Integration of territories",
+    "Colonial enclaves",
+    "Nehru's foreign policy"
+   ],
+   "psir": [
+    "India's foreign policy: Nehruvian era"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Surrender 19 Dec 1961; Goa statehood 30 May 1987.",
+    "12th Amendment 1962 inserted Goa, Daman and Diu in the Constitution.",
+    "Pondicherry was transferred by France de facto in 1954, de jure 1962.",
+    "India used force after Portugal rejected talks and NAM countries backed it.",
+    "Goa's Konkani was recognised in the Eighth Schedule in 1992."
+   ],
+   "traps": [
+    "Goa did not join in 1947; liberation was 1961.",
+    "Statehood came in 1987, not 1961."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decolonisation versus sovereignty debate; NAM stance.",
+    "Nehru's non-violence ideal versus use of force.",
+    "Integration: UT to state, Konkani-Marathi language issue, Opinion Poll 1967."
+   ],
+   "way": [
+    "Study territorial integration with Hyderabad and Sikkim for a comparative story.",
+    "Link to civic history of enclave decolonisation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Goa became a state in:",
+    "opts": [
+     "1961",
+     "1962",
+     "1987",
+     "1992"
+    ],
+    "ans": "C",
+    "exp": "30 May 1987."
+   },
+   {
+    "q": "Which Amendment added Goa to First Schedule?",
+    "opts": [
+     "10th",
+     "12th",
+     "7th",
+     "14th"
+    ],
+    "ans": "B",
+    "exp": "12th Amendment 1962."
+   }
+  ],
+  "angles": [
+   "Compare integration of Goa with that of Hyderabad and Sikkim.",
+   "Was the use of force in 1961 consistent with Nehru's foreign policy?"
+  ],
+  "examples": [
+   "Opinion Poll of January 1967 decided against merger with Maharashtra."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Duration of Portuguese rule",
+    "body": "About 451 years (1510-1961).",
+    "src": "https://www.goa.gov.in/wp-content/uploads/2025/12/GOA-LIBERATION-DAY.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "Goa Government Liberation Day",
+    "u": "https://www.goa.gov.in/wp-content/uploads/2025/12/GOA-LIBERATION-DAY.pdf"
+   },
+   {
+    "t": "Goa Liberation Day background",
+    "u": "https://en.wikipedia.org/wiki/Goa_Liberation_Day"
+   }
+  ]
+ },
+ {
+  "id": "1224-consumer-protection-act-1986",
+  "date": "1986-12-24",
+  "year": 1986,
+  "title": "Consumer Protection Act, 1986 receives assent",
+  "cat": "Society",
+  "age": 40,
+  "label": "Ruby anniversary",
+  "bg": "The Consumer Protection Act 1986 created a three-tier quasi-judicial consumer disputes system and is observed as National Consumer Day on 24 December. It was replaced by the Consumer Protection Act, 2019.",
+  "facts": [
+   "Assent on 24 December 1986; National Consumer Day marks this.",
+   "Three-tier forums: District, State Commission and National Commission.",
+   "The 2019 Act replaced it; main provisions commenced in July 2020.",
+   "The 2019 Act created the Central Consumer Protection Authority and addressed misleading advertisements and product liability.",
+   "World Consumer Rights Day is 15 March."
+  ],
+  "present": "The 2019 framework deals with dark patterns and e-commerce; national campaigns stress digital justice. No official 2026 theme was found.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "GS4"
+   ],
+   "micro": [
+    "Consumer protection",
+    "Quasi-judicial bodies"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS4",
+    "theme": "Food exporter case on product safety and corporate ethics",
+    "kind": "thematic",
+    "note": "Consumer safety ethics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Act assented 24 Dec 1986; replaced by the 2019 Act.",
+    "CCPA established 2020; National Commission headed by SC judge.",
+    "Consumer Protection (E-Commerce) Rules 2020.",
+    "Product liability introduced in 2019 Act.",
+    "Pecuniary jurisdiction revised by 2021 rules."
+   ],
+   "traps": [
+    "National Consumer Day (24 Dec) differs from World Consumer Rights Day (15 March).",
+    "The 1986 Act is repealed; 2019 is in force."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Access to justice: low awareness reported in opinion pieces.",
+    "E-commerce and dark patterns.",
+    "Mediation and e-Daakhil digital filing."
+   ],
+   "way": [
+    "Strengthen CCPA enforcement, simplify complaint filing, promote mediation.",
+    "Consumer education in schools."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "National Consumer Day is on:",
+    "opts": [
+     "15 March",
+     "24 December",
+     "24 January",
+     "15 April"
+    ],
+    "ans": "B",
+    "exp": "24 December."
+   },
+   {
+    "q": "Replaced the 1986 Act:",
+    "opts": [
+     "2013",
+     "2019",
+     "2015",
+     "2021"
+    ],
+    "ans": "B",
+    "exp": "CPA 2019."
+   }
+  ],
+  "angles": [
+   "Evaluate the 2019 Act's response to digital markets.",
+   "Consumer rights as a facet of governance."
+  ],
+  "examples": [
+   "e-Daakhil portal and NCH helpline 1915."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "Consumer Protection Act 2019",
+    "body": "CCPA, e-commerce rules, product liability.",
+    "src": "https://consumeraffairs.nic.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Department of Consumer Affairs",
+    "u": "https://consumeraffairs.nic.in/"
+   },
+   {
+    "t": "Deccan Herald on consumer protection limits",
+    "u": "https://www.deccanherald.com/opinion/the-limits-of-india-s-consumer-protection-3839812"
+   }
+  ]
+ },
+ {
+  "id": "1229-forest-rights-act-2006",
+  "date": "2006-12-29",
+  "year": 2006,
+  "title": "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act enacted",
+  "cat": "Environment",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "The Forest Rights Act, enacted on 29 December 2006, recognises individual and community forest rights of forest-dwelling communities to undo historical injustice. Rules were notified in 2008.",
+  "facts": [
+   "Enacted on 29 December 2006; came into force 31 December 2007; Rules notified on 1 January 2008.",
+   "Recognises individual (up to 4 hectares), community and habitat rights of PVTGs.",
+   "Gram sabha is the initiating authority for claims.",
+   "As of June 2026, about 54.01 lakh claims received, 25.42 lakh titles, 18.13 lakh rejected, 10.46 lakh pending (secondary report).",
+   "Over 47,900 community forest rights claims were rejected as of March 2026."
+  ],
+  "present": "Regional review conferences held in October 2026 (Kolkata, Srinagar) highlighted data gaps; habitat rights recognised for only 11 of 75 PVTGs.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Tribal rights",
+    "Forest governance",
+    "Community rights"
+   ],
+   "psir": [
+    "Indian Government and Politics: tribals"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Tribal development policy and equity-based governance",
+    "kind": "thematic",
+    "note": "Policy analysis"
+   },
+   {
+    "y": 2023,
+    "paper": "GS1",
+    "theme": "Colonial rule effect on tribals",
+    "kind": "thematic",
+    "note": "Historical roots"
+   },
+   {
+    "y": 2025,
+    "paper": "GS1",
+    "theme": "Tribal development, displacement and rehabilitation",
+    "kind": "thematic",
+    "note": "Displacement debate"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Enacted 2006; commenced Dec 2007.",
+    "Rules notified Jan 2008, amended 2012.",
+    "Nodal ministry: Tribal Affairs.",
+    "Gram sabha authorises; Sub-Divisional and District Committees decide.",
+    "Minor forest produce and community resource rights recognised."
+   ],
+   "traps": [
+    "FRA is administered by Tribal Affairs, not Environment ministry.",
+    "Rights are recognised, not granted afresh."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Justice: historical wrong recognised.",
+    "Conservation conflicts and compensatory afforestation.",
+    "Implementation: rejections, data gaps, revenue records."
+   ],
+   "way": [
+    "Digitise records, recognise CFR claims, reconcile with forest laws.",
+    "Review rejections and appeals."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "FRA 2006 came into force:",
+    "opts": [
+     "2006",
+     "2007",
+     "2008",
+     "2012"
+    ],
+    "ans": "B",
+    "exp": "31 Dec 2007."
+   },
+   {
+    "q": "Individual forest right limit:",
+    "opts": [
+     "2 ha",
+     "4 ha",
+     "6 ha",
+     "10 ha"
+    ],
+    "ans": "B",
+    "exp": "Up to 4 hectares."
+   }
+  ],
+  "angles": [
+   "Assess FRA implementation after twenty years.",
+   "FRA versus conservation law."
+  ],
+  "examples": [
+   "Niyamgiri gram sabha decision (2013)."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "FRA progress",
+    "body": "54.01 lakh claims; 25.42 lakh titles by June 2026 (LiveLaw report of MoTA data).",
+    "src": "https://www.downtoearth.org.in/forests/nearly-48000-rejected-community-forest-rights-claims-show-fra-implementation-failures-experts"
+   }
+  ],
+  "src": [
+   {
+    "t": "Down To Earth on community rights",
+    "u": "https://www.downtoearth.org.in/forests/nearly-48000-rejected-community-forest-rights-claims-show-fra-implementation-failures-experts"
+   },
+   {
+    "t": "Drishti on regional conference",
+    "u": "https://www.drishtiias.com/state-pcs-current-affairs/third-regional-review-conference-on-forest-rights-act-held-in-srinagar/print_manually"
+   }
+  ]
+ },
+ {
+  "id": "1227-rpwd-act-2016",
+  "date": "2016-12-27",
+  "year": 2016,
+  "title": "Rights of Persons with Disabilities Act receives assent",
+  "cat": "Society",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "The RPwD Act 2016 replaced the 1995 Act to align India with the UN Convention on Rights of Persons with Disabilities. It got assent on 27 December 2016 and came into force on 19 April 2017.",
+  "facts": [
+   "Assent 27 December 2016; commenced 19 April 2017.",
+   "Disabilities recognised raised from 7 to 21.",
+   "Government job reservation for benchmark disabilities raised to 4 percent; higher education 5 percent.",
+   "Benchmark disability means at least 40 percent impairment.",
+   "India ratified UNCRPD in 2007."
+  ],
+  "present": "Supreme Court has pressed states for rules; 2026 UPSC asked disability policy in GS1 and GS4.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS4"
+   ],
+   "micro": [
+    "Disability rights",
+    "Inclusive policy"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "Does the RPwD Act ensure effective empowerment",
+    "kind": "direct",
+    "note": "Implementation analysis"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "RPwD only a legal document without sensitisation",
+    "kind": "direct",
+    "note": "Awareness gap"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Understanding disability, inclusive policy",
+    "kind": "thematic",
+    "note": "Social model of disability"
+   },
+   {
+    "y": 2026,
+    "paper": "GS4",
+    "theme": "DM, teacher with a disabled daughter",
+    "kind": "thematic",
+    "note": "Ethics case"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Act: 2016; 21 categories.",
+    "4 percent reservation in government posts.",
+    "Accessible India Campaign supplements.",
+    "UNCRPD ratified 2007.",
+    "Special courts for offences."
+   ],
+   "traps": [
+    "Higher-education quota 5 percent; jobs 4 percent.",
+    "Commencement is 2017."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rights-based approach vs welfare approach.",
+    "Accessibility and funding.",
+    "Certification delays."
+   ],
+   "way": [
+    "Time-bound accessibility audits and UDID card completion.",
+    "Sensitisation of officials."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Disabilities recognised under RPwD 2016:",
+    "opts": [
+     "7",
+     "14",
+     "21",
+     "25"
+    ],
+    "ans": "C",
+    "exp": "21."
+   },
+   {
+    "q": "Job reservation for benchmark disabilities:",
+    "opts": [
+     "3",
+     "4",
+     "5",
+     "7"
+    ],
+    "ans": "B",
+    "exp": "4 percent."
+   }
+  ],
+  "angles": [
+   "Assess the RPwD Act ten years on.",
+   "Social vs medical model of disability."
+  ],
+  "examples": [
+   "Sugamya Bharat Abhiyan; UDID portal."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "RPwD Act 2016",
+    "body": "21 disabilities; 4 percent job quota; 5 percent education quota.",
+    "src": "https://indiacode.nic.in/bitstream/123456789/15939/1/the_rights_of_persons_with_disabilities_act%2C_2016.pdf"
+   }
+  ],
+  "src": [
+   {
+    "t": "India Code RPwD Act",
+    "u": "https://indiacode.nic.in/bitstream/123456789/15939/1/the_rights_of_persons_with_disabilities_act%2C_2016.pdf"
+   },
+   {
+    "t": "GKToday RPwD summary",
+    "u": "https://www.gktoday.in/rights-of-persons-with-disabilities-act-2016-key-provisions-and-definitions/"
+   }
+  ]
+ },
+ {
+  "id": "1226-ussr-dissolution-1991",
+  "date": "1991-12-26",
+  "year": 1991,
+  "title": "Dissolution of the Soviet Union",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Gorbachev resigned on 25 December 1991 and the Supreme Soviet declared the USSR dissolved on 26 December, after the Belovezha Accords (8 December) created the CIS. The Cold War ended and the unipolar moment began.",
+  "facts": [
+   "Belovezha Accords on 8 December 1991 by Russia, Ukraine and Belarus; Alma-Ata Protocol on 21 December.",
+   "Gorbachev resigned on 25 December 1991; the USSR dissolved on 26 December.",
+   "Fifteen republics emerged; Russia took the UN Security Council seat.",
+   "India lost its main arms supplier and rupee-rouble trade partner just as the 1991 balance of payments crisis hit.",
+   "India-Russia Strategic Partnership came in 2000."
+  ],
+  "present": "Russia-West tensions and Indian balancing remain central to Indian foreign policy; current peace talks were not verified.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War end",
+    "India-Russia ties"
+   ],
+   "psir": [
+    "Comparative politics; IR: post-Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet disintegration on developing nations",
+    "kind": "direct",
+    "note": "Direct analysis"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Turnaround in India's foreign policy post Cold War",
+    "kind": "thematic",
+    "note": "Policy change"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Russia's Greater Russia tendencies",
+    "kind": "thematic",
+    "note": "Legacy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Resignation 25 Dec; dissolution 26 Dec 1991.",
+    "Belovezha 8 Dec 1991.",
+    "Fifteen successor states.",
+    "Russia became the legal successor.",
+    "CIS formed without Baltic states."
+   ],
+   "traps": [
+    "Dissolution date is 26 December, not 25.",
+    "Gorbachev's resignation preceded formal dissolution."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Causes: economic stagnation, nationalism, glasnost.",
+    "Consequences: unipolarity, NATO expansion, Russian grievances.",
+    "India: arms, oil, nonalignment crisis."
+   ],
+   "way": [
+    "Maintain strategic autonomy and diversify defence supply.",
+    "Engage Eurasian partners."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gorbachev resigned on:",
+    "opts": [
+     "8 Dec 1991",
+     "21 Dec 1991",
+     "25 Dec 1991",
+     "26 Dec 1991"
+    ],
+    "ans": "C",
+    "exp": "25 December."
+   },
+   {
+    "q": "CIS was formed by:",
+    "opts": [
+     "Belovezha Accords",
+     "Helsinki Accords",
+     "Minsk II",
+     "Maastricht"
+    ],
+    "ans": "A",
+    "exp": "Belovezha."
+   }
+  ],
+  "angles": [
+   "Impact of the USSR collapse on India's foreign policy.",
+   "Is Russia a revisionist power?"
+  ],
+  "examples": [
+   "Rupee-rouble trade, S-400 deal."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Successor states",
+    "body": "Fifteen.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica Soviet dissolution",
+    "u": "https://www.britannica.com/event/dissolution-of-the-Soviet-Union"
+   }
+  ]
+ },
+ {
+  "id": "1211-china-wto-2001",
+  "date": "2001-12-11",
+  "year": 2001,
+  "title": "China joins the WTO",
+  "cat": "Economy",
+  "age": 25,
+  "label": "Silver anniversary",
+  "bg": "China became the 143rd member of the WTO on 11 December 2001 after a 15-year negotiation. Its accession accelerated global value chains, led to the China shock and shaped India's trade debates.",
+  "facts": [
+   "Accession on 11 December 2001; 143rd member.",
+   "Tariffs reduced from 15.3 percent pre-accession to 7.3 percent (Global Times claim).",
+   "Doha Round launched in November 2001 at Doha.",
+   "India joined WTO on 1 January 1995.",
+   "25th anniversary events were held in December 2026 with debate on the China shock."
+  ],
+  "present": "WTO Director-General Okonjo-Iweala praised integration; US critics call accession a strategic error.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "WTO",
+    "Global trade"
+   ],
+   "psir": [
+    "IR: international economic institutions"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "WTO reform amid trade war",
+    "kind": "thematic",
+    "note": "Reform"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Doha round stalled",
+    "kind": "thematic",
+    "note": "Doha"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Stalled Doha Round",
+    "kind": "thematic",
+    "note": "Developing vs developed"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "WTO and farm subsidies",
+    "kind": "thematic",
+    "note": "Agri subsidies"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "143rd member; 11 Dec 2001.",
+    "Doha launched Nov 2001.",
+    "India WTO member 1995.",
+    "Peace clause and public stockholding stay disputed.",
+    "Chinese tariffs halved."
+   ],
+   "traps": [
+    "Doha Round launched before accession.",
+    "Not the 144th member."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "China shock: US job loss.",
+    "Global value chains.",
+    "India: trade deficit with China."
+   ],
+   "way": [
+    "Reform WTO; Appellate Body restoration.",
+    "Diversify supply chains."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "China joined WTO in:",
+    "opts": [
+     "1995",
+     "2001",
+     "2005",
+     "2010"
+    ],
+    "ans": "B",
+    "exp": "2001."
+   },
+   {
+    "q": "WTO successor of:",
+    "opts": [
+     "GATT",
+     "IMF",
+     "UNCTAD",
+     "BIS"
+    ],
+    "ans": "A",
+    "exp": "GATT."
+   }
+  ],
+  "angles": [
+   "Impact of China's WTO entry on India.",
+   "WTO reform."
+  ],
+  "examples": [
+   "India-China trade deficit data (MoC)."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "PIIE 25th anniversary assessment",
+    "body": "Assessment of China's role in the trading system.",
+    "src": "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIIE",
+    "u": "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china"
+   },
+   {
+    "t": "CGTN",
+    "u": "https://news.cgtn.com/news/2026-12-09/25-years-after-WTO-accession-Openness-as-the-engine-of-China-s-growth-1SI0FtkGPrq/p.html"
+   }
+  ]
+ },
+ {
+  "id": "1227-lokpal-bill-2011",
+  "date": "2011-12-27",
+  "year": 2011,
+  "title": "Lok Sabha passes Lokpal Bill 2011",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "On 27 December 2011 the Lok Sabha passed the Lokpal and Lokayuktas Bill, but the constitutional status amendment failed and the Rajya Sabha stalled. The Act was finally passed in December 2013.",
+  "facts": [
+   "Lok Sabha passed Bill on 27 December 2011; constitutional amendment lacked majority.",
+   "Rajya Sabha passed it on 17 December 2013; Lok Sabha on 18 December 2013.",
+   "Presidential assent 1 January 2014; Act in force 16 January 2014.",
+   "First Lokpal chairperson Pinaki Chandra Ghose appointed March 2019; A.M. Khanwilkar since March 2024.",
+   "2025-26: 389 complaints registered up to February 2026."
+  ],
+  "present": "Annual reports were reportedly not tabled for years; parliamentary panel sought status.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Lokpal",
+    "Accountability"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "National Lokpal cannot resolve immorality",
+    "kind": "thematic",
+    "note": "Institutions and ethics"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Lokpal powers",
+    "kind": "direct",
+    "note": "Jurisdiction"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Act 2013; in force 2014.",
+    "Chairperson plus up to 8 members.",
+    "Includes PM with safeguards.",
+    "Appointments are made by the President on a selection committee headed by the PM.",
+    "Anna Hazare movement 2011."
+   ],
+   "traps": [
+    "Lokpal does not cover judiciary fully.",
+    "Complaint period seven years."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Autonomy and enforcement.",
+    "Prosecution wing delays.",
+    "State Lokayuktas."
+   ],
+   "way": [
+    "Table annual reports in Parliament on time.",
+    "Make inquiry and prosecution wings fully operational."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Lokpal Act came into force:",
+    "opts": [
+     "2011",
+     "2013",
+     "2014",
+     "2019"
+    ],
+    "ans": "C",
+    "exp": "16 January 2014."
+   },
+   {
+    "q": "Selection committee headed by:",
+    "opts": [
+     "PM",
+     "CJI",
+     "President",
+     "Speaker"
+    ],
+    "ans": "A",
+    "exp": "PM."
+   }
+  ],
+  "angles": [
+   "Evaluate Lokpal's effectiveness.",
+   "Accountability institutions."
+  ],
+  "examples": [
+   "Anna Hazare 2011."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Complaints",
+    "body": "389 in 2025-26 up to Feb 2026 per Lok Sabha reply.",
+    "src": "https://theprint.in/india/lokpal-registered-389-complaints-in-2025-26-govt-in-lok-sabha/2888386"
+   }
+  ],
+  "src": [
+   {
+    "t": "ThePrint",
+    "u": "https://theprint.in/india/lokpal-registered-389-complaints-in-2025-26-govt-in-lok-sabha/2888386"
+   },
+   {
+    "t": "The Wire",
+    "u": "https://thewire.in/government/why-lokpal-annual-reports-havent-been-tabled-in-parliament-for-three-years"
+   }
+  ]
+ },
+ {
+  "id": "1208-cds-rawat-crash-2021",
+  "date": "2021-12-08",
+  "year": 2021,
+  "title": "Mi-17 helicopter crash kills CDS Gen Bipin Rawat",
+  "cat": "Security",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 8 December 2021 an IAF Mi-17V5 crashed near Coonoor, Tamil Nadu, killing India's first Chief of Defence Staff, Gen Bipin Rawat, his wife and 11 others; one survivor died later. A tri-services inquiry cited entry into cloud.",
+  "facts": [
+   "Crash on 8 December 2021; 14 aboard, 13 died at once; Group Captain Varun Singh died a week later.",
+   "Inquiry led by Air Marshal Manavendra Singh ruled out sabotage and mechanical failure.",
+   "Inquiry concluded accident due to unexpected weather and entry into clouds.",
+   "Parliamentary panel report in December 2024 attributed it to human error.",
+   "Rawat was the first CDS (from 1 January 2020)."
+  ],
+  "present": "No specific fifth-anniversary coverage was found; theatre commands remain pending.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Defence reforms",
+    "CDS"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "First CDS 2020; Department of Military Affairs head.",
+    "Crash near Coonoor Nilgiris.",
+    "Successor Gen Anil Chauhan.",
+    "Mi-17V5 is Russian-origin.",
+    "Inquiry report not fully public."
+   ],
+   "traps": [
+    "CDS is not a five-star rank.",
+    "Secretary DMA also."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Theatre commands.",
+    "Aviation safety.",
+    "Civil-military relations."
+   ],
+   "way": [
+    "Implement theatre commands with legal backing.",
+    "Publish aviation safety findings with redactions for security."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "First CDS:",
+    "opts": [
+     "Rawat",
+     "Naravane",
+     "Chauhan",
+     "Bhadauria"
+    ],
+    "ans": "A",
+    "exp": "Gen Bipin Rawat."
+   },
+   {
+    "q": "Crash site:",
+    "opts": [
+     "Coonoor",
+     "Ooty",
+     "Wayanad",
+     "Salem"
+    ],
+    "ans": "A",
+    "exp": "Coonoor."
+   }
+  ],
+  "angles": [
+   "Evaluate CDS reforms."
+  ],
+  "examples": [
+   "Goldwater-Nichols comparison."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "Standing Committee on Defence 2024",
+    "body": "Attributed crash to human error.",
+    "src": "https://www.business-standard.com/india-news/mi-17-crash-general-bipin-rawat-human-error-cause-report-124122000216_1.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Standard",
+    "u": "https://www.business-standard.com/india-news/mi-17-crash-general-bipin-rawat-human-error-cause-report-124122000216_1.html"
+   }
+  ]
+ }
+]

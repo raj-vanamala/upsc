@@ -90,17 +90,17 @@ const S = (grp, key) => { const g = D.agg[grp]?.[key]; return g ? (WIN === "rece
 
 window.trapView = async function () {
   $("#pre").innerHTML = `<div class="card">Loading trap analysis…</div>`;
-  const hv = location.hash.split("/")[2]; if (["overview", "topic", "format", "options", "library"].includes(hv)) VIEW = hv;
+  const hv = location.hash.split("/")[2]; if (["overview", "elim", "numbers", "topic", "format", "options", "library"].includes(hv)) VIEW = hv;
   try { await load(); } catch (e) { $("#pre").innerHTML = `<div class="card">Trap data not built yet. Run <code>python tools/prelims/traps/build_traps.py</code>.</div>`; return; }
   draw();
 };
 function draw() {
-  const views = [["overview", "Overview"], ["topic", "By topic"], ["format", "By question format"], ["options", "Option framing"], ["library", "Trap library"]];
+  const views = [["overview", "How to score"], ["elim", "Option elimination"], ["topic", "By topic"], ["library", "Trap library"]];
   $("#pre").innerHTML = `<div class="tp-wrap">
    <div class="tp-head"><span class="tp-seg">${views.map(([k, l]) => `<button class="${VIEW === k ? "on" : ""}" onclick="tpView('${k}')">${l}</button>`).join("")}</span>
    <span style="flex:1"></span><span class="tp-seg">${[["all", "2011–2026"], ["recent", `Since ${D.recent}`]].map(([k, l]) => `<button class="${WIN === k ? "on" : ""}" onclick="tpWin('${k}')">${l}</button>`).join("")}</span></div>
    <div id="tpBody"></div></div>`;
-  ({ overview, topic, format: formatView, options, library })[VIEW]();
+  ({ overview, elim: elimView, numbers: allNumbers, topic, format: formatView, options, library })[VIEW]();
 }
 window.tpView = v => { VIEW = v; SEL = null; draw(); };
 window.tpWin = w => { WIN = w; draw(); };
@@ -189,7 +189,136 @@ function groupCard(st) {
 }
 
 /* ---------- views ---------- */
-function overview() {
+
+
+/* ---------- "Option elimination": how options are framed and how to strike them (data: /data/elim.json, built by tools/prelims/traps/build_elim.py) ---------- */
+let E = null;
+const evK = k => 2 / k - 0.66 * (1 - 1 / k);
+const evTxt = k => k === 1 ? "answer it" : k === 2 ? "guess: worth it" : k === 3 ? "guess: still pays" : "skip: a blind guess earns nothing";
+const LURE_HOW = {
+  category: "Four items from one family. Recall the one feature that defines the right item, then strike members that fail it.",
+  sibling: "Right fact, wrong item (UNCAC vs UNTOC). Ask whether the fact belongs to this item or to its twin.",
+  invented: "Sounds official but does not exist. If you cannot place it anywhere in the topic, be suspicious.",
+  famous: "The best-known name used as bait. Do not pick the first familiar name.",
+  irrelevant: "True, but it does not answer what was asked. Re-read the question's ask.",
+  half: "A half-true compound. In an 'X and Y' option both halves must hold, so one wrong half kills it."
+};
+async function elimView() {
+  $("#tpBody").innerHTML = `<div class="tp-empty">Loading…</div>`;
+  try { if (!E) E = await (await fetch("/data/elim.json?" + Date.now())).json(); } catch (e) { $("#tpBody").innerHTML = `<div class="tp-card">Not built yet. Run <code>python -X utf8 tools/prelims/traps/build_elim.py</code>.</div>`; return; }
+  const c = E.code, st = S("overall", "All subjects") || {}, lures = Object.entries(st.lures || {}).sort((a, b) => b[1] - a[1]), lt = sum(st.lures);
+  const noneR = E.noneOptionRight, allR = E.allOptionRight;
+  const byN = ["2", "3", "4"].filter(n => E.byN[n]).map(n => { const b = E.byN[n], na = E.noneAll[n]; return `<tr><td>${n}</td><td>${b.n}</td><td>${b.left1_random}</td><td>${b.left2_random}</td><td>${b.near_miss_1}%</td><td>${na.none}%</td><td>${na.all}%</td></tr>`; }).join("");
+  const walk = (x, i) => {
+    const keys = Object.keys(x.stmts), sv = x.stmts[x.sure], kill = x.kill.map(k => `(${k})`).join(", "), left = x.left.map(k => `(${k})`).join(", ");
+    return `<details class="tp-more" ${i === 0 ? "open" : ""} style="margin:0 0 10px"><summary style="font-size:.95rem;color:var(--text);font-weight:600">Example ${i + 1}: ${esc(x.label)} <span class="mut" style="font-weight:400">· UPSC ${x.year}</span></summary>
+     <div class="tp-card" style="margin-top:8px"><div style="white-space:pre-line;font-size:.9rem;line-height:1.55">${esc(x.stem)}</div>
+      <div style="margin:10px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px;font-size:.88rem">${Object.entries(x.options).map(([k, v]) => `<div class="tp-chip" style="border-radius:8px;white-space:normal">(${k}) ${esc(v)}</div>`).join("")}</div>
+      <div class="tp-rule"><b>Say you are sure of only one thing:</b> statement ${x.sure} is <b>${x.sureTrue ? "true" : "false"}</b>.<br>
+       Strike every option that ${x.sureTrue ? `leaves out statement ${x.sure}` : `contains statement ${x.sure}`}: ${kill}.<br>
+       Left: <b>${left}</b> · <b>${x.left.length}</b> option${x.left.length > 1 ? "s" : ""} ${x.left.length === 1 ? "(done)" : ""} → ${esc(evTxt(x.left.length))} (${evK(x.left.length) >= 0 ? "+" : ""}${evK(x.left.length).toFixed(2)} marks per attempt).</div>
+      <details><summary class="mut" style="cursor:pointer">Show the answer and why</summary><p style="margin:8px 0">Answer: <b>(${x.answer}) ${esc(x.options[x.answer])}</b></p>
+       <ul style="margin:0;padding-left:18px;font-size:.88rem;line-height:1.6">${keys.map(k => `<li>Statement ${k}: <b style="color:${x.stmts[k].true ? "var(--ok)" : "var(--bad)"}">${x.stmts[k].true ? "true" : "false"}</b>${x.stmts[k].note ? ` <span class="mut">· ${esc(x.stmts[k].note)}</span>` : ""}</li>`).join("")}</ul></details></div></details>`;
+  };
+  const steps = [
+    ["Read the ask", `About 1 question in 10 is a negative stem ("NOT correct", "incorrect"). Underline it first, because the answer is then the false statement.`],
+    ["Mark what you are sure of", `Tick a statement you know is true, cross one you know is false. You need only one: that alone usually leaves about two options.`],
+    ["Strike the dead options", `If statement 2 is false, strike every option containing 2. If statement 1 is true, strike every option without 1.`],
+    ["Look at pairs of options that differ by one statement", `Wrong options are near-misses: about half differ from the right answer by a single statement. When two options are left, find the statement that separates them and spend your time there.`],
+    ["Count the survivors, then decide", `One left: answer. Two or three left: guess. Four left: skip. (The table in "How to score" shows why.)`]
+  ].map(([h2, t], i) => `<div class="tp-find"><i>${i + 1}</i><div><b>${h2}</b><br><span class="mut">${t}</span></div></div>`).join("");
+  const lureRows = lures.filter(([code]) => LURE_HOW[code]).slice(0, 6).map(([code, n]) => `<tr><td style="text-align:left;white-space:nowrap"><b>${esc(tx(code).label)}</b><br><span class="mut">${pct(n, lt)}% of wrong options</span></td><td style="text-align:left">${LURE_HOW[code]}</td></tr>`).join("");
+  $("#tpBody").innerHTML = `<p class="tp-intro">Most marks are lost not by not knowing, but by not using what you know. UPSC builds every question so that <b>one fact you are sure of removes options</b>. Numbers below come from ${c.n} statement questions (2011–2026) plus every single-answer question.</p>
+
+   <div class="tp-card tp-sec"><h3>1 · How the options are built</h3>
+    <div class="tp-finds">
+     <div class="tp-find"><i>🔗</i><div><b>Options overlap.</b> Each statement sits in some options and not in others, so every statement you are sure of strikes options. Sure of <b>one</b> statement: about <b>${c.left1_random}</b> of 4 options left. Sure of <b>two</b>: about <b>${c.left2_random}</b>. In <b>${c.pct_some_single_leaves_le2}%</b> of questions there is some single statement that leaves two or fewer.</div></div>
+     <div class="tp-find"><i>🎯</i><div><b>Wrong options are near-misses.</b> <b>${c.near_miss_1}%</b> of wrong options differ from the right answer by just one statement, ${c.near_miss_2}% by two, ${c.near_miss_3plus}% by three or more. So a decoy is built from your most likely single mistake.</div></div>
+     <div class="tp-find"><i>🚫</i><div><b>Some options are almost never right.</b> In questions with three or more statements, "none correct" was the answer only <b>${noneR[1]} of ${noneR[0]}</b> times it appeared (0% for 3 and 4 statements, see the table). "All" was right <b>${pct(allR[1], allR[0])}%</b> of the times it appeared, which is chance level, so never choose it by default.</div></div>
+    </div>
+    <div class="tp-scroll" style="margin-top:14px"><table class="tp-tbl"><tr><th>Statements</th><th>Questions</th><th>Left if sure of 1</th><th>Left if sure of 2</th><th>Wrong options 1 away</th><th>"None" right</th><th>"All" right</th></tr>${byN}</table></div></div>
+
+   <div class="tp-card tp-sec"><h3>2 · The elimination routine</h3><p class="sub">Five steps, under a minute per question.</p><div class="tp-finds">${steps}</div></div>
+
+   <div class="tp-card tp-sec"><h3>3 · Try it on real UPSC questions</h3><p class="sub">Each example is a real prelims question. Pretend you know only the one statement shown, and see how far that takes you.</p>${(E.examples || []).map(walk).join("") || `<div class="tp-empty">No examples built.</div>`}</div>
+
+   <div class="tp-card tp-sec"><h3>4 · Single-answer questions: how wrong options are built</h3><p class="sub">There are no statements to strike, so look at what kind of wrong option each choice is and strike it by type.</p>
+    <div class="tp-scroll"><table class="tp-tbl"><tr><th style="text-align:left">Type of wrong option</th><th style="text-align:left">How to cross it out</th></tr>${lureRows}</table></div>
+    <p class="mut" style="font-size:.85rem;margin:12px 0 0">Length and absolute words are weak signals here: the longest option was right only 23% of the time (chance is 25%), so never choose or reject an option by its length alone.</p></div>
+
+   <p class="tp-intro">Practise it: in a <a href="#" onclick="show('p_tree');return false">Practice</a> test every option has a ✕ button (or Shift + A–D). Strike options, see how many are left and what to do, and the review afterwards tells you whether you struck the right answer. Check the traps behind each answer in <a href="#" onclick="tpView('library');return false">Trap library</a>.</p>`;
+}
+
+/* ---------- "How to score": the simple front page. Every number is computed from the tagged data ---------- */
+function howToScore() {
+  const st = S("overall", "All subjects"); if (!st) { $("#tpBody").innerHTML = `<div class="tp-empty">No data for this window.</div>`; return; }
+  const win = WIN === "recent" ? `${D.recent}–2026` : "2011–2026";
+  const c = st.code || { n: 0, minK: {} };
+  const k12 = c.n ? pct((c.minK["1"] || 0) + (c.minK["2"] || 0), c.n) : 0;
+  const trueShare = st.stmts && st.stmts[1] ? pct(st.stmts[0], st.stmts[1]) : 0;
+  const nFmt = k => st.fmt?.[k] || 0, fmtShare = k => pct(nFmt(k), st.n);
+  const ev = k => { const p = 1 / k; return 2 * p - 0.66 * (1 - p); };
+  const evRow = (k, note) => `<tr><td>${k} option${k > 1 ? "s" : ""} left</td><td>${Math.round(100 / k)}%</td><td style="color:${ev(k) > 0.05 ? "var(--ok)" : "var(--mut)"}"><b>${ev(k) >= 0 ? "+" : ""}${ev(k).toFixed(2)}</b></td><td style="text-align:left">${note}</td></tr>`;
+  /* trap checklist: top false-statement builds */
+  const tr = Object.entries(st.traps || {}).sort((a, b) => b[1] - a[1]), trTot = sum(st.traps);
+  const check = tr.slice(0, 5).map(([code, n], i) => `<div class="tp-find" style="cursor:pointer" onclick="tpTrap('${code}')"><i>${i + 1}</i><div><b>${esc(tx(code).label)}</b> <span class="mut">· ${pct(n, trTot)}% of false statements</span><br><span class="mut">${esc(tx(code).desc || "")}</span></div></div>`).join("");
+  /* word signals */
+  const words = [];
+  for (const [kind, key] of [["absolute", "abs"], ["hedge", "hedge"]]) for (const [w, [t, n]] of Object.entries(st[key] || {})) if (n >= 10) words.push({ kind, w, n, p: pct(t, n) });
+  const sus = words.filter(x => x.kind === "absolute").sort((a, b) => a.p - b.p).slice(0, 5);
+  const safe = words.filter(x => x.kind === "hedge" && x.p >= 60).sort((a, b) => b.p - a.p).slice(0, 5);
+  const wl = (a, col) => a.length ? a.map(x => `<span class="tp-chip" style="border-color:${col};color:${col}"><b>“${esc(x.w)}”</b>&nbsp;${x.p}% true</span>`).join("") : `<span class="mut">Not enough data.</span>`;
+  const absAll = Object.values(st.abs || {}).reduce((a, [t, n]) => [a[0] + t, a[1] + n], [0, 0]);
+  const absFalse = absAll[1] ? pct(absAll[1] - absAll[0], absAll[1]) : 0;
+  /* subject table: two biggest traps each */
+  const subs = Object.keys(D.agg.subject).map(sn => ({ sn, t: S("subject", sn)?.traps || {} })).filter(r => sum(r.t) >= 10);
+  const top2 = t => Object.entries(t).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([code, n]) => `${esc(tx(code).label)} <span class="mut">${pct(n, sum(t))}%</span>`).join("<br>");
+  const subRows = subs.map(r => `<tr><td style="text-align:left;white-space:nowrap"><b>${esc(r.sn)}</b></td><td style="text-align:left">${top2(r.t)}</td></tr>`).join("");
+  const fmtCard = (title, share, lines) => `<div class="tp-card"><h3>${title} <span class="mut" style="font-weight:400;font-size:.85rem">· ${share}% of the paper</span></h3><ul style="margin:8px 0 0;padding-left:18px;line-height:1.6;font-size:.9rem">${lines.filter(Boolean).map(l => `<li>${l}</li>`).join("")}</ul></div>`;
+  const lures = Object.entries(st.lures || {}).sort((a, b) => b[1] - a[1]), lTot = sum(st.lures);
+  const hm = st.howmany || {}, hmT = sum(hm), hmTop = Object.entries(hm).sort((a, b) => b[1] - a[1])[0];
+  $("#tpBody").innerHTML = `<p class="tp-intro">Built from every UPSC CSE prelims question ${win} (${st.n} questions, each read statement by statement). It answers one thing: <b>how to pick up more marks in the paper</b>. Click a number or a trap to see real questions.</p>
+
+   <div class="tp-card tp-sec"><h3>1 · Decide when to guess (the marks maths)</h3>
+    <p class="sub">Marking is +2 for a right answer and −0.66 for a wrong one, so one wrong answer cancels about a third of a right one. Guessing pays off once your chance is above <b>25%</b>.</p>
+    <div class="tp-scroll"><table class="tp-tbl"><tr><th>If you can cross out…</th><th>Chance</th><th>Marks per guess</th><th style="text-align:left">What to do</th></tr>
+     ${evRow(4, "Skip. A blind guess earns nothing on average.")}${evRow(3, "Guess. Removing even one option makes it pay.")}${evRow(2, "Guess. Clearly worth it.")}${evRow(1, "Answer.")}</table></div>
+    <div class="tp-rule" style="margin:14px 0 0"><b>Rule:</b> never guess blind, always guess after you have crossed out at least one option you are sure about.</div></div>
+
+   <div class="tp-card tp-sec"><h3>2 · What to do for each type of question</h3>
+    <p class="sub">The three formats that carry most of the paper.</p>
+    <div class="tp-row" style="margin:0">
+     ${fmtCard("Statements with code options", fmtShare("code"), [
+       c.n ? `<b>${k12}%</b> of them can be solved by knowing just <b>1 or 2</b> statements. Find the statement that splits the options, then stop.` : "",
+       trueShare ? `<b>${trueShare}%</b> of statements were true. Do not hunt for a trap in every line.` : "",
+       c.n >= 8 ? `The statement repeated in the most options was true only <b>${P(c.mostFreqTrue, c.n)}</b> of the time, so do not treat it as safe.` : ""])}
+     ${fmtCard("Single correct answer", fmtShare("single"), [
+       lures[0] && lTot >= 6 ? `The commonest wrong option is a <b>${esc(tx(lures[0][0]).label.toLowerCase())}</b> (${pct(lures[0][1], lTot)}%). Name the category, then ask why the obvious member is not the answer.` : "",
+       lures[1] && lTot >= 6 ? `Next is a <b>${esc(tx(lures[1][0]).label.toLowerCase())}</b> (${pct(lures[1][1], lTot)}%).` : "",
+       "Cross out options you know are wrong first, then apply the guess rule above."])}
+     ${fmtCard("How many are correct", fmtShare("how-many"), [
+       hmT >= 4 && hmTop ? `The answer was “<b>${hmLabel(hmTop[0])}</b>” ${pct(hmTop[1], hmT)}% of the time, all ${P(hm.all || 0, hmT)}, none ${P(hm["0"] || 0, hmT)}.` : "",
+       hmT >= 4 && hmTop ? `Even the commonest answer was wrong <b>${100 - pct(hmTop[1], hmT)}%</b> of the time, so judge every statement on its own. Do not answer by pattern.` : "Judge every statement on its own. Do not answer by pattern."])}
+    </div></div>
+
+   <div class="tp-card tp-sec"><h3>3 · Words that give a statement away</h3>
+    <p class="sub">${absAll[1] >= 6 ? `Statements with absolute words (all, only, never…) were <b>false ${absFalse}%</b> of the time.` : ""} Check the exception before you reject one.</p>
+    <h4 style="margin-top:0">Be suspicious</h4><div>${wl(sus, "var(--bad)")}</div>
+    <h4>Usually safe</h4><div>${wl(safe, "var(--ok)")}</div></div>
+
+   <div class="tp-card tp-sec"><h3>4 · What to check first in a statement</h3>
+    <p class="sub">The five most common ways UPSC makes a statement false, in order. Click one for real questions.</p>
+    <div class="tp-finds">${check || `<div class="tp-empty">Not enough tagged statements.</div>`}</div></div>
+
+   <div class="tp-card tp-sec"><h3>5 · Where the traps hide, subject by subject</h3>
+    <p class="sub">The two commonest traps in each subject. Revise those details more carefully.</p>
+    <div class="tp-scroll"><table class="tp-tbl"><tr><th style="text-align:left">Subject</th><th style="text-align:left">Biggest traps</th></tr>${subRows}</table></div></div>
+
+   <p class="tp-intro">Next: learn <a href="#" onclick="tpView('elim');return false">how the options are built and how to strike them</a>, or see traps subject by subject in <a href="#" onclick="tpView('topic');return false">By topic</a>.</p>`;
+}
+
+const overview = howToScore;
+function allNumbers() {
   const st = S("overall", "All subjects");
   const subs = Object.keys(D.agg.subject).sort((a, b) => (S("subject", b)?.n || 0) - (S("subject", a)?.n || 0));
   const heat = subs.map(s => { const t = S("subject", s)?.traps || {}; return { s, t, tot: sum(t) }; }).filter(r => r.tot >= 10);

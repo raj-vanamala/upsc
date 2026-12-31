@@ -1,0 +1,204 @@
+{
+ "month": "2026-12",
+ "coverage": "medium",
+ "note": "27 items; December 2026 events (132nd Amendment delimitation package, Ganga treaty lapse, Vijay Diwas, Parliament attack 25th) web-checked; Winter Session 21-30 December is scheduled, not yet held. Faizpur and Ahmedabad Congress items remain unverified; side facts tagged from memory.",
+ "idx": {
+  "GS1": [
+   "1209-constituent-assembly-1946",
+   "1203-indo-pak-war-1971",
+   "1224-pesa-1996",
+   "1219-goa-liberation-1961",
+   "1229-forest-rights-act-2006",
+   "1227-rpwd-act-2016",
+   "1226-ussr-dissolution-1991",
+   "1212-delhi-durbar-1911",
+   "1230-muslim-league-1906",
+   "1221-ahmedabad-congress-1921",
+   "1223-shraddhanand-1926",
+   "1227-faizpur-congress-1936",
+   "1206-ambedkar-mahaparinirvan-1956",
+   "1207-pearl-harbor-1941",
+   "1206-anglo-irish-treaty-1921"
+  ],
+  "GS2": [
+   "1209-constituent-assembly-1946",
+   "1213-objectives-resolution-1946",
+   "1203-delimitation-132nd-2026",
+   "1203-indo-pak-war-1971",
+   "1212-ganga-water-treaty-1996",
+   "1224-pesa-1996",
+   "1213-parliament-attack-2001",
+   "1218-42nd-amendment-1976",
+   "1219-goa-liberation-1961",
+   "1224-consumer-protection-act-1986",
+   "1229-forest-rights-act-2006",
+   "1227-rpwd-act-2016",
+   "1226-ussr-dissolution-1991",
+   "1211-china-wto-2001",
+   "1227-lokpal-bill-2011",
+   "1208-cds-rawat-crash-2021",
+   "1206-ambedkar-mahaparinirvan-1956",
+   "1216-icescr-iccpr-1966",
+   "1202-uae-formation-1971",
+   "1206-anglo-irish-treaty-1921",
+   "1221-winter-session-2026"
+  ],
+  "GS3": [
+   "1203-indo-pak-war-1971",
+   "1212-ganga-water-treaty-1996",
+   "1213-parliament-attack-2001",
+   "1224-consumer-protection-act-1986",
+   "1229-forest-rights-act-2006",
+   "1211-china-wto-2001",
+   "1208-cds-rawat-crash-2021"
+  ],
+  "GS4": [
+   "1224-consumer-protection-act-1986",
+   "1227-rpwd-act-2016",
+   "1206-ambedkar-mahaparinirvan-1956"
+  ],
+  "ESSAY": [
+   "1206-ambedkar-mahaparinirvan-1956"
+  ],
+  "PSIR": [
+   "1209-constituent-assembly-1946",
+   "1213-objectives-resolution-1946",
+   "1203-delimitation-132nd-2026",
+   "1203-indo-pak-war-1971",
+   "1212-ganga-water-treaty-1996",
+   "1224-pesa-1996",
+   "1213-parliament-attack-2001",
+   "1218-42nd-amendment-1976",
+   "1226-ussr-dissolution-1991",
+   "1211-china-wto-2001",
+   "1230-muslim-league-1906",
+   "1206-ambedkar-mahaparinirvan-1956",
+   "1207-pearl-harbor-1941",
+   "1216-icescr-iccpr-1966",
+   "1202-uae-formation-1971"
+  ],
+  "PRELIMS": [
+   "1209-constituent-assembly-1946",
+   "1213-objectives-resolution-1946",
+   "1203-delimitation-132nd-2026",
+   "1203-indo-pak-war-1971",
+   "1212-ganga-water-treaty-1996",
+   "1224-pesa-1996",
+   "1218-42nd-amendment-1976",
+   "1219-goa-liberation-1961",
+   "1229-forest-rights-act-2006",
+   "1227-lokpal-bill-2011",
+   "1212-delhi-durbar-1911",
+   "1230-muslim-league-1906",
+   "1221-ahmedabad-congress-1921",
+   "1223-shraddhanand-1926",
+   "1227-faizpur-congress-1936",
+   "1221-winter-session-2026"
+  ]
+ },
+ "banks": [
+  {
+   "body": "PRS Legislative Research",
+   "year": 2026,
+   "title": "Delimitation Bill 2026 analysis",
+   "findings": "Lok Sabha ceiling 850; 2011 Census base; TN 39 to 32, UP 80 to 89 under earlier version.",
+   "status": "132nd Amendment passed Dec 2026; state ratification pending",
+   "src": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+  },
+  {
+   "body": "Standing Committee on Rural Development and Panchayati Raj",
+   "year": 2026,
+   "title": "Review of PESA implementation",
+   "findings": "Implementation uneven and slow after 30 years.",
+   "status": "Presented 31 July 2026",
+   "src": "https://www.tribuneindia.com/news/india/pesa-act-implementation-uneven-slow-in-tribal-areas-even-after-30-years-par-panel/"
+  },
+  {
+   "body": "Ministry of Tribal Affairs",
+   "year": 2026,
+   "title": "FRA monthly progress data",
+   "findings": "54.01 lakh claims, 25.42 lakh titles, 18.13 lakh rejected (June 2026).",
+   "status": "Regional review conferences Oct 2026",
+   "src": "https://www.downtoearth.org.in/forests/nearly-48000-rejected-community-forest-rights-claims-show-fra-implementation-failures-experts"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Constituent Assembly first met 9 Dec 1946; Prasad elected president 11 Dec; Sinha interim.",
+   "Objectives Resolution moved by Nehru 13 Dec 1946, adopted 22 Jan 1947.",
+   "Vijay Diwas 16 Dec; Niazi surrendered to Aurora.",
+   "Ganga treaty signed 12 Dec 1996, 30 years, lapsed 2026.",
+   "PESA enacted 24 Dec 1996 on Bhuria Committee.",
+   "42nd Amendment assent 18 Dec 1976.",
+   "Goa liberated 19 Dec 1961; statehood 30 May 1987.",
+   "China joined WTO 11 Dec 2001."
+  ],
+  "traps": [
+   "Patel did not move the Objectives Resolution.",
+   "Delimitation Commissions so far: four (1952, 1962, 1972, 2002).",
+   "PESA covers Fifth Schedule, not Sixth Schedule areas.",
+   "USSR dissolved 26 Dec; Gorbachev resigned 25 Dec 1991.",
+   "RPwD assent 2016, commencement 2017."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Delimitation and women's reservation",
+   "qs": [
+    "Critically examine the linkage between women's reservation and delimitation.",
+    "Does delimitation threaten cooperative federalism?"
+   ]
+  },
+  {
+   "theme": "India-Bangladesh relations",
+   "qs": [
+    "Examine issues in renewing the Ganga treaty.",
+    "Role of India in Bangladesh's liberation and its legacy."
+   ]
+  },
+  {
+   "theme": "Tribal governance",
+   "qs": [
+    "Evaluate PESA and FRA after three decades."
+   ]
+  },
+  {
+   "theme": "Constitution making",
+   "qs": [
+    "Representativeness of the Constituent Assembly.",
+    "Critically analyse the 42nd Amendment."
+   ]
+  }
+ ],
+ "essay": [
+  "Representation and fairness in a democracy",
+  "Water as a source of cooperation or conflict",
+  "Rights without duties, duties without rights"
+ ],
+ "top": [
+  {
+   "id": "1203-delimitation-132nd-2026",
+   "why": "Current, PSIR1 2025 asked delimitation"
+  },
+  {
+   "id": "1212-ganga-water-treaty-1996",
+   "why": "Treaty lapse, PSIR2 hydropolitics PYQs"
+  },
+  {
+   "id": "1203-indo-pak-war-1971",
+   "why": "55th anniversary, GS1 2013 PYQ"
+  },
+  {
+   "id": "1224-pesa-1996",
+   "why": "30 years, repeated PYQs"
+  },
+  {
+   "id": "1229-forest-rights-act-2006",
+   "why": "20 years, tribal governance"
+  },
+  {
+   "id": "1218-42nd-amendment-1976",
+   "why": "50 years, PSIR1 2016 PYQ"
+  }
+ ]
+}

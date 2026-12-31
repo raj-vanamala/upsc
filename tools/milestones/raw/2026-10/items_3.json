@@ -1,0 +1,856 @@
+[
+ {
+  "id": "1017-calder-hall-1956",
+  "date": "1956-10-17",
+  "year": 1956,
+  "title": "Calder Hall: first commercial-scale nuclear power station opens",
+  "cat": "S&T",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "Queen Elizabeth II formally opened Calder Hall at Windscale (Sellafield) on 17 October 1956; UK calls it the world's first commercial nuclear power station. Its Magnox reactors also produced plutonium.",
+  "facts": [
+   "Formally opened 17 October 1956 by Queen Elizabeth II (opening ceremony; first grid connection 27 August 1956 per WNA).",
+   "Four gas-cooled Magnox reactors, graphite moderator, natural uranium.",
+   "Dual use: electricity and weapons-grade plutonium.",
+   "Closed 31 March 2003; defuelling completed September 2019.",
+   "Bhabha chaired the 1955 Geneva atoms-for-peace conference (from memory); Eisenhower's Atoms for Peace speech was 1953."
+  ],
+  "present": "India targets 100 GW of nuclear capacity by 2047 (Budget 2025 Nuclear Energy Mission); the first prototype FBR at Kalpakkam was a 2026 Mains subject.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Nuclear energy",
+    "Three-stage programme"
+   ],
+   "psir": [
+    "IR: nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Fast Breeder Reactor versus thermal reactor; Kalpakkam prototype FBR",
+    "kind": "thematic",
+    "note": "Nuclear energy"
+   },
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Why some Indian reactors are under IAEA safeguards",
+    "kind": "thematic",
+    "note": "Safeguards"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Additional Protocol with IAEA",
+    "kind": "thematic",
+    "note": "Safeguards"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Calder Hall: 1956, UK.",
+    "India's three-stage programme: PHWR, FBR, thorium reactors.",
+    "Tarapur (1969) was India's first commercial plant."
+   ],
+   "traps": [
+    "Calder Hall was the first commercial-scale grid plant, not the first reactor to produce electricity (Obninsk 1954 in USSR was first grid-connected)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Dual-use dilemma.",
+    "Energy security and net zero.",
+    "Liability law and private entry."
+   ],
+   "way": [
+    "Expand domestic fleet with safety regulation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India's first commercial nuclear plant:",
+    "opts": [
+     "A. Kalpakkam",
+     "B. Tarapur",
+     "C. Kudankulam",
+     "D. Rawatbhata"
+    ],
+    "ans": "B",
+    "exp": "Tarapur 1969."
+   },
+   {
+    "q": "Magnox reactors use:",
+    "opts": [
+     "A. Heavy water",
+     "B. Graphite moderator",
+     "C. Light water",
+     "D. Sodium"
+    ],
+    "ans": "B",
+    "exp": "Graphite."
+   }
+  ],
+  "angles": [
+   "Nuclear energy for net zero: evaluate."
+  ],
+  "examples": [
+   "Kalpakkam PFBR."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Calder Hall",
+    "u": "https://en.wikipedia.org/wiki/Calder_Hall_nuclear_power_station"
+   },
+   {
+    "t": "UK Gov: Calder Hall decommissioning",
+    "u": "https://www.gov.uk/government/case-studies/calder-hall-decommissioning-the-worlds-first-commercial-nuclear-power-station"
+   }
+  ]
+ },
+ {
+  "id": "1030-tsar-bomba-1961",
+  "date": "1961-10-30",
+  "year": 1961,
+  "title": "Tsar Bomba test",
+  "cat": "Security",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "The Soviet Union detonated the 50-megaton Tsar Bomba over Novaya Zemlya on 30 October 1961, the largest nuclear explosion ever. It added urgency to the Partial Test Ban Treaty of 1963.",
+  "facts": [
+   "Test date: 30 October 1961.",
+   "Yield about 50 megatons (some sources give 57-58 Mt); detonated over Novaya Zemlya.",
+   "Partial Test Ban Treaty signed 5 August 1963.",
+   "India signed the PTBT on 8 August 1963 (from memory).",
+   "CTBT (1996): India has not signed."
+  ],
+  "present": "New nuclear testing talk and arms-control collapse revive attention on test-ban norms.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Nuclear weapons and test bans"
+   ],
+   "psir": [
+    "IR: nuclear regimes"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Nuclear regime"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Non-proliferation evolution",
+    "kind": "thematic",
+    "note": "Non-proliferation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "PTBT 1963 bans tests in atmosphere, space and underwater.",
+    "Nehru proposed a test-ban standstill in 1954."
+   ],
+   "traps": [
+    "PTBT is not CTBT; underground tests were allowed."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Norms versus deterrence.",
+    "India's no-first-use.",
+    "Test moratorium."
+   ],
+   "way": [
+    "Strengthen norms through multilateral talks."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "PTBT banned tests in all except:",
+    "opts": [
+     "A. Space",
+     "B. Underground",
+     "C. Underwater",
+     "D. Atmosphere"
+    ],
+    "ans": "B",
+    "exp": "Underground permitted."
+   },
+   {
+    "q": "Tsar Bomba tested by:",
+    "opts": [
+     "A. US",
+     "B. USSR",
+     "C. UK",
+     "D. China"
+    ],
+    "ans": "B",
+    "exp": "USSR."
+   }
+  ],
+  "angles": [
+   "Is the test-ban regime sufficient?"
+  ],
+  "examples": [
+   "Pokhran 1998."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Tsar Bomba",
+    "u": "https://en.wikipedia.org/wiki/Tsar_Bomba"
+   },
+   {
+    "t": "Atomic Heritage Foundation",
+    "u": "https://ahf.nuclearmuseum.org/ahf/history/tsar-bomba/"
+   }
+  ]
+ },
+ {
+  "id": "1015-kigali-2016",
+  "date": "2016-10-15",
+  "year": 2016,
+  "title": "Kigali Amendment to the Montreal Protocol adopted",
+  "cat": "Environment",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 15 October 2016 parties to the Montreal Protocol adopted the Kigali Amendment to phase down hydrofluorocarbons (HFCs). It entered into force on 1 January 2019, and India accepted it in 2021.",
+  "facts": [
+   "Adopted 15 October 2016 at Kigali.",
+   "In force 1 January 2019.",
+   "India is in the second group: freeze in 2028, 10% cut 2032, 20% 2037, 30% 2042, 85% by 2047.",
+   "HFCs have high global warming potential but zero ozone depletion.",
+   "Montreal Protocol itself dates from 1987."
+  ],
+  "present": "India's first control step is a freeze in 2028 (baseline 2024-26), not a cut; reports say amendment of Ozone Depleting Substances Rules to cover HFCs is pending.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Ozone and climate treaties"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Kigali: HFC phase-down, adopted 2016.",
+    "India's freeze: 2028."
+   ],
+   "traps": [
+    "HFCs deplete no ozone; they are covered for climate reasons.",
+    "India's first reduction is 2032, not 2028."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Climate co-benefits.",
+    "Cooling demand.",
+    "Technology transfer."
+   ],
+   "way": [
+    "Adopt low-GWP refrigerants; enforce rules."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Kigali Amendment targets:",
+    "opts": [
+     "A. CFCs",
+     "B. HFCs",
+     "C. Halons",
+     "D. HCFCs"
+    ],
+    "ans": "B",
+    "exp": "HFCs."
+   },
+   {
+    "q": "India's freeze year:",
+    "opts": [
+     "A. 2024",
+     "B. 2028",
+     "C. 2032",
+     "D. 2047"
+    ],
+    "ans": "B",
+    "exp": "2028."
+   }
+  ],
+  "angles": [
+   "Montreal Protocol success: lessons for climate."
+  ],
+  "examples": [
+   "India Cooling Action Plan."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "India HFC schedule",
+    "body": "Freeze 2028, 10% 2032, 20% 2037, 30% 2042, 85% 2047 (Ozone Cell, secondary).",
+    "src": "https://en.wikipedia.org/wiki/Kigali_Amendment"
+   }
+  ],
+  "src": [
+   {
+    "t": "Kigali Amendment",
+    "u": "https://en.wikipedia.org/wiki/Kigali_Amendment"
+   }
+  ]
+ },
+ {
+  "id": "1004-madrid-protocol-1991",
+  "date": "1991-10-04",
+  "year": 1991,
+  "title": "Madrid Protocol on Environmental Protection to the Antarctic Treaty",
+  "cat": "Environment",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Signed on 4 October 1991, the Protocol designates Antarctica a natural reserve devoted to peace and science and prohibits mineral resource activities other than scientific research. It entered into force in 1998.",
+  "facts": [
+   "Adopted/signed 4 October 1991 in Madrid; in force 14 January 1998.",
+   "Bans mineral resource activity other than science; no end date.",
+   "Cannot be modified until 50 years after entry into force (14 January 2048); a review conference can then be requested.",
+   "Antarctic Treaty signed 1959; India acceded 1983 (from memory).",
+   "India's Antarctic Act came in 2022 (from memory)."
+  ],
+  "present": "Interest in Antarctic resources and India's research stations (Maitri, Bharati) keep it relevant.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Antarctica and polar regions"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Melting of Arctic and Antarctic ice and effects",
+    "kind": "thematic",
+    "note": "Polar regions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Antarctic Treaty 1959; Protocol 1991."
+   ],
+   "traps": [
+    "Mineral ban is not time-limited, but review possible after 50 years."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Governance of the global commons.",
+    "India's presence.",
+    "Climate research."
+   ],
+   "way": [
+    "Follow Antarctic Act compliance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Madrid Protocol was signed in:",
+    "opts": [
+     "A. 1959",
+     "B. 1991",
+     "C. 1998",
+     "D. 2022"
+    ],
+    "ans": "B",
+    "exp": "1991."
+   },
+   {
+    "q": "India's Antarctic Act year:",
+    "opts": [
+     "A. 2012",
+     "B. 2022",
+     "C. 1983",
+     "D. 2020"
+    ],
+    "ans": "B",
+    "exp": "2022."
+   }
+  ],
+  "angles": [
+   "Antarctica governance: assess."
+  ],
+  "examples": [
+   "Maitri, Bharati."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Madrid Protocol",
+    "u": "https://en.wikipedia.org/wiki/Protocol_on_Environmental_Protection_to_the_Antarctic_Treaty"
+   },
+   {
+    "t": "Australian Antarctic Division",
+    "u": "https://www.antarctica.gov.au/about-antarctica/law-and-treaty/the-madrid-protocol/"
+   }
+  ]
+ },
+ {
+  "id": "1009-nk-test-2006",
+  "date": "2006-10-09",
+  "year": 2006,
+  "title": "North Korea's first nuclear test",
+  "cat": "Security",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "North Korea conducted its first nuclear test on 9 October 2006, leading to UNSC Resolution 1718 sanctions. It has since conducted six tests (to 2017).",
+  "facts": [
+   "First test 9 October 2006.",
+   "UNSC Resolution 1718 adopted 14 October 2006.",
+   "NK announced withdrawal from NPT in January 2003 (from memory).",
+   "Six tests by 2017.",
+   "In late 2026 (reports dated Nov 2026) Kim showed warheads and called for more nuclear weapons after ignoring a Trump meeting offer; he conditions talks on US accepting his nuclear status."
+  ],
+  "present": "Kim in November 2026 (NPR/AP report) rejected denuclearisation talks and called for building more nuclear weapons.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Nuclear proliferation"
+   ],
+   "psir": [
+    "IR: Korean peninsula"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Trump-Kim Singapore Summit and denuclearisation",
+    "kind": "thematic",
+    "note": "Korea"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NK missile and nuclear threat to US hegemony",
+    "kind": "direct",
+    "note": "Korea"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NK test: 2006."
+   ],
+   "traps": [
+    "NK is outside NPT after withdrawal claim."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Proliferation.",
+    "India's position.",
+    "Sanctions efficacy."
+   ],
+   "way": [
+    "Diplomacy with sanctions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNSC Resolution after 2006 NK test:",
+    "opts": [
+     "A. 1718",
+     "B. 1540",
+     "C. 1973",
+     "D. 242"
+    ],
+    "ans": "A",
+    "exp": "1718."
+   },
+   {
+    "q": "NK left NPT in:",
+    "opts": [
+     "A. 1985",
+     "B. 2003",
+     "C. 2006",
+     "D. 2017"
+    ],
+    "ans": "B",
+    "exp": "2003."
+   }
+  ],
+  "angles": [
+   "Evaluate sanctions."
+  ],
+  "examples": [
+   "Pakistan-NK missile links."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "2006 North Korean nuclear test",
+    "u": "https://en.wikipedia.org/wiki/2006_North_Korean_nuclear_test"
+   },
+   {
+    "t": "Kim Nov 2026",
+    "u": "https://www.nknews.org/2026/11/kim-jong-un-inspects-nuke-facilities-says-not-seeking-recognition-from-anyone/"
+   },
+   {
+    "t": "NPR/AP Nov 2026 on Kim warheads",
+    "u": "https://www.kuow.org/npr-news/2026-11-26/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture"
+   }
+  ]
+ },
+ {
+  "id": "1007-afghan-war-2001",
+  "date": "2001-10-07",
+  "year": 2001,
+  "title": "US-led operation begins in Afghanistan",
+  "cat": "IR",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "On 7 October 2001 the US and allies began Operation Enduring Freedom after 9/11 against the Taliban, who had sheltered Al-Qaeda. The Taliban returned in August 2021.",
+  "facts": [
+   "Operation began 7 October 2001.",
+   "Bonn Agreement December 2001 (from memory).",
+   "ISAF operated until end-2014 (from memory).",
+   "Taliban retook Kabul August 2021.",
+   "India upgraded its Kabul mission to an embassy in October 2025 (from memory) and the Taliban named Mufti Noor Ahmad Noor charge d'affaires at its Delhi embassy in January 2026; India has not formally recognised the regime."
+  ],
+  "present": "India-Taliban engagement is deepening amid Afghanistan-Pakistan conflict; Pakistan accuses India of inciting the Taliban.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Afghanistan",
+    "India's neighbourhood"
+   ],
+   "psir": [
+    "IR: India's foreign policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "Strategic options for India on Pakistan-Afghanistan tensions",
+    "kind": "direct",
+    "note": "Direct"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "India's steps to regain foothold in Afghanistan",
+    "kind": "direct",
+    "note": "Direct"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Taliban takeover impact on India",
+    "kind": "direct",
+    "note": "Direct"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "ISAF withdrawal from Afghanistan 2014",
+    "kind": "direct",
+    "note": "Direct"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "US operation 7 October 2001; Taliban return 2021."
+   ],
+   "traps": [
+    "India has not formally recognised the Taliban government."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic depth.",
+    "Connectivity via Chabahar.",
+    "Humanitarian aid."
+   ],
+   "way": [
+    "Engage while avoiding recognition."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Enduring Freedom began:",
+    "opts": [
+     "A. 2001",
+     "B. 2003",
+     "C. 2011",
+     "D. 2021"
+    ],
+    "ans": "A",
+    "exp": "2001."
+   },
+   {
+    "q": "India has formally recognised Taliban rule:",
+    "opts": [
+     "A. Yes, in 2021",
+     "B. No",
+     "C. Yes, in 2022",
+     "D. Yes, in 2024"
+    ],
+    "ans": "B",
+    "exp": "No."
+   }
+  ],
+  "angles": [
+   "India's Afghan policy."
+  ],
+  "examples": [
+   "Zaranj-Delaram highway."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "War in Afghanistan",
+    "u": "https://en.wikipedia.org/wiki/War_in_Afghanistan_(2001%E2%80%932021)"
+   },
+   {
+    "t": "Diplomat on India-Taliban",
+    "u": "https://thediplomat.com/2026/07/amid-the-afghanistan-pakistan-conflict-india-taliban-diplomatic-ties-are-strengthening/"
+   },
+   {
+    "t": "Dawn on Taliban envoy in Delhi",
+    "u": "https://www.dawn.com/news/1966729"
+   }
+  ]
+ },
+ {
+  "id": "1025-axis-1936",
+  "date": "1936-10-25",
+  "year": 1936,
+  "title": "Rome-Berlin Axis announced",
+  "cat": "IR",
+  "age": 90,
+  "label": "90th anniversary",
+  "bg": "Italy and Germany agreed a secret nine-point protocol (Ciano and Neurath, Berlin, dated 23 October 1936; announced 25 October). Mussolini coined the \"Axis\" in Milan on 1 November 1936. The Anti-Comintern Pact (Germany-Japan) followed on 25 November.",
+  "facts": [
+   "Ciano-Neurath protocol signed in Berlin 23 October 1936; Axis announced 25 October.",
+   "Mussolini named the Axis in a Milan speech on 1 November 1936.",
+   "Anti-Comintern Pact (Germany-Japan) 25 November 1936; Italy joined 1937 (from memory).",
+   "Pact of Steel May 1939; Tripartite Pact September 1940 (from memory).",
+   "Spanish Civil War context (from memory)."
+  ],
+  "present": "Fascism questions recur in PSIR1.",
+  "link": {
+   "papers": [
+    "PSIR1",
+    "GS1"
+   ],
+   "micro": [
+    "Fascism"
+   ],
+   "psir": [
+    "Political ideologies: fascism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Difference between Italian and German fascism",
+    "kind": "thematic",
+    "note": "Fascism"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Fascism and parliamentary democracy",
+    "kind": "thematic",
+    "note": "Fascism"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Mussolini quote on state",
+    "kind": "direct",
+    "note": "Fascism"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Axis 1936."
+   ],
+   "traps": [
+    "Tripartite Pact was 1940.",
+    "Anti-Comintern Pact was Germany-Japan, not Italy-Germany."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Fascism ideology.",
+    "Appeasement."
+   ],
+   "way": [
+    "Study causes of WWII."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Axis agreement date:",
+    "opts": [
+     "A. 1936",
+     "B. 1939",
+     "C. 1940",
+     "D. 1933"
+    ],
+    "ans": "A",
+    "exp": "1936."
+   },
+   {
+    "q": "Axis named by:",
+    "opts": [
+     "A. Hitler",
+     "B. Mussolini",
+     "C. Franco",
+     "D. Hirohito"
+    ],
+    "ans": "B",
+    "exp": "Mussolini."
+   }
+  ],
+  "angles": [
+   "Fascism ideology."
+  ],
+  "examples": [
+   "Italy and Germany."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Rome-Berlin Axis",
+    "u": "https://en.wikipedia.org/wiki/Axis_powers"
+   },
+   {
+    "t": "Italo-German protocol of 23 Oct 1936",
+    "u": "https://en.wikipedia.org/wiki/Italo-German_protocol_of_23_October_1936"
+   }
+  ]
+ },
+ {
+  "id": "1006-sadat-1981",
+  "date": "1981-10-06",
+  "year": 1981,
+  "title": "Assassination of Anwar Sadat",
+  "cat": "IR",
+  "age": 45,
+  "label": "45th anniversary",
+  "bg": "Egyptian President Anwar Sadat was assassinated on 6 October 1981 at a military parade by Islamist soldiers, after the Camp David Accords (1978) and the Egypt-Israel peace treaty (1979).",
+  "facts": [
+   "Assassinated 6 October 1981 at the Cairo victory parade by soldiers led by Khalid Islambouli.",
+   "Camp David Accords September 1978; Egypt-Israel peace treaty 26 March 1979.",
+   "Sadat and Begin shared the 1978 Nobel Peace Prize.",
+   "Sufi Abu Taleb acted as President; VP Hosni Mubarak was sworn in 14 October 1981.",
+   "Killing was tied to opposition to his peace policy."
+  ],
+  "present": "Arab-Israeli normalisation debates continue.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia"
+   ],
+   "psir": [
+    "IR: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli relationships and Palestinian statehood",
+    "kind": "thematic",
+    "note": "West Asia"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Camp David 1978."
+   ],
+   "traps": [
+    "Camp David Accords are not the Oslo Accords."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Normalisation.",
+    "Political Islam."
+   ],
+   "way": [
+    "Support peace diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Camp David Accords year:",
+    "opts": [
+     "A. 1973",
+     "B. 1978",
+     "C. 1991",
+     "D. 1993"
+    ],
+    "ans": "B",
+    "exp": "1978."
+   },
+   {
+    "q": "Sadat successor:",
+    "opts": [
+     "A. Nasser",
+     "B. Mubarak",
+     "C. Sisi",
+     "D. Naguib"
+    ],
+    "ans": "B",
+    "exp": "Mubarak."
+   }
+  ],
+  "angles": [
+   "Egypt-Israel peace."
+  ],
+  "examples": [
+   "Treaty 1979."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Assassination of Anwar Sadat",
+    "u": "https://en.wikipedia.org/wiki/Assassination_of_Anwar_Sadat"
+   },
+   {
+    "t": "UPI 6 Oct 1981",
+    "u": "https://www.upi.com/Archives/1981/10/06/Anwar-Sadat-assassinated/7987171420281/"
+   }
+  ]
+ }
+]

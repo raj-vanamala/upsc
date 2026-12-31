@@ -1,57 +1,801 @@
 [
-{"id":"1017-pnotes","date":"2007-10-17","year":2007,"title":"P-notes shock: SEBI proposal and Sensex crash","cat":"Economy","age":20,"label":"20th anniversary",
-"bg":"On 16 Oct 2007 SEBI proposed curbs on participatory notes (about half of FII investment then). Next day the Sensex fell about 1,744 points intraday and trading was halted for an hour. Final curbs came on 25 Oct 2007.",
-"facts":["16 October 2007: SEBI proposed curbs on P-notes, about 50% of FII investment in 2007.","17 October 2007: Sensex fell about 1,744 points intraday (about 9%), triggering a one-hour halt.","25 October 2007: FIIs barred from issuing fresh P-notes against derivatives; existing exposure to be wound within 18 months.","Notional P-note value was about USD 89.8 billion in Aug 2007.","P-note share of FPI fell from about 55% (Oct 2007) to about 4.1% (Aug 2017)."],
-"present":"FPI regulation, KYC and beneficial-ownership norms, hot-money volatility and Adani-Hindenburg-linked FPI disclosure rules revive the P-note debate.",
-"link":{"papers":["GS3","PRELIMS"],"micro":["Capital account and FPI","Securities regulation","Black money and round-tripping"],"psir":[]},
-"pyq":[{"y":2019,"paper":"PRE-Economy","theme":"Participatory Notes issued by registered FPIs to overseas investors","kind":"direct","note":"Direct definition question."},{"y":2023,"paper":"PRE-Economy","theme":"Capital market segments","kind":"thematic","note":"Markets."},{"y":2025,"paper":"PRE-Economy","theme":"India's stock market growth","kind":"thematic","note":"Market context."}],
-"pre":{"facts":["P-notes are offshore derivative instruments issued by registered FPIs to unregistered foreign investors.","SEBI regulates P-notes; investors must meet KYC through the issuing FPI.","Foreign Portfolio Investor replaced FII category in 2014."],"traps":["P-notes are not issued by SEBI or RBI.","P-note holders do not register with SEBI directly."]},
-"mains":{"dims":["Anonymity and round-tripping risk.","Market depth versus volatility.","Capital controls versus openness."],"way":["Strict KYC and look-through disclosure.","Smoothing tools like circuit filters and macroprudential measures."]},
-"mcq":[{"q":"Participatory Notes are issued by:","opts":["SEBI","RBI","Registered FPIs","Stock exchanges"],"ans":"C","exp":"Registered FPIs issue to overseas investors."},{"q":"Which regulator curbs P-notes?","opts":["RBI","SEBI","IRDAI","PFRDA"],"ans":"B","exp":"SEBI."}],
-"angles":["Discuss risks of anonymous foreign capital inflows via P-notes."],
-"examples":["FPI outflow episodes 2013 taper tantrum.","SEBI granular ownership disclosure norms 2023."],
-"data":[{"type":"statistic","title":"P-note share of FPI","body":"About 55% in Oct 2007 to 4.1% by Aug 2017 (secondary summary); latest 2026 figure not checked.","src":"https://en.wikipedia.org/wiki/Participatory_note"}],
-"src":[{"t":"Business Standard: Sensex down 1,508 in opening trade","u":"https://business-standard.com/article/markets/sensex-down-1-508pts-in-opening-trades-107101700005_1.html"},{"t":"Wikipedia: Participatory note","u":"https://en.wikipedia.org/wiki/Participatory_note"}]},
-
-{"id":"1026-jk-accession","date":"1947-10-26","year":1947,"title":"Jammu and Kashmir Instrument of Accession","cat":"Polity","age":80,"label":"80th anniversary",
-"bg":"After the tribal raid (22 Oct 1947), Maharaja Hari Singh signed the Instrument of Accession on 26 Oct 1947 (some scholars say 27 Oct); Mountbatten accepted it on 27 Oct and Indian troops were airlifted to Srinagar. Accession was limited to defence, external affairs and communications.",
-"facts":["Instrument dated 26 October 1947; accepted by Governor-General Mountbatten 27 October 1947.","Surrendered three subjects: defence, external affairs and communications, as for other States.","Mountbatten's letter said the people's wish should be ascertained once law and order returned.","Article 370 (1949) gave special status; abrogated 5 Aug 2019; SC upheld it in Dec 2023.","26 October is a public holiday (Accession Day) in J&K UT from 2020; 79th Accession Day marked in 2026."],
-"present":"J&K statehood restoration pleas before the Supreme Court (Centre sought time; consultations cited in Oct 2025) remain open; Accession Day observance is political.",
-"link":{"papers":["GS1","GS2","PSIR1"],"micro":["Integration of princely states","Article 370 and J&K reorganisation","Federalism"],"psir":["Indian government and politics: federalism, J&K"]},
-"pyq":[{"y":2016,"paper":"GS2","theme":"Article 370 'temporary provision': extent of its status","kind":"direct","note":"Constitutional status of J&K."},{"y":2025,"paper":"GS2","theme":"Nature of J&K Legislative Assembly after Reorganisation Act 2019","kind":"direct","note":"Post-2019 institutions."},{"y":2025,"paper":"PSIR1","theme":"Evolving political landscape in J&K post 2019","kind":"direct","note":"Present-day."},{"y":2023,"paper":"GS3","theme":"Conflict resolution in J&K: hearts and minds","kind":"thematic","note":"Security."}],
-"pre":{"facts":["Instrument of Accession is a legal document of the Dominion of India Act path (Indian Independence Act 1947).","Article 370 was in Part XXI (temporary provisions).","J&K reorganised into UTs J&K and Ladakh, 31 Oct 2019."],"traps":["Accession signed by the Maharaja was acceptance by Mountbatten next day.","Instrument did not itself grant Article 370; the Constitution did."]},
-"mains":{"dims":["Princely state integration: legal versus political process.","Federal asymmetry and special status.","Security, identity and democracy post-2019."],"way":["Restoration of statehood with security safeguards.","Political outreach and development."]},
-"mcq":[{"q":"The Instrument of Accession of J&K covered:","opts":["All subjects","Defence, external affairs, communications","Only defence","Finance and defence"],"ans":"B","exp":"Three subjects."},{"q":"Who accepted the J&K accession in 1947?","opts":["Nehru","Patel","Mountbatten","Attlee"],"ans":"C","exp":"Governor-General Mountbatten, 27 Oct."}],
-"angles":["Examine the constitutional journey of J&K from accession to 2019 reorganisation."],
-"examples":["Junagadh and Hyderabad accession contrast.","SC Dec 2023 Article 370 verdict (In re: Article 370)."],
-"data":[{"type":"judgment","title":"In re Article 370 (Dec 2023)","body":"Supreme Court upheld the abrogation, held Article 370 temporary, directed restoration of statehood and elections by 30 Sept 2024; statehood pleas pending.","src":"https://scroll.in/latest/1060373/supreme-court-upholds-abrogation-of-article-370"}],
-"src":[{"t":"AIR News: J&K celebrates 79th Accession Day","u":"https://newsonair.gov.in/jk-celebrates-79th-accession-day-today/"},{"t":"Instrument of Accession (J&K)","u":"https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)"},{"t":"NewsOnAir: SC four weeks on statehood","u":"https://www.newsonair.gov.in/sc-gives-centre-four-weeks-to-respond-on-pleas-seeking-restoration-of-jk-statehood"}]},
-
-{"id":"1028-march-on-rome","date":"1922-10-28","year":1922,"title":"March on Rome: Mussolini and Fascism take power","cat":"History","age":105,"label":"105th anniversary",
-"bg":"On 28 Oct 1922 Fascist Blackshirts converged on Rome; King Victor Emmanuel III refused to proclaim martial law and appointed Mussolini Prime Minister (30 or 31 Oct per sources). It began the first fascist regime and a template for later dictators.",
-"facts":["March on Rome 28-30 October 1922 by the National Fascist Party (PNF).","King Victor Emmanuel III appointed Mussolini PM on 30/31 October 1922 (sources differ).","Mussolini was 39, the youngest PM of Italy.","Italian fascism emphasised the corporate state and the totalising state ('everything within the State').","Differs from German Nazism on race and totalitarian reach; Lateran Treaty 1929 with the Papacy."],
-"present":"Rise of illiberal populism, democratic backsliding and 'strongman' politics. PSIR1 repeatedly asks fascism.",
-"link":{"papers":["GS1","PSIR1","ESSAY"],"micro":["World wars and interwar period","Fascism and Nazism","Rise of totalitarianism"],"psir":["Political theory: fascism"]},
-"pyq":[{"y":2025,"paper":"PSIR1","theme":"Difference between Italian and German fascism","kind":"direct","note":"Comparison."},{"y":2023,"paper":"PSIR1","theme":"Fascism's ambivalence towards parliamentary democracy","kind":"direct","note":"Ideology."},{"y":2018,"paper":"PSIR1","theme":"Mussolini quote: nothing against the State","kind":"direct","note":"State theory."}],
-"pre":{"facts":["Fascism: from fasces, symbol of authority.","Mussolini founded Fasci di Combattimento in 1919.","Lateran Treaty 1929 created Vatican City."],"traps":["March on Rome was a show of force; Mussolini arrived by train.","Mussolini was appointed by the King, not elected."]},
-"mains":{"dims":["Post-war economic crisis and fear of communism.","Elite complicity and weak liberal institutions.","Cult of leader and propaganda."],"way":["Guard institutions, free press and plural civil society.","Civic education."]},
-"mcq":[{"q":"The March on Rome occurred in:","opts":["1919","1922","1929","1933"],"ans":"B","exp":"Oct 1922."},{"q":"Fascism in Italy was led by:","opts":["Hitler","Mussolini","Franco","Salazar"],"ans":"B","exp":"Mussolini."}],
-"angles":["Compare Italian fascism and Nazism."],
-"examples":["Spanish Falangism under Franco.","Weimar collapse 1933."],
-"data":[],
-"src":[{"t":"Gale: Mussolini's rise to power","u":"https://blog.gale.com/october-31-1922-mussolinis-rise-to-power/"},{"t":"Wikipedia: March on Rome","u":"https://wikipedia.com/wiki/March_on_Rome"}]},
-
-{"id":"1030-gatt","date":"1947-10-30","year":1947,"title":"GATT signed at Geneva (to WTO)","cat":"Economy","age":80,"label":"80th anniversary",
-"bg":"The General Agreement on Tariffs and Trade was signed on 30 Oct 1947 by 23 countries with a Protocol of Provisional Application effective 1 Jan 1948. It governed trade until the WTO (1995). India applied it provisionally from 8 July 1948.",
-"facts":["Signed Geneva, 30 October 1947 by 23 countries.","Protocol of Provisional Application: in force 1 January 1948.","India's provisional application date: 8 July 1948 (UN treaty record).","Eight rounds ended with Uruguay Round (1986-94); WTO created 1 Jan 1995.","MC14 Yaounde (26-30 Mar 2026) ended without extending the e-commerce moratorium or agriculture outcome."],
-"present":"WTO crisis: Appellate Body defunct, US tariffs, agriculture deadlock (India's MSP and public stockholding), e-commerce moratorium lapsed 30 Mar 2026.",
-"link":{"papers":["GS3","GS2","PSIR2"],"micro":["WTO and India","Agriculture subsidies","Trade negotiations"],"psir":["IR: international economic organisations"]},
-"pyq":[{"y":2024,"paper":"PSIR2","theme":"Trade barriers diminish spirit of GATT; decline of WTO","kind":"direct","note":"Direct GATT-WTO."},{"y":2026,"paper":"PSIR2","theme":"India's objections to WTO agricultural negotiations","kind":"direct","note":"Present-day."},{"y":2026,"paper":"GS3","theme":"WTO Agreement on Agriculture issues","kind":"direct","note":"Same."},{"y":2023,"paper":"GS3","theme":"Farm subsidies and WTO issues","kind":"direct","note":"Same."}],
-"pre":{"facts":["WTO replaced GATT on 1 Jan 1995; HQ Geneva.","GATT principles: MFN and national treatment.","Ministerial Conference is the highest WTO body."],"traps":["GATT was a provisional agreement, not an organisation.","The Doha Round started in 2001, not under GATT."]},
-"mains":{"dims":["Developing-country policy space versus liberalisation.","Rules-based order under strain.","Public stockholding and peace clause."],"way":["Plurilateral and reform tracks; FTAs with WTO consistency.","Permanent solution on public stockholding."]},
-"mcq":[{"q":"GATT was replaced by WTO in:","opts":["1991","1995","2001","2005"],"ans":"B","exp":"1 Jan 1995."},{"q":"GATT entered provisional application on:","opts":["30 Oct 1947","1 Jan 1948","1 Jan 1995","15 Apr 1994"],"ans":"B","exp":"By protocol."}],
-"angles":["Assess GATT-to-WTO evolution and India's stance."],
-"examples":["Bali Package 2013 peace clause.","US tariff actions 2025."],
-"data":[{"type":"report","title":"WTO MC14 outcome","body":"MC14 Yaounde, March 2026: no extension of e-commerce moratorium (lapsed 30 Mar), agriculture no outcome, reforms deferred to Geneva.","src":"https://www.weforum.org/stories/2026/04/mc14-yaounde-wto-trade/"}],
-"src":[{"t":"WTO: GATT signing","u":"https://www.wto.org/english/tratop_e/gatt_e/task_of_signing_e.htm"},{"t":"PIB on MC14","u":"https://pib.gov.in/PressReleasePage.aspx?PRID=2247341"}]}
+ {
+  "id": "1017-pnotes",
+  "date": "2007-10-17",
+  "year": 2007,
+  "title": "P-notes shock: SEBI proposal and Sensex crash",
+  "cat": "Economy",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 16 Oct 2007 SEBI proposed curbs on participatory notes (about half of FII investment then). Next day the Sensex fell about 1,744 points intraday and trading was halted for an hour. Final curbs came on 25 Oct 2007.",
+  "facts": [
+   "16 October 2007: SEBI proposed curbs on P-notes, about 50% of FII investment in 2007.",
+   "17 October 2007: Sensex fell 1,744 points (about 9%) within a minute of opening, triggering a one-hour halt; closed down 336 points at 18,715.82.",
+   "25 October 2007: FIIs barred from issuing fresh P-notes against derivatives; existing exposure to be wound within 18 months.",
+   "P-note investments peaked at about Rs 4.5 trillion in October 2007.",
+   "P-note share of FPI fell from about 55% (Oct 2007) to about 4.1% (Aug 2017)."
+  ],
+  "present": "FPI regulation, KYC and beneficial-ownership norms, hot-money volatility and Adani-Hindenburg-linked FPI disclosure rules revive the P-note debate.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Capital account and FPI",
+    "Securities regulation",
+    "Black money and round-tripping"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PRE-Economy",
+    "theme": "Participatory Notes issued by registered FPIs to overseas investors",
+    "kind": "direct",
+    "note": "Direct definition question."
+   },
+   {
+    "y": 2023,
+    "paper": "PRE-Economy",
+    "theme": "Capital market segments",
+    "kind": "thematic",
+    "note": "Markets."
+   },
+   {
+    "y": 2025,
+    "paper": "PRE-Economy",
+    "theme": "India's stock market growth",
+    "kind": "thematic",
+    "note": "Market context."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "P-notes are offshore derivative instruments issued by registered FPIs to unregistered foreign investors.",
+    "SEBI regulates P-notes; investors must meet KYC through the issuing FPI.",
+    "Foreign Portfolio Investor replaced FII category in 2014."
+   ],
+   "traps": [
+    "P-notes are not issued by SEBI or RBI.",
+    "P-note holders do not register with SEBI directly."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Anonymity and round-tripping risk.",
+    "Market depth versus volatility.",
+    "Capital controls versus openness."
+   ],
+   "way": [
+    "Strict KYC and look-through disclosure.",
+    "Smoothing tools like circuit filters and macroprudential measures."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Participatory Notes are issued by:",
+    "opts": [
+     "SEBI",
+     "RBI",
+     "Registered FPIs",
+     "Stock exchanges"
+    ],
+    "ans": "C",
+    "exp": "Registered FPIs issue to overseas investors."
+   },
+   {
+    "q": "Which regulator curbs P-notes?",
+    "opts": [
+     "RBI",
+     "SEBI",
+     "IRDAI",
+     "PFRDA"
+    ],
+    "ans": "B",
+    "exp": "SEBI."
+   }
+  ],
+  "angles": [
+   "Discuss risks of anonymous foreign capital inflows via P-notes."
+  ],
+  "examples": [
+   "FPI outflow episodes 2013 taper tantrum.",
+   "SEBI granular ownership disclosure norms 2023."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "P-note share of FPI",
+    "body": "About 55% in Oct 2007 to 4.1% by Aug 2017 (secondary summary); latest 2026 figure not checked.",
+    "src": "https://en.wikipedia.org/wiki/Participatory_note"
+   }
+  ],
+  "src": [
+   {
+    "t": "Business Standard: Sensex down 1,508 in opening trade",
+    "u": "https://business-standard.com/article/markets/sensex-down-1-508pts-in-opening-trades-107101700005_1.html"
+   },
+   {
+    "t": "Wikipedia: Participatory note",
+    "u": "https://en.wikipedia.org/wiki/Participatory_note"
+   }
+  ]
+ },
+ {
+  "id": "1026-jk-accession",
+  "date": "1947-10-26",
+  "year": 1947,
+  "title": "Jammu and Kashmir Instrument of Accession",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "After the tribal raid (22 Oct 1947), Maharaja Hari Singh signed the Instrument of Accession on 26 Oct 1947 (some scholars say 27 Oct); Mountbatten accepted it on 27 Oct and Indian troops were airlifted to Srinagar. Accession was limited to defence, external affairs and communications.",
+  "facts": [
+   "Instrument dated 26 October 1947 (historians dispute whether signed 25, 26 or 27 Oct); accepted by Mountbatten 27 October 1947.",
+   "Surrendered three subjects: defence, external affairs and communications, as for other States.",
+   "Mountbatten's letter said the people's wish should be ascertained once law and order returned.",
+   "Article 370 (1949) gave special status; abrogated 5 Aug 2019; SC upheld it in Dec 2023.",
+   "26 October is a public holiday (Accession Day) in J&K UT since the 2020 holiday list; 79th Accession Day marked in 2026."
+  ],
+  "present": "J&K statehood restoration pleas before the Supreme Court (Centre sought time; consultations cited in Oct 2025) remain open; Accession Day observance is political.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Integration of princely states",
+    "Article 370 and J&K reorganisation",
+    "Federalism"
+   ],
+   "psir": [
+    "Indian government and politics: federalism, J&K"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Article 370 'temporary provision': extent of its status",
+    "kind": "direct",
+    "note": "Constitutional status of J&K."
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Nature of J&K Legislative Assembly after Reorganisation Act 2019",
+    "kind": "direct",
+    "note": "Post-2019 institutions."
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Evolving political landscape in J&K post 2019",
+    "kind": "direct",
+    "note": "Present-day."
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Conflict resolution in J&K: hearts and minds",
+    "kind": "thematic",
+    "note": "Security."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Instrument of Accession is a legal document of the Dominion of India Act path (Indian Independence Act 1947).",
+    "Article 370 was in Part XXI (temporary provisions).",
+    "J&K reorganised into UTs J&K and Ladakh, 31 Oct 2019."
+   ],
+   "traps": [
+    "Accession signed by the Maharaja was acceptance by Mountbatten next day.",
+    "Instrument did not itself grant Article 370; the Constitution did."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Princely state integration: legal versus political process.",
+    "Federal asymmetry and special status.",
+    "Security, identity and democracy post-2019."
+   ],
+   "way": [
+    "Restoration of statehood with security safeguards.",
+    "Political outreach and development."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Instrument of Accession of J&K covered:",
+    "opts": [
+     "All subjects",
+     "Defence, external affairs, communications",
+     "Only defence",
+     "Finance and defence"
+    ],
+    "ans": "B",
+    "exp": "Three subjects."
+   },
+   {
+    "q": "Who accepted the J&K accession in 1947?",
+    "opts": [
+     "Nehru",
+     "Patel",
+     "Mountbatten",
+     "Attlee"
+    ],
+    "ans": "C",
+    "exp": "Governor-General Mountbatten, 27 Oct."
+   }
+  ],
+  "angles": [
+   "Examine the constitutional journey of J&K from accession to 2019 reorganisation."
+  ],
+  "examples": [
+   "Junagadh and Hyderabad accession contrast.",
+   "SC Dec 2023 Article 370 verdict (In re: Article 370)."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "In re Article 370 (Dec 2023)",
+    "body": "Supreme Court upheld the abrogation, held Article 370 temporary, directed restoration of statehood and elections by 30 Sept 2024; statehood pleas pending.",
+    "src": "https://scroll.in/latest/1060373/supreme-court-upholds-abrogation-of-article-370"
+   }
+  ],
+  "src": [
+   {
+    "t": "AIR News: J&K celebrates 79th Accession Day",
+    "u": "https://newsonair.gov.in/jk-celebrates-79th-accession-day-today/"
+   },
+   {
+    "t": "Instrument of Accession (J&K)",
+    "u": "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)"
+   },
+   {
+    "t": "NewsOnAir: SC four weeks on statehood",
+    "u": "https://www.newsonair.gov.in/sc-gives-centre-four-weeks-to-respond-on-pleas-seeking-restoration-of-jk-statehood"
+   }
+  ]
+ },
+ {
+  "id": "1028-march-on-rome",
+  "date": "1922-10-28",
+  "year": 1922,
+  "title": "March on Rome: Mussolini and Fascism take power",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "bg": "On 28 Oct 1922 Fascist Blackshirts converged on Rome; King Victor Emmanuel III refused to proclaim martial law and appointed Mussolini Prime Minister (30 or 31 Oct per sources). It began the first fascist regime and a template for later dictators.",
+  "facts": [
+   "March on Rome 28-31 October 1922 by the National Fascist Party (PNF).",
+   "King Victor Emmanuel III appointed Mussolini PM on 30 October 1922 (29-31 Oct in some accounts).",
+   "Mussolini was 39, the youngest PM of Italy.",
+   "Italian fascism emphasised the corporate state and the totalising state ('everything within the State').",
+   "Differs from German Nazism on race and totalitarian reach; Lateran Treaty 1929 with the Papacy."
+  ],
+  "present": "Rise of illiberal populism, democratic backsliding and 'strongman' politics. PSIR1 repeatedly asks fascism.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "World wars and interwar period",
+    "Fascism and Nazism",
+    "Rise of totalitarianism"
+   ],
+   "psir": [
+    "Political theory: fascism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Difference between Italian and German fascism",
+    "kind": "direct",
+    "note": "Comparison."
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Fascism's ambivalence towards parliamentary democracy",
+    "kind": "direct",
+    "note": "Ideology."
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Mussolini quote: nothing against the State",
+    "kind": "direct",
+    "note": "State theory."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Fascism: from fasces, symbol of authority.",
+    "Mussolini founded Fasci di Combattimento in 1919.",
+    "Lateran Treaty 1929 created Vatican City."
+   ],
+   "traps": [
+    "March on Rome was a show of force; Mussolini arrived by train.",
+    "Mussolini was appointed by the King, not elected."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Post-war economic crisis and fear of communism.",
+    "Elite complicity and weak liberal institutions.",
+    "Cult of leader and propaganda."
+   ],
+   "way": [
+    "Guard institutions, free press and plural civil society.",
+    "Civic education."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The March on Rome occurred in:",
+    "opts": [
+     "1919",
+     "1922",
+     "1929",
+     "1933"
+    ],
+    "ans": "B",
+    "exp": "Oct 1922."
+   },
+   {
+    "q": "Fascism in Italy was led by:",
+    "opts": [
+     "Hitler",
+     "Mussolini",
+     "Franco",
+     "Salazar"
+    ],
+    "ans": "B",
+    "exp": "Mussolini."
+   }
+  ],
+  "angles": [
+   "Compare Italian fascism and Nazism."
+  ],
+  "examples": [
+   "Spanish Falangism under Franco.",
+   "Weimar collapse 1933."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Gale: Mussolini's rise to power",
+    "u": "https://blog.gale.com/october-31-1922-mussolinis-rise-to-power/"
+   },
+   {
+    "t": "Wikipedia: March on Rome",
+    "u": "https://wikipedia.com/wiki/March_on_Rome"
+   }
+  ]
+ },
+ {
+  "id": "1030-gatt",
+  "date": "1947-10-30",
+  "year": 1947,
+  "title": "GATT signed at Geneva (to WTO)",
+  "cat": "Economy",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The General Agreement on Tariffs and Trade was signed on 30 Oct 1947 by 23 countries with a Protocol of Provisional Application effective 1 Jan 1948. It governed trade until the WTO (1995). India applied it provisionally from 8 July 1948.",
+  "facts": [
+   "Signed Geneva, 30 October 1947 by 23 countries.",
+   "Protocol of Provisional Application: in force 1 January 1948.",
+   "India's provisional application date: 8 July 1948 (from memory; UN treaty record not re-fetched).",
+   "Eight completed rounds ending with Uruguay Round (1986-94; Wikipedia counts nine); WTO created 1 Jan 1995.",
+   "MC14 Yaounde (26-30 Mar 2026): e-commerce moratorium lapsed (30 Mar); no agriculture outcome; 66 members agreed interim plurilateral e-commerce agreement."
+  ],
+  "present": "WTO crisis: Appellate Body defunct, US tariffs, agriculture deadlock (India's MSP and public stockholding), e-commerce moratorium lapsed 30 Mar 2026.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "WTO and India",
+    "Agriculture subsidies",
+    "Trade negotiations"
+   ],
+   "psir": [
+    "IR: international economic organisations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Trade barriers diminish spirit of GATT; decline of WTO",
+    "kind": "direct",
+    "note": "Direct GATT-WTO."
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "India's objections to WTO agricultural negotiations",
+    "kind": "direct",
+    "note": "Present-day."
+   },
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "WTO Agreement on Agriculture issues",
+    "kind": "direct",
+    "note": "Same."
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Farm subsidies and WTO issues",
+    "kind": "direct",
+    "note": "Same."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "WTO replaced GATT on 1 Jan 1995; HQ Geneva.",
+    "GATT principles: MFN and national treatment.",
+    "Ministerial Conference is the highest WTO body."
+   ],
+   "traps": [
+    "GATT was a provisional agreement, not an organisation.",
+    "The Doha Round started in 2001, not under GATT."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Developing-country policy space versus liberalisation.",
+    "Rules-based order under strain.",
+    "Public stockholding and peace clause."
+   ],
+   "way": [
+    "Plurilateral and reform tracks; FTAs with WTO consistency.",
+    "Permanent solution on public stockholding."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "GATT was replaced by WTO in:",
+    "opts": [
+     "1991",
+     "1995",
+     "2001",
+     "2005"
+    ],
+    "ans": "B",
+    "exp": "1 Jan 1995."
+   },
+   {
+    "q": "GATT entered provisional application on:",
+    "opts": [
+     "30 Oct 1947",
+     "1 Jan 1948",
+     "1 Jan 1995",
+     "15 Apr 1994"
+    ],
+    "ans": "B",
+    "exp": "By protocol."
+   }
+  ],
+  "angles": [
+   "Assess GATT-to-WTO evolution and India's stance."
+  ],
+  "examples": [
+   "Bali Package 2013 peace clause.",
+   "US tariff actions 2025."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "WTO MC14 outcome",
+    "body": "MC14 Yaounde, March 2026: no extension of e-commerce moratorium (lapsed 30 Mar), agriculture no outcome, reforms deferred to Geneva.",
+    "src": "https://www.weforum.org/stories/2026/04/mc14-yaounde-wto-trade/"
+   }
+  ],
+  "src": [
+   {
+    "t": "WTO: GATT signing",
+    "u": "https://www.wto.org/english/tratop_e/gatt_e/task_of_signing_e.htm"
+   },
+   {
+    "t": "PIB on MC14",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2247341"
+   }
+  ]
+ },
+ {
+  "id": "1009-uganda",
+  "date": "1962-10-09",
+  "year": 1962,
+  "title": "Uganda becomes independent",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "Uganda became independent from Britain on 9 October 1962 as a Commonwealth realm with Milton Obote (UPC) as executive Prime Minister and the Kabaka of Buganda, Mutesa II, as ceremonial head; it became a republic on 9 October 1963.",
+  "facts": [
+   "Independence on 9 October 1962 from Britain.",
+   "Milton Obote was first PM of the fully independent state; Benedicto Kiwanuka was first PM under internal self-government (Mar-Apr 1962).",
+   "Mutesa II (Kabaka of Buganda) became ceremonial head; first President after the 1963 republic.",
+   "Republic proclaimed 9 October 1963.",
+   "Part of the wave of British decolonisation in Africa after Ghana (1957); the 1960s saw Nigeria (1960), Tanganyika (1961), Kenya (1963)."
+  ],
+  "present": "Uganda is an EAC member and a significant India-Africa partner; India-Africa ties and the Indian-origin community (1972 expulsion under Amin) recur in GS1 and GS2.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Decolonisation of Africa",
+    "India-Africa relations"
+   ],
+   "psir": [
+    "IR: Africa"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Africa chopped into States artificially created by European competition",
+    "kind": "thematic",
+    "note": "Colonial boundary legacy relevant to Uganda's Buganda question."
+   },
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Africa's growth story and India's influence",
+    "kind": "thematic",
+    "note": "India-Africa ties."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Uganda independent 9 Oct 1962; republic 9 Oct 1963.",
+    "First PM of independent Uganda: Milton Obote.",
+    "Kabaka Mutesa II was ceremonial head/first President."
+   ],
+   "traps": [
+    "Kiwanuka was first PM under self-government, not of the independent state.",
+    "Independence and republic dates are one year apart (1962 vs 1963)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial indirect rule and Buganda federalism",
+    "Ethnic and regional fault lines after independence",
+    "Cold War and non-alignment context"
+   ],
+   "way": [
+    "Study decolonisation through case studies of settled versus non-settled colonies.",
+    "Link to India's African engagement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who was the first Prime Minister of independent Uganda in 1962?",
+    "opts": [
+     "Idi Amin",
+     "Milton Obote",
+     "Benedicto Kiwanuka",
+     "Yoweri Museveni"
+    ],
+    "ans": "B",
+    "exp": "Obote led the UPC-Kabaka Yekka coalition; Kiwanuka had been PM only under self-government before independence."
+   }
+  ],
+  "angles": [
+   "Compare decolonisation in East Africa: Uganda, Kenya and Tanganyika."
+  ],
+  "examples": [
+   "Kabaka Yekka-UPC alliance of 1962 as a federalism experiment."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "SAHO: Uganda gains independence",
+    "u": "https://www.sahistory.org.za/dated-event/uganda-gains-independence"
+   },
+   {
+    "t": "Wikipedia: Uganda (1962-1963)",
+    "u": "https://en.wikipedia.org/wiki/Uganda_(1962%E2%80%931963)"
+   }
+  ]
+ },
+ {
+  "id": "1022-kashmir-invasion",
+  "date": "1947-10-22",
+  "year": 1947,
+  "title": "Tribal invasion of Kashmir (22 Oct 1947) and Infantry Day (27 Oct)",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Pashtun tribal militias backed by Pakistan crossed into Jammu and Kashmir on 22 October 1947 and attacked Muzaffarabad. After the Instrument of Accession was signed and accepted (26-27 Oct), Indian troops were airlifted to Srinagar on 27 October, now commemorated as Infantry Day.",
+  "facts": [
+   "Tribal invasion began 22 October 1947 at Muzaffarabad; Baramulla was reached around 26 October.",
+   "Maharaja Hari Singh acceded to India; Mountbatten accepted on 27 October 1947.",
+   "Indian troops (1st Sikh, under Lt Col Dewan Ranjit Rai) were airlifted to Srinagar on the morning of 27 October.",
+   "27 October is celebrated as Infantry Day by the Indian Army.",
+   "First Kashmir War ended with UN-brokered ceasefire effective 1 January 1949 (from memory)."
+  ],
+  "present": "Accession, UN reference (Jan 1948) and Line of Control origins remain core to GS2 and PSIR; J&K statehood pleas are pending in the Supreme Court.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Integration of princely states",
+    "Kashmir issue",
+    "India-Pakistan relations"
+   ],
+   "psir": [
+    "India's Foreign Policy: Pakistan"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Winning hearts and minds in terrorism-affected areas",
+    "kind": "thematic",
+    "note": "J&K conflict resolution."
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Evolving political landscape in J&K post 2019",
+    "kind": "thematic",
+    "note": "Long-run background of 1947 accession."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tribal invasion 22 Oct 1947; accession accepted 27 Oct 1947.",
+    "27 October is Infantry Day.",
+    "Airlift to Srinagar by 1st Sikh on 27 Oct."
+   ],
+   "traps": [
+    "Instrument signed/dated 26 Oct but accepted 27 Oct.",
+    "Infantry Day marks the Srinagar landing, not the war's end."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Princely state integration and Mountbatten's role",
+    "Internationalisation at the UN",
+    "Military lessons of the 1947-48 war"
+   ],
+   "way": [
+    "Read accession alongside the Article 370 history and the 2023 Supreme Court verdict."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Infantry Day in India is observed on which date?",
+    "opts": [
+     "15 October",
+     "22 October",
+     "27 October",
+     "1 November"
+    ],
+    "ans": "C",
+    "exp": "It commemorates the airlift of Indian infantry (1 Sikh) to Srinagar on 27 October 1947."
+   }
+  ],
+  "angles": [
+   "Why did the Kashmir accession become contested while others were not?"
+  ],
+  "examples": [
+   "1 Sikh landing at Srinagar airfield, 27 Oct 1947."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Tribune: A giant leap that saved Srinagar in 1947",
+    "u": "https://www.tribuneindia.com/news/features/a-giant-leap-that-saved-srinagar-in-1947-10123"
+   },
+   {
+    "t": "Wikipedia: Instrument of Accession (J&K)",
+    "u": "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)"
+   }
+  ]
+ },
+ {
+  "id": "1012-ipcc-nobel",
+  "date": "2007-10-12",
+  "year": 2007,
+  "title": "IPCC and Al Gore awarded Nobel Peace Prize",
+  "cat": "Environment",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 12 October 2007 the Norwegian Nobel Committee announced the 2007 Peace Prize, shared equally by the Intergovernmental Panel on Climate Change and Al Gore, for building and spreading knowledge about man-made climate change. R.K. Pachauri accepted for the IPCC (10 Dec 2007).",
+  "facts": [
+   "Announced 12 October 2007 in Oslo; prize shared equally between IPCC and Al Gore.",
+   "Presented 10 December 2007; IPCC lecture by Rajendra K. Pachauri.",
+   "IPCC's Fourth Assessment Report was released in 2007.",
+   "The citation stressed measures needed to counter climate change.",
+   "IPCC was set up in 1988 by WMO and UNEP (from memory)."
+  ],
+  "present": "IPCC's Sixth Assessment cycle and COP processes keep climate science central to India's net-zero 2070 and adaptation debates.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Climate change",
+    "IPCC reports"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "IPCC sea level rise of about one metre by 2100: impact on India and Indian Ocean region",
+    "kind": "thematic",
+    "note": "IPCC projections used for impacts."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "IPCC and Al Gore: Nobel Peace Prize 2007.",
+    "IPCC is a WMO-UNEP body (1988).",
+    "R.K. Pachauri was IPCC chair in 2007."
+   ],
+   "traps": [
+    "IPCC does not conduct research; it assesses published science."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Science-policy interface",
+    "Equity and differentiated responsibility",
+    "India's vulnerability"
+   ],
+   "way": [
+    "Strengthen regional climate data and adaptation planning."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2007 Nobel Peace Prize was shared by which pair?",
+    "opts": [
+     "IPCC and Al Gore",
+     "UNEP and Wangari Maathai",
+     "IAEA and ElBaradei",
+     "Gore and Pachauri alone"
+    ],
+    "ans": "A",
+    "exp": "The prize was shared equally between the IPCC and Al Gore."
+   }
+  ],
+  "angles": [
+   "Does science assessment translate into policy action? Discuss with IPCC reports."
+  ],
+  "examples": [
+   "IPCC AR4 (2007) and the 2 degree C target debate."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nobel Prize: Peace 2007 press release",
+    "u": "https://www.nobelprize.org/prizes/peace/2007/press-release/"
+   }
+  ]
+ }
 ]

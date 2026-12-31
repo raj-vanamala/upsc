@@ -5,7 +5,7 @@
   const TYPES = {
     concept: ["💡", "Concept"], law: ["⚖️", "Law / Article"], case: ["🏛️", "Case"], report: ["📄", "Committee / Report"],
     scheme: ["🧩", "Scheme / Policy"], body: ["🏢", "Body / Institution"], person: ["👤", "Thinker / Person"],
-    event: ["📅", "Event / Movement"], data: ["📊", "Index / Data"]
+    event: ["📅", "Event / Movement"], data: ["📊", "Index / Data"], word: ["📖", "Word power"]
   };
   const V = { q: "", subject: "", unit: "", type: "", sort: "az", all: false };
   let D = null;

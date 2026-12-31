@@ -1,0 +1,183 @@
+{
+ "month": "2028-08",
+ "coverage": "medium",
+ "note": "26 items: strong on 5-year-step anniversaries (colonial history, IR treaties, 2013-2023 Acts). Verified on the web in this pass except the 102nd Amendment item, still flagged; facts marked 'from memory' were not checked. Scheduled August 2028 events (LA Paralympics 15-27 Aug, National Space Day 23 Aug, Independence Day) are anticipated, not confirmed, and not itemised.",
+ "idx": {
+  "GS1": [
+   "0820-brahmo-sabha-1828",
+   "0802-goi-act-1858",
+   "0828-nehru-report-1928",
+   "0806-bardoli-1928",
+   "0818-kosi-flood-2008",
+   "0816-kerala-floods-2018",
+   "0821-prague-invasion-1968"
+  ],
+  "GS2": [
+   "0802-goi-act-1858",
+   "0828-nehru-report-1928",
+   "0809-abdullah-dismissal-1953",
+   "0819-iran-coup-1953",
+   "0805-ptbt-1963",
+   "0828-delhi-agreement-1973",
+   "0812-sino-japan-treaty-1978",
+   "0820-iran-iraq-ceasefire-1988",
+   "0807-embassy-bombings-1998",
+   "0811-102nd-amendment-ncbc-2018",
+   "0816-vajpayee-death-2018",
+   "0811-dpdp-act-2023",
+   "0811-bns-bills-2023",
+   "0824-brics-expansion-2023",
+   "0829-larr-act-2013",
+   "0817-zia-death-1988",
+   "0821-prague-invasion-1968",
+   "0807-georgia-war-2008"
+  ],
+  "GS3": [
+   "0807-embassy-bombings-1998",
+   "0825-mumbai-blasts-2003",
+   "0818-kosi-flood-2008",
+   "0829-companies-act-2013",
+   "0829-larr-act-2013",
+   "0816-kerala-floods-2018",
+   "0823-chandrayaan3-2023",
+   "0811-dpdp-act-2023",
+   "0811-bns-bills-2023"
+  ],
+  "GS4": [
+   "0829-companies-act-2013",
+   "0816-vajpayee-death-2018",
+   "0816-kerala-floods-2018",
+   "0811-bns-bills-2023"
+  ],
+  "ESSAY": [
+   "0820-brahmo-sabha-1828",
+   "0806-bardoli-1928",
+   "0823-chandrayaan3-2023",
+   "0816-vajpayee-death-2018"
+  ],
+  "PSIR": [
+   "0828-nehru-report-1928",
+   "0827-kellogg-briand-1928",
+   "0805-ptbt-1963",
+   "0819-iran-coup-1953",
+   "0828-delhi-agreement-1973",
+   "0812-sino-japan-treaty-1978",
+   "0820-iran-iraq-ceasefire-1988",
+   "0824-brics-expansion-2023",
+   "0809-abdullah-dismissal-1953",
+   "0811-102nd-amendment-ncbc-2018",
+   "0817-zia-death-1988",
+   "0821-prague-invasion-1968",
+   "0807-georgia-war-2008"
+  ],
+  "PRELIMS": [
+   "0820-brahmo-sabha-1828",
+   "0802-goi-act-1858",
+   "0828-nehru-report-1928",
+   "0806-bardoli-1928",
+   "0827-kellogg-briand-1928",
+   "0805-ptbt-1963",
+   "0829-companies-act-2013",
+   "0829-larr-act-2013",
+   "0811-102nd-amendment-ncbc-2018",
+   "0823-chandrayaan3-2023",
+   "0811-dpdp-act-2023",
+   "0824-brics-expansion-2023"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Government of India (MeitY)",
+   "year": 2025,
+   "title": "DPDP Rules 2025 and phased commencement",
+   "findings": "Rules notified 13/14 Nov 2025 (sources differ); Board constituted at once; consent-manager provisions about Nov 2026; remaining obligations about 13 May 2027 (secondary sources)",
+   "status": "Full commencement expected before August 2028 (anticipated)",
+   "src": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+  },
+  {
+   "body": "Gadgil and Kasturirangan panels (MoEF)",
+   "year": 2013,
+   "title": "Western Ghats ecology expert panel reports",
+   "findings": "Gadgil: whole Ghats ecologically sensitive in graded zones; Kasturirangan: about 37 per cent area",
+   "status": "Debated after Kerala floods 2018 and Wayanad 2024",
+   "src": "https://en.wikipedia.org/wiki/2018_Kerala_floods"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Brahmo Sabha 20 Aug 1828; GoI Act 1858 2 Aug 1858; Nehru Report adopted Lucknow 28-31 Aug 1928.",
+   "PTBT signed 5 Aug 1963, in force 10 Oct 1963.",
+   "LARR commenced 1 Jan 2014; Companies Act assent 29 Aug 2013.",
+   "BNS in force 1 July 2024; DPDP assent 11 Aug 2023.",
+   "Chandrayaan-3 landed 23 Aug 2023; National Space Day."
+  ],
+  "traps": [
+   "Delhi Agreement 1952 (J&K) versus Delhi Agreement 1973 (POWs).",
+   "Proclamation 1858 is not the Act of 1858.",
+   "PTBT permits underground tests; CTBT bans all.",
+   "Passage of LARR (Aug 2013) differs from assent (Sept 2013)."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Constitutional development and rights",
+   "qs": [
+    "Evaluate the Nehru Report's influence on Part III of the Constitution.",
+    "Examine the 102nd Amendment's effect on federalism."
+   ]
+  },
+  {
+   "theme": "Arms control and collective security",
+   "qs": [
+    "Assess PTBT and Kellogg-Briand as milestones in restricting force."
+   ]
+  },
+  {
+   "theme": "Law reform and governance",
+   "qs": [
+    "Discuss BNS, DPDP and Companies Act as regulatory modernisation."
+   ]
+  },
+  {
+   "theme": "Disasters and environment",
+   "qs": [
+    "Man-made factors in Kosi 2008 and Kerala 2018 floods."
+   ]
+  }
+ ],
+ "essay": [
+  "Reform from within versus reform by law",
+  "Frugal innovation and the Moon",
+  "Treaties without teeth: norms and enforcement"
+ ],
+ "top": [
+  {
+   "id": "0811-bns-bills-2023",
+   "why": "Direct recent PYQ (GS4 2024); live law reform"
+  },
+  {
+   "id": "0811-dpdp-act-2023",
+   "why": "Direct PYQ GS3 2024; full commencement near"
+  },
+  {
+   "id": "0829-companies-act-2013",
+   "why": "Direct PYQ on CSR; Prelims CSR 2024"
+  },
+  {
+   "id": "0828-nehru-report-1928",
+   "why": "Repeated Prelims; centenary"
+  },
+  {
+   "id": "0823-chandrayaan3-2023",
+   "why": "Direct PYQ GS3 2023; space policy"
+  },
+  {
+   "id": "0811-102nd-amendment-ncbc-2018",
+   "why": "Direct PYQ GS2 2022"
+  },
+  {
+   "id": "0824-brics-expansion-2023",
+   "why": "GS2 2026 and Prelims 2025 BRICS"
+  }
+ ]
+}

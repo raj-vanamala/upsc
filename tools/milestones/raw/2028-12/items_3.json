@@ -1,0 +1,923 @@
+[
+ {
+  "id": "1218-91st-amendment-2003",
+  "date": "2003-12-18",
+  "year": 2003,
+  "title": "91st Amendment: ministers capped at 15% and defection rules tightened",
+  "cat": "Polity",
+  "age": 25,
+  "label": "Silver (25 years)",
+  "bg": "Parliament passed the Constitution (91st Amendment) Bill in December 2003 (Lok Sabha 16 December, Rajya Sabha 18 December); the Act received assent on 1 January 2004. It limited Councils of Ministers to 15% of House strength, barred disqualified defectors from ministerial office, deleted the 'split' exception from the Tenth Schedule and added Article 361B.",
+  "facts": [
+   "Article 75(1A): Council of Ministers at most 15% of Lok Sabha strength; Article 164(1A): 15% of Assembly, minimum 12 ministers.",
+   "Articles 75(1B) and 164(1B) bar members disqualified under the Tenth Schedule from ministerial office until re-elected.",
+   "Tenth Schedule paragraph 3 (one-third split) deleted (from memory).",
+   "Article 361B disqualifies defectors from remunerative political posts.",
+   "Kihoto Hollohan (1992) had upheld the Tenth Schedule (from memory)."
+  ],
+  "present": "Speaker's delay in defection cases and calls for an independent tribunal continue.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Anti-defection law",
+    "Council of Ministers"
+   ],
+   "psir": [
+    "Indian Govt and Politics: parliament, party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Speaker vulnerability under anti-defection law",
+    "kind": "thematic",
+    "note": "Tenth Schedule"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Anti-defection law statements",
+    "kind": "thematic",
+    "note": "Provisions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "91st Amendment, 2003.",
+    "Ministers cap 15%.",
+    "Tenth Schedule: 52nd Amendment 1985."
+   ],
+   "traps": [
+    "52nd added Tenth Schedule; 91st tightened it.",
+    "Small states have minimum 12 ministers."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Stability versus legislator freedom.",
+    "Speaker's neutrality.",
+    "Executive size and cost."
+   ],
+   "way": [
+    "Move disqualification decisions to ECI or tribunal."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Ministers cap of 15% came via:",
+    "opts": [
+     "52nd",
+     "73rd",
+     "91st",
+     "101st"
+    ],
+    "ans": "C",
+    "exp": "91st Amendment."
+   },
+   {
+    "q": "Minimum ministers in a state:",
+    "opts": [
+     "7",
+     "10",
+     "12",
+     "15"
+    ],
+    "ans": "C",
+    "exp": "12."
+   }
+  ],
+  "angles": [
+   "Reforming anti-defection law."
+  ],
+  "examples": [
+   "Kihoto Hollohan 1992."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "91st Amendment",
+    "u": "https://en.wikipedia.org/wiki/Ninety-first_Amendment_of_the_Constitution_of_India"
+   },
+   {
+    "t": "PIB / Law Ministry note, Jan 2004",
+    "u": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=615"
+   }
+  ]
+ },
+ {
+  "id": "1219-rajiv-china-1988",
+  "date": "1988-12-19",
+  "year": 1988,
+  "title": "Rajiv Gandhi visits China: Joint Working Group on the boundary",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby (40 years)",
+  "bg": "Rajiv Gandhi visited China on 19-23 December 1988, the first Indian PM visit since Nehru in 1954. He met Deng Xiaoping; both agreed to a Joint Working Group on the boundary and to develop other ties while the border question was pursued.",
+  "facts": [
+   "Official visit 19 to 23 December 1988 at Premier Li Peng's invitation; met Deng Xiaoping; first by an Indian PM since Nehru in 1954.",
+   "Agreed a mechanism on the boundary question: a Joint Working Group (name from memory; Chinese MFA record speaks of a joint border commission at foreign-ministry level).",
+   "Decoupled progress in other relations from boundary resolution.",
+   "Led to the 1993 Agreement on Maintenance of Peace and Tranquillity along the LAC (from memory).",
+   "1996 CBM agreement and 2005 political parameters followed."
+  ],
+  "present": "After the 2020 Galwan clashes and the October 2024 patrolling arrangement, the 1988 'normalise first' logic is again tested in India-China ties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-China relations",
+    "Border management"
+   ],
+   "psir": [
+    "India's Foreign Policy: China"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Borders with China and Pakistan: conflicting issues and security challenges",
+    "kind": "thematic",
+    "note": "LAC dispute"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Defence and foreign policy options on China border situation",
+    "kind": "thematic",
+    "note": "Border mechanisms"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "BRI's effect on India-China relations",
+    "kind": "thematic",
+    "note": "Bilateral frame"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Rajiv Gandhi's visit: December 1988.",
+    "1993 LAC peace agreement under Narasimha Rao.",
+    "Panchsheel: 1954."
+   ],
+   "traps": [
+    "The JWG predates the 2005 political parameters.",
+    "1988 visit did not settle the boundary; it created a process."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Incremental normalisation versus boundary-first.",
+    "Trust deficit after 2020.",
+    "Economic dependence and strategic competition."
+   ],
+   "way": [
+    "Use WMCC and Special Representatives talks to institutionalise de-escalation.",
+    "Reduce critical dependencies while keeping dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first Indian PM visit to China after 1954 was by:",
+    "opts": [
+     "Indira Gandhi",
+     "Rajiv Gandhi",
+     "Narasimha Rao",
+     "Vajpayee"
+    ],
+    "ans": "B",
+    "exp": "December 1988."
+   },
+   {
+    "q": "The 1988 visit agreed to form a:",
+    "opts": [
+     "Joint Working Group",
+     "Free trade area",
+     "Defence pact",
+     "Water treaty"
+    ],
+    "ans": "A",
+    "exp": "JWG on boundary."
+   }
+  ],
+  "angles": [
+   "Evaluate the 1988 'normalisation' approach to India-China relations."
+  ],
+  "examples": [
+   "1993 and 1996 agreements.",
+   "Oct 2024 Depsang-Demchok arrangement."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "India-China relations",
+    "u": "https://en.wikipedia.org/wiki/China%E2%80%93India_relations"
+   },
+   {
+    "t": "Deseret News report Dec 1988",
+    "u": "https://www.deseret.com/1988/12/21/18788502/chinese-indian-leaders-restoring-friendly-ties-despite-border-dispute/"
+   }
+  ]
+ },
+ {
+  "id": "1219-indira-expulsion-1978",
+  "date": "1978-12-19",
+  "year": 1978,
+  "title": "Lok Sabha expels Indira Gandhi for breach of privilege",
+  "cat": "Polity",
+  "age": 50,
+  "label": "Golden (50 years)",
+  "bg": "On 19 December 1978 the Lok Sabha, on a motion moved by PM Morarji Desai, held Indira Gandhi (with R.K. Dhawan and D. Sen) guilty of breach of privilege and contempt, expelling her and sending her to Tihar Jail for the remainder of the session. The 7th Lok Sabha revoked the decision on 7 May 1981.",
+  "facts": [
+   "Resolution adopted 19 December 1978 (one outlet gives 14 December; most sources and Parliament records support 19th).",
+   "She was held guilty of breach of privilege and contempt along with R.K. Dhawan and D. Sen.",
+   "Expulsion and jail lasted for the remainder of the parliamentary session.",
+   "The 7th Lok Sabha revoked the decision on 7 May 1981 after she returned to power.",
+   "In February 2026 an MP cited the 1978 precedent while moving a substantive motion against Rahul Gandhi."
+  ],
+  "present": "The precedent is invoked in current disputes over disqualification, expulsion and the scope of privileges under Article 105.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Parliamentary privileges",
+    "Article 105",
+    "Expulsion of members"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Parliament"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Powers, privileges and immunities of Parliament and members under Article 105",
+    "kind": "thematic",
+    "note": "Privilege law and its codification"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 105: powers, privileges and immunities of Parliament and members.",
+    "Privileges are largely uncodified; Houses punish breach and contempt.",
+    "Expulsion can be revoked by a later House."
+   ],
+   "traps": [
+    "Expulsion (House's privilege power) differs from disqualification under the Tenth Schedule or Article 102.",
+    "A later Lok Sabha can rescind a resolution of an earlier one (done 1981)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Privilege power versus fundamental rights and natural justice.",
+    "Political vendetta versus institutional accountability.",
+    "Absence of codified privileges."
+   ],
+   "way": [
+    "Codify privileges.",
+    "Provide an independent review of punitive actions by the House."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Indira Gandhi was expelled from the Lok Sabha in December 1978 on a charge of:",
+    "opts": [
+     "Anti-defection",
+     "Breach of privilege and contempt",
+     "Corruption conviction",
+     "Absence from sittings"
+    ],
+    "ans": "B",
+    "exp": "Privilege and contempt motion moved by Morarji Desai."
+   },
+   {
+    "q": "The expulsion was revoked in:",
+    "opts": [
+     "1979",
+     "1980",
+     "1981",
+     "1984"
+    ],
+    "ans": "C",
+    "exp": "7 May 1981 by the 7th Lok Sabha."
+   }
+  ],
+  "angles": [
+   "Should parliamentary privileges be codified?",
+   "Expulsion powers of the House: limits and safeguards."
+  ],
+  "examples": [
+   "Raja Ram Pal case (2007) on expulsion of MPs (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Lok Sabha debates Dec 1978 (eparlib)",
+    "u": "https://eparlib.sansad.in/bitstream/123456789/2295/1/lsd_06_06_23-12-1978.pdf"
+   },
+   {
+    "t": "IANS on 1978 precedent",
+    "u": "https://ianslive.in/nishikant-dubey-invokes-1978-indira-gandhi-expulsion-as-he-targets-rahul-gandhi-with-substantive-motion--20260214083843"
+   }
+  ]
+ },
+ {
+  "id": "1220-mandal-1978",
+  "date": "1978-12-20",
+  "year": 1978,
+  "title": "Mandal Commission announced",
+  "cat": "Society",
+  "age": 50,
+  "label": "Golden (50 years)",
+  "bg": "PM Morarji Desai announced the Second Backward Classes Commission in Parliament in December 1978; it was formally appointed on 1 January 1979 under B.P. Mandal. Its 1980 report proposed 27% OBC reservation, implemented in 1990 and upheld in Indra Sawhney (1992).",
+  "facts": [
+   "PM Morarji Desai announced the commission on 20 December 1978; some sources date the formal appointment to 1 January 1979 under Article 340. Chair: B.P. Mandal.",
+   "Report submitted 31 December 1980 to President N. Sanjiva Reddy.",
+   "It listed 3,743 castes and communities and estimated about 52% of the population (excluding SC/ST) as backward.",
+   "Recommended 27% reservation for OBCs in jobs and education.",
+   "VP Singh government announced implementation on 7 August 1990 (from memory); Indra Sawhney (16 November 1992) upheld 27%, set the 50% ceiling and creamy layer (from memory)."
+  ],
+  "present": "OBC sub-categorisation (Rohini Commission), caste census in Census 2027 and the 50% ceiling remain central to reservation politics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Reservation and social justice",
+    "Backward classes commissions"
+   ],
+   "psir": [
+    "Indian Govt and Politics: caste and politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Women as a class not a backward class: reservation reasoning",
+    "kind": "thematic",
+    "note": "Backward class concept"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "National Commission for Backward Classes among bodies",
+    "kind": "thematic",
+    "note": "Statutory commissions"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Land reforms and constitutional amendments",
+    "kind": "thematic",
+    "note": "Social justice amendments"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kalelkar Commission 1953; Mandal 1979.",
+    "Indra Sawhney: 50% ceiling, creamy layer.",
+    "103rd Amendment (2019): 10% EWS."
+   ],
+   "traps": [
+    "Mandal recommended 27% for OBC; total with SC/ST stays below 50%.",
+    "Indra Sawhney barred reservation in promotions; 77th Amendment later allowed for SC/ST."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Social versus economic criteria.",
+    "Creamy layer and sub-categorisation.",
+    "Politics of caste mobilisation."
+   ],
+   "way": [
+    "Use caste census data for evidence-based sub-categorisation.",
+    "Improve access to education to reduce reliance on quotas."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mandal Commission recommended OBC reservation of:",
+    "opts": [
+     "15%",
+     "22.5%",
+     "27%",
+     "50%"
+    ],
+    "ans": "C",
+    "exp": "27%."
+   },
+   {
+    "q": "Creamy layer was introduced by:",
+    "opts": [
+     "Kalelkar report",
+     "Indra Sawhney case",
+     "Mandal report",
+     "42nd Amendment"
+    ],
+    "ans": "B",
+    "exp": "Supreme Court, 1992."
+   }
+  ],
+  "angles": [
+   "Assess Mandal's impact on Indian politics."
+  ],
+  "examples": [
+   "Rohini Commission on OBC sub-categorisation.",
+   "Janhit Abhiyan (2022) upheld EWS quota."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "Second Backward Classes Commission (Mandal)",
+    "body": "1979-80; 3,743 castes identified; 27% OBC quota; implemented 1990; Indra Sawhney 1992.",
+    "src": "https://en.wikipedia.org/wiki/Mandal_Commission"
+   }
+  ],
+  "src": [
+   {
+    "t": "Mandal Commission",
+    "u": "https://en.wikipedia.org/wiki/Mandal_Commission"
+   },
+   {
+    "t": "Business Standard: Mandal Commission decoded",
+    "u": "https://www.business-standard.com/india-news/the-mandal-commission-decoded-how-obc-reservation-came-intoeffect-123102000445_1.html"
+   }
+  ]
+ },
+ {
+  "id": "1220-vienna-narcotics-1988",
+  "date": "1988-12-20",
+  "year": 1988,
+  "title": "Vienna Convention against Illicit Traffic in Narcotic Drugs",
+  "cat": "Security",
+  "age": 40,
+  "label": "Ruby (40 years)",
+  "bg": "The UN Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances was concluded at Vienna on 20 December 1988 and entered into force on 11 November 1990. It criminalised trafficking, money laundering and precursor diversion; India ratified in 1990.",
+  "facts": [
+   "Concluded in Vienna on 20 December 1988.",
+   "Entered into force 11 November 1990.",
+   "Covers trafficking, money laundering, precursor chemicals and extradition.",
+   "India's NDPS Act is from 1985 and the NCB was set up in 1986 (from memory).",
+   "The 1988 NDPS amendment added a mandatory death penalty for repeat offences in specified cases, later read down by the Supreme Court (from memory)."
+  ],
+  "present": "Narco-terror, Golden Crescent and Golden Triangle routes and the drone-borne drug trade in Punjab keep this regime relevant.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS4",
+    "GS2"
+   ],
+   "micro": [
+    "Organised crime and drug trafficking",
+    "Money laundering"
+   ],
+   "psir": [
+    "International Politics: transnational crime"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Narco-terrorism as a threat; measures",
+    "kind": "direct",
+    "note": "Drug-terror nexus"
+   },
+   {
+    "y": 2018,
+    "paper": "GS3",
+    "theme": "Illicit opium-growing neighbours and security linkage",
+    "kind": "direct",
+    "note": "Golden Crescent and Triangle"
+   },
+   {
+    "y": 2019,
+    "paper": "GS4",
+    "theme": "Narcotics menace case study in frontier district",
+    "kind": "thematic",
+    "note": "Ethical dilemma"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NDPS Act 1985; NCB 1986.",
+    "26 June: International Day against Drug Abuse.",
+    "Golden Crescent: Afghanistan, Pakistan, Iran."
+   ],
+   "traps": [
+    "NDPS Act predates the Vienna Convention.",
+    "Golden Triangle is Myanmar-Laos-Thailand."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Supply versus demand reduction.",
+    "Financing of terror.",
+    "Federal policing coordination."
+   ],
+   "way": [
+    "Strengthen NCB-state coordination and border tech.",
+    "Expand de-addiction and community programmes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Narcotics Control Bureau was set up in:",
+    "opts": [
+     "1985",
+     "1986",
+     "1988",
+     "1990"
+    ],
+    "ans": "B",
+    "exp": "March 1986."
+   },
+   {
+    "q": "Golden Crescent includes:",
+    "opts": [
+     "Myanmar",
+     "Laos",
+     "Afghanistan",
+     "Vietnam"
+    ],
+    "ans": "C",
+    "exp": "Afghanistan, Iran, Pakistan."
+   }
+  ],
+  "angles": [
+   "Narco-terrorism and India's response."
+  ],
+  "examples": [
+   "Punjab drone drug drops.",
+   "Nasha Mukt Bharat Abhiyan (2020)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNODC conventions",
+    "u": "https://www.unodc.org/unodc/en/treaties/illicit-trafficking.html"
+   },
+   {
+    "t": "UN Treaty Collection, Ch. VI-19",
+    "u": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-19.en.pdf"
+   }
+  ]
+ },
+ {
+  "id": "1221-apollo8-1968",
+  "date": "1968-12-21",
+  "year": 1968,
+  "title": "Apollo 8: first humans orbit the Moon",
+  "cat": "S&T",
+  "age": 60,
+  "label": "Diamond (60 years)",
+  "bg": "Apollo 8 launched on 21 December 1968 on a Saturn V, carrying Borman, Lovell and Anders. It entered lunar orbit on 24 December, completed ten orbits, produced the 'Earthrise' photograph and splashed down on 27 December.",
+  "facts": [
+   "Launched 21 December 1968 from Kennedy Space Center.",
+   "First crewed Saturn V launch and first humans to leave Earth orbit.",
+   "Ten lunar orbits; Christmas Eve broadcast on 24 December.",
+   "Splashdown in the Pacific on 27 December 1968.",
+   "Apollo 11 landed on the Moon on 20 July 1969."
+  ],
+  "present": "Renewed lunar race: Artemis, Chandrayaan-3 (2023) and the planned Indian crewed lunar goal by 2040 echo Apollo.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Space technology",
+    "Indian space programme"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "India's third moon mission and countries that achieved soft landing",
+    "kind": "thematic",
+    "note": "Lunar missions"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "India's plan for a space station",
+    "kind": "thematic",
+    "note": "Human spaceflight"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Axiom-4, SpaDeX, Gaganyaan",
+    "kind": "thematic",
+    "note": "Crewed space programmes"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Apollo 8: first crewed lunar orbit.",
+    "Apollo 11: first landing.",
+    "Chandrayaan-3 landed near the south pole on 23 August 2023."
+   ],
+   "traps": [
+    "Apollo 8 orbited but did not land.",
+    "Earthrise was taken by Anders."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Space race and soft power.",
+    "Dual-use technologies.",
+    "Cost versus scientific returns."
+   ],
+   "way": [
+    "Build public-private launch capacity.",
+    "Join Artemis Accords-style cooperation selectively."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "First crewed mission to orbit the Moon:",
+    "opts": [
+     "Apollo 8",
+     "Apollo 10",
+     "Apollo 11",
+     "Gemini 7"
+    ],
+    "ans": "A",
+    "exp": "December 1968."
+   },
+   {
+    "q": "Apollo 11 landed in:",
+    "opts": [
+     "1968",
+     "1969",
+     "1970",
+     "1972"
+    ],
+    "ans": "B",
+    "exp": "July 1969."
+   }
+  ],
+  "angles": [
+   "Lessons from Apollo for India's human spaceflight."
+  ],
+  "examples": [
+   "Gaganyaan programme.",
+   "Chandrayaan-3."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NASA Apollo 8",
+    "u": "https://www.nasa.gov/mission/apollo-8/"
+   }
+  ]
+ },
+ {
+  "id": "1228-calcutta-congress-1928",
+  "date": "1928-12-28",
+  "year": 1928,
+  "title": "Calcutta Congress: one-year ultimatum on the Nehru Report",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "At the Calcutta session (late December 1928, president Motilal Nehru) Gandhi's resolution gave the British until 31 December 1929 to accept dominion status per the Nehru Report, failing which civil disobedience for independence. Jawaharlal Nehru and Bose pressed for immediate independence.",
+  "facts": [
+   "Calcutta session was presided over by Motilal Nehru, author of the Nehru Report (August 1928).",
+   "Gandhi moved a compromise resolution (Subjects Committee, 28 December per Gandhi chronology); the wait was cut from two years to one.",
+   "Resolution: Congress would adopt the Nehru constitution if Parliament accepted it in its entirety by 31 December 1929, else launch non-violent non-cooperation.",
+   "Jinnah's amendments were rejected at the All Parties Convention in Calcutta and his Fourteen Points followed in March 1929 (from memory).",
+   "Lahore session passed the Purna Swaraj resolution on 31 December 1929; sources conflict on one-year versus two-year wording."
+  ],
+  "present": "Centenary reflection on constitution-making roots, minority safeguards and fundamental rights debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Nehru Report",
+    "Simon Commission and Congress response"
+   ],
+   "psir": [
+    "Indian Govt and Politics: constitution-making"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Why Indians agitated against Simon Commission",
+    "kind": "thematic",
+    "note": "Background"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "Simon Commission recommendations",
+    "kind": "thematic",
+    "note": "Constitutional background"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Importance of Lahore Session 1929",
+    "kind": "thematic",
+    "note": "Follow-up of the Calcutta deadline"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nehru Report 1928: Motilal Nehru.",
+    "Calcutta 1928 presided by Motilal.",
+    "Lahore 1929 presided by Jawaharlal."
+   ],
+   "traps": [
+    "Nehru Report rejected separate electorates.",
+    "Purna Swaraj was Lahore 1929, not Calcutta."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Dominion versus complete independence.",
+    "Communal question.",
+    "Moderate-radical tension."
+   ],
+   "way": [
+    "Study early constitutional drafts for Constituent Assembly links."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Nehru Report recommended:",
+    "opts": [
+     "Separate electorates",
+     "Dominion status",
+     "Dyarchy",
+     "Communal Award"
+    ],
+    "ans": "B",
+    "exp": "Dominion status."
+   },
+   {
+    "q": "Jinnah's Fourteen Points were in:",
+    "opts": [
+     "1927",
+     "1929",
+     "1931",
+     "1935"
+    ],
+    "ans": "B",
+    "exp": "March 1929."
+   }
+  ],
+  "angles": [
+   "Role of the Nehru Report in India's constitutional evolution."
+  ],
+  "examples": [
+   "Fundamental rights in Nehru Report prefigure Part III."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nehru Report",
+    "u": "https://en.wikipedia.org/wiki/Nehru_Report"
+   },
+   {
+    "t": "Gandhi Heritage Portal chronology",
+    "u": "https://gandhiheritageportal.org/eventcontentdetail/MzE=/NzQyOA=="
+   }
+  ]
+ },
+ {
+  "id": "1229-src-1953",
+  "date": "1953-12-29",
+  "year": 1953,
+  "title": "States Reorganisation Commission appointed",
+  "cat": "Polity",
+  "age": 75,
+  "label": "75 years",
+  "bg": "The Fazl Ali commission, with H.N. Kunzru and K.M. Panikkar, was appointed on 29 December 1953 after Andhra State (October 1953). Its 1955 report led to the States Reorganisation Act 1956 and the 7th Amendment, creating 14 States and 6 UTs.",
+  "facts": [
+   "Nehru announced the commission in Parliament on 22 December 1953; Home Ministry resolution dated 29 December 1953; members Fazl Ali (chair), H.N. Kunzru, K.M. Panikkar.",
+   "Report submitted 30 September 1955.",
+   "Accepted language with other factors, rejected one-language-one-state.",
+   "States Reorganisation Act 1956 (Act 37 of 1956, enacted 31 August 1956) effective 1 November 1956; 7th Amendment ended Part A-D classification.",
+   "Telangana became the 29th State on 2 June 2014."
+  ],
+  "present": "Demands for smaller states and J&K reorganisation (2019) revive Article 3 debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Reorganisation of States",
+    "Article 3"
+   ],
+   "psir": [
+    "Indian Govt and Politics: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Linguistic states and Indian unity",
+    "kind": "direct",
+    "note": "SRC outcome"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation by pressure from below",
+    "kind": "direct",
+    "note": "Andhra agitation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "SRC chair: Fazl Ali.",
+    "Act effective 1 Nov 1956.",
+    "7th Amendment 1956."
+   ],
+   "traps": [
+    "SRC appointed 1953, reported 1955, Act 1956.",
+    "Andhra 1953 preceded SRC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Linguistic identity and unity.",
+    "Administrative viability.",
+    "Pressure politics."
+   ],
+   "way": [
+    "Apply objective criteria for new states."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "SRC was headed by:",
+    "opts": [
+     "Fazl Ali",
+     "K.M. Panikkar",
+     "H.N. Kunzru",
+     "Patel"
+    ],
+    "ans": "A",
+    "exp": "Fazl Ali."
+   },
+   {
+    "q": "SRA came into effect:",
+    "opts": [
+     "1950",
+     "1953",
+     "1956",
+     "1960"
+    ],
+    "ans": "C",
+    "exp": "1 Nov 1956."
+   }
+  ],
+  "angles": [
+   "Linguistic reorganisation and national unity."
+  ],
+  "examples": [
+   "Andhra 1953; Telangana 2014."
+  ],
+  "data": [
+   {
+    "type": "commission",
+    "title": "States Reorganisation Commission",
+    "body": "1953-55; recommended 16 states and 3 centrally administered areas; Act 1956 created 14 states and 6 UTs.",
+    "src": "https://en.wikipedia.org/wiki/States_Reorganisation_Commission"
+   }
+  ],
+  "src": [
+   {
+    "t": "SRC",
+    "u": "https://en.wikipedia.org/wiki/States_Reorganisation_Commission"
+   },
+   {
+    "t": "Wikipedia: States Reorganisation Commission",
+    "u": "https://en.wikipedia.org/wiki/States_Reorganisation_Commission"
+   }
+  ]
+ }
+]

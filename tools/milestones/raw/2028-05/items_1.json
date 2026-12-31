@@ -1,0 +1,933 @@
+[
+ {
+  "id": "0526-hockey-amsterdam-1928",
+  "date": "1928-05-26",
+  "year": 1928,
+  "title": "India wins first Olympic hockey gold at Amsterdam",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary (100 years)",
+  "bg": "India, playing its first Olympic hockey tournament, beat the Netherlands 3-0 in the final on 26 May 1928 without conceding a goal in the competition. The win began a run of Olympic golds and made hockey the symbol of Indian sport under colonial rule.",
+  "facts": [
+   "Final: India 3, Netherlands 0 on 26 May 1928 at the Olympic Stadium, Amsterdam (Wikipedia and Olympedia).",
+   "India won all four matches, scoring 26 and conceding no goal in the tournament (Wikipedia).",
+   "Dhyan Chand was top scorer: 14 goals per Olympics.com, 15 per Wikipedia (sources differ); he scored 2 in the final (15th and 36th minutes).",
+   "Wikipedia lists Jaipal Singh as captain; Olympics.com reports he left the squad after the Denmark match and Broome Pinniger managed the final games.",
+   "George Marthins scored India's third goal in the final; India then won gold in 1932, 1936, 1948, 1952 and 1956."
+  ],
+  "present": "The centenary revives debate on sports governance, colonial-era identity and Olympic preparedness. Jaipal Singh later became an Adivasi leader and Constituent Assembly member, linking sport to tribal politics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Sports and national identity in colonial India",
+    "Tribal leadership: Jaipal Munda"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "Cash incentives to Olympic athletes and governance of sports",
+    "kind": "thematic",
+    "note": "Sports policy and state support, not the 1928 event"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "India's first Olympic hockey gold: Amsterdam 1928, beating the Netherlands 3-0.",
+    "Dhyan Chand was the top scorer of the 1928 tournament (14 or 15 goals; sources differ).",
+    "Jaipal Singh Munda later sat in the Constituent Assembly."
+   ],
+   "traps": [
+    "Dhyan Chand played in the 1928, 1932 and 1936 golds only; India's 1948, 1952 and 1956 golds came without him.",
+    "The 1928 gold was won by 'British India', not independent India; independence came in 1947."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Colonial sport: hockey as a rare field where Indians beat the colonial standard.",
+    "Tribal and regional representation in elite sport (Jaipal Singh as captain-figure).",
+    "Decline after 1980 and revival (bronze 2020 and 2024): infrastructure, astroturf, professional leagues."
+   ],
+   "way": [
+    "Treat sport as soft power and talent pipeline: grassroots academies, scientific coaching.",
+    "Use Khelo India and TOPS to sustain athletes beyond one cycle."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India's first Olympic gold in hockey was won at which Games?",
+    "opts": [
+     "Los Angeles 1932",
+     "Amsterdam 1928",
+     "Berlin 1936",
+     "London 1948"
+    ],
+    "ans": "B",
+    "exp": "Amsterdam 1928 was India's first Olympic hockey gold; final 3-0 vs the Netherlands."
+   },
+   {
+    "q": "Which Indian hockey player was top scorer at the 1928 Olympics?",
+    "opts": [
+     "Dhyan Chand",
+     "Roop Singh",
+     "Jaipal Singh",
+     "Leslie Hammond"
+    ],
+    "ans": "A",
+    "exp": "Dhyan Chand was the tournament's top scorer."
+   }
+  ],
+  "angles": [
+   "Sport as an instrument of national identity: evaluate with reference to India's Olympic journey (Essay)."
+  ],
+  "examples": [
+   "Six consecutive Olympic golds 1928-1956.",
+   "Khelo India and TOPS as present support schemes."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Olympedia: 1928 hockey final",
+    "u": "https://www.olympedia.org/results/35521"
+   },
+   {
+    "t": "Olympics.com: 1928 hockey gold",
+    "u": "https://olympics.com/en/featured-news/india-hockey-team-won-first-olympic-games-gold-medal-1928-amsterdam"
+   },
+   {
+    "t": "Wikipedia: Field hockey at the 1928 Summer Olympics",
+    "u": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1928_Summer_Olympics"
+   }
+  ]
+ },
+ {
+  "id": "0511-pokhran-ii-1998",
+  "date": "1998-05-11",
+  "year": 1998,
+  "title": "Pokhran-II nuclear tests (Operation Shakti)",
+  "cat": "Security",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "India conducted three nuclear tests on 11 May 1998 and two more on 13 May at Pokhran, declaring itself a nuclear weapon state under Prime Minister Vajpayee. The tests ended a long period of nuclear ambiguity that followed Pokhran-I (1974) and drew sanctions and a UN Security Council rebuke.",
+  "facts": [
+   "Five tests, 11 May (three) and 13 May 1998 (two sub-kiloton), Pokhran range, Rajasthan, named Shakti-I to Shakti-V (Wikipedia).",
+   "11 May is National Technology Day, declared to commemorate the first test (year of declaration not confirmed; 1999 from memory).",
+   "UN Security Council Resolution 1172 (6 June 1998) condemned both India's and Pakistan's tests.",
+   "India observed a temporary moratorium on further testing; the CCS review of 4 January 2003 reaffirmed credible minimum deterrence and no first use (PIB).",
+   "Pokhran-I (Smiling Buddha) was on 18 May 1974 (from memory)."
+  ],
+  "present": "India remains outside the NPT and CTBT, and NSG membership has not come. Debate on no-first-use and strategic stability in South Asia continues; the 30th anniversary follows the 2025 India-Pakistan crisis (from memory).",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Nuclear doctrine and non-proliferation",
+    "India's foreign policy: nuclear diplomacy"
+   ],
+   "psir": [
+    "India's Foreign Policy",
+    "IR: Nuclear proliferation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation of nuclear weapons after the Cold War",
+    "kind": "thematic",
+    "note": "NPT/CTBT regime context"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT failed to achieve global nuclear disarmament",
+    "kind": "thematic",
+    "note": "Deficiencies of NPT"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Need to change India's no first use policy",
+    "kind": "direct",
+    "note": "Doctrine born from 1998 tests"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Efficacy of India's no first use policy",
+    "kind": "direct",
+    "note": "Same doctrine"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Reasons for India's refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Post-1998 posture"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's persistent refusal to sign NPT despite being a de facto nuclear power",
+    "kind": "thematic",
+    "note": "Same"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Consequences of membership of the Nuclear Suppliers Group",
+    "kind": "thematic",
+    "note": "Export-control regime India seeks to join"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Pokhran-II: 11 and 13 May 1998; PM Vajpayee.",
+    "National Technology Day: 11 May.",
+    "India is not party to NPT or CTBT."
+   ],
+   "traps": [
+    "Pokhran-I (1974) was termed a 'peaceful nuclear explosion'; Pokhran-II was declared weaponisation.",
+    "NSG was formed in response to the 1974 test (from memory); India got an NSG waiver in 2008 (from memory) but is not a member."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic: credible minimum deterrence and NFU, tested against two nuclear-armed neighbours.",
+    "Economic and diplomatic costs: sanctions then the 2005-08 India-US civil nuclear opening.",
+    "Normative: India as responsible nuclear state outside NPT."
+   ],
+   "way": [
+    "Reaffirm NFU and civilian control while building export-control credentials.",
+    "Pursue NSG membership and risk-reduction talks with Pakistan and China."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which statement about Pokhran-II is correct?",
+    "opts": [
+     "Conducted in 1974",
+     "Five tests were carried out in May 1998",
+     "Led to India joining the NPT",
+     "It is observed as National Science Day"
+    ],
+    "ans": "B",
+    "exp": "Five tests, 11-13 May 1998; observed as National Technology Day."
+   },
+   {
+    "q": "UNSC Resolution 1172 (1998) dealt with:",
+    "opts": [
+     "Condemnation of India and Pakistan nuclear tests",
+     "Admission of India to NSG",
+     "Sanctions on Iran",
+     "Kashmir plebiscite"
+    ],
+    "ans": "A",
+    "exp": "It condemned tests by both countries."
+   }
+  ],
+  "angles": [
+   "Pokhran-II turned India from nuclear ambiguity to declared deterrence: assess costs and gains after 30 years (PSIR2)."
+  ],
+  "examples": [
+   "India-US civil nuclear agreement (123 Agreement, 2008).",
+   "India's NFU and credible minimum deterrence."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Nuclear doctrine, CCS 4 Jan 2003",
+    "body": "PIB release of 4 Jan 2003: CCS reviewed operationalisation of the doctrine; core elements are a credible minimum deterrent and a no-first-use posture (retaliation for attack on Indian territory or forces anywhere). A caveat on chemical/biological attack is reported in a secondary academic source, not seen in the PIB excerpt.",
+    "src": "https://archive.pib.gov.in/release02/lyr2003/rjan2003/04012003/r040120033.html"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: Pokhran-II",
+    "u": "https://en.wikipedia.org/wiki/Pokhran-II"
+   },
+   {
+    "t": "MEA",
+    "u": "https://www.mea.gov.in"
+   },
+   {
+    "t": "PIB: CCS meeting 4 Jan 2003",
+    "u": "https://archive.pib.gov.in/release02/lyr2003/rjan2003/04012003/r040120033.html"
+   }
+  ]
+ },
+ {
+  "id": "0528-chagai-1998",
+  "date": "1998-05-28",
+  "year": 1998,
+  "title": "Pakistan's Chagai nuclear tests",
+  "cat": "Security",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "Within seventeen days of Pokhran-II, Pakistan conducted its own nuclear tests in Chagai district, Balochistan, on 28 May 1998 and a follow-up on 30 May, creating a declared two-state nuclear dyad in South Asia.",
+  "facts": [
+   "Chagai-I: 28 May 1998 at Ras Koh Hills, Chagai District, Balochistan.",
+   "Chagai-II followed on 30 May 1998 (Wikipedia); Chagai-I at 15:15 PKT.",
+   "28 May is Youm-e-Takbir, a national holiday (also National Science Day); PM Nawaz Sharif authorised the tests.",
+   "US, Japan, Australia, Sweden, Canada and the IMF imposed economic sanctions.",
+   "UNSC Resolution 1172 condemned both Indian and Pakistani tests."
+  ],
+  "present": "The India-Pakistan strategic balance, including the 2019 and 2025 crises (from memory), still operates under a nuclear shadow. Lahore Declaration (Feb 1999) and Kargil (1999) followed the tests (from memory).",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Pakistan relations",
+    "Nuclear deterrence in South Asia"
+   ],
+   "psir": [
+    "IR: Deterrence",
+    "India's Foreign Policy: neighbours"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India's no first use policy and regional developments",
+    "kind": "thematic",
+    "note": "Pakistan's first-use posture is the strategic backdrop"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chagai tests: 28 and 30 May 1998.",
+    "Youm-e-Takbir: 28 May.",
+    "UNSC 1172 covered both India and Pakistan."
+   ],
+   "traps": [
+    "Pakistan tested after India, not before.",
+    "UNSC 1172 condemned the tests and urged restraint (from memory: it was not a sanctions resolution); sanctions came from individual states and the IMF."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Deterrence stability vs stability-instability paradox.",
+    "Pakistan's full-spectrum deterrence and tactical nuclear weapons.",
+    "Regional arms race and CBMs."
+   ],
+   "way": [
+    "Strengthen CBMs such as notification of missile tests and Lahore Declaration commitments.",
+    "Keep NFU and dialogue channels open."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Pakistan conducted its nuclear tests in which district?",
+    "opts": [
+     "Chagai",
+     "Khuzdar",
+     "Gwadar",
+     "Quetta"
+    ],
+    "ans": "A",
+    "exp": "Chagai district, Balochistan."
+   },
+   {
+    "q": "Youm-e-Takbir commemorates:",
+    "opts": [
+     "Pakistan's nuclear tests of 28 May 1998",
+     "Independence Day",
+     "Kashmir Solidarity",
+     "Lahore Resolution"
+    ],
+    "ans": "A",
+    "exp": "28 May 1998 tests."
+   }
+  ],
+  "angles": [
+   "Nuclear dyads: is South Asia more stable after 1998? (PSIR2)"
+  ],
+  "examples": [
+   "Kargil 1999 as limited war under nuclear shadow."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Chagai-I",
+    "u": "https://en.wikipedia.org/wiki/Chagai-I"
+   }
+  ]
+ },
+ {
+  "id": "0514-israel-1948",
+  "date": "1948-05-14",
+  "year": 1948,
+  "title": "Declaration of the State of Israel",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 14 May 1948, hours before the British Mandate expired, Israel declared independence; Arab states invaded the next day. The war redrew Palestine's map and began the refugee question that still shapes West Asian politics and India's balancing diplomacy.",
+  "facts": [
+   "Declaration of independence: 14 May 1948, read by Ben-Gurion at 16:00 in Tel Aviv, with effect from midnight as the Mandate ended (Wikipedia).",
+   "UNGA Resolution 181 (29 November 1947) proposed Arab and Jewish states with an international Jerusalem; vote 33-13-10.",
+   "Egypt, Transjordan, Syria and Iraq entered on 15 May 1948 (Wikipedia).",
+   "About 750,000 Arabs fled or were expelled (the Nakba); figure from memory.",
+   "India voted against partition in 1947, recognised Israel in 1950 and opened full ties in 1992 (all from memory); it recognised Palestine on 18 November 1988 (Wikipedia)."
+  ],
+  "present": "In September 2025 Canada, France and the UK recognised Palestine, the first G7 recognitions; Wikipedia counts 157 of 193 UN members recognising Palestine. India balances Israel ties with support for a two-state solution (from memory). Post-2025 Gaza developments not rechecked.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "West Asia: Israel-Palestine",
+    "India's West Asia policy"
+   ],
+   "psir": [
+    "India's Foreign Policy: West Asia",
+    "IR: Self-determination"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "India-Israel relations have acquired depth and diversity",
+    "kind": "thematic",
+    "note": "India's de-hyphenation approach"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israeli ties and India's stand on Palestinian statehood",
+    "kind": "direct",
+    "note": "1948 origins of Palestine question"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "I2U2 grouping and India's position",
+    "kind": "thematic",
+    "note": "Minilateral involving Israel"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Israel declared: 14 May 1948.",
+    "Partition plan: UNGA 181 of 1947.",
+    "India-Israel full diplomatic relations: 1992."
+   ],
+   "traps": [
+    "UNGA 181 was a recommendation, not a binding Security Council decision.",
+    "India recognised Israel in 1950 but opened an embassy only in 1992."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal: partition, self-determination and refugee rights.",
+    "India's policy: de-hyphenation vs historical Palestine support.",
+    "Great-power and Abraham Accords alignments."
+   ],
+   "way": [
+    "Support negotiated two-state outcome and humanitarian access.",
+    "Use India's balanced ties with Israel, Gulf and Iran for a mediation role."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India established full diplomatic relations with Israel in:",
+    "opts": [
+     "1950",
+     "1962",
+     "1992",
+     "2003"
+    ],
+    "ans": "C",
+    "exp": "Full ties in 1992; recognition came in 1950."
+   },
+   {
+    "q": "UNGA Resolution 181 (1947) proposed:",
+    "opts": [
+     "Partition of Palestine",
+     "Admission of Israel",
+     "Palestinian statehood only",
+     "A federal Palestine"
+    ],
+    "ans": "A",
+    "exp": "Partition with international Jerusalem."
+   }
+  ],
+  "angles": [
+   "Israel-Palestine: assess India's evolving policy since 1948 (PSIR2)."
+  ],
+  "examples": [
+   "India's I2U2 and IMEC links to Israel."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 1948 Arab-Israeli War",
+    "u": "https://en.wikipedia.org/wiki/1948_Arab%E2%80%93Israeli_War"
+   },
+   {
+    "t": "Wikipedia: Israeli Declaration of Independence",
+    "u": "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence"
+   },
+   {
+    "t": "Wikipedia: International recognition of Palestine",
+    "u": "https://en.wikipedia.org/wiki/International_recognition_of_Palestine"
+   }
+  ]
+ },
+ {
+  "id": "0529-everest-1953",
+  "date": "1953-05-29",
+  "year": 1953,
+  "title": "First ascent of Mount Everest",
+  "cat": "S&T",
+  "age": 75,
+  "label": "75th anniversary (Platinum)",
+  "bg": "Edmund Hillary and Tenzing Norgay reached the summit of Everest at 11:30 am on 29 May 1953 on the British expedition led by John Hunt. The achievement linked Himalayan geography, Sherpa culture and later debates on mountain tourism and ecology.",
+  "facts": [
+   "Summit: 29 May 1953, 11:30 am, Hillary and Tenzing Norgay; leader Colonel John Hunt.",
+   "Bourdillon and Evans had reached the South Summit on 26 May but turned back.",
+   "News reached London on 2 June 1953, the day of Queen Elizabeth II's coronation.",
+   "On 22 June 1953 India announced a new gold gallantry medal modelled on the George Medal; Hunt, Hillary and Tenzing were first recipients (Wikipedia).",
+   "Tenzing's 1955 autobiography Man of Everest (ghost-written) revealed Hillary reached the summit first."
+  ],
+  "present": "Everest now faces overcrowding, glacier melt and waste. The 75th anniversary connects to Himalayan fragility, carrying capacity and Sherpa livelihoods.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Himalayan ecology and tourism",
+    "Mountaineering and Sherpa communities"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS1",
+    "theme": "Restoring mountain ecosystems from tourism and development harm",
+    "kind": "thematic",
+    "note": "Everest overcrowding case"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Ecological carrying capacity of J&K, HP and Uttarakhand",
+    "kind": "thematic",
+    "note": "Tourism pressure"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Everest first summited: 29 May 1953.",
+    "Hillary (NZ) and Tenzing Norgay (Sherpa).",
+    "Everest lies on the Nepal-China (Tibet) border."
+   ],
+   "traps": [
+    "Everest is not in India; Kanchenjunga is India's highest peak.",
+    "The 1953 team was British-led, not Indian-led."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ecology: glacier retreat and waste on Everest.",
+    "Economy: permits and Sherpa livelihoods; risk and safety.",
+    "Soft power and national honours."
+   ],
+   "way": [
+    "Cap permits and enforce waste rules.",
+    "Build Himalayan carrying-capacity norms."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who accompanied Edmund Hillary on the first Everest ascent?",
+    "opts": [
+     "Tenzing Norgay",
+     "Nawang Gombu",
+     "Bachendri Pal",
+     "Pasang Dawa"
+    ],
+    "ans": "A",
+    "exp": "Tenzing Norgay, 29 May 1953."
+   },
+   {
+    "q": "The news of the 1953 ascent reached London on:",
+    "opts": [
+     "Coronation day, 2 June 1953",
+     "Republic Day 1953",
+     "1 May 1953",
+     "15 August 1953"
+    ],
+    "ans": "A",
+    "exp": "It was released on coronation day."
+   }
+  ],
+  "angles": [
+   "Mountains and tourism: sustainable use of the Himalaya (GS1/GS3)."
+  ],
+  "examples": [
+   "Bachendri Pal, first Indian woman on Everest (1984)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 1953 British Everest expedition",
+    "u": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+   }
+  ]
+ },
+ {
+  "id": "0525-oau-1963",
+  "date": "1963-05-25",
+  "year": 1963,
+  "title": "Founding of the Organisation of African Unity",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "The OAU was founded on 25 May 1963 in Addis Ababa by 32 or 33 independent African states (sources differ), committing to decolonisation, sovereignty and territorial integrity. It was replaced by the African Union in 2002.",
+  "facts": [
+   "Founded 25 May 1963 at Addis Ababa, Ethiopia (Wikipedia); 25 May is observed as Africa Day (from memory).",
+   "Aims: defend sovereignty and territorial integrity, end colonialism and white-minority rule, settle disputes peacefully (from memory).",
+   "Charter founding count is given as 32 or 33 states in sources.",
+   "OAU was dissolved on 9 July 2002 (chairman Thabo Mbeki) and replaced by the African Union (Wikipedia).",
+   "The Sirte extraordinary summit of 6-9 September 1999 produced the Sirte Declaration calling for the successor body."
+  ],
+  "present": "India championed African decolonisation and anti-apartheid. The African Union became a permanent G20 member at the 2023 New Delhi summit and Africa features in India's Global South diplomacy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Africa relations",
+    "Regional organisations"
+   ],
+   "psir": [
+    "IR: Regionalism",
+    "India's Foreign Policy: NAM and Africa"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Belt and Road Initiative in context of the African Union",
+    "kind": "thematic",
+    "note": "Africa as geopolitical arena"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Significance of the Non-Aligned Movement",
+    "kind": "thematic",
+    "note": "African states shaped NAM"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "OAU: 25 May 1963, Addis Ababa.",
+    "OAU became African Union in 2002.",
+    "Africa Day: 25 May."
+   ],
+   "traps": [
+    "The AU launch (2002) is not the OAU founding date.",
+    "OAU respected colonial borders (uti possidetis) rather than redrawing them."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Pan-Africanism vs state sovereignty.",
+    "Non-interference vs the AU's right to intervene.",
+    "India's role: Africa Forum Summits, G20 push."
+   ],
+   "way": [
+    "Support AU's Agenda 2063 and capacity building.",
+    "Link development finance to local value addition."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Organisation of African Unity was succeeded by:",
+    "opts": [
+     "African Union",
+     "SADC",
+     "ECOWAS",
+     "AfCFTA"
+    ],
+    "ans": "A",
+    "exp": "The AU replaced the OAU in 2002."
+   },
+   {
+    "q": "OAU was founded at:",
+    "opts": [
+     "Addis Ababa",
+     "Cairo",
+     "Accra",
+     "Nairobi"
+    ],
+    "ans": "A",
+    "exp": "Addis Ababa, 1963."
+   }
+  ],
+  "angles": [
+   "African regionalism from OAU to AU: lessons for the Global South (PSIR2)."
+  ],
+  "examples": [
+   "India-Africa Forum Summits."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: OAU",
+    "u": "https://en.wikipedia.org/wiki/Organisation_of_African_Unity"
+   }
+  ]
+ },
+ {
+  "id": "0521-suharto-1998",
+  "date": "1998-05-21",
+  "year": 1998,
+  "title": "Resignation of Suharto and the start of Reformasi",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "President Suharto resigned on 21 May 1998 after the Asian financial crisis, student protests and riots, ending 32 years of the New Order. Vice-President Habibie succeeded him and launched political reform.",
+  "facts": [
+   "Suharto resigned 21 May 1998; B. J. Habibie became President.",
+   "The 1997 Asian financial crisis collapsed the rupiah; Indonesia floated the currency on 14 August 1997 after Thailand (Wikipedia).",
+   "Four students were killed at Trisakti University in May 1998, triggering riots, with ethnic Chinese heavily targeted (riot detail from memory).",
+   "Habibie's reforms covered media liberalisation, elections and regional decentralisation.",
+   "East Timor held an independence referendum on 30 August 1999."
+  ],
+  "present": "Indonesia is an ASEAN anchor and India's Act East partner; its democratic transition is a comparative-politics case on authoritarian breakdown under economic stress.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS3"
+   ],
+   "micro": [
+    "Democratisation in South-East Asia",
+    "India-ASEAN/Indonesia"
+   ],
+   "psir": [
+    "Comparative Politics: Regimes and transitions"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "India's Look East Policy: economic and strategic dimensions",
+    "kind": "thematic",
+    "note": "South-East Asia context"
+   },
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "Role of Indian diaspora in South-East Asia",
+    "kind": "thematic",
+    "note": "Regional economy link"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Look East to Act East",
+    "kind": "thematic",
+    "note": "Partner context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Suharto resigned: 21 May 1998.",
+    "Successor: B. J. Habibie.",
+    "East Timor referendum: 30 August 1999."
+   ],
+   "traps": [
+    "The crisis began in Thailand in July 1997, not Indonesia.",
+    "Reformasi decentralised power; it did not create a federation."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Economic crisis as trigger of regime collapse.",
+    "Role of military, students and civil society.",
+    "Ethnic violence and minorities."
+   ],
+   "way": [
+    "Strengthen institutions before liberalising capital flows.",
+    "Anti-corruption and civilian control of military."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who succeeded Suharto as Indonesian president in 1998?",
+    "opts": [
+     "Habibie",
+     "Wahid",
+     "Megawati",
+     "Yudhoyono"
+    ],
+    "ans": "A",
+    "exp": "Habibie, his vice-president."
+   },
+   {
+    "q": "Reformasi in Indonesia refers to reforms after:",
+    "opts": [
+     "Suharto's fall in 1998",
+     "Independence 1945",
+     "1965 coup",
+     "2004 tsunami"
+    ],
+    "ans": "A",
+    "exp": "Post-1998 democratisation."
+   }
+  ],
+  "angles": [
+   "Economic crisis and democratic transitions: Indonesia 1998 (PSIR2)."
+  ],
+  "examples": [
+   "IMF programme in Indonesia 1997-98."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Fall of Suharto",
+    "u": "https://en.wikipedia.org/wiki/Fall_of_Suharto"
+   }
+  ]
+ },
+ {
+  "id": "0521-fctc-2003",
+  "date": "2003-05-21",
+  "year": 2003,
+  "title": "WHO Framework Convention on Tobacco Control adopted",
+  "cat": "Society",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "The WHO FCTC, adopted on 21 May 2003 by the 56th World Health Assembly in Geneva, is the first treaty negotiated under WHO's constitutional powers. It entered into force on 27 February 2005. India enacted COTPA in 2003 around the same time.",
+  "facts": [
+   "Adopted 21 May 2003 by the 56th World Health Assembly, Geneva; first treaty under Article 19 of the WHO Constitution.",
+   "Entered into force on 27 February 2005.",
+   "Wikipedia lists 182 parties (count may be dated).",
+   "India signed on 10 September 2003 and ratified on 5 February 2004 (WHO country profile and Rajya Sabha answer; one source says 4 Feb).",
+   "COP11 met 17-22 November 2025 in Geneva with 160 Parties; decisions covered Article 18 (environment), Article 19 (liability) and the 2026-27 budget. India's COTPA 2003 and the 2019 e-cigarette ban Act are from memory."
+  ],
+  "present": "Plain packaging, taxation and ENDS regulation remain live policy questions. COP11 (Nov 2025) produced decisions on environment and liability, though reports describe industry interference stalling some items.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Health policy and global health treaties",
+    "Sin taxes"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Role of WHO in global health security during Covid-19",
+    "kind": "thematic",
+    "note": "WHO treaty powers"
+   },
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "State's role in public healthcare vs marketisation",
+    "kind": "thematic",
+    "note": "Regulation of harmful products"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "WHO FCTC adopted 2003, in force 2005.",
+    "First treaty under Article 19 of the WHO Constitution.",
+    "India's tobacco law: COTPA 2003."
+   ],
+   "traps": [
+    "FCTC is a WHO treaty, not a UN General Assembly convention.",
+    "Ratification and entry into force differ."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Public health vs revenue and farmer livelihoods.",
+    "Industry interference (Article 5.3).",
+    "Illicit trade and enforcement."
+   ],
+   "way": [
+    "Raise tobacco taxes and enforce COTPA.",
+    "Support crop diversification for tobacco farmers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The WHO FCTC came into force in:",
+    "opts": [
+     "2003",
+     "2005",
+     "2010",
+     "2000"
+    ],
+    "ans": "B",
+    "exp": "Adopted 2003, in force 27 Feb 2005."
+   },
+   {
+    "q": "The FCTC was adopted by:",
+    "opts": [
+     "World Health Assembly",
+     "UNGA",
+     "UNEP",
+     "WTO"
+    ],
+    "ans": "A",
+    "exp": "56th WHA, 2003."
+   }
+  ],
+  "angles": [
+   "Global health treaties and national sovereignty: lessons from the FCTC (GS2)."
+  ],
+  "examples": [
+   "India's COTPA 2003."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: WHO FCTC",
+    "u": "https://en.wikipedia.org/wiki/WHO_Framework_Convention_on_Tobacco_Control"
+   },
+   {
+    "t": "PAHO on COP11",
+    "u": "https://www.paho.org/en/news/24-11-2025-global-tobacco-control-conference-concludes-decisions-environment-liability"
+   }
+  ]
+ }
+]

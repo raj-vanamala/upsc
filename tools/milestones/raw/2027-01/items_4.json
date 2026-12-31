@@ -1,0 +1,222 @@
+[
+ {
+  "id": "0101-kofi-annan-1997",
+  "date": "1997-01-01",
+  "year": 1997,
+  "title": "Kofi Annan takes office as 7th UN Secretary-General",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "Kofi Annan, a UN staff member from Ghana, took office on 1 January 1997 after the Security Council recommended him on 13 December 1996 and the General Assembly confirmed him four days later. He shared the 2001 Nobel Peace Prize with the UN.",
+  "facts": [
+   "Security Council recommended him 13 December 1996; General Assembly confirmed four days later; term began 1 January 1997.",
+   "He was the 7th UN Secretary-General and the first chosen from within UN staff.",
+   "Shared the 2001 Nobel Peace Prize with the United Nations.",
+   "Died 18 August 2018 in Bern, aged 80.",
+   "Secretary-General is appointed by the General Assembly on the Security Council's recommendation (UN Charter Art 97, from memory)."
+  ],
+  "present": "Selection of the next Secretary-General (Guterres's term ends 31 December 2026, from memory) makes the appointment process and UN reform live issues in early 2027.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN system and reform",
+    "Security Council"
+   ],
+   "psir": [
+    "IR: UN"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Does the UN need major changes in structure and functioning?",
+    "kind": "thematic",
+    "note": "UN reform theme"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "UNSC reforms and proposals made by the UN Secretary-General Guterres",
+    "kind": "thematic",
+    "note": "Role of the Secretary-General in reform"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kofi Annan: 7th UN Secretary-General, term from 1 January 1997.",
+    "Nobel Peace Prize 2001 shared with the UN.",
+    "SG is appointed by the General Assembly on Security Council recommendation (from memory)."
+   ],
+   "traps": [
+    "The Security Council recommends; the General Assembly appoints.",
+    "Annan's term began 1 January 1997, not on his December 1996 selection."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of the Secretary-General: moral authority versus P5 control.",
+    "Transparency of selection and demand for a woman Secretary-General.",
+    "Link to Security Council reform."
+   ],
+   "way": [
+    "Make the selection process more open with candidate dialogues.",
+    "Tie SG selection reforms to broader UN80-style reform (from memory)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Kofi Annan took office as UN Secretary-General in:",
+    "opts": [
+     "1992",
+     "1997",
+     "2001",
+     "2007"
+    ],
+    "ans": "B",
+    "exp": "His term began on 1 January 1997."
+   },
+   {
+    "q": "The UN Secretary-General is appointed by:",
+    "opts": [
+     "Security Council alone",
+     "General Assembly on Security Council recommendation",
+     "ICJ",
+     "ECOSOC"
+    ],
+    "ans": "B",
+    "exp": "Charter Art 97 (from memory)."
+   }
+  ],
+  "angles": [
+   "Evaluate the role and selection of the UN Secretary-General in a multipolar world."
+  ],
+  "examples": [
+   "Annan and the UN received the 2001 Nobel Peace Prize.",
+   "Boutros-Ghali's Agenda for Peace (1992) preceded Annan's tenure."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Kofi Annan",
+    "u": "https://en.wikipedia.org/wiki/Kofi_Annan"
+   }
+  ]
+ },
+ {
+  "id": "0126-jk-constitution-1957",
+  "date": "1957-01-26",
+  "year": 1957,
+  "title": "Constitution of Jammu and Kashmir comes into force",
+  "cat": "Polity",
+  "age": 70,
+  "label": "70th anniversary (Platinum)",
+  "bg": "The Constituent Assembly of Jammu and Kashmir adopted the State's own Constitution on 17 November 1956; it came into force on 26 January 1957. It stayed in effect until 5 August 2019, when a Presidential order under Article 370 made all provisions of the Indian Constitution applicable and rendered it infructuous.",
+  "facts": [
+   "Adopted 17 November 1956 by the J&K Constituent Assembly.",
+   "Came into force 26 January 1957.",
+   "Became infructuous on 5 August 2019 after the Presidential order under Article 370.",
+   "J&K Reorganisation Act 2019 created UTs of J&K and Ladakh (from memory).",
+   "Supreme Court upheld the 2019 abrogation in December 2023 (In re Article 370, from memory; not fetched)."
+  ],
+  "present": "J&K's post-2019 political landscape and the statehood debate continue to figure in polity questions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Article 370",
+    "Federalism",
+    "J&K"
+   ],
+   "psir": [
+    "Indian Govt and Politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "To what extent is Article 370 temporary?",
+    "kind": "thematic",
+    "note": "Constitutional status of J&K"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Nature of J&K Legislative Assembly after Reorganization Act 2019",
+    "kind": "thematic",
+    "note": "Post-2019 J&K"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Factors shaping the evolving political landscape of J&K post 2019",
+    "kind": "thematic",
+    "note": "Post-2019 politics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "J&K Constitution adopted 17 Nov 1956, in force 26 Jan 1957.",
+    "Rendered infructuous 5 August 2019."
+   ],
+   "traps": [
+    "Adoption (17 Nov 1956) differs from commencement (26 Jan 1957).",
+    "The state constitution was ended by a Presidential order under Art 370, not by a repeal of Art 370 text (from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Asymmetric federalism and special status.",
+    "Integration versus autonomy.",
+    "Statehood and democratic restoration."
+   ],
+   "way": [
+    "Restore statehood in a time-bound, security-sensitive manner (from memory of public debate).",
+    "Strengthen local institutions and political dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Constitution of Jammu and Kashmir came into force on:",
+    "opts": [
+     "17 November 1956",
+     "26 January 1957",
+     "15 August 1947",
+     "26 January 1950"
+    ],
+    "ans": "B",
+    "exp": "Adopted 17 Nov 1956, in force 26 Jan 1957."
+   },
+   {
+    "q": "The J&K Constitution was rendered infructuous in:",
+    "opts": [
+     "1975",
+     "1990",
+     "2019",
+     "2023"
+    ],
+    "ans": "C",
+    "exp": "On 5 August 2019."
+   }
+  ],
+  "angles": [
+   "Assess asymmetric federalism with reference to J&K's special status and its end in 2019."
+  ],
+  "examples": [
+   "Jammu and Kashmir Reorganisation Act 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Constitution of Jammu and Kashmir",
+    "u": "https://en.wikipedia.org/wiki/Constitution_of_Jammu_and_Kashmir"
+   }
+  ]
+ }
+]

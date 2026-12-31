@@ -1,0 +1,721 @@
+[
+ {
+  "id": "0701-cpc-1921",
+  "date": "1921-07-01",
+  "year": 1921,
+  "title": "Founding of the Communist Party of China",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "bg": "The CPC's First National Congress met in Shanghai (and finished on a boat at Jiaxing) in July 1921 with about 13 delegates and Comintern agents. 1 July is celebrated as party founding day, though the congress itself opened on 23 July.",
+  "facts": [
+   "First Congress opened in Shanghai on 23 July 1921 and ran to 3 August (moved to Jiaxing); 1 July became the official anniversary later (1941, from memory).",
+   "Chen Duxiu was elected Secretary though absent; Mao Zedong attended as a delegate (Mao from memory).",
+   "Comintern representatives Maring (Sneevliet) and Nikolsky (Neumann) urged the founding meeting in 1921.",
+   "The CPC allied with the Kuomintang in the First United Front (1923-27) before the split of 1927 (from memory).",
+   "The party took power in 1949; the People's Republic was proclaimed on 1 October 1949 (from memory)."
+  ],
+  "present": "The CPC's 105th year sits beside Xi Jinping's third term and the debate on China's party-state model, relevant to Comparative Politics and India-China ties in a BRICS year (India chairs BRICS 2026).",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World history: communist revolutions",
+    "Chinese political system"
+   ],
+   "psir": [
+    "Comparative Politics: China"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "CPC founded 1921; PRC proclaimed 1949.",
+    "First General Secretary: Chen Duxiu.",
+    "Long March 1934-35 is a later episode, not the founding."
+   ],
+   "traps": [
+    "Founding congress date (23 July) differs from the official celebration date (1 July).",
+    "CPC founding is 1921, not 1949; 1949 is the PRC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ideological import: Marxism-Leninism adapted to a peasant society.",
+    "Party-state fusion as the core feature of Chinese politics.",
+    "Comparison with the Indian communist movement (CPI founded 1920 abroad / 1925 Kanpur)."
+   ],
+   "way": [
+    "Study China through party institutions (Politburo, NPC) not only the state.",
+    "Use the anniversary to compare democratic and single-party legitimacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who was the first General Secretary of the Communist Party of China?",
+    "opts": [
+     "Mao Zedong",
+     "Chen Duxiu",
+     "Zhou Enlai",
+     "Liu Shaoqi"
+    ],
+    "ans": "B",
+    "exp": "Chen Duxiu was elected at the 1921 founding congress."
+   },
+   {
+    "q": "The Communist Party of China was founded in",
+    "opts": [
+     "1911",
+     "1921",
+     "1934",
+     "1949"
+    ],
+    "ans": "B",
+    "exp": "1921 is the founding year; 1949 is the PRC."
+   }
+  ],
+  "angles": [
+   "Evaluate the CPC as a single-party Leninist model (PSIR2).",
+   "Chinese communism versus Russian communism."
+  ],
+  "examples": [
+   "Long March 1934-35 shaped Mao's leadership.",
+   "CPC membership exceeds 98 million (party figure, treat as unverified)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Chinese Communist Party",
+    "u": "https://www.britannica.com/topic/Chinese-Communist-Party"
+   }
+  ]
+ },
+ {
+  "id": "0702-vietnam-1976",
+  "date": "1976-07-02",
+  "year": 1976,
+  "title": "Formal reunification: Socialist Republic of Vietnam proclaimed",
+  "cat": "IR",
+  "age": 50,
+  "label": "Golden Jubilee",
+  "bg": "After the fall of Saigon on 30 April 1975, the National Assembly of the reunified country met in Hanoi and on 2 July 1976 proclaimed the Socialist Republic of Vietnam, with Hanoi as capital and Saigon renamed Ho Chi Minh City.",
+  "facts": [
+   "Geneva Accords 1954 divided Vietnam at the 17th parallel.",
+   "Paris Peace Agreement was signed in January 1973; US troops left by March 1973.",
+   "Saigon fell on 30 April 1975; North and South were formally merged on 2 July 1976.",
+   "Saigon was renamed Ho Chi Minh City in 1976.",
+   "Doi Moi reforms (1986) opened the economy and made Vietnam a fast-growing manufacturer."
+  ],
+  "present": "Vietnam is an India partner (Comprehensive Strategic Partnership since 2016) and a South China Sea claimant; its growth model is cited in debates on export-led development.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War: decolonisation and proxy wars",
+    "India and Southeast Asia"
+   ],
+   "psir": [
+    "IR: Cold War, Non-alignment"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Vietnam as a fast-growing economy",
+    "kind": "thematic",
+    "note": "Economic profile of Vietnam"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Geneva Accords 1954: 17th parallel.",
+    "Reunification: 2 July 1976.",
+    "Doi Moi 1986."
+   ],
+   "traps": [
+    "Fall of Saigon (30 April 1975) is not the same as formal reunification (2 July 1976).",
+    "Ho Chi Minh died in 1969 and did not see reunification."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War proxy war and domino theory.",
+    "Role of nationalism over ideology in Vietnamese resistance.",
+    "Post-war isolation and the Doi Moi turn."
+   ],
+   "way": [
+    "Use Vietnam to illustrate the limits of external military intervention.",
+    "Link to India-Vietnam defence and maritime ties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Vietnam was divided at which parallel after the Geneva Accords of 1954?",
+    "opts": [
+     "14th",
+     "17th",
+     "38th",
+     "49th"
+    ],
+    "ans": "B",
+    "exp": "17th parallel; 38th is the Korean divide."
+   },
+   {
+    "q": "Saigon was renamed Ho Chi Minh City in",
+    "opts": [
+     "1954",
+     "1973",
+     "1975-76",
+     "1986"
+    ],
+    "ans": "C",
+    "exp": "Renamed after reunification in 1976."
+   }
+  ],
+  "angles": [
+   "Lessons of the Vietnam war for great-power intervention (PSIR2)."
+  ],
+  "examples": [
+   "Doi Moi 1986.",
+   "Paris Agreement 1973."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Vietnam War",
+    "u": "https://www.britannica.com/event/Vietnam-War"
+   }
+  ]
+ },
+ {
+  "id": "0704-us-declaration-1776",
+  "date": "1776-07-04",
+  "year": 1776,
+  "title": "US Declaration of Independence adopted",
+  "cat": "History",
+  "age": 250,
+  "label": "Semiquincentennial (250th)",
+  "bg": "On 4 July 1776 the Second Continental Congress adopted the Declaration of Independence, drafted mainly by Thomas Jefferson, announcing that thirteen colonies were free of British rule. The US marks its 250th anniversary on 4 July 2026.",
+  "facts": [
+   "Lee Resolution for independence was adopted on 2 July 1776; the text was approved on 4 July.",
+   "Drafting committee: Jefferson, Adams, Franklin, Sherman, Livingston.",
+   "Declaration cites natural rights: life, liberty and pursuit of happiness.",
+   "Treaty of Paris 1783 recognised US independence; the Constitution came in 1787 (effective 1789).",
+   "The American Revolution influenced the French Revolution of 1789 and Latin American independence."
+  ],
+  "present": "America250 celebrations in 2026 revive debate on US democratic backsliding and the global order; Indian Constitution borrowed Fundamental Rights, judicial review and federalism from the US model.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "American Revolution",
+    "Constitutional borrowings"
+   ],
+   "psir": [
+    "Comparative politics: US presidential system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS1",
+    "theme": "Foundations of the modern world laid by the American and French Revolutions",
+    "kind": "direct",
+    "note": "Revolutions and modern ideas"
+   },
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "American Revolution as an economic revolt against mercantilism",
+    "kind": "direct",
+    "note": "Causes of the Revolution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Declaration adopted 4 July 1776 at Philadelphia.",
+    "Treaty of Paris 1783 ended the war.",
+    "US Constitution drafted in 1787."
+   ],
+   "traps": [
+    "Independence was voted on 2 July; the text was adopted on 4 July.",
+    "The Declaration is not the Constitution (1787)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Enlightenment ideas of natural rights and popular sovereignty.",
+    "Taxation without representation versus mercantilism.",
+    "Contradiction of liberty with slavery."
+   ],
+   "way": [
+    "Compare with the French Revolution for shared and distinct outcomes.",
+    "Link to Indian constitutional borrowing for value addition."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The principal author of the US Declaration of Independence was",
+    "opts": [
+     "George Washington",
+     "Thomas Jefferson",
+     "Benjamin Franklin",
+     "John Adams"
+    ],
+    "ans": "B",
+    "exp": "Jefferson drafted it."
+   },
+   {
+    "q": "The Treaty of Paris recognising US independence was signed in",
+    "opts": [
+     "1776",
+     "1781",
+     "1783",
+     "1787"
+    ],
+    "ans": "C",
+    "exp": "1783."
+   }
+  ],
+  "angles": [
+   "American Revolution versus French Revolution: compare causes and outcomes."
+  ],
+  "examples": [
+   "Boston Tea Party 1773.",
+   "Indian Constitution borrowed Fundamental Rights from the US."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "US National Archives: Declaration",
+    "u": "https://www.archives.gov/founding-docs/declaration"
+   }
+  ]
+ },
+ {
+  "id": "0704-philippines-1946",
+  "date": "1946-07-04",
+  "year": 1946,
+  "title": "Philippines becomes independent from the United States",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 4 July 1946, under the Tydings-McDuffie framework and the Treaty of Manila, the US granted independence to the Philippines. Manuel Roxas became the first president of the Third Republic. Independence Day was moved to 12 June in 1962.",
+  "facts": [
+   "US acquired the Philippines from Spain under the Treaty of Paris 1898.",
+   "Commonwealth established in 1935 with a ten-year transition (from memory).",
+   "Japan occupied the islands in 1942-45 (from memory).",
+   "US recognised independence on 4 July 1946 (Proclamation 2695); Macapagal moved Independence Day to 12 June (1898 declaration) in 1962; 4 July became Republic Day in 1964.",
+   "US retained bases and economic privileges via the 1947 Military Bases Agreement (from memory)."
+  ],
+  "present": "The Philippines chairs ASEAN in 2026 and is the main South China Sea litigant; its 2016 arbitral win and US alliance matter to India's Act East and Indo-Pacific policy.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Decolonisation in Southeast Asia",
+    "India-ASEAN"
+   ],
+   "psir": [
+    "IR: decolonisation"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Independence from the US: 4 July 1946.",
+    "First president: Manuel Roxas.",
+    "Independence Day now: 12 June."
+   ],
+   "traps": [
+    "The Philippines gained independence from the US, not Spain; Spain ceded it in 1898.",
+    "Do not confuse 4 July 1946 with the 12 June 1898 declaration."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peaceful, negotiated decolonisation versus violent decolonisation.",
+    "Continuing US military presence.",
+    "Strategic role in South China Sea disputes."
+   ],
+   "way": [
+    "Link to ASEAN centrality and India's Act East.",
+    "Use as an example of neo-colonial economic linkages."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Philippines became independent from",
+    "opts": [
+     "Spain",
+     "Japan",
+     "United States",
+     "United Kingdom"
+    ],
+    "ans": "C",
+    "exp": "US granted independence in 1946."
+   },
+   {
+    "q": "Philippine Independence Day is now celebrated on",
+    "opts": [
+     "4 July",
+     "12 June",
+     "15 August",
+     "1 January"
+    ],
+    "ans": "B",
+    "exp": "Shifted in 1962."
+   }
+  ],
+  "angles": [
+   "Compare decolonisation in the Philippines and India."
+  ],
+  "examples": [
+   "Mindanao in the news (2018 prelims).",
+   "2016 PCA award."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Philippines history",
+    "u": "https://www.britannica.com/place/Philippines/History"
+   }
+  ]
+ },
+ {
+  "id": "0705-dolly-1996",
+  "date": "1996-07-05",
+  "year": 1996,
+  "title": "Birth of Dolly, first mammal cloned from an adult cell",
+  "cat": "S&T",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "Dolly the sheep was born on 5 July 1996 at the Roslin Institute, Edinburgh, created by somatic cell nuclear transfer using a mammary gland cell of an adult ewe. Her existence was announced in February 1997.",
+  "facts": [
+   "Team led by Ian Wilmut and Keith Campbell.",
+   "Technique: somatic cell nuclear transfer (SCNT).",
+   "Donor cell was from a six-year-old Finn Dorset ewe; egg from a Scottish Blackface.",
+   "Dolly died in February 2003 after lung disease.",
+   "Reproductive cloning of humans is banned or restricted in most countries; India's ICMR guidelines prohibit it."
+  ],
+  "present": "Thirty years on, cloning links to gene editing (CRISPR), stem-cell therapy and India's genome-edited crops and rules on assisted reproduction.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Biotechnology: cloning, stem cells",
+    "Bioethics"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Dolly the first cloned mammal (assertion-reason)",
+    "kind": "direct",
+    "note": "Dolly and cloning method"
+   },
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "Stem cell therapy in India",
+    "kind": "thematic",
+    "note": "Applications and ethics"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Stem cells statements",
+    "kind": "thematic",
+    "note": "Biotech basics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Dolly: SCNT from an adult mammary cell.",
+    "Born 5 July 1996 at Roslin Institute.",
+    "Dolly was not made by IVF using fertilised egg."
+   ],
+   "traps": [
+    "Dolly was produced by nuclear transfer, not in-vitro fertilisation.",
+    "Therapeutic cloning differs from reproductive cloning."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Scientific: reprogramming of differentiated cells.",
+    "Ethical: human cloning, animal welfare.",
+    "Regulatory: ICMR, ART Act 2021."
+   ],
+   "way": [
+    "Stress regulation that separates therapeutic from reproductive uses.",
+    "Invest in stem-cell research under ethical oversight."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Dolly the sheep was created using",
+    "opts": [
+     "Gene knock-out",
+     "Somatic cell nuclear transfer",
+     "IVF",
+     "Embryo splitting"
+    ],
+    "ans": "B",
+    "exp": "SCNT."
+   },
+   {
+    "q": "Dolly was developed at the",
+    "opts": [
+     "Pasteur Institute",
+     "Roslin Institute",
+     "NIH",
+     "Max Planck Institute"
+    ],
+    "ans": "B",
+    "exp": "Roslin Institute, Edinburgh."
+   }
+  ],
+  "angles": [
+   "Ethics of cloning and genetic engineering (GS3/GS4)."
+  ],
+  "examples": [
+   "Zhong Zhong and Hua Hua, macaques cloned by SCNT in China, 2018.",
+   "Garima, India's first cloned buffalo calf (NDRI, Karnal, 2009)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Roslin Institute: Dolly",
+    "u": "https://www.ed.ac.uk/roslin/about/dolly"
+   }
+  ]
+ },
+ {
+  "id": "0708-icj-nuclear-1996",
+  "date": "1996-07-08",
+  "year": 1996,
+  "title": "ICJ advisory opinion on legality of nuclear weapons",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "On 8 July 1996 the ICJ delivered its advisory opinion on the Legality of the Threat or Use of Nuclear Weapons, requested by the UN General Assembly. It found no specific prohibition in treaty or custom, yet held use generally contrary to humanitarian law.",
+  "facts": [
+   "Request came from the UNGA (Resolution 49/75K); an earlier WHO request was rejected as outside its competence.",
+   "Court held that a threat or use of nuclear weapons would generally be contrary to international humanitarian law.",
+   "It could not conclude whether use is lawful in an extreme circumstance of self-defence where survival is at stake (decided by the President's casting vote, 7-7).",
+   "Court unanimously held there is an obligation to pursue and conclude nuclear disarmament negotiations in good faith.",
+   "Advisory opinions are not binding."
+  ],
+  "present": "Relevant to Treaty on the Prohibition of Nuclear Weapons (in force 2021), NPT review debates and India's No First Use and nuclear doctrine.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "ICJ: advisory jurisdiction",
+    "Nuclear non-proliferation"
+   ],
+   "psir": [
+    "IR: nuclear regime, international law"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Structure and functions of the ICJ",
+    "kind": "thematic",
+    "note": "Court's jurisdiction including advisory"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Role of ICJ in inter-State disputes",
+    "kind": "thematic",
+    "note": "Judicial settlement"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of nuclear non-proliferation after Cold War",
+    "kind": "thematic",
+    "note": "Disarmament regime"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Efficacy of India's no first use policy",
+    "kind": "thematic",
+    "note": "Doctrine"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "ICJ advisory opinion 8 July 1996 on nuclear weapons.",
+    "Advisory opinions can be sought by UNGA, UNSC and authorised organs/agencies.",
+    "ICJ sits at The Hague."
+   ],
+   "traps": [
+    "Advisory opinions are non-binding.",
+    "The Court did not declare nuclear weapons illegal in all circumstances."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Limits of international law on use of force and survival.",
+    "Disarmament obligation under NPT Art VI.",
+    "Role of ICJ advisory jurisdiction in norm-making."
+   ],
+   "way": [
+    "Support multilateral verification-based disarmament.",
+    "India to balance credible minimum deterrence with disarmament rhetoric."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The ICJ's 1996 opinion on nuclear weapons was requested by",
+    "opts": [
+     "WHO",
+     "UN General Assembly",
+     "Security Council",
+     "IAEA"
+    ],
+    "ans": "B",
+    "exp": "UNGA; WHO's request was held outside competence."
+   },
+   {
+    "q": "Which is correct about ICJ advisory opinions?",
+    "opts": [
+     "Binding on states",
+     "Binding on UNSC only",
+     "Not binding",
+     "Enforced by UNSC automatically"
+    ],
+    "ans": "C",
+    "exp": "They are advisory."
+   }
+  ],
+  "angles": [
+   "Efficacy of international law in regulating nuclear weapons (PSIR2)."
+  ],
+  "examples": [
+   "TPNW in force Jan 2021.",
+   "India-Pakistan nuclear tests 1998."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ICJ: Nuclear Weapons advisory opinion",
+    "u": "https://www.icj-cij.org/case/95"
+   }
+  ]
+ },
+ {
+  "id": "0726-widow-remarriage-1856",
+  "date": "1856-07-26",
+  "year": 1856,
+  "title": "Hindu Widows' Remarriage Act (Act XV of 1856)",
+  "cat": "Society",
+  "age": 170,
+  "label": "170th anniversary",
+  "bg": "After a campaign by Ishwar Chandra Vidyasagar, the Governor-General's Council passed the Hindu Widows' Remarriage Act on 25 July 1856, legalising remarriage of Hindu widows and legitimising their children. It was drafted under Lord Dalhousie and passed under Canning.",
+  "facts": [
+   "Act XV of 1856 was enacted on 26 July 1856 (some sources say 25 July, when the Legislative Council passed it).",
+   "Vidyasagar petitioned in 1855; the bill was drafted under Dalhousie (from memory).",
+   "First legal widow remarriage: Calcutta, 7 December 1856 (from memory).",
+   "The Act protected the widow's remarriage but she lost inheritance rights from the late husband's estate (from memory).",
+   "It came before the Revolt of 1857 and was cited by critics of colonial social interference (from memory)."
+  ],
+  "present": "Debates on widow welfare, women's inheritance and legislative versus social change recur; Vidyasagar's 'law as lever' strategy is a classic GS1/GS4 value-add.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Social reform movements",
+    "Status of women"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Hindu Widows' Remarriage Act 1856.",
+    "Led by Vidyasagar; Dalhousie drafted, Canning passed.",
+    "Widow forfeited her late husband's property on remarriage."
+   ],
+   "traps": [
+    "Sati was abolished in 1829 (Bentinck), a separate law.",
+    "Age of Consent Act is 1891, not 1856."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Role of state legislation versus social acceptance.",
+    "Orthodox opposition and limited uptake.",
+    "Gender and property rights."
+   ],
+   "way": [
+    "Pair law with social mobilisation, as Vidyasagar did.",
+    "Link to present widow pension and inheritance rights."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Hindu Widows' Remarriage Act was passed in",
+    "opts": [
+     "1829",
+     "1856",
+     "1872",
+     "1891"
+    ],
+    "ans": "B",
+    "exp": "1856."
+   },
+   {
+    "q": "Who campaigned for the Act in Bengal?",
+    "opts": [
+     "Raja Rammohan Roy",
+     "Ishwar Chandra Vidyasagar",
+     "Dayananda",
+     "Keshub Sen"
+    ],
+    "ans": "B",
+    "exp": "Vidyasagar."
+   }
+  ],
+  "angles": [
+   "Role of legislation in social reform in colonial India (GS1)."
+  ],
+  "examples": [
+   "Rajamundri Social Reform Association 1878.",
+   "Pandita Ramabai's Sharada Sadan."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Ishvar Chandra Vidyasagar",
+    "u": "https://www.britannica.com/biography/Ishvar-Chandra-Vidyasagar"
+   }
+  ]
+ }
+]

@@ -1,0 +1,963 @@
+[
+ {
+  "id": "0528-nepal-republic-2008",
+  "date": "2008-05-28",
+  "year": 2008,
+  "title": "Nepal's Constituent Assembly abolishes the monarchy",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "At its first sitting on 28 May 2008 Nepal's Constituent Assembly voted 560-4 to declare a federal democratic republic, ending about 240 years of monarchy. The vote followed the 2006 Jan Andolan, the Comprehensive Peace Agreement and the Maoist insurgency.",
+  "facts": [
+   "Vote on 28 May 2008: 560 for, 4 against, out of 564 members voting; the assembly has 601 seats.",
+   "Only the RPP-Nepal opposed the motion.",
+   "King Gyanendra was given 15 days to vacate Narayanhiti Palace; he left on 11 June 2008.",
+   "The monarchy was reported as 239-240 years old.",
+   "Abolition and the constituent assembly were core Maoist demands since the 1996 insurgency."
+  ],
+  "present": "India-Nepal ties (1950 Treaty, border claims, 2015 Constitution) remain sensitive. Gen Z protests of 8-9 September 2025 toppled PM Oli; Sushila Karki led an interim government and the 5 March 2026 election gave the RSP 182 of 275 seats, with Balen Shah as PM (Wikipedia).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India's neighbourhood: Nepal",
+    "Transition from monarchy to republic"
+   ],
+   "psir": [
+    "India's Foreign Policy: neighbours",
+    "Comparative Politics: constitution-making"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Future of Indo-Nepal relations after Nepal's new map",
+    "kind": "thematic",
+    "note": "Post-republic bilateral friction"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-China-Nepal trilateral economic engagement",
+    "kind": "thematic",
+    "note": "Nepal's geopolitical position"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nepal became a republic: 28 May 2008.",
+    "Vote: 560-4.",
+    "Nepal's constitution was promulgated in September 2015 (not rechecked)."
+   ],
+   "traps": [
+    "Abolition was voted by the Constituent Assembly, not by referendum.",
+    "The Comprehensive Peace Agreement (2006) preceded the 2008 vote."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peace process: Maoists into mainstream; integration of combatants.",
+    "Federalism and Madhesi inclusion.",
+    "India's role: 12-point understanding 2005 and later perceived intervention."
+   ],
+   "way": [
+    "Respect Nepal's autonomy; deepen connectivity and hydropower cooperation.",
+    "Settle boundary issues through the Boundary Working Group."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nepal declared itself a federal democratic republic through:",
+    "opts": [
+     "Constituent Assembly vote",
+     "Referendum",
+     "Royal decree",
+     "Supreme Court ruling"
+    ],
+    "ans": "A",
+    "exp": "CA vote 560-4 on 28 May 2008."
+   },
+   {
+    "q": "Which treaty frames India-Nepal relations?",
+    "opts": [
+     "1950 Treaty of Peace and Friendship",
+     "Sugauli 1816 only",
+     "Tashkent",
+     "Indus Waters"
+    ],
+    "ans": "A",
+    "exp": "1950 Treaty is the base text; Sugauli 1816 is the boundary treaty."
+   }
+  ],
+  "angles": [
+   "Constitution-making after conflict: Nepal as a case (PSIR1)."
+  ],
+  "examples": [
+   "Eminent Persons Group on India-Nepal relations (report 2018, not formally accepted by India; from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NPR: vote in Nepal rejects monarchy",
+    "u": "https://www.npr.org/2008/05/28/90907263/vote-in-nepal-rejects-monarchy"
+   },
+   {
+    "t": "Wikipedia: 1st Constituent Assembly",
+    "u": "https://en.wikipedia.org/wiki/1st_Nepalese_Constituent_Assembly"
+   },
+   {
+    "t": "Wikipedia: 2026 Nepalese general election",
+    "u": "https://en.wikipedia.org/wiki/2026_Nepalese_general_election"
+   }
+  ]
+ },
+ {
+  "id": "0502-nargis-2008",
+  "date": "2008-05-02",
+  "year": 2008,
+  "title": "Cyclone Nargis hits Myanmar",
+  "cat": "S&T",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "Cyclone Nargis made landfall in Myanmar's Ayeyarwady Division on 2 May 2008. The junta's initial restriction of foreign aid created a global debate on humanitarian access and the responsibility to protect, resolved partly through an ASEAN-UN mechanism.",
+  "facts": [
+   "Landfall: 2 May 2008, Ayeyarwady Division.",
+   "At least 138,373 dead or missing per assessment cited (84,537 confirmed dead, 53,836 missing).",
+   "On 9 May the junta limited aid to supplies and financial aid, excluding foreign workers and military units.",
+   "After Ban Ki-moon's talks with Than Shwe in late May (Wikipedia gives both 19 and 23 May), aid workers were admitted regardless of nationality.",
+   "India's Operation Sahayata delivered the first international relief using two Navy ships and two IAF aircraft."
+  ],
+  "present": "The case informs GS3 disaster-management debates, HADR diplomacy and ASEAN's role; India's HADR role remains part of its neighbourhood and Indo-Pacific policy.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Disaster management",
+    "HADR and R2P"
+   ],
+   "psir": [
+    "IR: humanitarian intervention"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Vulnerability and risk assessment in pre-disaster management",
+    "kind": "thematic",
+    "note": "Disaster planning principles"
+   },
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "NDMA guidelines to mitigate impact of disasters",
+    "kind": "thematic",
+    "note": "Institutional preparedness"
+   },
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "Disaster management measures departing from reactive approach",
+    "kind": "thematic",
+    "note": "Preparedness shift"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Ethnic conflicts and migrations along India-Myanmar border",
+    "kind": "thematic",
+    "note": "Myanmar context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nargis landfall: 2 May 2008.",
+    "ASEAN-UN-Myanmar Tripartite Core Group coordinated relief.",
+    "India's relief: Operation Sahayata."
+   ],
+   "traps": [
+    "Nargis hit Myanmar, not Bangladesh (that was Sidr, 2007).",
+    "The TCG was not a UN Security Council mechanism."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sovereignty vs responsibility to protect.",
+    "Early warning gaps and delta vulnerability.",
+    "India's HADR as soft power."
+   ],
+   "way": [
+    "Build regional early-warning and standby aid arrangements.",
+    "Embed local community-based preparedness."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Sahayata was India's relief to:",
+    "opts": [
+     "Myanmar after Nargis",
+     "Sri Lanka after tsunami",
+     "Nepal after earthquake",
+     "Maldives water crisis"
+    ],
+    "ans": "A",
+    "exp": "Relief to Myanmar, 2008."
+   },
+   {
+    "q": "Cyclone Nargis made landfall in:",
+    "opts": [
+     "Ayeyarwady Division",
+     "Bay of Bengal Odisha coast",
+     "Bangladesh Khulna",
+     "Thailand"
+    ],
+    "ans": "A",
+    "exp": "Ayeyarwady delta."
+   }
+  ],
+  "angles": [
+   "Disaster response and sovereignty: should the international community override consent? (PSIR2)"
+  ],
+  "examples": [
+   "AADMER (ASEAN disaster agreement)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Cyclone Nargis",
+    "u": "https://en.wikipedia.org/wiki/Cyclone_Nargis"
+   }
+  ]
+ },
+ {
+  "id": "0508-jcpoa-withdrawal-2018",
+  "date": "2018-05-08",
+  "year": 2018,
+  "title": "US withdraws from the Iran nuclear deal (JCPOA)",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 8 May 2018 US President Trump announced withdrawal from the 2015 Joint Comprehensive Plan of Action and the return of sanctions. The E3 triggered snapback and UN sanctions were reimposed on 28 September 2025 (disputed by Iran, Russia and China); Iran declared the deal terminated on 18 October 2025.",
+  "facts": [
+   "US withdrawal announced 8 May 2018 in a White House speech (Al Jazeera, PBS and others).",
+   "JCPOA agreed in 2015 between Iran and the P5+1; Adoption Day 18 October 2015; UNSC Resolution 2231 endorsed it. IAEA is not a signatory.",
+   "Termination Day was 18 October 2025, ten years after Adoption Day.",
+   "E3 invoked snapback on 28 August 2025; UN sanctions were reimposed on 28 September 2025. Iran, Russia and China reject its legality.",
+   "Iran said on 18 October 2025 that the JCPOA and Resolution 2231 had expired and that it was no longer bound by restrictions."
+  ],
+  "present": "The collapse affects India's energy security and Chabahar. The US revoked the Chabahar sanctions waiver in September 2025, then gave a six-month conditional waiver (letter of 28 Oct 2025, valid to 26 April 2026). It reportedly expired in late April 2026 with no renewal seen, and India was considering options on its stake. Later status not checked. India lost Iranian oil waivers in 2019 (from memory).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS3"
+   ],
+   "micro": [
+    "Non-proliferation",
+    "India-Iran relations"
+   ],
+   "psir": [
+    "IR: sanctions",
+    "India's Foreign Policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear pact controversy and India's national interest",
+    "kind": "direct",
+    "note": "Same issue"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "US-Iran standoff and India's energy security",
+    "kind": "thematic",
+    "note": "Sanctions impact"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Challenges in India-Iran relations",
+    "kind": "thematic",
+    "note": "Chabahar, sanctions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "JCPOA: 2015; US exit announced 8 May 2018.",
+    "UNSC Resolution 2231 endorsed the deal.",
+    "Termination Day: 18 October 2025."
+   ],
+   "traps": [
+    "The JCPOA is not an NPT clause; Iran remains an NPT party (from memory).",
+    "IAEA verifies; it is not a signatory to the deal."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Sanctions and extraterritoriality.",
+    "Energy security and Chabahar.",
+    "Middle East balance: Israel, Gulf, Iran."
+   ],
+   "way": [
+    "Diversify energy sources and use rupee and INSTC options.",
+    "Support diplomacy through IAEA and UN."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which UNSC resolution endorsed the JCPOA?",
+    "opts": [
+     "2231",
+     "1540",
+     "1737",
+     "678"
+    ],
+    "ans": "A",
+    "exp": "Resolution 2231 (2015)."
+   },
+   {
+    "q": "Termination Day under JCPOA was:",
+    "opts": [
+     "18 Oct 2025",
+     "8 May 2018",
+     "14 Jul 2015",
+     "1 Jan 2020"
+    ],
+    "ans": "A",
+    "exp": "Ten years after Adoption Day."
+   }
+  ],
+  "angles": [
+   "Sanctions regimes and India's strategic autonomy (PSIR2)."
+  ],
+  "examples": [
+   "India's Chabahar investment."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: JCPOA",
+    "u": "https://en.wikipedia.org/wiki/Joint_Comprehensive_Plan_of_Action"
+   },
+   {
+    "t": "Al Jazeera: Trump declares withdrawal",
+    "u": "https://www.aljazeera.com/news/2018/05/08/donald-trump-declares-us-withdrawal-from-iran-nuclear-deal/"
+   },
+   {
+    "t": "Al Jazeera: Iran says deal terminated",
+    "u": "https://aljazeera.com/news/2025/10/18/iran-says-restrictions-on-nuclear-programme-terminated-as-deal-expires"
+   },
+   {
+    "t": "Al Jazeera: Is India's Chabahar dream dead?",
+    "u": "https://www.aljazeera.com/news/2026/4/29/is-indias-chabahar-dream-in-iran-dead"
+   }
+  ]
+ },
+ {
+  "id": "0525-gdpr-2018",
+  "date": "2018-05-25",
+  "year": 2018,
+  "title": "EU General Data Protection Regulation comes into force",
+  "cat": "S&T",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "The GDPR, adopted on 14 April 2016, became applicable on 25 May 2018 and set a global benchmark for data protection with extraterritorial reach and fines up to 4 percent of worldwide turnover or 20 million euros.",
+  "facts": [
+   "Adopted by Parliament and Council on 14 April 2016 (Council 8 April); in force 24 May 2016; applicable 25 May 2018.",
+   "Top-tier fines up to 20 million euros or 4 percent of worldwide turnover, whichever is greater; lower tier 10 million or 2 percent.",
+   "Notable fines: Google 50 million euros (21 January 2019, French authority) and TikTok 345 million euros (Irish DPC).",
+   "India's Puttaswamy judgment (2017) made privacy a fundamental right (from memory).",
+   "India's DPDP Act 2023; DPDP Rules 2025 notified 14 November 2025 (some firms say 13 November), with phased rollout: substantive obligations from 14 May 2027."
+  ],
+  "present": "India's DPDP framework and the EU's own revisions show competing models of data governance; cross-border data flows feature in India-EU trade talks.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Data protection and privacy",
+    "Digital governance"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Law on data protection called GDPR",
+    "kind": "direct",
+    "note": "Direct question"
+   },
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Describe the context and salient features of the Digital Personal Data Protection Act 2023",
+    "kind": "direct",
+    "note": "GS3-2024-Q12; DPDP follows GDPR-style regulation"
+   },
+   {
+    "y": 2018,
+    "paper": "GS3",
+    "theme": "Srikrishna Committee on data security",
+    "kind": "thematic",
+    "note": "India's data protection report"
+   },
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "Right to Privacy judgment and fundamental rights",
+    "kind": "thematic",
+    "note": "Constitutional basis"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Personal data protection and human rights",
+    "kind": "thematic",
+    "note": "Rights angle"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "GDPR applicable: 25 May 2018.",
+    "Applies extraterritorially to EU residents' data.",
+    "Max fine: 4 percent turnover or 20 million euros."
+   ],
+   "traps": [
+    "GDPR is an EU regulation, directly applicable; not a directive.",
+    "Adoption (2016) differs from application (2018)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rights-based vs state-centred models.",
+    "Compliance burden on startups.",
+    "Cross-border data flows and localisation."
+   ],
+   "way": [
+    "Harmonise with global norms while protecting innovation.",
+    "Strengthen the Data Protection Board's independence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "GDPR became applicable on:",
+    "opts": [
+     "25 May 2018",
+     "14 April 2016",
+     "1 Jan 2020",
+     "24 Aug 2017"
+    ],
+    "ans": "A",
+    "exp": "Applicable from 25 May 2018."
+   },
+   {
+    "q": "Which Indian judgment declared privacy a fundamental right?",
+    "opts": [
+     "Puttaswamy (2017)",
+     "Kesavananda",
+     "Maneka Gandhi",
+     "Shreya Singhal"
+    ],
+    "ans": "A",
+    "exp": "K.S. Puttaswamy v UoI (2017)."
+   }
+  ],
+  "angles": [
+   "Data protection: compare India's DPDP Act with the GDPR (GS3)."
+  ],
+  "examples": [
+   "Meta fine for EU-US transfers."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "Srikrishna Committee report",
+    "body": "Committee of Experts on Data Protection, report 2018 (from memory): recommended an independent authority and consent-based processing; the DPDP Act 2023 followed.",
+    "src": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+   },
+   {
+    "type": "scheme",
+    "title": "DPDP Rules 2025",
+    "body": "Notified 14 Nov 2025; 18-month phasing per PIB backgrounder and law-firm summaries; substantive duties by about 14 May 2027, so in force by May 2028.",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: GDPR",
+    "u": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+   }
+  ]
+ },
+ {
+  "id": "0528-new-parliament-2023",
+  "date": "2023-05-28",
+  "year": 2023,
+  "title": "New Parliament building inaugurated",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Prime Minister Modi inaugurated the new Parliament building on 28 May 2023 with a sengol installed near the Speaker's seat. Most opposition parties boycotted the event. The building was first used on 19 September 2023 for a special session.",
+  "facts": [
+   "Inaugurated 28 May 2023 by PM Narendra Modi.",
+   "Seating: 888 in the Lok Sabha chamber and 384 in the Rajya Sabha; the Lok Sabha can hold 1,272 for joint sittings.",
+   "Architect: Bimal Patel of HCP Design; Tata Projects' lowest bid was Rs 862 crore (8.62 billion rupees).",
+   "Most of 19 opposition parties boycotted the inauguration; over 300 MPs still attended (Wikipedia).",
+   "First used for business on 19 September 2023, the special session that took up women's reservation."
+  ],
+  "present": "The capacity to seat more members links to delimitation and Census 2027. The women's reservation law operates only after census and delimitation.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Parliament",
+    "Delimitation and women's reservation"
+   ],
+   "psir": [
+    "Indian Govt: Parliament"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Census-2027 reopens delimitation debate",
+    "kind": "thematic",
+    "note": "Seat expansion context"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Lok Sabha Speaker and anti-defection regime",
+    "kind": "thematic",
+    "note": "Parliamentary institution"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Role of Rajya Sabha",
+    "kind": "thematic",
+    "note": "Chamber functioning"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Speaker represents the freedom and dignity of the House",
+    "kind": "thematic",
+    "note": "Presiding officer"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Inaugurated: 28 May 2023.",
+    "First session: 19 September 2023.",
+    "Capacity: LS 888, RS 384."
+   ],
+   "traps": [
+    "Inauguration of a building is not an Act of Parliament.",
+    "The sengol was installed near the Speaker's seat (from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Symbolism and Presidential role at the inauguration.",
+    "Capacity for delimited House.",
+    "Parliamentary functioning vs infrastructure."
+   ],
+   "way": [
+    "Improve sitting days and committee scrutiny.",
+    "Make delimitation transparent."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The new Parliament building was first used on:",
+    "opts": [
+     "19 Sep 2023",
+     "28 May 2023",
+     "26 Jan 2024",
+     "15 Aug 2023"
+    ],
+    "ans": "A",
+    "exp": "Special session began 19 September 2023."
+   },
+   {
+    "q": "Who designed the new Parliament building?",
+    "opts": [
+     "Bimal Patel",
+     "Edwin Lutyens",
+     "Charles Correa",
+     "B. V. Doshi"
+    ],
+    "ans": "A",
+    "exp": "HCP Design led by Bimal Patel."
+   }
+  ],
+  "angles": [
+   "Parliament's functioning and capacity: infrastructure vs deliberation (GS2)."
+  ],
+  "examples": [
+   "Central Vista redevelopment."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: New Parliament House",
+    "u": "https://en.wikipedia.org/wiki/New_Parliament_House,_Delhi"
+   }
+  ]
+ },
+ {
+  "id": "0519-rs2000-withdrawal-2023",
+  "date": "2023-05-19",
+  "year": 2023,
+  "title": "RBI withdraws Rs 2,000 notes from circulation",
+  "cat": "Economy",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 19 May 2023 the RBI announced withdrawal of the Rs 2,000 note under its clean note policy. The note remains legal tender. By 30 September 2025 about 98.35 percent had returned to banks.",
+  "facts": [
+   "Announced 19 May 2023 (one source dates the page's text to 20 May).",
+   "Exchange deadline 30 September 2023, extended to 7 October 2023; later only at 19 RBI Issue Offices.",
+   "By 30 September 2025, 98.35 percent had returned; about Rs 5,884 crore remained with the public (latest figure seen; later figures not checked).",
+   "The note continues to be legal tender.",
+   "The note was released on 8 November 2016 after demonetisation and circulated from 10 November 2016 (Wikipedia)."
+  ],
+  "present": "The episode is used in debates on cash use, digital payments and black money; remaining notes can be deposited via RBI offices.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Currency management",
+    "Monetary policy"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Digital rupee as sovereign currency",
+    "kind": "thematic",
+    "note": "Currency issuance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Rs 2,000 withdrawn: announced 19 May 2023.",
+    "Still legal tender.",
+    "Clean note policy of RBI."
+   ],
+   "traps": [
+    "Withdrawal from circulation is not demonetisation; notes remain legal tender.",
+    "Exchange deadline was extended once."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Black money and cash economy.",
+    "Public inconvenience and digital shift.",
+    "RBI autonomy."
+   ],
+   "way": [
+    "Clear communication on legal tender status.",
+    "Promote UPI and CBDC."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Rs 2,000 note announced withdrawn in May 2023 is:",
+    "opts": [
+     "Legal tender",
+     "Not legal tender",
+     "Demonetised",
+     "Banned"
+    ],
+    "ans": "A",
+    "exp": "It remains legal tender."
+   },
+   {
+    "q": "Withdrawn under:",
+    "opts": [
+     "Clean Note Policy",
+     "FEMA",
+     "PMLA",
+     "FRBM"
+    ],
+    "ans": "A",
+    "exp": "RBI's clean note policy."
+   }
+  ],
+  "angles": [
+   "Cash and digital payments: lessons from withdrawal of Rs 2,000 notes (GS3)."
+  ],
+  "examples": [
+   "UPI growth."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Return of Rs 2,000 notes",
+    "body": "Wikipedia: 98.35 percent returned by 30 September 2025; Rs 5,884 crore outstanding.",
+    "src": "https://en.wikipedia.org/wiki/Indian_2000-rupee_note"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: Indian 2000-rupee note",
+    "u": "https://en.wikipedia.org/wiki/Indian_2000-rupee_note"
+   }
+  ]
+ },
+ {
+  "id": "0511-delhi-services-2023",
+  "date": "2023-05-11",
+  "year": 2023,
+  "title": "Supreme Court: Delhi government has control over services",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 11 May 2023 a five-judge Constitution Bench unanimously held that the elected Delhi government holds legislative and executive control over services, excluding police, public order and land. The Union responded with an ordinance eight days later.",
+  "facts": [
+   "Judgment on 11 May 2023 in Government of NCT of Delhi v Union of India.",
+   "Unanimous five-judge bench; earlier two-judge bench had split in 2019.",
+   "Services control excludes police, public order and land.",
+   "GNCTD (Amendment) Ordinance promulgated 19 May 2023 amending the 1991 Act.",
+   "Replaced by the GNCTD (Amendment) Act 2023: Lok Sabha 3 August, Rajya Sabha 7-8 August (Wikipedia inconsistent), assent 11 August 2023, retrospective from 19 May 2023.",
+   "The Act created the National Capital Civil Services Authority (CM, Chief Secretary, Principal Home Secretary) with the Lieutenant Governor having the final say; SC referred the challenge to a Constitution Bench on 20 July 2023. Wikipedia also lists it in the Repealing and Amending Act 2025 (not independently checked)."
+  ],
+  "present": "The conflict between elected government and Lieutenant Governor in Article 239AA territory continues to inform cooperative federalism debates.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Federalism",
+    "Delhi's special status"
+   ],
+   "psir": [
+    "Indian Govt: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Conflict between elected representatives and the Lieutenant Governor in Delhi",
+    "kind": "direct",
+    "note": "Core issue"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Do Lieutenant Governors have more powers than Governors?",
+    "kind": "direct",
+    "note": "Comparison of LG and Governor"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Judgment: 11 May 2023.",
+    "Excluded: police, public order and land.",
+    "Article 239AA governs Delhi's special status."
+   ],
+   "traps": [
+    "Delhi is a Union Territory with a legislature, not a full state.",
+    "Services control was granted subject to exclusions; not absolute."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism and democratic accountability.",
+    "Union override by ordinance.",
+    "Role of the LG as constitutional functionary."
+   ],
+   "way": [
+    "Clarify the Article 239AA boundaries by legislation.",
+    "Encourage consultative mechanisms."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Delhi government has control over services except:",
+    "opts": [
+     "Police, public order and land",
+     "Education",
+     "Health",
+     "Transport"
+    ],
+    "ans": "A",
+    "exp": "Per the 2023 judgment."
+   },
+   {
+    "q": "Article 239AA relates to:",
+    "opts": [
+     "Special provisions for Delhi",
+     "Union Territories administration",
+     "Governor's powers",
+     "Emergency"
+    ],
+    "ans": "A",
+    "exp": "Special provisions for Delhi."
+   }
+  ],
+  "angles": [
+   "Delhi vs Centre: evaluate the Constitution Bench verdict through the lens of federalism (GS2)."
+  ],
+  "examples": [
+   "Earlier 2018 Constitution Bench on Delhi."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "SC judgment 11 May 2023",
+    "u": "https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf"
+   },
+   {
+    "t": "PRS brief on ordinance",
+    "u": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislative_Brief_GNCTD_(Amednment)_Ordinance_2023.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0503-manipur-2023",
+  "date": "2023-05-03",
+  "year": 2023,
+  "title": "Ethnic violence begins in Manipur",
+  "cat": "Security",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Violence between Kuki and Meitei communities erupted on 3 May 2023 after tribal protests against a High Court order on Scheduled Tribe status for the Meitei. President's Rule was imposed in February 2025 and revoked in February 2026.",
+  "facts": [
+   "Started 3 May 2023 after tribal protests over the Meitei ST demand.",
+   "Official toll 306 as of September 2026; more than 60,000 displaced (Wikipedia).",
+   "President's Rule declared 13 February 2025 after the Chief Minister resigned; revoked 4 February 2026 when Y. Khemchand Singh was sworn in.",
+   "A new Kuki-Naga conflict began soon after 4 February 2026, starting at Litan village.",
+   "Talks between CM Khemchand Singh and Kuki-Zo representatives on 21 March 2026, the first direct dialogue in three years."
+  ],
+  "present": "Manipur remains the key internal security and federalism case in the North-East; Article 355 and 356 questions persist.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Internal security: North-East",
+    "Article 356"
+   ],
+   "psir": [
+    "Indian Govt: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Reduced use of Article 356 since mid-1990s",
+    "kind": "thematic",
+    "note": "President's Rule use"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Ethnic conflicts along India-Myanmar border",
+    "kind": "direct",
+    "note": "Border and ethnic factors"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Internal security and peace accords in North-East",
+    "kind": "thematic",
+    "note": "Peace process"
+   },
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "Survival of insurgency in North-East",
+    "kind": "thematic",
+    "note": "Armed groups"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Violence began: 3 May 2023.",
+    "President's Rule: 13 Feb 2025 to 4 Feb 2026.",
+    "Triggered by Meitei ST demand."
+   ],
+   "traps": [
+    "President's Rule is under Article 356, not Article 352.",
+    "Reserved ST status is a national, not state, list matter."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Identity, land and resources.",
+    "State neutrality and policing.",
+    "Border and drug-trade factors."
+   ],
+   "way": [
+    "Confidence-building and rehabilitation.",
+    "Political dialogue with all communities."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "President's Rule in a state is imposed under:",
+    "opts": [
+     "Article 356",
+     "Article 352",
+     "Article 360",
+     "Article 370"
+    ],
+    "ans": "A",
+    "exp": "Article 356."
+   },
+   {
+    "q": "Manipur violence began in:",
+    "opts": [
+     "May 2023",
+     "Aug 2020",
+     "Jan 2025",
+     "Dec 2019"
+    ],
+    "ans": "A",
+    "exp": "3 May 2023."
+   }
+  ],
+  "angles": [
+   "Ethnic conflict in the North-East: governance failures in Manipur (GS3)."
+  ],
+  "examples": [
+   "Mizo and Naga accords."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Manipur violence",
+    "u": "https://en.wikipedia.org/wiki/2023%E2%80%932025_Manipur_violence"
+   }
+  ]
+ }
+]

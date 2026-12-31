@@ -1,0 +1,903 @@
+[
+ {
+  "id": "1212-delhi-durbar-1911",
+  "date": "1911-12-12",
+  "year": 1911,
+  "title": "Delhi Durbar: capital shifted, Bengal partition annulled",
+  "cat": "History",
+  "age": 115,
+  "label": "115th anniversary",
+  "bg": "At the Delhi Durbar of 12 December 1911, King George V announced the transfer of the capital from Calcutta to Delhi and the annulment of the 1905 Partition of Bengal. Bihar and Orissa were carved out as a separate province.",
+  "facts": [
+   "Announced by George V at the Delhi Durbar on 12 December 1911 (Coronation Park); Hardinge was Viceroy (from memory).",
+   "Partition of Bengal (1905) was annulled; Bengal reunited on linguistic lines, Bihar and Orissa separated.",
+   "Foundation stone of New Delhi laid in 1911; city inaugurated in February 1931 (from memory).",
+   "Edwin Lutyens and Herbert Baker designed New Delhi.",
+   "Move seen as a response to the Swadeshi movement and revolutionary activity in Bengal."
+  ],
+  "present": "Raisina Hill and Central Vista redevelopment make capital history live.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Colonial administration",
+    "Swadeshi",
+    "Partition of Bengal"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Partition of Bengal 1905 lasted until",
+    "kind": "direct",
+    "note": "Annulment in 1911"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Durbar 12 Dec 1911; Hardinge Viceroy.",
+    "Bengal reunited 1911.",
+    "Capital shifted formally 1912.",
+    "New Delhi inaugurated 1931.",
+    "Curzon partitioned Bengal in 1905."
+   ],
+   "traps": [
+    "Bengal was annulled in 1911, not 1912.",
+    "Curzon was Viceroy in 1905; Hardinge in 1911."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Politics: concession to nationalists and Muslims' disappointment.",
+    "Strategic: central location, security.",
+    "Urban history of colonial architecture."
+   ],
+   "way": [
+    "Study colonial administration through capital shifts.",
+    "Link with Swadeshi."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Capital was shifted to Delhi under which Viceroy?",
+    "opts": [
+     "Curzon",
+     "Minto",
+     "Hardinge",
+     "Chelmsford"
+    ],
+    "ans": "C",
+    "exp": "Hardinge."
+   },
+   {
+    "q": "Bengal Partition annulled in:",
+    "opts": [
+     "1909",
+     "1911",
+     "1919",
+     "1921"
+    ],
+    "ans": "B",
+    "exp": "1911."
+   }
+  ],
+  "angles": [
+   "Explain annulment of Bengal's partition and its significance."
+  ],
+  "examples": [
+   "Delhi Durbar 1911 coronation medal."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "New Delhi inauguration",
+    "body": "13 February 1931.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica Delhi Durbar",
+    "u": "https://www.britannica.com/event/Delhi-Durbar"
+   }
+  ]
+ },
+ {
+  "id": "1230-muslim-league-1906",
+  "date": "1906-12-30",
+  "year": 1906,
+  "title": "Founding of the All India Muslim League at Dhaka",
+  "cat": "History",
+  "age": 120,
+  "label": "120th anniversary",
+  "bg": "The All India Muslim League was founded on 30 December 1906 at Dhaka under Nawab Salimullah, after the Simla Deputation to Viceroy Minto in October 1906. It sought separate Muslim representation.",
+  "facts": [
+   "Founded 30 Dec 1906 in Dhaka; Nawab Salimullah of Dhaka central.",
+   "Simla Deputation met the Viceroy in October 1906, led by the Aga Khan (leader from memory).",
+   "Morley-Minto Reforms 1909 introduced separate electorates (from memory).",
+   "Lucknow Pact 1916 united League and Congress briefly.",
+   "Lahore Resolution 1940."
+  ],
+  "present": "Debates on communalism and politics of identity remain relevant.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Communalism",
+    "Reforms of 1909"
+   ],
+   "psir": [
+    "Modern India"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Communalism arises from power struggle or relative deprivation",
+    "kind": "thematic",
+    "note": "Roots of communalism"
+   },
+   {
+    "y": 1996,
+    "paper": "PRELIMS",
+    "theme": "Match 1906 with Foundation of Muslim League at Dhaka",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 1996"
+   },
+   {
+    "y": 2001,
+    "paper": "PRELIMS",
+    "theme": "London branch of Muslim League 1908 (Ameer Ali)",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2001"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Dhaka 1906.",
+    "Aga Khan Simla Deputation.",
+    "Separate electorates 1909.",
+    "Lucknow Pact 1916.",
+    "Jinnah joined in 1913."
+   ],
+   "traps": [
+    "Jinnah was not the founder.",
+    "Separate electorates were introduced in 1909."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "British divide and rule.",
+    "Muslim elite anxiety.",
+    "Evolution to Pakistan demand."
+   ],
+   "way": [
+    "Balance historiography.",
+    "Study secular nationalism."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "League founded at:",
+    "opts": [
+     "Delhi",
+     "Dhaka",
+     "Lahore",
+     "Lucknow"
+    ],
+    "ans": "B",
+    "exp": "Dhaka."
+   },
+   {
+    "q": "Separate electorates:",
+    "opts": [
+     "1892",
+     "1909",
+     "1919",
+     "1935"
+    ],
+    "ans": "B",
+    "exp": "1909."
+   }
+  ],
+  "angles": [
+   "Trace evolution of communal politics."
+  ],
+  "examples": [
+   "Hindu Mahasabha founded 1915."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Founding",
+    "body": "30 December 1906.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica Muslim League",
+    "u": "https://www.britannica.com/topic/Muslim-League"
+   }
+  ]
+ },
+ {
+  "id": "1221-ahmedabad-congress-1921",
+  "date": "1921-12-27",
+  "year": 1921,
+  "title": "Ahmedabad session of the Indian National Congress",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "bg": "The December 1921 Ahmedabad session, held while C.R. Das (president-elect) was in jail, was presided by Hakim Ajmal Khan. It endorsed non-cooperation and authorised Gandhi to launch civil disobedience; Hasrat Mohani moved for complete independence.",
+  "facts": [
+   "Ahmedabad, December 1921, during Non-Cooperation Movement.",
+   "Hakim Ajmal Khan presided (confirmed); that this was because C.R. Das was in prison is from memory.",
+   "Gandhi was given sole authority to launch civil disobedience.",
+   "Hasrat Mohani's resolution for complete independence was not adopted.",
+   "Chauri Chaura (Feb 1922) led to suspension."
+  ],
+  "present": "Used for chronology of the national movement.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Non-Cooperation Movement",
+    "Congress sessions"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Constructive programmes during Non-Cooperation",
+    "kind": "thematic",
+    "note": "Movement programme"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Non-Cooperation programme: boycott, non-violence, titles, panchayats",
+    "kind": "thematic",
+    "note": "UPSC CSE Pre 2025; Ahmedabad 1921 session was in the middle of this movement"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Ahmedabad 1921; Ajmal Khan presided.",
+    "Mohani demanded complete independence.",
+    "Gandhi given sole authority.",
+    "Prince of Wales boycott Nov 1921.",
+    "Suspension Feb 1922."
+   ],
+   "traps": [
+    "Purna Swaraj was passed in 1929 Lahore, not 1921.",
+    "Ajmal Khan was acting, not elected, president."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Mass mobilisation.",
+    "Hindu-Muslim unity via Khilafat.",
+    "Strategy: constructive programme."
+   ],
+   "way": [
+    "Note chronologies of sessions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Purna Swaraj resolution session:",
+    "opts": [
+     "Ahmedabad 1921",
+     "Lahore 1929",
+     "Karachi 1931",
+     "Faizpur 1936"
+    ],
+    "ans": "B",
+    "exp": "Lahore."
+   },
+   {
+    "q": "Acting president 1921:",
+    "opts": [
+     "Ajmal Khan",
+     "Nehru",
+     "Das",
+     "Patel"
+    ],
+    "ans": "A",
+    "exp": "Hakim Ajmal Khan."
+   }
+  ],
+  "angles": [
+   "Non-Cooperation: gains and losses."
+  ],
+  "examples": [
+   "Gandhi's Bardoli decision."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Session",
+    "body": "December 1921.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica non-cooperation",
+    "u": "https://www.britannica.com/event/noncooperation-movement"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1223-shraddhanand-1926",
+  "date": "1926-12-23",
+  "year": 1926,
+  "title": "Assassination of Swami Shraddhanand",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Swami Shraddhanand, Arya Samaj leader and Shuddhi advocate, was assassinated on 23 December 1926 by Abdul Rashid. The killing came amid sharpened communal tension of the mid-1920s.",
+  "facts": [
+   "Killed on 23 December 1926 in Delhi.",
+   "He founded the Gurukul Kangri in Haridwar in 1902.",
+   "He led Shuddhi, which sharpened communal tension.",
+   "Gandhi spoke of him at the Gauhati Congress in December 1926.",
+   "Abdul Rashid, the assassin, was hanged in 1927."
+  ],
+  "present": "Offers a way to discuss communalism and social reform.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Arya Samaj",
+    "Communalism"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Killed 23 Dec 1926.",
+    "Gurukul Kangri founder.",
+    "Shuddhi movement.",
+    "Arya Samaj.",
+    "Delhi."
+   ],
+   "traps": [
+    "Shraddhanand is not Dayanand.",
+    "Gurukul Kangri is in Haridwar."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Social reform versus proselytisation.",
+    "Communalism in the 1920s.",
+    "Press and violence."
+   ],
+   "way": [
+    "Study communal riots of 1920s."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gurukul Kangri was founded by:",
+    "opts": [
+     "Dayanand",
+     "Shraddhanand",
+     "Lajpat Rai",
+     "Hansraj"
+    ],
+    "ans": "B",
+    "exp": "Shraddhanand."
+   },
+   {
+    "q": "Shuddhi associated with:",
+    "opts": [
+     "Arya Samaj",
+     "Brahmo Samaj",
+     "Prarthana",
+     "Ramakrishna"
+    ],
+    "ans": "A",
+    "exp": "Arya Samaj."
+   }
+  ],
+  "angles": [
+   "Communalism in the 1920s."
+  ],
+  "examples": [
+   "Nehru Report 1928."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Date",
+    "body": "23 December 1926.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica Shraddhananda",
+    "u": "https://www.britannica.com/biography/Swami-Shraddhananda"
+   }
+  ]
+ },
+ {
+  "id": "1227-faizpur-congress-1936",
+  "date": "1936-12-27",
+  "year": 1936,
+  "title": "Faizpur session: first Congress session in a village",
+  "cat": "History",
+  "age": 90,
+  "label": "90th anniversary",
+  "bg": "The Faizpur session of the Congress (27-28 December 1936) in Maharashtra was the first held in a village. Presided by Jawaharlal Nehru, it adopted an agrarian programme before the 1937 elections.",
+  "facts": [
+   "Faizpur, Maharashtra, December 1936.",
+   "Presided by Nehru.",
+   "Agrarian programme adopted.",
+   "Congress contested 1937 provincial elections.",
+   "Lucknow 1936 session preceded it."
+  ],
+  "present": "Used to discuss peasant politics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Congress sessions",
+    "Peasant movements"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "First rural session.",
+    "Nehru president.",
+    "Agrarian demands.",
+    "1937 elections.",
+    "Left influence."
+   ],
+   "traps": [
+    "Not Lucknow.",
+    "Not Purna Swaraj."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Left vs right in Congress.",
+    "Peasant mobilisation.",
+    "Election strategy."
+   ],
+   "way": [
+    "Link peasant movement."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "First village session:",
+    "opts": [
+     "Lucknow",
+     "Faizpur",
+     "Haripura",
+     "Tripuri"
+    ],
+    "ans": "B",
+    "exp": "Faizpur."
+   },
+   {
+    "q": "President at Faizpur:",
+    "opts": [
+     "Gandhi",
+     "Nehru",
+     "Bose",
+     "Patel"
+    ],
+    "ans": "B",
+    "exp": "Nehru."
+   }
+  ],
+  "angles": [
+   "Left in Congress."
+  ],
+  "examples": [
+   "Kisan Sabha 1936."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Session",
+    "body": "27-28 December 1936.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica",
+    "u": "https://www.britannica.com"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1206-ambedkar-mahaparinirvan-1956",
+  "date": "1956-12-06",
+  "year": 1956,
+  "title": "Death of B.R. Ambedkar (Mahaparinirvan Diwas)",
+  "cat": "History",
+  "age": 70,
+  "label": "70th death anniversary",
+  "bg": "Dr B.R. Ambedkar died on 6 December 1956 in Delhi, weeks after embracing Buddhism at Nagpur on 14 October 1956. His cremation at Chaityabhoomi, Mumbai, is observed as Mahaparinirvan Diwas.",
+  "facts": [
+   "Died 6 December 1956 in Delhi.",
+   "Converted to Buddhism 14 Oct 1956 with about 5 lakh followers.",
+   "Chaired the Drafting Committee of the Constitution.",
+   "Bharat Ratna (posthumous) in 1990.",
+   "Founded Independent Labour Party in 1936 and Scheduled Castes Federation in 1942 (1942 from memory)."
+  ],
+  "present": "Ambedkar remains central to the 2026 GS4 and PSIR themes on constitutional morality.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS4",
+    "ESSAY",
+    "PSIR1"
+   ],
+   "micro": [
+    "Dalit movement",
+    "Constitutional morality"
+   ],
+   "psir": [
+    "Political Thought: Ambedkar"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Gandhi and Ambedkar on amelioration of downtrodden",
+    "kind": "direct",
+    "note": "Comparison"
+   },
+   {
+    "y": 2026,
+    "paper": "GS4",
+    "theme": "Ambedkar on civil disobedience and anarchy",
+    "kind": "direct",
+    "note": "Constitutional morality"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Annihilation of caste",
+    "kind": "direct",
+    "note": "Thought"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Political democracy needs social democracy",
+    "kind": "direct",
+    "note": "Social democracy"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Ambedkar's social justice vs Rawls",
+    "kind": "direct",
+    "note": "Justice"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Died 6 Dec 1956; conversion 14 Oct 1956.",
+    "Bharat Ratna 1990.",
+    "Poona Pact 1932.",
+    "Chairman Drafting Committee.",
+    "Law Minister in Nehru's cabinet 1947-51."
+   ],
+   "traps": [
+    "Conversion preceded death by under two months.",
+    "Not the first Law Minister in the sense of Constituent Assembly chair."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Social democracy.",
+    "State socialism.",
+    "Buddhism as emancipation."
+   ],
+   "way": [
+    "Operationalise social democracy.",
+    "Teach constitutional morality."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Ambedkar converted at:",
+    "opts": [
+     "Nagpur",
+     "Mumbai",
+     "Pune",
+     "Delhi"
+    ],
+    "ans": "A",
+    "exp": "Nagpur."
+   },
+   {
+    "q": "Poona Pact:",
+    "opts": [
+     "1930",
+     "1932",
+     "1935",
+     "1937"
+    ],
+    "ans": "B",
+    "exp": "1932."
+   }
+  ],
+  "angles": [
+   "Ambedkar's idea of social democracy."
+  ],
+  "examples": [
+   "Chaityabhoomi."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Date",
+    "body": "6 December 1956.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica Ambedkar",
+    "u": "https://www.britannica.com/biography/B-R-Ambedkar"
+   }
+  ]
+ },
+ {
+  "id": "1207-pearl-harbor-1941",
+  "date": "1941-12-07",
+  "year": 1941,
+  "title": "Attack on Pearl Harbor",
+  "cat": "History",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "Japan's attack on the US naval base at Pearl Harbor on 7 December 1941 brought the US into the Second World War and widened it to the Pacific, threatening British Malaya, Burma and India's eastern frontier.",
+  "facts": [
+   "7 December 1941 attack.",
+   "US declared war on Japan next day.",
+   "Japan overran Malaya, Singapore and Burma by early 1942 (from memory).",
+   "INA formed with Japanese help (from memory).",
+   "Atlantic Charter earlier in August 1941."
+  ],
+  "present": "Historical background for the Quit India and INA context.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War II",
+    "INA"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Challenge to democratic state system between wars",
+    "kind": "thematic",
+    "note": "Interwar"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Cripps Mission after Second World War",
+    "kind": "thematic",
+    "note": "India and WWII"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Pearl Harbor 7 Dec 1941.",
+    "Hawaii.",
+    "Pacific War.",
+    "Singapore fell Feb 1942.",
+    "Cripps mission March 1942."
+   ],
+   "traps": [
+    "Pearl Harbor is not in the Philippines.",
+    "US entry followed the attack."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Global war.",
+    "India's war effort.",
+    "Decolonisation."
+   ],
+   "way": [
+    "Study WWII."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Pearl Harbor attack was in:",
+    "opts": [
+     "1939",
+     "1941",
+     "1943",
+     "1945"
+    ],
+    "ans": "B",
+    "exp": "1941."
+   },
+   {
+    "q": "Attacker:",
+    "opts": [
+     "Japan",
+     "Germany",
+     "Italy",
+     "USSR"
+    ],
+    "ans": "A",
+    "exp": "Japan."
+   }
+  ],
+  "angles": [
+   "India and WWII."
+  ],
+  "examples": [
+   "INA."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Date",
+    "body": "7 December 1941.",
+    "src": "https://www.britannica.com"
+   }
+  ],
+  "src": [
+   {
+    "t": "Britannica",
+    "u": "https://www.britannica.com/event/Pearl-Harbor-attack"
+   }
+  ]
+ },
+ {
+  "id": "1216-icescr-iccpr-1966",
+  "date": "1966-12-16",
+  "year": 1966,
+  "title": "UN General Assembly adopts ICCPR and ICESCR",
+  "cat": "IR",
+  "age": 60,
+  "label": "Diamond anniversary",
+  "bg": "On 16 December 1966 the UN General Assembly adopted the International Covenant on Civil and Political Rights and the International Covenant on Economic, Social and Cultural Rights, giving binding form to the Universal Declaration of Human Rights.",
+  "facts": [
+   "Adopted 16 December 1966.",
+   "ICCPR entered into force 23 March 1976 (confirmed); ICESCR 3 January 1976 (from memory).",
+   "India acceded to both on 10 April 1979 (from memory).",
+   "Together with UDHR 1948 form the International Bill of Human Rights.",
+   "India has declarations/reservations on self-determination, Article 1 (from memory)."
+  ],
+  "present": "Human rights jurisprudence in India refers to covenants; NHRC.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Human rights",
+    "UN"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Human Rights Commissions have failed to assert themselves",
+    "kind": "thematic",
+    "note": "Human rights bodies"
+   },
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "NHRC effectiveness",
+    "kind": "thematic",
+    "note": "Institution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Adopted 16 Dec 1966.",
+    "Force 1976.",
+    "India accession 1979.",
+    "UDHR 1948.",
+    "Optional protocols not ratified by India."
+   ],
+   "traps": [
+    "India is not party to the First Optional Protocol of ICCPR.",
+    "UDHR is not a treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rights.",
+    "Enforcement.",
+    "Sovereignty."
+   ],
+   "way": [
+    "Strengthen NHRC."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "ICCPR in force:",
+    "opts": [
+     "1966",
+     "1976",
+     "1979",
+     "1948"
+    ],
+    "ans": "B",
+    "exp": "1976."
+   },
+   {
+    "q": "India acceded:",
+    "opts": [
+     "1966",
+     "1976",
+     "1979",
+     "1992"
+    ],
+    "ans": "C",
+    "exp": "1979."
+   }
+  ],
+  "angles": [
+   "Human rights in India."
+  ],
+  "examples": [
+   "Vishaka case relied on CEDAW."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Accession",
+    "body": "10 April 1979.",
+    "src": "https://treaties.un.org"
+   }
+  ],
+  "src": [
+   {
+    "t": "UN treaties",
+    "u": "https://treaties.un.org"
+   }
+  ]
+ }
+]

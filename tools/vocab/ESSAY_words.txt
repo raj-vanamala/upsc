@@ -1,0 +1,305 @@
+01|Equanimity|Mental calmness and composure, especially in difficult situations.|The Gita's ideal of equanimity in success and failure suits an essay on a good life.
+01|Serenity|A state of being calm, peaceful and untroubled.|Serenity comes from acceptance, not from the absence of problems.
+01|Transience|The quality of lasting only a short time.|The transience of fame and wealth reminds us to value relationships.
+01|Ephemeral|Lasting for a very short time.|Pleasures bought with money are ephemeral; contentment is durable.
+01|Solace|Comfort or consolation in times of distress.|Many find solace in nature, music or faith.
+01|Fortitude|Courage in pain or adversity.|Fortitude, not fortune, separates those who rise after failure.
+01|Resilience|The capacity to recover quickly from difficulties.|Use for essays on adversity, bitter experiences and learning from failure.
+01|Introspection|Examination of one's own thoughts and feelings.|Introspection turns experience into wisdom.
+01|Epiphany|A sudden and striking realisation.|Buddha's enlightenment under the Bodhi tree is often described as an epiphany.
+01|Nostalgia|A sentimental longing for the past.|Nostalgia can console, but it can also trap us in a past that never was.
+01|Melancholy|A deep, lingering sadness without obvious cause.|Link to mental health and the loneliness of modern urban life.
+01|Euphoria|An intense, often short-lived feeling of happiness.|Euphoria from success fades; hedonic adaptation sets in.
+01|Catharsis|Release of strong emotions through expression, art or experience.|Literature and music offer catharsis for individuals and societies.
+01|Ennui|Listless boredom arising from lack of purpose.|Affluence without purpose breeds ennui.
+01|Sanguine|Optimistic, especially in a difficult situation.|A sanguine outlook is not blind optimism but hope grounded in effort.
+01|Anguish|Severe mental or physical suffering.|Frankl found meaning even amid the anguish of the camps.
+01|Predicament|A difficult situation from which escape is hard.|Every life meets a predicament that tests its values.
+01|Odyssey|A long, eventful journey of discovery.|Describe life as an odyssey, not a destination.
+01|Sojourn|A temporary stay.|Life is a brief sojourn; what we leave behind matters more.
+01|Wanderlust|A strong desire to travel and explore.|Wanderlust expresses the human urge to seek and learn ("Not all who wander are lost").
+01|Serendipity|Finding something valuable by chance.|Many discoveries and life turning points are serendipitous but reward the prepared mind.
+01|Vicissitudes|Changes of circumstance, usually unwelcome.|The vicissitudes of life test character.
+01|Inexorable|Impossible to stop or prevent.|The inexorable passage of time gives urgency to purposeful living.
+01|Idyllic|Extremely happy, peaceful and picturesque.|An idyllic village life is a romantic picture, often unlike reality.
+01|Contentment|A state of satisfaction with what one has.|"Contentment is natural wealth": ties wants to the Gandhian idea of limits.
+01|Sagacious calm|Calm that comes from wisdom and experience.|Use for elders, leaders and teachers who handle crises with composure.
+01|Self-actualisation|Realising one's fullest potential.|Top of Maslow's hierarchy; link to purposeful living.
+01|Tranquil|Free from disturbance; calm.|"Mindful manifesto is the catalyst to a tranquil self": use mindfulness and Indian traditions.
+02|Integrity|Consistency between values, words and actions.|The base of public service: acting rightly even when unobserved.
+02|Probity|Strict honesty and decency, especially in public life.|Probity in public office builds institutional trust.
+02|Rectitude|Morally correct behaviour.|Gandhi's rectitude gave his appeals unmatched moral authority.
+02|Altruism|Selfless concern for the welfare of others.|Altruism sustains civil society, philanthropy and volunteering.
+02|Magnanimity|Generosity of spirit, especially toward a rival or lesser person.|Ashoka's post-Kalinga magnanimity shows power tempered by ethics.
+02|Empathy|Ability to understand and share another's feelings.|Empathy turns rules into responsive governance.
+02|Compassion|Concern for others' suffering with a wish to relieve it.|Link to karuna in Buddhism and welfare policy.
+02|Humility|Modest view of one's own importance.|Great leaders and scientists couple achievement with humility.
+02|Hubris|Excessive pride leading to downfall.|Greek tragedy and modern empires show how hubris precedes decline.
+02|Hypocrisy|Pretending to hold virtues one does not have.|Hypocrisy erodes trust in leaders and institutions.
+02|Sycophancy|Excessive flattery of powerful people for advantage.|Sycophancy in bureaucracy blocks honest advice.
+02|Expediency|Doing what is convenient rather than what is right.|Expediency wins short-term gains but ruins credibility.
+02|Dilemma|A situation requiring a choice between equally undesirable options.|Ethical dilemmas test character, a central theme for civil servants.
+02|Conscience|Inner sense of right and wrong.|Gandhi called conscience the "inner voice" above law and custom.
+02|Scruples|Moral principles that restrain action.|Unscrupulous profit-seeking damages markets and society.
+02|Venality|Susceptibility to bribery; corruption.|Venality in public life undermines rule of law.
+02|Perfidy|Deceitful, treacherous behaviour.|Betrayal of trust, as in war or diplomacy, is perfidy.
+02|Sanctimonious|Making a show of being morally superior.|Moralising without practising is sanctimonious.
+02|Candour|Honesty and frankness in expression.|Candour in advice strengthens decision making.
+02|Veracity|Commitment to truth.|"Truth knows no colour": veracity as a universal value.
+02|Fidelity|Faithfulness to duty, people or principles.|Fidelity to constitutional values is the duty of a public servant.
+02|Munificence|Great generosity.|Examples of munificence: philanthropy by Tata and the tradition of dana.
+02|Philanthropy|Practice of promoting welfare through donations and service.|Philanthropy complements, but cannot replace, state welfare.
+02|Benevolence|Kindness and desire to do good.|Benevolent rule is not a substitute for rights.
+02|Moral turpitude|Conduct contrary to community standards of honesty and morality.|Used in law to bar people from office.
+02|Nepotism|Favouring relatives or friends in appointments.|Nepotism violates merit and equality of opportunity.
+02|Complicity|Involvement in wrongdoing, even passively.|Silence in the face of injustice is complicity.
+02|Ethos|The characteristic spirit or values of a community.|The ethos of an institution shapes how its people behave.
+02|Cardinal virtues|Prudence, justice, temperance and courage, the four classical virtues.|Use with Aristotle and Indian ideals such as satya and ahimsa.
+02|Stewardship|Responsible management of what is entrusted to you.|Gandhi's trusteeship and the public trust doctrine reflect stewardship.
+03|Oxymoron|A figure of speech combining contradictory terms, e.g. "deafening silence".|"Oxymorons reflect the ironies of life": cite "jumbo shrimp", "living dead", "bittersweet", "cruel kindness", "silent scream".
+03|Paradox|A seemingly absurd statement that may still be true.|"The more we have, the less content we feel" is a paradox.
+03|Irony|A gap between what is expected and what happens, or between words and meaning.|History is full of irony: freedom fighters who later became oppressors.
+03|Hyperbole|Deliberate exaggeration for effect.|Political speeches often rely on hyperbole.
+03|Metaphor|A figure of speech describing one thing as another to suggest a likeness.|A strong metaphor ("rivers of ice") makes abstract ideas vivid.
+03|Allegory|A story with a hidden moral or political meaning.|Animal Farm is an allegory of totalitarianism.
+03|Juxtaposition|Placing contrasting things side by side for effect.|Juxtapose skyscrapers and slums to show inequality.
+03|Euphemism|A mild word used in place of a harsh one.|Terms like "collateral damage" soften the reality of war.
+03|Antithesis|A contrast of ideas in balanced phrases.|"Ask not what your country can do for you..." is an antithesis.
+03|Dichotomy|A division into two opposed parts.|Avoid the false dichotomy of development versus environment.
+03|Axiom|A statement accepted as self-evident.|"Knowledge is power" is treated as an axiom.
+03|Dogma|A belief held as unquestionably true.|Science progresses by questioning dogma.
+03|Erudition|Great learning, gained from books.|Erudition without wisdom is mere information.
+03|Pedantic|Overly concerned with minor details and rules.|Pedantic teaching kills curiosity.
+03|Sagacity|Good judgement and deep wisdom.|Sagacity differentiates sages from scholars.
+03|Acumen|Keen insight and quick judgement.|Business and political acumen drive reforms.
+03|Pragmatism|Dealing with problems on practical rather than theoretical grounds.|Pragmatic policies can still serve ideals.
+03|Empirical|Based on observation or experiment, not theory.|Empirical evidence should guide education and health policy.
+03|Heuristic|A mental shortcut or rule of thumb for solving problems.|Heuristics speed decisions but create biases.
+03|Cognizance|Awareness or knowledge of something.|Taking cognizance of problems is the first step in governance.
+03|Ingenuity|Cleverness and originality in solving problems.|Jugaad and frugal innovation show Indian ingenuity.
+03|Prodigy|A young person with exceptional talent.|Ramanujan was a mathematical prodigy.
+03|Polymath|A person of wide-ranging knowledge in many fields.|Tagore and Leonardo da Vinci were polymaths.
+03|Obscurantism|Deliberately preventing facts from becoming known; opposing enlightenment.|Obscurantism blocks scientific temper.
+03|Scepticism|An attitude of doubt toward claims until proven.|"The doubter is a true man of science."
+03|Cynicism|Belief that people act only from self-interest.|Cynicism corrodes trust in institutions.
+03|Epistemology|The study of the nature, sources and limits of knowledge.|Use when discussing how we know what we know.
+03|Vernacular|The language of ordinary people of a region.|Teaching in the vernacular improves learning outcomes.
+03|Rote learning|Memorising by repetition without understanding.|Rote learning explains weak learning outcomes despite high enrolment.
+03|Pedagogy|The method and practice of teaching.|Pedagogy reform matters as much as infrastructure.
+03|Dilettante|A person who dabbles in a subject without serious commitment.|Depth, not dilettantism, delivers innovation.
+03|Mundane|Ordinary, dull, everyday.|"Look for the magical in the mundane": creativity thrives on ordinary experience.
+03|Chasm|A deep gap or division.|A chasm between knowledge and application stunts development.
+03|Seminal|Strongly influencing later developments.|Newton's Principia is a seminal work.
+04|Egalitarian|Believing in equal rights and opportunities for all.|The Constitution's Preamble sets an egalitarian vision.
+04|Equity|Fairness that gives people what they need to reach equal outcomes.|Equity differs from equality: it adjusts for disadvantage.
+04|Marginalised|Pushed to the edge of society and denied opportunity.|Marginalised groups need inclusion in policy design.
+04|Subaltern|People of lower social rank, outside power structures.|Subaltern studies recovered histories of the powerless.
+04|Stigma|A mark of disgrace linked to a group or condition.|Stigma deters people from seeking help for mental health.
+04|Stereotype|An oversimplified fixed idea of a group.|Gender stereotypes shape career choices and wages.
+04|Misogyny|Dislike of or prejudice against women.|Misogyny lies behind harassment and discrimination.
+04|Emancipation|Being set free from legal, social or political restrictions.|Link to the abolition of slavery and women's rights.
+04|Empowerment|Giving people control over decisions affecting their lives.|Economic empowerment of women raises household welfare.
+04|Ostracism|Exclusion from a group or society.|Ostracism of victims worsens trauma and silence.
+04|Disenfranchised|Deprived of rights, especially the vote.|Historically, women and the poor were disenfranchised.
+04|Pariah|A social outcast.|Caste practices created pariahs; the Constitution abolished untouchability.
+04|Segregation|Enforced separation of groups.|Apartheid and caste segregation show institutionalised exclusion.
+04|Inequity|Lack of fairness or justice.|Inequity in access to health and education perpetuates poverty.
+04|Parity|Equality in status or pay.|Gender parity is a development goal, not a favour.
+04|Meritocracy|A system where advancement depends on ability.|Meritocracy ignores unequal starting points unless levelled.
+04|Hegemony|Dominance of one group over others.|Cultural hegemony shapes norms that favour the powerful.
+04|Xenophobia|Dislike or fear of foreigners.|Xenophobia threatens migrants and cohesion.
+04|Bigotry|Intolerant prejudice toward other groups.|Bigotry fuels communal and caste violence.
+04|Prejudice|An opinion formed without reason or knowledge.|Prejudice precedes discrimination.
+04|Solidarity|Unity based on shared interests and mutual support.|Solidarity helped build movements such as the freedom struggle.
+04|Fraternity|Feeling of brotherhood; Preamble value.|Ambedkar called fraternity essential for democracy to work.
+04|Destitution|Extreme poverty lacking basic necessities.|Destitution demands targeted welfare, not only growth.
+04|Inclusivity|Practice of including all groups.|Inclusive design widens access, e.g. for persons with disabilities.
+04|Gentrification|Wealthier people moving into poorer areas and displacing residents.|Gentrification can push out the urban poor.
+04|Social cohesion|Bonds that hold a society together.|Cohesion rests on trust, fairness and shared institutions.
+04|Pluralism|Peaceful coexistence of diverse groups.|India's pluralism is its civilisational strength.
+04|Vulnerable|Exposed to harm or neglect.|Targeting the most vulnerable should drive welfare design.
+04|Glass ceiling|An invisible barrier blocking women or minorities from top jobs.|Few women reach top leadership despite parity in education.
+04|Social stratification|Hierarchical ranking of groups in society.|Caste and class are forms of stratification.
+04|Affluence|Having plenty of wealth.|Affluence for a few alongside deprivation for many signals inequity.
+05|Utopian|Describing an ideal but impractical vision of a perfect society.|"Philosophy of wantlessness is Utopian": say ideals guide, but must be tested against reality.
+05|Utopia|An imagined perfect society (Thomas More, 1516).|Rama Rajya, Plato's Republic and Marx's classless society are utopian visions.
+05|Dystopia|An imagined society of oppression and misery.|Orwell's 1984 warns of surveillance and loss of freedom.
+05|Chimera|An illusion or impossible dream (from the mythical fire-breathing creature).|"Materialism is a chimera": a promise of happiness that never fully arrives.
+05|Panacea|A supposed remedy for all problems.|No single policy is a panacea for development.
+05|Autocracy|Rule by one person with unlimited power.|Autocracy suppresses dissent and accountability.
+05|Oligarchy|Rule by a small elite group.|Concentrated wealth can produce an oligarchy.
+05|Plutocracy|Government by the wealthy.|Money in politics can turn democracy into a plutocracy.
+05|Demagogue|A leader who exploits emotions and prejudice.|Demagogues thrive on polarisation.
+05|Populism|Politics claiming to represent ordinary people against elites.|Populist promises can hurt fiscal health.
+05|Anarchy|Absence of government and resulting disorder.|Ambedkar warned against "grammar of anarchy" in agitation.
+05|Despotism|Absolute rule, usually cruel.|Contrast despotism with constitutional government.
+05|Totalitarian|Seeking total control over public and private life.|Totalitarian regimes crush civil liberties.
+05|Legitimacy|Rightful acceptance of authority.|Legitimacy rests on fair elections and fair conduct.
+05|Mandate|Authority given by voters to govern.|A mandate is not a licence to override institutions.
+05|Franchise|The right to vote.|Universal adult franchise was a bold democratic experiment in 1950.
+05|Cronyism|Favouring friends in appointments and contracts.|Cronyism distorts markets and politics.
+05|Red tapism|Excessive bureaucratic rules causing delay.|Red tape raises costs and invites corruption.
+05|Theocracy|Government by religious authorities.|India's secularism rejects theocracy.
+05|Dissent|Open disagreement with official views.|Dissent is the safety valve of democracy.
+05|Gerrymandering|Manipulating electoral boundaries for advantage.|Gerrymandering undermines fair representation.
+05|Coalition|An alliance of parties forming a government.|Coalitions need consensus-building.
+05|Consensus|General agreement among all concerned.|Federal decisions work best through consensus, e.g. GST Council.
+05|Statesmanship|Skilful, principled leadership beyond immediate politics.|Nehru and Patel showed statesmanship in nation-building.
+05|Visionary|Having imagination and foresight.|Visionary leaders think beyond election cycles.
+05|Tyranny|Cruel and oppressive rule.|Tyranny of the majority is a risk even in democracies.
+05|Sovereignty|Supreme authority of a state over its territory.|Sovereignty in a connected world is shared in practice.
+05|Bureaucracy|Administration by appointed officials.|A neutral, capable bureaucracy is the steel frame of governance.
+05|Transparency|Openness in decisions and information.|RTI strengthened transparency and citizen scrutiny.
+06|Affluent society|A society with high living standards and wealth.|Galbraith's phrase: affluence can coexist with public squalor.
+06|Austerity|Strict economy, especially cuts in public spending.|Austerity can steady budgets but hurt growth and welfare.
+06|Frugality|Careful use of resources; thrift.|Frugal innovation and Gandhian simplicity link to sustainability.
+06|Prudence|Careful judgement in managing resources.|Fiscal prudence protects macro stability.
+06|Opulence|Great wealth and luxury.|"Luxury is artificial poverty": opulence breeds wants without end.
+06|Insolvency|Inability to pay one's debts.|The IBC addresses insolvency and aims at timely resolution.
+06|Stagflation|High inflation with stagnant growth and high unemployment.|Oil shocks in the 1970s produced stagflation.
+06|Recession|A significant decline in economic activity.|Recessions expose weaknesses in safety nets.
+06|Laissez-faire|Minimal government interference in markets.|Contrast laissez-faire with the welfare state.
+06|Mixed economy|Economy combining private enterprise and state control.|India chose a mixed economy after independence.
+06|Monopoly|Exclusive control of a market by one seller.|Monopolies hurt consumers; competition law counters them.
+06|Cartel|Firms colluding to fix prices or output.|CCI penalises cartels.
+06|Remittance|Money sent home by migrant workers.|India is the top remittance recipient and gains foreign exchange.
+06|Windfall|Unexpected gain.|Windfall taxes tax unanticipated profits.
+06|Ostentation|Showy display meant to impress.|Conspicuous consumption encourages ostentation and debt.
+06|Subsistence|The minimum needed to stay alive.|Subsistence farming leaves little for growth.
+06|Scarcity|Limited supply relative to wants.|Scarcity forces choice; economics studies those choices.
+06|Thrift|Careful saving and spending.|Thrift builds household and national savings.
+06|Lucrative|Producing a great deal of profit.|Lucrative sectors may attract unethical practices.
+06|Disparity|A great difference, especially unfair.|Regional and income disparities challenge inclusive growth.
+06|Pauperisation|Process of becoming poor.|Debt can lead to pauperisation of farmers.
+06|Consumerism|Preoccupation with buying goods.|Consumerism drives growth but harms the environment and wellbeing.
+06|Commodification|Turning things or relationships into goods for sale.|Commodification of water, health and education raises equity concerns.
+06|Prosperity|State of flourishing financially.|Prosperity must be shared to be sustainable.
+06|Livelihood|A means of securing the necessities of life.|Livelihood security matters more than abstract GDP.
+06|Entrepreneurship|Starting and running new ventures.|Start-ups link innovation, jobs and growth.
+06|Mercantilism|Economic theory that wealth comes from exports and bullion.|Mercantilism shaped colonial trade.
+06|Fiscal consolidation|Reducing deficits and debt.|Balance fiscal consolidation with capital spending.
+06|Windfall gains|Profits from unexpected events.|Policy should not rely on windfalls.
+06|Boom and bust|Cycle of rapid growth followed by sharp decline.|Financial crises follow booms fed by easy credit.
+07|Biodiversity|The variety of life in all its forms.|Biodiversity loss threatens food, medicine and climate resilience.
+07|Ecosystem|A community of living things interacting with their environment.|Forests, wetlands and coral reefs deliver ecosystem services.
+07|Symbiosis|Mutually beneficial relationship between organisms.|Cite symbiosis to argue humans and nature must cooperate.
+07|Conservation|Protection and sustainable use of natural resources.|Community conservation works best, e.g. sacred groves.
+07|Degradation|Decline in quality or condition.|Land degradation affects food security.
+07|Deforestation|Clearing of forests.|Deforestation drives biodiversity loss and floods.
+07|Desertification|Land turning to desert through degradation.|"Forests precede civilisations and deserts follow them."
+07|Pristine|In its original, unspoiled condition.|Pristine ecosystems act as carbon sinks.
+07|Verdant|Green with lush vegetation.|Verdant forests are carbon sinks and cultural symbols.
+07|Fecund|Highly fertile or productive.|River deltas are fecund but vulnerable.
+07|Arid|Having little or no rain; very dry.|Arid zones need water-wise development.
+07|Biosphere|The zone of Earth where life exists.|Human activity now alters the entire biosphere.
+07|Anthropocentric|Regarding humans as the most important entity.|Anthropocentric thinking treats nature as a resource.
+07|Ecocentric|Regarding all nature as having intrinsic value.|Deep ecology is ecocentric.
+07|Mitigation|Action to reduce the severity of a problem.|Climate mitigation cuts emissions; adaptation copes with impacts.
+07|Adaptation|Adjustment to actual or expected change.|Adaptation protects vulnerable communities from climate change.
+07|Cataclysm|A violent upheaval or disaster.|Climate change risks cataclysmic events like floods and cyclones.
+07|Calamity|An event causing great damage.|Disaster preparedness reduces the toll of calamities.
+07|Deluge|A severe flood or overwhelming quantity.|Urban deluges expose poor drainage and planning.
+07|Erosion|Gradual wearing away of soil or rock.|Soil erosion cuts yields and silts dams.
+07|Contamination|Making something impure by pollution.|Water contamination is a public health challenge.
+07|Eutrophication|Excess nutrients causing algal blooms and oxygen loss in water.|Fertiliser runoff harms lakes.
+07|Biomagnification|Increasing concentration of toxins up the food chain.|DDT's effects on birds illustrate it (Silent Spring).
+07|Equilibrium|A state of balance.|Nature maintains equilibrium until human pressure breaks it.
+07|Carbon footprint|Total greenhouse gases caused by a person or activity.|Footprints show the cost of lifestyles.
+07|Sink|A reservoir that absorbs more carbon than it releases.|Forests and oceans are carbon sinks.
+07|Extinction|The complete disappearance of a species.|Extinction is irreversible; the sixth mass extinction is human-driven.
+07|Harmony|Agreement and balance between elements.|Living in harmony with nature is a core of Indian tradition.
+07|Wilderness|A wild, uncultivated region.|Wilderness is vital for biodiversity and spiritual renewal.
+07|Sustenance|Support for life; the means of living.|Nature offers sustenance only if we do not exhaust it.
+08|Algorithm|A set of rules a computer follows to solve a problem.|Algorithms shape feeds, credit and hiring decisions.
+08|Automation|Use of machines to do tasks humans did.|Automation raises productivity but threatens routine jobs.
+08|Disruption|Radical change brought by new technology.|Digital payments disrupted banking.
+08|Obsolescence|Becoming outdated.|Rapid obsolescence adds to e-waste.
+08|Ubiquitous|Present everywhere.|Ubiquitous smartphones changed communication and commerce.
+08|Cyberspace|The virtual environment of computer networks.|Cyberspace is the fifth domain of warfare.
+08|Disinformation|Deliberately false information spread to deceive.|Disinformation threatens elections and public health.
+08|Misinformation|False information spread without intent to deceive.|Media literacy counters misinformation.
+08|Propaganda|Biased information used to promote a cause.|Modern propaganda spreads through social media.
+08|Sensationalism|Presenting news in a shocking way to attract attention.|Sensationalism reduces trust in media.
+08|Censorship|Suppressing speech or information.|Balance censorship with Article 19(1)(a) and reasonable restrictions.
+08|Virality|Rapid spread of content online.|Virality rewards outrage over accuracy.
+08|Clickbait|Content designed to attract clicks.|Clickbait degrades public discourse.
+08|Cybercrime|Crime committed using computers or networks.|Cybercrime needs skilled enforcement and awareness.
+08|Anonymity|Not being identified.|Anonymity protects whistleblowers but also trolls.
+08|Encryption|Encoding data so only authorised parties can read it.|Encryption protects privacy and complicates law enforcement.
+08|Singularity|Hypothetical point when AI surpasses human intelligence.|Debate on singularity raises ethical issues.
+08|Luddite|One who opposes new technology.|Being cautious about technology is not Luddism.
+08|Hyperconnectivity|Constant connection through digital devices.|Hyperconnectivity creates information overload.
+08|Cyberbullying|Harassment using digital media.|Cyberbullying harms youth mental health.
+08|Technological determinism|Belief that technology drives social change.|Counter it: societies shape how technology is used.
+08|Techno-optimism|Belief that technology will solve major problems.|Temper techno-optimism with equity and ethics.
+08|Digital literacy|Ability to use and judge digital tools.|Digital literacy is as vital as basic literacy.
+08|Prowess|Skill or expertise in an activity.|Indian IT prowess powered services exports.
+08|Innovation|Introducing something new or improved.|Innovation requires research funding and risk tolerance.
+08|Convergence|Merging of technologies or media.|Convergence of telecom, media and computing created platforms.
+08|Gig economy|Short-term, flexible, platform-based work.|Gig work offers flexibility but weak social security.
+08|Trolling|Posting offensive messages to provoke.|Trolling silences women and minorities online.
+08|Panoptic|Seen from all angles; relating to total surveillance.|Mass surveillance risks a panoptic state.
+09|Diplomacy|Managing relations between states through negotiation.|Quiet diplomacy often prevents wars.
+09|Détente|Easing of strained relations.|US-Soviet détente reduced Cold War tensions.
+09|Rapprochement|Resumption of friendly relations.|Rapprochement requires trust building.
+09|Appeasement|Giving in to demands to avoid conflict.|Chamberlain's appeasement of Hitler failed.
+09|Belligerence|Aggressive or warlike behaviour.|Belligerence invites counter-escalation.
+09|Pacifism|Belief that war is unjustifiable and peace must be pursued.|Gandhi's ahimsa goes beyond pacifism to active non-violence.
+09|Truce|An agreement to stop fighting temporarily.|Truces create space for talks.
+09|Armistice|A formal agreement to stop fighting.|The Korean armistice halted the war without a peace treaty.
+09|Sanctions|Penalties imposed by states on others to force compliance.|Sanctions can hurt civilians more than rulers.
+09|Embargo|An official ban on trade.|Oil embargoes show energy as a weapon.
+09|Annexation|Forcible takeover of territory.|Annexation violates sovereignty.
+09|Irredentism|Claiming territory based on shared ethnicity or history.|Irredentism fuels border disputes.
+09|Proxy war|War where major powers fight through third parties.|Cold War conflicts in Korea and Vietnam were proxy wars.
+09|Brinkmanship|Pushing a dangerous situation to the edge of disaster.|The Cuban Missile Crisis was brinkmanship.
+09|Arms race|Competition to build military strength.|Arms races drain resources from development.
+09|Disarmament|Reduction or elimination of weapons.|Nuclear disarmament remains stalled.
+09|Non-proliferation|Preventing the spread of weapons, especially nuclear.|The NPT's discriminatory structure is a concern for India.
+09|Reconciliation|Restoring friendly relations after conflict.|South Africa's Truth Commission shows how healing works.
+09|Mediation|Intervention by a neutral party to settle a dispute.|The Tashkent talks relied on mediation.
+09|Capitulation|Surrender after resistance.|Japan's capitulation ended World War II.
+09|Geopolitics|Politics shaped by geography and power.|Geopolitics drives the Indo-Pacific strategy.
+09|Realpolitik|Politics based on practical power considerations rather than ideals.|Realpolitik explains many alliances.
+09|Neutrality|Not taking sides in a conflict.|Non-alignment was an active policy, not mere neutrality.
+09|Coercion|Persuading by force or threat.|Economic coercion is used in trade disputes.
+09|Peacekeeping|UN operations to maintain peace after conflict.|India is a leading peacekeeping contributor.
+09|Warmonger|Someone who encourages war.|Warmongering harms people more than leaders.
+09|Jingoism|Aggressive, extreme patriotism favouring war.|Jingoism in media inflames tensions.
+09|Chauvinism|Excessive loyalty to one's group or nation.|Chauvinism closes minds to other cultures.
+09|Insurgency|Armed rebellion against authority.|Development and dialogue reduce insurgency.
+09|Genocide|Deliberate killing of a national, ethnic or religious group.|"Never again": the UN Genocide Convention.
+09|Humanitarian|Concerned with human welfare in crises.|Humanitarian corridors protect civilians in conflicts.
+09|Diaspora|People dispersed from their homeland.|The Indian diaspora is a source of soft power.
+09|Entente|A friendly agreement between states.|The Triple Entente shaped World War I alliances.
+09|Hegemon|A dominant state or leader.|Hegemons shape rules; rising powers challenge them.
+10|Legacy|What is handed down from the past.|Colonial legacy shapes institutions even today.
+10|Heritage|Traditions and monuments inherited from past generations.|Heritage is both a duty to protect and an economic asset.
+10|Syncretism|Blending of different beliefs and cultures.|Sufi-Bhakti traditions show syncretism.
+10|Assimilation|Absorbing one group into another's culture.|Contrast assimilation with integration that respects diversity.
+10|Acculturation|Adoption of another culture's traits through contact.|Acculturation occurs through trade and migration.
+10|Epoch|A distinct period in history.|The Gupta age is called a classical epoch.
+10|Antiquity|The ancient past.|Antiquity gave India foundational texts and institutions.
+10|Anachronism|Something belonging to a different time.|Dowry and caste are anachronisms in a modern state.
+10|Chronicle|A factual written record of events in order.|Rajatarangini is a chronicle of Kashmir.
+10|Artefact|An object made by humans, of historical interest.|Artefacts from Harappa reveal ancient life.
+10|Relic|A surviving object or custom from the past.|Piprahwa relics connect to Buddha's life.
+10|Dynasty|A line of rulers from the same family.|Mauryan, Gupta and Chola dynasties shaped statecraft.
+10|Imperialism|Policy of extending power over other countries.|Imperialism extracted wealth from colonies.
+10|Colonialism|Control of another territory for exploitation.|Colonialism drained India's economy and stifled industry.
+10|Revivalism|Movement to restore past practices.|Revivalism can inspire or exclude.
+10|Orthodoxy|Adherence to traditional beliefs.|Reformers challenged orthodoxy.
+10|Heterodoxy|Beliefs that differ from established ones.|Buddhism and Jainism were heterodox movements.
+10|Cosmopolitan|Open to many cultures; at home anywhere.|India's coastal cities developed cosmopolitan cultures.
+10|Parochial|Limited to a narrow outlook.|Parochial attitudes hamper national integration.
+10|Ethnocentrism|Judging other cultures by one's own standards.|Ethnocentrism fuels prejudice.
+10|Zeitgeist|The spirit of an age.|The zeitgeist of the 1940s favoured decolonisation.
+10|Vestige|A trace of something that has largely disappeared.|Vestiges of colonial laws remain.
+10|Posterity|Future generations.|Conservation is a duty to posterity.
+10|Epitome|A perfect example of a quality.|Gandhi was the epitome of non-violence.
+10|Watershed|A turning point in history.|1857 and 1947 are watershed moments.
+10|Cultural osmosis|Gradual mixing of cultures through contact.|The Silk Route enabled cultural osmosis.
+10|Palimpsest|Something reused or altered but still showing traces of its earlier form.|Indian cities are palimpsests of layered history.
+10|Continuum|A continuous sequence where parts blend.|Tradition and modernity form a continuum.
+10|Cradle of civilisation|A region where civilisation first emerged.|The Indus Valley is a cradle of civilisation.
+10|Syncretic culture|Culture formed by blending traditions.|Ganga-Jamuni tehzeeb is syncretic.

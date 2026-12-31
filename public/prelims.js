@@ -24,6 +24,7 @@ const css = `
 .opt:hover{border-color:var(--acc)}.opt b{min-width:22px;color:var(--mut)}
 .opt.sel{border-color:var(--acc);background:var(--accb)}.opt.sel b{color:var(--acc)}
 .opt.right{border-color:var(--ok);background:rgba(19,160,90,.12)}.opt.wrongpick{border-color:var(--bad);background:rgba(221,68,68,.12)}
+.orow{display:flex;gap:8px;align-items:stretch;margin-bottom:8px}.orow .opt{margin-bottom:0;flex:1}.xbtn{flex:none;width:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--mut);cursor:pointer;font-size:1rem}.xbtn:hover{border-color:var(--bad);color:var(--bad)}.xbtn.on{background:rgba(221,68,68,.12);border-color:var(--bad);color:var(--bad)}.opt.struck{opacity:.45}.opt.struck span{text-decoration:line-through}.elim{border:1px dashed var(--line);border-radius:10px;padding:9px 12px;margin:2px 0 10px;font-size:.86rem;color:var(--mut)}.elim b{color:var(--text)}
 .opt .tag{margin-left:auto;font-size:.75rem;font-weight:600;white-space:nowrap}
 .pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px}
 .pal button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 0;cursor:pointer;font-variant-numeric:tabular-nums;font-size:.85rem}
@@ -45,7 +46,7 @@ const css = `
 `;
 document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
-const PRE_TABS = [["p_tree", "Practice"], ["p_ana", "Analysis"], ["p_trap", "Trap patterns"], ["p_group", "Groups"], ["p_org", "Govt & Defence"], ["p_bank", "Question bank"], ["p_hist", "Tests & scores"]];
+const PRE_TABS = [["p_tree", "Practice"], ["p_trap", "Trap patterns"], ["p_group", "Groups"], ["p_bank", "Question bank"], ["p_hist", "Tests & scores"], ["p_papers", "Papers"]];
 let SUBJ = localStorage.getItem("preSubj") || "", EXAM = localStorage.getItem("preExam") ?? "UPSC CSE", VIEW = localStorage.getItem("preView") || "year";
 let TEST = null, CURQ = 0, RESP = {}, TSTART = 0, QSTART = 0, TICK = null, REVIEW = null, RVF = "all";
 const pct = (a, b) => (b ? Math.round(100 * a / b) : 0);
@@ -70,12 +71,13 @@ window.preShow = async function (t) {
   try { localStorage.setItem("tab", t === "p_run" ? "p_tree" : t) } catch (e) {}
   if (t !== "p_run") clearInterval(TICK);
   if (t === "p_tree") return treeView();
-  if (t === "p_ana") return anaView();
+  if (t === "p_ana") return treeView();
   if (t === "p_trap") return window.trapView ? trapView() : null;
   if (t === "p_group") return window.groupView ? groupView() : null;
-  if (t === "p_org") return window.orgView ? orgView() : null;
+  if (t === "p_org") return treeView();
   if (t === "p_search") return window.searchView ? searchView() : null;
   if (t === "p_bank") return bankView();
+  if (t === "p_papers") { $("#pre").innerHTML = ""; return window.PP && PP.view(window.PRE_PK || "PRE_GS", $("#pre")); }
   if (t === "p_hist") return histView();
 };
 const subjSel = () => (PREMETA?.subjects?.length > 1) ? `<label class="chk">Subject <select onchange="preSetSubj(this.value)"><option value="">All subjects</option>${PREMETA.subjects.map(s => `<option ${s === SUBJ ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></label>` : "";
@@ -145,7 +147,8 @@ function drawQ() {
   const q = TEST.questions[CURQ], r = RESP[q.qid] || {};
   $("#rQ").innerHTML = `<div class="meta mut">Q${CURQ + 1} of ${TEST.questions.length} · ${esc(q.examTag || q.exam)} · ${esc(q.theme)} · <i>${esc(q.pattern?.qtype || "")}</i></div>
    <div class="qtext">${esc(q.stem)}</div>
-   ${["a", "b", "c", "d"].map(k => `<button class="opt ${r.ans === k ? "sel" : ""}" onclick="prePick('${k}')"><b>(${k})</b><span>${esc(q.options?.[k] || "—")}</span></button>`).join("")}
+   ${["a", "b", "c", "d"].map(k => { const st = (r.struck || []).includes(k); return `<div class="orow"><button class="opt ${r.ans === k ? "sel" : ""} ${st ? "struck" : ""}" onclick="prePick('${k}')"><b>(${k})</b><span>${esc(q.options?.[k] || "—")}</span></button><button class="xbtn ${st ? "on" : ""}" title="${st ? "Bring this option back" : "Strike this option out"} (Shift+${k.toUpperCase()})" onclick="preStrike('${k}')">${st ? "↺" : "✕"}</button></div>`; }).join("")}
+   ${elimNote(r)}
    ${q.needsReview ? `<div class="warnq">⚠ This question came from an OCR scan and may contain a typo. Check the explanation after you submit.</div>` : ""}
    <div class="acts"><button class="btn g" onclick="preGo(${CURQ - 1})" ${CURQ ? "" : "disabled"}>← Prev</button>
    <button class="btn g" onclick="preMark()">${r.flag ? "★ Marked for review" : "☆ Mark for review"}</button><button class="btn g" onclick="prePick(null)">Clear</button>
@@ -154,6 +157,12 @@ function drawQ() {
   $("#rAns").textContent = `${answered}/${TEST.questions.length} answered`;
   $("#rPal").innerHTML = TEST.questions.map((x, i) => { const s = RESP[x.qid] || {}; return `<button class="${s.ans ? "ans" : ""} ${s.flag ? "mk" : ""} ${i === CURQ ? "cur" : ""}" onclick="preGo(${i})">${i + 1}</button>`; }).join("");
 }
+function elimNote(r) {
+  const n = 4 - (r.struck || []).length, R = TEST.marking?.right ?? 2, W = Math.abs(TEST.marking?.wrong ?? -0.66), ev = R / n - W * (1 - 1 / n);
+  const adv = n === 1 ? "Only one left: answer it." : n === 4 ? "Nothing struck yet. Strike any option you are sure is wrong. A blind guess earns about nothing." : ev > 0.05 ? `Worth a guess: about ${ev >= 0 ? "+" : ""}${ev.toFixed(2)} marks per attempt.` : "Not worth guessing yet.";
+  return `<div class="elim">Options left: <b>${n}</b> of 4 · ${adv} <span style="float:right">Strike with ✕ or Shift + A–D</span></div>`;
+}
+window.preStrike = k => { const q = TEST.questions[CURQ]; track(); const r = RESP[q.qid], a = r.struck || (r.struck = []), i = a.indexOf(k); if (i >= 0) a.splice(i, 1); else { a.push(k); if (r.ans === k) r.ans = null; } saveLocal(); drawQ(); };
 window.prePick = k => { const q = TEST.questions[CURQ]; track(); RESP[q.qid].ans = RESP[q.qid].ans === k ? null : k; saveLocal(); drawQ(); };
 window.preMark = () => { const q = TEST.questions[CURQ]; track(); RESP[q.qid].flag = !RESP[q.qid].flag; saveLocal(); drawQ(); };
 window.preGo = i => { if (i < 0 || i >= TEST.questions.length) return; track(); CURQ = i; saveLocal(); drawQ(); window.scrollTo({ top: 0 }); };
@@ -170,13 +179,14 @@ window.preSubmit = async function () {
 document.addEventListener("keydown", e => {
   if (TAB !== "p_run" || !TEST || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
   const k = e.key.toLowerCase();
+  if (e.shiftKey && "abcd".includes(k) && k.length === 1) { e.preventDefault(); preStrike(k); return; }
   if ("abcd".includes(k) && k.length === 1) prePick(k); else if (k >= "1" && k <= "4") prePick("abcd"[+k - 1]);
   else if (e.key === "ArrowRight") preGo(CURQ + 1); else if (e.key === "ArrowLeft") preGo(CURQ - 1);
   else if (k === "m") preMark(); else if (k === "x") prePick(null);
 });
 
 /* ---------------- Result + review ---------------- */
-function outcome(q) { const a = REVIEW.responses?.[q.qid]?.ans; return !a ? "skip" : a === q.answer ? "ok" : "bad"; }
+function outcome(q) { if (q.dropped) return "drop"; const a = REVIEW.responses?.[q.qid]?.ans; return !a ? "skip" : a === q.answer ? "ok" : "bad"; }
 function resultView() {
   TAB = "p_run"; head(); const R = REVIEW.result, qs = REVIEW.questions;
   const risky = qs.filter(q => outcome(q) === "bad").length;
@@ -192,7 +202,7 @@ function resultView() {
    <div class="prog" style="height:10px;display:flex"><i style="width:${pct(R.correct, R.n)}%;background:var(--ok)"></i><i style="width:${pct(R.wrong, R.n)}%;background:var(--bad)"></i></div>
    <div class="note">${insight(R, risky, flags.length, flagOk, flagBad)}</div></div>
   <div class="grid g2 sp"><div class="card"><h3>By topic</h3><div class="wrap">${tbl(R.byTheme, "Topic")}</div></div><div class="card"><h3>By question type</h3><div class="wrap">${tbl(R.byType, "Type")}</div></div></div>
-  <div class="card sp" id="rv"><h3>Review every question</h3><div class="rv-filter">${[["all", "All"], ["bad", "Wrong"], ["skip", "Skipped"], ["ok", "Correct"], ["flag", "Marked"]].map(([k, l]) => `<button class="chip ${RVF === k ? "on" : ""}" onclick="preRvf('${k}')">${l} (${k === "all" ? qs.length : k === "flag" ? flags.length : qs.filter(q => outcome(q) === k).length})</button>`).join("")}</div>
+  <div class="card sp" id="rv"><h3>Review every question</h3><div class="rv-filter">${[["all", "All"], ["bad", "Wrong"], ["skip", "Skipped"], ["ok", "Correct"], ["flag", "Marked"], ...(qs.some(q => q.dropped) ? [["drop", "Dropped by UPSC"]] : [])].map(([k, l]) => `<button class="chip ${RVF === k ? "on" : ""}" onclick="preRvf('${k}')">${l} (${k === "all" ? qs.length : k === "flag" ? flags.length : qs.filter(q => outcome(q) === k).length})</button>`).join("")}</div>
   <div class="pal" id="rvPal" style="margin-bottom:14px"></div><div id="rvQ"></div></div>`;
   drawReview();
 }
@@ -216,20 +226,21 @@ function drawReview() {
 }
 window.preRvGo = i => { const n = rvList().length; if (i < 0 || i >= n) return; CURQ = i; drawReview(); document.getElementById("rvQ").scrollIntoView({ block: "nearest" }); };
 window.preRetry = async function (which) {
-  const ids = REVIEW.questions.filter(q => outcome(q) !== "ok").map(q => q.qid);
+  const ids = REVIEW.questions.filter(q => !["ok", "drop"].includes(outcome(q))).map(q => q.qid);
   if (!ids.length) return alert("Nothing to retake: everything was correct.");
   await createTest({ qids: ids, order: "random", title: "Retake: " + REVIEW.title });
 };
 
 // Shared question card with answer, explanation and analysis (used in review + bank)
 function qReviewCard(q, picked, r = {}) {
-  const res = !picked ? "Skipped" : picked === q.answer ? "Correct" : "Wrong";
-  const col = !picked ? "var(--mut)" : picked === q.answer ? "var(--ok)" : "var(--bad)";
+  const res = q.dropped ? "Dropped by UPSC, not scored" : !picked ? "Skipped" : picked === q.answer ? "Correct" : "Wrong";
+  const col = q.dropped || !picked ? "var(--mut)" : picked === q.answer ? "var(--ok)" : "var(--bad)";
   const A = q.analysis || {};
   return `<div class="meta mut"><b style="color:${col}">${picked !== undefined ? res : ""}</b> ${picked !== undefined ? "·" : ""} ${esc(q.examTag || q.exam)} · ${esc(q.unit)} → <b>${esc(q.theme)}</b> · <i>${esc(q.pattern?.qtype || "")}</i>${r.secs ? ` · ${Math.round(r.secs)}s spent` : ""}${q.stats?.attempts ? ` · your record ${q.stats.correct}/${q.stats.attempts}` : ""}</div>
   <div class="qtext">${esc(q.stem)}</div>
-  ${["a", "b", "c", "d"].map(k => `<div class="opt ${k === q.answer ? "right" : ""} ${k === picked && k !== q.answer ? "wrongpick" : ""}"><b>(${k})</b><span>${esc(q.options?.[k] || "—")}</span>
-   ${k === q.answer ? `<span class="tag" style="color:var(--ok)">✓ Correct answer</span>` : k === picked ? `<span class="tag" style="color:var(--bad)">✗ Your answer</span>` : ""}</div>`).join("")}
+  ${["a", "b", "c", "d"].map(k => `<div class="opt ${k === q.answer ? "right" : ""} ${k === picked && k !== q.answer && !q.dropped ? "wrongpick" : ""}"><b>(${k})</b><span>${esc(q.options?.[k] || "—")}</span>
+   ${k === q.answer ? `<span class="tag" style="color:var(--ok)">${q.dropped ? "Likely intended answer (question dropped by UPSC)" : "✓ Correct answer"}</span>` : k === picked ? `<span class="tag" style="color:var(--bad)">✗ Your answer</span>` : ""}</div>`).join("")}
+  ${(r.struck || []).length ? `<div class="elim">Your eliminations: <b>${r.struck.map(k => "(" + k + ")").join(", ")}</b> · ${r.struck.includes(q.answer) ? `<b style="color:var(--bad)">You struck the correct answer (${q.answer}).</b> Strike only options you are sure are wrong.` : `<b style="color:var(--ok)">The correct answer stayed in.</b>${picked && picked !== q.answer ? " You narrowed it down, then picked the wrong survivor: re-check the statements that separate the options left." : ""}`}</div>` : ""}
   ${A.trap ? `<div class="an trap"><h4>The trap in this question</h4><p>${esc(A.trap)}</p></div>` : ""}
   ${A.concept ? `<div class="an exp"><h4>Concept: what makes the answer right</h4><p>${esc(A.concept)}</p></div>` : ""}
   ${A.approach ? `<div class="an tip"><h4>How to crack it in the exam</h4><p>${esc(A.approach)}</p></div>` : ""}

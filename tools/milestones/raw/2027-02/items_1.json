@@ -1,0 +1,942 @@
+[
+{
+"id": "0204-chauri-chaura-1922",
+"date": "1922-02-04",
+"year": 1922,
+"title": "Chauri Chaura incident and suspension of the Non-Cooperation Movement",
+"cat": "History",
+"age": 105,
+"label": "105th anniversary",
+"bg": "On 4 February 1922 a procession of volunteers at Chauri Chaura (Gorakhpur, United Provinces) clashed with police; a mob set the police station on fire and policemen were killed. Gandhi, committed to non-violence, had the Congress Working Committee suspend the movement at Bardoli on 12 February 1922.",
+"facts": [
+"Chauri Chaura is in Gorakhpur district, United Provinces; the clash was on 4 February 1922.",
+"22 policemen died when the thana was set on fire (some accounts say 23).",
+"Gandhi had the Non-Cooperation Movement halted on 12 February 1922; the Congress Working Committee's Bardoli resolution suspended mass civil disobedience.",
+"Gandhi was arrested on 10 March 1922 and sentenced to six years for sedition; released in February 1924 on health grounds.",
+"On appeal (30 April 1923) the Allahabad High Court upheld 19 of the trial court's death sentences (about 170); those 19 were hanged in July 1923. Madan Mohan Malaviya led the defence (UPSC Prelims 2025 answer)."
+],
+"present": "Centenary commemoration (2021-22) revived debate on Gandhi's decision and on subaltern agency; the Prelims 2025 question on defence of the accused shows UPSC now asks incident-level detail.",
+"link": {
+"papers": [
+"GS1",
+"PRELIMS",
+"PSIR1"
+],
+"micro": [
+"Non-Cooperation Movement: programme, spread, withdrawal",
+"Gandhian methods and non-violence"
+],
+"psir": [
+"Indian nationalism; Gandhi"
+]
+},
+"pyq": [
+{
+"y": 2025,
+"paper": "PRELIMS",
+"theme": "Who defended people arrested after Chauri Chaura",
+"kind": "direct",
+"note": "Incident-level fact: Malaviya"
+},
+{
+"y": 2025,
+"paper": "PRELIMS",
+"theme": "Statements on Non-Cooperation Movement (Swaraj by peaceful means, boycott, non-violence)",
+"kind": "direct",
+"note": "Programme and ideology of NCM"
+},
+{
+"y": 2018,
+"paper": "PRELIMS",
+"theme": "Non-Cooperation Movement participation of peasants",
+"kind": "thematic",
+"note": "Regional spread of NCM"
+},
+{
+"y": 2021,
+"paper": "GS1",
+"theme": "Gandhi's constructive programme during NCM and CDM",
+"kind": "thematic",
+"note": "Methods and constructive work"
+}
+],
+"pre": {
+"facts": [
+"Chauri Chaura: 4 Feb 1922; Bardoli resolution 12 Feb 1922.",
+"Non-Cooperation was launched after the Nagpur/Calcutta decisions of 1920 and the Khilafat issue.",
+"Malaviya argued the appeal for the accused."
+],
+"traps": [
+"Bardoli Satyagraha of 1928 (Vallabhbhai Patel) differs from the Bardoli resolution of 1922.",
+"Chauri Chaura is in Uttar Pradesh (then United Provinces), not Bihar or Bengal."
+]
+},
+"mains": {
+"dims": [
+"Gandhi's insistence on means over ends versus the cost to momentum; critics (Subhas Bose, Nehru's private disquiet) saw it as a blunder.",
+"Peasant and local militancy exceeded the Congress leadership's control, raising class and discipline issues.",
+"Colonial state used the incident to repress, reviving the sedition charge against Gandhi."
+],
+"way": [
+"Present the withdrawal as a strategic-moral choice, citing both criticism and Gandhi's own logic.",
+"Link to later movements (CDM 1930, Quit India 1942) to show lessons on discipline and organisation."
+]
+},
+"mcq": [
+{
+"q": "The Non-Cooperation Movement was suspended following which sequence?",
+"opts": [
+"Dandi march then Bardoli resolution",
+"Chauri Chaura incident then Bardoli resolution",
+"Gandhi-Irwin Pact then Chauri Chaura",
+"Jallianwala Bagh then Nagpur session"
+],
+"ans": "B",
+"exp": "Chauri Chaura (4 Feb 1922) led to the Bardoli resolution (12 Feb 1922)."
+},
+{
+"q": "Who defended the Chauri Chaura accused before the Allahabad High Court?",
+"opts": [
+"Motilal Nehru",
+"Madan Mohan Malaviya",
+"C. R. Das",
+"Tej Bahadur Sapru"
+],
+"ans": "B",
+"exp": "Malaviya led the defence on appeal; the High Court cut the large number of trial death sentences to 19 (Prelims 2025 answer: Malaviya and Krishna Kant)."
+}
+],
+"angles": [
+"Was Gandhi justified in calling off the Non-Cooperation Movement after Chauri Chaura?",
+"Non-violence as strategy or creed: discuss with 1922 evidence."
+],
+"examples": [
+"Gorakhpur sessions court sentenced about 170 to death; the High Court upheld 19 (30 April 1923). Sources vary on how many Malaviya saved (about 153-156).",
+"Later CDM 1930 built discipline mechanisms after the lesson of 1922."
+],
+"data": [],
+"src": [
+{
+"t": "Chauri Chaura incident (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident"
+},
+{
+"t": "Gandhi chronology 1922",
+"u": "https://www.gandhiserve.net/about-mahatma-gandhi/chronologies/chronology-1922/"
+}
+]
+},
+{
+"id": "0210-brussels-lai-1927",
+"date": "1927-02-10",
+"year": 1927,
+"title": "Brussels Congress and founding of the League Against Imperialism",
+"cat": "IR",
+"age": 100,
+"label": "Centenary",
+"bg": "The International Congress against Colonial Oppression and Imperialism met at the Egmont Palace, Brussels, from 10 February 1927. It founded the League Against Imperialism, with Willi Munzenberg and Comintern support. Jawaharlal Nehru attended for the Indian National Congress, linking Indian nationalism with global anti-colonial movements.",
+"facts": [
+"Held at the Egmont Palace, Brussels, from 10 February 1927; about 174-175 delegates from 30-odd countries and colonies attended.",
+"The League Against Imperialism was set up with Comintern backing and organised by Willi Munzenberg.",
+"Nehru attended as representative of the Indian National Congress, which had been invited.",
+"The Congress's Madras session (December 1927) endorsed the League's anti-imperialist line and passed a complete independence resolution.",
+"The League was active until about 1937 (Open University summary)."
+],
+"present": "The Centenary invites comparison with Bandung 1955, NAM and today's Global South diplomacy; PSIR asks on India's anti-colonial foreign policy roots.",
+"link": {
+"papers": [
+"GS1",
+"PSIR2",
+"PSIR1"
+],
+"micro": [
+"Indian national movement and international anti-colonial linkages",
+"Nehru's internationalism"
+],
+"psir": [
+"Evolution of India's foreign policy; NAM"
+]
+},
+"pyq": [
+{
+"y": 2018,
+"paper": "PSIR2",
+"theme": "NAM as unique contribution of the non-Western world",
+"kind": "thematic",
+"note": "Roots of anti-colonial solidarity"
+},
+{
+"y": 2023,
+"paper": "GS1",
+"theme": "Tribal response to colonial oppression",
+"kind": "thematic",
+"note": "Anti-colonial resistance theme"
+}
+],
+"pre": {
+"facts": [
+"Brussels Congress: February 1927; League Against Imperialism.",
+"Nehru represented the INC at Brussels.",
+"Madras Congress 1927 presided by M. A. Ansari passed the independence resolution."
+],
+"traps": [
+"League Against Imperialism is not the League of Nations.",
+"Bandung (1955) and Belgrade (1961) came much later than Brussels."
+]
+},
+"mains": {
+"dims": [
+"Nehru's worldview of anti-imperialism, socialism and internationalism emerged here.",
+"Comintern influence created tensions with liberal nationalists in the Congress.",
+"Early Third World solidarity foreshadowed Asian Relations Conference 1947 and Bandung."
+],
+"way": [
+"Link Brussels to the Panchsheel-NAM lineage to show continuity of India's foreign policy.",
+"Use it to illustrate that the freedom struggle was also an international movement."
+]
+},
+"mcq": [
+{
+"q": "The League Against Imperialism was founded at a congress held in which city in 1927?",
+"opts": [
+"Geneva",
+"Brussels",
+"Moscow",
+"Berlin"
+],
+"ans": "B",
+"exp": "The founding congress met in Brussels in February 1927."
+},
+{
+"q": "Who represented the Indian National Congress at Brussels 1927?",
+"opts": [
+"Subhas Bose",
+"Jawaharlal Nehru",
+"Motilal Nehru",
+"M. N. Roy"
+],
+"ans": "B",
+"exp": "Nehru attended on behalf of the INC."
+}
+],
+"angles": [
+"Trace the international dimensions of India's freedom struggle with reference to Brussels 1927.",
+"How did Nehru's internationalism shape India's non-alignment?"
+],
+"examples": [
+"Asian Relations Conference, New Delhi, March 1947.",
+"Bandung Conference 1955 as heir of anti-colonial networking."
+],
+"data": [],
+"src": [
+{
+"t": "League Against Imperialism and Colonial Oppression",
+"u": "https://en.wikipedia.org/wiki/League_Against_Imperialism_and_Colonial_Oppression"
+},
+{
+"t": "Open University: League Against Imperialism",
+"u": "https://www5.open.ac.uk/research-projects/making-britain/content/league-against-imperialism"
+}
+]
+},
+{
+"id": "0201-provincial-elections-1937",
+"date": "1937-02-20",
+"year": 1937,
+"title": "1937 provincial elections under the Government of India Act 1935 (polling 18 Jan-20 Feb)",
+"cat": "Polity",
+"age": 90,
+"label": "90th anniversary",
+"unverified": true,
+"bg": "Elections to provincial legislatures in the 11 provinces of British India were held from 18 January to 20 February 1937 under the Government of India Act 1935, which took effect for provinces on 1 April 1937. The Congress won clear majorities in five provinces and went on to form ministries after a dispute over governors' powers.",
+"facts": [
+"Polling ran from 18 January to 20 February 1937 across the 11 provinces (Wikipedia, fetched); results were complete by 20 February.",
+"The provincial part of the Government of India Act 1935 came into force on 1 April 1937; provincial autonomy replaced dyarchy.",
+"The electorate was about 30 million, roughly one-sixth of adults (Wikipedia); the 10-12 per cent of population figure is the textbook number (from memory).",
+"Congress won absolute majorities in five provinces by the usual count (Madras, UP, Bihar, Central Provinces, Orissa; from memory); sources conflict on 5, 6 or 7 and on Bombay and NWFP, so the count is unreconciled.",
+"Congress ministries took office in July 1937 after assurance on governors' powers, and resigned in October-November 1939 over India being declared at war without consultation."
+],
+"present": "The Act of 1935 is a major source of the Constitution's provisions (federal scheme, Governor, emergency, PSC; 'about 250 provisions' is a commonly quoted figure, from memory); the 90th year is a ready hook for Constitution-making links.",
+"link": {
+"papers": [
+"GS1",
+"GS2",
+"PRELIMS",
+"PSIR1"
+],
+"micro": [
+"Government of India Act 1935 and provincial autonomy",
+"Congress ministries 1937-39"
+],
+"psir": [
+"Constitutional development in colonial India"
+]
+},
+"pyq": [
+{
+"y": 2017,
+"paper": "PRELIMS",
+"theme": "1937 provincial elections: franchise share, depressed classes",
+"kind": "direct",
+"note": "Franchise percentage and election features"
+},
+{
+"y": 2024,
+"paper": "PRELIMS",
+"theme": "Government of India Act 1935 provisions (All-India Federation)",
+"kind": "direct",
+"note": "Federation never came into being"
+},
+{
+"y": 2016,
+"paper": "GS2",
+"theme": "Did GoI Act 1935 lay down a federal constitution?",
+"kind": "thematic",
+"note": "Federalism features of 1935 Act"
+}
+],
+"pre": {
+"facts": [
+"Provincial autonomy began 1 April 1937 and abolished dyarchy in provinces.",
+"Federal part of the 1935 Act never came into operation.",
+"Franchise covered roughly 10-12 per cent of the population."
+],
+"traps": [
+"The Act introduced dyarchy at the Centre, not in provinces (reverse of 1919).",
+"Congress ministries were not formed in all 11 provinces in 1937."
+]
+},
+"mains": {
+"dims": [
+"Ministries demonstrated Congress administrative capacity and mass connection.",
+"Governor's special powers weakened autonomy claims.",
+"Congress-League relations soured, feeding the Pakistan demand."
+],
+"way": [
+"Use the 1937-39 experience to show how colonial legacy shaped India's federal and Governor provisions.",
+"Contrast limited franchise then with universal adult franchise from 1950."
+]
+},
+"mcq": [
+{
+"q": "The Government of India Act 1935 introduced which feature at the provincial level?",
+"opts": [
+"Dyarchy",
+"Provincial autonomy",
+"Separate electorates for the first time",
+"Bicameral Centre only"
+],
+"ans": "B",
+"exp": "It ended provincial dyarchy and gave provincial autonomy."
+},
+{
+"q": "Congress ministries resigned in 1939 mainly because",
+"opts": [
+"Simon Commission arrived",
+"India was declared at war without consultation",
+"Cripps Mission failed",
+"Cabinet Mission arrived"
+],
+"ans": "B",
+"exp": "Viceroy declared India at war with Germany without consulting Indian legislatures."
+}
+],
+"angles": [
+"Assess the working of provincial autonomy and the Congress ministries 1937-39.",
+"How far is the Indian Constitution a continuation of the Government of India Act 1935?"
+],
+"examples": [
+"Wardha Scheme of education 1937 and Zakir Husain Committee.",
+"Pirpur Report and Muslim League grievances against Congress rule."
+],
+"data": [],
+"src": [
+{
+"t": "1937 Indian provincial elections (Wikipedia, fetched; counts inconsistent)",
+"u": "https://en.wikipedia.org/wiki/1937_Indian_provincial_elections"
+},
+{
+"t": "Government of India Act 1935 (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
+}
+]
+},
+{
+"id": "0220-attlee-statement-1947",
+"date": "1947-02-20",
+"year": 1947,
+"title": "Attlee's statement: British withdrawal by June 1948; Mountbatten named Viceroy",
+"cat": "History",
+"age": 80,
+"label": "80th anniversary",
+"bg": "On 20 February 1947 Prime Minister Clement Attlee told Parliament that the British Government would transfer power to responsible Indian hands by a date not later than June 1948, and that Lord Wavell would be replaced by Lord Mountbatten.",
+"facts": [
+"Statement made 20 February 1947 in the Commons and Lords; deadline: not later than June 1948.",
+"Wavell was replaced by Mountbatten, who took office as Viceroy on 24 March 1947.",
+"If a fully representative Constituent Assembly did not emerge, the Government would consider to whom power should be handed.",
+"Mountbatten advanced the timetable; the Plan of 3 June 1947 set 15 August 1947.",
+"The Indian Independence Act 1947 received assent on 18 July 1947."
+],
+"present": "Eightieth year revives debate on British responsibility for hurried partition and on archival releases; Constituent Assembly lineage.",
+"link": {
+"papers": [
+"GS1",
+"PRELIMS",
+"PSIR1"
+],
+"micro": [
+"Transfer of power 1946-47",
+"Mountbatten Plan and Partition"
+],
+"psir": [
+"Partition and its legacy"
+]
+},
+"pyq": [
+{
+"y": 2022,
+"paper": "PRELIMS",
+"theme": "Cripps Mission proposals",
+"kind": "thematic",
+"note": "Earlier British proposals leading to 1947 settlement"
+},
+{
+"y": 2015,
+"paper": "GS1",
+"theme": "Constituent Assembly's work and Constitution-making",
+"kind": "thematic",
+"note": "Constitution-making context"
+}
+],
+"pre": {
+"facts": [
+"Attlee statement: 20 Feb 1947; deadline June 1948.",
+"Mountbatten arrived March 1947; Plan 3 June 1947.",
+"Indian Independence Act: 18 July 1947; independence 15 August 1947."
+],
+"traps": [
+"Attlee Declaration is different from the Cripps Declaration (1942) and Cabinet Mission Plan (1946).",
+"The June 1948 deadline was advanced to August 1947, not postponed."
+]
+},
+"mains": {
+"dims": [
+"Why Britain chose to leave: post-war exhaustion, RIN mutiny 1946, Labour policy.",
+"Role of Mountbatten in speeding partition and violence.",
+"Constitutional implications: dominion status, princely states."
+],
+"way": [
+"Weigh structural causes and individual decisions when judging 1947.",
+"Use archival evidence to separate hurried transfer from inevitability."
+]
+},
+"mcq": [
+{
+"q": "Attlee's February 1947 statement fixed which latest date for transfer of power?",
+"opts": [
+"January 1948",
+"June 1948",
+"August 1947",
+"December 1948"
+],
+"ans": "B",
+"exp": "Not later than June 1948."
+},
+{
+"q": "Who succeeded Wavell as Viceroy in 1947?",
+"opts": [
+"Linlithgow",
+"Mountbatten",
+"Irwin",
+"Wellesley"
+],
+"ans": "B",
+"exp": "Mountbatten replaced Wavell."
+}
+],
+"angles": [
+"Evaluate Mountbatten's role in the transfer of power.",
+"Was Partition inevitable by February 1947?"
+],
+"examples": [
+"RIN mutiny February 1946 as signal of declining loyalty of the forces.",
+"Radcliffe Line announced 17 August 1947."
+],
+"data": [],
+"src": [
+{
+"t": "Hansard Lords 20 February 1947: Indian Policy",
+"u": "https://api.parliament.uk/historic-hansard/lords/1947/feb/20/indian-policy"
+},
+{
+"t": "Attlee's Declaration and British Withdrawal",
+"u": "https://www.gktoday.in/attlees-declaration-and-british-withdrawal/"
+}
+]
+},
+{
+"id": "0221-bengali-language-movement-1952",
+"date": "1952-02-21",
+"year": 1952,
+"title": "Bengali Language Movement and Language Martyrs Day, Dhaka",
+"cat": "Society",
+"age": 75,
+"label": "75th anniversary",
+"bg": "On 21 February 1952 police fired on students protesting in Dhaka against Pakistan's refusal to give Bengali state-language status. The deaths became the symbol of East Pakistan's linguistic nationalism and later of the Bangladesh movement. UNESCO proclaimed 21 February International Mother Language Day in 1999.",
+"facts": [
+"21 February 1952, Dhaka: students defied Section 144 and police opened fire near the East Bengal Legislative Assembly; martyrs named include Abdus Salam, Abul Barkat, Rafiq Uddin Ahmed and Abdul Jabbar (government reported 3 dead; disputed).",
+"Jinnah declared on 21 March 1948 at Dhaka that 'Urdu, and only Urdu' would be the state language, triggering protest.",
+"The National Assembly granted Bengali official status on 7 May 1954; the 1956 Constitution (29 Feb 1956) made it an official language alongside Urdu.",
+"UNESCO proclaimed 21 February International Mother Language Day on 17 November 1999; first observed in 2000 (from memory).",
+"The movement fed the Six-Point demand (1966) and the 1971 liberation war (from memory)."
+],
+"present": "International Mother Language Day on 21 February 2027 falls in the 75th year after the martyrdom; India's language politics (three-language formula, Eighth Schedule) provide parallel debate.",
+"link": {
+"papers": [
+"GS1",
+"GS2",
+"PRELIMS",
+"PSIR2"
+],
+"micro": [
+"Language and nation-building in South Asia",
+"Linguistic reorganisation in India"
+],
+"psir": [
+"India and neighbours: Bangladesh"
+]
+},
+"pyq": [
+{
+"y": 2021,
+"paper": "PRELIMS",
+"theme": "21 February as International Mother Language Day; demand for Bangla as national language",
+"kind": "direct",
+"note": "Statements on UNESCO observance and Bangla"
+},
+{
+"y": 2016,
+"paper": "GS1",
+"theme": "Formation of linguistic states and Indian unity",
+"kind": "thematic",
+"note": "Language and national integration"
+},
+{
+"y": 2013,
+"paper": "GS1",
+"theme": "Compulsions behind India's role in Bangladesh emergence",
+"kind": "thematic",
+"note": "Origins of Bangladesh"
+}
+],
+"pre": {
+"facts": [
+"International Mother Language Day is 21 Feb, proclaimed by UNESCO (not UNICEF) in 1999.",
+"Language Martyrs' memorial: Shaheed Minar, Dhaka.",
+"The movement was in East Pakistan, now Bangladesh."
+],
+"traps": [
+"The day was declared by UNESCO, not UNICEF or the UN General Assembly directly.",
+"Bangladesh Independence Day is 26 March, not 21 February."
+]
+},
+"mains": {
+"dims": [
+"Language as a marker of identity versus a centralising nation-building project.",
+"Economic and political marginalisation of East Pakistan compounded the cultural grievance.",
+"Lessons for multilingual states, including India."
+],
+"way": [
+"Accommodate linguistic diversity through federal and three-language policy flexibility.",
+"Promote mother-tongue education per NEP 2020 without coercion."
+]
+},
+"mcq": [
+{
+"q": "International Mother Language Day is observed on",
+"opts": [
+"21 January",
+"21 February",
+"21 March",
+"26 March"
+],
+"ans": "B",
+"exp": "21 February, in memory of the 1952 Dhaka martyrs."
+},
+{
+"q": "Which body proclaimed International Mother Language Day?",
+"opts": [
+"UNICEF",
+"UNESCO",
+"UNDP",
+"WHO"
+],
+"ans": "B",
+"exp": "UNESCO, 1999."
+}
+],
+"angles": [
+"How did language politics shape the break-up of Pakistan?",
+"Language and nation-building: compare Pakistan 1952 with India's linguistic reorganisation."
+],
+"examples": [
+"States Reorganisation Act 1956 in India.",
+"Sri Lanka's Sinhala Only Act 1956 as a comparable case."
+],
+"data": [],
+"src": [
+{
+"t": "Bengali Language Movement (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Bengali_Language_Movement"
+}
+]
+},
+{
+"id": "0224-second-general-election-1957",
+"date": "1957-02-24",
+"year": 1957,
+"title": "Second general election and Kerala's first communist government",
+"cat": "Polity",
+"age": 70,
+"label": "Platinum jubilee",
+"bg": "India's second Lok Sabha election ran from 24 February to 14 March 1957. Congress won 371 of 494 seats with about 47.8 per cent of votes. In Kerala, the Communists won 60 of 126 seats in the assembly election (28 February-11 March) and formed the first elected communist government in India, dismissed under Article 356 in 1959.",
+"facts": [
+"Voting period: 24 February to 14 March 1957 (Wikipedia/ECI-based summary).",
+"Congress won 371 of 494 seats (about 47.8% votes); CPI second with 27 seats.",
+"Kerala assembly: Communist Party won 60 of 126 seats; EMS Namboodiripad led the first elected communist state government.",
+"That government was dismissed in 1959 using Article 356 after the 'Liberation Struggle'.",
+"The first Lok Sabha election (1951-52) preceded this; the Second Lok Sabha was constituted in April 1957."
+],
+"present": "Seventy years on, Article 356, one-party dominance and ONOE debates connect to 1957; Kerala is again a polity case study.",
+"link": {
+"papers": [
+"GS2",
+"GS1",
+"PRELIMS",
+"PSIR1"
+],
+"micro": [
+"Party system: Congress dominance",
+"Article 356 and Centre-State relations"
+],
+"psir": [
+"Elections and party system in India"
+]
+},
+"pyq": [
+{
+"y": 2018,
+"paper": "PRELIMS",
+"theme": "First democratically elected communist party government in a State",
+"kind": "direct",
+"note": "Kerala 1957 sequencing question"
+},
+{
+"y": 2016,
+"paper": "PSIR1",
+"theme": "Pattern from one dominant party system to coalition politics",
+"kind": "thematic",
+"note": "Congress dominance"
+},
+{
+"y": 2017,
+"paper": "PSIR1",
+"theme": "One-party dominant system to one-party led coalition",
+"kind": "thematic",
+"note": "Party system evolution"
+}
+],
+"pre": {
+"facts": [
+"Kerala 1957: first democratically elected communist government in India, headed by EMS Namboodiripad.",
+"Dismissal in 1959 under Article 356.",
+"Second Lok Sabha: Congress 371 seats."
+],
+"traps": [
+"West Bengal and Tripura communist governments came later (1977, 1978).",
+"Do not confuse the first general election (1951-52) with the second (1957)."
+]
+},
+"mains": {
+"dims": [
+"Congress system under Nehru: dominance with limited competition.",
+"Misuse of Article 356 began with Kerala 1959.",
+"Land reform and education bill triggered the confrontation."
+],
+"way": [
+"Follow S. R. Bommai (1994) safeguards against arbitrary dismissal.",
+"Study Sarkaria/Punchhi on Governor's role."
+]
+},
+"mcq": [
+{
+"q": "The first elected communist government in India was formed in",
+"opts": [
+"West Bengal in 1977",
+"Kerala in 1957",
+"Tripura in 1978",
+"Andhra in 1952"
+],
+"ans": "B",
+"exp": "EMS Namboodiripad, Kerala, 1957."
+},
+{
+"q": "The Kerala ministry of 1957 was dismissed under",
+"opts": [
+"Article 352",
+"Article 356",
+"Article 360",
+"Article 370"
+],
+"ans": "B",
+"exp": "President's Rule under Article 356 in 1959."
+}
+],
+"angles": [
+"Congress dominance and its decline: trace from 1957 to 1967.",
+"Article 356: from Kerala 1959 to Bommai."
+],
+"examples": [
+"S. R. Bommai v Union of India 1994.",
+"Kerala Education Bill 1957."
+],
+"data": [],
+"src": [
+{
+"t": "1957 Indian general election",
+"u": "https://en.wikipedia.org/wiki/1957_Indian_general_election"
+},
+{
+"t": "1957 Kerala Legislative Assembly election",
+"u": "https://en.wikipedia.org/wiki/1957_Kerala_Legislative_Assembly_election"
+}
+]
+},
+{
+"id": "0214-tlatelolco-1967",
+"date": "1967-02-14",
+"year": 1967,
+"title": "Treaty of Tlatelolco opened for signature: first populated nuclear-weapon-free zone",
+"cat": "IR",
+"age": 60,
+"label": "Diamond jubilee",
+"bg": "The Treaty for the Prohibition of Nuclear Weapons in Latin America and the Caribbean was adopted in Mexico City on 14 February 1967. It created the first nuclear-weapon-free zone in a densely populated region and set up the OPANAL agency.",
+"facts": [
+"Adopted/opened for signature 14 February 1967 at Tlatelolco, Mexico City.",
+"Entry into force is dated 22 April 1968 by the UN and UK treaty database; some sources give 1969 (state-by-state waivers).",
+"All 33 states of Latin America and the Caribbean are now parties; Cuba ratified in October 2002.",
+"Protocol II binds the five NPT nuclear-weapon states not to threaten use against zone members.",
+"The agency OPANAL is headquartered in Mexico City; the treaty was a model for later zones (Rarotonga, Bangkok, Pelindaba, Semipalatinsk)."
+],
+"present": "The Treaty on the Prohibition of Nuclear Weapons entered into force in 2021; NWFZ models matter amid NPT Review Conference stalemates and India's non-signatory stance.",
+"link": {
+"papers": [
+"GS2",
+"PSIR2",
+"PRELIMS"
+],
+"micro": [
+"Nuclear non-proliferation regimes: NPT, CTBT, NWFZs",
+"Disarmament"
+],
+"psir": [
+"Nuclear proliferation and disarmament"
+]
+},
+"pyq": [
+{
+"y": 2016,
+"paper": "PSIR2",
+"theme": "Evolution of non-proliferation in post-Cold War",
+"kind": "thematic",
+"note": "NPT/CTBT and NWFZ architecture"
+}
+],
+"pre": {
+"facts": [
+"Tlatelolco: first NWFZ in a populated region (Latin America).",
+"Rarotonga (South Pacific), Bangkok (SE Asia), Pelindaba (Africa), Semipalatinsk (Central Asia) are later zones.",
+"India is not party to the NPT."
+],
+"traps": [
+"Antarctic Treaty 1959 is a demilitarised zone, not a Latin American treaty.",
+"NWFZ does not bind nuclear-weapon states unless they sign protocols."
+]
+},
+"mains": {
+"dims": [
+"Regional approach to disarmament amid Cold War stalemate.",
+"Cuban Missile Crisis 1962 as catalyst.",
+"Limitations: nuclear-weapon-state reservations and ship transit issues."
+],
+"way": [
+"Advocate zone approaches in West Asia and South Asia though geopolitics constrain.",
+"Strengthen verification and protocol ratification."
+]
+},
+"mcq": [
+{
+"q": "Which was the first nuclear-weapon-free zone in a densely populated region?",
+"opts": [
+"Rarotonga",
+"Tlatelolco",
+"Pelindaba",
+"Bangkok"
+],
+"ans": "B",
+"exp": "Treaty of Tlatelolco, 1967."
+},
+{
+"q": "The agency created by the Treaty of Tlatelolco is",
+"opts": [
+"OPANAL",
+"IAEA",
+"CTBTO",
+"OPCW"
+],
+"ans": "A",
+"exp": "OPANAL oversees compliance."
+}
+],
+"angles": [
+"Assess nuclear-weapon-free zones as tools of non-proliferation.",
+"Why has India stayed outside NPT but supports regional disarmament in principle?"
+],
+"examples": [
+"Cuba's accession in 2002 made it universal.",
+"Alfonso Garcia Robles, Nobel Peace Prize 1982."
+],
+"data": [],
+"src": [
+{
+"t": "UN Office for Disarmament Affairs: Treaty of Tlatelolco",
+"u": "https://www.un.org/nwfz/node/651"
+},
+{
+"t": "NTI: Tlatelolco Treaty",
+"u": "https://www.nti.org/education-center/treaties-and-regimes/treaty-prohibition-nuclear-weapons-latin-america-and-caribbean-lanwfz-tlatelolco-treaty/"
+}
+]
+},
+{
+"id": "0217-fourth-general-election-1967",
+"date": "1967-02-17",
+"year": 1967,
+"title": "Fourth general election: end of Congress monopoly",
+"cat": "Polity",
+"age": 60,
+"label": "Diamond jubilee",
+"bg": "Polling for the Fourth Lok Sabha and state assemblies ran from 17 to 21 February 1967. Congress won 283 of 520 contested Lok Sabha seats (40.78 per cent votes), down 78, and lost power in a number of states, ushering in coalition (Samyukta Vidhayak Dal) governments and defections.",
+"facts": [
+"Voting 17-21 February 1967; 520 seats contested, majority mark 261.",
+"Congress: 283 seats, 40.78% votes, down 78 seats from 1962.",
+"Congress lost power in around nine states (per summary sources) and in UP within a month.",
+"Defections ('Aya Ram, Gaya Ram' in Haryana) fed the case for the later Tenth Schedule (1985).",
+"DMK formed the government in Madras in March 1967, ending Congress rule in Tamil Nadu."
+],
+"present": "Sixty years later anti-defection law, coalition management and ONOE debates still rest on lessons of 1967.",
+"link": {
+"papers": [
+"GS2",
+"PRELIMS",
+"PSIR1"
+],
+"micro": [
+"Congress system decline",
+"Defections and anti-defection law",
+"Coalition politics"
+],
+"psir": [
+"Party systems; coalition"
+]
+},
+"pyq": [
+{
+"y": 2016,
+"paper": "PSIR1",
+"theme": "One dominant party system to coalition politics",
+"kind": "thematic",
+"note": "Pattern of party system change"
+},
+{
+"y": 2017,
+"paper": "PSIR1",
+"theme": "One-party dominant to one-party led coalition",
+"kind": "thematic",
+"note": "1967 as first break"
+},
+{
+"y": 2022,
+"paper": "PRELIMS",
+"theme": "Anti-defection law features",
+"kind": "thematic",
+"note": "Tenth Schedule origins in defections of 1967"
+}
+],
+"pre": {
+"facts": [
+"1967: Congress 283 of 520 seats; 40.78% votes.",
+"Tenth Schedule added by 52nd Amendment 1985.",
+"Defection phrase Aya Ram Gaya Ram from Haryana 1967."
+],
+"traps": [
+"Congress lost the Centre's majority only in 1977, not 1967.",
+"Anti-defection law came in 1985, not 1967."
+]
+},
+"mains": {
+"dims": [
+"Economic stress, food crisis and Nehru's death weakened Congress.",
+"Rise of regional parties and non-Congress coalitions.",
+"Defections and instability showed the limits of the Westminster-style system."
+],
+"way": [
+"Anti-defection framework and Speaker's neutrality need reform (Dinesh Goswami, Law Commission).",
+"Strengthen internal party democracy."
+]
+},
+"mcq": [
+{
+"q": "The phrase 'Aya Ram Gaya Ram' relates to political defections in which state?",
+"opts": [
+"Punjab",
+"Haryana",
+"Bihar",
+"UP"
+],
+"ans": "B",
+"exp": "Gaya Lal of Haryana changed parties repeatedly in 1967."
+},
+{
+"q": "Anti-defection provisions were added to the Constitution by",
+"opts": [
+"42nd Amendment",
+"52nd Amendment",
+"73rd Amendment",
+"91st Amendment"
+],
+"ans": "B",
+"exp": "52nd Amendment 1985 (Tenth Schedule)."
+}
+],
+"angles": [
+"Elections of 1967 as a watershed in Indian politics.",
+"Defections and instability: from 1967 to the Tenth Schedule."
+],
+"examples": [
+"Samyukta Vidhayak Dal governments in UP and Bihar.",
+"C. N. Annadurai's DMK victory."
+],
+"data": [],
+"src": [
+{
+"t": "1967 Indian general election",
+"u": "https://en.wikipedia.org/wiki/1967_Indian_general_election"
+},
+{
+"t": "CIA reading room: Election challenge to India's Congress Party",
+"u": "https://www.cia.gov/readingroom/node/1012467"
+}
+]
+}
+]

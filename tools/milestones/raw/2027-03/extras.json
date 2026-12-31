@@ -1,0 +1,214 @@
+{
+ "month": "2027-03",
+ "coverage": "medium",
+ "note": "22 items; web search quota ran out partway but most items were checked by page fetch. 3 items remain unverified (indentured labour date, plastics treaty INC-5.3/5.4 scheduling, Khizar Hayat item details). Quiet on Indian Acts and amendments in March.",
+ "idx": {
+  "GS1": [
+   "0301-manchukuo-1932",
+   "0306-ghana-independence-1957",
+   "0315-tsar-abdication-1917",
+   "0318-gandhi-trial-1922",
+   "0318-evian-accords-1962",
+   "0320-mahad-satyagraha-1927",
+   "0320-ganga-legal-person-2017",
+   "0321-emergency-revoked-1977",
+   "0322-cripps-arrival-1942",
+   "0323-asian-relations-conference-1947",
+   "0324-mountbatten-viceroy-1947",
+   "0329-mangal-pandey-1857",
+   "0312-truman-doctrine-1947",
+   "0312-indentured-labour-1917",
+   "0301-census-2027-reference-date",
+   "0302-khizar-resigns-1947"
+  ],
+  "GS2": [
+   "0319-indo-bangla-treaty-1972",
+   "0320-mahad-satyagraha-1927",
+   "0321-emergency-revoked-1977",
+   "0323-asian-relations-conference-1947",
+   "0325-treaty-of-rome-1957",
+   "0326-pota-joint-sitting-2002",
+   "0329-article50-brexit-2017",
+   "0314-nandigram-2007",
+   "0301-census-2027-reference-date",
+   "0312-truman-doctrine-1947",
+   "0312-indentured-labour-1917"
+  ],
+  "GS3": [
+   "0314-nandigram-2007",
+   "0320-ganga-legal-person-2017",
+   "0326-pota-joint-sitting-2002",
+   "0302-unea-plastics-2022"
+  ],
+  "GS4": [
+   "0314-nandigram-2007",
+   "0320-mahad-satyagraha-1927",
+   "0318-gandhi-trial-1922"
+  ],
+  "ESSAY": [
+   "0320-mahad-satyagraha-1927",
+   "0321-emergency-revoked-1977",
+   "0301-census-2027-reference-date",
+   "0320-ganga-legal-person-2017"
+  ],
+  "PSIR": [
+   "0301-manchukuo-1932",
+   "0306-ghana-independence-1957",
+   "0315-tsar-abdication-1917",
+   "0318-evian-accords-1962",
+   "0319-indo-bangla-treaty-1972",
+   "0321-emergency-revoked-1977",
+   "0322-cripps-arrival-1942",
+   "0323-asian-relations-conference-1947",
+   "0325-treaty-of-rome-1957",
+   "0329-article50-brexit-2017",
+   "0312-truman-doctrine-1947",
+   "0301-census-2027-reference-date",
+   "0320-mahad-satyagraha-1927",
+   "0324-mountbatten-viceroy-1947"
+  ],
+  "PRELIMS": [
+   "0322-cripps-arrival-1942",
+   "0320-mahad-satyagraha-1927",
+   "0321-emergency-revoked-1977",
+   "0318-gandhi-trial-1922",
+   "0324-mountbatten-viceroy-1947",
+   "0326-pota-joint-sitting-2002",
+   "0301-census-2027-reference-date",
+   "0320-ganga-legal-person-2017",
+   "0329-mangal-pandey-1857",
+   "0325-treaty-of-rome-1957",
+   "0312-indentured-labour-1917",
+   "0302-khizar-resigns-1947"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Registrar General and Census Commissioner, India",
+   "year": 2026,
+   "title": "Census 2027 two-phase schedule",
+   "findings": "Houselisting April-September 2026; Population Enumeration with caste in January-February 2027; reference date 1 March 2027; separate reference dates 5 January 2027 and 1 October 2026 for some areas.",
+   "status": "Phase II under way; enumeration windows per PIB releases",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255461&reg=48&lang=2"
+  },
+  {
+   "body": "UNEP / INC on plastic pollution",
+   "year": 2026,
+   "title": "INC-5.3 elects new chair after INC-5.2 deadlock",
+   "findings": "INC-5.3 on 7 February 2026 elected Julio Cordano (Chile) as Chair; no text negotiated; INC-5.4 reported for 13-24 March 2027 (provisional).",
+   "status": "Dates not confirmed on UNEP pages",
+   "src": "https://www.unep.org/inc-plastic-pollution/session-5.3"
+  },
+  {
+   "body": "Supreme Court of India",
+   "year": 2022,
+   "title": "Sedition (Section 124A IPC) kept in abeyance",
+   "findings": "On 11 May 2022 the Court directed that no new FIRs be filed under Section 124A pending review; BNS 2023 replaced it with Section 152.",
+   "status": "Challenges to BNS Section 152 and Section 124A matter continue; current status to be checked",
+   "src": "https://www.sci.gov.in/"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Mahad Satyagraha: 20 March 1927, Chavdar Tank, Ambedkar; Manusmriti burned 25 December 1927.",
+   "Cripps Mission arrived 22 March 1942; Draft Declaration 30 March; rejected; left 12 April.",
+   "Asian Relations Conference: 23 March - 2 April 1947, Purana Qila, ICWA, Sarojini Naidu presided.",
+   "Indo-Bangladesh Treaty of Friendship 19 March 1972: 25 years, lapsed 1997.",
+   "POTA 2002 passed at the third joint sitting under Article 108 on 26 March 2002; repealed 2004.",
+   "Uttarakhand HC made Ganga and Yamuna legal persons on 20 March 2017; SC stayed on 7 July 2017.",
+   "Article 50 triggered 29 March 2017; UK left 31 January 2020.",
+   "Census 2027 reference date: 00:00 hours 1 March 2027 for most of India."
+  ],
+  "traps": [
+   "Cripps Mission (1942) is not the Cabinet Mission (1946); Cripps offered dominion status after the war.",
+   "Mahad (water) versus Nashik Kalaram (temple) versus Poona Pact (electorates).",
+   "Triggering Article 50 (2017) differs from exit (31 January 2020) and end of transition (31 December 2020).",
+   "The Emergency was revoked on 21 March 1977 before the Janata government was sworn in.",
+   "ARC 1947 (Delhi) versus Bandung 1955 versus Belgrade NAM summit 1961."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Caste, social justice and access to public resources",
+   "qs": [
+    "Mahad Satyagraha marked a shift from reform to rights. Discuss.",
+    "Why does untouchability persist despite Article 17? Suggest measures."
+   ]
+  },
+  {
+   "theme": "Constitutional safeguards and civil liberties",
+   "qs": [
+    "Examine the lessons of the Emergency fifty years on.",
+    "Anti-terror laws: POTA to UAPA and the balance between security and liberty."
+   ]
+  },
+  {
+   "theme": "Decolonisation, Cold War and the Global South",
+   "qs": [
+    "Trace the evolution of Afro-Asian solidarity from the Asian Relations Conference to Bandung.",
+    "How did decolonisation in Ghana and Algeria reshape the UN and NAM?"
+   ]
+  },
+  {
+   "theme": "Land, displacement and environment governance",
+   "qs": [
+    "Nandigram and Singur: lessons for land acquisition policy.",
+    "Can rivers have legal rights? Examine the Ganga personhood case."
+   ]
+  },
+  {
+   "theme": "Census, delimitation and federal balance",
+   "qs": [
+    "How will Census 2027 and caste enumeration affect delimitation and women's reservation?"
+   ]
+  }
+ ],
+ "essay": [
+  "Water, dignity and equality: access to public goods as a test of democracy",
+  "Liberty during crisis: Emergency and its lessons",
+  "Counting people to count equally: census and public policy",
+  "From colonies to Global South: power, solidarity and non-alignment"
+ ],
+ "top": [
+  {
+   "id": "0301-census-2027-reference-date",
+   "why": "Scheduled in the month; direct link to PSIR1 2025 questions on Census 2027, delimitation and caste census"
+  },
+  {
+   "id": "0320-mahad-satyagraha-1927",
+   "why": "Centenary; Ambedkar-Gandhi and Dalit assertion are recurrent GS1/PSIR themes; high essay and ethics value"
+  },
+  {
+   "id": "0322-cripps-arrival-1942",
+   "why": "Repeated direct Prelims PYQs (2009, 2010, 2013, 2016, 2022)"
+  },
+  {
+   "id": "0321-emergency-revoked-1977",
+   "why": "Golden anniversary; polity and constitutional amendment themes"
+  },
+  {
+   "id": "0319-indo-bangla-treaty-1972",
+   "why": "India-Bangladesh relations are frequent PSIR2 and GS2 topics; Ganga Water Treaty renewal is live"
+  },
+  {
+   "id": "0323-asian-relations-conference-1947",
+   "why": "80th year; foundations of NAM and Global South diplomacy"
+  },
+  {
+   "id": "0326-pota-joint-sitting-2002",
+   "why": "Joint sitting and anti-terror law facts, Prelims and GS3 relevance"
+  },
+  {
+   "id": "0329-article50-brexit-2017",
+   "why": "Brexit has appeared in PSIR2 in 2017 and 2021"
+  },
+  {
+   "id": "0320-ganga-legal-person-2017",
+   "why": "Environmental jurisprudence and rights of nature; river governance"
+  },
+  {
+   "id": "0302-unea-plastics-2022",
+   "why": "Plastics treaty negotiations; possible INC-5.4 in March 2027 (unconfirmed)"
+  }
+ ]
+}

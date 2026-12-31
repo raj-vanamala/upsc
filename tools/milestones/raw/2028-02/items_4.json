@@ -1,0 +1,633 @@
+[
+ {
+  "id": "0206-turkey-syria-earthquake-2023",
+  "date": "2023-02-06",
+  "year": 2023,
+  "title": "Turkey-Syria earthquakes and Operation Dost",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Two earthquakes (M7.8 and M7.5) struck southern Turkey and northern Syria on 6 February 2023, killing over 50,000 in Turkey. India launched Operation Dost with NDRF teams and relief.",
+  "facts": [
+   "Struck 6 February 2023.",
+   "Deaths about 53,500 in Turkey and about 6,000-8,500 in Syria (Wikipedia).",
+   "India's Operation Dost sent NDRF teams and medical aid.",
+   "Poor enforcement of building codes worsened damage.",
+   "India's seismic zones: Zone V is highest."
+  ],
+  "present": "Urban seismic preparedness.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Earthquakes",
+    "Disaster management"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Vulnerability of India to earthquakes",
+    "kind": "thematic",
+    "note": "Earthquakes"
+   },
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Preparedness for earthquakes",
+    "kind": "thematic",
+    "note": "Preparedness"
+   },
+   {
+    "y": 2015,
+    "paper": "GS4",
+    "theme": "Disaster-prone State case",
+    "kind": "thematic",
+    "note": "Disaster ethics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Operation Dost 2023.",
+    "NDRF."
+   ],
+   "traps": [
+    "Not Operation Ganga."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Building codes.",
+    "Disaster diplomacy."
+   ],
+   "way": [
+    "Retrofit and early warning."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Dost was for",
+    "opts": [
+     "Turkey and Syria",
+     "Ukraine",
+     "Sudan",
+     "Yemen"
+    ],
+    "ans": "A",
+    "exp": "2023."
+   },
+   {
+    "q": "India's highest seismic zone",
+    "opts": [
+     "V",
+     "IV",
+     "III",
+     "II"
+    ],
+    "ans": "A",
+    "exp": "Zone V."
+   }
+  ],
+  "angles": [
+   "Disaster diplomacy."
+  ],
+  "examples": [
+   "Gujarat 2001.",
+   "Nepal 2015."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA Operation Dost",
+    "u": "https://www.mea.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0215-northeast-assembly-elections-2028",
+  "date": "2028-02-15",
+  "year": 2028,
+  "title": "Tripura, Meghalaya and Nagaland assembly elections (due early 2028)",
+  "cat": "Polity",
+  "age": 5,
+  "label": "Scheduled (last held February 2023)",
+  "unverified": true,
+  "bg": "The three North-East assemblies were elected in February 2023; Wikipedia lists them tentatively for February 2028 'as per assembly tenure'. Terms end around March 2028 (from memory); ECI has announced nothing. Treat as anticipated.",
+  "facts": [
+   "Last polls: Tripura 16 Feb 2023, Meghalaya and Nagaland 27 Feb 2023.",
+   "Terms expire around March 2028 (from memory); polls tentatively listed for February 2028; not announced.",
+   "ECI announces the schedule weeks ahead.",
+   "Nagaland elected its first women MLAs in 2023.",
+   "Article 324 vests superintendence of elections in ECI."
+  ],
+  "present": "Election roll revision and delimitation debates are live.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Elections",
+    "ECI"
+   ],
+   "psir": [
+    "Indian Govt: elections"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "ECI and Model Code of Conduct",
+    "kind": "thematic",
+    "note": "MCC"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Right to vote and ECI electoral roll revision",
+    "kind": "thematic",
+    "note": "Rolls"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "EVM challenges before ECI",
+    "kind": "thematic",
+    "note": "EVM"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Art 324.",
+    "MCC."
+   ],
+   "traps": [
+    "Term five years unless dissolved."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Free and fair elections.",
+    "Tribal politics."
+   ],
+   "way": [
+    "Electoral reforms."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 324 relates to",
+    "opts": [
+     "ECI",
+     "UPSC",
+     "CAG",
+     "FC"
+    ],
+    "ans": "A",
+    "exp": "Election Commission."
+   },
+   {
+    "q": "Assembly term is",
+    "opts": [
+     "5 years",
+     "6 years",
+     "4 years",
+     "3 years"
+    ],
+    "ans": "A",
+    "exp": "Art 172."
+   }
+  ],
+  "angles": [
+   "Electoral integrity."
+  ],
+  "examples": [
+   "SIR.",
+   "VVPAT."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ECI",
+    "u": "https://eci.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0224-baltic-independence-1918",
+  "date": "1918-02-24",
+  "year": 1918,
+  "title": "Lithuania and Estonia declare independence (Feb 1918)",
+  "cat": "IR",
+  "age": 110,
+  "label": "110th anniversary",
+  "bg": "Lithuania declared independence on 16 February 1918 and Estonia on 24 February 1918 as Russia and Germany weakened. They were annexed by the USSR in 1940 and regained independence in 1990-91.",
+  "facts": [
+   "Lithuania 16 February 1918 (Vilnius); Estonia proclaimed 23 February in Parnu and 24 February in Tallinn; Latvia 18 November 1918.",
+   "Annexed by USSR in 1940.",
+   "Independence restored 1990-91.",
+   "Joined NATO and EU in 2004.",
+   "Relevant to Russia-Ukraine security debates."
+  ],
+  "present": "Baltic security and NATO's eastern flank.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Post-WWI Europe"
+   ],
+   "psir": [
+    "IR: Russia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Soviet disintegration impact",
+    "kind": "thematic",
+    "note": "USSR"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Greater Russia ambitions",
+    "kind": "thematic",
+    "note": "Russia"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Baltic states 2004 NATO."
+   ],
+   "traps": [
+    "Independence 1918 not 1991 only."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Self-determination.",
+    "Security."
+   ],
+   "way": [
+    "Collective defence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which is not a Baltic state?",
+    "opts": [
+     "Estonia",
+     "Latvia",
+     "Lithuania",
+     "Ukraine"
+    ],
+    "ans": "D",
+    "exp": "Ukraine."
+   },
+   {
+    "q": "Baltic states joined NATO in",
+    "opts": [
+     "2004",
+     "1999",
+     "1991",
+     "2014"
+    ],
+    "ans": "A",
+    "exp": "2004."
+   }
+  ],
+  "angles": [
+   "Baltic security."
+  ],
+  "examples": [
+   "Estonia cyberattack 2007."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica Baltic states",
+    "u": "https://www.britannica.com/place/Baltic-states"
+   }
+  ]
+ },
+ {
+  "id": "0209-census-enumeration-2027",
+  "date": "2027-02-09",
+  "year": 2027,
+  "title": "Census 2027 population enumeration and follow-up",
+  "cat": "Society",
+  "age": 1,
+  "label": "Follow-up (1 year)",
+  "bg": "Census 2027 houselisting ran 1 April-30 September 2026 (state-wise 30-day windows); population enumeration with caste enumeration is scheduled for 9-28 February 2027 (snow-bound areas of Ladakh, J&K, HP, Uttarakhand earlier, September 2026). Release dates not confirmed.",
+  "facts": [
+   "Cabinet Committee on Political Affairs decided to include caste enumeration on 30 April 2025.",
+   "Houselisting and Housing Census: 1 April-30 September 2026, each state/UT a 30-day window with a 15-day self-enumeration window first.",
+   "Population enumeration: 9-28 February 2027 (Wikipedia); reference date reported as 1 March 2027 (press reports).",
+   "First digital census with self-enumeration.",
+   "Linked to delimitation and women's reservation (Nari Shakti Vandan Adhiniyam) debates."
+  ],
+  "present": "Feb 2028 is the follow-up window: data release, delimitation and caste data debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Census",
+    "Delimitation"
+   ],
+   "psir": [
+    "Indian Govt: representation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Population Census-2027 and delimitation",
+    "kind": "direct",
+    "note": "Census and delimitation"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR1",
+    "theme": "Caste census and aspirations",
+    "kind": "direct",
+    "note": "Caste census"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Nari Shakti Vandan Adhiniyam",
+    "kind": "thematic",
+    "note": "Reservation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Census every 10 years.",
+    "Art 82 delimitation."
+   ],
+   "traps": [
+    "Freeze till first census after 2026."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federal balance.",
+    "Caste data."
+   ],
+   "way": [
+    "Transparent methodology."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Delimitation is under Article",
+    "opts": [
+     "82",
+     "324",
+     "280",
+     "112"
+    ],
+    "ans": "A",
+    "exp": "Art 82."
+   },
+   {
+    "q": "First census attempted in",
+    "opts": [
+     "1872",
+     "1881",
+     "1901",
+     "1951"
+    ],
+    "ans": "A",
+    "exp": "1872."
+   }
+  ],
+  "angles": [
+   "Census and delimitation."
+  ],
+  "examples": [
+   "SECC 2011."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Census 2027",
+    "u": "https://en.wikipedia.org/wiki/2027_census_of_India"
+   }
+  ]
+ },
+ {
+  "id": "0225-czechoslovak-coup-1948",
+  "date": "1948-02-25",
+  "year": 1948,
+  "title": "Communist takeover in Czechoslovakia (February 1948)",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 21 February 1948 twelve non-Communist ministers resigned in protest; under pressure from Communist militias and a threatened general strike, President Beneš accepted the resignations on 25 February and appointed a Communist-dominated government under Klement Gottwald.",
+  "facts": [
+   "Trigger: Interior Minister Nosek refused to reinstate eight non-Communist police officers; 12 ministers resigned on 21 February 1948.",
+   "President Beneš accepted the resignations on 25 February 1948.",
+   "Foreign Minister Jan Masaryk was found dead about two weeks later; cause still disputed.",
+   "The 9 May 1948 constitution declared a 'people's democratic state'; Gottwald became President in June 1948.",
+   "The coup helped spur Marshall Plan approval, Treaty of Brussels and NATO (1949)."
+  ],
+  "present": "Cited in debates on Soviet-bloc consolidation, democratic backsliding and the origins of the Cold War blocs.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War",
+    "Post-WWII world"
+   ],
+   "psir": [
+    "IR: Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Early Cold War bloc formation."
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "CMEA and geopolitical division of the Cold War world",
+    "kind": "thematic",
+    "note": "Eastern Bloc institutions followed the 1948 consolidation."
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Bipolar versus multipolar stability",
+    "kind": "thematic",
+    "note": "Bipolar structure."
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Czech coup: 21-25 February 1948.",
+    "Klement Gottwald led the Communists.",
+    "Marshall Plan 1947; NATO 1949."
+   ],
+   "traps": [
+    "The 1968 Prague Spring and 1989 Velvet Revolution are different events."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Soviet satellite-state consolidation.",
+    "Western response and bloc formation.",
+    "Democratic erosion through legal-looking pressure."
+   ],
+   "way": [
+    "Study democratic backsliding warning signs.",
+    "Link to India's non-alignment rationale."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 1948 Communist takeover of Czechoslovakia was led by",
+    "opts": [
+     "Klement Gottwald",
+     "Edvard Beneš",
+     "Jan Masaryk",
+     "Alexander Dubček"
+    ],
+    "ans": "A",
+    "exp": "Gottwald led the Communist Party and became PM and later President."
+   },
+   {
+    "q": "The Velvet Revolution ended Communist rule in Czechoslovakia in",
+    "opts": [
+     "1968",
+     "1989",
+     "1948",
+     "1991"
+    ],
+    "ans": "B",
+    "exp": "Four decades of Communist rule ended in 1989."
+   }
+  ],
+  "angles": [
+   "How did the 1948 coup shape Cold War bloc politics and India's non-alignment?"
+  ],
+  "examples": [
+   "Marshall Plan.",
+   "Berlin blockade (1948)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "1948 Czechoslovak coup d'etat (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/1948_Czechoslovak_coup_d%27%C3%A9tat"
+   }
+  ]
+ },
+ {
+  "id": "0224-fidel-castro-steps-down-2008",
+  "date": "2008-02-24",
+  "year": 2008,
+  "title": "Fidel Castro hands over the Cuban presidency to Raul Castro",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "Fidel Castro's term as President of the Council of State ended on 24 February 2008 when Raul Castro succeeded him; Fidel had announced he would not accept the post a few days earlier (19 February, from memory). He had led Cuba since 1959.",
+  "facts": [
+   "Fidel Castro's presidency of the Council of State ran 2 December 1976-24 February 2008 (Wikipedia infobox).",
+   "Raul Castro succeeded him in 2008 after election by the National Assembly.",
+   "Announcement of non-acceptance was on 19 February 2008 (from memory).",
+   "Cuba was a founding member of the Non-Aligned Movement (Havana summit 1979, from memory).",
+   "Cuba-US normalisation began in December 2014 (from memory)."
+  ],
+  "present": "Cuba's succession, US sanctions and India-Cuba ties are recurring IR topics.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cuba",
+    "Non-Aligned Movement"
+   ],
+   "psir": [
+    "IR: Cold War legacies"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Fidel Castro led Cuba from 1959; Raul succeeded in 2008."
+   ],
+   "traps": [
+    "Havana hosted the 1979 NAM summit; do not confuse with Cuban Missile Crisis (1962)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Succession in one-party states.",
+    "US embargo and sanctions.",
+    "India-Cuba solidarity in NAM."
+   ],
+   "way": [
+    "Calibrated engagement with Cuba.",
+    "Use multilateral platforms for trade and health cooperation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Raul Castro succeeded Fidel Castro as Cuban head of state in",
+    "opts": [
+     "2006",
+     "2008",
+     "2011",
+     "2014"
+    ],
+    "ans": "B",
+    "exp": "Fidel's term ended 24 February 2008."
+   },
+   {
+    "q": "Cuba hosted a Non-Aligned Movement summit in Havana in",
+    "opts": [
+     "1961",
+     "1979",
+     "1986",
+     "1995"
+    ],
+    "ans": "B",
+    "exp": "Sixth NAM summit, Havana 1979 (from memory)."
+   }
+  ],
+  "angles": [
+   "Succession politics in one-party communist states."
+  ],
+  "examples": [
+   "Cuban doctors' diplomacy.",
+   "US embargo."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Fidel Castro (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Fidel_Castro"
+   }
+  ]
+ }
+]

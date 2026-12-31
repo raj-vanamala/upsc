@@ -1,0 +1,111 @@
+[
+ {
+  "id": "1230-portblair-1943",
+  "date": "1943-12-30",
+  "year": 1943,
+  "title": "Netaji hoists the tricolour at Port Blair",
+  "cat": "History",
+  "age": 85,
+  "label": "85 years",
+  "bg": "On 30 December 1943 Subhas Chandra Bose hoisted the Azad Hind flag at Port Blair, Andaman, under Japanese occupation, after the Provisional Government of Free India (21 October 1943). The islands were renamed Shaheed (Andaman) and Swaraj (Nicobar).",
+  "facts": [
+   "Flag hoisted 30 December 1943 at Port Blair.",
+   "Provisional Government of Free India proclaimed 21 October 1943 in Singapore.",
+   "Bose named the Andamans 'Shaheed' and Nicobars 'Swaraj'; sources differ on whether the renaming was formal or proposed.",
+   "Japan occupied the islands in March 1942 (from memory).",
+   "On 30 December 2018 Ross Island was renamed Netaji Subhas Chandra Bose Dweep, Neil Island Shaheed Dweep and Havelock Island Swaraj Dweep."
+  ],
+  "present": "Andaman and Nicobar's strategic role in the Indo-Pacific and commemoration of Netaji.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3"
+   ],
+   "micro": [
+    "INA and Azad Hind",
+    "Andaman and Nicobar"
+   ],
+   "psir": [
+    "Indian Govt and Politics: freedom movement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Shah Nawaz Khan, Prem Sahgal, Gurbaksh Dhillon (INA trials)",
+    "kind": "thematic",
+    "note": "INA history"
+   },
+   {
+    "y": 2008,
+    "paper": "PRELIMS",
+    "theme": "Who raised the Free Indian Legion (Subhas Bose)",
+    "kind": "thematic",
+    "note": "Bose and the INA"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nicobar: Swaraj; Andaman: Shaheed.",
+    "Azad Hind Radio began in Germany.",
+    "Provisional Government: October 1943."
+   ],
+   "traps": [
+    "Reverse mapping of names is a common trap.",
+    "Flag hoisting was at Port Blair, not Imphal."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Armed struggle and Axis alliance.",
+    "INA's impact on British morale.",
+    "Islands' strategic value."
+   ],
+   "way": [
+    "Develop Andaman as an Indo-Pacific hub sustainably."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Bose renamed Nicobar as:",
+    "opts": [
+     "Shaheed",
+     "Swaraj",
+     "Azad",
+     "Netaji"
+    ],
+    "ans": "B",
+    "exp": "Swaraj Dweep."
+   },
+   {
+    "q": "Azad Hind Radio started in:",
+    "opts": [
+     "Japan",
+     "Germany",
+     "Malaya",
+     "Burma"
+    ],
+    "ans": "B",
+    "exp": "Germany."
+   }
+  ],
+  "angles": [
+   "INA's contribution to independence."
+  ],
+  "examples": [
+   "Red Fort trials 1945."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Azad Hind",
+    "u": "https://en.wikipedia.org/wiki/Azad_Hind"
+   },
+   {
+    "t": "PIB: PM renames Andaman islands (Dec 2018)",
+    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1557808"
+   }
+  ]
+ }
+]

@@ -29,6 +29,7 @@ const prelimsQuestionSchema = new mongoose.Schema({
   pattern: mongoose.Schema.Types.Mixed,          // automatic framing analysis (question type, elimination, qualifiers)
   analysis: mongoose.Schema.Types.Mixed,         // hand-written trap analysis {trap, concept, approach, tip, difficulty}
   needsReview: Boolean,
+  dropped: Boolean,                              // dropped by UPSC in the official key: shown, never scored
   // your data (kept across re-seeds)
   bookmarked: { type: Boolean, default: false },
   note: { type: String, default: "" },
@@ -41,5 +42,7 @@ const prelimsTestSchema = new mongoose.Schema({
   responses: mongoose.Schema.Types.Mixed,        // { qid: { ans: "a"|null, flag: bool, secs: n } }
   result: mongoose.Schema.Types.Mixed,           // score summary
 });
-module.exports = { Question: mongoose.model("Question", questionSchema), SyllabusProgress: mongoose.model("SyllabusProgress", progressSchema),
+const archiveSchema = new mongoose.Schema({ scope: { type: String, required: true }, id: { type: String, required: true }, at: { type: Date, default: Date.now } });
+archiveSchema.index({ scope: 1, id: 1 }, { unique: true });
+module.exports = { Archive: mongoose.model("Archive", archiveSchema), Question: mongoose.model("Question", questionSchema), SyllabusProgress: mongoose.model("SyllabusProgress", progressSchema),
   PrelimsQuestion: mongoose.model("PrelimsQuestion", prelimsQuestionSchema), PrelimsTest: mongoose.model("PrelimsTest", prelimsTestSchema) };

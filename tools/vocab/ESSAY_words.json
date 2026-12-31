@@ -1,0 +1,2126 @@
+{
+"paper": "ESSAY",
+"terms": [
+{
+"u": "ESSAY-U01",
+"t": "Equanimity",
+"k": "word",
+"m": "Mental calmness and composure, especially in difficult situations.",
+"e": "The Gita's ideal of equanimity in success and failure suits an essay on a good life."
+},
+{
+"u": "ESSAY-U01",
+"t": "Serenity",
+"k": "word",
+"m": "A state of being calm, peaceful and untroubled.",
+"e": "Serenity comes from acceptance, not from the absence of problems."
+},
+{
+"u": "ESSAY-U01",
+"t": "Transience",
+"k": "word",
+"m": "The quality of lasting only a short time.",
+"e": "The transience of fame and wealth reminds us to value relationships."
+},
+{
+"u": "ESSAY-U01",
+"t": "Ephemeral",
+"k": "word",
+"m": "Lasting for a very short time.",
+"e": "Pleasures bought with money are ephemeral; contentment is durable."
+},
+{
+"u": "ESSAY-U01",
+"t": "Solace",
+"k": "word",
+"m": "Comfort or consolation in times of distress.",
+"e": "Many find solace in nature, music or faith."
+},
+{
+"u": "ESSAY-U01",
+"t": "Fortitude",
+"k": "word",
+"m": "Courage in pain or adversity.",
+"e": "Fortitude, not fortune, separates those who rise after failure."
+},
+{
+"u": "ESSAY-U01",
+"t": "Resilience",
+"k": "word",
+"m": "The capacity to recover quickly from difficulties.",
+"e": "Use for essays on adversity, bitter experiences and learning from failure."
+},
+{
+"u": "ESSAY-U01",
+"t": "Introspection",
+"k": "word",
+"m": "Examination of one's own thoughts and feelings.",
+"e": "Introspection turns experience into wisdom."
+},
+{
+"u": "ESSAY-U01",
+"t": "Epiphany",
+"k": "word",
+"m": "A sudden and striking realisation.",
+"e": "Buddha's enlightenment under the Bodhi tree is often described as an epiphany."
+},
+{
+"u": "ESSAY-U01",
+"t": "Nostalgia",
+"k": "word",
+"m": "A sentimental longing for the past.",
+"e": "Nostalgia can console, but it can also trap us in a past that never was."
+},
+{
+"u": "ESSAY-U01",
+"t": "Melancholy",
+"k": "word",
+"m": "A deep, lingering sadness without obvious cause.",
+"e": "Link to mental health and the loneliness of modern urban life."
+},
+{
+"u": "ESSAY-U01",
+"t": "Euphoria",
+"k": "word",
+"m": "An intense, often short-lived feeling of happiness.",
+"e": "Euphoria from success fades; hedonic adaptation sets in."
+},
+{
+"u": "ESSAY-U01",
+"t": "Catharsis",
+"k": "word",
+"m": "Release of strong emotions through expression, art or experience.",
+"e": "Literature and music offer catharsis for individuals and societies."
+},
+{
+"u": "ESSAY-U01",
+"t": "Ennui",
+"k": "word",
+"m": "Listless boredom arising from lack of purpose.",
+"e": "Affluence without purpose breeds ennui."
+},
+{
+"u": "ESSAY-U01",
+"t": "Sanguine",
+"k": "word",
+"m": "Optimistic, especially in a difficult situation.",
+"e": "A sanguine outlook is not blind optimism but hope grounded in effort."
+},
+{
+"u": "ESSAY-U01",
+"t": "Anguish",
+"k": "word",
+"m": "Severe mental or physical suffering.",
+"e": "Frankl found meaning even amid the anguish of the camps."
+},
+{
+"u": "ESSAY-U01",
+"t": "Predicament",
+"k": "word",
+"m": "A difficult situation from which escape is hard.",
+"e": "Every life meets a predicament that tests its values."
+},
+{
+"u": "ESSAY-U01",
+"t": "Odyssey",
+"k": "word",
+"m": "A long, eventful journey of discovery.",
+"e": "Describe life as an odyssey, not a destination."
+},
+{
+"u": "ESSAY-U01",
+"t": "Sojourn",
+"k": "word",
+"m": "A temporary stay.",
+"e": "Life is a brief sojourn; what we leave behind matters more."
+},
+{
+"u": "ESSAY-U01",
+"t": "Wanderlust",
+"k": "word",
+"m": "A strong desire to travel and explore.",
+"e": "Wanderlust expresses the human urge to seek and learn (\"Not all who wander are lost\")."
+},
+{
+"u": "ESSAY-U01",
+"t": "Serendipity",
+"k": "word",
+"m": "Finding something valuable by chance.",
+"e": "Many discoveries and life turning points are serendipitous but reward the prepared mind."
+},
+{
+"u": "ESSAY-U01",
+"t": "Vicissitudes",
+"k": "word",
+"m": "Changes of circumstance, usually unwelcome.",
+"e": "The vicissitudes of life test character."
+},
+{
+"u": "ESSAY-U01",
+"t": "Inexorable",
+"k": "word",
+"m": "Impossible to stop or prevent.",
+"e": "The inexorable passage of time gives urgency to purposeful living."
+},
+{
+"u": "ESSAY-U01",
+"t": "Idyllic",
+"k": "word",
+"m": "Extremely happy, peaceful and picturesque.",
+"e": "An idyllic village life is a romantic picture, often unlike reality."
+},
+{
+"u": "ESSAY-U01",
+"t": "Contentment",
+"k": "word",
+"m": "A state of satisfaction with what one has.",
+"e": "\"Contentment is natural wealth\": ties wants to the Gandhian idea of limits."
+},
+{
+"u": "ESSAY-U01",
+"t": "Self-actualisation",
+"k": "word",
+"m": "Realising one's fullest potential.",
+"e": "Top of Maslow's hierarchy; link to purposeful living."
+},
+{
+"u": "ESSAY-U01",
+"t": "Tranquil",
+"k": "word",
+"m": "Free from disturbance; calm.",
+"e": "\"Mindful manifesto is the catalyst to a tranquil self\": use mindfulness and Indian traditions."
+},
+{
+"u": "ESSAY-U02",
+"t": "Integrity",
+"k": "word",
+"m": "Consistency between values, words and actions.",
+"e": "The base of public service: acting rightly even when unobserved."
+},
+{
+"u": "ESSAY-U02",
+"t": "Probity",
+"k": "word",
+"m": "Strict honesty and decency, especially in public life.",
+"e": "Probity in public office builds institutional trust."
+},
+{
+"u": "ESSAY-U02",
+"t": "Rectitude",
+"k": "word",
+"m": "Morally correct behaviour.",
+"e": "Gandhi's rectitude gave his appeals unmatched moral authority."
+},
+{
+"u": "ESSAY-U02",
+"t": "Altruism",
+"k": "word",
+"m": "Selfless concern for the welfare of others.",
+"e": "Altruism sustains civil society, philanthropy and volunteering."
+},
+{
+"u": "ESSAY-U02",
+"t": "Magnanimity",
+"k": "word",
+"m": "Generosity of spirit, especially toward a rival or lesser person.",
+"e": "Ashoka's post-Kalinga magnanimity shows power tempered by ethics."
+},
+{
+"u": "ESSAY-U02",
+"t": "Empathy",
+"k": "word",
+"m": "Ability to understand and share another's feelings.",
+"e": "Empathy turns rules into responsive governance."
+},
+{
+"u": "ESSAY-U02",
+"t": "Compassion",
+"k": "word",
+"m": "Concern for others' suffering with a wish to relieve it.",
+"e": "Link to karuna in Buddhism and welfare policy."
+},
+{
+"u": "ESSAY-U02",
+"t": "Humility",
+"k": "word",
+"m": "Modest view of one's own importance.",
+"e": "Great leaders and scientists couple achievement with humility."
+},
+{
+"u": "ESSAY-U02",
+"t": "Hubris",
+"k": "word",
+"m": "Excessive pride leading to downfall.",
+"e": "Greek tragedy and modern empires show how hubris precedes decline."
+},
+{
+"u": "ESSAY-U02",
+"t": "Hypocrisy",
+"k": "word",
+"m": "Pretending to hold virtues one does not have.",
+"e": "Hypocrisy erodes trust in leaders and institutions."
+},
+{
+"u": "ESSAY-U02",
+"t": "Sycophancy",
+"k": "word",
+"m": "Excessive flattery of powerful people for advantage.",
+"e": "Sycophancy in bureaucracy blocks honest advice."
+},
+{
+"u": "ESSAY-U02",
+"t": "Expediency",
+"k": "word",
+"m": "Doing what is convenient rather than what is right.",
+"e": "Expediency wins short-term gains but ruins credibility."
+},
+{
+"u": "ESSAY-U02",
+"t": "Dilemma",
+"k": "word",
+"m": "A situation requiring a choice between equally undesirable options.",
+"e": "Ethical dilemmas test character, a central theme for civil servants."
+},
+{
+"u": "ESSAY-U02",
+"t": "Conscience",
+"k": "word",
+"m": "Inner sense of right and wrong.",
+"e": "Gandhi called conscience the \"inner voice\" above law and custom."
+},
+{
+"u": "ESSAY-U02",
+"t": "Scruples",
+"k": "word",
+"m": "Moral principles that restrain action.",
+"e": "Unscrupulous profit-seeking damages markets and society."
+},
+{
+"u": "ESSAY-U02",
+"t": "Venality",
+"k": "word",
+"m": "Susceptibility to bribery; corruption.",
+"e": "Venality in public life undermines rule of law."
+},
+{
+"u": "ESSAY-U02",
+"t": "Perfidy",
+"k": "word",
+"m": "Deceitful, treacherous behaviour.",
+"e": "Betrayal of trust, as in war or diplomacy, is perfidy."
+},
+{
+"u": "ESSAY-U02",
+"t": "Sanctimonious",
+"k": "word",
+"m": "Making a show of being morally superior.",
+"e": "Moralising without practising is sanctimonious."
+},
+{
+"u": "ESSAY-U02",
+"t": "Candour",
+"k": "word",
+"m": "Honesty and frankness in expression.",
+"e": "Candour in advice strengthens decision making."
+},
+{
+"u": "ESSAY-U02",
+"t": "Veracity",
+"k": "word",
+"m": "Commitment to truth.",
+"e": "\"Truth knows no colour\": veracity as a universal value."
+},
+{
+"u": "ESSAY-U02",
+"t": "Fidelity",
+"k": "word",
+"m": "Faithfulness to duty, people or principles.",
+"e": "Fidelity to constitutional values is the duty of a public servant."
+},
+{
+"u": "ESSAY-U02",
+"t": "Munificence",
+"k": "word",
+"m": "Great generosity.",
+"e": "Examples of munificence: philanthropy by Tata and the tradition of dana."
+},
+{
+"u": "ESSAY-U02",
+"t": "Philanthropy",
+"k": "word",
+"m": "Practice of promoting welfare through donations and service.",
+"e": "Philanthropy complements, but cannot replace, state welfare."
+},
+{
+"u": "ESSAY-U02",
+"t": "Benevolence",
+"k": "word",
+"m": "Kindness and desire to do good.",
+"e": "Benevolent rule is not a substitute for rights."
+},
+{
+"u": "ESSAY-U02",
+"t": "Moral turpitude",
+"k": "word",
+"m": "Conduct contrary to community standards of honesty and morality.",
+"e": "Used in law to bar people from office."
+},
+{
+"u": "ESSAY-U02",
+"t": "Nepotism",
+"k": "word",
+"m": "Favouring relatives or friends in appointments.",
+"e": "Nepotism violates merit and equality of opportunity."
+},
+{
+"u": "ESSAY-U02",
+"t": "Complicity",
+"k": "word",
+"m": "Involvement in wrongdoing, even passively.",
+"e": "Silence in the face of injustice is complicity."
+},
+{
+"u": "ESSAY-U02",
+"t": "Ethos",
+"k": "word",
+"m": "The characteristic spirit or values of a community.",
+"e": "The ethos of an institution shapes how its people behave."
+},
+{
+"u": "ESSAY-U02",
+"t": "Cardinal virtues",
+"k": "word",
+"m": "Prudence, justice, temperance and courage, the four classical virtues.",
+"e": "Use with Aristotle and Indian ideals such as satya and ahimsa."
+},
+{
+"u": "ESSAY-U02",
+"t": "Stewardship",
+"k": "word",
+"m": "Responsible management of what is entrusted to you.",
+"e": "Gandhi's trusteeship and the public trust doctrine reflect stewardship."
+},
+{
+"u": "ESSAY-U03",
+"t": "Oxymoron",
+"k": "word",
+"m": "A figure of speech combining contradictory terms, e.g. \"deafening silence\".",
+"e": "\"Oxymorons reflect the ironies of life\": cite \"jumbo shrimp\", \"living dead\", \"bittersweet\", \"cruel kindness\", \"silent scream\"."
+},
+{
+"u": "ESSAY-U03",
+"t": "Paradox",
+"k": "word",
+"m": "A seemingly absurd statement that may still be true.",
+"e": "\"The more we have, the less content we feel\" is a paradox."
+},
+{
+"u": "ESSAY-U03",
+"t": "Irony",
+"k": "word",
+"m": "A gap between what is expected and what happens, or between words and meaning.",
+"e": "History is full of irony: freedom fighters who later became oppressors."
+},
+{
+"u": "ESSAY-U03",
+"t": "Hyperbole",
+"k": "word",
+"m": "Deliberate exaggeration for effect.",
+"e": "Political speeches often rely on hyperbole."
+},
+{
+"u": "ESSAY-U03",
+"t": "Metaphor",
+"k": "word",
+"m": "A figure of speech describing one thing as another to suggest a likeness.",
+"e": "A strong metaphor (\"rivers of ice\") makes abstract ideas vivid."
+},
+{
+"u": "ESSAY-U03",
+"t": "Allegory",
+"k": "word",
+"m": "A story with a hidden moral or political meaning.",
+"e": "Animal Farm is an allegory of totalitarianism."
+},
+{
+"u": "ESSAY-U03",
+"t": "Juxtaposition",
+"k": "word",
+"m": "Placing contrasting things side by side for effect.",
+"e": "Juxtapose skyscrapers and slums to show inequality."
+},
+{
+"u": "ESSAY-U03",
+"t": "Euphemism",
+"k": "word",
+"m": "A mild word used in place of a harsh one.",
+"e": "Terms like \"collateral damage\" soften the reality of war."
+},
+{
+"u": "ESSAY-U03",
+"t": "Antithesis",
+"k": "word",
+"m": "A contrast of ideas in balanced phrases.",
+"e": "\"Ask not what your country can do for you...\" is an antithesis."
+},
+{
+"u": "ESSAY-U03",
+"t": "Dichotomy",
+"k": "word",
+"m": "A division into two opposed parts.",
+"e": "Avoid the false dichotomy of development versus environment."
+},
+{
+"u": "ESSAY-U03",
+"t": "Axiom",
+"k": "word",
+"m": "A statement accepted as self-evident.",
+"e": "\"Knowledge is power\" is treated as an axiom."
+},
+{
+"u": "ESSAY-U03",
+"t": "Dogma",
+"k": "word",
+"m": "A belief held as unquestionably true.",
+"e": "Science progresses by questioning dogma."
+},
+{
+"u": "ESSAY-U03",
+"t": "Erudition",
+"k": "word",
+"m": "Great learning, gained from books.",
+"e": "Erudition without wisdom is mere information."
+},
+{
+"u": "ESSAY-U03",
+"t": "Pedantic",
+"k": "word",
+"m": "Overly concerned with minor details and rules.",
+"e": "Pedantic teaching kills curiosity."
+},
+{
+"u": "ESSAY-U03",
+"t": "Sagacity",
+"k": "word",
+"m": "Good judgement and deep wisdom.",
+"e": "Sagacity differentiates sages from scholars."
+},
+{
+"u": "ESSAY-U03",
+"t": "Acumen",
+"k": "word",
+"m": "Keen insight and quick judgement.",
+"e": "Business and political acumen drive reforms."
+},
+{
+"u": "ESSAY-U03",
+"t": "Pragmatism",
+"k": "word",
+"m": "Dealing with problems on practical rather than theoretical grounds.",
+"e": "Pragmatic policies can still serve ideals."
+},
+{
+"u": "ESSAY-U03",
+"t": "Empirical",
+"k": "word",
+"m": "Based on observation or experiment, not theory.",
+"e": "Empirical evidence should guide education and health policy."
+},
+{
+"u": "ESSAY-U03",
+"t": "Heuristic",
+"k": "word",
+"m": "A mental shortcut or rule of thumb for solving problems.",
+"e": "Heuristics speed decisions but create biases."
+},
+{
+"u": "ESSAY-U03",
+"t": "Cognizance",
+"k": "word",
+"m": "Awareness or knowledge of something.",
+"e": "Taking cognizance of problems is the first step in governance."
+},
+{
+"u": "ESSAY-U03",
+"t": "Ingenuity",
+"k": "word",
+"m": "Cleverness and originality in solving problems.",
+"e": "Jugaad and frugal innovation show Indian ingenuity."
+},
+{
+"u": "ESSAY-U03",
+"t": "Prodigy",
+"k": "word",
+"m": "A young person with exceptional talent.",
+"e": "Ramanujan was a mathematical prodigy."
+},
+{
+"u": "ESSAY-U03",
+"t": "Polymath",
+"k": "word",
+"m": "A person of wide-ranging knowledge in many fields.",
+"e": "Tagore and Leonardo da Vinci were polymaths."
+},
+{
+"u": "ESSAY-U03",
+"t": "Obscurantism",
+"k": "word",
+"m": "Deliberately preventing facts from becoming known; opposing enlightenment.",
+"e": "Obscurantism blocks scientific temper."
+},
+{
+"u": "ESSAY-U03",
+"t": "Scepticism",
+"k": "word",
+"m": "An attitude of doubt toward claims until proven.",
+"e": "\"The doubter is a true man of science.\""
+},
+{
+"u": "ESSAY-U03",
+"t": "Cynicism",
+"k": "word",
+"m": "Belief that people act only from self-interest.",
+"e": "Cynicism corrodes trust in institutions."
+},
+{
+"u": "ESSAY-U03",
+"t": "Epistemology",
+"k": "word",
+"m": "The study of the nature, sources and limits of knowledge.",
+"e": "Use when discussing how we know what we know."
+},
+{
+"u": "ESSAY-U03",
+"t": "Vernacular",
+"k": "word",
+"m": "The language of ordinary people of a region.",
+"e": "Teaching in the vernacular improves learning outcomes."
+},
+{
+"u": "ESSAY-U03",
+"t": "Rote learning",
+"k": "word",
+"m": "Memorising by repetition without understanding.",
+"e": "Rote learning explains weak learning outcomes despite high enrolment."
+},
+{
+"u": "ESSAY-U03",
+"t": "Pedagogy",
+"k": "word",
+"m": "The method and practice of teaching.",
+"e": "Pedagogy reform matters as much as infrastructure."
+},
+{
+"u": "ESSAY-U03",
+"t": "Dilettante",
+"k": "word",
+"m": "A person who dabbles in a subject without serious commitment.",
+"e": "Depth, not dilettantism, delivers innovation."
+},
+{
+"u": "ESSAY-U03",
+"t": "Mundane",
+"k": "word",
+"m": "Ordinary, dull, everyday.",
+"e": "\"Look for the magical in the mundane\": creativity thrives on ordinary experience."
+},
+{
+"u": "ESSAY-U03",
+"t": "Chasm",
+"k": "word",
+"m": "A deep gap or division.",
+"e": "A chasm between knowledge and application stunts development."
+},
+{
+"u": "ESSAY-U03",
+"t": "Seminal",
+"k": "word",
+"m": "Strongly influencing later developments.",
+"e": "Newton's Principia is a seminal work."
+},
+{
+"u": "ESSAY-U04",
+"t": "Egalitarian",
+"k": "word",
+"m": "Believing in equal rights and opportunities for all.",
+"e": "The Constitution's Preamble sets an egalitarian vision."
+},
+{
+"u": "ESSAY-U04",
+"t": "Equity",
+"k": "word",
+"m": "Fairness that gives people what they need to reach equal outcomes.",
+"e": "Equity differs from equality: it adjusts for disadvantage."
+},
+{
+"u": "ESSAY-U04",
+"t": "Marginalised",
+"k": "word",
+"m": "Pushed to the edge of society and denied opportunity.",
+"e": "Marginalised groups need inclusion in policy design."
+},
+{
+"u": "ESSAY-U04",
+"t": "Subaltern",
+"k": "word",
+"m": "People of lower social rank, outside power structures.",
+"e": "Subaltern studies recovered histories of the powerless."
+},
+{
+"u": "ESSAY-U04",
+"t": "Stigma",
+"k": "word",
+"m": "A mark of disgrace linked to a group or condition.",
+"e": "Stigma deters people from seeking help for mental health."
+},
+{
+"u": "ESSAY-U04",
+"t": "Stereotype",
+"k": "word",
+"m": "An oversimplified fixed idea of a group.",
+"e": "Gender stereotypes shape career choices and wages."
+},
+{
+"u": "ESSAY-U04",
+"t": "Misogyny",
+"k": "word",
+"m": "Dislike of or prejudice against women.",
+"e": "Misogyny lies behind harassment and discrimination."
+},
+{
+"u": "ESSAY-U04",
+"t": "Emancipation",
+"k": "word",
+"m": "Being set free from legal, social or political restrictions.",
+"e": "Link to the abolition of slavery and women's rights."
+},
+{
+"u": "ESSAY-U04",
+"t": "Empowerment",
+"k": "word",
+"m": "Giving people control over decisions affecting their lives.",
+"e": "Economic empowerment of women raises household welfare."
+},
+{
+"u": "ESSAY-U04",
+"t": "Ostracism",
+"k": "word",
+"m": "Exclusion from a group or society.",
+"e": "Ostracism of victims worsens trauma and silence."
+},
+{
+"u": "ESSAY-U04",
+"t": "Disenfranchised",
+"k": "word",
+"m": "Deprived of rights, especially the vote.",
+"e": "Historically, women and the poor were disenfranchised."
+},
+{
+"u": "ESSAY-U04",
+"t": "Pariah",
+"k": "word",
+"m": "A social outcast.",
+"e": "Caste practices created pariahs; the Constitution abolished untouchability."
+},
+{
+"u": "ESSAY-U04",
+"t": "Segregation",
+"k": "word",
+"m": "Enforced separation of groups.",
+"e": "Apartheid and caste segregation show institutionalised exclusion."
+},
+{
+"u": "ESSAY-U04",
+"t": "Inequity",
+"k": "word",
+"m": "Lack of fairness or justice.",
+"e": "Inequity in access to health and education perpetuates poverty."
+},
+{
+"u": "ESSAY-U04",
+"t": "Parity",
+"k": "word",
+"m": "Equality in status or pay.",
+"e": "Gender parity is a development goal, not a favour."
+},
+{
+"u": "ESSAY-U04",
+"t": "Meritocracy",
+"k": "word",
+"m": "A system where advancement depends on ability.",
+"e": "Meritocracy ignores unequal starting points unless levelled."
+},
+{
+"u": "ESSAY-U04",
+"t": "Hegemony",
+"k": "word",
+"m": "Dominance of one group over others.",
+"e": "Cultural hegemony shapes norms that favour the powerful."
+},
+{
+"u": "ESSAY-U04",
+"t": "Xenophobia",
+"k": "word",
+"m": "Dislike or fear of foreigners.",
+"e": "Xenophobia threatens migrants and cohesion."
+},
+{
+"u": "ESSAY-U04",
+"t": "Bigotry",
+"k": "word",
+"m": "Intolerant prejudice toward other groups.",
+"e": "Bigotry fuels communal and caste violence."
+},
+{
+"u": "ESSAY-U04",
+"t": "Prejudice",
+"k": "word",
+"m": "An opinion formed without reason or knowledge.",
+"e": "Prejudice precedes discrimination."
+},
+{
+"u": "ESSAY-U04",
+"t": "Solidarity",
+"k": "word",
+"m": "Unity based on shared interests and mutual support.",
+"e": "Solidarity helped build movements such as the freedom struggle."
+},
+{
+"u": "ESSAY-U04",
+"t": "Fraternity",
+"k": "word",
+"m": "Feeling of brotherhood; Preamble value.",
+"e": "Ambedkar called fraternity essential for democracy to work."
+},
+{
+"u": "ESSAY-U04",
+"t": "Destitution",
+"k": "word",
+"m": "Extreme poverty lacking basic necessities.",
+"e": "Destitution demands targeted welfare, not only growth."
+},
+{
+"u": "ESSAY-U04",
+"t": "Inclusivity",
+"k": "word",
+"m": "Practice of including all groups.",
+"e": "Inclusive design widens access, e.g. for persons with disabilities."
+},
+{
+"u": "ESSAY-U04",
+"t": "Gentrification",
+"k": "word",
+"m": "Wealthier people moving into poorer areas and displacing residents.",
+"e": "Gentrification can push out the urban poor."
+},
+{
+"u": "ESSAY-U04",
+"t": "Social cohesion",
+"k": "word",
+"m": "Bonds that hold a society together.",
+"e": "Cohesion rests on trust, fairness and shared institutions."
+},
+{
+"u": "ESSAY-U04",
+"t": "Pluralism",
+"k": "word",
+"m": "Peaceful coexistence of diverse groups.",
+"e": "India's pluralism is its civilisational strength."
+},
+{
+"u": "ESSAY-U04",
+"t": "Vulnerable",
+"k": "word",
+"m": "Exposed to harm or neglect.",
+"e": "Targeting the most vulnerable should drive welfare design."
+},
+{
+"u": "ESSAY-U04",
+"t": "Glass ceiling",
+"k": "word",
+"m": "An invisible barrier blocking women or minorities from top jobs.",
+"e": "Few women reach top leadership despite parity in education."
+},
+{
+"u": "ESSAY-U04",
+"t": "Social stratification",
+"k": "word",
+"m": "Hierarchical ranking of groups in society.",
+"e": "Caste and class are forms of stratification."
+},
+{
+"u": "ESSAY-U04",
+"t": "Affluence",
+"k": "word",
+"m": "Having plenty of wealth.",
+"e": "Affluence for a few alongside deprivation for many signals inequity."
+},
+{
+"u": "ESSAY-U05",
+"t": "Utopian",
+"k": "word",
+"m": "Describing an ideal but impractical vision of a perfect society.",
+"e": "\"Philosophy of wantlessness is Utopian\": say ideals guide, but must be tested against reality."
+},
+{
+"u": "ESSAY-U05",
+"t": "Utopia",
+"k": "word",
+"m": "An imagined perfect society (Thomas More, 1516).",
+"e": "Rama Rajya, Plato's Republic and Marx's classless society are utopian visions."
+},
+{
+"u": "ESSAY-U05",
+"t": "Dystopia",
+"k": "word",
+"m": "An imagined society of oppression and misery.",
+"e": "Orwell's 1984 warns of surveillance and loss of freedom."
+},
+{
+"u": "ESSAY-U05",
+"t": "Chimera",
+"k": "word",
+"m": "An illusion or impossible dream (from the mythical fire-breathing creature).",
+"e": "\"Materialism is a chimera\": a promise of happiness that never fully arrives."
+},
+{
+"u": "ESSAY-U05",
+"t": "Panacea",
+"k": "word",
+"m": "A supposed remedy for all problems.",
+"e": "No single policy is a panacea for development."
+},
+{
+"u": "ESSAY-U05",
+"t": "Autocracy",
+"k": "word",
+"m": "Rule by one person with unlimited power.",
+"e": "Autocracy suppresses dissent and accountability."
+},
+{
+"u": "ESSAY-U05",
+"t": "Oligarchy",
+"k": "word",
+"m": "Rule by a small elite group.",
+"e": "Concentrated wealth can produce an oligarchy."
+},
+{
+"u": "ESSAY-U05",
+"t": "Plutocracy",
+"k": "word",
+"m": "Government by the wealthy.",
+"e": "Money in politics can turn democracy into a plutocracy."
+},
+{
+"u": "ESSAY-U05",
+"t": "Demagogue",
+"k": "word",
+"m": "A leader who exploits emotions and prejudice.",
+"e": "Demagogues thrive on polarisation."
+},
+{
+"u": "ESSAY-U05",
+"t": "Populism",
+"k": "word",
+"m": "Politics claiming to represent ordinary people against elites.",
+"e": "Populist promises can hurt fiscal health."
+},
+{
+"u": "ESSAY-U05",
+"t": "Anarchy",
+"k": "word",
+"m": "Absence of government and resulting disorder.",
+"e": "Ambedkar warned against \"grammar of anarchy\" in agitation."
+},
+{
+"u": "ESSAY-U05",
+"t": "Despotism",
+"k": "word",
+"m": "Absolute rule, usually cruel.",
+"e": "Contrast despotism with constitutional government."
+},
+{
+"u": "ESSAY-U05",
+"t": "Totalitarian",
+"k": "word",
+"m": "Seeking total control over public and private life.",
+"e": "Totalitarian regimes crush civil liberties."
+},
+{
+"u": "ESSAY-U05",
+"t": "Legitimacy",
+"k": "word",
+"m": "Rightful acceptance of authority.",
+"e": "Legitimacy rests on fair elections and fair conduct."
+},
+{
+"u": "ESSAY-U05",
+"t": "Mandate",
+"k": "word",
+"m": "Authority given by voters to govern.",
+"e": "A mandate is not a licence to override institutions."
+},
+{
+"u": "ESSAY-U05",
+"t": "Franchise",
+"k": "word",
+"m": "The right to vote.",
+"e": "Universal adult franchise was a bold democratic experiment in 1950."
+},
+{
+"u": "ESSAY-U05",
+"t": "Cronyism",
+"k": "word",
+"m": "Favouring friends in appointments and contracts.",
+"e": "Cronyism distorts markets and politics."
+},
+{
+"u": "ESSAY-U05",
+"t": "Red tapism",
+"k": "word",
+"m": "Excessive bureaucratic rules causing delay.",
+"e": "Red tape raises costs and invites corruption."
+},
+{
+"u": "ESSAY-U05",
+"t": "Theocracy",
+"k": "word",
+"m": "Government by religious authorities.",
+"e": "India's secularism rejects theocracy."
+},
+{
+"u": "ESSAY-U05",
+"t": "Dissent",
+"k": "word",
+"m": "Open disagreement with official views.",
+"e": "Dissent is the safety valve of democracy."
+},
+{
+"u": "ESSAY-U05",
+"t": "Gerrymandering",
+"k": "word",
+"m": "Manipulating electoral boundaries for advantage.",
+"e": "Gerrymandering undermines fair representation."
+},
+{
+"u": "ESSAY-U05",
+"t": "Coalition",
+"k": "word",
+"m": "An alliance of parties forming a government.",
+"e": "Coalitions need consensus-building."
+},
+{
+"u": "ESSAY-U05",
+"t": "Consensus",
+"k": "word",
+"m": "General agreement among all concerned.",
+"e": "Federal decisions work best through consensus, e.g. GST Council."
+},
+{
+"u": "ESSAY-U05",
+"t": "Statesmanship",
+"k": "word",
+"m": "Skilful, principled leadership beyond immediate politics.",
+"e": "Nehru and Patel showed statesmanship in nation-building."
+},
+{
+"u": "ESSAY-U05",
+"t": "Visionary",
+"k": "word",
+"m": "Having imagination and foresight.",
+"e": "Visionary leaders think beyond election cycles."
+},
+{
+"u": "ESSAY-U05",
+"t": "Tyranny",
+"k": "word",
+"m": "Cruel and oppressive rule.",
+"e": "Tyranny of the majority is a risk even in democracies."
+},
+{
+"u": "ESSAY-U05",
+"t": "Sovereignty",
+"k": "word",
+"m": "Supreme authority of a state over its territory.",
+"e": "Sovereignty in a connected world is shared in practice."
+},
+{
+"u": "ESSAY-U05",
+"t": "Bureaucracy",
+"k": "word",
+"m": "Administration by appointed officials.",
+"e": "A neutral, capable bureaucracy is the steel frame of governance."
+},
+{
+"u": "ESSAY-U05",
+"t": "Transparency",
+"k": "word",
+"m": "Openness in decisions and information.",
+"e": "RTI strengthened transparency and citizen scrutiny."
+},
+{
+"u": "ESSAY-U06",
+"t": "Affluent society",
+"k": "word",
+"m": "A society with high living standards and wealth.",
+"e": "Galbraith's phrase: affluence can coexist with public squalor."
+},
+{
+"u": "ESSAY-U06",
+"t": "Austerity",
+"k": "word",
+"m": "Strict economy, especially cuts in public spending.",
+"e": "Austerity can steady budgets but hurt growth and welfare."
+},
+{
+"u": "ESSAY-U06",
+"t": "Frugality",
+"k": "word",
+"m": "Careful use of resources; thrift.",
+"e": "Frugal innovation and Gandhian simplicity link to sustainability."
+},
+{
+"u": "ESSAY-U06",
+"t": "Prudence",
+"k": "word",
+"m": "Careful judgement in managing resources.",
+"e": "Fiscal prudence protects macro stability."
+},
+{
+"u": "ESSAY-U06",
+"t": "Opulence",
+"k": "word",
+"m": "Great wealth and luxury.",
+"e": "\"Luxury is artificial poverty\": opulence breeds wants without end."
+},
+{
+"u": "ESSAY-U06",
+"t": "Insolvency",
+"k": "word",
+"m": "Inability to pay one's debts.",
+"e": "The IBC addresses insolvency and aims at timely resolution."
+},
+{
+"u": "ESSAY-U06",
+"t": "Stagflation",
+"k": "word",
+"m": "High inflation with stagnant growth and high unemployment.",
+"e": "Oil shocks in the 1970s produced stagflation."
+},
+{
+"u": "ESSAY-U06",
+"t": "Recession",
+"k": "word",
+"m": "A significant decline in economic activity.",
+"e": "Recessions expose weaknesses in safety nets."
+},
+{
+"u": "ESSAY-U06",
+"t": "Laissez-faire",
+"k": "word",
+"m": "Minimal government interference in markets.",
+"e": "Contrast laissez-faire with the welfare state."
+},
+{
+"u": "ESSAY-U06",
+"t": "Mixed economy",
+"k": "word",
+"m": "Economy combining private enterprise and state control.",
+"e": "India chose a mixed economy after independence."
+},
+{
+"u": "ESSAY-U06",
+"t": "Monopoly",
+"k": "word",
+"m": "Exclusive control of a market by one seller.",
+"e": "Monopolies hurt consumers; competition law counters them."
+},
+{
+"u": "ESSAY-U06",
+"t": "Cartel",
+"k": "word",
+"m": "Firms colluding to fix prices or output.",
+"e": "CCI penalises cartels."
+},
+{
+"u": "ESSAY-U06",
+"t": "Remittance",
+"k": "word",
+"m": "Money sent home by migrant workers.",
+"e": "India is the top remittance recipient and gains foreign exchange."
+},
+{
+"u": "ESSAY-U06",
+"t": "Windfall",
+"k": "word",
+"m": "Unexpected gain.",
+"e": "Windfall taxes tax unanticipated profits."
+},
+{
+"u": "ESSAY-U06",
+"t": "Ostentation",
+"k": "word",
+"m": "Showy display meant to impress.",
+"e": "Conspicuous consumption encourages ostentation and debt."
+},
+{
+"u": "ESSAY-U06",
+"t": "Subsistence",
+"k": "word",
+"m": "The minimum needed to stay alive.",
+"e": "Subsistence farming leaves little for growth."
+},
+{
+"u": "ESSAY-U06",
+"t": "Scarcity",
+"k": "word",
+"m": "Limited supply relative to wants.",
+"e": "Scarcity forces choice; economics studies those choices."
+},
+{
+"u": "ESSAY-U06",
+"t": "Thrift",
+"k": "word",
+"m": "Careful saving and spending.",
+"e": "Thrift builds household and national savings."
+},
+{
+"u": "ESSAY-U06",
+"t": "Lucrative",
+"k": "word",
+"m": "Producing a great deal of profit.",
+"e": "Lucrative sectors may attract unethical practices."
+},
+{
+"u": "ESSAY-U06",
+"t": "Disparity",
+"k": "word",
+"m": "A great difference, especially unfair.",
+"e": "Regional and income disparities challenge inclusive growth."
+},
+{
+"u": "ESSAY-U06",
+"t": "Pauperisation",
+"k": "word",
+"m": "Process of becoming poor.",
+"e": "Debt can lead to pauperisation of farmers."
+},
+{
+"u": "ESSAY-U06",
+"t": "Consumerism",
+"k": "word",
+"m": "Preoccupation with buying goods.",
+"e": "Consumerism drives growth but harms the environment and wellbeing."
+},
+{
+"u": "ESSAY-U06",
+"t": "Commodification",
+"k": "word",
+"m": "Turning things or relationships into goods for sale.",
+"e": "Commodification of water, health and education raises equity concerns."
+},
+{
+"u": "ESSAY-U06",
+"t": "Prosperity",
+"k": "word",
+"m": "State of flourishing financially.",
+"e": "Prosperity must be shared to be sustainable."
+},
+{
+"u": "ESSAY-U06",
+"t": "Livelihood",
+"k": "word",
+"m": "A means of securing the necessities of life.",
+"e": "Livelihood security matters more than abstract GDP."
+},
+{
+"u": "ESSAY-U06",
+"t": "Entrepreneurship",
+"k": "word",
+"m": "Starting and running new ventures.",
+"e": "Start-ups link innovation, jobs and growth."
+},
+{
+"u": "ESSAY-U06",
+"t": "Mercantilism",
+"k": "word",
+"m": "Economic theory that wealth comes from exports and bullion.",
+"e": "Mercantilism shaped colonial trade."
+},
+{
+"u": "ESSAY-U06",
+"t": "Fiscal consolidation",
+"k": "word",
+"m": "Reducing deficits and debt.",
+"e": "Balance fiscal consolidation with capital spending."
+},
+{
+"u": "ESSAY-U06",
+"t": "Boom and bust",
+"k": "word",
+"m": "Cycle of rapid growth followed by sharp decline.",
+"e": "Financial crises follow booms fed by easy credit."
+},
+{
+"u": "ESSAY-U07",
+"t": "Biodiversity",
+"k": "word",
+"m": "The variety of life in all its forms.",
+"e": "Biodiversity loss threatens food, medicine and climate resilience."
+},
+{
+"u": "ESSAY-U07",
+"t": "Ecosystem",
+"k": "word",
+"m": "A community of living things interacting with their environment.",
+"e": "Forests, wetlands and coral reefs deliver ecosystem services."
+},
+{
+"u": "ESSAY-U07",
+"t": "Symbiosis",
+"k": "word",
+"m": "Mutually beneficial relationship between organisms.",
+"e": "Cite symbiosis to argue humans and nature must cooperate."
+},
+{
+"u": "ESSAY-U07",
+"t": "Conservation",
+"k": "word",
+"m": "Protection and sustainable use of natural resources.",
+"e": "Community conservation works best, e.g. sacred groves."
+},
+{
+"u": "ESSAY-U07",
+"t": "Degradation",
+"k": "word",
+"m": "Decline in quality or condition.",
+"e": "Land degradation affects food security."
+},
+{
+"u": "ESSAY-U07",
+"t": "Deforestation",
+"k": "word",
+"m": "Clearing of forests.",
+"e": "Deforestation drives biodiversity loss and floods."
+},
+{
+"u": "ESSAY-U07",
+"t": "Desertification",
+"k": "word",
+"m": "Land turning to desert through degradation.",
+"e": "\"Forests precede civilisations and deserts follow them.\""
+},
+{
+"u": "ESSAY-U07",
+"t": "Pristine",
+"k": "word",
+"m": "In its original, unspoiled condition.",
+"e": "Pristine ecosystems act as carbon sinks."
+},
+{
+"u": "ESSAY-U07",
+"t": "Verdant",
+"k": "word",
+"m": "Green with lush vegetation.",
+"e": "Verdant forests are carbon sinks and cultural symbols."
+},
+{
+"u": "ESSAY-U07",
+"t": "Fecund",
+"k": "word",
+"m": "Highly fertile or productive.",
+"e": "River deltas are fecund but vulnerable."
+},
+{
+"u": "ESSAY-U07",
+"t": "Arid",
+"k": "word",
+"m": "Having little or no rain; very dry.",
+"e": "Arid zones need water-wise development."
+},
+{
+"u": "ESSAY-U07",
+"t": "Biosphere",
+"k": "word",
+"m": "The zone of Earth where life exists.",
+"e": "Human activity now alters the entire biosphere."
+},
+{
+"u": "ESSAY-U07",
+"t": "Anthropocentric",
+"k": "word",
+"m": "Regarding humans as the most important entity.",
+"e": "Anthropocentric thinking treats nature as a resource."
+},
+{
+"u": "ESSAY-U07",
+"t": "Ecocentric",
+"k": "word",
+"m": "Regarding all nature as having intrinsic value.",
+"e": "Deep ecology is ecocentric."
+},
+{
+"u": "ESSAY-U07",
+"t": "Mitigation",
+"k": "word",
+"m": "Action to reduce the severity of a problem.",
+"e": "Climate mitigation cuts emissions; adaptation copes with impacts."
+},
+{
+"u": "ESSAY-U07",
+"t": "Adaptation",
+"k": "word",
+"m": "Adjustment to actual or expected change.",
+"e": "Adaptation protects vulnerable communities from climate change."
+},
+{
+"u": "ESSAY-U07",
+"t": "Cataclysm",
+"k": "word",
+"m": "A violent upheaval or disaster.",
+"e": "Climate change risks cataclysmic events like floods and cyclones."
+},
+{
+"u": "ESSAY-U07",
+"t": "Calamity",
+"k": "word",
+"m": "An event causing great damage.",
+"e": "Disaster preparedness reduces the toll of calamities."
+},
+{
+"u": "ESSAY-U07",
+"t": "Deluge",
+"k": "word",
+"m": "A severe flood or overwhelming quantity.",
+"e": "Urban deluges expose poor drainage and planning."
+},
+{
+"u": "ESSAY-U07",
+"t": "Erosion",
+"k": "word",
+"m": "Gradual wearing away of soil or rock.",
+"e": "Soil erosion cuts yields and silts dams."
+},
+{
+"u": "ESSAY-U07",
+"t": "Contamination",
+"k": "word",
+"m": "Making something impure by pollution.",
+"e": "Water contamination is a public health challenge."
+},
+{
+"u": "ESSAY-U07",
+"t": "Eutrophication",
+"k": "word",
+"m": "Excess nutrients causing algal blooms and oxygen loss in water.",
+"e": "Fertiliser runoff harms lakes."
+},
+{
+"u": "ESSAY-U07",
+"t": "Biomagnification",
+"k": "word",
+"m": "Increasing concentration of toxins up the food chain.",
+"e": "DDT's effects on birds illustrate it (Silent Spring)."
+},
+{
+"u": "ESSAY-U07",
+"t": "Equilibrium",
+"k": "word",
+"m": "A state of balance.",
+"e": "Nature maintains equilibrium until human pressure breaks it."
+},
+{
+"u": "ESSAY-U07",
+"t": "Carbon footprint",
+"k": "word",
+"m": "Total greenhouse gases caused by a person or activity.",
+"e": "Footprints show the cost of lifestyles."
+},
+{
+"u": "ESSAY-U07",
+"t": "Sink",
+"k": "word",
+"m": "A reservoir that absorbs more carbon than it releases.",
+"e": "Forests and oceans are carbon sinks."
+},
+{
+"u": "ESSAY-U07",
+"t": "Extinction",
+"k": "word",
+"m": "The complete disappearance of a species.",
+"e": "Extinction is irreversible; the sixth mass extinction is human-driven."
+},
+{
+"u": "ESSAY-U07",
+"t": "Harmony",
+"k": "word",
+"m": "Agreement and balance between elements.",
+"e": "Living in harmony with nature is a core of Indian tradition."
+},
+{
+"u": "ESSAY-U07",
+"t": "Wilderness",
+"k": "word",
+"m": "A wild, uncultivated region.",
+"e": "Wilderness is vital for biodiversity and spiritual renewal."
+},
+{
+"u": "ESSAY-U07",
+"t": "Sustenance",
+"k": "word",
+"m": "Support for life; the means of living.",
+"e": "Nature offers sustenance only if we do not exhaust it."
+},
+{
+"u": "ESSAY-U08",
+"t": "Algorithm",
+"k": "word",
+"m": "A set of rules a computer follows to solve a problem.",
+"e": "Algorithms shape feeds, credit and hiring decisions."
+},
+{
+"u": "ESSAY-U08",
+"t": "Automation",
+"k": "word",
+"m": "Use of machines to do tasks humans did.",
+"e": "Automation raises productivity but threatens routine jobs."
+},
+{
+"u": "ESSAY-U08",
+"t": "Disruption",
+"k": "word",
+"m": "Radical change brought by new technology.",
+"e": "Digital payments disrupted banking."
+},
+{
+"u": "ESSAY-U08",
+"t": "Obsolescence",
+"k": "word",
+"m": "Becoming outdated.",
+"e": "Rapid obsolescence adds to e-waste."
+},
+{
+"u": "ESSAY-U08",
+"t": "Ubiquitous",
+"k": "word",
+"m": "Present everywhere.",
+"e": "Ubiquitous smartphones changed communication and commerce."
+},
+{
+"u": "ESSAY-U08",
+"t": "Cyberspace",
+"k": "word",
+"m": "The virtual environment of computer networks.",
+"e": "Cyberspace is the fifth domain of warfare."
+},
+{
+"u": "ESSAY-U08",
+"t": "Disinformation",
+"k": "word",
+"m": "Deliberately false information spread to deceive.",
+"e": "Disinformation threatens elections and public health."
+},
+{
+"u": "ESSAY-U08",
+"t": "Misinformation",
+"k": "word",
+"m": "False information spread without intent to deceive.",
+"e": "Media literacy counters misinformation."
+},
+{
+"u": "ESSAY-U08",
+"t": "Propaganda",
+"k": "word",
+"m": "Biased information used to promote a cause.",
+"e": "Modern propaganda spreads through social media."
+},
+{
+"u": "ESSAY-U08",
+"t": "Sensationalism",
+"k": "word",
+"m": "Presenting news in a shocking way to attract attention.",
+"e": "Sensationalism reduces trust in media."
+},
+{
+"u": "ESSAY-U08",
+"t": "Censorship",
+"k": "word",
+"m": "Suppressing speech or information.",
+"e": "Balance censorship with Article 19(1)(a) and reasonable restrictions."
+},
+{
+"u": "ESSAY-U08",
+"t": "Virality",
+"k": "word",
+"m": "Rapid spread of content online.",
+"e": "Virality rewards outrage over accuracy."
+},
+{
+"u": "ESSAY-U08",
+"t": "Clickbait",
+"k": "word",
+"m": "Content designed to attract clicks.",
+"e": "Clickbait degrades public discourse."
+},
+{
+"u": "ESSAY-U08",
+"t": "Cybercrime",
+"k": "word",
+"m": "Crime committed using computers or networks.",
+"e": "Cybercrime needs skilled enforcement and awareness."
+},
+{
+"u": "ESSAY-U08",
+"t": "Anonymity",
+"k": "word",
+"m": "Not being identified.",
+"e": "Anonymity protects whistleblowers but also trolls."
+},
+{
+"u": "ESSAY-U08",
+"t": "Encryption",
+"k": "word",
+"m": "Encoding data so only authorised parties can read it.",
+"e": "Encryption protects privacy and complicates law enforcement."
+},
+{
+"u": "ESSAY-U08",
+"t": "Singularity",
+"k": "word",
+"m": "Hypothetical point when AI surpasses human intelligence.",
+"e": "Debate on singularity raises ethical issues."
+},
+{
+"u": "ESSAY-U08",
+"t": "Luddite",
+"k": "word",
+"m": "One who opposes new technology.",
+"e": "Being cautious about technology is not Luddism."
+},
+{
+"u": "ESSAY-U08",
+"t": "Hyperconnectivity",
+"k": "word",
+"m": "Constant connection through digital devices.",
+"e": "Hyperconnectivity creates information overload."
+},
+{
+"u": "ESSAY-U08",
+"t": "Cyberbullying",
+"k": "word",
+"m": "Harassment using digital media.",
+"e": "Cyberbullying harms youth mental health."
+},
+{
+"u": "ESSAY-U08",
+"t": "Technological determinism",
+"k": "word",
+"m": "Belief that technology drives social change.",
+"e": "Counter it: societies shape how technology is used."
+},
+{
+"u": "ESSAY-U08",
+"t": "Techno-optimism",
+"k": "word",
+"m": "Belief that technology will solve major problems.",
+"e": "Temper techno-optimism with equity and ethics."
+},
+{
+"u": "ESSAY-U08",
+"t": "Digital literacy",
+"k": "word",
+"m": "Ability to use and judge digital tools.",
+"e": "Digital literacy is as vital as basic literacy."
+},
+{
+"u": "ESSAY-U08",
+"t": "Prowess",
+"k": "word",
+"m": "Skill or expertise in an activity.",
+"e": "Indian IT prowess powered services exports."
+},
+{
+"u": "ESSAY-U08",
+"t": "Innovation",
+"k": "word",
+"m": "Introducing something new or improved.",
+"e": "Innovation requires research funding and risk tolerance."
+},
+{
+"u": "ESSAY-U08",
+"t": "Convergence",
+"k": "word",
+"m": "Merging of technologies or media.",
+"e": "Convergence of telecom, media and computing created platforms."
+},
+{
+"u": "ESSAY-U08",
+"t": "Gig economy",
+"k": "word",
+"m": "Short-term, flexible, platform-based work.",
+"e": "Gig work offers flexibility but weak social security."
+},
+{
+"u": "ESSAY-U08",
+"t": "Trolling",
+"k": "word",
+"m": "Posting offensive messages to provoke.",
+"e": "Trolling silences women and minorities online."
+},
+{
+"u": "ESSAY-U08",
+"t": "Panoptic",
+"k": "word",
+"m": "Seen from all angles; relating to total surveillance.",
+"e": "Mass surveillance risks a panoptic state."
+},
+{
+"u": "ESSAY-U09",
+"t": "Diplomacy",
+"k": "word",
+"m": "Managing relations between states through negotiation.",
+"e": "Quiet diplomacy often prevents wars."
+},
+{
+"u": "ESSAY-U09",
+"t": "Détente",
+"k": "word",
+"m": "Easing of strained relations.",
+"e": "US-Soviet détente reduced Cold War tensions."
+},
+{
+"u": "ESSAY-U09",
+"t": "Rapprochement",
+"k": "word",
+"m": "Resumption of friendly relations.",
+"e": "Rapprochement requires trust building."
+},
+{
+"u": "ESSAY-U09",
+"t": "Appeasement",
+"k": "word",
+"m": "Giving in to demands to avoid conflict.",
+"e": "Chamberlain's appeasement of Hitler failed."
+},
+{
+"u": "ESSAY-U09",
+"t": "Belligerence",
+"k": "word",
+"m": "Aggressive or warlike behaviour.",
+"e": "Belligerence invites counter-escalation."
+},
+{
+"u": "ESSAY-U09",
+"t": "Pacifism",
+"k": "word",
+"m": "Belief that war is unjustifiable and peace must be pursued.",
+"e": "Gandhi's ahimsa goes beyond pacifism to active non-violence."
+},
+{
+"u": "ESSAY-U09",
+"t": "Truce",
+"k": "word",
+"m": "An agreement to stop fighting temporarily.",
+"e": "Truces create space for talks."
+},
+{
+"u": "ESSAY-U09",
+"t": "Armistice",
+"k": "word",
+"m": "A formal agreement to stop fighting.",
+"e": "The Korean armistice halted the war without a peace treaty."
+},
+{
+"u": "ESSAY-U09",
+"t": "Sanctions",
+"k": "word",
+"m": "Penalties imposed by states on others to force compliance.",
+"e": "Sanctions can hurt civilians more than rulers."
+},
+{
+"u": "ESSAY-U09",
+"t": "Embargo",
+"k": "word",
+"m": "An official ban on trade.",
+"e": "Oil embargoes show energy as a weapon."
+},
+{
+"u": "ESSAY-U09",
+"t": "Annexation",
+"k": "word",
+"m": "Forcible takeover of territory.",
+"e": "Annexation violates sovereignty."
+},
+{
+"u": "ESSAY-U09",
+"t": "Irredentism",
+"k": "word",
+"m": "Claiming territory based on shared ethnicity or history.",
+"e": "Irredentism fuels border disputes."
+},
+{
+"u": "ESSAY-U09",
+"t": "Proxy war",
+"k": "word",
+"m": "War where major powers fight through third parties.",
+"e": "Cold War conflicts in Korea and Vietnam were proxy wars."
+},
+{
+"u": "ESSAY-U09",
+"t": "Brinkmanship",
+"k": "word",
+"m": "Pushing a dangerous situation to the edge of disaster.",
+"e": "The Cuban Missile Crisis was brinkmanship."
+},
+{
+"u": "ESSAY-U09",
+"t": "Arms race",
+"k": "word",
+"m": "Competition to build military strength.",
+"e": "Arms races drain resources from development."
+},
+{
+"u": "ESSAY-U09",
+"t": "Disarmament",
+"k": "word",
+"m": "Reduction or elimination of weapons.",
+"e": "Nuclear disarmament remains stalled."
+},
+{
+"u": "ESSAY-U09",
+"t": "Non-proliferation",
+"k": "word",
+"m": "Preventing the spread of weapons, especially nuclear.",
+"e": "The NPT's discriminatory structure is a concern for India."
+},
+{
+"u": "ESSAY-U09",
+"t": "Reconciliation",
+"k": "word",
+"m": "Restoring friendly relations after conflict.",
+"e": "South Africa's Truth Commission shows how healing works."
+},
+{
+"u": "ESSAY-U09",
+"t": "Mediation",
+"k": "word",
+"m": "Intervention by a neutral party to settle a dispute.",
+"e": "The Tashkent talks relied on mediation."
+},
+{
+"u": "ESSAY-U09",
+"t": "Capitulation",
+"k": "word",
+"m": "Surrender after resistance.",
+"e": "Japan's capitulation ended World War II."
+},
+{
+"u": "ESSAY-U09",
+"t": "Geopolitics",
+"k": "word",
+"m": "Politics shaped by geography and power.",
+"e": "Geopolitics drives the Indo-Pacific strategy."
+},
+{
+"u": "ESSAY-U09",
+"t": "Realpolitik",
+"k": "word",
+"m": "Politics based on practical power considerations rather than ideals.",
+"e": "Realpolitik explains many alliances."
+},
+{
+"u": "ESSAY-U09",
+"t": "Neutrality",
+"k": "word",
+"m": "Not taking sides in a conflict.",
+"e": "Non-alignment was an active policy, not mere neutrality."
+},
+{
+"u": "ESSAY-U09",
+"t": "Coercion",
+"k": "word",
+"m": "Persuading by force or threat.",
+"e": "Economic coercion is used in trade disputes."
+},
+{
+"u": "ESSAY-U09",
+"t": "Peacekeeping",
+"k": "word",
+"m": "UN operations to maintain peace after conflict.",
+"e": "India is a leading peacekeeping contributor."
+},
+{
+"u": "ESSAY-U09",
+"t": "Warmonger",
+"k": "word",
+"m": "Someone who encourages war.",
+"e": "Warmongering harms people more than leaders."
+},
+{
+"u": "ESSAY-U09",
+"t": "Jingoism",
+"k": "word",
+"m": "Aggressive, extreme patriotism favouring war.",
+"e": "Jingoism in media inflames tensions."
+},
+{
+"u": "ESSAY-U09",
+"t": "Chauvinism",
+"k": "word",
+"m": "Excessive loyalty to one's group or nation.",
+"e": "Chauvinism closes minds to other cultures."
+},
+{
+"u": "ESSAY-U09",
+"t": "Insurgency",
+"k": "word",
+"m": "Armed rebellion against authority.",
+"e": "Development and dialogue reduce insurgency."
+},
+{
+"u": "ESSAY-U09",
+"t": "Genocide",
+"k": "word",
+"m": "Deliberate killing of a national, ethnic or religious group.",
+"e": "\"Never again\": the UN Genocide Convention."
+},
+{
+"u": "ESSAY-U09",
+"t": "Humanitarian",
+"k": "word",
+"m": "Concerned with human welfare in crises.",
+"e": "Humanitarian corridors protect civilians in conflicts."
+},
+{
+"u": "ESSAY-U09",
+"t": "Diaspora",
+"k": "word",
+"m": "People dispersed from their homeland.",
+"e": "The Indian diaspora is a source of soft power."
+},
+{
+"u": "ESSAY-U09",
+"t": "Entente",
+"k": "word",
+"m": "A friendly agreement between states.",
+"e": "The Triple Entente shaped World War I alliances."
+},
+{
+"u": "ESSAY-U09",
+"t": "Hegemon",
+"k": "word",
+"m": "A dominant state or leader.",
+"e": "Hegemons shape rules; rising powers challenge them."
+},
+{
+"u": "ESSAY-U10",
+"t": "Legacy",
+"k": "word",
+"m": "What is handed down from the past.",
+"e": "Colonial legacy shapes institutions even today."
+},
+{
+"u": "ESSAY-U10",
+"t": "Heritage",
+"k": "word",
+"m": "Traditions and monuments inherited from past generations.",
+"e": "Heritage is both a duty to protect and an economic asset."
+},
+{
+"u": "ESSAY-U10",
+"t": "Syncretism",
+"k": "word",
+"m": "Blending of different beliefs and cultures.",
+"e": "Sufi-Bhakti traditions show syncretism."
+},
+{
+"u": "ESSAY-U10",
+"t": "Assimilation",
+"k": "word",
+"m": "Absorbing one group into another's culture.",
+"e": "Contrast assimilation with integration that respects diversity."
+},
+{
+"u": "ESSAY-U10",
+"t": "Acculturation",
+"k": "word",
+"m": "Adoption of another culture's traits through contact.",
+"e": "Acculturation occurs through trade and migration."
+},
+{
+"u": "ESSAY-U10",
+"t": "Epoch",
+"k": "word",
+"m": "A distinct period in history.",
+"e": "The Gupta age is called a classical epoch."
+},
+{
+"u": "ESSAY-U10",
+"t": "Antiquity",
+"k": "word",
+"m": "The ancient past.",
+"e": "Antiquity gave India foundational texts and institutions."
+},
+{
+"u": "ESSAY-U10",
+"t": "Anachronism",
+"k": "word",
+"m": "Something belonging to a different time.",
+"e": "Dowry and caste are anachronisms in a modern state."
+},
+{
+"u": "ESSAY-U10",
+"t": "Chronicle",
+"k": "word",
+"m": "A factual written record of events in order.",
+"e": "Rajatarangini is a chronicle of Kashmir."
+},
+{
+"u": "ESSAY-U10",
+"t": "Artefact",
+"k": "word",
+"m": "An object made by humans, of historical interest.",
+"e": "Artefacts from Harappa reveal ancient life."
+},
+{
+"u": "ESSAY-U10",
+"t": "Relic",
+"k": "word",
+"m": "A surviving object or custom from the past.",
+"e": "Piprahwa relics connect to Buddha's life."
+},
+{
+"u": "ESSAY-U10",
+"t": "Dynasty",
+"k": "word",
+"m": "A line of rulers from the same family.",
+"e": "Mauryan, Gupta and Chola dynasties shaped statecraft."
+},
+{
+"u": "ESSAY-U10",
+"t": "Imperialism",
+"k": "word",
+"m": "Policy of extending power over other countries.",
+"e": "Imperialism extracted wealth from colonies."
+},
+{
+"u": "ESSAY-U10",
+"t": "Colonialism",
+"k": "word",
+"m": "Control of another territory for exploitation.",
+"e": "Colonialism drained India's economy and stifled industry."
+},
+{
+"u": "ESSAY-U10",
+"t": "Revivalism",
+"k": "word",
+"m": "Movement to restore past practices.",
+"e": "Revivalism can inspire or exclude."
+},
+{
+"u": "ESSAY-U10",
+"t": "Orthodoxy",
+"k": "word",
+"m": "Adherence to traditional beliefs.",
+"e": "Reformers challenged orthodoxy."
+},
+{
+"u": "ESSAY-U10",
+"t": "Heterodoxy",
+"k": "word",
+"m": "Beliefs that differ from established ones.",
+"e": "Buddhism and Jainism were heterodox movements."
+},
+{
+"u": "ESSAY-U10",
+"t": "Cosmopolitan",
+"k": "word",
+"m": "Open to many cultures; at home anywhere.",
+"e": "India's coastal cities developed cosmopolitan cultures."
+},
+{
+"u": "ESSAY-U10",
+"t": "Parochial",
+"k": "word",
+"m": "Limited to a narrow outlook.",
+"e": "Parochial attitudes hamper national integration."
+},
+{
+"u": "ESSAY-U10",
+"t": "Ethnocentrism",
+"k": "word",
+"m": "Judging other cultures by one's own standards.",
+"e": "Ethnocentrism fuels prejudice."
+},
+{
+"u": "ESSAY-U10",
+"t": "Zeitgeist",
+"k": "word",
+"m": "The spirit of an age.",
+"e": "The zeitgeist of the 1940s favoured decolonisation."
+},
+{
+"u": "ESSAY-U10",
+"t": "Vestige",
+"k": "word",
+"m": "A trace of something that has largely disappeared.",
+"e": "Vestiges of colonial laws remain."
+},
+{
+"u": "ESSAY-U10",
+"t": "Posterity",
+"k": "word",
+"m": "Future generations.",
+"e": "Conservation is a duty to posterity."
+},
+{
+"u": "ESSAY-U10",
+"t": "Epitome",
+"k": "word",
+"m": "A perfect example of a quality.",
+"e": "Gandhi was the epitome of non-violence."
+},
+{
+"u": "ESSAY-U10",
+"t": "Watershed",
+"k": "word",
+"m": "A turning point in history.",
+"e": "1857 and 1947 are watershed moments."
+},
+{
+"u": "ESSAY-U10",
+"t": "Cultural osmosis",
+"k": "word",
+"m": "Gradual mixing of cultures through contact.",
+"e": "The Silk Route enabled cultural osmosis."
+},
+{
+"u": "ESSAY-U10",
+"t": "Palimpsest",
+"k": "word",
+"m": "Something reused or altered but still showing traces of its earlier form.",
+"e": "Indian cities are palimpsests of layered history."
+},
+{
+"u": "ESSAY-U10",
+"t": "Continuum",
+"k": "word",
+"m": "A continuous sequence where parts blend.",
+"e": "Tradition and modernity form a continuum."
+},
+{
+"u": "ESSAY-U10",
+"t": "Cradle of civilisation",
+"k": "word",
+"m": "A region where civilisation first emerged.",
+"e": "The Indus Valley is a cradle of civilisation."
+},
+{
+"u": "ESSAY-U10",
+"t": "Syncretic culture",
+"k": "word",
+"m": "Culture formed by blending traditions.",
+"e": "Ganga-Jamuni tehzeeb is syncretic."
+}
+]
+}

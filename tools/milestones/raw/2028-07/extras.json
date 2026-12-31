@@ -1,0 +1,149 @@
+{
+ "month": "2028-07",
+ "coverage": "medium",
+ "note": "20 items; web-verified in an accuracy pass (Dec 2026). Facts still resting on memory are tagged \"from memory\" in the item text. Only scheduled event: LA28 Olympics opening 14 July 2028 (scheduled, not certain).",
+ "idx": {
+  "GS1": [
+   "0704-ina-bose-1943",
+   "0705-nhs-1948",
+   "0725-louise-brown-1978",
+   "0727-korean-armistice-1953",
+   "0730-telangana-cwc-2013",
+   "0708-montagu-chelmsford-1918",
+   "0722-tilak-sentence-1908"
+  ],
+  "GS2": [
+   "0701-npt-opened-1968",
+   "0703-iran-air-655-1988",
+   "0705-nhs-1948",
+   "0709-ethiopia-eritrea-2018",
+   "0704-delhi-govt-lg-2018",
+   "0705-nfso-2013",
+   "0710-lily-thomas-2013",
+   "0717-rome-statute-1998",
+   "0717-tehseen-2018",
+   "0717-black-sea-grain-2023",
+   "0722-trust-vote-2008",
+   "0723-black-july-1983",
+   "0727-korean-armistice-1953",
+   "0730-telangana-cwc-2013",
+   "0722-tilak-sentence-1908",
+   "0714-la28-olympics-opening"
+  ],
+  "GS3": [
+   "0705-nfso-2013",
+   "0714-chandrayaan3-2023",
+   "0717-tehseen-2018",
+   "0717-black-sea-grain-2023",
+   "0725-louise-brown-1978"
+  ],
+  "GS4": [
+   "0717-tehseen-2018",
+   "0725-louise-brown-1978"
+  ],
+  "ESSAY": [
+   "0714-chandrayaan3-2023",
+   "0725-louise-brown-1978",
+   "0710-lily-thomas-2013",
+   "0717-black-sea-grain-2023",
+   "0714-la28-olympics-opening"
+  ],
+  "PSIR": [
+   "0704-ina-bose-1943",
+   "0701-npt-opened-1968",
+   "0703-iran-air-655-1988",
+   "0709-ethiopia-eritrea-2018",
+   "0704-delhi-govt-lg-2018",
+   "0710-lily-thomas-2013",
+   "0717-rome-statute-1998",
+   "0717-black-sea-grain-2023",
+   "0722-trust-vote-2008",
+   "0723-black-july-1983",
+   "0727-korean-armistice-1953",
+   "0730-telangana-cwc-2013",
+   "0708-montagu-chelmsford-1918",
+   "0722-tilak-sentence-1908"
+  ],
+  "PRELIMS": [
+   "0704-ina-bose-1943",
+   "0701-npt-opened-1968",
+   "0705-nhs-1948",
+   "0714-chandrayaan3-2023",
+   "0708-montagu-chelmsford-1918",
+   "0714-la28-olympics-opening"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Supreme Court",
+   "year": 2018,
+   "title": "Tehseen Poonawalla guidelines",
+   "findings": "Nodal officers, compensation schemes, call for a separate offence",
+   "status": "Compliance still questioned; BNS 2023 added a mob lynching offence (unverified)",
+   "src": "https://www.scobserver.in/reports/tehseen-poonawalla-union-of-india-tushar-gandhi-plain-english-summary-of-judgment/"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "NPT opened 1 Jul 1968, in force 5 Mar 1970.",
+   "Rome Statute adopted 17 Jul 1998, in force 1 Jul 2002.",
+   "Lily Thomas 10 Jul 2013 struck down RPA 8(4).",
+   "Chandrayaan-3 landed 23 Aug 2023.",
+   "NFSA: ordinance 5 Jul 2013; Act signed Sep 2013 (10 or 12 Sep, sources differ).",
+   "LA28 Olympics: opening scheduled 14 Jul 2028 (scheduled, not certain)."
+  ],
+  "traps": [
+   "ICC is not ICJ.",
+   "Report 1918 is not Act 1919.",
+   "Armistice is not a peace treaty.",
+   "Black Sea Grain Initiative was not a UNSC resolution."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Electoral reform and criminalisation",
+   "qs": [
+    "Discuss Lily Thomas and its impact on legislative disqualification."
+   ]
+  },
+  {
+   "theme": "Non-proliferation and international justice",
+   "qs": [
+    "Why has India stayed outside the NPT and the ICC?"
+   ]
+  },
+  {
+   "theme": "Federalism and Delhi",
+   "qs": [
+    "Evaluate the Delhi LG-government dispute."
+   ]
+  }
+ ],
+ "essay": [
+  "Technology and the frontiers of ambition",
+  "Cleaning politics: law and conscience",
+  "Peace is not the absence of war"
+ ],
+ "top": [
+  {
+   "id": "0710-lily-thomas-2013",
+   "why": "Direct RPA/disqualification PYQ pattern"
+  },
+  {
+   "id": "0701-npt-opened-1968",
+   "why": "Repeated PSIR2 PYQs"
+  },
+  {
+   "id": "0714-chandrayaan3-2023",
+   "why": "Direct GS3 2023 PYQ"
+  },
+  {
+   "id": "0704-delhi-govt-lg-2018",
+   "why": "Direct GS2 2016 and PSIR1 2018"
+  },
+  {
+   "id": "0705-nfso-2013",
+   "why": "Direct GS3 NFSA PYQs"
+  }
+ ]
+}

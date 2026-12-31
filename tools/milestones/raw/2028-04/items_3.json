@@ -1,0 +1,921 @@
+[
+ {
+  "id": "0424-73rd-amendment-1993",
+  "date": "1993-04-24",
+  "year": 1993,
+  "title": "73rd Constitutional Amendment comes into force (Panchayati Raj)",
+  "cat": "Polity",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "The Constitution (73rd Amendment) Act 1992 came into force on 24 April 1993, giving constitutional status to Panchayati Raj through Part IX, a three-tier structure, regular elections and women's reservation. 24 April is National Panchayati Raj Day.",
+  "facts": [
+   "Came into force 24 April 1993; inserted Part IX (Articles 243 to 243O) and the Eleventh Schedule (29 subjects).",
+   "Three-tier system; one-third seats and chairperson posts for women (several states now 50 percent); SC/ST reservation by population.",
+   "Five-year term; elections within six months of dissolution; State Election Commission and State Finance Commission every five years.",
+   "The 74th Amendment (urban local bodies) came into force 1 June 1993.",
+   "16th Finance Commission (2026-31): Rs 4,35,236 crore recommended for rural local bodies, nearly 84 percent above the 15th FC's comparable Rs 2,36,805 crore (MoPR; RBI gives 83.8 percent)."
+  ],
+  "present": "National Panchayati Raj Day on 24 April focuses on devolution of functions, funds and functionaries, election delays and proxy leadership (sarpanch-pati); 16th FC grants carry stricter compliance requirements.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Local government: PRIs",
+    "Devolution: 3Fs"
+   ],
+   "psir": [
+    "Indian Govt and Politics: Decentralisation, women's empowerment"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Unique features of the 73rd Amendment and empowerment",
+    "kind": "direct",
+    "note": "Features"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Has the 73rd Amendment empowered women in panchayats",
+    "kind": "direct",
+    "note": "Gender"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "73rd and 74th amendments and women empowerment",
+    "kind": "direct",
+    "note": "Gender"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR1",
+    "theme": "Ending proxy leadership in Panchayati Raj",
+    "kind": "direct",
+    "note": "Women's proxy"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Gram Sabha as forum of collective wisdom",
+    "kind": "thematic",
+    "note": "Direct democracy"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "Importance of Panchayat system; own sources of revenue",
+    "kind": "thematic",
+    "note": "Fiscal autonomy"
+   },
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "73rd Amendment: District Planning Committees, SEC, State Finance Commissions",
+    "kind": "direct",
+    "note": "73rd Amendment provisions"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Fundamental object of Panchayati Raj system",
+    "kind": "thematic",
+    "note": "PRI objectives"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "PRIs strengthened despite limitations",
+    "kind": "thematic",
+    "note": "PRI performance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "73rd Amendment in force 24 April 1993; Part IX; Eleventh Schedule has 29 subjects.",
+    "Article 243D: one-third reservation for women.",
+    "State Election Commission supervises panchayat polls (Art 243K)."
+   ],
+   "traps": [
+    "74th Amendment (Part IXA, Twelfth Schedule) is for urban bodies.",
+    "Gram Sabha is the body of registered voters in a village, not elected panchayat members."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "3Fs: functions, funds, functionaries remain partially devolved.",
+    "Women's reservation and proxy practice.",
+    "Fiscal dependence on grants; delays in elections and SFCs."
+   ],
+   "way": [
+    "Empower gram sabhas and strengthen own-source revenue.",
+    "Capacity-building and e-governance; enforce SEC and SFC timelines."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Eleventh Schedule contains how many subjects?",
+    "opts": [
+     "18",
+     "29",
+     "30",
+     "12"
+    ],
+    "ans": "B",
+    "exp": "29 subjects for Panchayats."
+   },
+   {
+    "q": "73rd Amendment came into force on",
+    "opts": [
+     "20 April 1993",
+     "24 April 1993",
+     "1 June 1993",
+     "26 January 1993"
+    ],
+    "ans": "B",
+    "exp": "24 April 1993."
+   }
+  ],
+  "angles": [
+   "Assess three decades of Panchayati Raj under the 73rd Amendment.",
+   "Why has devolution lagged despite constitutional status?"
+  ],
+  "examples": [
+   "National Panchayati Raj Day, 24 April.",
+   "Rural local bodies grant under 16th FC."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "16th Finance Commission grants to rural local bodies",
+    "body": "Rs 4,35,236 crore for 2026-27 to 2030-31, nearly 84 percent above the 15th FC comparable amount of Rs 2,36,805 crore; basic 80 percent, performance 20 percent (PRS).",
+    "src": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB MoPR document, April 2026",
+    "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026424855701.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0424-rana-plaza-2013",
+  "date": "2013-04-24",
+  "year": 2013,
+  "title": "Rana Plaza factory collapse, Savar",
+  "cat": "Economy",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "On 24 April 2013 the Rana Plaza garment complex at Savar near Dhaka collapsed, killing over 1,100 workers and injuring thousands. It became a turning point for supply-chain accountability and led to the Bangladesh Accord on Fire and Building Safety.",
+  "facts": [
+   "Collapse on 24 April 2013 at Savar killed 1,134 people and about 2,500 injured people were rescued.",
+   "The Accord on Fire and Building Safety, a binding brand-union agreement, was set up in May 2013 (38 companies had signed by 23 May 2013).",
+   "Bangladesh passed laws requiring government-approved inspections of factories; Labour Act amended in 2013 (from memory).",
+   "A 2021 International Accord and later Bangladesh-specific agreement continued the model (from memory).",
+   "Reported progress: about 56,000 inspections in 2,400 factories and 220 brands (from memory, not re-checked)."
+  ],
+  "present": "Labour groups warned in 2025 of backsliding in safety; supply-chain due diligence laws (EU CSDDD) and India's textile exporters' compliance, especially after US tariffs, raise the stakes.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Labour laws and safety",
+    "Global supply chains, textile industry",
+    "Ethics in business"
+   ],
+   "psir": [
+    "IR: international political economy"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Rana Plaza collapse: 24 April 2013, Savar, Bangladesh.",
+    "Accord on Fire and Building Safety: May 2013.",
+    "ILO standards underpin workplace safety."
+   ],
+   "traps": [
+    "Tazreen fire (November 2012) was a separate earlier disaster.",
+    "The Accord is binding on brands; the Alliance (North American brands) was non-binding."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Race to the bottom in global supply chains.",
+    "Binding versus voluntary compliance.",
+    "Domestic parallels: unorganised sector safety, Occupational Safety Code."
+   ],
+   "way": [
+    "Mandatory human rights due diligence and independent inspections.",
+    "Worker unions and grievance mechanisms; implement the OSH Code."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Rana Plaza collapse occurred in",
+    "opts": [
+     "2012",
+     "2013",
+     "2015",
+     "2018"
+    ],
+    "ans": "B",
+    "exp": "24 April 2013."
+   },
+   {
+    "q": "Rana Plaza is located in",
+    "opts": [
+     "Chittagong",
+     "Savar",
+     "Narayanganj",
+     "Gazipur"
+    ],
+    "ans": "B",
+    "exp": "Savar, near Dhaka."
+   }
+  ],
+  "angles": [
+   "Corporate accountability in global value chains after Rana Plaza.",
+   "Industrial safety regulation in India versus Bangladesh."
+  ],
+  "examples": [
+   "Accord inspections of 2,400 factories.",
+   "Tazreen fire 2012."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "International Accord progress",
+    "body": "Accord and RSC: reportedly about 56,000 inspections, 2,400 factories, 220 brands (from memory, not re-checked).",
+    "src": "https://internationalaccord.org/13-years-rana-plaza-accord-bangladesh-safety-agreement/"
+   }
+  ],
+  "src": [
+   {
+    "t": "International Accord: 13 years after Rana Plaza",
+    "u": "https://internationalaccord.org/13-years-rana-plaza-accord-bangladesh-safety-agreement/"
+   }
+  ]
+ },
+ {
+  "id": "0425-dna-double-helix-1953",
+  "date": "1953-04-25",
+  "year": 1953,
+  "title": "Watson and Crick publish DNA double helix in Nature",
+  "cat": "S&T",
+  "age": 75,
+  "label": "75th anniversary",
+  "bg": "On 25 April 1953 Nature published James Watson and Francis Crick's one-page paper proposing the double-helical structure of DNA, building on Rosalind Franklin and Maurice Wilkins's X-ray diffraction data. It founded molecular biology and modern genetics.",
+  "facts": [
+   "Published in Nature on 25 April 1953 (Cavendish Laboratory, Cambridge).",
+   "Franklin's Photo 51 (with Raymond Gosling) and Wilkins's data were critical.",
+   "Nobel Prize in Physiology or Medicine 1962 to Watson, Crick and Wilkins; Franklin died in 1958.",
+   "Base pairing: adenine-thymine and guanine-cytosine via hydrogen bonds.",
+   "Led to the genetic code, recombinant DNA, PCR and the Human Genome Project (completed 2003)."
+  ],
+  "present": "Seventy-five years on, CRISPR editing, mRNA vaccines and genomics trace to this discovery; debates on gender credit in science and bioethics persist.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Biotechnology basics: DNA, genetic engineering",
+    "Women in science"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2001,
+    "paper": "PRELIMS",
+    "theme": "Features of DNA suited to store genetic information",
+    "kind": "thematic",
+    "note": "DNA structure"
+   },
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Adenoviruses and retroviruses: DNA genomes statements",
+    "kind": "thematic",
+    "note": "Genetic material"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "DNA double helix paper: Nature, 25 April 1953.",
+    "Nobel 1962: Watson, Crick, Wilkins.",
+    "National DNA Day (US) is 25 April."
+   ],
+   "traps": [
+    "Franklin did not share the Nobel; it is not given posthumously.",
+    "Mendel (1866) predates DNA structure; he did not know DNA."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Scientific collaboration and credit controversies.",
+    "From structure to technology: genetics, forensics, medicine.",
+    "Ethical use of genetic technology."
+   ],
+   "way": [
+    "Ensure transparent attribution and gender-inclusive research environments.",
+    "Regulate DNA tech via bioethics and data protection frameworks."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The double helix structure of DNA was proposed in",
+    "opts": [
+     "1944",
+     "1953",
+     "1962",
+     "1975"
+    ],
+    "ans": "B",
+    "exp": "Nature, April 1953."
+   },
+   {
+    "q": "The 1962 Nobel in Medicine for DNA structure went to",
+    "opts": [
+     "Watson, Crick, Wilkins",
+     "Watson, Crick, Franklin",
+     "Crick and Franklin",
+     "Avery and Hershey"
+    ],
+    "ans": "A",
+    "exp": "Franklin had died in 1958."
+   }
+  ],
+  "angles": [
+   "How did the discovery of DNA structure shape modern biotechnology?",
+   "Recognition and gender in science: Rosalind Franklin."
+  ],
+  "examples": [
+   "Photo 51.",
+   "CRISPR therapy Casgevy 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nature: Molecular Structure of Nucleic Acids (1953)",
+    "u": "https://www.nature.com/articles/171737a0"
+   }
+  ]
+ },
+ {
+  "id": "0427-wuhan-summit-2018",
+  "date": "2018-04-27",
+  "year": 2018,
+  "title": "Modi-Xi informal summit at Wuhan",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 27 to 28 April 2018 PM Modi and President Xi held an informal summit at Wuhan to reset ties after the 2017 Doklam standoff, agreeing to issue strategic guidance to militaries and improve communication. A second was held at Mamallapuram in October 2019.",
+  "facts": [
+   "Held 27 to 28 April 2018 in Wuhan, Hubei province; informal, no joint statement (from memory).",
+   "Followed the 73-day Doklam standoff (June to August 2017).",
+   "Second informal summit: Mamallapuram, October 2019; Galwan clashes occurred in June 2020.",
+   "An October 2024 patrolling arrangement and Modi-Xi meeting at Kazan eased the standoff (from memory).",
+   "Special Representatives talks (Doval-Wang Yi) resumed: 24th round in Beijing, December 2024 (from memory); later rounds not re-checked."
+  ],
+  "present": "India-China ties are in cautious normalisation: Kailash yatra and border trade reopened, flights and visas being restored, while boundary delimitation, trade deficit and China-Pakistan links remain.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-China relations",
+    "Border management"
+   ],
+   "psir": [
+    "India's foreign policy: China",
+    "IR: Asian security"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Belt and Road Initiative and India-China relations",
+    "kind": "thematic",
+    "note": "Bilateral irritants"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Defence and foreign policy options after India-China standoff",
+    "kind": "thematic",
+    "note": "Post-Galwan"
+   },
+   {
+    "y": 2018,
+    "paper": "ESSAY",
+    "theme": "Management of Indian border disputes - a complex task",
+    "kind": "thematic",
+    "note": "Border management"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Wuhan informal summit: 27 to 28 April 2018; Mamallapuram: October 2019.",
+    "Doklam standoff: 2017, 73 days.",
+    "Special Representatives mechanism: Doval and Wang Yi."
+   ],
+   "traps": [
+    "Wuhan 2018 was informal and had no joint statement.",
+    "Mamallapuram (2019) was the second informal summit, not the first."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic trust deficit; border management versus economic interdependence.",
+    "China-Pakistan axis and Indian Ocean.",
+    "Trade deficit and supply-chain dependencies."
+   ],
+   "way": [
+    "Calibrated engagement: de-escalation, verification and economic derisking.",
+    "Strengthen border infrastructure and partnerships (Quad, ASEAN)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first India-China informal summit was held at",
+    "opts": [
+     "Wuhan",
+     "Mamallapuram",
+     "Kazan",
+     "Tianjin"
+    ],
+    "ans": "A",
+    "exp": "April 2018."
+   },
+   {
+    "q": "Doklam standoff lasted about",
+    "opts": [
+     "30 days",
+     "73 days",
+     "100 days",
+     "15 days"
+    ],
+    "ans": "B",
+    "exp": "June to August 2017."
+   }
+  ],
+  "angles": [
+   "Assess the informal summit model in India-China relations.",
+   "Is India-China normalisation sustainable?"
+  ],
+  "examples": [
+   "Galwan June 2020.",
+   "Kailash Mansarovar Yatra resumed."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "India-China Special Representatives mechanism",
+    "body": "Doval and Wang Yi; 24th round Beijing December 2024 (from memory). Later rounds not re-checked.",
+    "src": "https://www.mea.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "Chinese MFA readout, Aug 2026",
+    "u": "https://www.mfa.gov.cn/eng/wjb/wjbz/hd/202608/t20260826_12010652.html"
+   }
+  ]
+ },
+ {
+  "id": "0427-panmunjom-declaration-2018",
+  "date": "2018-04-27",
+  "year": 2018,
+  "title": "Panmunjom Declaration: inter-Korean summit",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 27 April 2018 South Korean President Moon Jae-in and North Korean leader Kim Jong-un met at Panmunjom's Peace House and pledged complete denuclearisation of the Korean peninsula and a peace regime, leading to the Trump-Kim Singapore summit in June 2018.",
+  "facts": [
+   "Adopted 27 April 2018 at the Peace House, Panmunjom, by Moon Jae-in and Kim Jong-un; the previous inter-Korean summit was in 2007.",
+   "Committed to complete denuclearisation of the peninsula, ending hostile acts and working toward a permanent peace treaty.",
+   "Singapore summit 12 June 2018 (from memory); Hanoi summit February 2019 failed (from memory).",
+   "The 1953 Armistice remains; no peace treaty exists.",
+   "North Korea suspended the 2018 agreement on 23 November 2023; South Korea suspended it on 4 June 2024."
+  ],
+  "present": "Denuclearisation has stalled; North Korea expands missile and nuclear capabilities and deepens ties with Russia; South Korean politics changed in 2025.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Korean peninsula",
+    "Nuclear non-proliferation"
+   ],
+   "psir": [
+    "IR: Nuclear proliferation, regional conflicts"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Trump-Kim Singapore Summit implications for denuclearisation",
+    "kind": "thematic",
+    "note": "Follow-up to Panmunjom"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "North Korea missile and nuclear threat and American hegemony",
+    "kind": "thematic",
+    "note": "Korean security"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Panmunjom Declaration: 27 April 2018; Moon and Kim.",
+    "Korean armistice: 27 July 1953.",
+    "DMZ is the 38th parallel buffer zone."
+   ],
+   "traps": [
+    "Panmunjom (April 2018) is not the Singapore summit (June 2018).",
+    "The Korean War ended with an armistice, not a peace treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Denuclearisation sequencing: CVID versus phased reciprocity.",
+    "Role of China, US, Japan, Russia.",
+    "India's interests: non-proliferation, trade, Pakistan nuclear links."
+   ],
+   "way": [
+    "Phased, verifiable steps with sanctions calibration.",
+    "Multilateral guarantees and sustained dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2018 inter-Korean summit at Panmunjom was between",
+    "opts": [
+     "Moon Jae-in and Kim Jong-un",
+     "Trump and Kim",
+     "Park and Kim Jong-il",
+     "Moon and Xi"
+    ],
+    "ans": "A",
+    "exp": "Moon and Kim, 27 April 2018."
+   },
+   {
+    "q": "Korean War ended in 1953 with",
+    "opts": [
+     "Peace treaty",
+     "Armistice",
+     "Surrender",
+     "Joint declaration"
+    ],
+    "ans": "B",
+    "exp": "Armistice of 27 July 1953."
+   }
+  ],
+  "angles": [
+   "Why did the 2018 peace process fail to deliver denuclearisation?",
+   "India's stake in Korean peninsula security."
+  ],
+  "examples": [
+   "Singapore summit June 2018.",
+   "Hanoi 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN: Panmunjom Declaration text",
+    "u": "https://www.un.org/en/"
+   }
+  ]
+ },
+ {
+  "id": "0427-saur-revolution-1978",
+  "date": "1978-04-27",
+  "year": 1978,
+  "title": "Saur Revolution in Afghanistan",
+  "cat": "IR",
+  "age": 50,
+  "label": "50th anniversary (Golden)",
+  "bg": "On 27 to 28 April 1978 the Marxist PDPA seized power in Kabul in a military coup, killing President Daoud Khan. Nur Muhammad Taraki took over; the regime's radical reforms triggered revolt, leading to the Soviet intervention in December 1979.",
+  "facts": [
+   "Coup of 27 to 28 April 1978 (Saur 7 in the Afghan calendar); Daoud Khan killed at the Arg palace on 28 April.",
+   "Nur Muhammad Taraki became head of state; Hafizullah Amin overthrew him in September 1979.",
+   "Soviet troops entered Afghanistan in December 1979 (24 to 27 December, from memory).",
+   "Geneva Accords (14 April 1988) led to Soviet withdrawal by 15 February 1989.",
+   "India recognised the PDPA government (from memory); India has not formally recognised the Taliban (from memory)."
+  ],
+  "present": "The Golden anniversary highlights Afghanistan's 50-year conflict cycle; Taliban recognition remains very limited (from memory, as of 2026) while India upgraded its Kabul mission in October 2025 (from memory).",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War proxy conflicts",
+    "India-Afghanistan"
+   ],
+   "psir": [
+    "IR: Cold War, India's neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Taliban takeover and India's strategic interests",
+    "kind": "thematic",
+    "note": "Afghan conflict legacy"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Afghanistan crucial to India's national security",
+    "kind": "thematic",
+    "note": "Strategic importance"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "India's capacity building in Afghanistan and Pakistan's strategic space",
+    "kind": "thematic",
+    "note": "India role"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Saur Revolution: April 1978; PDPA; Taraki.",
+    "Soviet invasion: December 1979.",
+    "Geneva Accords: 1988."
+   ],
+   "traps": [
+    "Saur Revolution (1978) preceded the Soviet invasion (1979); they are different.",
+    "Saur is an Afghan calendar month."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War proxy conflict: US-Pakistan-Saudi support to mujahideen.",
+    "Origin of jihadist networks.",
+    "India's interests: stability, connectivity, anti-terror."
+   ],
+   "way": [
+    "Engage Afghanistan pragmatically while calling for inclusive governance.",
+    "Use regional multilateral platforms and Chabahar connectivity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Saur Revolution occurred in",
+    "opts": [
+     "1973",
+     "1978",
+     "1979",
+     "1989"
+    ],
+    "ans": "B",
+    "exp": "April 1978."
+   },
+   {
+    "q": "Who led Afghanistan after the Saur Revolution?",
+    "opts": [
+     "Najibullah",
+     "Taraki",
+     "Karzai",
+     "Rabbani"
+    ],
+    "ans": "B",
+    "exp": "Nur Muhammad Taraki."
+   }
+  ],
+  "angles": [
+   "Trace Afghanistan's conflict from 1978 to 2021.",
+   "India's Afghanistan policy through changing regimes."
+  ],
+  "examples": [
+   "Soviet invasion December 1979.",
+   "Zaranj-Delaram highway."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Dawn: India restores embassy in Afghanistan",
+    "u": "https://www.dawn.com/news/1950392/india-restores-embassy-in-afghanistan-as-ties-improve"
+   }
+  ]
+ },
+ {
+  "id": "0428-pslv-c9-2008",
+  "date": "2008-04-28",
+  "year": 2008,
+  "title": "PSLV-C9 launches ten satellites in one flight",
+  "cat": "S&T",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "On 28 April 2008 ISRO's PSLV-C9 from Sriharikota placed ten satellites in orbit, including Cartosat-2A and IMS-1 and eight foreign nanosatellites, a record at the time that established India's commercial launch credentials.",
+  "facts": [
+   "PSLV-C9 launched 28 April 2008 from Sriharikota, placing ten satellites in a polar sun-synchronous orbit, a first for ISRO.",
+   "Payloads: Cartosat-2A (690 kg), IMS-1 (83 kg) and eight foreign nanosatellites (about 50 kg together); total about 820 kg.",
+   "Chandrayaan-1 launched on PSLV-C11 on 22 October 2008 (from memory).",
+   "PSLV-C37 launched 104 satellites on 15 February 2017.",
+   "A PSLV-XL flight in May 2025 (PSLV-C61) failed (from memory)."
+  ],
+  "present": "Twenty years on, commercial launches via NSIL, private launchers, IN-SPACe and the Gaganyaan programme define India's space economy.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology: launch vehicles",
+    "Commercial space"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Statements on India's satellite launch vehicles PSLV",
+    "kind": "direct",
+    "note": "PSLV facts"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Statements on Astrosat",
+    "kind": "thematic",
+    "note": "Indian space missions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "PSLV-C9: 28 April 2008, ten satellites.",
+    "PSLV places satellites in polar sun-synchronous orbit; GSLV for geostationary.",
+    "PSLV-C37: 104 satellites, February 2017."
+   ],
+   "traps": [
+    "PSLV-C9 carried Cartosat-2A, not Chandrayaan-1.",
+    "PSLV is a four-stage vehicle with alternating solid and liquid stages."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cost-effective launches and commercial diplomacy.",
+    "Private participation: IN-SPACe, Skyroot.",
+    "Reliability issues and heavy-lift capacity."
+   ],
+   "way": [
+    "Scale launch cadence and reusable tech via private partnerships.",
+    "Strengthen quality assurance and export frameworks."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "PSLV-C9 in 2008 launched how many satellites?",
+    "opts": [
+     "Five",
+     "Ten",
+     "Twenty",
+     "104"
+    ],
+    "ans": "B",
+    "exp": "Ten satellites in one mission."
+   },
+   {
+    "q": "PSLV is primarily used to place satellites into",
+    "opts": [
+     "Geostationary orbit",
+     "Polar sun-synchronous orbit",
+     "Lunar orbit",
+     "Mars orbit"
+    ],
+    "ans": "B",
+    "exp": "PSLV is ISRO's workhorse for polar orbits."
+   }
+  ],
+  "angles": [
+   "How has ISRO's commercial launch strategy evolved?",
+   "Role of private sector in the Indian space economy."
+  ],
+  "examples": [
+   "PSLV-C37 with 104 satellites.",
+   "IN-SPACe authorisations."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ISRO: PSLV",
+    "u": "https://www.isro.gov.in/PSLV.html"
+   }
+  ]
+ },
+ {
+  "id": "0406-ghauri-test-1998",
+  "date": "1998-04-06",
+  "year": 1998,
+  "title": "Pakistan test-fires Ghauri-I (Hatf-V) missile",
+  "cat": "Security",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "On 6 April 1998 Pakistan first test-fired the liquid-fuelled Ghauri-I (Hatf-V) ballistic missile, with a range of about 1,300 to 1,500 km. It came weeks before India's Pokhran-II tests (May 1998) and sharpened South Asian nuclear competition.",
+  "facts": [
+   "First test on 6 April 1998 from near Jhelum, flying about 1,100 km.",
+   "Maximum range listed at about 1,500 km (operational 1,350-1,500 km); developed by Khan Research Laboratories.",
+   "Its design drew on North Korea's Nodong-1 per US intelligence estimates (1999).",
+   "India conducted Pokhran-II on 11 and 13 May 1998 (from memory); Pakistan's Chagai tests followed on 28 May 1998 (from memory).",
+   "South Asia has no missile-launch-notification regime beyond a 2005 pre-notification agreement on ballistic missile tests (from memory)."
+  ],
+  "present": "Missile development, nuclear signalling and North Korea-Pakistan proliferation links remain central to South Asian strategic debates; thirtieth anniversary revives the 1998 nuclear-tests context.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Defence technology: missiles",
+    "India-Pakistan nuclear relations"
+   ],
+   "psir": [
+    "India's foreign policy and security"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Ghauri-I first test-fired 6 April 1998; also called Hatf-V.",
+    "Developed by Khan Research Laboratories.",
+    "Liquid-fuelled, range around 1,300-1,500 km."
+   ],
+   "traps": [
+    "Ghauri is Pakistani; Agni is Indian.",
+    "Ghauri test (April 1998) preceded India's Pokhran-II (May 1998)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Security dilemma and arms race in South Asia.",
+    "Proliferation networks and export controls.",
+    "Strategic stability and deterrence."
+   ],
+   "way": [
+    "Revive missile test pre-notification and risk-reduction measures.",
+    "Strengthen non-proliferation and export-control cooperation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Ghauri-I missile was first test-fired by Pakistan in",
+    "opts": [
+     "1996",
+     "1998",
+     "2001",
+     "2005"
+    ],
+    "ans": "B",
+    "exp": "6 April 1998."
+   },
+   {
+    "q": "Ghauri-I was developed by",
+    "opts": [
+     "DRDO",
+     "Khan Research Laboratories",
+     "SUPARCO",
+     "NESCOM only"
+    ],
+    "ans": "B",
+    "exp": "KRL developed it per the cited source."
+   }
+  ],
+  "angles": [
+   "Strategic stability in South Asia after 1998."
+  ],
+  "examples": [
+   "Pokhran-II (May 1998) and Chagai (May 1998)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Ghauri-I",
+    "u": "https://en.wikipedia.org/wiki/Ghauri-I"
+   }
+  ]
+ }
+]

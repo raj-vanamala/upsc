@@ -1,0 +1,708 @@
+[
+ {
+  "id": "0820-moplah-1921",
+  "date": "1921-08-20",
+  "year": 1921,
+  "title": "Moplah (Mappila) rebellion in Malabar",
+  "cat": "History",
+  "age": 105,
+  "label": "105th anniversary",
+  "bg": "On 20 August 1921 a British police raid on the mosque at Tirurangadi to arrest Ali Musliyar triggered the Mappila uprising in Malabar. Rooted in tenant grievances and Khilafat mobilisation, it was crushed by martial law and the Wagon Tragedy, and later acquired a communal colour.",
+  "facts": [
+   "Rebellion began 20 August 1921 (Tirurangadi raid); a major clash at Pookottur followed around 26 August (sources vary).",
+   "Roots: insecure tenancy under Jenmi landlords, eviction, high rents, and Khilafat-Non-Cooperation mobilisation.",
+   "Leader Variyamkunnath Kunhahammed Haji; Ali Musliyar was a religious leader (from memory).",
+   "The Wagon Tragedy (about 19-20 November 1921): around 64 found dead on arrival at Podanur, about 70 in all by most counts (sources say 56-70).",
+   "Malabar Tenancy Act 1929 and later reforms followed; Kerala Land Reforms 1969-70."
+  ],
+  "present": "Anniversary revives the debate on whether the revolt was agrarian, anti-colonial or communal; also tied to ICHR 2021 controversy on removing martyrs from the Dictionary of Martyrs.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Peasant movements; Khilafat and Non-Cooperation",
+    "Agrarian relations in colonial India"
+   ],
+   "psir": [
+    "Modern India: peasant movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1997,
+    "paper": "PRELIMS",
+    "theme": "Match Moplah revolt with region/leader",
+    "kind": "direct",
+    "note": "Moplah revolt as a peasant movement entry"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Match revolt with leader (Paika, Moplah type lists)",
+    "kind": "thematic",
+    "note": "Revolt-leader matching style"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Moplah rebellion 1921 occurred in Malabar (Kerala).",
+    "It was linked to the Khilafat movement and tenancy issues.",
+    "Wagon Tragedy: prisoners suffocated in a closed goods wagon from Tirur to Podanur."
+   ],
+   "traps": [
+    "The Moplah revolt is not the same as the Pabna or Eka movements, which are different peasant revolts.",
+    "It was not led by Congress; it was a local revolt overlapping Khilafat."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Agrarian grievance vs communal violence; role of colonial narrative.",
+    "Interaction of pan-Islamic Khilafat politics with local peasant issues.",
+    "State repression: martial law and prisoner deaths.",
+    "Historiography: Sumit Sarkar, Conrad Wood, Dhanagare."
+   ],
+   "way": [
+    "Treat the revolt through primary evidence rather than a single label.",
+    "Link to later tenancy reform in Kerala as the real resolution."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Moplah revolt of 1921 took place in:",
+    "opts": [
+     "Awadh",
+     "Malabar",
+     "Bengal",
+     "Punjab"
+    ],
+    "ans": "B",
+    "exp": "Malabar region of Madras Presidency."
+   },
+   {
+    "q": "The Wagon Tragedy of 1921 is associated with:",
+    "opts": [
+     "Chauri Chaura",
+     "Moplah prisoners",
+     "Bardoli",
+     "Jallianwala"
+    ],
+    "ans": "B",
+    "exp": "Prisoners suffocated during transport to Podanur."
+   }
+  ],
+  "angles": [
+   "Was the Moplah rebellion agrarian, anti-colonial or communal? Discuss."
+  ],
+  "examples": [
+   "Kerala Land Reforms Act 1963/1969 ended Jenmi-kudiyan inequity."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "GKToday: Mappila Rebellion",
+    "u": "https://www.gktoday.in/mappila-rebellion-in-malabar/"
+   },
+   {
+    "t": "Wikipedia: Wagon tragedy",
+    "u": "https://en.wikipedia.org/wiki/Wagon_tragedy"
+   }
+  ]
+ },
+ {
+  "id": "0829-gandhi-rtc-1931",
+  "date": "1931-08-29",
+  "year": 1931,
+  "title": "Gandhi sails for the Second Round Table Conference",
+  "cat": "History",
+  "age": 95,
+  "label": "95th anniversary",
+  "bg": "Under the Gandhi-Irwin Pact (March 1931) Gandhi represented the Congress at the Second Round Table Conference in London. He sailed from Bombay on SS Rajputana on 29 August 1931; the conference failed on communal representation.",
+  "facts": [
+   "Gandhi-Irwin Pact signed 5 March 1931; Civil Disobedience suspended; Congress agreed to attend RTC.",
+   "Second RTC held in London from 7 September to 1 December 1931.",
+   "Deadlock was over separate electorates, mainly Muslims, Sikhs and depressed classes (Ambedkar).",
+   "Ramsay MacDonald announced the Communal Award in August 1932; Poona Pact followed in September 1932.",
+   "Gandhi returned in December 1931 and Civil Disobedience resumed in January 1932."
+  ],
+  "present": "Illustrates negotiation versus mass struggle, and the origins of reservation politics (Poona Pact) that shape today debates on representation.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Round Table Conferences, Communal Award, Poona Pact"
+   ],
+   "psir": [
+    "Modern India: constitutional reforms"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Gandhi-Irwin Pact contents and RTC invitation",
+    "kind": "direct",
+    "note": "Pact leading to RTC"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Chronology: Second RTC, Quit India, RIN mutiny",
+    "kind": "direct",
+    "note": "Placement of 2nd RTC"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Chronology including Second Round Table Conference",
+    "kind": "direct",
+    "note": "Timeline"
+   },
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Arrange Poona Pact, Gandhi-Irwin, Cripps, Civil Disobedience",
+    "kind": "thematic",
+    "note": "Sequence after RTC"
+   },
+   {
+    "y": 2008,
+    "paper": "PRELIMS",
+    "theme": "Who represented Congress in the Second Round Table Conference",
+    "kind": "direct",
+    "note": "Answer: Mahatma Gandhi"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Who had NOT participated in the Second Round Table Conference (Mahadev Desai, Pyarelal, Malaviya, Nehru)",
+    "kind": "direct",
+    "note": "Participants and companions of Gandhi"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Only Gandhi represented the Congress at the Second RTC.",
+    "The first RTC (1930-31) was boycotted by Congress; the third was in 1932.",
+    "Sarojini Naidu and Madan Mohan Malaviya also attended in personal capacity."
+   ],
+   "traps": [
+    "Communal Award (1932) is not the Poona Pact (1932); Poona Pact modified it.",
+    "Second RTC was after Gandhi-Irwin (March 1931), not after Civil Disobedience resumption."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why talks failed: communal claims, princes, British reluctance on federation.",
+    "Gandhi claim to represent all India versus Ambedkar and Jinnah.",
+    "Link to GoI Act 1935 federation and provincial autonomy.",
+    "Strategy: struggle-truce-struggle."
+   ],
+   "way": [
+    "Use RTC as case for negotiating deadlock in plural societies.",
+    "Compare with Constituent Assembly consensus approach."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who represented the Congress at the Second Round Table Conference?",
+    "opts": [
+     "Nehru",
+     "Gandhi",
+     "Patel",
+     "Jinnah"
+    ],
+    "ans": "B",
+    "exp": "Gandhi alone."
+   },
+   {
+    "q": "The Poona Pact (1932) was between:",
+    "opts": [
+     "Gandhi and Ambedkar",
+     "Gandhi and Irwin",
+     "Nehru and Jinnah",
+     "Patel and Ambedkar"
+    ],
+    "ans": "A",
+    "exp": "It replaced separate electorates for the depressed classes by reserved seats."
+   }
+  ],
+  "angles": [
+   "Assess the Round Table Conferences as a failed constitutional experiment."
+  ],
+  "examples": [
+   "Poona Pact: 148 reserved seats in provincial legislatures vs 71 under Communal Award."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MK Gandhi.org: Round Table Conference",
+    "u": "https://www.mkgandhi.org/biography/rndtable.php"
+   },
+   {
+    "t": "Gandhi Heritage Portal timeline",
+    "u": "https://gandhiheritageportal.org/eventcontentdetail/MzQ=/NzQyMQ=="
+   }
+  ]
+ },
+ {
+  "id": "0807-tagore-1941",
+  "date": "1941-08-07",
+  "year": 1941,
+  "title": "Death of Rabindranath Tagore",
+  "cat": "Personality",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "Rabindranath Tagore (born 7 May 1861) died in Calcutta on 7 August 1941. Nobel laureate in Literature (1913), author of the national anthems of India and Bangladesh, he renounced his knighthood after Jallianwala Bagh.",
+  "facts": [
+   "Died 7 August 1941 in Calcutta at age 80 (Nobel Prize records).",
+   "Nobel Prize in Literature 1913 for Gitanjali, first non-European laureate.",
+   "Knighted 1915; returned the knighthood in 1919 after the Jallianwala Bagh massacre.",
+   "Founded Santiniketan school (1901) and Visva-Bharati (1921); central university since 1951 (from memory).",
+   "Jana Gana Mana adopted as national anthem in 1950; Amar Shonar Bangla is Bangladesh's anthem."
+  ],
+  "present": "Tagore ideas of humanist education and critique of narrow nationalism inform NEP debates and universalism; also relevant to UNESCO heritage (Santiniketan inscribed 2023).",
+  "link": {
+   "papers": [
+    "GS1",
+    "ESSAY",
+    "GS4"
+   ],
+   "micro": [
+    "Personalities: Tagore; education and nationalism",
+    "Santiniketan"
+   ],
+   "psir": [
+    "Political thought: cosmopolitanism vs nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS1",
+    "theme": "Difference between Gandhi and Tagore on education and nationalism",
+    "kind": "direct",
+    "note": "Core Tagore question"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Which statement is not correct about Rabindranath Tagore",
+    "kind": "direct",
+    "note": "Facts on Tagore"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tagore died on 7 August 1941 (age 80).",
+    "Nobel 1913; Kabuguru; knighthood renounced 1919.",
+    "Santiniketan was inscribed as UNESCO World Heritage Site in 2023."
+   ],
+   "traps": [
+    "Tagore wrote the national anthem; Vande Mataram was by Bankim Chandra Chatterjee.",
+    "Visva-Bharati was established in 1921, not 1901 (school) as university."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Education: creative, nature-centred vs Gandhi Nai Talim.",
+    "Nationalism critique: inward-looking nationalism a danger.",
+    "Culture and arts: Rabindra Sangeet, Bengal School.",
+    "Ethics: freedom, dignity and universal humanism."
+   ],
+   "way": [
+    "Integrate arts and nature in school curricula (NEP).",
+    "Use Tagore internationalism in cultural diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Visva-Bharati was founded by:",
+    "opts": [
+     "Gandhi",
+     "Tagore",
+     "Malaviya",
+     "Aurobindo"
+    ],
+    "ans": "B",
+    "exp": "Tagore, 1921 as a university."
+   },
+   {
+    "q": "Tagore renounced his knighthood after:",
+    "opts": [
+     "Partition of Bengal",
+     "Jallianwala Bagh",
+     "Rowlatt Act",
+     "Simon Commission"
+    ],
+    "ans": "B",
+    "exp": "In 1919."
+   }
+  ],
+  "angles": [
+   "Examine Tagore ideas on nationalism and their contemporary relevance."
+  ],
+  "examples": [
+   "Santiniketan: UNESCO World Heritage Site (2023)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nobel Prize: Tagore biography",
+    "u": "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/"
+   }
+  ]
+ },
+ {
+  "id": "0816-direct-action-1946",
+  "date": "1946-08-16",
+  "year": 1946,
+  "title": "Muslim League Direct Action Day and the Great Calcutta Killings",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "After the Muslim League withdrew acceptance of the Cabinet Mission Plan in July 1946, Jinnah called Direct Action Day on 16 August 1946. Riots in Calcutta killed thousands, and communal violence spread to Noakhali, Bihar and beyond.",
+  "facts": [
+   "Direct Action Resolution passed 29 July 1946 by the League Council in Bombay.",
+   "Calcutta riots 16-19 August 1946; Bengal ministry under H.S. Suhrawardy.",
+   "Viceroy Wavell invited Nehru to form an Interim Government on 12 August 1946.",
+   "Interim Government sworn in on 2 September 1946; League joined on 26 October (from memory).",
+   "Violence moved the Congress closer to accepting Partition by 1947."
+  ],
+  "present": "Case study of how identity politics and state failure turn into mass violence; connects to communal riots and ethnic conflict questions.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Cabinet Mission 1946, Direct Action Day, Interim Government",
+    "Communalism and partition"
+   ],
+   "psir": [
+    "Modern India: communalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2008,
+    "paper": "PRELIMS",
+    "theme": "Muslim League observed Direct Action Day on",
+    "kind": "direct",
+    "note": "Date fact"
+   },
+   {
+    "y": 2006,
+    "paper": "PRELIMS",
+    "theme": "Rajendra Prasad portfolio in Interim Government 1946",
+    "kind": "thematic",
+    "note": "Interim Government members"
+   },
+   {
+    "y": 1998,
+    "paper": "PRELIMS",
+    "theme": "Liaquat Ali Khan portfolio in Interim Government",
+    "kind": "thematic",
+    "note": "League inducted 1946"
+   },
+   {
+    "y": 1996,
+    "paper": "PRELIMS",
+    "theme": "Cabinet Mission Plan features",
+    "kind": "thematic",
+    "note": "Context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Direct Action Day was 16 August 1946.",
+    "Cabinet Mission arrived in March 1946 (Pethick-Lawrence, Cripps, Alexander).",
+    "Liaquat Ali Khan became Finance Member in the Interim Government."
+   ],
+   "traps": [
+    "League first accepted the Cabinet Mission Plan (June 1946) then withdrew (July).",
+    "Interim Government was formed by Nehru, not Jinnah."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic miscalculation of mass mobilisation; role of provincial governments.",
+    "Congress-League mistrust; grouping clause dispute.",
+    "Administrative failure and inadequate policing.",
+    "Humanitarian cost and gendered violence."
+   ],
+   "way": [
+    "Early police neutrality and local peace committees (lesson for riot control).",
+    "Strong civil society and political leadership against mobilisation of identity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Direct Action Day was observed on:",
+    "opts": [
+     "16 Aug 1946",
+     "2 Sept 1946",
+     "15 Aug 1947",
+     "9 Aug 1942"
+    ],
+    "ans": "A",
+    "exp": "League resolution to press the Pakistan demand."
+   },
+   {
+    "q": "The Interim Government of 1946 was headed (as Vice-President of Executive Council) by:",
+    "opts": [
+     "Jinnah",
+     "Nehru",
+     "Patel",
+     "Wavell"
+    ],
+    "ans": "B",
+    "exp": "Nehru was Vice-President."
+   }
+  ],
+  "angles": [
+   "Direct Action Day and its role in making partition inevitable."
+  ],
+  "examples": [
+   "Noakhali (Oct 1946) and Bihar riots followed; Gandhi walked in Noakhali (Nov 1946)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Direct Action Day",
+    "u": "https://en.wikipedia.org/wiki/Direct_Action_Day"
+   }
+  ]
+ },
+ {
+  "id": "0831-sra-1956",
+  "date": "1956-08-31",
+  "year": 1956,
+  "title": "States Reorganisation Act 1956",
+  "cat": "Polity",
+  "age": 70,
+  "label": "Platinum (70th)",
+  "bg": "The States Reorganisation Act was enacted on 31 August 1956 after the Fazl Ali Commission (1953-55) report of 30 September 1955. It took effect on 1 November 1956 and reorganised India into 14 States and 6 Union Territories largely on linguistic lines.",
+  "facts": [
+   "SRC members: Fazl Ali (chair), K.M. Panikkar and H.N. Kunzru; appointed December 1953, report 30 September 1955.",
+   "Andhra State had been created in 1953 after Potti Sriramulu's fast and death (December 1952).",
+   "Seventh Constitutional Amendment (1956) abolished Part A/B/C/D classification and created Union Territories.",
+   "Act enacted 31 August 1956, in force 1 November 1956; Kerala was formed on that date.",
+   "SRC recommended a bilingual Bombay State (split into Maharashtra and Gujarat in 1960) and did not favour a Punjabi-speaking State (Punjab split 1966); sources differ on its Vidarbha proposal."
+  ],
+  "present": "The 70th anniversary comes as demands for new states (Vidarbha, Telangana was done 2014, Gorkhaland) and the Keralam renaming resurface; shows evolution of linguistic federalism.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Linguistic reorganisation of states; SRC",
+    "Federalism"
+   ],
+   "psir": [
+    "Indian Government and Politics: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation driven by popular pressure from below",
+    "kind": "direct",
+    "note": "Same theme"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Has formation of linguistic states strengthened Indian unity?",
+    "kind": "direct",
+    "note": "SRC assessment"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Article 3: powers of Parliament on states",
+    "kind": "thematic",
+    "note": "Constitutional basis"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Mandate of the Dhar Commission (1948)",
+    "kind": "thematic",
+    "note": "Precursor to linguistic reorganisation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Fazl Ali Commission was appointed December 1953 and reported September 1955.",
+    "Dhar Commission (1948) and JVP Committee (1948) earlier rejected linguistic states.",
+    "Reorganisation created Kerala, enlarged Mysore and Andhra Pradesh in 1956."
+   ],
+   "traps": [
+    "Seventh Amendment (1956) is different from the 7th Schedule.",
+    "Hindi-speaking states were not split by the SRC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Language vs administrative viability; Nehru initial resistance.",
+    "Popular movements: Potti Sriramulu, Samyukta Maharashtra.",
+    "Unity concerns have not materialised; linguistic states strengthened federation.",
+    "Residual issues: border disputes (Belgaum), river disputes."
+   ],
+   "way": [
+    "Second SRC style review for new demands.",
+    "Encourage inter-state councils for border and river disputes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The States Reorganisation Commission (1953) was headed by:",
+    "opts": [
+     "Fazl Ali",
+     "K.M. Panikkar",
+     "Dhar",
+     "B.R. Ambedkar"
+    ],
+    "ans": "A",
+    "exp": "Fazl Ali with Panikkar and Kunzru."
+   },
+   {
+    "q": "The Seventh Amendment 1956:",
+    "opts": [
+     "Created Part A-D states",
+     "Abolished Part A-D classification",
+     "Added language to Eighth Schedule",
+     "Created Panchayats"
+    ],
+    "ans": "B",
+    "exp": "It restructured states and UTs after SRA."
+   }
+  ],
+  "angles": [
+   "Linguistic reorganisation strengthened rather than weakened Indian unity. Comment."
+  ],
+  "examples": [
+   "Telangana (2014) is the latest State formed."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: States Reorganisation Act 1956",
+    "u": "https://en.wikipedia.org/wiki/States_Reorganisation_Act,_1956"
+   },
+   {
+    "t": "Wikipedia: States Reorganisation Commission",
+    "u": "https://en.wikipedia.org/wiki/States_Reorganisation_Commission"
+   }
+  ]
+ },
+ {
+  "id": "0811-dnh-10th-amendment-1961",
+  "date": "1961-08-11",
+  "year": 1961,
+  "title": "Dadra and Nagar Haveli incorporated: Tenth Amendment",
+  "cat": "Polity",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "Portuguese-ruled Dadra and Nagar Haveli was liberated by local nationalists in 1954. The Constitution (Tenth Amendment) Act, 1961, deemed in force from 11 August 1961, made it a Union Territory (the seventh).",
+  "facts": [
+   "Liberated on 2 August 1954 by nationalist groups; run by the Varishta Panchayat of Free Dadra and Nagar Haveli until 1961.",
+   "Bill introduced in Lok Sabha on 11 August 1961; passed 14 August; assent about 16 August; Act deemed in force from 11 August 1961.",
+   "Tenth Amendment amended Article 240 (entry for DNH) and the First Schedule.",
+   "Goa, Daman and Diu were taken over in December 1961 (Operation Vijay).",
+   "DNH and Daman and Diu merged into one UT in January 2020."
+  ],
+  "present": "Reflects incorporation of former colonial enclaves (Pondicherry 1962 via 14th Amendment) and the 2020 merger shows UT consolidation trends.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Union territories; integration of French and Portuguese enclaves"
+   ],
+   "psir": [
+    "Indian Government and Politics: UTs"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Article 3 powers of Parliament",
+    "kind": "thematic",
+    "note": "Boundary changes by law"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tenth Amendment (1961) included DNH as a UT.",
+    "Fourteenth Amendment (1962) added Puducherry as a UT.",
+    "Twelfth Amendment (1962) added Goa, Daman and Diu to the First Schedule."
+   ],
+   "traps": [
+    "DNH was never directly Portuguese Goa; it came to India via local liberation, not military action.",
+    "Date of enforcement (11 Aug) is retroactive to assent."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Decolonisation of enclaves: negotiation vs force.",
+    "UT governance model: Article 239 and 240.",
+    "Merger of UTs for efficiency in 2020.",
+    "Local identity (Warli and Koli tribes)."
+   ],
+   "way": [
+    "Ensure tribal land rights and local participation in UT governance.",
+    "Provide elected legislature through Article 239A where suitable."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "DNH became a Union Territory through which amendment?",
+    "opts": [
+     "Seventh",
+     "Tenth",
+     "Twelfth",
+     "Fourteenth"
+    ],
+    "ans": "B",
+    "exp": "Constitution (Tenth Amendment) Act 1961."
+   },
+   {
+    "q": "DNH and Daman and Diu merged in:",
+    "opts": [
+     "2014",
+     "2019",
+     "2020",
+     "2022"
+    ],
+    "ans": "C",
+    "exp": "Merger on 26 January 2020."
+   }
+  ],
+  "angles": [
+   "How were former colonial enclaves integrated into India? Discuss."
+  ],
+  "examples": [
+   "DNH and Daman and Diu merged by Act of Parliament in January 2020."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Tenth Amendment of the Constitution of India",
+    "u": "https://en.wikipedia.org/wiki/Tenth_Amendment_of_the_Constitution_of_India"
+   }
+  ]
+ }
+]

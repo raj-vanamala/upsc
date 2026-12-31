@@ -1,0 +1,233 @@
+{
+ "month": "2028-03",
+ "coverage": "medium",
+ "note": "24 items; dates and core facts web-checked in Dec 2026. March 2028 events (NPC session, northeast Assembly polls, BBNJ COP decisions) are scheduled/anticipated, not confirmed. Strong on IR, polity and 5-year-step anniversaries.",
+ "idx": {
+  "GS1": [
+   "0314-vernacular-press-act-1878",
+   "0323-enabling-act-1933",
+   "0312-anschluss-1938",
+   "0317-brussels-treaty-1948",
+   "0305-stalin-death-1953",
+   "0312-mauritius-independence-1968",
+   "0321-criminal-law-amendment-2013"
+  ],
+  "GS2": [
+   "0314-vernacular-press-act-1878",
+   "0323-enabling-act-1933",
+   "0317-brussels-treaty-1948",
+   "0302-sino-pak-boundary-1963",
+   "0312-mauritius-independence-1968",
+   "0319-unifil-1978",
+   "0307-nam-delhi-1983",
+   "0316-halabja-1988",
+   "0312-mumbai-blasts-1993",
+   "0319-vajpayee-govt-1998",
+   "0320-iraq-invasion-2003",
+   "0324-bhutan-election-2008",
+   "0314-xi-president-2013",
+   "0321-criminal-law-amendment-2013",
+   "0309-common-cause-euthanasia-2018",
+   "0321-afcfta-signed-2018",
+   "0310-saudi-iran-beijing-2023",
+   "0324-rahul-gandhi-disqualification-2023",
+   "0302-northeast-assembly-polls-2023"
+  ],
+  "GS3": [
+   "0302-sino-pak-boundary-1963",
+   "0303-cites-1973",
+   "0312-mumbai-blasts-1993",
+   "0316-kyoto-protocol-1998",
+   "0321-afcfta-signed-2018",
+   "0304-bbnj-text-agreed-2023",
+   "0302-northeast-assembly-polls-2023"
+  ],
+  "GS4": [
+   "0321-criminal-law-amendment-2013",
+   "0309-common-cause-euthanasia-2018"
+  ],
+  "ESSAY": [
+   "0307-nam-delhi-1983",
+   "0309-common-cause-euthanasia-2018"
+  ],
+  "PSIR": [
+   "0323-enabling-act-1933",
+   "0312-anschluss-1938",
+   "0317-brussels-treaty-1948",
+   "0305-stalin-death-1953",
+   "0302-sino-pak-boundary-1963",
+   "0312-mauritius-independence-1968",
+   "0319-unifil-1978",
+   "0307-nam-delhi-1983",
+   "0316-halabja-1988",
+   "0312-mumbai-blasts-1993",
+   "0319-vajpayee-govt-1998",
+   "0320-iraq-invasion-2003",
+   "0324-bhutan-election-2008",
+   "0314-xi-president-2013",
+   "0310-saudi-iran-beijing-2023",
+   "0302-northeast-assembly-polls-2023"
+  ],
+  "PRELIMS": [
+   "0314-vernacular-press-act-1878",
+   "0323-enabling-act-1933",
+   "0312-anschluss-1938",
+   "0317-brussels-treaty-1948",
+   "0305-stalin-death-1953",
+   "0302-sino-pak-boundary-1963",
+   "0312-mauritius-independence-1968",
+   "0303-cites-1973",
+   "0319-unifil-1978",
+   "0307-nam-delhi-1983",
+   "0316-halabja-1988",
+   "0312-mumbai-blasts-1993",
+   "0316-kyoto-protocol-1998",
+   "0319-vajpayee-govt-1998",
+   "0320-iraq-invasion-2003",
+   "0324-bhutan-election-2008",
+   "0314-xi-president-2013",
+   "0321-criminal-law-amendment-2013",
+   "0309-common-cause-euthanasia-2018",
+   "0321-afcfta-signed-2018",
+   "0304-bbnj-text-agreed-2023",
+   "0310-saudi-iran-beijing-2023",
+   "0324-rahul-gandhi-disqualification-2023",
+   "0302-northeast-assembly-polls-2023"
+  ]
+ },
+ "banks": [
+  {
+   "body": "UN Security Council",
+   "year": 2025,
+   "title": "Resolution 2790: final UNIFIL extension",
+   "findings": "Mandate extended unanimously to 31 December 2026; withdrawal within a year; SG to present options on Resolution 1701 by 1 June 2026.",
+   "status": "Drawdown in 2027; post-UNIFIL monitoring undecided in sources checked",
+   "src": "https://peacekeeping.un.org/en/security-council-extends-unifils-mandate-resolution-2790-2025"
+  },
+  {
+   "body": "Supreme Court of India",
+   "year": 2026,
+   "title": "Harish Rana v. Union of India",
+   "findings": "11 March 2026: withdrawal of clinically assisted nutrition allowed, treated as medical treatment; first application of Common Cause guidelines.",
+   "status": "Legislative framework on end-of-life care still awaited",
+   "src": "https://www.scobserver.in/journal/in-a-first-supreme-court-gives-green-signal-for-passive-euthanasia/"
+  },
+  {
+   "body": "UK-Mauritius",
+   "year": 2025,
+   "title": "Chagos Archipelago treaty (22 May 2025)",
+   "findings": "Sovereignty to Mauritius with 99-year Diego Garcia base lease to UK; ratification stalled in 2026 over US consent.",
+   "status": "Not in force as of late 2026",
+   "src": "https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays"
+  },
+  {
+   "body": "AfCFTA Secretariat",
+   "year": 2026,
+   "title": "AfCFTA ratification count",
+   "findings": "About 50 states had ratified by September 2026 (trackers differ on the 50th and its date).",
+   "status": "Implementation frictions persist",
+   "src": "https://www.riotimesonline.com/afcfta-status-2026/"
+  },
+  {
+   "body": "UN / BBNJ Agreement",
+   "year": 2026,
+   "title": "BBNJ Agreement entry into force (17 January 2026)",
+   "findings": "60 ratifications on 19 September 2025; COP1 due by 17 January 2027.",
+   "status": "COP decisions on institutions follow; reported COP1 dates unconfirmed",
+   "src": "https://www.lse.ac.uk/granthaminstitute/explainers/what-is-the-bbnj-agreement-on-the-conservation-and-sustainable-use-of-marine-biological-diversity/"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "VPA: 14 March 1878, Lytton; repealed by Ripon 1882.",
+   "Enabling Act 23 March 1933; Anschluss 12-13 March 1938.",
+   "Brussels Treaty 17 March 1948 precursor to NATO (1949).",
+   "Stalin died 5 March 1953; Secret Speech 1956.",
+   "China-Pakistan boundary agreement 2 March 1963; Shaksgam ~5,180 sq km.",
+   "Mauritius independence 12 March 1968; republic 1992.",
+   "CITES signed 3 March 1973; World Wildlife Day 3 March.",
+   "UNIFIL created 19 March 1978; final mandate end 31 Dec 2026.",
+   "7th NAM Summit New Delhi 7-12 March 1983; Indira Gandhi chair.",
+   "Mumbai blasts 12 March 1993; Kyoto opened for signature 16 March 1998.",
+   "Vajpayee sworn in 19 March 1998; Iraq invasion 20 March 2003; Bhutan first election 24 March 2008.",
+   "Xi elected President 14 March 2013; CLA Act passed 19/21 March 2013, assent 2 April, deemed in force 3 February 2013.",
+   "Common Cause 9 March 2018; AfCFTA signed 21 March 2018.",
+   "BBNJ text agreed 4 March 2023, adopted 19 June 2023, in force 17 January 2026.",
+   "Saudi-Iran Beijing statement 10 March 2023; Rahul Gandhi convicted 23 March, disqualified 24 March 2023, conviction stayed 4 August 2023.",
+   "Tripura, Meghalaya, Nagaland results: 2 March 2023."
+  ],
+  "traps": [
+   "Signing vs entry into force vs trading start (AfCFTA, Kyoto).",
+   "Bandung 1955 vs Belgrade 1961 NAM.",
+   "Kyoto (GHGs) vs Montreal (ozone).",
+   "TADA lapsed 1995, POTA 2002-04.",
+   "Passive euthanasia (Art 21) vs active euthanasia (illegal)."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Foreign policy and global order",
+   "qs": [
+    "Evaluate NAM's relevance and India's multi-alignment.",
+    "Examine India's role in UN peacekeeping after UNIFIL's closure.",
+    "Analyse the Chagos dispute and its implications for India's Indian Ocean strategy.",
+    "Assess China's mediation in the Saudi-Iran deal and what it means for India's West Asia policy."
+   ]
+  },
+  {
+   "theme": "Constitution, judiciary and rights",
+   "qs": [
+    "Is the right to die with dignity a part of Article 21? Discuss.",
+    "Evaluate the Criminal Law (Amendment) Act 2013 in curbing violence against women.",
+    "Examine disqualification of legislators on conviction after Lily Thomas (2013)."
+   ]
+  },
+  {
+   "theme": "Environment and climate governance",
+   "qs": [
+    "Compare the Kyoto Protocol and Paris Agreement.",
+    "How effective is CITES in curbing wildlife trade?",
+    "Discuss the significance of the BBNJ Agreement for the global commons."
+   ]
+  },
+  {
+   "theme": "Democracy, coalitions and authoritarianism",
+   "qs": [
+    "Coalition governments: stability or paralysis?",
+    "Can democracies be undone by legal means? Discuss Weimar and Enabling Act."
+   ]
+  }
+ ],
+ "essay": [
+  "Press freedom and the limits of state power",
+  "Non-alignment to multi-alignment: India's search for strategic autonomy",
+  "The right to die with dignity",
+  "Laws and their implementation: the gap between statute and society"
+ ],
+ "top": [
+  {
+   "id": "0309-common-cause-euthanasia-2018",
+   "why": "Direct GS2 2026 PYQ and Harish Rana follow-up in March 2026"
+  },
+  {
+   "id": "0319-unifil-1978",
+   "why": "Mission ending 2026-27; PSIR peacekeeping questions"
+  },
+  {
+   "id": "0316-kyoto-protocol-1998",
+   "why": "Most PYQs (Prelims and GS3)"
+  },
+  {
+   "id": "0307-nam-delhi-1983",
+   "why": "Recurring PSIR2 and Essay topic"
+  },
+  {
+   "id": "0314-xi-president-2013",
+   "why": "China polity and NPC cycle in March 2028"
+  },
+  {
+   "id": "0319-vajpayee-govt-1998",
+   "why": "PSIR1 coalition politics PYQs"
+  }
+ ]
+}

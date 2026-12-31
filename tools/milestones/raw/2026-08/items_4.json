@@ -1,0 +1,872 @@
+[
+ {
+  "id": "0814-atlantic-charter-1941",
+  "date": "1941-08-14",
+  "year": 1941,
+  "title": "Atlantic Charter",
+  "cat": "IR",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "Churchill and Roosevelt met off Newfoundland (9-12 August 1941) and issued the Atlantic Charter on 14 August 1941, stating war aims: no territorial aggrandisement, self-determination, free trade and freedom of the seas. It shaped the United Nations Declaration of January 1942.",
+  "facts": [
+   "Eight-point joint declaration by UK PM Churchill and US President Roosevelt, released 14 August 1941 after talks off Newfoundland.",
+   "Point 3 recognised the right of all peoples to choose their form of government.",
+   "Churchill rejected its universal application to subject peoples such as India.",
+   "It inspired the UN Declaration (1 January 1942) signed by 26 states.",
+   "It influenced the Bretton Woods and UN Charter order."
+  ],
+  "present": "The principle of self-determination remains contested, from Ukraine to Palestine; anniversary is useful for the post-war order.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "World War II and decolonisation",
+    "Origins of the UN"
+   ],
+   "psir": [
+    "IR: post-war order"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Bretton Woods institutions",
+    "kind": "thematic",
+    "note": "Post-war economic order"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "It was a joint declaration at Placentia Bay, Newfoundland; no formally signed version exists.",
+    "UN Declaration of 1942 first used the term United Nations.",
+    "Charter issued 14 August 1941."
+   ],
+   "traps": [
+    "Atlantic Charter (1941) is not the UN Charter (1945).",
+    "Churchill excluded colonies from its scope."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Self-determination vs colonial empires.",
+    "Anglo-American alliance.",
+    "Link to Indian demand for independence and Cripps Mission (1942).",
+    "Economic liberalism and free trade."
+   ],
+   "way": [
+    "Uphold self-determination with territorial integrity.",
+    "Strengthen multilateralism."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Atlantic Charter was issued by:",
+    "opts": [
+     "Churchill and Roosevelt",
+     "Stalin and Roosevelt",
+     "Churchill and de Gaulle",
+     "Hitler and Mussolini"
+    ],
+    "ans": "A",
+    "exp": "14 August 1941."
+   },
+   {
+    "q": "The UN Declaration was signed in:",
+    "opts": [
+     "1941",
+     "1942",
+     "1945",
+     "1948"
+    ],
+    "ans": "B",
+    "exp": "1 January 1942 by 26 states."
+   }
+  ],
+  "angles": [
+   "How did the Atlantic Charter influence decolonisation?"
+  ],
+  "examples": [
+   "Cripps Mission (1942) was partly a response to pressure after the Charter."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Office of the Historian: Atlantic Conference",
+    "u": "https://history.state.gov/milestones/1937-1945/atlantic-conf"
+   },
+   {
+    "t": "Wikipedia: Atlantic Charter",
+    "u": "https://en.wikipedia.org/wiki/Atlantic_Charter"
+   }
+  ]
+ },
+ {
+  "id": "0809-indo-soviet-1971",
+  "date": "1971-08-09",
+  "year": 1971,
+  "title": "Indo-Soviet Treaty of Peace, Friendship and Cooperation",
+  "cat": "IR",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "India and the USSR signed a 20-year Treaty of Peace, Friendship and Cooperation on 9 August 1971 in New Delhi (Swaran Singh and Andrei Gromyko), shortly before the Bangladesh war, balancing the US-China-Pakistan axis.",
+  "facts": [
+   "Signed 9 August 1971 in New Delhi by Swaran Singh and Gromyko for 20 years.",
+   "Article IX is described as consultation if either party faces attack or threat (Tribune); a 1971 text gives an abstention-from-aiding-aggressor wording, so check the official text.",
+   "Followed Kissinger's secret visit to China in July 1971.",
+   "USSR vetoed UNSC ceasefire moves in December 1971, shielding India (from memory).",
+   "Replaced by the 1993 Indo-Russian Treaty of Friendship and Cooperation (Yeltsin visit, January 1993); not a military alliance."
+  ],
+  "present": "India-Russia ties under US tariff pressure and Ukraine war make the treaty a template for strategic autonomy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Russia relations",
+    "Bangladesh liberation war"
+   ],
+   "psir": [
+    "India Foreign Policy: Russia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2002,
+    "paper": "PRELIMS",
+    "theme": "Chronology: Shimla, Indo-Soviet Treaty, Farakka, Tashkent",
+    "kind": "direct",
+    "note": "Treaty placement"
+   },
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "India decisive role in emergence of Bangladesh",
+    "kind": "direct",
+    "note": "Context of 1971"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Strategic autonomy vis-a-vis US and Russia",
+    "kind": "thematic",
+    "note": "Continuity of balancing"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Treaty signed 9 August 1971 and lasted 20 years.",
+    "Tashkent 1966; Shimla 1972; Farakka 1977 order.",
+    "Gromyko signed for the USSR."
+   ],
+   "traps": [
+    "Treaty is not a military alliance with a mutual defence clause.",
+    "Date: August 1971, before the war in December 1971."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic autonomy vs dependence on Soviet arms.",
+    "Cold War triangle: US-Pak-China.",
+    "Impact on non-alignment credibility.",
+    "Present: S-400 and energy ties."
+   ],
+   "way": [
+    "Diversify defence imports while keeping Russia ties.",
+    "Multi-alignment guided by interest."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Indo-Soviet Treaty of 1971 was signed in:",
+    "opts": [
+     "June",
+     "August",
+     "December",
+     "March"
+    ],
+    "ans": "B",
+    "exp": "9 August 1971."
+   },
+   {
+    "q": "Which was earliest?",
+    "opts": [
+     "Shimla",
+     "Tashkent",
+     "Indo-Soviet Treaty",
+     "Farakka Accord"
+    ],
+    "ans": "B",
+    "exp": "Tashkent 1966."
+   }
+  ],
+  "angles": [
+   "Assess the Indo-Soviet Treaty of 1971 against non-alignment."
+  ],
+  "examples": [
+   "India-Russia annual summits and S-400 deliveries."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Indo-Soviet Treaty",
+    "u": "https://en.wikipedia.org/wiki/Indo-Soviet_Treaty_of_Friendship_and_Cooperation"
+   },
+   {
+    "t": "Tribune: 50 years of Indo-Soviet Treaty",
+    "u": "https://tribuneindia.com/news/50-years-of-indo-soviet-treaty-294975"
+   }
+  ]
+ },
+ {
+  "id": "0815-nixon-shock-1971",
+  "date": "1971-08-15",
+  "year": 1971,
+  "title": "Nixon Shock: end of dollar-gold convertibility",
+  "cat": "Economy",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 15 August 1971 US President Nixon suspended convertibility of the dollar into gold and imposed a 10 percent import surcharge, effectively ending the Bretton Woods fixed-rate system.",
+  "facts": [
+   "Dollar-gold convertibility for official holders (USD 35 an ounce) suspended on 15 August 1971.",
+   "A 10 percent surcharge on dutiable imports was imposed; lifted after the Smithsonian Agreement (December 1971).",
+   "Smithsonian Agreement raised gold price to USD 38; parities did not last.",
+   "Floating exchange rates became general by 1973.",
+   "Bretton Woods (1944) created the IMF and World Bank."
+  ],
+  "present": "The dollar order is questioned today (de-dollarisation, BRICS payment debates); ties to rupee-internationalisation.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "International economic institutions; exchange rate regimes"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Bretton Woods institutions IMF and World Bank",
+    "kind": "direct",
+    "note": "The system Nixon ended"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Bretton Woods Conference established",
+    "kind": "direct",
+    "note": "IMF and IBRD"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Fixed rate regime ended 1971-73.",
+    "Gold link ended; dollar fiat.",
+    "Jamaica Accords 1976 formalised floating rates."
+   ],
+   "traps": [
+    "Bretton Woods collapse is not the founding of the WTO.",
+    "IMF survived the end of fixed rates."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Reserve currency and exorbitant privilege.",
+    "Trade imbalances (Triffin dilemma).",
+    "Impact on developing countries.",
+    "De-dollarisation debate."
+   ],
+   "way": [
+    "Diversify reserves and settlement in local currencies.",
+    "Reform IMF quotas."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nixon ended dollar-gold convertibility in:",
+    "opts": [
+     "1944",
+     "1971",
+     "1976",
+     "1991"
+    ],
+    "ans": "B",
+    "exp": "15 August 1971."
+   },
+   {
+    "q": "Jamaica Accords (1976) legalised:",
+    "opts": [
+     "Fixed rates",
+     "Floating rates",
+     "Gold standard",
+     "SDR abolition"
+    ],
+    "ans": "B",
+    "exp": "Floating exchange rates."
+   }
+  ],
+  "angles": [
+   "How did the end of Bretton Woods reshape global finance?"
+  ],
+  "examples": [
+   "Rupee moved to market-determined rates in 1993 (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Office of the Historian: Nixon and the End of Bretton Woods",
+    "u": "https://history.state.gov/milestones/1969-1976/nixon-shock"
+   },
+   {
+    "t": "Federal Reserve History",
+    "u": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+   }
+  ]
+ },
+ {
+  "id": "0813-berlin-wall-1961",
+  "date": "1961-08-13",
+  "year": 1961,
+  "title": "Construction of the Berlin Wall",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "East Germany began sealing the border between East and West Berlin on 13 August 1961 to stop emigration. The Wall stood until 9 November 1989, a symbol of the Cold War division.",
+  "facts": [
+   "East Germany began sealing the border on 13 August 1961, first with barriers and wire.",
+   "Wall stood until 9 November 1989; German reunification on 3 October 1990.",
+   "Checkpoint Charlie tank standoff in late October 1961 (dates vary 25-27 Oct).",
+   "Khrushchev backed the construction (from memory).",
+   "Millions had left East Germany before 1961 (figure not verified)."
+  ],
+  "present": "Echoes in walls and barriers today; Cold War memory and NATO expansion politics.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War; division of Germany"
+   ],
+   "psir": [
+    "IR: Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of the Cold War",
+    "kind": "thematic",
+    "note": "Berlin as flashpoint"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Germany and world wars",
+    "kind": "thematic",
+    "note": "German history"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Berlin divided into four occupation sectors after 1945.",
+    "Berlin Blockade 1948-49 preceded the Wall.",
+    "Cuban Missile Crisis 1962 followed."
+   ],
+   "traps": [
+    "The Wall fell in November 1989, not 1991.",
+    "The Wall was built by East Germany (GDR), not by the Soviet Union directly."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Bipolarity and crisis management.",
+    "Human rights and freedom of movement.",
+    "Ideology and economy.",
+    "Lessons for contemporary divided territories."
+   ],
+   "way": [
+    "Diplomatic channels in crisis.",
+    "Confidence-building measures."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Berlin Wall construction began:",
+    "opts": [
+     "1948",
+     "1961",
+     "1971",
+     "1989"
+    ],
+    "ans": "B",
+    "exp": "13 August 1961."
+   },
+   {
+    "q": "German reunification occurred in:",
+    "opts": [
+     "1989",
+     "1990",
+     "1991",
+     "1992"
+    ],
+    "ans": "B",
+    "exp": "3 October 1990."
+   }
+  ],
+  "angles": [
+   "Berlin Wall as a symbol of Cold War bipolarity."
+  ],
+  "examples": [
+   "Non-Aligned Movement founded in Belgrade in September 1961 amid the Berlin crisis."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Berlin.de: Construction of the Berlin Wall",
+    "u": "https://berlin.de/mauer/en/history/construction-of-the-berlin-wall"
+   },
+   {
+    "t": "ADST: Berlin Wall is built",
+    "u": "https://adst.org/2014/08/the-berlin-wall-is-built-august-13-1961/"
+   }
+  ]
+ },
+ {
+  "id": "0824-soviet-collapse-1991",
+  "date": "1991-08-19",
+  "year": 1991,
+  "title": "August 1991 coup and Soviet disintegration",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Hardline officials attempted a coup against Gorbachev on 19-21 August 1991. It failed, Yeltsin rose, and Estonia, Latvia and Ukraine declared independence (Ukraine on 24 August); the USSR dissolved on 26 December 1991.",
+  "facts": [
+   "Coup 19-21 August 1991 by the State Committee on the State of Emergency.",
+   "Ukraine's Supreme Soviet declared independence on 24 August 1991; Estonia and Latvia on 20 and 21 August.",
+   "Belovezha Accords (8 December 1991) created the CIS (from memory).",
+   "USSR dissolved 26 December 1991.",
+   "India recognised the new states and ties continued with Russia as successor (from memory)."
+  ],
+  "present": "Russia-Ukraine war and Baltic security show legacy; India balance policy in 2026.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2",
+    "GS2"
+   ],
+   "micro": [
+    "Disintegration of USSR; post-Cold War order"
+   ],
+   "psir": [
+    "IR: end of Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet disintegration on developing nations",
+    "kind": "direct",
+    "note": "Exact theme"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Russian expansionism and Greater Russia",
+    "kind": "thematic",
+    "note": "Legacy"
+   },
+   {
+    "y": 2022,
+    "paper": "GS4",
+    "theme": "Russia-Ukraine war and national interest stands",
+    "kind": "thematic",
+    "note": "Present spillover"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Rise and fall of Cold War",
+    "kind": "thematic",
+    "note": "End of bipolarity"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Gorbachev introduced glasnost and perestroika.",
+    "Russia is the successor state at UNSC.",
+    "Baltic states joined NATO in 2004."
+   ],
+   "traps": [
+    "USSR dissolved in December 1991, not August.",
+    "CIS is not a military alliance like Warsaw Pact."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Reforms and instability; nationalities question.",
+    "Unipolar moment.",
+    "India: loss of rupee-rouble trade, 1991 BoP crisis.",
+    "Nuclear inheritance."
+   ],
+   "way": [
+    "Diversify partnerships.",
+    "Support multilateral conflict resolution."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Ukraine declared independence on:",
+    "opts": [
+     "19 Aug 1991",
+     "24 Aug 1991",
+     "26 Dec 1991",
+     "8 Dec 1991"
+    ],
+    "ans": "B",
+    "exp": "Following coup failure."
+   },
+   {
+    "q": "Belovezha Accords created:",
+    "opts": [
+     "EU",
+     "CIS",
+     "Warsaw Pact",
+     "NATO"
+    ],
+    "ans": "B",
+    "exp": "Commonwealth of Independent States."
+   }
+  ],
+  "angles": [
+   "Discuss the impacts of Soviet disintegration on India."
+  ],
+  "examples": [
+   "India 1991 economic reforms followed the loss of Soviet trade."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 1991 Soviet coup attempt",
+    "u": "https://en.wikipedia.org/wiki/August_coup"
+   },
+   {
+    "t": "Kyiv Post: Ukraine independence 1991",
+    "u": "https://www.kyivpost.com/post/20707"
+   }
+  ]
+ },
+ {
+  "id": "0811-unscr-1701-2006",
+  "date": "2006-08-11",
+  "year": 2006,
+  "title": "UN Security Council Resolution 1701 on Lebanon",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "After the 34-day Israel-Hezbollah war of July-August 2006, UNSC Resolution 1701 (11 August 2006) called for cessation of hostilities, Israeli withdrawal and expanded UNIFIL; the ceasefire took effect on 14 August.",
+  "facts": [
+   "Adopted unanimously on 11 August 2006 at the 5511th meeting.",
+   "Authorised UNIFIL up to 15,000 troops and an area between Blue Line and Litani free of armed personnel other than UN and Lebanese forces.",
+   "Ceasefire took effect 14 August 2006 (from memory).",
+   "India is a UNIFIL troop contributor (about 900 in 2025 reports).",
+   "Resolution 2790 (28 August 2025) extended UNIFIL a final time to 31 December 2026, with withdrawal over the following year."
+  ],
+  "present": "UNIFIL's final mandate ends 31 December 2026; Israel-Lebanon conflict in 2024-26 puts the force and Indian peacekeepers in focus.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN peacekeeping; West Asia"
+   ],
+   "psir": [
+    "IR: UN"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Recent trends in India's role in UN peacekeeping",
+    "kind": "thematic",
+    "note": "India as peacekeeping contributor"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "UN peacekeeping statements",
+    "kind": "thematic",
+    "note": "Peacekeeping rules"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UNIFIL created 1978; expanded 2006.",
+    "Blue Line demarcation.",
+    "India contributes about 900 troops."
+   ],
+   "traps": [
+    "UNIFIL is a peacekeeping force, not an enforcement operation.",
+    "1701 is not 1325."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Hybrid actors and state sovereignty.",
+    "UNSC limits.",
+    "India peacekeeping contribution.",
+    "Regional escalation risk."
+   ],
+   "way": [
+    "Strengthen mandates.",
+    "Lebanese Army capacity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNSCR 1701 concerned:",
+    "opts": [
+     "Syria",
+     "Lebanon",
+     "Iraq",
+     "Gaza"
+    ],
+    "ans": "B",
+    "exp": "End of 2006 war."
+   },
+   {
+    "q": "UNIFIL stands for:",
+    "opts": [
+     "United Nations Interim Force in Lebanon",
+     "UN Intervention Force",
+     "United Nations Islamic Force",
+     "None"
+    ],
+    "ans": "A",
+    "exp": "Created 1978."
+   }
+  ],
+  "angles": [
+   "Role of UN peacekeeping in West Asia conflicts."
+  ],
+  "examples": [
+   "India among top troop contributors in UNIFIL."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNIFIL: Resolution 1701",
+    "u": "https://unifil.unmissions.org/un-security-council-adopts-resolution-1701"
+   },
+   {
+    "t": "UN Peacekeeping: Resolution 2790",
+    "u": "https://peacekeeping.un.org/en/security-council-extends-unifils-mandate-resolution-2790-2025"
+   }
+  ]
+ },
+ {
+  "id": "0808-cultural-revolution-1966",
+  "date": "1966-08-08",
+  "year": 1966,
+  "title": "China Cultural Revolution: Sixteen Points decision",
+  "cat": "IR",
+  "age": 60,
+  "label": "Diamond (60th)",
+  "bg": "On 8 August 1966 the CCP Central Committee adopted the Sixteen Points launching the Great Proletarian Cultural Revolution. Red Guards mobilised, institutions were purged, and the decade of upheaval lasted until Mao death in 1976.",
+  "facts": [
+   "Sixteen Points decision adopted 8 August 1966 during the Eleventh Plenum (1-12 August).",
+   "Mao launched the Cultural Revolution in May 1966 (from memory).",
+   "Mao received Red Guards at Tiananmen on 18 August 1966; 'Red August' violence followed.",
+   "Liu Shaoqi and Deng Xiaoping were purged (from memory).",
+   "Ended with Mao's death (September 1976) and arrest of the Gang of Four."
+  ],
+  "present": "Informs reading of Chinese politics and Party centralisation; India-China relations in 2026 context.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PSIR2"
+   ],
+   "micro": [
+    "China: communism and political change"
+   ],
+   "psir": [
+    "Comparative politics: China"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Cultural Revolution 1966-76.",
+    "Little Red Book of Mao quotations.",
+    "Deng launched reforms in 1978."
+   ],
+   "traps": [
+    "Great Leap Forward (1958-62) is different from the Cultural Revolution.",
+    "Mao died in 1976, not 1966."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Mass mobilisation and personality cult.",
+    "Economic and educational disruption.",
+    "Party institutional reform.",
+    "India-China: Chinese isolation then."
+   ],
+   "way": [
+    "Rule of law and institutionalised succession.",
+    "Learn from historical truth and reconciliation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Cultural Revolution was launched by:",
+    "opts": [
+     "Deng Xiaoping",
+     "Mao Zedong",
+     "Liu Shaoqi",
+     "Zhou Enlai"
+    ],
+    "ans": "B",
+    "exp": "In 1966."
+   },
+   {
+    "q": "Red Guards were:",
+    "opts": [
+     "Student militias",
+     "Army corps",
+     "Police",
+     "Party elders"
+    ],
+    "ans": "A",
+    "exp": "Mobilised students."
+   }
+  ],
+  "angles": [
+   "Compare Mao era mass campaigns with Deng reforms."
+  ],
+  "examples": [
+   "Deng Four Modernisations began 1978."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Red Guards",
+    "u": "https://en.wikipedia.org/wiki/Red_Guards"
+   },
+   {
+    "t": "Marxists.org: CC decision (Sixteen Points)",
+    "u": "https://www.marxists.org/history/erol/china/cc-decision.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0831-durban-wcar-2001",
+  "date": "2001-08-31",
+  "year": 2001,
+  "title": "Durban World Conference against Racism opens",
+  "cat": "IR",
+  "age": 25,
+  "label": "Silver Jubilee",
+  "bg": "The UN World Conference against Racism, Racial Discrimination, Xenophobia and Related Intolerance opened in Durban on 31 August 2001 (to 8 September), adopting the Durban Declaration and Programme of Action.",
+  "facts": [
+   "Held 31 August to 8 September 2001, Durban, South Africa.",
+   "US and Israel withdrew over language on the Middle East.",
+   "Dalit groups sought to put caste in the text; the Indian government opposed and caste was not included.",
+   "Durban Review Conference was held in Geneva in 2009 and boycotted by several states.",
+   "ICERD (1965) is the base treaty; in force 1969 (from memory)."
+  ],
+  "present": "Twenty-fifth anniversary revives debate on racism, reparations and caste as discrimination.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Human rights; racial discrimination"
+   ],
+   "psir": [
+    "IR: human rights"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Durban held after apartheid ended.",
+    "Durban Declaration was adopted by consensus.",
+    "ICERD in force 1969."
+   ],
+   "traps": [
+    "Durban Declaration is not a binding treaty.",
+    "India is a party to ICERD."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Caste vs race debate.",
+    "Reparations for slavery.",
+    "Xenophobia and migrants.",
+    "UN human rights machinery."
+   ],
+   "way": [
+    "National action plans against discrimination.",
+    "Data-driven policy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2001 World Conference against Racism was held at:",
+    "opts": [
+     "Geneva",
+     "Durban",
+     "Johannesburg",
+     "Cape Town"
+    ],
+    "ans": "B",
+    "exp": "Durban, South Africa."
+   },
+   {
+    "q": "ICERD is:",
+    "opts": [
+     "A treaty on racial discrimination",
+     "Environmental",
+     "Trade",
+     "Nuclear"
+    ],
+    "ans": "A",
+    "exp": "Adopted 1965."
+   }
+  ],
+  "angles": [
+   "Discuss racism and caste discrimination as global human rights issues."
+  ],
+  "examples": [
+   "UN International Decade for People of African Descent (2015-24)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "HRW: Anti-racism summit ends",
+    "u": "https://www.hrw.org/news/2001/09/09/anti-racism-summit-ends-hopeful-note"
+   },
+   {
+    "t": "Wikipedia: World Conference against Racism",
+    "u": "https://en.wikipedia.org/wiki/World_Conference_against_Racism"
+   }
+  ]
+ }
+]

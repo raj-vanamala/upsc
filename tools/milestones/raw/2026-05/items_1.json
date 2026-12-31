@@ -1,0 +1,995 @@
+[
+ {
+  "id": "0516-cabinet-mission-1946",
+  "date": "1946-05-16",
+  "year": 1946,
+  "title": "Cabinet Mission Plan announced",
+  "cat": "History",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "The three-member Cabinet Mission (Pethick-Lawrence, Stafford Cripps, A.V. Alexander) reached Delhi on 24 March 1946. Its statement of 16 May 1946 rejected a sovereign Pakistan and proposed a three-tier Union with grouped provinces and a Constituent Assembly.",
+  "facts": [
+   "Statement of 16 May 1946 proposed a Union of India limited to foreign affairs, defence and communications; all other subjects with provinces.",
+   "Provinces were to form Groups A (Hindu-majority), B (north-west Muslim-majority) and C (Bengal and Assam) with group constitutions.",
+   "Constituent Assembly of 389 members: 292 from provinces, 93 from princely states, 4 from Chief Commissioner provinces.",
+   "Muslim League accepted the plan on 6 June 1946 but withdrew acceptance on 29 July; Direct Action Day followed on 16 August 1946. (League dates and the 389 figure: from memory, standard texts.)",
+   "Interim Government under Nehru was sworn in on 2 September 1946; the Constituent Assembly first met on 9 December 1946."
+  ],
+  "present": "The 80th year revives the debate on whether a loose federal Union could have averted Partition, and on grouping and asymmetric federalism, which still shape Centre-state and Union territory debates.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Freedom struggle: constitutional developments 1940-47",
+    "Making of the Constituent Assembly"
+   ],
+   "psir": [
+    "Indian nationalism; Constitution making"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 1996,
+    "paper": "PRELIMS",
+    "theme": "Which feature is not correct about the Cabinet Mission Plan",
+    "kind": "direct",
+    "note": "Grouping, interim cabinet; plan did not accept Pakistan"
+   },
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Identify the plan from quotation: proposals in May, federal union of British provinces",
+    "kind": "direct",
+    "note": "Identification of the Mission"
+   },
+   {
+    "y": 2002,
+    "paper": "PRELIMS",
+    "theme": "Last opportunity to avoid partition lost with rejection of which plan",
+    "kind": "direct",
+    "note": "Cabinet Mission as the last chance"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Constituent Assembly completing the Constitution in three years",
+    "kind": "thematic",
+    "note": "Origin of the Assembly in the 1946 plan"
+   },
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "Cabinet Mission: recommended a federal government etc.",
+    "kind": "direct",
+    "note": "Statements on Cabinet Mission recommendations (PYQ-2015-Q051)"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Plan of 16 May 1946; Mission members: Pethick-Lawrence, Cripps, A.V. Alexander.",
+    "Viceroy was Lord Wavell; Attlee was British PM.",
+    "Constituent Assembly planned strength 389; it fell to about 299 after Partition."
+   ],
+   "traps": [
+    "Cripps Mission (1942) offered Dominion status after the war; Cabinet Mission (1946) was a different mission.",
+    "Cabinet Mission rejected a separate Pakistan; the 3 June 1947 Mountbatten Plan accepted Partition."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federal design: weak Centre with grouping as a compromise between Congress and the Muslim League.",
+    "Why it failed: disagreement on compulsory grouping, interim government composition and mutual mistrust.",
+    "Link to Constituent Assembly composition and indirect election."
+   ],
+   "way": [
+    "Teach the plan as a case of constitutional bargaining, not only a missed chance.",
+    "Link to present asymmetric federal provisions (Article 371 series, Sixth Schedule)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the Cabinet Mission Plan, Group C consisted of",
+    "opts": [
+     "Madras and Bombay",
+     "Punjab, NWFP, Sind, Baluchistan",
+     "Bengal and Assam",
+     "UP and Bihar"
+    ],
+    "ans": "C",
+    "exp": "Group A: Hindu-majority provinces; B: north-west; C: Bengal and Assam."
+   },
+   {
+    "q": "Which statement about the Cabinet Mission Plan is correct?",
+    "opts": [
+     "It conceded a sovereign Pakistan",
+     "It proposed a three-tier structure with a limited Union",
+     "It offered Dominion status after the war",
+     "It was led by Lord Mountbatten"
+    ],
+    "ans": "B",
+    "exp": "Plan rejected Pakistan and proposed Union, Groups and provinces."
+   }
+  ],
+  "angles": [
+   "Cabinet Mission Plan: a missed chance for unity or an unworkable compromise?",
+   "Federal design of the Constituent Assembly and its debates on the Union-state balance."
+  ],
+  "examples": [
+   "Muslim League acceptance 6 June and withdrawal 29 July 1946 shows the plan's fragility.",
+   "Constituent Assembly first sat 9 December 1946 with Sachchidananda Sinha as temporary chair."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Cabinet Mission to India (overview)",
+    "u": "https://en.wikipedia.org/wiki/Cabinet_Mission_to_India"
+   },
+   {
+    "t": "Constitution of India net: Cabinet Mission Plan 16 May 1946",
+    "u": "https://www.constitutionofindia.net/historical_constitutions/cabinet_mission_plan__cabinet_mission__1946__16thMay1946"
+   }
+  ]
+ },
+ {
+  "id": "0519-muslim-women-act-1986",
+  "date": "1986-05-19",
+  "year": 1986,
+  "title": "Muslim Women (Protection of Rights on Divorce) Act, 1986",
+  "cat": "Polity",
+  "age": 40,
+  "label": "40th anniversary (Ruby)",
+  "bg": "Parliament passed the Act after the Supreme Court in Shah Bano (23 April 1985) held that a divorced Muslim woman can claim maintenance under Section 125 CrPC. The Act limited husband liability to the iddat period and shifted later support to relatives and Waqf boards.",
+  "facts": [
+   "Mohd Ahmed Khan v Shah Bano Begum (1985): five-judge bench led by CJ Y.V. Chandrachud applied Section 125 CrPC to Muslim women.",
+   "The 1986 Act (Rajiv Gandhi government; Act 25 of 1986, enactment date 19 May 1986 per India Code) made the husband liable only for maintenance within the iddat period.",
+   "Danial Latifi v Union of India (2001) upheld the Act but read it so that a reasonable and fair provision covers the woman's whole future.",
+   "Shayara Bano v Union of India (2017) set aside instant triple talaq; Muslim Women (Protection of Rights on Marriage) Act 2019 followed.",
+   "Mohd Abdul Samad v State of Telangana (10 July 2024): Section 125 CrPC (now Section 144 BNSS) applies to Muslim women; the 1986 Act is an additional remedy."
+  ],
+  "present": "The 40th year coincides with the continuing Uniform Civil Code debate and the 2024 Samad ruling, which shows courts reading personal-law statutes through gender equality under Articles 14, 15 and 21.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Women-centric laws and personal law reform",
+    "Directive Principle Article 44 and UCC",
+    "Judicial review vs Parliament"
+   ],
+   "psir": [
+    "Indian Government and Politics: minorities, secularism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Factors inhibiting a Uniform Civil Code under the DPSP",
+    "kind": "thematic",
+    "note": "Shah Bano is the core UCC episode"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "DPSP provisions incl. uniform civil code",
+    "kind": "thematic",
+    "note": "Article 44 background"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 44: State shall endeavour to secure a uniform civil code.",
+    "Shah Bano judgment 1985; Act 1986; Danial Latifi 2001.",
+    "Triple Talaq Act 2019 criminalises instant triple talaq with up to three years' imprisonment."
+   ],
+   "traps": [
+    "The 1986 Act did not abolish Section 125 CrPC; Samad (2024) confirmed its availability.",
+    "Shayara Bano (2017) dealt with talaq-e-biddat, not maintenance."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Gender justice versus community autonomy and minority rights.",
+    "Role of Parliament overriding the Supreme Court and the constitutional role of judicial review.",
+    "Secularism: reform from within versus state-imposed codification."
+   ],
+   "way": [
+    "Pursue gender-just reform of each personal law through consultation (Law Commission approach).",
+    "Strengthen Section 125 type secular remedies as a floor for all women."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The constitutional validity of the Muslim Women (Protection of Rights on Divorce) Act 1986 was upheld in",
+    "opts": [
+     "Shah Bano",
+     "Danial Latifi",
+     "Shayara Bano",
+     "Shamim Ara"
+    ],
+    "ans": "B",
+    "exp": "Danial Latifi (2001) upheld it with a reasonable-and-fair-provision reading."
+   },
+   {
+    "q": "Article 44 of the Constitution deals with",
+    "opts": [
+     "Panchayats",
+     "Uniform civil code",
+     "Free legal aid",
+     "Equal pay"
+    ],
+    "ans": "B",
+    "exp": "Article 44 is a DPSP on UCC."
+   }
+  ],
+  "angles": [
+   "Shah Bano to Samad: have gender rights overtaken personal law?",
+   "Uniform Civil Code: constitutional vision versus pluralist reality."
+  ],
+  "examples": [
+   "Uttarakhand UCC Act 2024 as a state-level move on the UCC question.",
+   "Goa's common civil code as the existing model."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Shah Bano case (overview)",
+    "u": "https://en.wikipedia.org/wiki/Shah_Bano_case"
+   },
+   {
+    "t": "India Code: Act 25 of 1986",
+    "u": "https://indiacode.nic.in/handle/123456789/1873"
+   }
+  ]
+ },
+ {
+  "id": "0521-rajiv-assassination-1991",
+  "date": "1991-05-21",
+  "year": 1991,
+  "title": "Assassination of Rajiv Gandhi at Sriperumbudur",
+  "cat": "Security",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Former PM Rajiv Gandhi was killed by an LTTE suicide bomber at an election rally at Sriperumbudur, Tamil Nadu, on 21 May 1991. The act traced to India's Sri Lanka policy and the 1987 IPKF deployment, and reshaped VIP security and counter-terror law.",
+  "facts": [
+   "Killed during the 1991 Lok Sabha campaign; the attack was carried out by LTTE operatives in Tamil Nadu. (Date and Indo-SL Accord details: from memory.)",
+   "India had signed the Indo-Sri Lanka Accord on 29 July 1987 and deployed the Indian Peace Keeping Force.",
+   "Death sentences of Murugan, Santhan and Perarivalan were commuted in 2014 on ground of delay in deciding mercy petitions.",
+   "Supreme Court freed Perarivalan on 18 May 2022 using Article 142; the other six convicts were released on 11 November 2022.",
+   "Perarivalan enrolled as an advocate with the Bar Council of Tamil Nadu and Puducherry in late April 2026 (reports give 24 or 27 April); Congress MP R. Sudha challenged it in the Madras High Court, which issued notice in May 2026 but refused interim suspension; the Centre argued a served sentence is no permanent bar."
+  ],
+  "present": "The 35th year coincides with live debates on Article 142 relief, Governor's delay on remission and Tamil Nadu-Centre relations; his enrolment has revived the controversy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Terrorism and internal security",
+    "Governor and mercy powers (Articles 72, 161)",
+    "India-Sri Lanka relations"
+   ],
+   "psir": [
+    "India's foreign policy: neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "Terrorism as a competitive industry",
+    "kind": "thematic",
+    "note": "Terror groups and state responses"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "UAPA and NIA Act amendments",
+    "kind": "thematic",
+    "note": "Counter-terror law evolution"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "India-Sri Lanka relations: domestic (Tamil Nadu) factors in foreign policy",
+    "kind": "thematic",
+    "note": "Tamil Nadu politics and the Sri Lanka policy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Indo-Sri Lanka Accord of 29 July 1987 created the 13th Amendment in Sri Lanka and the IPKF.",
+    "Article 142: SC may pass orders to do complete justice.",
+    "Articles 72 and 161: pardon powers of President and Governor."
+   ],
+   "traps": [
+    "Pardon powers are not the same as Article 142 relief used by the SC in 2022.",
+    "LTTE is a Sri Lankan group; its ban in India came under later UAPA proclamations."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Foreign-policy overreach: India's role in Sri Lanka's ethnic conflict.",
+    "Internal security: protection of former PMs, Special Protection Group coverage.",
+    "Federal angle: Tamil Nadu government's remission recommendation versus Governor and Centre."
+   ],
+   "way": [
+    "Time-bound disposal of mercy and remission petitions.",
+    "Neighbourhood policy anchored in consultation with states on ethnic issues."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Indo-Sri Lanka Accord that led to IPKF deployment was signed in",
+    "opts": [
+     "1985",
+     "1987",
+     "1991",
+     "1994"
+    ],
+    "ans": "B",
+    "exp": "Signed 29 July 1987 by Rajiv Gandhi and J.R. Jayewardene."
+   },
+   {
+    "q": "In 2022 the Supreme Court released Perarivalan using",
+    "opts": [
+     "Article 72",
+     "Article 161",
+     "Article 142",
+     "Article 136"
+    ],
+    "ans": "C",
+    "exp": "Court exercised complete-justice powers."
+   }
+  ],
+  "angles": [
+   "Delay in mercy petitions and commutation: constitutional and ethical dimensions.",
+   "Lessons of Sri Lanka for India's neighbourhood policy."
+  ],
+  "examples": [
+   "Supreme Court 2014 (Union of India v Sriharan) reasoning on delay.",
+   "Justice Verma Commission examined security lapses."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Release of Rajiv Gandhi case convicts",
+    "body": "Supreme Court, 2022; used Article 142 to free Perarivalan (18 May) and six others (11 November); follow-up: enrolment challenge in Madras HC 2026.",
+    "src": "https://www.livelaw.in/news-updates/rajiv-gandhi-assassination-case-ag-perarivalan-enrolled-as-lawyer-532066"
+   }
+  ],
+  "src": [
+   {
+    "t": "LiveLaw: Perarivalan enrolled as lawyer",
+    "u": "https://www.livelaw.in/news-updates/rajiv-gandhi-assassination-case-ag-perarivalan-enrolled-as-lawyer-532066"
+   },
+   {
+    "t": "Tribune timeline of the case",
+    "u": "https://www.tribuneindia.com/news/nation/timeline-of-events-in-rajiv-gandhi-assassination-case-449976"
+   },
+   {
+    "t": "Madras HC notice on Perarivalan enrolment (LiveLaw)",
+    "u": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-perarivalan-enrolment-challenged-533141"
+   }
+  ]
+ },
+ {
+  "id": "0516-vajpayee-13-day-1996",
+  "date": "1996-05-16",
+  "year": 1996,
+  "title": "Vajpayee sworn in as PM for 13 days; coalition era begins",
+  "cat": "Polity",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "After the 1996 Lok Sabha election left no majority, President Shankar Dayal Sharma invited BJP as the single largest party. Vajpayee took oath on 16 May 1996, resigned on 28 May without facing a confidence vote, and the United Front took over on 1 June under Deve Gowda.",
+  "facts": [
+   "BJP won 161 seats and Congress 140 in 1996 (seat figures from memory); no party had a majority.",
+   "Vajpayee was sworn in on 16 May 1996 and resigned on 28 May 1996.",
+   "H.D. Deve Gowda headed the United Front government from 1 June 1996 with Congress outside support.",
+   "The episode set precedent that the President invites the single largest party and asks for proof of majority.",
+   "The 91st Amendment (2003) later capped ministries at 15 percent of the House and tightened anti-defection."
+  ],
+  "present": "Thirty years on, the episode is a reference for hung-assembly decisions by Governors, as seen after the 2026 state elections in Tamil Nadu, where the Governor invited Vijay on letters of support from 120 MLAs.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Role of President and Governor in hung houses",
+    "Coalition politics",
+    "Anti-defection law"
+   ],
+   "psir": [
+    "Indian Government and Politics: coalition era, party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "Role of the President in minority and coalition government",
+    "kind": "thematic",
+    "note": "The 1996 sequence is the key case"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Speaker and anti-defection regime",
+    "kind": "thematic",
+    "note": "Coalition politics context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Shankar Dayal Sharma was President in 1996.",
+    "Vajpayee's first government lasted 13 days.",
+    "Deve Gowda (1996-97) then I.K. Gujral (1997-98) headed United Front governments."
+   ],
+   "traps": [
+    "Vajpayee's 1998 government lasted 13 months and fell by one vote in 1999; it is not the same as the 1996 government.",
+    "President invites the leader likely to command a majority; the single largest party is a convention, not a constitutional rule."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Constitutional discretion of the President/Governor in hung assemblies.",
+    "Federal and coalition politics: regional parties in the Union government.",
+    "Anti-defection and floor tests (S.R. Bommai 1994 context)."
+   ],
+   "way": [
+    "Adopt clear conventions: floor test at earliest, as in Bommai and later orders.",
+    "Promote Sarkaria and Punchhi recommendations on Governors' discretion."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "In 1996 the President invited Vajpayee to form the government as",
+    "opts": [
+     "leader of the united front",
+     "leader of the single largest party",
+     "leader of Opposition",
+     "nominee of the NDA"
+    ],
+    "ans": "B",
+    "exp": "BJP was the single largest party."
+   },
+   {
+    "q": "Who headed the government after Vajpayee's first tenure in 1996?",
+    "opts": [
+     "I.K. Gujral",
+     "H.D. Deve Gowda",
+     "P.V. Narasimha Rao",
+     "Chandra Shekhar"
+    ],
+    "ans": "B",
+    "exp": "Deve Gowda from 1 June 1996."
+   }
+  ],
+  "angles": [
+   "Hung assemblies: should the largest party or the post-poll alliance be invited first?",
+   "Coalition era and the Union-state balance."
+  ],
+  "examples": [
+   "S.R. Bommai (1994) on floor tests.",
+   "Hung-assembly cases in Karnataka 2018 and Maharashtra 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "1996 Indian general election",
+    "u": "https://en.wikipedia.org/wiki/1996_Indian_general_election"
+   },
+   {
+    "t": "First Vajpayee ministry (dates 16-28 May 1996)",
+    "u": "https://en.wikipedia.org/wiki/First_Vajpayee_ministry"
+   }
+  ]
+ },
+ {
+  "id": "0504-assembly-results-2026",
+  "date": "2026-05-04",
+  "year": 2026,
+  "title": "Assembly election results 2026: West Bengal, Tamil Nadu, Keralam, Assam, Puducherry",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Occurred this month (10 years after 2016 round)",
+  "bg": "Counting on 4 May 2026 produced a BJP win in West Bengal, BJP-led NDA retaining Assam, a UDF victory in Kerala, a hung Tamil Nadu house with TVK largest, and NDA retaining Puducherry. Tallies below are from media reports of final counts; verify on ECI.",
+  "facts": [
+   "West Bengal (293 seats counted): BJP about 206, TMC about 80; Suvendu Adhikari sworn in as first BJP chief minister on 9 May 2026; Mamata Banerjee lost Bhabanipur.",
+   "Tamil Nadu (234): TVK 108, DMK 59, AIADMK 47, Congress 5; majority mark 118. Vijay sworn in CM on 10 May 2026 with support of 120 MLAs (Congress, Left, VCK, IUML), ending decades of DMK-AIADMK alternation.",
+   "Kerala (140): Congress-led UDF about 89, LDF about 35; V.D. Satheesan sworn in CM on 18 May 2026 after Pinarayi Vijayan resigned.",
+   "Assam (126): NDA about 102; Himanta Biswa Sarma sworn in for a second term on 12 May 2026.",
+   "Puducherry: NDA about 18 of 30 (AINRC 12, BJP 4); N. Rangasamy sworn in on 13 May 2026 for a record fifth term. In 2016 the BJP-led alliance first formed the Assam government."
+  ],
+  "present": "Results reset Centre-state relations, Governor discretion in hung houses (Tamil Nadu), the SIR/electoral roll debate and the Rajya Sabha arithmetic for 2026-28.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Electoral process and ECI",
+    "Government formation in hung assemblies",
+    "Regional parties and federalism"
+   ],
+   "psir": [
+    "Indian Government and Politics: elections, party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "President's role in minority/coalition governments",
+    "kind": "thematic",
+    "note": "Governor equivalent for states"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Speaker and partisan politics under anti-defection",
+    "kind": "thematic",
+    "note": "Post-election defections"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Anti-defection law statements",
+    "kind": "thematic",
+    "note": "Tenth Schedule"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Position of the Governor in the federal polity; assent to bills",
+    "kind": "thematic",
+    "note": "Governor role relevant to government formation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Majority in a 234-member house is 118; in 140 it is 71; in 126 it is 64; in 30 it is 16.",
+    "Elections are conducted by the Election Commission under Article 324.",
+    "Puducherry is a Union territory with a legislature under the Government of Union Territories Act 1963."
+   ],
+   "traps": [
+    "Term of an Assembly is five years under Article 172 unless dissolved earlier.",
+    "Governor invites a leader likely to command a majority, not necessarily the single largest party."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "BJP's expansion in eastern India and regional-party space.",
+    "Hung assembly and Governor's discretion; floor test as the remedy.",
+    "Voter-roll revision and trust in ECI."
+   ],
+   "way": [
+    "Use time-bound floor tests and the Sarkaria guidelines for Governors.",
+    "Strengthen electoral roll transparency through audits."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the Constitution, State Assembly election conduct vests in",
+    "opts": [
+     "The Governor",
+     "The Election Commission of India",
+     "The Speaker",
+     "The Finance Commission"
+    ],
+    "ans": "B",
+    "exp": "Article 324."
+   },
+   {
+    "q": "Majority in the 234-member Tamil Nadu Assembly requires at least",
+    "opts": [
+     "116",
+     "117",
+     "118",
+     "120"
+    ],
+    "ans": "C",
+    "exp": "More than half of 234 is 118."
+   }
+  ],
+  "angles": [
+   "What the 2026 mandate says about federal and regional politics.",
+   "Governor's role after hung verdicts."
+  ],
+  "examples": [
+   "Karnataka 2018 floor test sequence.",
+   "Kerala's alternation pattern (UDF-LDF) restored in 2026."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "2026 assembly results (media tally)",
+    "body": "Results declared 4 May 2026. Media tallies (NewsX and others) agree on the broad outcome; Kerala and Puducherry figures differ across outlets, so verify exact seats on ECI.",
+    "src": "https://www.newsx.com/elections/assembly-election-final-results-of-tamil-nadu-west-bengal-kerala-assam-puducherry-check-party-wise-seat-tally-across-states-212005/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Assembly Elections 2026 results (Newsgram)",
+    "u": "https://www.newsgram.com/assembly-elections-2026/2026/05/03/assembly-elections-2026-west-bengal-tamil-nadu-assam-keralam-puducherry-results-live-updates"
+   },
+   {
+    "t": "Newsonair: Suvendu Adhikari takes oath",
+    "u": "https://newsonair.gov.in/suvendu-adhikari-takes-oath-as-first-bjp-cm-of-west-bengal/"
+   },
+   {
+    "t": "Newsonair: Satheesan sworn in as CM of Keralam",
+    "u": "https://www.newsonair.gov.in/congress-leader-vd-satheesan-sworn-in-as-chief-minister-of-keralam/"
+   },
+   {
+    "t": "Newsonair: Rangasamy sworn in",
+    "u": "https://newsonair.gov.in/n-rangasamy-sworn-in-as-puducherry-chief-minister-for-record-fifth-term/"
+   }
+  ]
+ },
+ {
+  "id": "0507-op-sindoor-2025",
+  "date": "2025-05-07",
+  "year": 2025,
+  "title": "Operation Sindoor and the 10 May 2025 ceasefire; first anniversary",
+  "cat": "Security",
+  "age": 1,
+  "label": "1st anniversary (7 May 2026)",
+  "bg": "After the Pahalgam attack of 22 April 2025, India struck nine militant sites in Pakistan and PoK on 7 May 2025. Both sides exchanged fire for days before a ceasefire understanding on 10 May. The first anniversary was marked on 7 May 2026 with tri-service tributes.",
+  "facts": [
+   "Pahalgam terror attack was on 22 April 2025; India put the Indus Waters Treaty in abeyance on 23 April 2025.",
+   "Operation Sindoor began on 7 May 2025 with strikes on nine sites.",
+   "A ceasefire between the two armies came on 10 May 2025; Pakistan marks 10 May as Youm-e-Marka-e-Haq. (Pakistan's Youm-e-Marka-e-Haq label: from memory.)",
+   "On the 7 May 2026 anniversary Rajnath Singh released a documentary at South Western Command, Jaipur, and PM Modi and ministers saluted the forces; a joint commanders' conference followed in Jaipur.",
+   "The stated doctrine: terror attack treated as act of war and no distinction between terrorists and sponsors (as reported by Indian media)."
+  ],
+  "present": "One year on, the doctrine of calibrated retaliation, the abeyance of the Indus Waters Treaty and third-party mediation claims continue to shape India-Pakistan ties and PSIR strategy answers.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Internal security and cross-border terrorism",
+    "India-Pakistan relations",
+    "Indus Waters Treaty"
+   ],
+   "psir": [
+    "India's foreign policy: Pakistan; nuclear deterrence"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Aggressive hyper-realist posture after Pahalgam",
+    "kind": "direct",
+    "note": "Directly tests post-Pahalgam doctrine"
+   },
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "Hot pursuit and surgical strikes: strategic impact",
+    "kind": "thematic",
+    "note": "Earlier cross-border strike debate"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Terrorism manifestations in India and countermeasures",
+    "kind": "thematic",
+    "note": "Contemporary examples"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Operation Sindoor: 7 May 2025.",
+    "Indus Waters Treaty signed 1960 with World Bank as a party.",
+    "DGMO hotline is the channel for ceasefire understandings."
+   ],
+   "traps": [
+    "Surgical strikes 2016 (Uri) and Balakot air strike 2019 are different events from Operation Sindoor.",
+    "Ceasefire of 10 May 2025 was between the two militaries, not a treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Doctrinal change: deterrence by punishment under nuclear shadow.",
+    "Diplomacy: global reach-out missions and third-party mediation claims.",
+    "Economic coercion: IWT abeyance and trade curbs."
+   ],
+   "way": [
+    "Pair force with diplomacy at FATF and UN 1267 listing.",
+    "Build air-defence and counter-drone capacity (self-reliance)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Sindoor was launched in response to",
+    "opts": [
+     "Uri attack",
+     "Pulwama attack",
+     "Pahalgam attack",
+     "Mumbai attack"
+    ],
+    "ans": "C",
+    "exp": "Pahalgam attack of 22 April 2025."
+   },
+   {
+    "q": "India put which treaty in abeyance on 23 April 2025?",
+    "opts": [
+     "Simla Agreement",
+     "Indus Waters Treaty",
+     "Tashkent Declaration",
+     "Lahore Declaration"
+    ],
+    "ans": "B",
+    "exp": "IWT of 1960."
+   }
+  ],
+  "angles": [
+   "Operation Sindoor: a new normal in India's counter-terror doctrine?",
+   "Water as an instrument of statecraft: IWT abeyance."
+  ],
+  "examples": [
+   "Balakot 2019 versus Sindoor 2025 comparison.",
+   "Indus Waters Treaty and Court of Arbitration proceedings."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "India TV: Op Sindoor turns 1",
+    "u": "https://www.indiatvnews.com/news/india/op-sindoor-turns-1-rajnath-singh-armed-forces-reaffirm-indias-resolve-in-strong-message-to-pakistan-2026-05-07-1040198"
+   },
+   {
+    "t": "Siasat: one year of Operation Sindoor",
+    "u": "https://www.siasat.com/from-pahalgam-to-pakistans-heartland-india-marks-one-year-of-operation-sindoor-3466776/"
+   }
+  ]
+ },
+ {
+  "id": "0505-maratha-quota-verdict-2021",
+  "date": "2021-05-05",
+  "year": 2021,
+  "title": "Jaishri Patil v Chief Minister: Maratha quota struck down",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "A five-judge Constitution Bench on 5 May 2021 struck down the Maharashtra SEBC Act granting Marathas reservation beyond the 50 percent ceiling, declined to revisit Indra Sawhney, upheld the 102nd Amendment and held that it removed states' power to identify SEBCs. Parliament restored it through the 105th Amendment.",
+  "facts": [
+   "Maratha quota struck down for lack of exceptional circumstances to breach the 50 percent ceiling.",
+   "Bench unanimously refused to reopen Indra Sawhney (1992) and the 50 percent cap.",
+   "102nd Amendment (2018) gave the NCBC constitutional status and added Article 342A; it was upheld.",
+   "Majority 3:2 (Bhat, Gupta, Nageswara Rao JJ.) held that after Article 342A only the President/Parliament can identify SEBCs; Bhushan and Nazeer JJ. dissented on that point (confirmed via SC Observer and LiveLaw).",
+   "105th Amendment Act 2021 restored the states' power to identify SEBCs for their own lists."
+  ],
+  "present": "The ruling still frames demands from Maratha, Jat, Patidar and Kapu communities and the debate over lifting the 50 percent cap and a caste census (Census 2027).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Reservation jurisprudence",
+    "NCBC and Article 342A",
+    "Federalism in backward-class identification"
+   ],
+   "psir": [
+    "Indian Government and Politics: caste, reservations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "NCBC role after becoming a constitutional body",
+    "kind": "thematic",
+    "note": "102nd Amendment background"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "How empowered is NCBC; dominant communities demanding backwardness",
+    "kind": "direct",
+    "note": "Maratha-type demands"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "NCBC among constitutional/statutory bodies",
+    "kind": "thematic",
+    "note": "NCBC constitutional status via 102nd Amendment (POL-U8-003)"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Indra Sawhney (1992) set the 50 percent ceiling and the creamy layer for OBCs.",
+    "Article 342A empowers the President to specify SEBCs.",
+    "103rd Amendment (2019) added EWS reservation; upheld by the Supreme Court on 7 November 2022 (3:2)."
+   ],
+   "traps": [
+    "102nd Amendment concerns NCBC; the 103rd concerns EWS; the 105th restored state power.",
+    "The 50 percent cap is judge-made, not in the Constitution's text."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federal balance between Centre and states in OBC lists.",
+    "Merit, social justice and a quantifiable data requirement (Gaikwad Commission).",
+    "Political economy of dominant-caste claims."
+   ],
+   "way": [
+    "Collect caste data through the Census to base policy on evidence.",
+    "Judicial and legislative clarity on the 50 percent cap."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Maratha reservation was struck down mainly because",
+    "opts": [
+     "It violated Article 15(4)",
+     "No exceptional circumstance justified exceeding 50 percent",
+     "The state lacked legislative competence",
+     "The NCBC rejected it"
+    ],
+    "ans": "B",
+    "exp": "Court found no extraordinary situation under Indra Sawhney."
+   },
+   {
+    "q": "Which amendment restored state power to identify SEBCs?",
+    "opts": [
+     "102nd",
+     "103rd",
+     "104th",
+     "105th"
+    ],
+    "ans": "D",
+    "exp": "105th Amendment Act 2021."
+   }
+  ],
+  "angles": [
+   "Reservation beyond 50 percent: judicial limits and legislative will.",
+   "Federalism and OBC identification after the 105th Amendment."
+  ],
+  "examples": [
+   "EWS 10 percent quota taking reservation beyond 50 percent.",
+   "Tamil Nadu's 69 percent reservation protected via the Ninth Schedule."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Jaishri Laxmanrao Patil v Chief Minister, Maharashtra",
+    "body": "Supreme Court Constitution Bench, 5 May 2021: Maratha SEBC quota quashed; Indra Sawhney 50 percent cap retained; 102nd Amendment upheld; state-power holding led to the 105th Amendment.",
+    "src": "https://www.scobserver.in/reports/jaishri-laxmanrao-patil-v-chief-minister-of-maharashtra-maratha-reservations-judgment-matrix/"
+   }
+  ],
+  "src": [
+   {
+    "t": "SC Observer: judgment matrix",
+    "u": "https://www.scobserver.in/reports/jaishri-laxmanrao-patil-v-chief-minister-of-maharashtra-maratha-reservations-judgment-matrix/"
+   },
+   {
+    "t": "Indian Kanoon: judgment text",
+    "u": "https://indiankanoon.org/doc/16422437/"
+   }
+  ]
+ },
+ {
+  "id": "0510-tn-vijay-government-2026",
+  "date": "2026-05-10",
+  "year": 2026,
+  "title": "Vijay sworn in as Tamil Nadu CM: hung-assembly government formation",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Occurred this month",
+  "bg": "TVK won 108 of 234 seats, short of the 118 majority. Governor Rajendra Arlekar appointed C. Joseph Vijay chief minister-designate on 9 May 2026 on letters of support from 120 MLAs, and he was sworn in on 10 May, ending six decades of DMK-AIADMK dominance.",
+  "facts": [
+   "Governor appointed Vijay on 9 May 2026 after receiving support letters from 120 MLAs-elect (Congress, CPI, CPI(M), VCK, IUML reported).",
+   "Oath taken on 10 May 2026 at Chennai; nine ministers sworn in alongside him.",
+   "Governor directed a confidence vote on or before 13 May 2026; the result was not found in sources checked.",
+   "TVK is the first non-Dravidian party to lead the state government in about six decades.",
+   "Vijay is the third film star CM of Tamil Nadu after MGR and Jayalalithaa."
+  ],
+  "present": "A post-poll coalition formed on support letters revives the debate on Governor discretion in hung houses (Sarkaria, S.R. Bommai, Rameshwar Prasad, 2020 Shivraj Singh Chouhan) and the floor test as the only test of majority.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Governor discretion in hung assembly",
+    "Floor test and Bommai",
+    "Regional parties"
+   ],
+   "psir": [
+    "Indian Government and Politics: party system, federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Position of the Governor in the federal polity; assent to bills",
+    "kind": "thematic",
+    "note": "Governor powers"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR1",
+    "theme": "President's role in minority/coalition governments",
+    "kind": "thematic",
+    "note": "State parallel is the Governor"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Majority of 234 is 118.",
+    "Governor appoints the CM under Article 164(1); ministers hold office during the Governor's pleasure.",
+    "Council of Ministers is collectively responsible to the Assembly under Article 164(2)."
+   ],
+   "traps": [
+    "Floor test, not the Governor's satisfaction alone, decides majority (S.R. Bommai 1994).",
+    "Single largest party is not automatically invited; the Governor judges who can command a majority."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Governor's discretion and partisan perception.",
+    "Coalition stability and the Tenth Schedule.",
+    "End of Dravidian duopoly and regional-party competition."
+   ],
+   "way": [
+    "Follow Sarkaria and Punchhi guidance: pre-poll alliance first, then post-poll combinations with proof of support.",
+    "Time-bound floor tests."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under which Article is the Chief Minister of a State appointed?",
+    "opts": [
+     "Article 163",
+     "Article 164",
+     "Article 166",
+     "Article 172"
+    ],
+    "ans": "B",
+    "exp": "Article 164(1) provides that the Governor appoints the Chief Minister."
+   }
+  ],
+  "angles": [
+   "Is the Governor's discretion in hung assemblies compatible with federal democracy?"
+  ],
+  "examples": [
+   "S.R. Bommai v Union of India (1994).",
+   "Karnataka 2018 floor-test sequence."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Tamil Nadu 2026 tally",
+    "body": "TVK 108, DMK 59, AIADMK 47, Congress 5 of 234 per NewsX media tally; verify on ECI.",
+    "src": "https://www.newsx.com/elections/assembly-election-final-results-of-tamil-nadu-west-bengal-kerala-assam-puducherry-check-party-wise-seat-tally-across-states-212005/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Scroll: Vijay sworn in as Tamil Nadu CM",
+    "u": "https://scroll.in/latest/1092734/scroll_in"
+   },
+   {
+    "t": "Newsonair: Vijay to take oath",
+    "u": "https://newsonair.gov.in/tvk-founder-c-joseph-vijay-to-take-oath-as-tamil-nadu-chief-minister-today/"
+   }
+  ]
+ }
+]

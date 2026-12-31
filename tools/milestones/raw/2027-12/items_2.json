@@ -52,13 +52,6 @@
     "theme": "Earth Hour initiative of UNEP and UNESCO",
     "kind": "thematic",
     "note": "Statement-based UNEP test"
-   },
-   {
-    "y": 2010,
-    "paper": "Prelims",
-    "theme": "UNFCCC drawn at: Stockholm 1972 versus Rio 1992 options",
-    "kind": "thematic",
-    "note": "Stockholm-Rio confusion trap"
    }
   ],
   "pre": {
@@ -137,7 +130,7 @@
   "bg": "The UN Convention on the Law of the Sea was opened for signature on 10 December 1982 at Montego Bay, Jamaica, and entered into force on 16 November 1994. It sets territorial sea, EEZ, continental shelf and deep seabed regimes and underpins India's Indian Ocean and South China Sea positions.",
   "facts": [
    "UNCLOS opened for signature 10 December 1982, Montego Bay; in force 16 November 1994, twelve months after the 60th ratification.",
-   "UN lists about 170 parties (171 as of January 2026 per another count); counts vary by snapshot.",
+   "Parties: about 170 (169 states plus the EU per UN counts; one Wikipedia snapshot lists 172 including other entities); counts vary by date.",
    "Key zones: 12 nm territorial sea, 24 nm contiguous zone, 200 nm EEZ, continental shelf, and the Area beyond national jurisdiction.",
    "It created ITLOS (Hamburg) and the International Seabed Authority (Kingston, Jamaica).",
    "The 2016 South China Sea arbitral award under Annex VII and the 2014 India-Bangladesh maritime award rely on UNCLOS dispute settlement."
@@ -283,9 +276,9 @@
    "US Senate approved it on 27 May 1988; it entered into force 1 June 1988.",
    "It banned ground-launched missiles with ranges of 500-5,500 km and included on-site inspection.",
    "Trump announced withdrawal on 20 October 2018, citing Russian violations; the US withdrawal took effect on 2 August 2019.",
-   "Russia denied violation and treated the treaty as ended; the vacuum affected New START and the arms-control architecture."
+   "Russia suspended compliance on 2 February 2019 and announced on 4 August 2025 that it would no longer abide by the treaty."
   ],
-  "present": "With New START due to lapse in February 2026 and renewed missile deployments in Europe and Asia, INF's legacy frames arms-control debates; India is not a party but is affected by Chinese intermediate-range forces.",
+  "present": "New START was due to expire on 5 February 2026 (check what followed); renewed missile deployments in Europe and Asia frame arms-control debates; India is not a party but is affected by Chinese intermediate-range forces.",
   "link": {
    "papers": [
     "GS2",
@@ -407,7 +400,7 @@
   "bg": "The Babri Masjid at Ayodhya was demolished on 6 December 1992. The Centre appointed the one-man Liberhan Commission about ten days later; its report was submitted in 2009 and tabled on 24 November 2009. The title dispute was settled by the Supreme Court in 2019.",
   "facts": [
    "Babri Masjid demolished on 6 December 1992; riots followed across the country and four BJP state governments were dismissed under Article 356.",
-   "Liberhan Ayodhya Commission was set up in December 1992, ten days after the demolition, as a one-member inquiry.",
+   "Liberhan Ayodhya Commission was set up on 16 December 1992, ten days after the demolition, as a one-member inquiry.",
    "Report submitted on 30 June 2009 (some accounts say July); tabled with an Action Taken Memorandum in both Houses on 24 November 2009.",
    "Supreme Court's unanimous Ayodhya verdict of 9 November 2019 gave the disputed site to the deity and 5 acres elsewhere for a mosque.",
    "Places of Worship (Special Provisions) Act 1991 freezes the religious character of shrines as on 15 August 1947 (except Ayodhya); challenges are before the Supreme Court."
@@ -700,7 +693,7 @@
    "First commitment period 2008-2012; Doha Amendment (8 December 2012) set a second period to 2020.",
    "UNFCCC reports 192 parties to the Protocol; the USA never ratified."
   ],
-  "present": "Kyoto's CBDR logic persists in Paris Agreement debates; Article 6 carbon markets and CBAM relate to Kyoto-era mechanisms; the 30th anniversary arrives near COP32 talks.",
+  "present": "Kyoto's CBDR logic persists in Paris Agreement debates; Article 6 carbon markets and CBAM relate to Kyoto-era mechanisms; COP32 (Ethiopia) is scheduled for 2027, exact dates to be confirmed.",
   "link": {
    "papers": [
     "GS3",
@@ -834,8 +827,8 @@
   "facts": [
    "Opened for signature in Ottawa on 3 December 1997; entered into force on 1 March 1999.",
    "The International Campaign to Ban Landmines and Jody Williams received the 1997 Nobel Peace Prize.",
-   "Estonia, Latvia, Lithuania, Finland and Poland deposited withdrawal notices between 27 June and 20 August 2025; the Baltic exits took effect in December 2025.",
-   "Finland and Poland were due to follow in early 2026; Ukraine announced suspension, contested by states parties.",
+   "Estonia, Latvia and Lithuania notified withdrawal in June 2025 (effective 27 December 2025); Finland notified 10 July 2025 (effective 10 January 2026).",
+   "Poland's withdrawal took effect on 20 February 2026; Ukraine announced suspension in 2025, contested by states parties.",
    "India, the USA, Russia and China are not parties; India cites border security needs."
   ],
   "present": "Withdrawals are the first significant erosion of a humanitarian disarmament treaty and a theme for IR answers on norms versus security; the 30th anniversary will draw attention.",
@@ -927,7 +920,7 @@
    {
     "type": "report",
     "title": "The Future of the Ottawa Treaty",
-    "body": "Library of Parliament (Canada), 2025: five states parties initiated withdrawal and a sixth suspended participation.",
+    "body": "Library of Parliament (Canada), 2025: five European states parties initiated withdrawal and Ukraine announced suspension.",
     "src": "https://lop.parl.ca/en/researchpublications/202520e"
    }
   ],
@@ -952,10 +945,10 @@
   "label": "Silver",
   "bg": "The Constitution (Eighty-sixth Amendment) Act, 2002 inserted Article 21A making free and compulsory education a Fundamental Right for children aged six to fourteen, replaced Article 45 and added Article 51A(k). The RTE Act 2009 operationalised it from 1 April 2010.",
   "facts": [
-   "Act text is dated 12 December 2002; one government listing gives 13 December; verify with the Gazette before quoting a single date.",
+   "Presidential assent on 12 December 2002; Article 21A came into force on 1 April 2010 by notification (S.O. 427(E) of 16 February 2010), with the RTE Act.",
    "Article 21A: State shall provide free and compulsory education to children aged 6-14 as the State may by law determine.",
    "Article 45 was redirected to early childhood care and education for children below six; Article 51A(k) made it a parental duty.",
-   "RTE Act 2009 came into effect on 1 April 2010 and included 25 percent reservation in private schools.",
+   "RTE Act 2009 took effect on 1 April 2010 and included 25 percent reservation in private schools.",
    "Unni Krishnan (1993) read the right to education into Article 21 up to age 14."
   ],
   "present": "NEP 2020 extends the discussion to age 3-18; enrolment is high but learning outcomes (ASER), teacher vacancies and 25 percent quota compliance remain concerns.",
@@ -1059,7 +1052,6 @@
     "src": "https://education.gov.in/rte"
    }
   ],
-  "unverified": true,
   "src": [
    {
     "t": "RTE - Ministry of Education",

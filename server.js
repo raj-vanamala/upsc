@@ -1,7 +1,7 @@
 require("dotenv").config();
 const express = require("express");
 const mongoose = require("mongoose");
-const { Question, SyllabusProgress } = require("./models");
+const { Question, SyllabusProgress, Archive } = require("./models");
 const { computeSyllabus, PAPER_INFO } = require("./syllabus");
 const { analyse } = require("./analysis");
 
@@ -13,6 +13,21 @@ const wrap = fn => (req, res) => fn(req, res).catch(e => res.status(400).json({ 
 const PAPERS = Object.keys(PAPER_INFO);   // GS1-GS4, PSIR1, PSIR2
 
 app.get("/api/health", (req, res) => res.json({ db: ["disconnected", "connected", "connecting", "disconnecting"][mongoose.connection.readyState] }));
+
+// Archived items for the Milestones (ms), Judgments (jr), Reports (rp) and Down To Earth (dte) tabs
+const ARC_SCOPES = ["ms", "jr", "rp", "dte"];
+app.get("/api/archive/:scope", wrap(async (req, res) => {
+  if (!ARC_SCOPES.includes(req.params.scope)) throw new Error("Unknown scope");
+  res.json({ ids: (await Archive.find({ scope: req.params.scope }).select("id -_id").lean()).map(r => r.id) });
+}));
+app.put("/api/archive/:scope", wrap(async (req, res) => {
+  const { scope } = req.params, { id, archived } = req.body || {};
+  if (!ARC_SCOPES.includes(scope)) throw new Error("Unknown scope");
+  if (typeof id !== "string" || !id || id.length > 200) throw new Error("Bad id");
+  if (archived) await Archive.updateOne({ scope, id }, { $setOnInsert: { scope, id } }, { upsert: true });
+  else await Archive.deleteOne({ scope, id });
+  res.json({ ok: true });
+}));
 
 // ?paper=GS2&q=&block=&topic=&year=&marks=&words=&directive=&tag=&status=&bookmarked=1&sort=
 app.get("/api/questions", wrap(async (req, res) => {

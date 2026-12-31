@@ -1,0 +1,724 @@
+[
+ {
+  "id": "0528-ibc-2016",
+  "date": "2016-05-28",
+  "year": 2016,
+  "title": "Insolvency and Bankruptcy Code, 2016 enacted; IBC (Amendment) Act 2026 now in force",
+  "cat": "Economy",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "The IBC received Presidential assent on 28 May 2016 following the Bankruptcy Law Reform Committee report (2015). It created a time-bound, creditor-driven resolution process. In 2026 Parliament passed a major Amendment Act adding creditor-initiated and group/cross-border insolvency.",
+  "facts": [
+   "IBC 2016 consolidated earlier insolvency laws and created the IBBI, NCLT/NCLAT and insolvency professionals. (28 May 2016 assent date: from memory.)",
+   "Resolution timeline: 180 days plus 90 days, capped at 330 days after the 2019 amendment.",
+   "Section 29A bars wilful defaulters and related parties from bidding for a defaulting company.",
+   "IBC (Amendment) Bill 2026 passed Lok Sabha on 30 March and Rajya Sabha on 1 April 2026; assent on 6 April 2026 (Act 6 of 2026).",
+   "Commencement: S.O. 2625(E) dated 22 May 2026 brought most provisions of the Amendment Act (56 of 72 sections per one source) into force on 26 May 2026; cross-border and group insolvency parts were left out; withdrawal needs 90 percent Committee of Creditors approval. Check Gazette for the exact list."
+  ],
+  "present": "Ten years on, backlog, haircuts and delays remain the core critique; the 2026 Act, partly in force from 26 May 2026, adds creditor-initiated CIRP and later group and cross-border frameworks.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Banking reforms and NPAs",
+    "Insolvency framework",
+    "Ease of doing business"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Scheme for Sustainable Structuring of Stressed Assets (S4A)",
+    "kind": "thematic",
+    "note": "Stressed-asset resolution framework preceding and alongside IBC"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "IBC 2016: IBBI chair is regulator of insolvency professionals; adjudicating authority is NCLT.",
+    "Bankruptcy and insolvency is Entry 9 of the Concurrent List.",
+    "BLRC was chaired by T.K. Viswanathan."
+   ],
+   "traps": [
+    "IBC is not the same as the SARFAESI Act 2002; SARFAESI lets secured creditors enforce security without court.",
+    "DRT handles individuals/partnership under IBC and bank debt recovery; NCLT handles companies."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Creditor-in-control model versus debtor-in-possession.",
+    "Haircuts and delays beyond 330 days; NCLT capacity.",
+    "Cross-border and group insolvency for conglomerates."
+   ],
+   "way": [
+    "Strengthen NCLT benches and digitise processes.",
+    "Use pre-packaged and creditor-initiated routes for faster outcomes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Maximum time for CIRP under IBC after the 2019 amendment is",
+    "opts": [
+     "180 days",
+     "270 days",
+     "330 days",
+     "365 days"
+    ],
+    "ans": "C",
+    "exp": "330 days including litigation."
+   },
+   {
+    "q": "Which authority adjudicates corporate insolvency under IBC?",
+    "opts": [
+     "DRT",
+     "NCLT",
+     "SEBI",
+     "RBI"
+    ],
+    "ans": "B",
+    "exp": "NCLT for corporate persons."
+   }
+  ],
+  "angles": [
+   "Ten years of IBC: has it changed credit culture?",
+   "IBC Amendment 2026: creditor-initiated insolvency and cross-border insolvency."
+  ],
+  "examples": [
+   "Essar Steel (2019) on committee of creditors' commercial wisdom.",
+   "Swiss Ribbons (2019) upholding IBC validity."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "IBC (Amendment) Act 2026",
+    "body": "Passed LS 30 Mar and RS 1 Apr 2026, assent 6 Apr 2026; adds creditor-initiated CIRP, group and cross-border insolvency, 90 percent CoC rule for withdrawals; partial commencement 26 May 2026 reported.",
+    "src": "https://ibclaw.in/president-assents-to-insolvency-and-bankruptcy-code-amendment-act-2026/"
+   }
+  ],
+  "src": [
+   {
+    "t": "IBC Amendment Act 2026 assent",
+    "u": "https://ibclaw.in/president-assents-to-insolvency-and-bankruptcy-code-amendment-act-2026/"
+   },
+   {
+    "t": "AIR: Parliament passes IBC Bill 2026",
+    "u": "https://www.newsonair.gov.in/parliament-passes-insolvency-and-bankruptcy-code-bill-2026"
+   },
+   {
+    "t": "Taxmann: IBC Amendment Act 2026, what applies from 26 May 2026",
+    "u": "https://www.taxmann.com/post/blog/ibc-amendment-act-2026-key-changes"
+   }
+  ]
+ },
+ {
+  "id": "0523-chabahar-2016",
+  "date": "2016-05-23",
+  "year": 2016,
+  "title": "India-Iran-Afghanistan trilateral transit agreement and Chabahar; waiver lapse April 2026",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 23 May 2016 PM Modi in Tehran signed a contract for Chabahar port and a trilateral transit and transport agreement with Iran and Afghanistan, giving India a route to Afghanistan and Central Asia bypassing Pakistan. US sanctions policy now threatens the project.",
+  "facts": [
+   "Agreements signed 23 May 2016 during Modi's visit to Tehran with President Rouhani and Afghan President Ghani. (23 May 2016 signing: from memory.)",
+   "India Ports Global signed a 10-year contract for the Shahid Beheshti terminal in May 2024.",
+   "US revoked the 2018 sanctions exception effective 29 September 2025; a conditional extension followed to 26 April 2026.",
+   "The US waiver lapsed on 26 April 2026 with no renewal reported by end-April; MEA said India was discussing the issue with Iran and the US (Al Jazeera, Deccan Herald). RANE judges it unlikely to force India out but to constrain development.",
+   "The port anchors the International North-South Transport Corridor ties and the Zaranj-Delaram road to Afghanistan."
+  ],
+  "present": "US sanctions on Iran constrain India's Chabahar role after the 26 April 2026 waiver expiry, a test of strategic autonomy and connectivity policy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Iran relations",
+    "Connectivity: INSTC, Chabahar",
+    "Extra-territorial sanctions"
+   ],
+   "psir": [
+    "India's foreign policy: West Asia and Central Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear pact controversy and India's national interest",
+    "kind": "thematic",
+    "note": "Chabahar and oil dependence"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Challenges and limitations in India-Iran relations",
+    "kind": "direct",
+    "note": "Chabahar and sanctions"
+   },
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "India's relations with Central Asian Republics",
+    "kind": "thematic",
+    "note": "Chabahar as connectivity route"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Importance of developing Chabahar Port by India",
+    "kind": "direct",
+    "note": "Exact topic asked (PYQ-2017-Q084)"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chabahar lies in Sistan-Baluchestan on the Gulf of Oman.",
+    "INSTC links India, Iran, Azerbaijan, Russia and Europe.",
+    "Gwadar in Pakistan is about 170 km east of Chabahar."
+   ],
+   "traps": [
+    "Chabahar is in Iran on the Gulf of Oman, not the Persian Gulf proper.",
+    "India built the Zaranj-Delaram highway in Afghanistan in 2009, separate from the 2016 agreements."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic autonomy versus secondary sanctions risk.",
+    "Counter to China's BRI and Gwadar.",
+    "Afghanistan access after Taliban return."
+   ],
+   "way": [
+    "Seek a phased, legally safe structure through partners.",
+    "Diversify via INSTC, Armenia/Azerbaijan, and Central Asia partners."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Chabahar port lies in which Iranian province?",
+    "opts": [
+     "Hormozgan",
+     "Sistan-Baluchestan",
+     "Khuzestan",
+     "Fars"
+    ],
+    "ans": "B",
+    "exp": "Sistan-Baluchestan on the Gulf of Oman."
+   },
+   {
+    "q": "The 2016 Chabahar agreements were signed among India, Iran and",
+    "opts": [
+     "Pakistan",
+     "Afghanistan",
+     "Uzbekistan",
+     "Russia"
+    ],
+    "ans": "B",
+    "exp": "Trilateral with Afghanistan."
+   }
+  ],
+  "angles": [
+   "Chabahar: strategic asset or sanctions casualty?",
+   "Connectivity diplomacy and secondary sanctions."
+  ],
+  "examples": [
+   "Wheat aid to Afghanistan routed through Chabahar in 2021-23.",
+   "Gwadar versus Chabahar competition narrative."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "US conditional waiver for Chabahar",
+    "body": "US Treasury conditional waiver issued 28 Oct 2025 valid to 26 Apr 2026; reported lapsed; India's response reported by press, not confirmed officially.",
+    "src": "https://www.drishtiias.com/daily-updates/daily-news-analysis/us-waiver-ends-on-chabahar-port"
+   }
+  ],
+  "src": [
+   {
+    "t": "Drishti IAS: US waiver ends on Chabahar",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/us-waiver-ends-on-chabahar-port"
+   },
+   {
+    "t": "Al Jazeera: Is India's Chabahar dream dead",
+    "u": "https://www.aljazeera.com/features/2026/4/29/is-indias-chabahar-dream-in-iran-dead"
+   },
+   {
+    "t": "Deccan Herald: India discussing Chabahar with Iran and US as waiver expires",
+    "u": "https://www.deccanherald.com/india/discussing-chabahar-port-issue-actively-with-iran-and-america-says-india-as-sanctions-waiver-expires-newsalert-3982956"
+   }
+  ]
+ },
+ {
+  "id": "0501-ujjwala-2016",
+  "date": "2016-05-01",
+  "year": 2016,
+  "title": "Pradhan Mantri Ujjwala Yojana launched at Ballia",
+  "cat": "Society",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "PMUY was launched on 1 May 2016 at Ballia, Uttar Pradesh, to give LPG connections to women of poor households and replace biomass cooking fuel. It is run by the Ministry of Petroleum and Natural Gas through oil marketing companies.",
+  "facts": [
+   "Launched 1 May 2016; initial target 5 crore BPL connections, later raised to 8 crore and met.",
+   "Ujjwala 2.0 (2021) targeted additional connections for migrants and others.",
+   "Connections: about 10.56 crore as of 1 March 2026 and over 10.5 crore by late April 2026 (Onmanorama, Drishti); ministry statements to Parliament gave 10.33 crore earlier.",
+   "Targeted subsidy of Rs 300 per 14.2 kg cylinder; Cabinet approved Rs 12,000 crore for FY 2025-26.",
+   "Refill cap: 9 per year for 2025-26 (Cabinet, Rs 12,000 crore); Newslaundry (30 June 2026) reports it was cut to 4 per year in June 2026 with the Rs 300 subsidy unchanged."
+  ],
+  "present": "Ten years on, the focus is sustained refills and affordability; the reported June 2026 cut in subsidised refills and LPG import dependence are the live critiques.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Welfare schemes for women",
+    "Energy access and clean cooking",
+    "Household air pollution"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "PMUY: Ministry of Petroleum and Natural Gas; launched at Ballia.",
+    "PAHAL (DBTL) 2014-15 pioneered LPG subsidy direct transfer.",
+    "Give It Up campaign (2015) invited well-off consumers to surrender subsidy."
+   ],
+   "traps": [
+    "PMUY is not under the Ministry of Rural Development.",
+    "Connection in the woman's name does not mean free refills; free first refill and stove were part of Ujjwala at first."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Health: indoor air pollution and women's welfare.",
+    "Gender: drudgery reduction and women's time.",
+    "Sustainability: refill rates, price shocks, import dependence."
+   ],
+   "way": [
+    "Target refill subsidy and link to biogas/PNG where feasible.",
+    "Track usage per capita through DBT data."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "PMUY was launched from",
+    "opts": [
+     "Ballia",
+     "Varanasi",
+     "Jhansi",
+     "Mahoba"
+    ],
+    "ans": "A",
+    "exp": "1 May 2016 at Ballia, UP."
+   },
+   {
+    "q": "PMUY is implemented by",
+    "opts": [
+     "Ministry of Rural Development",
+     "Ministry of Petroleum and Natural Gas",
+     "Ministry of Women and Child Development",
+     "NITI Aayog"
+    ],
+    "ans": "B",
+    "exp": "MoPNG via OMCs."
+   }
+  ],
+  "angles": [
+   "From access to sustained use: assessing Ujjwala after ten years.",
+   "Clean cooking and gender: Ujjwala versus biomass dependence."
+  ],
+  "examples": [
+   "PM Modi visited the home of the 10 crore beneficiary on 30 December 2023.",
+   "Subsidy raised to Rs 300 per cylinder in October 2023."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "PMUY targeted subsidy 2025-26",
+    "body": "Cabinet approved Rs 12,000 crore for FY 2025-26; Rs 300 per 14.2 kg cylinder; refill cap sources differ (9 vs 12).",
+    "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154117&reg=48&lang=2"
+   }
+  ],
+  "src": [
+   {
+    "t": "PIB: Cabinet approves Ujjwala subsidy FY26",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154117&reg=48&lang=2"
+   },
+   {
+    "t": "Tribune: connections at 10.33 crore",
+    "u": "https://www.tribuneindia.com/news/business/pm-ujjwala-yojana-connections-stand-at-10-33-crore-minister-hardeep-puri"
+   },
+   {
+    "t": "Newslaundry: Ujjwala refills cut (June 2026)",
+    "u": "https://www.newslaundry.com/2026/06/30/as-bjp-govt-ads-celebrate-ujjwala-beneficiaries-count-costlier-cylinders"
+   }
+  ]
+ },
+ {
+  "id": "0517-cyclone-tauktae-2021",
+  "date": "2021-05-17",
+  "year": 2021,
+  "title": "Cyclone Tauktae makes landfall in Gujarat",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Extremely severe cyclonic storm Tauktae formed in the Arabian Sea and crossed the Gujarat coast near Diu on 17 May 2021, a year when Arabian Sea cyclones intensified. It followed by Cyclone Yaas (Odisha, 26 May 2021) during the Covid second wave.",
+  "facts": [
+   "Tauktae made landfall on the Gujarat coast near Una (Gir Somnath) on the night of 17 May 2021 as an extremely severe cyclonic storm (IMD: landfall between 2000 and 2300 IST).",
+   "Name Tauktae (gecko) was given by Myanmar under the WMO/ESCAP panel naming list. (Naming by Myanmar: from memory.)",
+   "Barge P305 (ONGC) sank off Mumbai on 18 May 2021; 261 to 274 people were aboard (sources vary) and many died.",
+   "Cyclone Yaas followed, making landfall in Odisha on 26 May 2021. (Yaas landfall date: from memory.)",
+   "IMD uses colour-coded warnings and NDMA/NDRF coordinate preparedness; Arabian Sea warming increases cyclone intensity."
+  ],
+  "present": "Five years on, rising sea surface temperature makes Arabian Sea cyclones more frequent and intense, shaping coastal resilience and disaster-risk policy.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3"
+   ],
+   "micro": [
+    "Tropical cyclones: formation and climate change",
+    "Disaster management framework"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS1",
+    "theme": "Colour-coded weather warnings for cyclone-prone areas",
+    "kind": "thematic",
+    "note": "IMD warnings"
+   },
+   {
+    "y": 2024,
+    "paper": "GS1",
+    "theme": "Sea surface temperature rise and tropical cyclones",
+    "kind": "thematic",
+    "note": "Arabian Sea intensification"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Fujiwhara effect on cyclones",
+    "kind": "thematic",
+    "note": "Cyclone dynamics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "IMD names cyclones in the North Indian Ocean from a WMO panel list.",
+    "NDMA is the apex body under the Disaster Management Act 2005.",
+    "Cyclone categories from IMD range from depression to super cyclonic storm."
+   ],
+   "traps": [
+    "Tauktae hit Gujarat in the Arabian Sea; Yaas hit Odisha in the Bay of Bengal.",
+    "Names are assigned by member countries, not chosen by India alone."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Climate change and cyclone intensity in the Arabian Sea.",
+    "Early warning success versus coastal vulnerability.",
+    "Offshore safety (barge P305 lessons)."
+   ],
+   "way": [
+    "Invest in coastal shelters and mangrove shelter belts.",
+    "Strengthen offshore-asset safety standards for cyclones."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Cyclone Tauktae made landfall in which state?",
+    "opts": [
+     "Odisha",
+     "Gujarat",
+     "Tamil Nadu",
+     "West Bengal"
+    ],
+    "ans": "B",
+    "exp": "Near Diu, Gujarat."
+   },
+   {
+    "q": "Nodal body for disaster management in India is",
+    "opts": [
+     "IMD",
+     "NDMA",
+     "NITI Aayog",
+     "ISRO"
+    ],
+    "ans": "B",
+    "exp": "NDMA under DM Act 2005."
+   }
+  ],
+  "angles": [
+   "Arabian Sea cyclones and climate change.",
+   "Early warning as a success of Indian disaster governance."
+  ],
+  "examples": [
+   "Zero or low casualties through evacuation in Odisha cyclones as a model.",
+   "Mumbai offshore barge P305 incident."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Cyclone Tauktae (overview)",
+    "u": "https://en.wikipedia.org/wiki/Cyclone_Tauktae"
+   }
+  ]
+ },
+ {
+  "id": "0502-bin-laden-2011",
+  "date": "2011-05-02",
+  "year": 2011,
+  "title": "Osama bin Laden killed at Abbottabad",
+  "cat": "Security",
+  "age": 15,
+  "label": "15th anniversary",
+  "unverified": true,
+  "bg": "US Navy SEALs killed Al Qaeda chief Osama bin Laden in a compound in Abbottabad, Pakistan, on the night of 1-2 May 2011 (Operation Neptune Spear). His hiding near Pakistan's military academy raised questions on state sponsorship of terror.",
+  "facts": [
+   "Operation Neptune Spear occurred on 1-2 May 2011 (local time 2 May), ordered by President Obama. (From memory, not web-checked this pass.)",
+   "Bin Laden masterminded the 9/11 attacks of 2001 that began the US-led war in Afghanistan.",
+   "The raid was carried out without notifying Pakistan, straining US-Pakistan ties.",
+   "UNSC Resolution 1267 sanctions regime lists Al Qaeda and Taliban-linked individuals.",
+   "India cited the episode in arguing Pakistan shelters terrorists, a theme later used for FATF and UN listing efforts."
+  ],
+  "present": "Fifteen years on, terrorism has moved to affiliates and lone-wolf models; the episode remains a reference in India's case against state-sponsored cross-border terror.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Global terrorism",
+    "India-Pakistan relations",
+    "UN counter-terrorism architecture"
+   ],
+   "psir": [
+    "Contemporary world: terrorism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "UNSC Counter Terrorism Committee effectiveness",
+    "kind": "thematic",
+    "note": "UN CT framework"
+   },
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "Terrorism as a competitive industry",
+    "kind": "thematic",
+    "note": "Terror groups' evolution"
+   },
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Cyber warfare versus Al Qaeda threat",
+    "kind": "thematic",
+    "note": "Names Al Qaeda as benchmark threat"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Operation Neptune Spear: 2 May 2011 at Abbottabad.",
+    "9/11 attacks: 11 September 2001.",
+    "FATF placed Pakistan on the grey list in 2018; removed in 2022."
+   ],
+   "traps": [
+    "Abbottabad is in Khyber Pakhtunkhwa, not Punjab.",
+    "UNSC 1267 is the ISIL (Da'esh) and Al-Qaida sanctions regime."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "State sponsorship and sanctuaries.",
+    "Sovereignty versus unilateral action.",
+    "Effectiveness of global counter-terror regime."
+   ],
+   "way": [
+    "Build intelligence-sharing and UN listing coalitions.",
+    "Pair sanctions (FATF) with diplomatic pressure."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Osama bin Laden was killed in",
+    "opts": [
+     "Kabul",
+     "Abbottabad",
+     "Peshawar",
+     "Quetta"
+    ],
+    "ans": "B",
+    "exp": "Abbottabad, Pakistan."
+   },
+   {
+    "q": "The sanctions regime on Al Qaeda and ISIL is under UNSC Resolution",
+    "opts": [
+     "1267",
+     "1373",
+     "1540",
+     "1325"
+    ],
+    "ans": "A",
+    "exp": "Resolution 1267."
+   }
+  ],
+  "angles": [
+   "Safe havens and sovereignty: lessons from Abbottabad.",
+   "Global terror architecture 25 years after 9/11."
+  ],
+  "examples": [
+   "India's push for the Comprehensive Convention on International Terrorism.",
+   "Hafiz Saeed and Masood Azhar listing history."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Operation Neptune Spear",
+    "u": "https://en.wikipedia.org/wiki/Operation_Neptune_Spear"
+   }
+  ]
+ },
+ {
+  "id": "0518-nepal-monarchy-curbed-2006",
+  "date": "2006-05-18",
+  "year": 2006,
+  "title": "Nepal House of Representatives strips King's powers; secular state declared",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "After Jana Andolan II (April 2006) the restored Nepali House of Representatives on 18 May 2006 declared itself sovereign, curtailed King Gyanendra's powers, brought the army under parliament and declared Nepal secular. This led to the Comprehensive Peace Agreement and the republic.",
+  "facts": [
+   "The House of Representatives proclamation of 18 May 2006 declared the House sovereign, curtailed the king's discretionary powers, brought the army under parliament and renamed HMG as the Government of Nepal.",
+   "Nepal was declared a secular state in the same proclamation.",
+   "Comprehensive Peace Agreement was signed on 21 November 2006 ending the Maoist insurgency.",
+   "The Constituent Assembly declared Nepal a federal democratic republic on 28 May 2008.",
+   "Constitution of Nepal was promulgated on 20 September 2015 (from memory); Gen Z protests in September 2025 toppled the Oli government (from memory)."
+  ],
+  "present": "Nepal's 5 March 2026 election gave the Rastriya Swatantra Party 182 of 275 seats (results announced 12 March); Balendra Shah became PM on 27 March 2026 (single source, CRS), resetting India-Nepal ties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India's neighbours: Nepal",
+    "Transition to democracy"
+   ],
+   "psir": [
+    "India's foreign policy: neighbourhood; Comparative: transitions"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Indo-Nepal relations after Nepal's new map",
+    "kind": "thematic",
+    "note": "Bilateral irritants"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India's role in trilateral economic engagement involving Nepal",
+    "kind": "thematic",
+    "note": "Neighbourhood economics"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Madhesi community in news (Nepal)",
+    "kind": "thematic",
+    "note": "Madhesi grievances over the 2015 constitution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nepal's Constitution came into force on 20 September 2015.",
+    "Madhesi agitation and the 2015 border blockade strained India-Nepal ties.",
+    "Kalapani, Lipulekh and Limpiyadhura are the territorial dispute in the Mahakali sector."
+   ],
+   "traps": [
+    "Nepal became a republic in 2008 (CA vote 28 May), not in 2006.",
+    "The 1950 Treaty of Peace and Friendship is the India-Nepal treaty; the Mahakali Treaty (1996) is on water."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Monarchy to republic: Maoist integration and federal design.",
+    "India's role: 12-point agreement (Delhi, 2005) and later mistrust.",
+    "China's growing role."
+   ],
+   "way": [
+    "Engage new government through development and connectivity.",
+    "Resolve boundary issue through the bilateral boundary mechanism."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Nepal was declared a federal democratic republic in",
+    "opts": [
+     "2006",
+     "2008",
+     "2010",
+     "2015"
+    ],
+    "ans": "B",
+    "exp": "28 May 2008 by the Constituent Assembly."
+   },
+   {
+    "q": "The Comprehensive Peace Agreement in Nepal was signed in",
+    "opts": [
+     "2005",
+     "2006",
+     "2008",
+     "2015"
+    ],
+    "ans": "B",
+    "exp": "21 November 2006."
+   }
+  ],
+  "angles": [
+   "Nepal after the Gen Z uprising: implications for India.",
+   "From monarchy to republic: lessons in peaceful transition."
+  ],
+  "examples": [
+   "Delhi 12-point understanding of November 2005.",
+   "Pancheshwar project and Mahakali Treaty."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Nepal 2026 election",
+    "body": "Held 5 March 2026; RSP won 182 of 275; Balendra Shah sworn in as PM on 27 March 2026; results announced 12 March.",
+    "src": "https://commonslibrary.parliament.uk/research-briefings/cbp-10622/"
+   }
+  ],
+  "src": [
+   {
+    "t": "House of Commons Library: Nepal 2026 election",
+    "u": "https://commonslibrary.parliament.uk/research-briefings/cbp-10622/"
+   },
+   {
+    "t": "AIR: Balendra Shah sworn in",
+    "u": "https://www.newsonair.gov.in/balendra-shah-sworn-in-as-nepals-youngest-democratically-elected-prime-minister"
+   },
+   {
+    "t": "Proclamation of the House of Representatives, 18 May 2006",
+    "u": "https://www.peaceagreements.org/agreements/1769"
+   }
+  ]
+ }
+]

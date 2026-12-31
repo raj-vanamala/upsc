@@ -1,0 +1,904 @@
+[
+ {
+  "id": "0510-karnataka-2023",
+  "date": "2023-05-10",
+  "year": 2023,
+  "title": "Karnataka Assembly election 2023 and the 2028 poll due",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Karnataka voted on 10 May 2023 and results came on 13 May: Congress 135, BJP 66, JD(S) 19 of 224 seats. The Assembly term ends around May 2028, so the next election is due then (scheduled, not announced).",
+  "facts": [
+   "Polling 10 May 2023; counting 13 May 2023 (ECI).",
+   "Seats: Congress 135, BJP 66, JD(S) 19, independents 2, KRPP 1 (ECI trends).",
+   "Turnout: 73.19 percent per the Chief Electoral Officer, Karnataka (reported as a record); Wikipedia gives 73.84 percent. Sources differ.",
+   "Siddaramaiah became Chief Minister in May 2023 (from memory); later leadership changes not checked.",
+   "Next election is due around May 2028; the exact date depends on the Assembly's term and an ECI announcement, neither confirmed. Any postponement or alignment with national polls is speculation."
+  ],
+  "present": "The 2028 election and any simultaneous-election proposal tie to ECI scheduling under Article 172 and the One Nation One Election debate.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Elections",
+    "Electoral reforms"
+   ],
+   "psir": [
+    "Indian Govt: elections and party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "Simultaneous elections to Lok Sabha and state assemblies",
+    "kind": "thematic",
+    "note": "Election-cycle alignment"
+   },
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "ECI and evolution of the Model Code of Conduct",
+    "kind": "thematic",
+    "note": "Election conduct"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Anti-defection law and government formation",
+    "kind": "thematic",
+    "note": "Stability of governments"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Karnataka 2023: results 13 May; Congress 135.",
+    "Assembly term: five years.",
+    "Next poll due: around May 2028 (scheduled; ECI announces dates)."
+   ],
+   "traps": [
+    "Term is five years from first sitting; early dissolution is possible.",
+    "Election dates are announced by the ECI, not the Governor."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Voter turnout and welfare guarantees.",
+    "Anti-incumbency.",
+    "Simultaneous elections vs federal autonomy."
+   ],
+   "way": [
+    "Preserve ECI independence in scheduling.",
+    "Debate synchronisation with safeguards."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Karnataka 2023 assembly election results were declared on:",
+    "opts": [
+     "13 May 2023",
+     "10 May 2023",
+     "20 May 2023",
+     "1 June 2023"
+    ],
+    "ans": "A",
+    "exp": "Polling 10 May, counting 13 May."
+   },
+   {
+    "q": "Maximum term of a state assembly (unless dissolved):",
+    "opts": [
+     "5 years",
+     "6 years",
+     "4 years",
+     "Until the Governor decides"
+    ],
+    "ans": "A",
+    "exp": "Article 172."
+   }
+  ],
+  "angles": [
+   "ONOE and state elections: federal concerns (GS2)."
+  ],
+  "examples": [
+   "Record Karnataka turnout of about 73 percent in 2023 (73.19 percent per CEO Karnataka)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 2023 Karnataka election",
+    "u": "https://en.wikipedia.org/wiki/2023_Karnataka_Legislative_Assembly_election"
+   },
+   {
+    "t": "Wikipedia: Next Karnataka election",
+    "u": "https://en.wikipedia.org/wiki/Next_Karnataka_Legislative_Assembly_election"
+   },
+   {
+    "t": "Deccan Herald: record 73.19% turnout",
+    "u": "https://www.deccanherald.com/election/karnataka/karnataka-witnesses-record-7319-voter-turnout-in-assembly-elections-says-ec-sharing-final-count-1217857.html"
+   }
+  ]
+ },
+ {
+  "id": "0515-afghan-withdrawal-1988",
+  "date": "1988-05-15",
+  "year": 1988,
+  "title": "Soviet troop withdrawal from Afghanistan begins",
+  "cat": "IR",
+  "age": 40,
+  "label": "40th anniversary (Ruby)",
+  "bg": "Under the Geneva Accords signed on 14 April 1988, Soviet forces began leaving Afghanistan on 15 May 1988, with completion due by 15 February 1989. The mujahideen were not parties, so civil war continued.",
+  "facts": [
+   "Geneva Accords signed 14 April 1988 by Afghanistan and Pakistan, with USSR and USA as guarantors.",
+   "Soviet withdrawal began 15 May 1988 and was to end by 15 February 1989.",
+   "The Accords had four instruments: Pakistan-Afghanistan agreement on non-interference, US-USSR guarantee declaration, refugee return agreement, and an interrelationships agreement witnessed by USSR and US.",
+   "The mujahideen rejected the terms; the US continued arming them.",
+   "Taliban returned to power in August 2021."
+  ],
+  "present": "Taliban returned in August 2021. India upgraded its Kabul technical mission to an embassy during Foreign Minister Muttaqi's 9 October 2025 visit, without formally recognising the Taliban government (Wikipedia). Chabahar's future is uncertain (see JCPOA item).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Afghanistan",
+    "Great-power withdrawal"
+   ],
+   "psir": [
+    "IR: Cold War end",
+    "India's Foreign Policy: neighbourhood"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "ISAF withdrawal and regional security implications",
+    "kind": "thematic",
+    "note": "Withdrawal consequences"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Impacts of Soviet disintegration on developing nations",
+    "kind": "thematic",
+    "note": "Cold War end"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Taliban takeover and India's interests",
+    "kind": "thematic",
+    "note": "Afghanistan after withdrawal"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "India's steps to regain foothold in Afghanistan",
+    "kind": "thematic",
+    "note": "Engagement"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "India's capacity building in Afghanistan",
+    "kind": "thematic",
+    "note": "Development role"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Withdrawal started: 15 May 1988.",
+    "Geneva Accords: 14 April 1988.",
+    "Guarantors: USSR and USA."
+   ],
+   "traps": [
+    "Geneva Accords (1988) differ from Doha agreement (2020).",
+    "Mujahideen were not signatories."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War proxy conflict.",
+    "Pakistan's role and refugees.",
+    "India's strategy: Najibullah era to Taliban."
+   ],
+   "way": [
+    "Regional consultation with Central Asia, Iran and Russia.",
+    "Humanitarian and development assistance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 1988 Geneva Accords guarantors were:",
+    "opts": [
+     "USSR and USA",
+     "China and USA",
+     "UK and USSR",
+     "UN only"
+    ],
+    "ans": "A",
+    "exp": "USSR and USA."
+   },
+   {
+    "q": "Soviet withdrawal was due to be completed by:",
+    "opts": [
+     "15 Feb 1989",
+     "15 May 1988",
+     "1991",
+     "1979"
+    ],
+    "ans": "A",
+    "exp": "15 February 1989."
+   }
+  ],
+  "angles": [
+   "Great-power withdrawals and regional order: Afghanistan 1988 and 2021 (PSIR2)."
+  ],
+  "examples": [
+   "Doha Agreement 2020."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Geneva Accords 1988",
+    "u": "https://en.wikipedia.org/wiki/Geneva_Accords_(1988)"
+   }
+  ]
+ },
+ {
+  "id": "0509-black-thunder-1988",
+  "date": "1988-05-09",
+  "year": 1988,
+  "title": "Operation Black Thunder II at the Golden Temple",
+  "cat": "Security",
+  "age": 40,
+  "label": "40th anniversary (Ruby)",
+  "bg": "Black Thunder II (9-18 May 1988, Wikipedia) cleared militants from the Golden Temple complex in Amritsar, a lower-force follow-up to Blue Star (1984). Sources differ on dates.",
+  "facts": [
+   "Wikipedia dates it 9-18 May 1988; the NSG document says 10-19 May, with NSG deployed on 11 May.",
+   "Black Thunder I was a separate operation on 30 April 1986 (about 300 NSG and 700 BSF; about 200 militants captured).",
+   "Kirtan resumed at the Golden Temple on 23 May 1988.",
+   "It followed Operation Blue Star (June 1984) and the Rajiv-Longowal Accord (July 1985).",
+   "Wikipedia: about 1,000 Special Action Group commandos under Brig. Sushil Nanda, with K.P.S. Gill commanding ground operations; about 200 militants surrendered and 41 were killed."
+  ],
+  "present": "The model of restrained counter-terror operations is cited in internal security training (from memory); Punjab militancy ended by the early 1990s (from memory).",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Internal security",
+    "Terrorism in Punjab"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Winning hearts and minds in terrorism-affected areas",
+    "kind": "thematic",
+    "note": "Restraint and public trust"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Terrorism in India and counter-measures",
+    "kind": "thematic",
+    "note": "Historical case"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Black Thunder II: May 1988.",
+    "Black Thunder I: 1986.",
+    "Force: NSG with Punjab Police."
+   ],
+   "traps": [
+    "Black Thunder II differs from Blue Star (army operation, 1984).",
+    "Black Thunder I and II are different years."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Restraint vs force.",
+    "Political settlement and sacrilege sensitivities.",
+    "Intelligence and community policing."
+   ],
+   "way": [
+    "Combine political outreach with security.",
+    "Preserve religious sites in operations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Black Thunder is associated with:",
+    "opts": [
+     "Golden Temple, Amritsar",
+     "Parliament attack",
+     "Mumbai 2008",
+     "Kargil"
+    ],
+    "ans": "A",
+    "exp": "Golden Temple clearance, 1986 and 1988."
+   },
+   {
+    "q": "Which operation preceded it in 1984?",
+    "opts": [
+     "Blue Star",
+     "Vijay",
+     "Meghdoot",
+     "Cactus Lily"
+    ],
+    "ans": "A",
+    "exp": "Operation Blue Star."
+   }
+  ],
+  "angles": [
+   "Lessons from Punjab militancy for counter-terror policy (GS3)."
+  ],
+  "examples": [
+   "Punjab peace after 1993."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Operation Black Thunder",
+    "u": "https://en.wikipedia.org/wiki/Operation_Black_Thunder"
+   },
+   {
+    "t": "NSG document",
+    "u": "https://www.nsg.gov.in/resources/uploads/PageContentPdf/171171247051.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0513-may-1968-france",
+  "date": "1968-05-13",
+  "year": 1968,
+  "title": "May 1968 protests and general strike in France",
+  "cat": "History",
+  "age": 60,
+  "label": "60th anniversary (Diamond)",
+  "bg": "Student protests starting in May 1968 turned into France's largest general strike. The 13 May strike and march were followed by the Grenelle agreements and de Gaulle's dissolution of the Assembly on 30 May.",
+  "facts": [
+   "3 May: Sorbonne students protested closure of Nanterre.",
+   "3 May: Sorbonne students protested the closure of Nanterre and threatened expulsions.",
+   "13 May: one-day general strike and Paris march; Wikipedia's lead says about 10 million workers struck over the following weeks, another section says up to one-third of the workforce.",
+   "30 May: de Gaulle dissolved the National Assembly; election on 23 June.",
+   "23 June: de Gaulle's party won 353 of 486 seats; he resigned the next year."
+  ],
+  "present": "Youth protests (for example Gen Z mobilisations) invite comparison with May 1968 on new social movements and state response.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2",
+    "ESSAY"
+   ],
+   "micro": [
+    "New social movements",
+    "Student movements"
+   ],
+   "psir": [
+    "Political Theory: social movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Political parties' decline and new social movements",
+    "kind": "thematic",
+    "note": "NSM concept"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Essay on new social movements in developing countries",
+    "kind": "thematic",
+    "note": "Movements"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "May 1968: France.",
+    "General strike: 13 May.",
+    "Grenelle agreements: 27 May."
+   ],
+   "traps": [
+    "The protests did not topple de Gaulle; he won the June election.",
+    "Grenelle terms were rejected by union members."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Post-material values and youth culture.",
+    "Labour-student alliance.",
+    "State response."
+   ],
+   "way": [
+    "Channel youth grievances into institutions.",
+    "Strengthen dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Grenelle agreements were reached in:",
+    "opts": [
+     "27 May 1968",
+     "1 Jan 1968",
+     "15 Aug 1969",
+     "30 May 1968"
+    ],
+    "ans": "A",
+    "exp": "27 May 1968."
+   },
+   {
+    "q": "De Gaulle responded to unrest by:",
+    "opts": [
+     "Dissolving the National Assembly",
+     "Resigning",
+     "Declaring monarchy",
+     "Banning unions"
+    ],
+    "ans": "A",
+    "exp": "Dissolved Assembly on 30 May."
+   }
+  ],
+  "angles": [
+   "New social movements: what May 1968 teaches (PSIR2)."
+  ],
+  "examples": [
+   "Prague Spring 1968."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: May 68",
+    "u": "https://en.wikipedia.org/wiki/May_68"
+   }
+  ]
+ },
+ {
+  "id": "0528-savarkar-1883",
+  "date": "1883-05-28",
+  "year": 1883,
+  "title": "Birth of V. D. Savarkar",
+  "cat": "Personality",
+  "age": 145,
+  "label": "145th birth anniversary",
+  "bg": "Vinayak Damodar Savarkar was born on 28 May 1883 at Bhagur, Nashik district. A revolutionary, writer and later Hindu Mahasabha leader, he led Abhinav Bharat and wrote The Indian War of Independence 1857.",
+  "facts": [
+   "Born 28 May 1883 at Bhagur, Nashik district, Bombay Presidency (Wikipedia).",
+   "Abhinav Bharat Society: Wikipedia dates it 1906, growing out of the Mitra Mela of 1903; other accounts differ on years.",
+   "Wrote The Indian War of Independence 1857 (published 1909).",
+   "Transported to the Cellular Jail, Port Blair, in July 1911.",
+   "Essentials of Hindutva (pamphlet, 1923, written at Ratnagiri jail); led the Hindu Mahasabha (presidency years from memory: 1937 onwards)."
+  ],
+  "present": "His birth anniversary coincided with the 28 May 2023 Parliament inauguration, a flashpoint of political debate; his legacy remains contested.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Revolutionary movement",
+    "Ideologies of Indian nationalism"
+   ],
+   "psir": [
+    "Indian political thought"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "Role of militant and revolutionary movements",
+    "kind": "thematic",
+    "note": "Abhinav Bharat context"
+   },
+   {
+    "y": 2000,
+    "paper": "PRELIMS",
+    "theme": "Match Abhinav Bharat",
+    "kind": "direct",
+    "note": "Organisation"
+   },
+   {
+    "y": 1999,
+    "paper": "PRELIMS",
+    "theme": "Match Savarkar with organisation",
+    "kind": "direct",
+    "note": "Organisation"
+   },
+   {
+    "y": 1996,
+    "paper": "PRELIMS",
+    "theme": "Match Abhinav Bharat Society",
+    "kind": "direct",
+    "note": "Organisation"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Savarkar born: 28 May 1883.",
+    "Founder of Abhinav Bharat.",
+    "Author of The Indian War of Independence 1857."
+   ],
+   "traps": [
+    "Savarkar was not a founder of the Ghadar Party.",
+    "Abhinav Bharat was revolutionary, not Congress-linked."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Revolutionary nationalism.",
+    "Ideology: Hindutva.",
+    "Debate on mercy petitions."
+   ],
+   "way": [
+    "Study with historiography.",
+    "Separate evidence from politics."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Abhinav Bharat was founded by:",
+    "opts": [
+     "V. D. Savarkar",
+     "Aurobindo",
+     "Lala Hardayal",
+     "Bhagat Singh"
+    ],
+    "ans": "A",
+    "exp": "Savarkar."
+   },
+   {
+    "q": "Savarkar was transported to which jail?",
+    "opts": [
+     "Cellular Jail",
+     "Yerawada",
+     "Tihar",
+     "Alipore"
+    ],
+    "ans": "A",
+    "exp": "Cellular Jail."
+   }
+  ],
+  "angles": [
+   "Revolutionary nationalism: Savarkar's role (GS1)."
+  ],
+  "examples": [
+   "Parliament inauguration on his anniversary."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Savarkar",
+    "u": "https://en.wikipedia.org/wiki/Vinayak_Damodar_Savarkar"
+   }
+  ]
+ },
+ {
+  "id": "0508-caged-parrot-2013",
+  "date": "2013-05-08",
+  "year": 2013,
+  "title": "Supreme Court calls CBI a caged parrot in Coalgate case",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "On 8 May 2013 the Supreme Court said the CBI had become a caged parrot speaking in its master's voice, in the coal block allocation hearings, after CBI Director Ranjit Sinha's affidavit showed the draft status report had been shared with Law Minister Ashwani Kumar and PMO and coal ministry officials.",
+  "facts": [
+   "Remark made on 8 May 2013 in the coal-block allocation hearings (multiple news reports).",
+   "The Court also directed that DIG Ravi Kant be brought back to head the Coalgate investigation.",
+   "Law Minister Ashwani Kumar quit on 10 May 2013; the Congress said he was asked to go, he said he resigned (reports differ).",
+   "SC cancelled coal block allocations in September 2014 (from memory).",
+   "CAG's 2012 report estimated presumptive loss from coal block allocation (figure from memory, about Rs 1.86 lakh crore)."
+  ],
+  "present": "CBI autonomy remains contested; state consent and Delhi Special Police Establishment powers are in debate.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "CBI autonomy",
+    "Accountability"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "CBI jurisdiction and state consent",
+    "kind": "thematic",
+    "note": "CBI autonomy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Remark: 8 May 2013.",
+    "Case: coal block allocation.",
+    "Institution: CBI."
+   ],
+   "traps": [
+    "CBI is not a constitutional body.",
+    "The remark was oral, not part of a final judgment."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Executive control over investigation.",
+    "Role of the CVC.",
+    "Judicial oversight."
+   ],
+   "way": [
+    "Statutory autonomy.",
+    "Collegium for appointments."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "CBI was called a caged parrot by:",
+    "opts": [
+     "Supreme Court",
+     "Parliament",
+     "CAG",
+     "Lokpal"
+    ],
+    "ans": "A",
+    "exp": "The Supreme Court."
+   },
+   {
+    "q": "CBI is governed by:",
+    "opts": [
+     "DSPE Act 1946",
+     "Constitution",
+     "CVC Act only",
+     "Lokpal Act only"
+    ],
+    "ans": "A",
+    "exp": "Delhi Special Police Establishment Act."
+   }
+  ],
+  "angles": [
+   "Investigative autonomy: CBI reforms (GS2)."
+  ],
+  "examples": [
+   "Vineet Narain case."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Coal allocation scam",
+    "u": "https://en.wikipedia.org/wiki/Coal_allocation_scam"
+   },
+   {
+    "t": "Business Standard: CBI a caged parrot",
+    "u": "https://www.business-standard.com/article/news-ians/cbi-a-caged-parrot-speaking-in-master-s-voice-sc-113050800624_1.html"
+   }
+  ]
+ },
+ {
+  "id": "0528-eritrea-1993",
+  "date": "1993-05-28",
+  "year": 1993,
+  "title": "Eritrea admitted to the United Nations",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "After an April 1993 referendum with 99.83 percent voting for independence, Eritrea was admitted to the UN on 28 May 1993. It had been de facto independent since 1991.",
+  "facts": [
+   "April 1993 referendum: 99.83 percent Yes (Wikipedia); turnout 98.52 percent is from memory.",
+   "UN General Assembly admitted Eritrea on 28 May 1993 (resolution 47/230, adopted without a vote); Security Council Resolution 828 of 26 May 1993 recommended admission (UN records).",
+   "UN mission UNOVER verified the referendum (from memory).",
+   "EPLF fighters entered Asmara on 24 May 1991 after the Derg fell; Eritrea was de facto independent from 1991.",
+   "Ethiopia's consent to a referendum came at the July 1991 Addis Ababa conference (from memory). A formal 24 May 1993 declaration date was not confirmed."
+  ],
+  "present": "Eritrea's role in Red Sea politics and Ethiopia relations is part of Horn of Africa debates. Recent developments not rechecked.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Self-determination",
+    "Horn of Africa"
+   ],
+   "psir": [
+    "IR: self-determination"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Regions in news: Tigray, Ethiopia",
+    "kind": "thematic",
+    "note": "Horn of Africa geography"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Eritrea: UN admission 28 May 1993.",
+    "Referendum: April 1993.",
+    "Independence won after 30-year war."
+   ],
+   "traps": [
+    "De facto independence (1991) differs from UN admission (1993).",
+    "Eritrea seceded with Ethiopia's consent."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Self-determination.",
+    "Border war aftermath.",
+    "Red Sea strategy."
+   ],
+   "way": [
+    "Support peace between Ethiopia and Eritrea.",
+    "Regional diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Eritrea joined the UN in:",
+    "opts": [
+     "1993",
+     "1991",
+     "1998",
+     "2002"
+    ],
+    "ans": "A",
+    "exp": "28 May 1993."
+   },
+   {
+    "q": "UNOVER verified:",
+    "opts": [
+     "Eritrea referendum",
+     "Timor vote",
+     "Nepal election",
+     "Sudan vote"
+    ],
+    "ans": "A",
+    "exp": "Eritrea referendum."
+   }
+  ],
+  "angles": [
+   "Secession by consent: Eritrea vs South Sudan (PSIR2)."
+  ],
+  "examples": [
+   "South Sudan 2011."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Eritrean War of Independence",
+    "u": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+   },
+   {
+    "t": "UN Digital Library: GA 47/230",
+    "u": "https://digitallibrary.un.org/record/197307"
+   }
+  ]
+ },
+ {
+  "id": "0512-sichuan-2008",
+  "date": "2008-05-12",
+  "year": 2008,
+  "title": "Wenchuan (Sichuan) earthquake",
+  "cat": "Environment",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "A magnitude 7.9 (Mw) earthquake struck Wenchuan County, Sichuan, on 12 May 2008 along the Longmenshan Fault, killing about 69,000 and leaving about 18,000 missing. School collapses and quake lakes made it a case study in seismic building codes and disaster response.",
+  "facts": [
+   "12 May 2008, 14:28 China Standard Time; Ms 8.0 (Mw 7.9-8.3), epicentre about 80 km west-northwest of Chengdu (Wikipedia).",
+   "Official deaths 69,196 and 18,379 missing; over 374,000 injured; economic loss about 845 billion yuan.",
+   "At least 7,000 school buildings collapsed; student death toll disputed (5,335 official).",
+   "About 200,000 landslides and over 800 quake lakes were triggered.",
+   "China declared its first national mourning for a disaster and pledged 1 trillion yuan over three years for reconstruction."
+  ],
+  "present": "Himalayan seismic risk, school safety and building-code enforcement in India echo the lessons; useful for GS3 disaster management.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3"
+   ],
+   "micro": [
+    "Earthquakes",
+    "Disaster management",
+    "Building codes"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Vulnerability of India to earthquake hazards and major earthquake disasters",
+    "kind": "thematic",
+    "note": "Earthquake vulnerability and past disasters"
+   },
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Increased earthquake frequency and gaps in India's preparedness",
+    "kind": "thematic",
+    "note": "Preparedness gaps"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Sichuan earthquake: 12 May 2008, Longmenshan Fault.",
+    "Epicentre in Wenchuan County.",
+    "China's reconstruction pledge was 1 trillion yuan over three years."
+   ],
+   "traps": [
+    "The Tangshan earthquake was 1976, not 2008.",
+    "Magnitude is reported as 7.9 Mw and 8.0 Ms; both are cited."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Seismic building codes and enforcement",
+    "School safety and accountability",
+    "Landslide dams and secondary hazards",
+    "Disaster diplomacy and aid access"
+   ],
+   "way": [
+    "Retrofit schools and hospitals in zones IV and V",
+    "Enforce codes with third-party audit",
+    "Early-warning and community drills"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 2008 Wenchuan earthquake occurred along which fault?",
+    "opts": [
+     "Longmenshan",
+     "San Andreas",
+     "Main Himalayan Thrust",
+     "Sagaing"
+    ],
+    "ans": "A",
+    "exp": "The Longmenshan Fault in Sichuan."
+   },
+   {
+    "q": "The Wenchuan earthquake occurred in:",
+    "opts": [
+     "1976",
+     "2008",
+     "2015",
+     "2001"
+    ],
+    "ans": "B",
+    "exp": "12 May 2008."
+   }
+  ],
+  "angles": [
+   "Lessons from Sichuan for India's school and hospital safety in seismic zones."
+  ],
+  "examples": [
+   "China's first national mourning period for a disaster, not a leader's death (Wikipedia)."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Wenchuan earthquake toll",
+    "body": "Wikipedia: 69,196 dead, 18,379 missing, 374,000 injured, loss about 845.1 billion yuan.",
+    "src": "https://en.wikipedia.org/wiki/2008_Sichuan_earthquake"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: 2008 Sichuan earthquake",
+    "u": "https://en.wikipedia.org/wiki/2008_Sichuan_earthquake"
+   }
+  ]
+ }
+]

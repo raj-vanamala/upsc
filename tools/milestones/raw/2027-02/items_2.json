@@ -1,0 +1,933 @@
+[
+{
+"id": "0227-golaknath-1967",
+"date": "1967-02-27",
+"year": 1967,
+"title": "I. C. Golaknath v State of Punjab: Parliament cannot abridge Fundamental Rights",
+"cat": "Polity",
+"age": 60,
+"label": "Diamond jubilee",
+"bg": "On 27 February 1967 an 11-judge bench of the Supreme Court, by 6:5, held that Parliament could not amend Part III because an amendment is 'law' under Article 13(2). CJ Subba Rao used prospective overruling. The ruling was reversed by the 24th Amendment (1971) and Kesavananda Bharati (1973).",
+"facts": [
+"Decided 27 February 1967 by an 11-judge bench, 6:5.",
+"Majority led by CJ K. Subba Rao held amendment is 'law' under Article 13(2) so cannot abridge Fundamental Rights.",
+"Doctrine of prospective overruling applied: earlier amendments (1st, 4th, 17th) stayed valid.",
+"It overruled Shankari Prasad (1951) and Sajjan Singh (1965).",
+"Parliament responded with the 24th Amendment (1971); Kesavananda Bharati (1973) overruled Golaknath and evolved the basic structure doctrine."
+],
+"present": "Sixty years on, the basic structure debate (judicial review of amendments, NJAC 2015 verdict, vice-presidential remarks of 2025) keeps Golaknath relevant.",
+"link": {
+"papers": [
+"GS2",
+"PRELIMS",
+"PSIR1"
+],
+"micro": [
+"Amending power and basic structure",
+"Fundamental Rights vs DPSP"
+],
+"psir": [
+"Judicial review; Constitution amendment"
+]
+},
+"pyq": [
+{
+"y": 2022,
+"paper": "PRELIMS",
+"theme": "Concept of Basic Structure propounded in which case (Golaknath listed as option)",
+"kind": "thematic",
+"note": "Distinguish Golaknath from Kesavananda"
+},
+{
+"y": 2019,
+"paper": "GS2",
+"theme": "Parliament's amending power is limited",
+"kind": "thematic",
+"note": "Limits on Article 368"
+},
+{
+"y": 2016,
+"paper": "PSIR1",
+"theme": "Article 368 does not enable alteration of basic structure",
+"kind": "thematic",
+"note": "Amendment power doctrine"
+},
+{
+"y": 2022,
+"paper": "PSIR1",
+"theme": "Basic Structure has enhanced judicial review",
+"kind": "thematic",
+"note": "Evolution from Golaknath"
+}
+],
+"pre": {
+"facts": [
+"Golaknath 1967: 6:5; prospective overruling.",
+"24th Amendment 1971 restored Parliament's power over Part III.",
+"Kesavananda 1973: 7:6, basic structure."
+],
+"traps": [
+"Basic structure was NOT propounded in Golaknath but in Kesavananda Bharati.",
+"Golaknath held amendments are 'law'; 24th Amendment said they are not."
+]
+},
+"mains": {
+"dims": [
+"Property rights versus land reforms drove the conflict.",
+"Judicial supremacy versus parliamentary sovereignty.",
+"Prospective overruling as judicial technique."
+],
+"way": [
+"Balance through basic structure with clarity on its content.",
+"Dialogue between institutions rather than confrontation."
+]
+},
+"mcq": [
+{
+"q": "Which case held that Fundamental Rights cannot be amended by Parliament?",
+"opts": [
+"Shankari Prasad",
+"Golaknath",
+"Kesavananda Bharati",
+"Minerva Mills"
+],
+"ans": "B",
+"exp": "Golaknath 1967."
+},
+{
+"q": "Which Amendment overrode Golaknath?",
+"opts": [
+"24th",
+"42nd",
+"44th",
+"52nd"
+],
+"ans": "A",
+"exp": "24th Amendment 1971 amended Articles 13 and 368."
+}
+],
+"angles": [
+"Trace the Golaknath to Kesavananda journey on amending power.",
+"Is the basic structure doctrine undemocratic?"
+],
+"examples": [
+"Minerva Mills 1980.",
+"I. R. Coelho 2007 on Ninth Schedule."
+],
+"data": [
+{
+"type": "judgment",
+"title": "I. C. Golaknath v State of Punjab, AIR 1967 SC 1643",
+"body": "Supreme Court, 1967: 6:5, Parliament cannot take away or abridge Fundamental Rights; prospective overruling; reversed by Kesavananda Bharati 1973.",
+"src": "https://api.sci.gov.in/judgment/judis/2449.pdf"
+}
+],
+"src": [
+{
+"t": "Supreme Court judgment (Golaknath)",
+"u": "https://api.sci.gov.in/judgment/judis/2449.pdf"
+},
+{
+"t": "Golaknath case overview",
+"u": "https://www.gktoday.in/golaknath-v-state-of-punjab-1967/"
+}
+]
+},
+{
+"id": "0221-nixon-china-1972",
+"date": "1972-02-21",
+"year": 1972,
+"title": "Nixon's visit to China and the Shanghai Communique",
+"cat": "IR",
+"age": 55,
+"label": "55th anniversary",
+"bg": "President Nixon visited China from 21 to 28 February 1972, meeting Mao and Zhou Enlai. The Shanghai Communique (27 February) acknowledged differences on Taiwan while committing both to normalisation, ending 25 years of estrangement and reshaping Cold War triangular diplomacy.",
+"facts": [
+"Visit: 21-28 February 1972 (Beijing, Hangzhou, Shanghai).",
+"Shanghai Communique dated 27 February; China's MFA dates its issue 28 February.",
+"US acknowledged the Chinese position that Taiwan is part of China without endorsing it.",
+"Full diplomatic relations followed on 1 January 1979.",
+"India-USSR Treaty of Peace, Friendship and Cooperation (August 1971) preceded; Kissinger's secret Beijing trip was July 1971."
+],
+"present": "Amid US-China strategic rivalry, Taiwan tension and India's strategic autonomy, 1972 offers a template of great-power realignment.",
+"link": {
+"papers": [
+"GS2",
+"PSIR2"
+],
+"micro": [
+"India-US-China triangle",
+"One-China policy"
+],
+"psir": [
+"Cold War; detente; US-China relations"
+]
+},
+"pyq": [
+{
+"y": 2020,
+"paper": "PSIR2",
+"theme": "Implications of Sino-American strategic rivalry for South and South-East Asia",
+"kind": "thematic",
+"note": "US-China relations"
+},
+{
+"y": 2016,
+"paper": "PSIR2",
+"theme": "Rise and fall of the Cold War",
+"kind": "thematic",
+"note": "Detente phase"
+}
+],
+"pre": {
+"facts": [
+"Nixon visited China in Feb 1972.",
+"Shanghai Communique 1972; formal ties 1979.",
+"PRC replaced ROC at the UN in 1971."
+],
+"traps": [
+"The 1972 visit did not establish full diplomatic relations.",
+"The UN seat shift (Resolution 2758) was 1971, before the visit."
+]
+},
+"mains": {
+"dims": [
+"Triangular diplomacy exploiting Sino-Soviet split.",
+"Impact on India: 1971 war and Indo-Soviet treaty.",
+"Taiwan ambiguity as a lasting flashpoint."
+],
+"way": [
+"India should keep multi-alignment to avoid being squeezed by US-China dealmaking.",
+"Anticipate great-power bargains over smaller states."
+]
+},
+"mcq": [
+{
+"q": "The Shanghai Communique was issued during whose visit?",
+"opts": [
+"Kissinger 1971",
+"Nixon 1972",
+"Carter 1979",
+"Reagan 1984"
+],
+"ans": "B",
+"exp": "Nixon, February 1972."
+},
+{
+"q": "Full US-China diplomatic relations began in",
+"opts": [
+"1972",
+"1979",
+"1984",
+"1989"
+],
+"ans": "B",
+"exp": "1 January 1979."
+}
+],
+"angles": [
+"How did the US-China thaw reshape South Asian geopolitics?",
+"Is strategic autonomy possible in a US-China contest?"
+],
+"examples": [
+"Pakistan as conduit for Kissinger's trip.",
+"Quad as 21st-century reaction."
+],
+"data": [],
+"src": [
+{
+"t": "US State Dept: Rapprochement with China 1972",
+"u": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+},
+{
+"t": "China MFA: Nixon visit",
+"u": "https://www.mfa.gov.cn/mfa_eng/zy/wjls/3604_665547/202405/t20240531_11367541.html"
+}
+]
+},
+{
+"id": "0202-congress-for-democracy-1977",
+"date": "1977-02-02",
+"year": 1977,
+"title": "Jagjivan Ram quits Congress and forms Congress for Democracy before 1977 election",
+"cat": "Polity",
+"age": 50,
+"label": "Golden jubilee",
+"bg": "With elections announced after the Emergency, senior minister Jagjivan Ram, H. N. Bahuguna and Nandini Satpathy left the Congress on 2 February 1977 and formed the Congress for Democracy, which allied with the Janata coalition and helped sweep Indira Gandhi from power in March.",
+"facts": [
+"Congress for Democracy launched 2 February 1977 by Jagjivan Ram, H. N. Bahuguna, Nandini Satpathy.",
+"Ram became president and Bahuguna general secretary.",
+"Emergency ran 25 June 1975 to 21 March 1977.",
+"The CFD announced merger with the Janata Party in May 1977.",
+"The March 1977 election produced the first non-Congress government at the Centre (Morarji Desai)."
+],
+"present": "Fifty years after the Emergency's end, debates on constitutional safeguards (44th Amendment 1978) and Samvidhan Hatya Diwas (25 June, notified 2024) continue.",
+"link": {
+"papers": [
+"GS2",
+"GS1",
+"PSIR1"
+],
+"micro": [
+"Emergency 1975-77",
+"Rise of coalition politics"
+],
+"psir": [
+"Emergency; Janata experiment"
+]
+},
+"pyq": [
+{
+"y": 2024,
+"paper": "PRELIMS",
+"theme": "Party-leader pairs including Congress for Democracy",
+"kind": "direct",
+"note": "Congress for Democracy leader matching"
+},
+{
+"y": 2009,
+"paper": "PRELIMS",
+"theme": "Five Year Plan during Emergency and Janata win",
+"kind": "thematic",
+"note": "Chronology"
+},
+{
+"y": 2017,
+"paper": "PSIR1",
+"theme": "One-party dominance to one-party led coalition",
+"kind": "thematic",
+"note": "1977 as first non-Congress government"
+}
+],
+"pre": {
+"facts": [
+"CFD led by Jagjivan Ram, founded Feb 1977.",
+"Janata Party formed January 1977.",
+"44th Amendment 1978 curbed emergency powers."
+],
+"traps": [
+"CFD is not the Congress (O).",
+"Emergency ended 21 March 1977 not February."
+]
+},
+"mains": {
+"dims": [
+"Defection of a senior Dalit leader damaged Congress's social coalition.",
+"Opposition unity as electoral strategy.",
+"Constitutional lessons: grounds, checks on Article 352."
+],
+"way": [
+"Safeguard institutions through 44th Amendment type protections.",
+"Strengthen free press and judiciary."
+]
+},
+"mcq": [
+{
+"q": "Who led the Congress for Democracy in 1977?",
+"opts": [
+"Jayaprakash Narayan",
+"Jagjivan Ram",
+"Morarji Desai",
+"Charan Singh"
+],
+"ans": "B",
+"exp": "Jagjivan Ram, with Bahuguna and Satpathy."
+},
+{
+"q": "The Emergency ended in",
+"opts": [
+"January 1977",
+"March 1977",
+"June 1977",
+"1978"
+],
+"ans": "B",
+"exp": "21 March 1977."
+}
+],
+"angles": [
+"How did the 1977 election restore democracy?",
+"Evaluate the Janata experiment as a coalition."
+],
+"examples": [
+"Shah Commission 1977 on Emergency excesses.",
+"44th Amendment inserting 'armed rebellion' in Article 352."
+],
+"data": [],
+"src": [
+{
+"t": "Congress for Democracy",
+"u": "https://en.wikipedia.org/wiki/Congress_for_Democracy"
+},
+{
+"t": "Open Magazine on Morarji Desai and Jagjivan Ram",
+"u": "https://openthemagazine.com/columns/morarji-desai-outwitted-jagjivan-ram-charan-singh/"
+}
+]
+},
+{
+"id": "0220-mizoram-arunachal-statehood-1987",
+"date": "1987-02-20",
+"year": 1987,
+"title": "Mizoram and Arunachal Pradesh become the 23rd and 24th States",
+"cat": "Polity",
+"age": 40,
+"label": "Ruby jubilee",
+"bg": "On 20 February 1987 Mizoram (53rd Amendment Act 1986, after the 1986 Mizoram Peace Accord) and Arunachal Pradesh (55th Amendment Act 1986, formerly NEFA, Union Territory since 1972) became States.",
+"facts": [
+"Mizoram: 23rd State; Arunachal Pradesh: 24th State; 20 February 1987.",
+"53rd Amendment inserted Article 371G; 55th inserted Article 371H.",
+"Mizoram Peace Accord signed June 1986 between Centre and MNF (Laldenga).",
+"Arunachal was NEFA until 1972; Goa became the 25th State on 30 May 1987.",
+"Arunachal's Governor has special responsibility for law and order under 371H."
+],
+"present": "Forty years on, Northeast peace accords (Bodo 2020, Karbi 2021, Mizoram's border with Assam) test the model of accord-then-statehood.",
+"link": {
+"papers": [
+"GS1",
+"GS2",
+"GS3",
+"PRELIMS"
+],
+"micro": [
+"Northeast reorganisation",
+"Article 371 special provisions",
+"Internal security"
+],
+"psir": [
+"Federalism; insurgency"
+]
+},
+"pyq": [
+{
+"y": 2005,
+"paper": "PRELIMS",
+"theme": "Articles 371A-371I for regional demands",
+"kind": "thematic",
+"note": "Special provisions"
+},
+{
+"y": 2018,
+"paper": "PRELIMS",
+"theme": "Chapchar Kut festival Mizoram",
+"kind": "thematic",
+"note": "State culture"
+}
+],
+"pre": {
+"facts": [
+"Mizoram 23rd, Arunachal 24th State.",
+"371G Mizoram; 371H Arunachal.",
+"Mizo Accord 1986."
+],
+"traps": [
+"Goa is the 25th, not 24th.",
+"Mizoram's statehood does not follow Sixth Schedule extension; it has Article 371G protection."
+]
+},
+"mains": {
+"dims": [
+"Accord-based statehood as conflict resolution.",
+"Customary law and land protected under 371G.",
+"Strategic border state facing China."
+],
+"way": [
+"Implement accords fully; speed development.",
+"Resolve inter-state borders."
+]
+},
+"mcq": [
+{
+"q": "Arunachal Pradesh was granted statehood by which Amendment?",
+"opts": [
+"53rd",
+"55th",
+"56th",
+"57th"
+],
+"ans": "B",
+"exp": "55th Amendment 1986."
+},
+{
+"q": "Article 371G relates to",
+"opts": [
+"Nagaland",
+"Mizoram",
+"Sikkim",
+"Goa"
+],
+"ans": "B",
+"exp": "Mizoram special provision."
+}
+],
+"angles": [
+"Statehood as a tool of conflict resolution in Northeast.",
+"Article 371 asymmetric federalism."
+],
+"examples": [
+"Bodo Accord 2020.",
+"Naga Peace talks pending."
+],
+"data": [],
+"src": [
+{
+"t": "Drishti IAS: Statehood Day",
+"u": "https://www.drishtiias.com/daily-news-analysis/statehood-day-of-arunachal-pradesh-and-mizoram"
+}
+]
+},
+{
+"id": "0207-maastricht-1992",
+"date": "1992-02-07",
+"year": 1992,
+"title": "Maastricht Treaty signed: European Union founded",
+"cat": "IR",
+"age": 35,
+"label": "35th anniversary",
+"bg": "The Treaty on European Union was signed at Maastricht on 7 February 1992 by 12 states and came into force 1 November 1993. It created the EU, introduced citizenship, set convergence criteria and a road to a single currency.",
+"facts": [
+"Signed 7 February 1992; in force 1 November 1993.",
+"Twelve signatories: Belgium, Denmark, France, Germany, Greece, Ireland, Italy, Luxembourg, Portugal, Spain, Netherlands, UK.",
+"Introduced EU citizenship and strengthened the European Parliament.",
+"Launched Economic and Monetary Union; euro introduced 1999 (notes 2002).",
+"Denmark rejected it in a 1992 referendum before approving in 1993 with opt-outs."
+],
+"present": "India-EU FTA and EU strategic autonomy debates under Trump tariffs recall the integration model; Brexit tests it.",
+"link": {
+"papers": [
+"GS2",
+"PSIR2"
+],
+"micro": [
+"EU and regionalism",
+"India-EU relations"
+],
+"psir": [
+"Regional organisations"
+]
+},
+"pyq": [
+{
+"y": 2023,
+"paper": "PSIR2",
+"theme": "Rise of EU as influential regional organisation",
+"kind": "direct",
+"note": "EU evolution"
+},
+{
+"y": 2017,
+"paper": "PSIR2",
+"theme": "Brexit and regionalisation",
+"kind": "thematic",
+"note": "Integration limits"
+},
+{
+"y": 2025,
+"paper": "PSIR2",
+"theme": "India-EU partnership under tariff threats",
+"kind": "thematic",
+"note": "India-EU ties"
+}
+],
+"pre": {
+"facts": [
+"Maastricht: 1992, in force 1993.",
+"Lisbon Treaty 2007 gave EU legal personality.",
+"Euro launched 1999."
+],
+"traps": [
+"Maastricht did not create the euro coins; notes/coins arrived in 2002.",
+"Treaty of Rome (1957) created EEC."
+]
+},
+"mains": {
+"dims": [
+"Deepening vs widening.",
+"Democratic deficit.",
+"Sovereignty."
+],
+"way": [
+"Flexible integration.",
+"Common defence capacity."
+]
+},
+"mcq": [
+{
+"q": "EU was formally established by",
+"opts": [
+"Rome",
+"Maastricht",
+"Lisbon",
+"Schengen"
+],
+"ans": "B",
+"exp": "Maastricht Treaty."
+},
+{
+"q": "Maastricht entered into force in",
+"opts": [
+"1992",
+"1993",
+"1999",
+"2002"
+],
+"ans": "B",
+"exp": "1 Nov 1993."
+}
+],
+"angles": [
+"Assess EU as a model for SAARC.",
+"Impact of Brexit on EU integration."
+],
+"examples": [
+"Eurozone crisis 2010.",
+"Schengen."
+],
+"data": [],
+"src": [
+{
+"t": "European Parliament: Maastricht Treaty",
+"u": "https://www.europarl.europa.eu/about-parliament/en/in-the-past/the-parliament-and-the-treaties/maastricht-treaty"
+}
+]
+},
+{
+"id": "0222-dolly-1997",
+"date": "1997-02-22",
+"year": 1997,
+"title": "Dolly the sheep announced: first mammal cloned from an adult cell",
+"cat": "S&T",
+"age": 30,
+"label": "30th anniversary",
+"bg": "Scientists of the Roslin Institute (Ian Wilmut, Keith Campbell) announced on 22 February 1997 the birth of Dolly, cloned by somatic cell nuclear transfer from a mammary cell of an adult ewe. She had been born 5 July 1996 and was euthanised in 2003.",
+"facts": [
+"Announced 22 February 1997; born 5 July 1996 at the Roslin Institute, Scotland (University of Edinburgh), with PPL Therapeutics.",
+"Created by somatic cell nuclear transfer using a nucleus from an adult mammary gland cell.",
+"First mammal cloned from an adult somatic cell.",
+"Euthanised 14 February 2003 aged six due to progressive lung disease (ovine pulmonary adenocarcinoma found at post-mortem).",
+"India's NDRI Karnal produced cloned buffalo calf Samrupa in 2009 (from memory)."
+],
+"present": "Gene editing, BioE3 policy (2024; from memory) and the ethics of human cloning bans remain live.",
+"link": {
+"papers": [
+"GS3",
+"GS4",
+"PRELIMS"
+],
+"micro": [
+"Biotechnology: cloning, stem cells",
+"Bioethics"
+],
+"psir": []
+},
+"pyq": [
+{
+"y": 2017,
+"paper": "GS3",
+"theme": "Stem cell therapy in India",
+"kind": "thematic",
+"note": "Regenerative medicine"
+},
+{
+"y": 2021,
+"paper": "GS3",
+"theme": "R&D achievements in applied biotechnology",
+"kind": "thematic",
+"note": "Biotech applications"
+}
+],
+"pre": {
+"facts": [
+"Dolly: SCNT.",
+"Reproductive vs therapeutic cloning.",
+"Samrupa: India's first cloned buffalo."
+],
+"traps": [
+"Dolly was not the first cloned animal, but the first from an adult cell.",
+"SCNT is not the same as IVF."
+]
+},
+"mains": {
+"dims": [
+"Ethics of human cloning.",
+"Livestock breeding benefits.",
+"Regulation gaps."
+],
+"way": [
+"Ban reproductive human cloning, allow regulated research.",
+"ICMR guidelines."
+]
+},
+"mcq": [
+{
+"q": "Dolly was created by",
+"opts": [
+"IVF",
+"SCNT",
+"Gene knock-out",
+"Hybridisation"
+],
+"ans": "B",
+"exp": "Somatic cell nuclear transfer."
+},
+{
+"q": "Dolly was cloned at",
+"opts": [
+"Roslin Institute",
+"NIH",
+"NDRI",
+"CSIR"
+],
+"ans": "A",
+"exp": "Scotland."
+}
+],
+"angles": [
+"Ethical issues in cloning.",
+"Biotechnology policy in India."
+],
+"examples": [
+"Samrupa 2009.",
+"CRISPR babies controversy 2018."
+],
+"data": [],
+"src": [
+{
+"t": "Dolly (sheep) (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Dolly_(sheep)"
+}
+]
+},
+{
+"id": "0227-godhra-2002",
+"date": "2002-02-27",
+"year": 2002,
+"title": "Godhra train fire and the 2002 Gujarat riots",
+"cat": "Society",
+"age": 25,
+"label": "Silver jubilee",
+"bg": "On 27 February 2002 a coach of the Sabarmati Express burned at Godhra, killing 59 passengers. Widespread communal violence followed across Gujarat. The events led to commissions, an SIT monitored by the Supreme Court and decades of litigation.",
+"facts": [
+"27 February 2002, about 7:43 am: coach S-6 of the Sabarmati Express burned near Godhra station, Gujarat.",
+"59 people died, 48 injured (Wikipedia).",
+"The Gujarat government set up an inquiry that became the Nanavati-Mehta Commission (first Shah, then Nanavati; Mehta added 2008).",
+"The Supreme Court constituted an SIT headed by R. K. Raghavan in March 2008.",
+"Supreme Court dismissed Zakia Jafri's plea on 24 June 2022; on 8 January 2024 it quashed Gujarat's remission of the 11 Bilkis Bano convicts as the state lacked jurisdiction."
+],
+"present": "Silver jubilee revives debates on communal violence law, police accountability and witness protection.",
+"link": {
+"papers": [
+"GS1",
+"GS2",
+"GS3",
+"GS4"
+],
+"micro": [
+"Communalism",
+"Internal security",
+"Rule of law"
+],
+"psir": [
+"Communalism and politics"
+]
+},
+"pyq": [
+{
+"y": 2018,
+"paper": "GS1",
+"theme": "Communalism due to power struggle or relative deprivation",
+"kind": "thematic",
+"note": "Communalism"
+},
+{
+"y": 2026,
+"paper": "GS1",
+"theme": "Unity in diversity despite communalism",
+"kind": "thematic",
+"note": "Communalism"
+}
+],
+"pre": {
+"facts": [
+"Godhra: 27 Feb 2002.",
+"Nanavati Commission.",
+"Article 355 duty."
+],
+"traps": [
+"Not 1984 events.",
+"Commission report vs court verdicts differ."
+]
+},
+"mains": {
+"dims": [
+"State duty to protect.",
+"Role of police and media.",
+"Justice delays."
+],
+"way": [
+"Police reforms (Prakash Singh).",
+"Victim compensation."
+]
+},
+"mcq": [
+{
+"q": "Godhra incident occurred in",
+"opts": [
+"2000",
+"2002",
+"2004",
+"2006"
+],
+"ans": "B",
+"exp": "27 Feb 2002."
+},
+{
+"q": "Article 355 imposes duty on the Union to",
+"opts": [
+"Protect states from invasion and internal disturbance",
+"Impose emergency",
+"Dissolve assembly",
+"Fix taxes"
+],
+"ans": "A",
+"exp": "Protect states."
+}
+],
+"angles": [
+"Communal violence and state accountability.",
+"Police reforms after 2002."
+],
+"examples": [
+"Prakash Singh judgment 2006.",
+"Sachar Committee 2006."
+],
+"data": [],
+"src": [
+{
+"t": "Godhra train burning (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Godhra_train_burning"
+},
+{
+"t": "Zakia Jafri (Wikipedia, fetched)",
+"u": "https://en.wikipedia.org/wiki/Zakia_Jafri"
+},
+{
+"t": "Bilkis Bano remission quashed (Al Jazeera)",
+"u": "https://www.aljazeera.com/news/2024/1/8/india-court-quashes-remission-to-11-men-in-muslim-womans-gang-rape-case"
+}
+]
+},
+{
+"id": "0202-ipcc-ar4-2007",
+"date": "2007-02-02",
+"year": 2007,
+"title": "IPCC Fourth Assessment Report, Working Group I: warming 'unequivocal'",
+"cat": "Environment",
+"age": 20,
+"label": "20th anniversary",
+"bg": "The IPCC Working Group I Summary for Policymakers of the Fourth Assessment Report was approved in Paris and released on 2 February 2007. It found warming unequivocal and most of the increase since the mid-20th century very likely due to human greenhouse gases.",
+"facts": [
+"Released 2 February 2007; approved at the 10th Session of WG I, Paris.",
+"Most warming since mid-20th century very likely (>90%) anthropogenic.",
+"TAR (2001) had said likely.",
+"IPCC and Al Gore shared the Nobel Peace Prize in 2007.",
+"India released NAPCC in June 2008."
+],
+"present": "Twenty years later, AR7 cycle and COP outcomes show how science-policy interface evolved.",
+"link": {
+"papers": [
+"GS3",
+"PRELIMS"
+],
+"micro": [
+"Climate change science",
+"IPCC"
+],
+"psir": []
+},
+"pyq": [
+{
+"y": 2023,
+"paper": "GS3",
+"theme": "IPCC sea-level rise impact on India",
+"kind": "thematic",
+"note": "IPCC findings"
+},
+{
+"y": 2022,
+"paper": "GS3",
+"theme": "Global warming and control measures",
+"kind": "thematic",
+"note": "Climate"
+}
+],
+"pre": {
+"facts": [
+"IPCC: 1988, WMO+UNEP.",
+"AR4: 2007; AR6: 2021-23.",
+"Very likely >90%."
+],
+"traps": [
+"IPCC does not do research itself.",
+"Nobel 2007 shared with Al Gore."
+]
+},
+"mains": {
+"dims": [
+"Science to policy.",
+"Equity.",
+"Adaptation."
+],
+"way": [
+"Raise ambition.",
+"Finance."
+]
+},
+"mcq": [
+{
+"q": "AR4 was published in",
+"opts": [
+"2001",
+"2007",
+"2014",
+"2021"
+],
+"ans": "B",
+"exp": "2007."
+},
+{
+"q": "IPCC was established by",
+"opts": [
+"WMO and UNEP",
+"UNDP and FAO",
+"WHO and UNICEF",
+"UNFCCC"
+],
+"ans": "A",
+"exp": "1988."
+}
+],
+"angles": [
+"Role of IPCC reports in climate negotiations.",
+"India's climate stance."
+],
+"examples": [
+"NAPCC 2008.",
+"Paris Agreement 2015."
+],
+"data": [
+{
+"type": "report",
+"title": "IPCC AR4 WG I Summary for Policymakers",
+"body": "IPCC, 2007: warming unequivocal; most warming very likely human-caused.",
+"src": "https://archive.ipcc.ch/publications_and_data/ar4/wg1/en/spmsspm-understanding-and.html"
+}
+],
+"src": [
+{
+"t": "IPCC AR4 WG I SPM",
+"u": "https://archive.ipcc.ch/publications_and_data/ar4/wg1/en/spmsspm-understanding-and.html"
+}
+]
+}
+]

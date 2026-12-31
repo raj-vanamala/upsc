@@ -1,0 +1,955 @@
+[
+ {
+  "id": "0303-cites-1973",
+  "date": "1973-03-03",
+  "year": 1973,
+  "title": "CITES signed at Washington",
+  "cat": "Environment",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "The Convention on International Trade in Endangered Species of Wild Fauna and Flora was signed at Washington on 3 March 1973. It regulates cross-border trade through three Appendices and a permit system, and entered into force on 1 July 1975.",
+  "facts": [
+   "Signed 3 March 1973 in Washington DC; in force 1 July 1975; the Secretariat is in Geneva, administered by UNEP.",
+   "Appendix I bans commercial trade in species threatened with extinction; Appendix II regulates trade; Appendix III covers species protected by one party seeking others' help.",
+   "India became a party in 1976 and implements it through the Wildlife (Protection) Act 1972, amended in 2022 to give effect to CITES.",
+   "3 March is observed as World Wildlife Day, proclaimed by the UN General Assembly in 2013.",
+   "CITES regulates trade, not habitat protection; it does not itself bind private persons but its Parties through national law."
+  ],
+  "present": "The 55th year is a hook for wildlife trade, the cheetah and pangolin debates, and domestic law alignment; the Conference of Parties periodically adjusts Appendix listings that India uses in trade policy.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Biodiversity conservation: international conventions",
+    "Wildlife protection laws"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "PRELIMS",
+    "theme": "IUCN and CITES statements",
+    "kind": "direct",
+    "note": "Mandate and legal status of CITES"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Terms in news and their origin (Cartagena, Nagoya, CDM)",
+    "kind": "thematic",
+    "note": "Environment conventions matching"
+   },
+   {
+    "y": 2022,
+    "paper": "GS3",
+    "theme": "Global warming and control measures (conventions)",
+    "kind": "thematic",
+    "note": "Environmental treaty architecture"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "CITES signed 3 March 1973; effective 1 July 1975; Secretariat in Geneva under UNEP.",
+    "Appendix I = highest protection, trade prohibited commercially.",
+    "World Wildlife Day: 3 March."
+   ],
+   "traps": [
+    "CITES is not a UN body but a convention administered by UNEP; do not confuse with IUCN (which publishes the Red List).",
+    "Appendix I of CITES is different from Schedule I of the Wildlife (Protection) Act."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Conservation versus livelihoods of communities.",
+    "Enforcement gaps: poaching, illicit markets, digital trade.",
+    "India: WLPA 2022 amendment and CITES management authority."
+   ],
+   "way": [
+    "Strengthen traceability and wildlife forensics.",
+    "Community-based conservation with benefit sharing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "CITES is concerned with:",
+    "opts": [
+     "Wetlands",
+     "Trade in endangered species",
+     "Ozone layer",
+     "Whaling only"
+    ],
+    "ans": "B",
+    "exp": "It regulates international trade in endangered species."
+   },
+   {
+    "q": "World Wildlife Day is observed on:",
+    "opts": [
+     "3 March",
+     "22 April",
+     "5 June",
+     "3 May"
+    ],
+    "ans": "A",
+    "exp": "The UN observes it on 3 March, the day CITES was signed."
+   }
+  ],
+  "angles": [
+   "Evaluate the effectiveness of CITES in curbing illegal wildlife trade.",
+   "Trade bans versus sustainable use: which works?"
+  ],
+  "examples": [
+   "Pangolin trafficking, ivory trade ban.",
+   "WLPA Amendment Act 2022 aligned India with CITES."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "CITES official site",
+    "u": "https://cites.org/eng/disc/what.php"
+   }
+  ]
+ },
+ {
+  "id": "0319-unifil-1978",
+  "date": "1978-03-19",
+  "year": 1978,
+  "title": "UNIFIL created by UNSC Resolutions 425 and 426",
+  "cat": "IR",
+  "age": 50,
+  "label": "Golden (50th)",
+  "bg": "After Israel's incursion into southern Lebanon in March 1978, the UN Security Council created UNIFIL on 19 March 1978. After 2006 its mandate was expanded; in 2025 the Council set a final extension to 31 December 2026, so withdrawal falls in 2027 and the mission should be wound up by March 2028.",
+  "facts": [
+   "Resolutions 425 and 426 were adopted on 19 March 1978 after Israel's invasion of southern Lebanon (14 March 1978).",
+   "Mandate: confirm Israeli withdrawal, restore international peace and security, and help Lebanon restore authority in the south.",
+   "Resolution 1701 (August 2006), after the Israel-Hezbollah war, expanded UNIFIL and asked it to monitor the cessation of hostilities.",
+   "Resolution 2790 (28 August 2025) extended the mandate a final time to 31 December 2026, with withdrawal of personnel within a year after that.",
+   "India is a long-time troop contributor to UNIFIL, with an infantry battalion in the Eastern Sector."
+  ],
+  "present": "Dec 2026 end of operations and 2027 drawdown leave a vacuum along the Blue Line; the UN Secretary-General was asked for options on post-UNIFIL monitoring of Resolution 1701. For India, it affects troops and its claim for UNSC permanent membership based on peacekeeping.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN peacekeeping and India's role",
+    "West Asia"
+   ],
+   "psir": [
+    "IR: UN, India's peacekeeping"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "India as the largest consistent contributor to UN peacekeepers",
+    "kind": "thematic",
+    "note": "Peacekeeping role"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Recent trends in India's role in UN peacekeeping",
+    "kind": "thematic",
+    "note": "Operational trends"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "India's UN peacekeeping role as ground for permanent UNSC seat",
+    "kind": "thematic",
+    "note": "Link to UNSC reform"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UNIFIL: 19 March 1978; Resolutions 425 and 426; HQ at Naqoura, southern Lebanon.",
+    "Resolution 1701 (2006) is the framework for the Blue Line ceasefire.",
+    "Resolution 2790 (2025): last extension to 31 December 2026, withdrawal within one year."
+   ],
+   "traps": [
+    "UNIFIL is not an observer mission like UNTSO; it is a peacekeeping force.",
+    "The Blue Line is the UN-drawn line of Israeli withdrawal (2000), not an official border."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Mission fatigue, budget cuts and US-Israel pressure to end it.",
+    "Peacekeeper safety and Indian contingent security.",
+    "Role of Lebanese Armed Forces after exit."
+   ],
+   "way": [
+    "A smaller political mission or liaison mechanism for Resolution 1701.",
+    "India to continue peacekeeping while pressing for TCC consultations in the Security Council."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNIFIL operates in:",
+    "opts": [
+     "Syria",
+     "Lebanon",
+     "Cyprus",
+     "Golan"
+    ],
+    "ans": "B",
+    "exp": "UNIFIL is in southern Lebanon."
+   },
+   {
+    "q": "Resolution 1701 (2006) ended hostilities between:",
+    "opts": [
+     "Israel and Syria",
+     "Israel and Hezbollah",
+     "Iran and Iraq",
+     "Egypt and Israel"
+    ],
+    "ans": "B",
+    "exp": "The 2006 war between Israel and Hezbollah."
+   }
+  ],
+  "angles": [
+   "What does the end of UNIFIL mean for UN peacekeeping and for India?",
+   "Is UN peacekeeping losing relevance?"
+  ],
+  "examples": [
+   "Indian peacekeepers in UNIFIL and UNMISS.",
+   "UN 80 review of peace operations (2025)."
+  ],
+  "data": [
+   {
+    "type": "report",
+    "title": "UN Security Council Resolution 2790 (2025)",
+    "body": "UNSC, 28 August 2025: unanimous final extension of UNIFIL to 31 December 2026; withdrawal in 2027; SG options on 1701 by 1 June 2026. Follow-up beyond Aug 2026 not checked.",
+    "src": "https://peacekeeping.un.org/en/security-council-extends-unifils-mandate-resolution-2790-2025"
+   }
+  ],
+  "src": [
+   {
+    "t": "UN Peacekeeping: Resolution 2790",
+    "u": "https://peacekeeping.un.org/en/security-council-extends-unifils-mandate-resolution-2790-2025"
+   }
+  ]
+ },
+ {
+  "id": "0307-nam-delhi-1983",
+  "date": "1983-03-07",
+  "year": 1983,
+  "title": "Seventh Non-Aligned Movement Summit, New Delhi",
+  "cat": "IR",
+  "age": 45,
+  "label": "45th anniversary",
+  "bg": "India hosted the 7th NAM Summit at Vigyan Bhavan on 7-12 March 1983. Indira Gandhi took over as NAM chair from Fidel Castro and steered the New Delhi Message and Political Declaration, which pushed disarmament and a New International Economic Order.",
+  "facts": [
+   "Held 7-12 March 1983 in New Delhi (venue shifted from Baghdad because of the Iran-Iraq war); Indira Gandhi chaired NAM until 1986 and was succeeded by Zimbabwe's Robert Mugabe at Harare.",
+   "Fidel Castro handed over the chair; the summit highlighted North-South dialogue and the call for a New International Economic Order.",
+   "It also dealt with the Iran-Iraq war, Palestine, Afghanistan and apartheid in South Africa.",
+   "NAM began at Belgrade in 1961; its first conference of Heads was held there.",
+   "India's role as a founding member through Nehru, Tito, Nasser, Sukarno and Nkrumah."
+  ],
+  "present": "NAM relevance is now debated as India follows multi-alignment and strategic autonomy; the 45th anniversary is a hook for comparing NAM, Non-Alignment 2.0 and the Global South summits.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "ESSAY"
+   ],
+   "micro": [
+    "Non-Aligned Movement",
+    "Evolution of India's foreign policy"
+   ],
+   "psir": [
+    "India's foreign policy: Nehru era to present"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "India's contribution to NAM and contemporary relevance",
+    "kind": "direct",
+    "note": "Core NAM question"
+   },
+   {
+    "y": 2017,
+    "paper": "ESSAY",
+    "theme": "Has the Non-Alignment Movement lost its relevance in a multipolar world?",
+    "kind": "direct",
+    "note": "Essay on NAM relevance"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Significance of NAM as unique contribution of the non-Western world",
+    "kind": "direct",
+    "note": "NAM's meaning"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "17th NAM Summit in Venezuela; Non-alignment 1.0 versus 2.0",
+    "kind": "direct",
+    "note": "NAM summits and doctrine"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "7th NAM Summit: New Delhi, 7-12 March 1983; Indira Gandhi chair 1983-86.",
+    "First NAM summit: Belgrade, 1961; Bandung Conference was in 1955 (not a NAM summit).",
+    "Major themes: disarmament, NIEO, apartheid, Palestine."
+   ],
+   "traps": [
+    "Bandung 1955 laid the principles; the first official NAM summit was Belgrade 1961.",
+    "Delhi hosted the 1983 summit; the 1961 first summit was not in India."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Relevance of NAM after the Cold War.",
+    "India's current strategic autonomy and the Global South voice.",
+    "Criticism that NAM was pro-Soviet at times."
+   ],
+   "way": [
+    "Rebrand NAM's economic agenda via South-South cooperation.",
+    "India to lead the Voice of Global South Summits."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first NAM Summit was held at:",
+    "opts": [
+     "Delhi",
+     "Belgrade",
+     "Cairo",
+     "Harare"
+    ],
+    "ans": "B",
+    "exp": "Belgrade, 1961."
+   },
+   {
+    "q": "Who chaired NAM after the 1983 Delhi Summit?",
+    "opts": [
+     "Fidel Castro",
+     "Indira Gandhi",
+     "Rajiv Gandhi",
+     "Nelson Mandela"
+    ],
+    "ans": "B",
+    "exp": "Indira Gandhi became NAM chair."
+   }
+  ],
+  "angles": [
+   "From non-alignment to multi-alignment: continuity or break?",
+   "Examine India's contribution to NAM and its relevance today."
+  ],
+  "examples": [
+   "Voice of Global South Summit 2023, G20 New Delhi 2023.",
+   "Non-Alignment 2.0 (2012) report."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NAM official history",
+    "u": "https://www.mea.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0316-halabja-1988",
+  "date": "1988-03-16",
+  "year": 1988,
+  "title": "Halabja chemical attack",
+  "cat": "Security",
+  "age": 40,
+  "label": "Ruby (40th)",
+  "bg": "On 16 March 1988 Iraqi aircraft attacked the Kurdish town of Halabja with mustard gas and nerve agents during the Iran-Iraq war. Estimated deaths were several thousand civilians; it is the largest chemical attack on a civilian population in history.",
+  "facts": [
+   "Occurred on 16 March 1988 in northern Iraq's Halabja, during the Iran-Iraq war and the Anfal campaign against Kurds.",
+   "Estimated deaths are between roughly 3,000 and 5,000 civilians, with thousands injured.",
+   "Ordered by Saddam Hussein's regime; Ali Hassan al-Majid ('Chemical Ali') was later sentenced to death for Halabja (January 2010) and executed.",
+   "The Chemical Weapons Convention was adopted in 1992, opened for signature in January 1993 and entered into force on 29 April 1997, establishing the OPCW at The Hague.",
+   "India is a party to the CWC; the OPCW received the Nobel Peace Prize in 2013."
+  ],
+  "present": "Chemical-weapon use in Syria and allegations elsewhere keep the CWC and OPCW in the news; the 40th year recalls states' responsibility for atrocity crimes and R2P.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Weapons of mass destruction treaties",
+    "Human rights and atrocity crimes"
+   ],
+   "psir": [
+    "IR: arms control, R2P"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "OPCW statements",
+    "kind": "thematic",
+    "note": "CWC and OPCW"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Collective security and R2P: scope and methods",
+    "kind": "thematic",
+    "note": "Atrocity prevention"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Halabja: 16 March 1988; Kurdish town; Saddam Hussein era.",
+    "CWC adopted 1992/opened 1993, in force 29 April 1997; OPCW in The Hague.",
+    "India ratified the CWC in 1996 and is a founding party."
+   ],
+   "traps": [
+    "The OPCW is not a UN agency but works with the UN; the Biological Weapons Convention does not have an equivalent verification body.",
+    "Halabja is in Iraq's Kurdistan region, not Iran."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Use of chemical weapons by states and impunity.",
+    "International response during the Cold War: silence and strategic interests.",
+    "Accountability mechanisms and universal jurisdiction."
+   ],
+   "way": [
+    "Strengthen OPCW inspection and attribution.",
+    "Universalise CWC membership."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The OPCW headquarters is at:",
+    "opts": [
+     "Geneva",
+     "Vienna",
+     "The Hague",
+     "New York"
+    ],
+    "ans": "C",
+    "exp": "The Hague."
+   },
+   {
+    "q": "Halabja is associated with the use of chemical weapons against:",
+    "opts": [
+     "Iranians",
+     "Kurds",
+     "Kuwaitis",
+     "Syrians"
+    ],
+    "ans": "B",
+    "exp": "Kurdish civilians in Iraq."
+   }
+  ],
+  "angles": [
+   "Chemical weapons norms: strengths and failures.",
+   "Accountability for atrocity crimes: Halabja to Ghouta."
+  ],
+  "examples": [
+   "Syria's Ghouta attack in 2013.",
+   "OPCW Nobel Peace Prize 2013."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Halabja, Britannica",
+    "u": "https://www.britannica.com/event/Halabja-chemical-attack"
+   }
+  ]
+ },
+ {
+  "id": "0312-mumbai-blasts-1993",
+  "date": "1993-03-12",
+  "year": 1993,
+  "title": "Mumbai serial bomb blasts",
+  "cat": "Security",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 12 March 1993 a series of coordinated blasts (commonly counted as 12) struck Mumbai, including the Bombay Stock Exchange, killing about 257 people. It was India's first major urban terror attack linked to organised crime networks and cross-border backing, and led to the Vohra Committee.",
+  "facts": [
+   "Date: 12 March 1993; a series of coordinated explosions across Mumbai (commonly counted as 12; some accounts say 13), with 257 killed and 713 injured.",
+   "Prosecuted before a special TADA court; Yakub Memon was hanged on 30 July 2015.",
+   "The Vohra Committee report (1993) examined the criminal-politician-bureaucrat nexus.",
+   "TADA (1985) lapsed in 1995; POTA (2002) and later UAPA continued special terror law.",
+   "Followed the Ayodhya demolition (December 1992) and riots of Dec 1992-Jan 1993."
+  ],
+  "present": "The 35th year links to the evolution of anti-terror law, NIA (2008), UAPA amendments and organised-crime nexus issues; also the 26/11 attack of 2008.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Internal security: terrorism and organised crime",
+    "Criminalisation of politics"
+   ],
+   "psir": [
+    "Indian government and politics: security and law"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Terrorism as a global scourge: manifestation in India and countermeasures",
+    "kind": "thematic",
+    "note": "Terror law and response"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Hearts and minds in terrorism-affected areas",
+    "kind": "thematic",
+    "note": "Counter-terror strategy"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Cross-border terror and SAARC",
+    "kind": "thematic",
+    "note": "Pakistan link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "12 March 1993 Mumbai blasts: 257 dead, 713 injured; blast count given as 12 (some say 13).",
+    "TADA lapsed in 1995; Vohra Committee reported in 1993.",
+    "NIA created by NIA Act 2008 after 26/11."
+   ],
+   "traps": [
+    "TADA was repealed/lapsed in 1995; POTA was enacted in 2002 and repealed in 2004.",
+    "Vohra Committee dealt with the criminal nexus, not with terror law itself."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Organised crime plus terror nexus.",
+    "Legislation versus civil liberties.",
+    "Intelligence-sharing and coastal security gaps."
+   ],
+   "way": [
+    "Strengthen NIA and state police intelligence.",
+    "Fast, fair trials to build credibility."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Vohra Committee dealt with:",
+    "opts": [
+     "Electoral reforms",
+     "Criminalisation of politics",
+     "Police reforms",
+     "Terror financing only"
+    ],
+    "ans": "B",
+    "exp": "It studied the criminal-politician-bureaucrat nexus."
+   },
+   {
+    "q": "Which law lapsed in 1995?",
+    "opts": [
+     "POTA",
+     "TADA",
+     "UAPA",
+     "MCOCA"
+    ],
+    "ans": "B",
+    "exp": "TADA lapsed in 1995."
+   }
+  ],
+  "angles": [
+   "Evolution of India's counter-terror law since 1993.",
+   "Organised crime and terror: a continuum?"
+  ],
+  "examples": [
+   "26/11 Mumbai attacks (2008) leading to NIA.",
+   "UAPA amendments in 2019."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "1993 Mumbai bombings overview",
+    "u": "https://www.britannica.com/event/Mumbai-bombings-of-1993"
+   }
+  ]
+ },
+ {
+  "id": "0316-kyoto-protocol-1998",
+  "date": "1998-03-16",
+  "year": 1998,
+  "title": "Kyoto Protocol opened for signature",
+  "cat": "Environment",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "The Kyoto Protocol was adopted in December 1997 and opened for signature on 16 March 1998. It set binding emission limits on developed (Annex I) countries and created three market mechanisms, entering into force in 2005.",
+  "facts": [
+   "Adopted 11 December 1997 at COP3; opened for signature 16 March 1998; entered into force 16 February 2005.",
+   "Binding targets only for Annex I countries, reflecting common but differentiated responsibilities.",
+   "Mechanisms: Emissions Trading, Joint Implementation, Clean Development Mechanism (CDM).",
+   "First commitment period 2008-2012; the Doha Amendment (2012) set a second period to 2020.",
+   "India ratified in 2002; the US signed but did not ratify; Canada withdrew in 2011."
+  ],
+  "present": "The 30th year is a hook for carbon markets: Article 6 of the Paris Agreement and India's Carbon Credit Trading Scheme revive CDM lessons.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Climate change conventions: UNFCCC, Kyoto, Paris",
+    "Carbon markets"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Kyoto Protocol entry into force and subject",
+    "kind": "direct",
+    "note": "Kyoto facts"
+   },
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "Carbon credits statements",
+    "kind": "thematic",
+    "note": "Kyoto link"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Annex-I, CER, CDM terms",
+    "kind": "thematic",
+    "note": "Kyoto mechanisms"
+   },
+   {
+    "y": 2014,
+    "paper": "GS3",
+    "theme": "Pursuit of carbon credits and CDM under UNFCCC",
+    "kind": "direct",
+    "note": "CDM issue"
+   },
+   {
+    "y": 2022,
+    "paper": "GS3",
+    "theme": "Global warming and Kyoto Protocol control measures",
+    "kind": "direct",
+    "note": "Kyoto in answer"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Opened 16 March 1998; in force 16 February 2005; entry required ratification by 55 parties covering 55 percent of Annex I emissions.",
+    "Kyoto deals with greenhouse gases, not ozone depletion (Montreal Protocol).",
+    "Paris Agreement (2015) replaced Annex I-only targets with NDCs for all."
+   ],
+   "traps": [
+    "Kyoto Protocol is about GHGs; the Montreal Protocol is about ozone-depleting substances.",
+    "Kyoto's targets were binding; Paris NDCs are nationally determined."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Differentiated responsibility and the developing-country exemption.",
+    "Weaknesses: US non-ratification, carbon leakage, CDM credit glut.",
+    "Shift from top-down to bottom-up approach."
+   ],
+   "way": [
+    "Use Article 6 rules to integrate carbon markets and avoid double counting.",
+    "Climate finance with transparent tracking."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which of the following is a Kyoto mechanism?",
+    "opts": [
+     "Clean Development Mechanism",
+     "Green Climate Fund",
+     "Global Environment Facility",
+     "Adaptation Fund Board"
+    ],
+    "ans": "A",
+    "exp": "CDM is a Kyoto flexibility mechanism."
+   },
+   {
+    "q": "The Kyoto Protocol entered into force in:",
+    "opts": [
+     "1997",
+     "2002",
+     "2005",
+     "2015"
+    ],
+    "ans": "C",
+    "exp": "16 February 2005."
+   }
+  ],
+  "angles": [
+   "Compare Kyoto and Paris on differentiation and legal bindingness.",
+   "How should India use carbon markets?"
+  ],
+  "examples": [
+   "India's Carbon Credit Trading Scheme (2023 framework).",
+   "Clean Development Mechanism projects in India: wind and biomass."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNFCCC Kyoto Protocol",
+    "u": "https://unfccc.int/kyoto_protocol"
+   }
+  ]
+ },
+ {
+  "id": "0304-bbnj-text-agreed-2023",
+  "date": "2023-03-04",
+  "year": 2023,
+  "title": "BBNJ (High Seas Treaty): text agreed at UN, New York",
+  "cat": "Environment",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "Negotiators finalised the text of the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement on 4 March 2023 after two weeks at UN Headquarters. It was formally adopted on 19 June 2023 and entered into force on 17 January 2026, creating rules for marine biodiversity in the high seas.",
+  "facts": [
+   "Text agreed on the night of 4 March 2023 at the resumed fifth session of the Intergovernmental Conference (IGC-5), New York.",
+   "Formally adopted by consensus on 19 June 2023 (Russia distanced itself by a footnote); opened for signature on 20 September 2023.",
+   "It is the third implementing agreement under UNCLOS, after the 1994 Part XI Agreement and the 1995 Fish Stocks Agreement.",
+   "Reached the 60th ratification on 19 September 2025; entered into force on 17 January 2026, 120 days later.",
+   "Four pillars: marine genetic resources with benefit-sharing, area-based management tools including marine protected areas, environmental impact assessments, capacity building and technology transfer.",
+   "The first Conference of the Parties must meet within one year of entry into force, that is by 17 January 2027."
+  ],
+  "present": "Implementation, COP decisions and the 30-by-30 ocean protection target (Kunming-Montreal framework) are the live issues. India signed in September 2024; reports of Cabinet approval of ratification in December 2026 and of COP1 in January 2027 come from single sources and should be rechecked. COP1 should precede March 2028, so decisions on institutions may be in the news.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Marine biodiversity and conservation",
+    "International treaties and conventions on environment",
+    "UNCLOS and global commons"
+   ],
+   "psir": [
+    "Global commons and international law"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "What is UNCLOS? Explain its salient features",
+    "kind": "thematic",
+    "note": "BBNJ is an implementing agreement under UNCLOS; the question tests the parent treaty"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "BBNJ adopted 19 June 2023; in force 17 January 2026 after 60 ratifications.",
+    "BBNJ is an implementing agreement under UNCLOS covering areas beyond national jurisdiction.",
+    "Text agreed 4 March 2023; adoption was a separate, later step."
+   ],
+   "traps": [
+    "Agreement of text (4 March 2023), adoption (19 June 2023), signature opening (20 September 2023) and entry into force (17 January 2026) are four different dates.",
+    "BBNJ covers areas beyond national jurisdiction (high seas and the Area), not Exclusive Economic Zones, which stay under coastal-state jurisdiction."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Closes a governance gap: the high seas cover about two-thirds of the ocean with no biodiversity regime.",
+    "Benefit-sharing from marine genetic resources: tension between developed states with research capacity and developing states.",
+    "Overlap with existing bodies (regional fisheries organisations, International Seabed Authority) and enforcement on the high seas."
+   ],
+   "way": [
+    "Quick operationalisation of the COP, scientific body and clearing-house, with funded capacity building for developing states.",
+    "Align domestic law and research policy (India's Deep Ocean Mission) with benefit-sharing and EIA obligations."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The BBNJ Agreement is an implementing agreement under which treaty?",
+    "opts": [
+     "CBD",
+     "UNCLOS",
+     "MARPOL",
+     "CITES"
+    ],
+    "ans": "B",
+    "exp": "It is the third implementing agreement under UNCLOS (1982)."
+   },
+   {
+    "q": "The BBNJ Agreement entered into force on:",
+    "opts": [
+     "19 June 2023",
+     "20 September 2023",
+     "17 January 2026",
+     "4 March 2023"
+    ],
+    "ans": "C",
+    "exp": "It entered into force 120 days after the 60th ratification (19 September 2025)."
+   }
+  ],
+  "angles": [
+   "How does the BBNJ Agreement change governance of the global commons? Discuss its significance for India.",
+   "Critically examine benefit-sharing from marine genetic resources in the BBNJ Agreement."
+  ],
+  "examples": [
+   "30-by-30 target in the Kunming-Montreal Global Biodiversity Framework.",
+   "India's Deep Ocean Mission as a stakeholder in high-seas research."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "BBNJ Agreement status",
+    "body": "UN, 2023-2026: adopted 19 June 2023; 60 ratifications on 19 September 2025; in force 17 January 2026; COP1 due within a year of entry into force.",
+    "src": "https://www.lse.ac.uk/granthaminstitute/explainers/what-is-the-bbnj-agreement-on-the-conservation-and-sustainable-use-of-marine-biological-diversity/"
+   }
+  ],
+  "src": [
+   {
+    "t": "ENB summary of IGC5 resumed session, 20 Feb-4 Mar 2023",
+    "u": "https://enb.iisd.org/marine-biodiversity-beyond-national-jurisdiction-bbnj-igc5-resumed-summary"
+   },
+   {
+    "t": "LSE Grantham explainer on BBNJ",
+    "u": "https://www.lse.ac.uk/granthaminstitute/explainers/what-is-the-bbnj-agreement-on-the-conservation-and-sustainable-use-of-marine-biological-diversity/"
+   }
+  ]
+ },
+ {
+  "id": "0310-saudi-iran-beijing-2023",
+  "date": "2023-03-10",
+  "year": 2023,
+  "title": "Saudi Arabia-Iran restore relations through China-brokered Beijing statement",
+  "cat": "IR",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 10 March 2023 Saudi Arabia and Iran announced in Beijing, after talks from 6 to 10 March, that they would resume diplomatic relations and reopen embassies. Saudi Arabia had cut ties in January 2016 after its missions in Iran were stormed. China's role as mediator was the surprise.",
+  "facts": [
+   "Joint trilateral statement by China, Saudi Arabia and Iran issued in Beijing on 10 March 2023, after talks from 6 to 10 March.",
+   "Signed for Iran by Ali Shamkhani and for Saudi Arabia by Musaad bin Mohammed Al-Aiban.",
+   "The two sides agreed to reopen embassies and missions within two months, and to respect sovereignty and non-interference.",
+   "The statement also reactivated the 2001 security cooperation agreement and the 1998 general cooperation agreement.",
+   "Iran's embassy in Riyadh reopened on 6 June 2023 and ambassadors were exchanged in September 2023.",
+   "The rupture dated from 2016, after protesters stormed Saudi missions in Iran following the execution of a Shia cleric."
+  ],
+  "present": "The fifth anniversary invites an audit of the deal: it has lasted, though regional conflict since October 2023 has tested it. It is a reference case for China's rising mediation role in West Asia and for India's multi-alignment, energy security, Chabahar and Gulf-diaspora interests.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and West Asia",
+    "Role of China in West Asia",
+    "Effect of policies of developed and developing countries on India"
+   ],
+   "psir": [
+    "India's foreign policy: West Asia",
+    "Regional rivalries and great-power mediation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "West Asia as a tangle of rivalries, bargains and anxieties; India's recognition",
+    "kind": "thematic",
+    "note": "Saudi-Iran rivalry is the central axis"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Significance of the West Asia Quad in India's Look West policy",
+    "kind": "thematic",
+    "note": "India's West Asia outreach"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear pact controversy and Indian national interest",
+    "kind": "thematic",
+    "note": "Iran's place in India's interests"
+   },
+   {
+    "y": 2023,
+    "paper": "PRELIMS",
+    "theme": "Israel's relations with Arab states and the Arab Peace Initiative",
+    "kind": "thematic",
+    "note": "West Asian normalisation; Saudi diplomacy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Saudi-Iran Beijing statement: 10 March 2023, mediated by China.",
+    "Saudi Arabia had broken ties with Iran in January 2016.",
+    "Iran's embassy in Riyadh reopened in June 2023."
+   ],
+   "traps": [
+    "The deal restored diplomatic ties; it is not a peace treaty and did not end proxy rivalries.",
+    "Iraq and Oman hosted earlier rounds of talks; Beijing hosted the final round."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "China's rise as mediator versus the long US security role in the Gulf.",
+    "Effect on Yemen, Lebanon and Iraq, where Saudi-Iran rivalry played out.",
+    "Opportunity and limits for India: energy, Chabahar-INSTC connectivity, Look West, diaspora safety."
+   ],
+   "way": [
+    "Keep balanced ties with both capitals and Israel while backing de-escalation and connectivity projects.",
+    "Use I2U2, IMEC and India's multilateral presence to support Gulf stability without taking sides."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The March 2023 agreement restoring Saudi Arabia-Iran relations was brokered by:",
+    "opts": [
+     "Oman",
+     "Iraq",
+     "China",
+     "Qatar"
+    ],
+    "ans": "C",
+    "exp": "The trilateral statement was issued in Beijing with China as mediator."
+   },
+   {
+    "q": "Saudi Arabia broke diplomatic relations with Iran in:",
+    "opts": [
+     "1979",
+     "2016",
+     "2003",
+     "2011"
+    ],
+    "ans": "B",
+    "exp": "Relations were cut in January 2016 after Saudi missions were attacked in Iran."
+   }
+  ],
+  "angles": [
+   "Assess China's role in the Saudi-Iran rapprochement and its implications for India.",
+   "Does the Saudi-Iran thaw advance or constrain India's West Asia policy?"
+  ],
+  "examples": [
+   "China's Global Security Initiative (2022) as backdrop.",
+   "India's Chabahar port and the India-Middle East-Europe Economic Corridor."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NPR: Saudi Arabia and Iran restore ties with China's help",
+    "u": "https://www.npr.org/2023/03/10/1162562242/saudi-arabia-iran-relations-china-analysis"
+   },
+   {
+    "t": "Al Jazeera: Iran and Saudi agree to restore relations",
+    "u": "https://www.aljazeera.com/news/2023/3/10/iran-and-saudi-agree-to-restore-relations"
+   }
+  ]
+ }
+]

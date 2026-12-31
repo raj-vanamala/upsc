@@ -1,0 +1,924 @@
+[
+ {
+  "id": "0125-srikrishna-commission-1993",
+  "date": "1993-01-25",
+  "year": 1993,
+  "title": "Srikrishna Commission appointed on the Bombay riots",
+  "cat": "Society",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "After the December 1992 to January 1993 Bombay riots, the Maharashtra government appointed a one-man commission under Justice B N Srikrishna in January 1993. It was disbanded in January 1996 and reinstated on 28 May 1996 with its remit widened to the March 1993 blasts; its 1998 report was never acted upon.",
+  "facts": [
+   "Appointed on 25 January 1993 by the Maharashtra government (Home Department notification) under the Commissions of Inquiry Act 1952, headed by Justice B N Srikrishna.",
+   "The Shiv Sena-led government disbanded it in January 1996; it was reinstated on 28 May 1996 with its remit widened to cover the March 1993 Mumbai blasts.",
+   "The commission examined witnesses for about five years until 1998; the report was submitted in 1998 (exact date not verified).",
+   "The report indicted political leaders and police conduct; the Maharashtra government rejected the recommendations, which have not been acted upon.",
+   "Commissions of Inquiry Act 1952 makes reports non-binding; action is at government's discretion."
+  ],
+  "present": "Reports of Commissions of Inquiry and their follow-up remain a governance issue; communal-violence prevention bills and police reforms recall its recommendations.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS3"
+   ],
+   "micro": [
+    "Commissions of Inquiry",
+    "Communal violence",
+    "Police reforms"
+   ],
+   "psir": [
+    "Indian politics: communalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS1",
+    "theme": "Communalism arises either due to power struggle or relative deprivation",
+    "kind": "thematic",
+    "note": "Causes of communal violence"
+   },
+   {
+    "y": 2017,
+    "paper": "GS1",
+    "theme": "Religiousness vs communalism",
+    "kind": "thematic",
+    "note": "Communalism"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Srikrishna Commission examined the 1992-93 Bombay riots.",
+    "Commissions of Inquiry Act 1952 governs such inquiries.",
+    "Justice Srikrishna also chaired the 2017-18 data protection committee."
+   ],
+   "traps": [
+    "Commission of inquiry findings are not binding.",
+    "Do not confuse with Liberhan Commission (Babri demolition) or Nanavati-Shah (Godhra)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Accountability: delays and non-implementation.",
+    "Police bias and communal policing.",
+    "Institutional remedy: statutory tabling, Action Taken Reports."
+   ],
+   "way": [
+    "Mandatory tabling and time-bound action-taken reports.",
+    "Police reform following Prakash Singh directions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Act governs commissions of inquiry in India?",
+    "opts": [
+     "Commissions of Inquiry Act 1952",
+     "CrPC 1973",
+     "Police Act 1861",
+     "RTI Act 2005"
+    ],
+    "ans": "A",
+    "exp": "Act of 1952."
+   },
+   {
+    "q": "The Srikrishna Commission (1993) inquired into",
+    "opts": [
+     "Bombay riots",
+     "Godhra",
+     "Babri demolition",
+     "1984 riots"
+    ],
+    "ans": "A",
+    "exp": "Bombay riots 1992-93."
+   }
+  ],
+  "angles": [
+   "Why do commission reports gather dust? Reform of the inquiry mechanism."
+  ],
+  "examples": [
+   "Liberhan Commission.",
+   "Prakash Singh case (2006) police reform."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Srikrishna Commission",
+    "u": "https://en.wikipedia.org/wiki/Srikrishna_Commission"
+   },
+   {
+    "t": "HRW: Communal violence and denial of justice",
+    "u": "https://hrw.org/report/1996/04/01/communal-violence-and-denial-justice"
+   }
+  ]
+ },
+ {
+  "id": "0109-pbd-2003",
+  "date": "2003-01-09",
+  "year": 2003,
+  "title": "First Pravasi Bharatiya Divas",
+  "cat": "IR",
+  "age": 25,
+  "label": "25th (Silver) anniversary",
+  "bg": "The first Pravasi Bharatiya Divas was held in New Delhi in January 2003. It is observed on 9 January, the day Gandhi returned from South Africa in 1915. It followed the L M Singhvi High Level Committee on the Indian Diaspora (2002).",
+  "facts": [
+   "First PBD held in 2003 in New Delhi; date marks Gandhi's return on 9 January 1915. (from memory)",
+   "PBD was annual until 2015 and has been biennial since. (from memory)",
+   "Recent editions: Indore (2023, 8-10 January) and Bhubaneswar (2025, 8-10 January).",
+   "The 19th edition is scheduled for 7-9 January 2027 in Kolkata (MEA, announced October 2026); theme 'Return to Roots'.",
+   "OCI card was introduced in 2005; PIO and OCI schemes merged in 2015. (from memory)"
+  ],
+  "present": "PBD is biennial: the 2027 Kolkata edition (7-9 January 2027, scheduled) is the latest before January 2028, so no main convention is expected in January 2028 (to be checked); diaspora policy covers remittances, emigration bill and Gulf workers' welfare.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS1"
+   ],
+   "micro": [
+    "Indian diaspora",
+    "Overseas Citizenship of India",
+    "Remittances"
+   ],
+   "psir": [
+    "India's foreign policy: diaspora"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "India's global diaspora as living bridge and economic and knowledge network",
+    "kind": "direct",
+    "note": "Diaspora asked 2026"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Economic and political benefits of Indian diaspora in the West",
+    "kind": "thematic",
+    "note": "Diaspora"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Diaspora role in US and Europe politics and economy",
+    "kind": "thematic",
+    "note": "Diaspora"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "Role of Indian diaspora in Indo-US relations",
+    "kind": "thematic",
+    "note": "Diaspora in IFP"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "PBD is observed on 9 January.",
+    "Singhvi Committee (2002) led to PBD and OCI.",
+    "India is the world's largest recipient of remittances."
+   ],
+   "traps": [
+    "PBD marks Gandhi's return in 1915, not his departure to South Africa.",
+    "OCI is not dual citizenship."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Remittances and investment.",
+    "Soft power and diaspora diplomacy.",
+    "Welfare issues: Gulf labour, consular support."
+   ],
+   "way": [
+    "Modernise emigration law and welfare funds.",
+    "Skill-linked migration partnerships."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Pravasi Bharatiya Divas is celebrated on",
+    "opts": [
+     "9 January",
+     "12 January",
+     "26 January",
+     "30 January"
+    ],
+    "ans": "A",
+    "exp": "Gandhi returned on 9 January 1915."
+   },
+   {
+    "q": "PBD has been held every two years since",
+    "opts": [
+     "2015",
+     "2010",
+     "2005",
+     "2020"
+    ],
+    "ans": "A",
+    "exp": "Biennial since 2015."
+   }
+  ],
+  "angles": [
+   "Diaspora as strategic asset or liability?"
+  ],
+  "examples": [
+   "Bhubaneswar PBD 2025.",
+   "OCI scheme."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Pravasi Bharatiya Divas",
+    "u": "https://en.wikipedia.org/wiki/Pravasi_Bharatiya_Divas"
+   },
+   {
+    "t": "DD News: 19th PBD, Kolkata, 7-9 Jan 2027",
+    "u": "https://ddnews.gov.in/en/19th-pravasi-bharatiya-diwas-convention-to-be-held-in-kolkata-from-january-7-9-2027/"
+   }
+  ]
+ },
+ {
+  "id": "0110-north-korea-npt-2003",
+  "date": "2003-01-10",
+  "year": 2003,
+  "title": "North Korea announces NPT withdrawal",
+  "cat": "Security",
+  "age": 25,
+  "label": "25th (Silver) anniversary",
+  "bg": "On 10 January 2003 North Korea announced withdrawal from the NPT after the October 2002 dispute over a uranium-enrichment programme and the collapse of the 1994 Agreed Framework. The country has since conducted six nuclear tests (2006-2017).",
+  "facts": [
+   "Announced on 10 January 2003 (Article X requires three months' notice with reasons to the UNSC); North Korea argued it needed no new notice as it had suspended its 1993 withdrawal, and the legality is disputed.",
+   "North Korea joined the NPT in 1985 as a non-nuclear-weapon state.",
+   "The 1994 Agreed Framework with the US collapsed in 2002 (from memory).",
+   "Six-Party Talks began in August 2003 (from memory).",
+   "Six nuclear tests between 2006 and 2017 (2006, 2009, 2013, January 2016, September 2016, 2017)."
+  ],
+  "present": "North Korea's missile tests, Russia-DPRK military ties and regional proliferation are part of IR current affairs; India's NPT stance of rejecting the treaty as discriminatory is contrasted.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "GS3"
+   ],
+   "micro": [
+    "Nuclear proliferation",
+    "Korean peninsula",
+    "NPT"
+   ],
+   "psir": [
+    "Nuclear non-proliferation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "North Korea nuclear threat and American hegemony in Asia",
+    "kind": "direct",
+    "note": "North Korea nuclear programme"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT has failed to achieve global disarmament; deficiencies",
+    "kind": "thematic",
+    "note": "NPT"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Reasons behind India's refusal to sign the NPT",
+    "kind": "thematic",
+    "note": "NPT"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's persistent refusal to sign the NPT",
+    "kind": "thematic",
+    "note": "NPT"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "North Korea announced NPT withdrawal on 10 January 2003.",
+    "NPT Article X allows withdrawal with three months' notice.",
+    "Six-Party Talks included both Koreas, US, China, Japan and Russia."
+   ],
+   "traps": [
+    "India never joined NPT; North Korea joined and left.",
+    "Six-Party Talks are different from the 2018 Singapore summit."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "NPT weaknesses: withdrawal clause and verification.",
+    "Sanctions limits and role of China.",
+    "India's concerns over proliferation linkages."
+   ],
+   "way": [
+    "Diplomatic engagement with sanctions enforcement.",
+    "Strengthen export controls and nuclear supplier regimes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which NPT article governs withdrawal?",
+    "opts": [
+     "Article X",
+     "Article VI",
+     "Article IV",
+     "Article II"
+    ],
+    "ans": "A",
+    "exp": "Three months' notice."
+   },
+   {
+    "q": "Six-Party Talks did NOT include",
+    "opts": [
+     "India",
+     "China",
+     "Japan",
+     "Russia"
+    ],
+    "ans": "A",
+    "exp": "Participants were the two Koreas, US, China, Japan, Russia."
+   }
+  ],
+  "angles": [
+   "Is the NPT regime eroding? North Korea's case."
+  ],
+  "examples": [
+   "2017 hydrogen bomb test.",
+   "Iran JCPOA."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "North Korea and the NPT",
+    "u": "https://www.armscontrol.org/factsheets/dprkchron"
+   },
+   {
+    "t": "Arms Control Association: North Korea profile",
+    "u": "https://www.armscontrol.org/factsheets/northkoreaprofile"
+   }
+  ]
+ },
+ {
+  "id": "0123-verma-committee-2013",
+  "date": "2013-01-23",
+  "year": 2013,
+  "title": "Justice Verma Committee report on laws against sexual violence",
+  "cat": "Society",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "After the 16 December 2012 Delhi gang rape, the government set up a three-member committee under Justice J S Verma on 23 December 2012. It submitted its report on 23 January 2013, leading to the Criminal Law (Amendment) Ordinance of 3 February 2013 and the Act of 2013.",
+  "facts": [
+   "Committee constituted on 23 December 2012; report submitted on 23 January 2013.",
+   "Ordinance notified on 3 February 2013; Lok Sabha passed the Bill on 19 March and Rajya Sabha on 21 March 2013.",
+   "Act amended the IPC, CrPC and Evidence Act; it added offences such as stalking, voyeurism and acid attack.",
+   "Report covered rape, sexual harassment, trafficking, child abuse, medical examination, police, electoral and educational reforms.",
+   "The Nirbhaya Fund was created in the 2013 Budget. (from memory)"
+  ],
+  "present": "The IPC offences are now under the Bharatiya Nyaya Sanhita (in force 1 July 2024); marital-rape exception remains debated.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS4"
+   ],
+   "micro": [
+    "Women's safety laws",
+    "Criminal law reform",
+    "Committees and commissions"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS4",
+    "theme": "Increasing sexual violence despite legal provisions; innovative measures",
+    "kind": "thematic",
+    "note": "Sexual violence and ethics of response"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Verma Committee had three members: Justice J S Verma, Justice Leila Seth, Gopal Subramanium.",
+    "Criminal Law (Amendment) Act 2013 added Sections 354A-D and 326A-B IPC.",
+    "Nirbhaya Fund was announced in Budget 2013."
+   ],
+   "traps": [
+    "The Act kept the marital-rape exception despite the committee's recommendation.",
+    "Juvenile Justice Act 2015 is separate from the 2013 Act."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal reform versus enforcement gap.",
+    "Police and judicial reforms.",
+    "Societal change and gender attitudes."
+   ],
+   "way": [
+    "Fast-track courts and forensic upgrade.",
+    "Sensitisation and accountability of police."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Verma Committee was constituted after",
+    "opts": [
+     "Delhi gang rape of December 2012",
+     "Shakti Mills case",
+     "Hathras case",
+     "Kathua case"
+    ],
+    "ans": "A",
+    "exp": "16 Dec 2012 incident."
+   },
+   {
+    "q": "The Criminal Law (Amendment) Act 2013 inserted which offence?",
+    "opts": [
+     "Stalking",
+     "Sedition",
+     "Dowry",
+     "Bigamy"
+    ],
+    "ans": "A",
+    "exp": "Section 354D."
+   }
+  ],
+  "angles": [
+   "Do tougher laws reduce sexual violence?"
+  ],
+  "examples": [
+   "Nirbhaya Fund.",
+   "Fast-track special courts."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "Justice Verma Committee Report 2013",
+    "body": "Three-member committee (Justice J S Verma, Justice Leila Seth, Gopal Subramanium) constituted 23 December 2012; report submitted 23 January 2013 within about a month; recommendations on rape laws, police and electoral reforms; partly adopted (Ordinance 3 February 2013; Lok Sabha 19 March, Rajya Sabha 21 March; assent 2 April, deemed in force from 3 February 2013).",
+    "src": "https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS: Justice Verma Committee report summary",
+    "u": "https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary"
+   }
+  ]
+ },
+ {
+  "id": "0101-dbt-2013",
+  "date": "2013-01-01",
+  "year": 2013,
+  "title": "Direct Benefit Transfer launched",
+  "cat": "Economy",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "Direct Benefit Transfer was launched on 1 January 2013 in 20 districts to deliver scholarships, pensions and other benefits straight into beneficiary accounts, linked with Aadhaar. It expanded with the JAM trinity and PAHAL LPG (2014).",
+  "facts": [
+   "Launched on 1 January 2013 in 20 districts for 7 central schemes, with 11 more districts added from 1 February 2013 (DBT flyer, PIB).",
+   "DBT Mission was first under the Planning Commission, moved to the Department of Expenditure in July 2013 (CAG), and is now placed under the Cabinet Secretariat (DBT Bharat portal).",
+   "JAM trinity: Jan Dhan, Aadhaar, Mobile (from memory).",
+   "PAHAL (LPG DBT) began in 2014 (from memory).",
+   "Aadhaar Act 2016 provided legal backing; Puttaswamy (2018) upheld Aadhaar with limits (from memory)."
+  ],
+  "present": "DBT now covers hundreds of schemes; GS3 questions on subsidy reform and leakages use DBT data; 15 years in 2028.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Subsidies and DBT",
+    "Aadhaar",
+    "Welfare delivery"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "GS2",
+    "theme": "DBT as progressive step with limitations",
+    "kind": "direct",
+    "note": "DBT evaluation"
+   },
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "Replacing price subsidy with DBT",
+    "kind": "direct",
+    "note": "Subsidy reform"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Aadhaar statements",
+    "kind": "thematic",
+    "note": "Aadhaar facts"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "DBT launched on 1 January 2013.",
+    "JAM stands for Jan Dhan, Aadhaar, Mobile.",
+    "PAHAL is the LPG DBT scheme."
+   ],
+   "traps": [
+    "DBT does not mean cash transfer only; in-kind also exist.",
+    "Aadhaar is not proof of citizenship."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Plugging leakages and savings.",
+    "Exclusion errors and digital divide.",
+    "Cash versus kind debate."
+   ],
+   "way": [
+    "Grievance redress and fallback options.",
+    "Aadhaar-bank seeding accuracy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "DBT was launched in",
+    "opts": [
+     "2013",
+     "2005",
+     "2016",
+     "2009"
+    ],
+    "ans": "A",
+    "exp": "1 January 2013."
+   },
+   {
+    "q": "JAM includes",
+    "opts": [
+     "Jan Dhan, Aadhaar, Mobile",
+     "Jobs, Aadhaar, Money",
+     "Jan Dhan, Agri, Micro",
+     "None"
+    ],
+    "ans": "A",
+    "exp": "JAM trinity."
+   }
+  ],
+  "angles": [
+   "DBT: efficiency gains versus exclusion."
+  ],
+  "examples": [
+   "PM-KISAN.",
+   "PAHAL."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "DBT Bharat",
+    "u": "https://dbtbharat.gov.in/"
+   },
+   {
+    "t": "DBT Bharat flyer",
+    "u": "https://www.dbtbharat.gov.in/data/documents/DBT%20Flyer%204-7-2016.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0112-four-judges-2018",
+  "date": "2018-01-12",
+  "year": 2018,
+  "title": "Four Supreme Court judges hold an unprecedented press conference",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 12 January 2018 Justices J Chelameswar, Ranjan Gogoi, Madan Lokur and Kurian Joseph publicly criticised the Chief Justice's allocation of cases. The episode put the 'master of the roster' power on the national agenda.",
+  "facts": [
+   "Held on 12 January 2018 by Justices Chelameswar, Gogoi, Lokur and Kurian Joseph, the four seniormost judges after the CJI.",
+   "They said the administration of the Supreme Court was not in order and objected to allocation of sensitive cases by CJI Dipak Misra.",
+   "The Supreme Court held in 2018 that the CJI is the master of the roster (Asok Pande, 2018; Shanti Bhushan v Supreme Court, 6 July 2018).",
+   "Seven opposition parties' impeachment notice against CJI Misra was rejected by Rajya Sabha Chairman Venkaiah Naidu on 23 April 2018.",
+   "Ranjan Gogoi became CJI in October 2018 (from memory)."
+  ],
+  "present": "Roster, collegium transparency and judicial accountability remain open questions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Judiciary: independence and accountability",
+    "Collegium",
+    "Judges removal"
+   ],
+   "psir": [
+    "Indian judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Evolution of collegium system, merits and demerits",
+    "kind": "thematic",
+    "note": "Judicial appointments"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Constitutional morality: judicial independence vs accountability",
+    "kind": "thematic",
+    "note": "Judicial accountability"
+   },
+   {
+    "y": 2019,
+    "paper": "PRELIMS",
+    "theme": "Impeachment of a Supreme Court judge, Judges (Inquiry) Act (UPSC CSE 2019)",
+    "kind": "thematic",
+    "note": "Removal process"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Four judges' press conference was on 12 January 2018.",
+    "CJI is the master of the roster (Shanti Bhushan, 6 July 2018).",
+    "Judges can be removed by Parliament under Article 124(4)."
+   ],
+   "traps": [
+    "Removal needs special majority and the Judges (Inquiry) Act 1968 process; the Chairman can admit or reject a notice.",
+    "The press conference was not a contempt finding."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Internal democracy of the Court.",
+    "Transparency in roster and collegium.",
+    "Public trust and judicial independence."
+   ],
+   "way": [
+    "Rule-based, published case allocation.",
+    "Collegium transparency and accountability."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "In 2018 the Supreme Court (Shanti Bhushan case) held that the CJI is",
+    "opts": [
+     "Master of the roster",
+     "Bound by seniors",
+     "Subject to collegium vote",
+     "Not empowered to allocate"
+    ],
+    "ans": "A",
+    "exp": "6 April 2018."
+   },
+   {
+    "q": "Judges of the Supreme Court are removed under",
+    "opts": [
+     "Article 124(4)",
+     "Article 217",
+     "Article 235",
+     "Article 356"
+    ],
+    "ans": "A",
+    "exp": "Impeachment procedure."
+   }
+  ],
+  "angles": [
+   "Judicial accountability without erosion of independence."
+  ],
+  "examples": [
+   "Judges (Inquiry) Act 1968.",
+   "NJAC struck down 2015."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in/"
+   },
+   {
+    "t": "Scroll: Naidu rejects impeachment notice",
+    "u": "https://scroll.in/latest/876575/scroll_in"
+   }
+  ]
+ },
+ {
+  "id": "0102-demonetisation-verdict-2023",
+  "date": "2023-01-02",
+  "year": 2023,
+  "title": "Supreme Court upholds demonetisation (4:1)",
+  "cat": "Economy",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 2 January 2023 a five-judge Constitution Bench (Vivek Narain Sharma v UoI) upheld the 8 November 2016 demonetisation by 4:1. Justice Gavai wrote for the majority (from memory); Justice B V Nagarathna dissented on Section 26(2) of the RBI Act.",
+  "facts": [
+   "Judgment delivered on 2 January 2023 by a five-judge bench headed by Justice S A Nazeer.",
+   "Majority held the decision was not violative of proportionality and followed consultation between Centre and RBI.",
+   "Section 26(2) RBI Act 1934 was read to cover all series of notes.",
+   "Justice Nagarathna dissented, holding it needed legislation.",
+   "Demonetisation of Rs 500 and Rs 1000 notes was announced on 8 November 2016. (from memory)"
+  ],
+  "present": "The judgment frames limits of judicial review over economic policy; the Rs 2000 note was withdrawn from circulation from 19 May 2023 (from memory).",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Demonetisation",
+    "Judicial review of economic policy",
+    "RBI Act"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Verdict was 4:1 on 2 January 2023.",
+    "Section 26(2) of the RBI Act deals with demonetisation power.",
+    "Justice Gavai authored the majority view."
+   ],
+   "traps": [
+    "The dissent held the move unlawful but could not restore status quo.",
+    "The Bench was a Constitution Bench, not a division bench."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Judicial restraint in economic policy.",
+    "Role of RBI versus Centre.",
+    "Economic effects: cash use, digital payments, informal sector."
+   ],
+   "way": [
+    "Statutory clarity on demonetisation power.",
+    "Evidence-based assessment of black-money outcomes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Supreme Court judgment on demonetisation was delivered on",
+    "opts": [
+     "2 January 2023",
+     "8 November 2016",
+     "26 November 2022",
+     "1 April 2023"
+    ],
+    "ans": "A",
+    "exp": "4:1 verdict."
+   },
+   {
+    "q": "Who dissented?",
+    "opts": [
+     "Justice B V Nagarathna",
+     "Justice Gavai",
+     "Justice Bopanna",
+     "Justice Nazeer"
+    ],
+    "ans": "A",
+    "exp": "Nagarathna."
+   }
+  ],
+  "angles": [
+   "Limits of judicial review on economic policy."
+  ],
+  "examples": [
+   "Digital payments (UPI) growth.",
+   "RBI annual report on returned notes."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Vivek Narain Sharma v Union of India (2023)",
+    "body": "Constitution Bench, 4:1, upheld demonetisation; dissent by Justice Nagarathna on need for legislation.",
+    "src": "https://theleaflet.in/governance-and-policy/supreme-court-upholds-2016-demonetisation-justice-nagarathna-differs-says-legislation-required-to-demonetise"
+   }
+  ],
+  "src": [
+   {
+    "t": "The Leaflet report",
+    "u": "https://theleaflet.in/governance-and-policy/supreme-court-upholds-2016-demonetisation-justice-nagarathna-differs-says-legislation-required-to-demonetise"
+   }
+  ]
+ },
+ {
+  "id": "0101-czechoslovakia-split-1993",
+  "date": "1993-01-01",
+  "year": 1993,
+  "title": "Czechoslovakia peacefully dissolves into Czech Republic and Slovakia",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 1 January 1993 Czechoslovakia dissolved into the Czech Republic and Slovakia, the Velvet Divorce, without violence. It followed the 1989 Velvet Revolution and contrasts with the violent break-up of Yugoslavia.",
+  "facts": [
+   "Dissolved on 1 January 1993 (EBSCO, Wikipedia).",
+   "Called the Velvet Divorce, echoing the bloodless Velvet Revolution of 1989.",
+   "Assets were divided in a 2:1 ratio (reported).",
+   "Both states later joined NATO and the EU (from memory).",
+   "Contrast with Yugoslavia's violent dissolution from 1991 (from memory)."
+  ],
+  "present": "Secession and self-determination debates (Scotland, Catalonia) and post-Soviet state formation recur in IR; the Czech Republic is an EU partner of India.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Post-Cold War world",
+    "Redrawing of national boundaries"
+   ],
+   "psir": [
+    "End of Cold War",
+    "Nation-state"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet disintegration on developing nations",
+    "kind": "thematic",
+    "note": "Post-Cold War state formation"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Russian expansionism and Greater Russia on Soviet lines",
+    "kind": "thematic",
+    "note": "Post-Soviet order"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Czechoslovakia dissolved on 1 January 1993.",
+    "Prague Spring 1968 and Velvet Revolution 1989 preceded it.",
+    "Czech Republic and Slovakia joined the EU in 2004 (from memory)."
+   ],
+   "traps": [
+    "Velvet Revolution (1989) is different from the Velvet Divorce (1993).",
+    "Czechoslovakia split peacefully; Yugoslavia did not."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peaceful vs violent dissolution models.",
+    "Nationalism and federal asymmetry.",
+    "Lessons for multi-ethnic states and India's reading of self-determination."
+   ],
+   "way": [
+    "Study the case with Yugoslavia and the USSR for comparative treatment."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Velvet Divorce refers to",
+    "opts": [
+     "Peaceful split of Czechoslovakia in 1993",
+     "Fall of the Berlin Wall",
+     "Reunification of Germany",
+     "Breakup of Yugoslavia"
+    ],
+    "ans": "A",
+    "exp": "Czechoslovakia dissolved into two states on 1 January 1993."
+   },
+   {
+    "q": "The Velvet Revolution occurred in",
+    "opts": [
+     "1968",
+     "1989",
+     "1993",
+     "2004"
+    ],
+    "ans": "B",
+    "exp": "The Velvet Revolution was in November 1989."
+   }
+  ],
+  "angles": [
+   "Compare the break-up of Czechoslovakia, Yugoslavia and the USSR."
+  ],
+  "examples": [
+   "Yugoslav wars.",
+   "Brexit and Scottish independence debates."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Dissolution of Czechoslovakia",
+    "u": "https://en.wikipedia.org/wiki/Velvet_Divorce"
+   },
+   {
+    "t": "Council of Europe: Czechoslovakia ceases to exist",
+    "u": "https://70.coe.int/1993-czechoslovakia-ceases-to-exist-en.html"
+   }
+  ]
+ }
+]

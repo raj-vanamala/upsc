@@ -1,0 +1,211 @@
+{
+ "month": "2026-11",
+ "coverage": "medium",
+ "note": "Accuracy pass 2026-12-19: COP31, US midterms and the 30 Nov Parliament special sitting added; no regular Parliament session in November; one item still unverified.",
+ "idx": {
+  "GS1": [
+   "1101-states-reorg-1956",
+   "1101-haryana-1966",
+   "1105-suez-hungary-1956",
+   "1107-vande-mataram-150",
+   "1107-gandhi-noakhali-1946",
+   "1112-temple-entry-1936",
+   "1117-prince-of-wales-1921",
+   "1121-garibpur-1971",
+   "1130-sachar-2006"
+  ],
+  "GS2": [
+   "1101-states-reorg-1956",
+   "1101-haryana-1966",
+   "1104-unesco-1946",
+   "1105-suez-hungary-1956",
+   "1110-doha-wto-2001",
+   "1113-kabul-fall-2001",
+   "1119-farm-laws-repeal-2021",
+   "1121-nepal-cpa-2006",
+   "1124-fdi-retail-2011",
+   "1126-constitution-day-1949",
+   "1128-pucl-food-2001",
+   "1130-sachar-2006",
+   "1103-us-midterms-2026",
+   "1130-special-sitting-delimitation-2026"
+  ],
+  "GS3": [
+   "1101-cop26-panchamrit-2021",
+   "1104-paris-agreement-2016",
+   "1108-demonetisation-2016",
+   "1109-cop31-antalya-2026",
+   "1110-doha-wto-2001",
+   "1119-farm-laws-repeal-2021",
+   "1124-fdi-retail-2011",
+   "1128-pucl-food-2001",
+   "1121-garibpur-1971"
+  ],
+  "GS4": [
+   "1107-gandhi-noakhali-1946",
+   "1128-pucl-food-2001"
+  ],
+  "ESSAY": [
+   "1107-vande-mataram-150",
+   "1107-gandhi-noakhali-1946",
+   "1108-demonetisation-2016",
+   "1112-temple-entry-1936",
+   "1119-farm-laws-repeal-2021",
+   "1126-constitution-day-1949"
+  ],
+  "PSIR": [
+   "1101-states-reorg-1956",
+   "1101-haryana-1966",
+   "1101-cop26-panchamrit-2021",
+   "1104-unesco-1946",
+   "1104-paris-agreement-2016",
+   "1105-suez-hungary-1956",
+   "1109-cop31-antalya-2026",
+   "1110-doha-wto-2001",
+   "1113-kabul-fall-2001",
+   "1121-nepal-cpa-2006",
+   "1121-garibpur-1971",
+   "1126-constitution-day-1949",
+   "1130-sachar-2006",
+   "1103-us-midterms-2026",
+   "1130-special-sitting-delimitation-2026"
+  ],
+  "PRELIMS": [
+   "1101-states-reorg-1956",
+   "1101-haryana-1966",
+   "1101-cop26-panchamrit-2021",
+   "1104-unesco-1946",
+   "1104-paris-agreement-2016",
+   "1105-suez-hungary-1956",
+   "1107-vande-mataram-150",
+   "1108-demonetisation-2016",
+   "1110-doha-wto-2001",
+   "1112-temple-entry-1936",
+   "1113-kabul-fall-2001",
+   "1119-farm-laws-repeal-2021",
+   "1126-constitution-day-1949",
+   "1103-us-midterms-2026",
+   "1130-special-sitting-delimitation-2026"
+  ]
+ },
+ "banks": [
+  {
+   "body": "UNFCCC",
+   "year": 2026,
+   "title": "The Road to Antalya (COP31)",
+   "findings": "COP31 ran 9-22 Nov 2026; cover decision (Antalya Pact) rejected; just transition and finance deferred to 2027; COP32 in Ethiopia Nov 2027.",
+   "status": "Concluded 22 November 2026",
+   "src": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-"
+  },
+  {
+   "body": "Supreme Court of India",
+   "year": 2023,
+   "title": "Vivek Narain Sharma v Union of India",
+   "findings": "Constitution Bench upheld the 2016 demonetisation notification 4:1; Justice Nagarathna dissented.",
+   "status": "Final",
+   "src": "https://www.sci.gov.in"
+  },
+  {
+   "body": "Ministry of Culture",
+   "year": 2025,
+   "title": "Year-long commemoration of 150 years of Vande Mataram",
+   "findings": "Ran 7 Nov 2025 to 7 Nov 2026, with a closing week 1-7 Nov 2026.",
+   "status": "Concluded 7 November 2026",
+   "src": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-year-long-commemoration-of-150-years-of-the-national-song-vande-mataram/"
+  },
+  {
+   "body": "Prime Minister's High Level Committee",
+   "year": 2006,
+   "title": "Sachar Committee report",
+   "findings": "Muslims 13.4% of population (2001); lag in education, employment and credit; recommended Equal Opportunity Commission.",
+   "status": "Follow-up via Ministry of Minority Affairs schemes",
+   "src": "https://prsindia.org:443/files/policy/policy_committee_reports/1242304423--Summary of Sachar Committee Report.pdf"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "States Reorganisation Act 1956 and Seventh Amendment took effect 1 Nov 1956; 14 States and 6 UTs.",
+   "Haryana formed 1 Nov 1966; Chandigarh is a UT and common capital.",
+   "Paris Agreement in force 4 Nov 2016; India ratified 2 Oct 2016.",
+   "Panchamrit announced 1 Nov 2021: 500 GW non-fossil, net-zero 2070.",
+   "Demonetisation 8 Nov 2016; SC upheld 4:1 on 2 Jan 2023.",
+   "Temple Entry Proclamation, Travancore: 12 Nov 1936.",
+   "China joined WTO 11 Dec 2001; Doha Round launched Nov 2001.",
+   "Constitution adopted 26 Nov 1949; Constitution Day since 2015.",
+   "Sachar report tabled 30 Nov 2006.",
+   "PUCL interim order on mid-day meals 28 Nov 2001."
+  ],
+  "traps": [
+   "Adoption vs signing vs entry into force: Paris (2015, 2016, 2016); Constitution (1949, 1950).",
+   "Shah Commission 1966 (Punjab boundaries) differs from Shah Commission 1977 (Emergency).",
+   "Doha launched a round; Marrakesh created the WTO; Bali brought the peace clause.",
+   "Sachar (Muslims) differs from Ranganath Misra (religious and linguistic minorities)."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Federalism and state formation",
+   "qs": [
+    "Seventy years after 1956, has linguistic reorganisation strengthened Indian federalism?",
+    "Examine Chandigarh and SYL as test cases of inter-state disputes."
+   ]
+  },
+  {
+   "theme": "Climate diplomacy",
+   "qs": [
+    "Ten years of the Paris Agreement: assess India's role and the equity question.",
+    "Evaluate India's Panchamrit pledges five years after Glasgow."
+   ]
+  },
+  {
+   "theme": "Social justice and welfare",
+   "qs": [
+    "Temple entry to Sabarimala: continuity of social reform.",
+    "Judicial activism and the right to food."
+   ]
+  }
+ ],
+ "essay": [
+  "Symbols and nations: what songs and flags do for a country",
+  "Reform from above or from below: social change in India",
+  "Money, trust and the economy: lessons of a decade after demonetisation"
+ ],
+ "top": [
+  {
+   "id": "1101-states-reorg-1956",
+   "why": "GS1 2026 asked linguistic reorganisation; 70th year"
+  },
+  {
+   "id": "1104-paris-agreement-2016",
+   "why": "Tenth anniversary and COP31 month; frequent GS3 and PSIR2"
+  },
+  {
+   "id": "1108-demonetisation-2016",
+   "why": "Decade mark; SC judgment and economy link"
+  },
+  {
+   "id": "1101-cop26-panchamrit-2021",
+   "why": "Direct PYQs in GS3 2025, 2021 and PSIR2 2021"
+  },
+  {
+   "id": "1109-cop31-antalya-2026",
+   "why": "Live current affairs event"
+  },
+  {
+   "id": "1105-suez-hungary-1956",
+   "why": "Direct GS1 2014 PYQ; 70th year"
+  },
+  {
+   "id": "1113-kabul-fall-2001",
+   "why": "Several PSIR2 PYQs on Afghanistan"
+  },
+  {
+   "id": "1126-constitution-day-1949",
+   "why": "Constitution Day; polity staple"
+  },
+  {
+   "id": "1130-special-sitting-delimitation-2026",
+   "why": "Constitution amendment on delimitation and women's reservation; GS2/PSIR1 core"
+  }
+ ]
+}

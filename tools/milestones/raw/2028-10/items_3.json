@@ -1,0 +1,860 @@
+[
+ {
+  "id": "1021-azad-hind-govt-1943",
+  "date": "1943-10-21",
+  "year": 1943,
+  "title": "Subhas Chandra Bose proclaims the Provisional Government of Free India",
+  "cat": "History",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "On 21 October 1943 in Singapore Subhas Chandra Bose announced the Provisional Government of Azad Hind with himself as Head of State and Prime Minister. Backed by the Indian National Army and recognised by Axis-aligned states, it gave the INA a political face.",
+  "facts": [
+   "Proclaimed on 21 October 1943 at the Cathay Cinema Hall, Singapore; recognised by Germany, Japan, Italian Social Republic, Thailand, Burma, Manchukuo, Wang Jingwei regime and the Philippines.",
+   "Rash Behari Bose handed leadership of the Indian Independence League to Subhas Bose in July 1943. (from memory)",
+   "Japan announced transfer of the Andaman and Nicobar Islands in November 1943 (Tokyo conference); Bose visited in late December 1943; islands renamed Shaheed and Swaraj (visit date from memory).",
+   "INA's Rani of Jhansi Regiment was led by Capt. Lakshmi Sahgal; INA fought at Imphal-Kohima in 1944. (from memory)",
+   "INA trials at the Red Fort (November 1945) sparked mass protest and fed the Royal Indian Navy mutiny of February 1946. (from memory)"
+  ],
+  "present": "Netaji's legacy is invoked in Parakram Diwas (23 January), the Red Fort Netaji museum and the renaming of Andaman islands; recurring Mains theme on armed struggle and the end of British rule.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Freedom struggle: INA, Bose, final phase",
+    "Revolutionary and armed resistance"
+   ],
+   "psir": [
+    "Modern India: nationalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Difference in approach of Subhash Chandra Bose and Mahatma Gandhi",
+    "kind": "thematic",
+    "note": "Bose's armed route and the INA"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Factors in formation of Forward Bloc by Bose in 1939",
+    "kind": "thematic",
+    "note": "Bose's politics before INA"
+   },
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Freedom fighters associated with Ghadar (incl. Rash Behari Bose)",
+    "kind": "thematic",
+    "note": "Rash Behari Bose preceded Subhas Bose in INA/IIL"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Azad Hind Government: 21 October 1943, Singapore.",
+    "Andaman: Shaheed; Nicobar: Swaraj.",
+    "INA trial accused: Shah Nawaz Khan, Prem Sahgal, Gurbaksh Dhillon."
+   ],
+   "traps": [
+    "Azad Hind Fauj was first formed by Mohan Singh in 1942 before Bose's takeover.",
+    "Azad Hind Radio began in Germany, not Japan."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Contribution of INA to hastening British exit versus Congress-led mass movement.",
+    "Cooperation with Axis powers and ethical debates.",
+    "Secular, pan-Indian composition of the INA."
+   ],
+   "way": [
+    "Balanced historiography acknowledging multiple strands.",
+    "Teach the INA's inclusive ethos in civic education."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Provisional Government of Azad Hind was proclaimed at:",
+    "opts": [
+     "Rangoon",
+     "Singapore",
+     "Tokyo",
+     "Berlin"
+    ],
+    "ans": "B",
+    "exp": "21 October 1943 in Singapore."
+   },
+   {
+    "q": "Who led the Rani of Jhansi Regiment?",
+    "opts": [
+     "Lakshmi Sahgal",
+     "Sarojini Naidu",
+     "Aruna Asaf Ali",
+     "Usha Mehta"
+    ],
+    "ans": "A",
+    "exp": "Captain Lakshmi Swaminathan (Sahgal)."
+   }
+  ],
+  "angles": [
+   "INA's role in the end of British rule.",
+   "Subhas Bose versus Gandhi: methods and ideology."
+  ],
+  "examples": [
+   "Red Fort trials 1945",
+   "RIN mutiny 1946"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica Bose",
+    "u": "https://www.britannica.com/biography/Subhas-Chandra-Bose"
+   }
+  ]
+ },
+ {
+  "id": "1022-chandrayaan-1-2008",
+  "date": "2008-10-22",
+  "year": 2008,
+  "title": "Chandrayaan-1 launched",
+  "cat": "S&T",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "ISRO launched Chandrayaan-1 on 22 October 2008 on PSLV-C11, India's first lunar mission. Its Moon Impact Probe hit near Shackleton crater on 14 November 2008 and NASA's M3 instrument helped confirm water molecules. Chandrayaan-3 later landed near the south pole in 2023.",
+  "facts": [
+   "Launched from Sriharikota on 22 October 2008 (00:52 UTC) on PSLV-C11 (XL).",
+   "Moon Impact Probe struck the lunar surface on 14 November 2008.",
+   "NASA's M3 detected water/hydroxyl; reported September 2009 (Science 24 September; ISRO announced MIP water detection 25 September).",
+   "Contact lost on 28-29 August 2009 (UTC/IST) after about ten months.",
+   "Chandrayaan-3 soft-landed on 23 August 2023, making India the fourth country to land on the Moon and the first near the south pole. (from memory)"
+  ],
+  "present": "ISRO's roadmap includes sample-return Chandrayaan-4, the LUPEX mission with Japan and an Indian on the Moon by 2040; timelines to be rechecked. National Space Day is 23 August.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology",
+    "Lunar exploration"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Main task of India's third moon mission not achieved earlier; countries that landed",
+    "kind": "direct",
+    "note": "Chandrayaan-3"
+   },
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "India's successes in unmanned missions including Chandrayaan and MOM",
+    "kind": "direct",
+    "note": "Space programme"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chandrayaan-1: PSLV-C11, 22 Oct 2008.",
+    "Chandrayaan-3 landed 23 Aug 2023 near the south pole.",
+    "Mangalyaan (MOM) was launched on 5 November 2013."
+   ],
+   "traps": [
+    "Chandrayaan-2's lander failed on 6 September 2019; the orbiter still works.",
+    "Chandrayaan-1 was an orbiter plus impactor, not a lander."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Frugal innovation and international payload partnership.",
+    "Water ice discoveries and lunar south-pole interest.",
+    "Private sector role through IN-SPACe."
+   ],
+   "way": [
+    "Sustain mission cadence and invest in launch capacity.",
+    "Join Artemis Accords-style norms while retaining autonomy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Chandrayaan-1 was launched by:",
+    "opts": [
+     "GSLV Mk III",
+     "PSLV-C11",
+     "SSLV",
+     "GSLV Mk II"
+    ],
+    "ans": "B",
+    "exp": "PSLV-C11."
+   },
+   {
+    "q": "India became fourth country to soft-land on Moon in:",
+    "opts": [
+     "2008",
+     "2019",
+     "2023",
+     "2025"
+    ],
+    "ans": "C",
+    "exp": "Chandrayaan-3, August 2023."
+   }
+  ],
+  "angles": [
+   "India's lunar programme and strategic benefits.",
+   "Space diplomacy and commercial space policy."
+  ],
+  "examples": [
+   "Shiv Shakti point",
+   "Aditya-L1"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ISRO",
+    "u": "https://www.isro.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "1023-wye-river-1998",
+  "date": "1998-10-23",
+  "year": 1998,
+  "title": "Wye River Memorandum signed",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "On 23 October 1998 Israeli PM Netanyahu and Yasser Arafat signed the Wye River Memorandum under Clinton's mediation, providing for further Israeli redeployment in the West Bank. It was only partly implemented and the process collapsed after 2000.",
+  "facts": [
+   "Signed at the White House on 23 October 1998 by Netanyahu and Arafat, Clinton witnessing, after talks at Wye River (15-23 October).",
+   "Israel was to transfer a further 13 per cent of West Bank land (Area C) to Palestinian control in three stages; only the first (about 2 per cent) was carried out before Netanyahu halted implementation in December 1998.",
+   "Palestinian side to act against terrorism and amend the PLO Charter.",
+   "Built on Oslo II (1995); Camp David summit failed in July 2000. (from memory)",
+   "Second Intifada began in September 2000. (from memory)"
+  ],
+  "present": "Failure of Oslo-era gradualism is a cited reason behind current calls for a final-status approach and a revived two-state framework.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Israel-Palestine peace process"
+   ],
+   "psir": [
+    "IR: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's Palestine policy",
+    "kind": "thematic",
+    "note": "Peace process background"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Palestinian statehood and India's stand",
+    "kind": "thematic",
+    "note": "Statehood"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Oslo I: 1993; Oslo II: 1995; Wye River: 1998.",
+    "Palestinian Authority was created under Oslo.",
+    "Madrid Conference: 1991."
+   ],
+   "traps": [
+    "Wye River is distinct from Camp David (1978 and 2000).",
+    "Wye did not create the PA."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Incrementalism without final-status resolution.",
+    "Security-first versus territory-first sequencing.",
+    "Role of external mediators."
+   ],
+   "way": [
+    "Link phased steps to time-bound final-status talks.",
+    "Multilateral guarantees."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Wye River Memorandum was signed by:",
+    "opts": [
+     "Rabin and Arafat",
+     "Netanyahu and Arafat",
+     "Barak and Arafat",
+     "Peres and Abbas"
+    ],
+    "ans": "B",
+    "exp": "Netanyahu and Arafat, 1998."
+   },
+   {
+    "q": "Oslo II was signed in:",
+    "opts": [
+     "1993",
+     "1995",
+     "1998",
+     "2000"
+    ],
+    "ans": "B",
+    "exp": "September 1995."
+   }
+  ],
+  "angles": [
+   "Why did the Oslo process fail?"
+  ],
+  "examples": [
+   "Camp David 2000"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN peace process",
+    "u": "https://peacemaker.un.org"
+   }
+  ]
+ },
+ {
+  "id": "1023-sino-japan-treaty-1978",
+  "date": "1978-10-23",
+  "year": 1978,
+  "title": "China-Japan Treaty of Peace and Friendship enters into force",
+  "cat": "IR",
+  "age": 50,
+  "label": "Golden anniversary",
+  "bg": "The treaty signed on 12 August 1978 came into force on 23 October 1978 as Deng Xiaoping visited Japan. It followed 1972 normalisation and tied Japan's capital to China's reform era. Territorial and historical disputes persist.",
+  "facts": [
+   "Signed in Beijing on 12 August 1978 (Huang Hua and Sunao Sonoda); entered into force on 23 October 1978 during Deng Xiaoping's state visit to Japan.",
+   "Diplomatic normalisation occurred on 29 September 1972. (from memory)",
+   "The treaty contained an anti-hegemony clause. (anti-hegemony clause from memory)",
+   "Third Plenum (December 1978) launched reforms and opening up. (from memory)",
+   "Senkaku/Diaoyu islands remain disputed; relations deteriorated after Japanese PM Sanae Takaichi said on 7 November 2025 that a Chinese attack on Taiwan could be a 'survival-threatening situation' for Japan; China sent coast guard vessels near the Senkakus."
+  ],
+  "present": "Japan is India's Quad and economic partner; the China-Japan rift matters for the Indo-Pacific balance.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and Indo-Pacific",
+    "China's foreign policy"
+   ],
+   "psir": [
+    "IR: Asian regional politics"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Treaty in force 23 October 1978.",
+    "Quad: India, Japan, US, Australia.",
+    "Deng's reforms: 1978."
+   ],
+   "traps": [
+    "The 1972 joint communique differs from the 1978 treaty.",
+    "Senkaku administered by Japan."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Economic interdependence versus strategic rivalry.",
+    "History issues and nationalism.",
+    "Implications for India's Act East."
+   ],
+   "way": [
+    "Deepen India-Japan investment and supply chain resilience.",
+    "Maintain neutrality in bilateral disputes."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Sino-Japanese Treaty of Peace and Friendship came into force in:",
+    "opts": [
+     "1972",
+     "1978",
+     "1992",
+     "2001"
+    ],
+    "ans": "B",
+    "exp": "23 October 1978."
+   },
+   {
+    "q": "Normalisation of China-Japan ties:",
+    "opts": [
+     "1952",
+     "1972",
+     "1978",
+     "1988"
+    ],
+    "ans": "B",
+    "exp": "29 September 1972."
+   }
+  ],
+  "angles": [
+   "China-Japan relations and Indo-Pacific order."
+  ],
+  "examples": [
+   "Quad summitry",
+   "Japan's ODA to India"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MOFA Japan",
+    "u": "https://www.mofa.go.jp"
+   }
+  ]
+ },
+ {
+  "id": "1012-cyclone-phailin-2013",
+  "date": "2013-10-12",
+  "year": 2013,
+  "title": "Cyclone Phailin: zero-casualty approach in Odisha",
+  "cat": "Environment",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "Very severe cyclonic storm Phailin hit Gopalpur, Odisha on 12 October 2013. Around nine lakh people were evacuated and deaths stayed below 50, against about 10,000 in the 1999 Super Cyclone. It became a global disaster-management example.",
+  "facts": [
+   "Landfall near Gopalpur, Odisha, on the night of 12 October 2013 (about 22:30 IST); IMD gave winds of about 215 km/h.",
+   "Roughly 9 lakh to over 10 lakh people were evacuated from Odisha and Andhra (sources differ); 46 deaths in India.",
+   "Super Cyclone of 29 October 1999 killed about 10,000 people. (from memory)",
+   "Odisha State Disaster Management Authority was created after 1999. (from memory)",
+   "Disaster Management Act 2005 created NDMA; IMD cyclone warnings were praised by the UN. (from memory)"
+  ],
+  "present": "Subsequent cyclones (Hudhud 2014, Fani 2019, Amphan 2020, Dana 2024) test the same model; climate change raises intensity risks along the Bay of Bengal.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3"
+   ],
+   "micro": [
+    "Disaster management",
+    "Tropical cyclones"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "Cyclone Phailin; naming of tropical cyclones",
+    "kind": "direct",
+    "note": "Cyclone naming"
+   },
+   {
+    "y": 2017,
+    "paper": "GS3",
+    "theme": "NDMA guidelines on preparedness",
+    "kind": "thematic",
+    "note": "Disaster preparedness"
+   },
+   {
+    "y": 2024,
+    "paper": "GS1",
+    "theme": "Formation of tropical cyclones",
+    "kind": "thematic",
+    "note": "Cyclone science"
+   },
+   {
+    "y": 2022,
+    "paper": "GS1",
+    "theme": "Meaning of colour-coded IMD weather warnings for cyclone-prone areas",
+    "kind": "thematic",
+    "note": "Cyclone warning system"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Phailin name was given by Thailand under WMO naming.",
+    "NDMA is chaired by the Prime Minister.",
+    "Odisha SDMA formed in 1999 after Super Cyclone."
+   ],
+   "traps": [
+    "Cyclones in the north Indian Ocean are named by a regional panel member list.",
+    "IMD is the nodal agency for warnings, not NDMA."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Early warning, evacuation and community preparedness.",
+    "Institutional learning after 1999.",
+    "Climate risks to coastal infrastructure."
+   ],
+   "way": [
+    "Scale up cyclone shelters and last-mile warnings.",
+    "Integrate mangrove and coastal regulation measures."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Cyclone Phailin made landfall in:",
+    "opts": [
+     "Odisha",
+     "Tamil Nadu",
+     "Gujarat",
+     "West Bengal"
+    ],
+    "ans": "A",
+    "exp": "Near Gopalpur, 12 October 2013."
+   },
+   {
+    "q": "NDMA is headed by:",
+    "opts": [
+     "Home Minister",
+     "Prime Minister",
+     "President",
+     "Defence Minister"
+    ],
+    "ans": "B",
+    "exp": "PM chairs NDMA under the 2005 Act."
+   }
+  ],
+  "angles": [
+   "Odisha model of disaster management: lessons."
+  ],
+  "examples": [
+   "Super Cyclone 1999",
+   "Cyclone Fani 2019"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NDMA",
+    "u": "https://ndma.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "1030-lajpat-rai-lathicharge-1928",
+  "date": "1928-10-30",
+  "year": 1928,
+  "title": "Lajpat Rai injured in Simon Commission protest at Lahore",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "On 30 October 1928 Lala Lajpat Rai led a march against the all-white Simon Commission in Lahore and was injured in a police lathi charge. He died on 17 November 1928. The HSRA avenged him by shooting Saunders on 17 December 1928.",
+  "facts": [
+   "Simon Commission reached Bombay on 3 February 1928; boycott slogan: Simon Go Back. (from memory)",
+   "Protest march in Lahore on 30 October 1928; police superintendent James Scott ordered the lathi charge; Rai died on 17 November 1928.",
+   "On 17 December 1928 Bhagat Singh and Rajguru shot J.P. Saunders, mistaken for Scott.",
+   "Nehru Report (August 1928) was Indians' reply to the challenge to frame a constitution. (from memory)",
+   "Government of India Act 1935 drew on Simon Commission recommendations. (from memory)"
+  ],
+  "present": "Centenary invites revision of the 1928 turning point from constitutional protest to revolutionary assertion, culminating in Purna Swaraj (Dec 1929).",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Simon Commission and boycott",
+    "Revolutionary movement: HSRA, Bhagat Singh"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Why Indians agitated against arrival of the Simon Commission",
+    "kind": "direct",
+    "note": "Simon Commission boycott"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "Simon Commission's recommendations",
+    "kind": "direct",
+    "note": "Simon Commission report"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Simon Commission: 1927 appointed; no Indian member.",
+    "Lajpat Rai: Punjab Kesari; founded Servants of the People Society (1921).",
+    "HSRA: 1928 name by Bhagat Singh, Chandrashekhar Azad."
+   ],
+   "traps": [
+    "Saunders was killed in error for Scott.",
+    "Rai's lathi-charge was in Lahore, not Delhi."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "All-white commission as an insult to self-respect.",
+    "Shift from non-cooperation lull to radical politics.",
+    "Revolutionaries' ideology of socialism."
+   ],
+   "way": [
+    "Present Lajpat Rai as bridge between moderates and extremists in multi-dimensional answers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who led the Lahore protest against the Simon Commission in 1928?",
+    "opts": [
+     "Lala Lajpat Rai",
+     "Motilal Nehru",
+     "Bipin Pal",
+     "B.R. Ambedkar"
+    ],
+    "ans": "A",
+    "exp": "Lajpat Rai, injured on 30 October 1928."
+   },
+   {
+    "q": "The Nehru Report (1928) was a response to:",
+    "opts": [
+     "Simon Commission",
+     "Cabinet Mission",
+     "Cripps Mission",
+     "Wavell Plan"
+    ],
+    "ans": "A",
+    "exp": "Challenge by Lord Birkenhead."
+   }
+  ],
+  "angles": [
+   "Simon Commission boycott and its consequences."
+  ],
+  "examples": [
+   "Saunders killing",
+   "Purna Swaraj 1929"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica Lajpat Rai",
+    "u": "https://www.britannica.com/biography/Lala-Lajpat-Rai"
+   }
+  ]
+ },
+ {
+  "id": "1031-statue-of-unity-2018",
+  "date": "2018-10-31",
+  "year": 2018,
+  "title": "Statue of Unity inaugurated (Rashtriya Ekta Diwas)",
+  "cat": "Personality",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "The 182-metre Statue of Unity of Sardar Vallabhbhai Patel was inaugurated on 31 October 2018 at Kevadia (Ekta Nagar), Gujarat, on Patel's 143rd birth anniversary, now Rashtriya Ekta Diwas. It recalls Patel's integration of 562 princely states.",
+  "facts": [
+   "Inaugurated 31 October 2018 by PM Modi on Sadhu Bet island on the Narmada.",
+   "Height 182 metres; world's tallest statue at inauguration; sculptor Ram V. Sutar.",
+   "Rashtriya Ekta Diwas has been observed since 2014 on 31 October. (from memory)",
+   "Patel integrated 562 princely states with V.P. Menon; Junagadh, Hyderabad and J&K were special cases. (from memory)",
+   "The 150th birth anniversary year of Patel ran from 31 October 2025 (year-long observance, to be rechecked). (from memory)"
+  ],
+  "present": "Patel's legacy is invoked in debates on federalism, All-India Services and national integration; the monument is also a tourism and local-livelihood case.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Integration of princely states",
+    "Personalities of post-independence India"
+   ],
+   "psir": [
+    "Indian Government and Politics: nation-building"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Problems in integration of Indian princely states",
+    "kind": "direct",
+    "note": "Integration"
+   },
+   {
+    "y": 2024,
+    "paper": "GS4",
+    "theme": "Quote of Sardar Patel",
+    "kind": "thematic",
+    "note": "Ethics quote"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Statue of Unity: 182 m, Kevadia, Gujarat.",
+    "Patel born 31 October 1875.",
+    "Instrument of Accession used for princely states."
+   ],
+   "traps": [
+    "Statue of Unity stands on the Narmada, not Sabarmati.",
+    "Patel was not Home Minister in the interim only; also Deputy PM."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Persuasion, diplomacy and force in integration.",
+    "Federal balance and role of All-India Services.",
+    "Monuments as memory politics versus social spending."
+   ],
+   "way": [
+    "Use Patel's legacy for cooperative federalism.",
+    "Ensure local tribal communities share tourism gains."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Statue of Unity is located on:",
+    "opts": [
+     "Narmada",
+     "Tapi",
+     "Sabarmati",
+     "Mahi"
+    ],
+    "ans": "A",
+    "exp": "Sadhu Bet island on the Narmada."
+   },
+   {
+    "q": "Rashtriya Ekta Diwas is observed on:",
+    "opts": [
+     "2 October",
+     "31 October",
+     "15 August",
+     "26 January"
+    ],
+    "ans": "B",
+    "exp": "Patel's birth anniversary."
+   }
+  ],
+  "angles": [
+   "Patel's role in national integration."
+  ],
+  "examples": [
+   "Junagadh and Hyderabad integration",
+   "Operation Polo 1948"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PIB",
+    "u": "https://www.pib.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "1001-tuvalu-independence-1978",
+  "date": "1978-10-01",
+  "year": 1978,
+  "title": "Tuvalu becomes independent: climate frontline state",
+  "cat": "Environment",
+  "age": 50,
+  "label": "Golden anniversary",
+  "bg": "Tuvalu became independent from Britain on 1 October 1978. Its nine low-lying atolls, with a highest point of about 4.6 metres, make it a symbol of sea-level rise. The 2023 Falepili Union with Australia offers climate mobility visas.",
+  "facts": [
+   "Independence on 1 October 1978; population 10,643 (2022 census).",
+   "Highest point only a few metres above sea level (about 4.6 m on most accounts; Wikipedia also gives 7.2 m on Nanumaga).",
+   "Falepili Union treaty with Australia signed in November 2023 (9 or 10 November, sources differ); offers a defined number of visas for Tuvaluans (number from memory).",
+   "COP27 (2022) agreed a loss and damage fund; operationalised at COP28 (2023). (from memory)",
+   "Tuvalu is a member of AOSIS and recognises Taiwan. (from memory)"
+  ],
+  "present": "Sea-level rise and loss and damage finance underlie AOSIS demands; island states' claims on statehood after submergence is an emerging legal question.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Sea-level rise and island nations",
+    "Climate negotiations"
+   ],
+   "psir": [
+    "IR: climate and small states"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS1",
+    "theme": "Climate change and sea level rise affecting existence of island nations",
+    "kind": "direct",
+    "note": "Island nations"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "IPCC sea-level rise impact on India",
+    "kind": "thematic",
+    "note": "Coastal impact"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Tuvalu: nine atolls, capital Funafuti.",
+    "AOSIS is the Alliance of Small Island States.",
+    "Loss and Damage fund: COP27 agreed, COP28 operationalised."
+   ],
+   "traps": [
+    "Tuvalu is not a former Australian colony; it was British (Ellice Islands).",
+    "Maldives is the nearest comparable Indian Ocean state."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Existential threat and climate justice.",
+    "Migration and statehood legal issues.",
+    "Financing adaptation."
+   ],
+   "way": [
+    "Scale loss and damage finance and adaptation funds.",
+    "International recognition of maritime zones despite submergence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Capital of Tuvalu:",
+    "opts": [
+     "Funafuti",
+     "Apia",
+     "Honiara",
+     "Suva"
+    ],
+    "ans": "A",
+    "exp": "Funafuti."
+   },
+   {
+    "q": "AOSIS stands for:",
+    "opts": [
+     "Alliance of Small Island States",
+     "Association of Southern Island States",
+     "Arctic Oceans Island States",
+     "None"
+    ],
+    "ans": "A",
+    "exp": "Climate negotiating bloc."
+   }
+  ],
+  "angles": [
+   "Island nations and climate justice."
+  ],
+  "examples": [
+   "Maldives",
+   "Kiribati"
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN Tuvalu",
+    "u": "https://www.un.org/en/about-us/member-states"
+   }
+  ]
+ }
+]

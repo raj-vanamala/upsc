@@ -1,0 +1,323 @@
+[
+ {
+  "id": "0817-zia-death-1988",
+  "date": "1988-08-17",
+  "year": 1988,
+  "title": "Death of Pakistan's President Zia-ul-Haq in an air crash",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby 40th death anniversary",
+  "bg": "General Zia-ul-Haq, Pakistan's army chief who seized power in July 1977 and ruled as Chief Martial Law Administrator and then President, died on 17 August 1988 in an aircraft crash near Bahawalpur. The cause remains unproven.",
+  "facts": [
+   "Died 17 August 1988 in an aircraft crash near Bahawalpur, Punjab, with several senior generals and two American diplomats (Wikipedia).",
+   "Took power on 5 July 1977 (Operation Fair Play), arresting PM Zulfikar Ali Bhutto; the Supreme Court later validated the coup under the doctrine of necessity.",
+   "Became President on 16 September 1978; Chief of Army Staff since 1 March 1976.",
+   "Coordinated the Afghan mujahideen against the Soviet occupation in the 1980s with US and Saudi backing.",
+   "After the 1985 non-party election the Eighth Amendment gave the President power to dismiss the PM and dissolve the National Assembly; Ghulam Ishaq Khan succeeded Zia. Elections of November 1988 followed (from memory: Benazir Bhutto's PPP won)."
+  ],
+  "present": "The legacy of Islamisation, military dominance and jihadi networks shapes India-Pakistan ties; on the 40th anniversary the civil-military balance in Pakistan is a live PSIR theme (status in 2028 to be checked, not a scheduled event).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and neighbours: Pakistan",
+    "Military in politics (comparative)"
+   ],
+   "psir": [
+    "India's Foreign Policy: Pakistan, Afghanistan",
+    "Comparative politics: military rule"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Cross-border terrorism and Pakistan's interference and the future of SAARC",
+    "kind": "thematic",
+    "note": "Pakistan's security-state orientation, whose roots lie partly in the Zia era"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "War in Afghanistan, jihadis and India's national security",
+    "kind": "thematic",
+    "note": "The 1980s Afghan jihad that Zia coordinated is the origin of the later jihadi networks"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Zia died 17 August 1988 near Bahawalpur.",
+    "Zia seized power on 5 July 1977 from Bhutto.",
+    "Eighth Amendment strengthened the presidency over the PM and Assembly."
+   ],
+   "traps": [
+    "The 1999 coup was by Pervez Musharraf, not Zia.",
+    "Zia's death was in 1988; Bhutto's execution was in 1979 (from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Praetorian politics: how the army entrenched itself via Islamisation and the Eighth Amendment.",
+    "Afghan jihad as Cold War proxy and its blowback on South Asia.",
+    "India's strategic reading of a militarised Pakistan: deterrence plus engagement."
+   ],
+   "way": [
+    "Differentiate Pakistani military and civilian actors in India's policy calibration.",
+    "Build resilient border and counter-terror architecture while keeping channels open."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Zia-ul-Haq died in 1988 in:",
+    "opts": [
+     "A helicopter crash at Murree",
+     "An aircraft crash near Bahawalpur",
+     "A bomb blast at Rawalpindi",
+     "A coup attempt in Karachi"
+    ],
+    "ans": "B",
+    "exp": "The aircraft crashed near Bahawalpur on 17 August 1988."
+   },
+   {
+    "q": "Who succeeded Zia as President of Pakistan in 1988?",
+    "opts": [
+     "Ghulam Ishaq Khan",
+     "Farooq Leghari",
+     "Pervez Musharraf",
+     "Nawaz Sharif"
+    ],
+    "ans": "A",
+    "exp": "Senate chairman Ghulam Ishaq Khan took over."
+   }
+  ],
+  "angles": [
+   "Assess the legacy of the Zia era for Pakistan's polity and for India's security.",
+   "Military rule in Pakistan: explain with the doctrine of necessity and the Eighth Amendment."
+  ],
+  "examples": [
+   "Doctrine of necessity validated the 1977 coup.",
+   "Operation Cyclone-era Afghan jihad as a Cold War proxy conflict (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Zia-ul-Haq (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Muhammad_Zia-ul-Haq"
+   }
+  ]
+ },
+ {
+  "id": "0821-prague-invasion-1968",
+  "date": "1968-08-21",
+  "year": 1968,
+  "title": "Warsaw Pact invasion of Czechoslovakia ends the Prague Spring",
+  "cat": "IR",
+  "age": 60,
+  "label": "Diamond",
+  "bg": "In the night of 20-21 August 1968 Soviet-led Warsaw Pact forces invaded Czechoslovakia to end Alexander Dubcek's Prague Spring reforms, an episode associated with the Brezhnev Doctrine of limited sovereignty within the socialist bloc.",
+  "facts": [
+   "Invasion began overnight on 20-21 August 1968 (Wikipedia).",
+   "Troops of the Soviet Union, Poland, Bulgaria and Hungary took part; Romania and Albania refused, and Albania later left the Warsaw Pact.",
+   "Dubcek's Prague Spring loosened press, speech and travel restrictions; the invasion halted it.",
+   "137 Czechs and Slovaks were killed and about 500 seriously wounded (Wikipedia).",
+   "The intervention is linked to the Brezhnev Doctrine, the Soviet principle of intervention to protect socialism in satellite states."
+  ],
+  "present": "Debates on spheres of influence, sovereignty and intervention (Ukraine, Georgia) echo this precedent; it is a standard PSIR Cold War case.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Cold War events",
+    "Sovereignty and intervention"
+   ],
+   "psir": [
+    "IR: Cold War, Soviet bloc",
+    "Comparative politics: Socialist states"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet Union's disintegration on developing nations",
+    "kind": "thematic",
+    "note": "Soviet bloc control and its end; 1968 as a case of bloc discipline"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Expansionist tendencies of the current Russian regime and Greater Russia",
+    "kind": "thematic",
+    "note": "Historical precedent of Soviet-era intervention in neighbours"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Prague Spring: Alexander Dubcek, 1968.",
+    "Invasion on 20-21 August 1968 by Warsaw Pact states, except Romania and Albania.",
+    "Brezhnev Doctrine: limited sovereignty in the socialist bloc."
+   ],
+   "traps": [
+    "The 1956 invasion was of Hungary; 1968 was Czechoslovakia.",
+    "Romania did not take part; Albania later left the Warsaw Pact."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War bloc discipline versus national autonomy and reform communism.",
+    "International law: intervention, sovereignty and the UN's limits when a veto power acts.",
+    "Impact on the Non-Aligned world and on India's reaction (from memory: Indian response was muted)."
+   ],
+   "way": [
+    "Use the case to argue why collective security needs enforceable limits on great-power intervention.",
+    "Pair with Georgia 2008 and Ukraine for a continuity argument in IR answers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Prague Spring of 1968 was led by:",
+    "opts": [
+     "Gustav Husak",
+     "Alexander Dubcek",
+     "Vaclav Havel",
+     "Josip Tito"
+    ],
+    "ans": "B",
+    "exp": "Dubcek was First Secretary of the Czechoslovak Communist Party."
+   },
+   {
+    "q": "Which Warsaw Pact states refused to join the 1968 invasion?",
+    "opts": [
+     "Poland and Hungary",
+     "Romania and Albania",
+     "Bulgaria and East Germany",
+     "Albania and Poland"
+    ],
+    "ans": "B",
+    "exp": "Romania and Albania refused; Albania later left the Pact."
+   }
+  ],
+  "angles": [
+   "Evaluate the Brezhnev Doctrine as a doctrine of limited sovereignty.",
+   "Compare 1956, 1968 and 2022 as great-power interventions in neighbours."
+  ],
+  "examples": [
+   "Hungary 1956 as an earlier intervention.",
+   "Georgia 2008 and Ukraine as later cases."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Warsaw Pact invasion of Czechoslovakia (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia"
+   }
+  ]
+ },
+ {
+  "id": "0807-georgia-war-2008",
+  "date": "2008-08-07",
+  "year": 2008,
+  "title": "Russo-Georgian War",
+  "cat": "IR",
+  "age": 20,
+  "label": "20th anniversary",
+  "bg": "The Russo-Georgian War of August 2008 followed Georgian military action in South Ossetia. Russia invaded on 8 August, a ceasefire mediated by France was agreed on 12 August, and Russia recognised Abkhazia and South Ossetia on 26 August 2008.",
+  "facts": [
+   "Shelling by South Ossetian forces began 1 August; Georgian units entered South Ossetia on 7 August and the full Russian invasion began on 8 August 2008 (Wikipedia).",
+   "President Sarkozy of France negotiated a ceasefire on 12 August; fighting is dated to 16 August in the infobox.",
+   "Georgia lost control of the Kodori Valley, Akhalgori and parts of Tskhinvali district.",
+   "Russia recognised Abkhazia and South Ossetia as independent on 26 August 2008; Georgia severed diplomatic ties the same day.",
+   "Abkhazia and South Ossetia had broken away from Georgia in the early 1990s."
+  ],
+  "present": "The war is a template for Russian regional behaviour and for debates on recognition, NATO enlargement and territorial integrity; India did not recognise the two entities (from memory).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Russia and its neighbourhood",
+    "Territorial integrity versus self-determination"
+   ],
+   "psir": [
+    "IR: Post-Cold War conflicts",
+    "India's foreign policy: Russia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Expansionist tendencies of the current Russian regime and Greater Russia",
+    "kind": "thematic",
+    "note": "2008 Georgia as an early instance in the same pattern"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "War of August 2008 between Russia and Georgia.",
+    "Ceasefire mediated by France on 12 August 2008.",
+    "Russia recognised Abkhazia and South Ossetia on 26 August 2008."
+   ],
+   "traps": [
+    "Georgia is not a NATO member; the 2008 Bucharest summit offered a future-membership statement (from memory).",
+    "The war is distinct from the Kosovo case of 2008."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Self-determination versus territorial integrity and the Kosovo analogy.",
+    "Great-power sphere-of-influence behaviour in the near abroad.",
+    "Energy corridors in the Caucasus and their strategic value."
+   ],
+   "way": [
+    "India's line: territorial integrity with calibrated engagement with Moscow.",
+    "Strengthen multilateral crisis-mediation tools such as the OSCE."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which leader brokered the August 2008 ceasefire in the Russo-Georgian War?",
+    "opts": [
+     "Angela Merkel",
+     "Nicolas Sarkozy",
+     "Tony Blair",
+     "George W. Bush"
+    ],
+    "ans": "B",
+    "exp": "French President Sarkozy negotiated the ceasefire on 12 August."
+   },
+   {
+    "q": "Russia recognised Abkhazia and South Ossetia in:",
+    "opts": [
+     "August 2008",
+     "March 2014",
+     "February 2022",
+     "January 2008"
+    ],
+    "ans": "A",
+    "exp": "Recognition came on 26 August 2008."
+   }
+  ],
+  "angles": [
+   "Examine the 2008 Georgia war as a precursor to the Ukraine war.",
+   "Self-determination versus territorial integrity: assess with Kosovo and South Ossetia."
+  ],
+  "examples": [
+   "Kosovo declaration of independence, February 2008.",
+   "Crimea 2014 as a later case."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Russo-Georgian War (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Russo-Georgian_War"
+   }
+  ]
+ }
+]

@@ -1,0 +1,946 @@
+[
+ {
+  "id": "1201-nagaland-1963",
+  "date": "1963-12-01",
+  "year": 1963,
+  "title": "Nagaland becomes the 16th State of India",
+  "cat": "Polity",
+  "age": 65,
+  "label": "65 years",
+  "bg": "Nagaland was inaugurated as the 16th State on 1 December 1963 after the 16-Point Agreement (1960) with the Naga People's Convention. Article 371A, inserted by the 13th Amendment (1962), gave it special protection for Naga customary law, land and resources.",
+  "facts": [
+   "State of Nagaland Act, 1962 (assent 4 September 1962) and the Constitution (13th Amendment) Act, 1962 created the State and inserted Article 371A; President Radhakrishnan inaugurated it at Kohima on 1 December 1963.",
+   "The 16-Point Agreement was reached in July 1960 between Government of India and the Naga People's Convention.",
+   "Article 371A bars Parliament Acts on Naga religious or social practices, customary law and land ownership unless the Assembly resolves otherwise.",
+   "Governor holds a special responsibility for law and order while internal disturbance persists, under Article 371A(1)(b).",
+   "Shillong Accord 1975 and the 3 August 2015 Framework Agreement with NSCN(IM) are later milestones; a final settlement is still awaited."
+  ],
+  "present": "Naga peace talks, AFSPA extensions and Article 371A protections remain live; the final settlement and the flag and constitution demands of NSCN(IM) test federal accommodation of asymmetric arrangements.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Linguistic and tribal reorganisation of states",
+    "Special provisions for states (Art 371 series)",
+    "Internal security in the North-East"
+   ],
+   "psir": [
+    "Indian Govt and Politics: federalism, regionalism, asymmetric federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "Nagas' fear of override of exceptional status under Article 371A by petroleum directive",
+    "kind": "direct",
+    "note": "Tested the scope of Article 371A on land and resources"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "State pairs with Nagaland descriptions",
+    "kind": "thematic",
+    "note": "Geography and state features of the North-East"
+   },
+   {
+    "y": 2026,
+    "paper": "GS2",
+    "theme": "Federal framework accommodating regional and cultural diversities; asymmetric provisions",
+    "kind": "thematic",
+    "note": "Asymmetric federalism examples include Nagaland"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nagaland is the 16th State; capital Kohima.",
+    "Article 371A was inserted by the 13th Amendment, 1962.",
+    "First Chief Minister: P. Shilu Ao."
+   ],
+   "traps": [
+    "Article 371A concerns Nagaland; Article 371 (general) applies to Maharashtra and Gujarat; do not mix with Article 370.",
+    "Statehood (1963) came before the Shillong Accord (1975) and Framework Agreement (2015)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Asymmetric federalism as conflict resolution versus uniform citizenship.",
+    "Customary law and land rights versus Parliament's legislative power.",
+    "Insurgency, factionalism among Naga groups and the economy of ceasefire."
+   ],
+   "way": [
+    "Conclude an inclusive settlement with all Naga stakeholders and preserve Article 371A safeguards.",
+    "Link development, road and rail connectivity to confidence building under Act East."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Special provisions for Nagaland are contained in which Article?",
+    "opts": [
+     "371",
+     "371A",
+     "371B",
+     "371C"
+    ],
+    "ans": "B",
+    "exp": "Article 371A, inserted by the 13th Amendment, 1962."
+   },
+   {
+    "q": "Nagaland attained statehood in:",
+    "opts": [
+     "1956",
+     "1960",
+     "1963",
+     "1975"
+    ],
+    "ans": "C",
+    "exp": "Inaugurated 1 December 1963 as the 16th State."
+   }
+  ],
+  "angles": [
+   "Does asymmetric federalism strengthen or weaken national unity? Use Nagaland and Article 371 provisions."
+  ],
+  "examples": [
+   "Article 371A (Nagaland) and Article 371G (Mizoram) both shield customary law.",
+   "Framework Agreement 2015 is the template for negotiated settlements."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nagaland: statehood and Article 371A",
+    "u": "https://en.wikipedia.org/wiki/Nagaland"
+   },
+   {
+    "t": "India Code: Constitution of India",
+    "u": "https://www.indiacode.nic.in/"
+   },
+   {
+    "t": "State of Nagaland Act 1962 / inauguration",
+    "u": "https://www.satp.org/satporgtp/countries/india/states/nagaland/documents/papers/speech_dr_s_radhakrishnan_dec_1963.htm"
+   }
+  ]
+ },
+ {
+  "id": "1201-cop33-2028",
+  "date": "2028-12-01",
+  "year": 2028,
+  "title": "COP33 climate summit window: host still unsettled after India withdrew its bid",
+  "cat": "Environment",
+  "age": 0,
+  "label": "Scheduled (approximate)",
+  "bg": "COP33 falls to the Asia-Pacific group in 2028, typically in November or December. India, whose offer was made by PM Modi at COP28 (December 2023), reportedly withdrew its bid in April 2026, leaving the host unassigned. Date and venue must be checked against UNFCCC.",
+  "facts": [
+   "Climate Home News reported on 8 April 2026 that India told other parties on 2 April it was withdrawing its COP33 bid, citing a review of its 2028 commitments.",
+   "PM Modi announced the offer to host at COP28 in Dubai in December 2023; BRICS welcomed India's candidacy in July 2025.",
+   "COP presidency rotates among UN regional groups; the Asia-Pacific Group nominates the COP33 host.",
+   "After India withdrew, reports named South Korea and Indonesia as possible hosts; no host is confirmed (as of 19 Dec 2026).",
+   "COP30 was held at Belem, Brazil in November 2025; COP31 at Antalya, Turkiye in 2026 (from memory)."
+  ],
+  "present": "Host selection shapes whether the 2028 round advances finance, adaptation and Article 6 carbon-market rules and Global South leadership claims.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Climate change negotiations",
+    "India's climate diplomacy",
+    "Global South leadership"
+   ],
+   "psir": [
+    "International Politics: global environmental governance; India's Foreign Policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "India's climate commitments under the Paris Agreement and COP26",
+    "kind": "thematic",
+    "note": "Pledges, Panchamrit, net zero 2070"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "COP28 India position; Article 6 of Paris Agreement",
+    "kind": "direct",
+    "note": "UPSC tests COP outcomes and India stance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "COP28 (Dubai, 2023) produced the UAE Consensus on transitioning away from fossil fuels.",
+    "Article 6 of the Paris Agreement covers cooperative approaches and carbon markets.",
+    "COP is the supreme body of the UNFCCC."
+   ],
+   "traps": [
+    "COP host is chosen by regional rotation, not by vote of all parties alone.",
+    "Paris Agreement (2015) is not the UNFCCC (1992); COP21 produced Paris."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why India stepped back: capacity, security and other 2028 commitments, and finance realism.",
+    "Climate finance gap and common but differentiated responsibilities.",
+    "Hosting as a diplomatic signal for Global South leadership."
+   ],
+   "way": [
+    "Prioritise a clear Global South finance and adaptation agenda at whichever COP hosts.",
+    "Use ISA, LiFE and CDRI platforms to sustain climate leadership without hosting."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "COP33 (2028) is due to be hosted by which UN regional group?",
+    "opts": [
+     "African",
+     "Asia-Pacific",
+     "Latin America and Caribbean",
+     "Western European and Others"
+    ],
+    "ans": "B",
+    "exp": "Rotation places 2028 with Asia-Pacific; the host is not confirmed."
+   },
+   {
+    "q": "Where was COP28 held?",
+    "opts": [
+     "Glasgow",
+     "Sharm el-Sheikh",
+     "Dubai",
+     "Baku"
+    ],
+    "ans": "C",
+    "exp": "Dubai, UAE, November-December 2023."
+   }
+  ],
+  "angles": [
+   "Does hosting a COP translate into climate leadership? Discuss with India's COP33 withdrawal."
+  ],
+  "examples": [
+   "India's net zero 2070 and 500 GW non-fossil capacity by 2030 targets.",
+   "COP26 Glasgow gave India's Panchamrit."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "India's COP33 bid withdrawn",
+    "body": "Climate Home News, 8 April 2026: Indian official informed parties on 2 April; offer originally made December 2023; COP33 host unassigned; status to be confirmed on UNFCCC site.",
+    "src": "https://www.climatechangenews.com/2026/04/08/india-withdraws-bid-to-host-cop33-climate-talks/"
+   }
+  ],
+  "src": [
+   {
+    "t": "Climate Home News on India's withdrawal",
+    "u": "https://www.climatechangenews.com/2026/04/08/india-withdraws-bid-to-host-cop33-climate-talks/"
+   },
+   {
+    "t": "UNFCCC COP overview",
+    "u": "https://unfccc.int/process/bodies/supreme-bodies/conference-of-the-parties-cop"
+   },
+   {
+    "t": "Mongabay India on COP33 withdrawal",
+    "u": "https://india.mongabay.com/2026/04/india-opts-out-of-hosting-cop33-indicating-shift-in-climate-priorities-amid-global-uncertainty/"
+   }
+  ]
+ },
+ {
+  "id": "1202-benazir-1988",
+  "date": "1988-12-02",
+  "year": 1988,
+  "title": "Benazir Bhutto sworn in as Pakistan's Prime Minister",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby (40 years)",
+  "bg": "Benazir Bhutto took oath as Prime Minister of Pakistan on 2 December 1988 after the November 1988 election, becoming the first woman to head the government of a Muslim-majority country. Her coalition was fragile and her first term ended in 1990.",
+  "facts": [
+   "Sworn in 2 December 1988 after President Ghulam Ishaq Khan invited her to form a government.",
+   "Widely described as the first woman elected to lead a government in a Muslim-majority country.",
+   "The PPP did not win an outright majority in the November 1988 election, so she led a coalition.",
+   "Her first term ended in 1990.",
+   "Rajiv Gandhi and Bhutto met at the SAARC Islamabad summit, 29-31 December 1988, and agreed not to attack each other's nuclear facilities (from memory)."
+  ],
+  "present": "Civil-military balance in Pakistan and India-Pakistan engagement remain central to India's neighbourhood policy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Pakistan relations",
+    "Women leaders in South Asia",
+    "Pakistan's democratic transitions"
+   ],
+   "psir": [
+    "India's Foreign Policy: neighbours"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Benazir Bhutto: PM 1988-90 and 1993-96 (from memory).",
+    "Daughter of Zulfikar Ali Bhutto.",
+    "PPP leader."
+   ],
+   "traps": [
+    "First woman head of government in a Muslim-majority country, not first woman PM in South Asia (Sirimavo Bandaranaike, Sri Lanka, 1960; from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Military-bureaucracy influence on civilian governments.",
+    "Opportunity for India-Pakistan thaw after Zia.",
+    "Gender and leadership in South Asian politics."
+   ],
+   "way": [
+    "Sustain structured dialogue and nuclear/military CBMs.",
+    "Support civilian democratic institutions through people-to-people links."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Benazir Bhutto became Pakistan's PM in:",
+    "opts": [
+     "1986",
+     "1988",
+     "1990",
+     "1993"
+    ],
+    "ans": "B",
+    "exp": "Sworn in 2 December 1988."
+   },
+   {
+    "q": "She was the first woman to lead a government in:",
+    "opts": [
+     "A South Asian country",
+     "A Muslim-majority country",
+     "An Asian country",
+     "A Commonwealth country"
+    ],
+    "ans": "B",
+    "exp": "First woman head of government in a Muslim-majority country; Sri Lanka had earlier woman PM (from memory)."
+   }
+  ],
+  "angles": [
+   "Evaluate India-Pakistan relations in the Rajiv-Benazir phase.",
+   "Civil-military relations in Pakistan."
+  ],
+  "examples": [
+   "Rajiv-Benazir nuclear facilities non-attack agreement, 31 Dec 1988 (from memory)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Geo News: Benazir becomes first female PM",
+    "u": "https://www.geo.tv/latest/170317-this-day-in-history-benazir-bhutto-becomes-pakistans-first-female-pm"
+   },
+   {
+    "t": "Encyclopedia.com: Benazir Bhutto",
+    "u": "https://www.encyclopedia.com/node/1213313"
+   }
+  ]
+ },
+ {
+  "id": "1203-bali-wto-2013",
+  "date": "2013-12-03",
+  "year": 2013,
+  "title": "WTO Ministerial at Bali: Trade Facilitation Agreement and the food-stockholding peace clause",
+  "cat": "Economy",
+  "age": 15,
+  "label": "15 years",
+  "bg": "The 9th WTO Ministerial Conference (Bali, 3-7 December 2013) produced the Bali Package: the Trade Facilitation Agreement (TFA), an interim peace clause on public stockholding of foodgrains, and LDC measures. India held out for food-security protection before agreeing.",
+  "facts": [
+   "MC9 was held in Bali, Indonesia, 3 to 7 December 2013; the Bali Package was adopted on 7 December 2013.",
+   "The Bali Package included the first multilateral trade agreement since the WTO began in 1995, the TFA.",
+   "India sought protection for public stockholding (PSH) programmes from challenge for breaching Aggregate Measurement of Support limits.",
+   "The interim peace clause shields existing PSH programmes from dispute challenge until a permanent solution; in November 2014 the General Council clarified it would continue beyond 2017 until one is agreed.",
+   "TFA entered into force on 22 February 2017 after two-thirds of members ratified; India ratified on 22 April 2016 (per WTO TFA Database)."
+  ],
+  "present": "No permanent PSH solution has been adopted; India's MSP-based procurement remains exposed in Agreement on Agriculture rules, and WTO reform is stalled amid tariff disputes.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "WTO and Agreement on Agriculture",
+    "Food subsidies and MSP",
+    "India and multilateral trade"
+   ],
+   "psir": [
+    "International Politics: WTO; India's Foreign Policy: trade"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "India's objections to agricultural negotiations at WTO",
+    "kind": "direct",
+    "note": "PSH, SSM, domestic support"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's clout in WTO negotiations",
+    "kind": "thematic",
+    "note": "Role in blocking outcomes"
+   },
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Types of agricultural subsidies and issues",
+    "kind": "thematic",
+    "note": "Domestic support and MSP"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "India ratified WTO Trade Facilitation Agreement (statement-based)",
+    "kind": "direct",
+    "note": "UPSC CSE 2017 Prelims tested TFA ratification status"
+   },
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Amber, blue and green boxes (WTO agricultural subsidies)",
+    "kind": "thematic",
+    "note": "Subsidy boxes linked to the public stockholding dispute"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "TFA aims to reduce customs delays and costs.",
+    "Peace clause protects developing-country PSH programmes from dispute action.",
+    "India's food security law is the National Food Security Act, 2013."
+   ],
+   "traps": [
+    "Bali TFA is not the Doha Round concluded; Doha remains unfinished.",
+    "Peace clause is interim, not a permanent legal solution."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Food security and farmers' MSP versus subsidy disciplines.",
+    "Developing-country coalitions (G33) and North-South divides.",
+    "Trade facilitation gains versus agriculture asymmetry."
+   ],
+   "way": [
+    "Seek a permanent PSH solution through G33 coalition-building.",
+    "Digitise customs under National Trade Facilitation Action Plan to harvest TFA gains."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first multilateral agreement concluded under the WTO was the:",
+    "opts": [
+     "TRIPS Agreement",
+     "Trade Facilitation Agreement",
+     "Agreement on Agriculture",
+     "Information Technology Agreement"
+    ],
+    "ans": "B",
+    "exp": "TFA concluded at Bali 2013; others pre-date or are plurilateral."
+   },
+   {
+    "q": "The 'peace clause' at Bali relates to:",
+    "opts": [
+     "Intellectual property",
+     "Public stockholding for food security",
+     "Fisheries subsidies",
+     "Services trade"
+    ],
+    "ans": "B",
+    "exp": "Protects PSH programmes from legal challenge."
+   }
+  ],
+  "angles": [
+   "Evaluate India's stance on public stockholding at the WTO."
+  ],
+  "examples": [
+   "India's MSP procurement of rice and wheat.",
+   "Fisheries subsidies agreement at MC12 (2022) is the other multilateral outcome."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "WTO Bali Ministerial 2013",
+    "u": "https://www.wto.org/english/thewto_e/minist_e/mc9_e/mc9_e.htm"
+   },
+   {
+    "t": "WTO Trade facilitation",
+    "u": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "1206-unga-climate-1988",
+  "date": "1988-12-06",
+  "year": 1988,
+  "title": "UNGA Resolution 43/53: climate change declared a 'common concern of mankind'",
+  "cat": "Environment",
+  "age": 40,
+  "label": "Ruby (40 years)",
+  "bg": "On 6 December 1988 the UN General Assembly adopted resolution 43/53, recognising climate change as a common concern of mankind and endorsing the IPCC, set up by WMO and UNEP in 1988. It paved the way to the 1992 UNFCCC.",
+  "facts": [
+   "Resolution 43/53 ('Protection of global climate for present and future generations of mankind') was adopted on 6 December 1988, without a vote, on Malta's initiative.",
+   "It called climate change a 'common concern of mankind'.",
+   "The IPCC was created in 1988 by WMO and UNEP.",
+   "IPCC was created in 1988 by WMO and UNEP; the resolution endorsed it (secondary source). The Intergovernmental Negotiating Committee (1990) drafted the UNFCCC, opened at Rio in June 1992.",
+   "UNFCCC entered into force 21 March 1994; Kyoto 1997; Paris 2015."
+  ],
+  "present": "The 'common concern' framing underlies debates on climate finance, loss and damage and equity, and IPCC assessment cycles continue to inform India's NDCs.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Climate change conventions",
+    "IPCC",
+    "International environmental governance"
+   ],
+   "psir": [
+    "International Politics: environment and sustainable development"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "IPCC prediction of sea-level rise by 2100 and impact on India",
+    "kind": "thematic",
+    "note": "IPCC findings"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Article 6 Paris Agreement and COP28",
+    "kind": "thematic",
+    "note": "Convention lineage"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "India's climate commitments",
+    "kind": "thematic",
+    "note": "Convention to Paris chain"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "UNFCCC: where the treaty was drawn (Rio)",
+    "kind": "thematic",
+    "note": "UNFCCC lineage from 1988 resolution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "IPCC: WMO plus UNEP, 1988; Nobel Peace Prize 2007 shared with Al Gore.",
+    "UNFCCC adopted at Rio Earth Summit 1992.",
+    "Principle: common but differentiated responsibilities and respective capabilities."
+   ],
+   "traps": [
+    "IPCC is a scientific assessment body, not a negotiating body under UNFCCC.",
+    "'Common concern' is not the same as 'common heritage of mankind' (used for seabed)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Equity versus historical emissions and CBDR-RC.",
+    "Science-policy interface through IPCC assessment reports.",
+    "Finance, technology transfer and adaptation gaps."
+   ],
+   "way": [
+    "Anchor India's position on cumulative emissions and per-capita equity.",
+    "Strengthen domestic climate adaptation planning and finance flows."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The IPCC was established in 1988 by:",
+    "opts": [
+     "UNEP and WMO",
+     "UNDP and WHO",
+     "UNFCCC and GEF",
+     "World Bank and IMF"
+    ],
+    "ans": "A",
+    "exp": "UNEP and WMO jointly."
+   },
+   {
+    "q": "Climate change was termed a 'common concern of mankind' in:",
+    "opts": [
+     "Kyoto Protocol",
+     "UNGA resolution 43/53",
+     "Paris Agreement",
+     "Montreal Protocol"
+    ],
+    "ans": "B",
+    "exp": "Adopted December 1988."
+   }
+  ],
+  "angles": [
+   "Trace how the 'common concern' idea evolved into the CBDR-RC debate."
+  ],
+  "examples": [
+   "India's Panchamrit pledges at COP26.",
+   "IPCC AR6 (2021-23) assessment cycle."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "IPCC history",
+    "u": "https://www.ipcc.ch/about/history/"
+   },
+   {
+    "t": "UNFCCC process",
+    "u": "https://unfccc.int/process-and-meetings/what-is-the-united-nations-framework-convention-on-climate-change"
+   },
+   {
+    "t": "UN Digital Library A/RES/43/53",
+    "u": "https://digitallibrary.un.org/record/54234"
+   }
+  ]
+ },
+ {
+  "id": "1209-genocide-conv-1948",
+  "date": "1948-12-09",
+  "year": 1948,
+  "title": "UN Genocide Convention adopted",
+  "cat": "IR",
+  "age": 80,
+  "label": "80 years",
+  "bg": "The UN General Assembly adopted the Convention on the Prevention and Punishment of the Crime of Genocide on 9 December 1948, a day before the UDHR, after Raphael Lemkin's campaign. It entered into force on 12 January 1951.",
+  "facts": [
+   "Adopted by UNGA on 9 December 1948; entered into force 12 January 1951 after the 20th ratification.",
+   "Defines genocide as specified acts committed with intent to destroy a national, ethnical, racial or religious group (political groups not covered; from memory).",
+   "Raphael Lemkin coined the term 'genocide' in 1944 (from memory).",
+   "India's ratification is given as 1959 by UNHCR RIMAP; another database lists 1996, so verify on UN Treaty Collection.",
+   "Parties can bring disputes to the ICJ under Article IX; used in The Gambia v Myanmar (2019) and South Africa v Israel (2023) (from memory)."
+  ],
+  "present": "Genocide cases at the ICJ and debates on Responsibility to Protect keep the Convention central to international law and India's stance on humanitarian intervention.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "International law",
+    "Responsibility to Protect",
+    "Human rights treaties"
+   ],
+   "psir": [
+    "International Politics: UN, human rights"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Collective security and responsibility to protect (R2P): scope and methods",
+    "kind": "thematic",
+    "note": "R2P grew from the genocide prevention norm"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Genocide Convention adopted 9 Dec 1948, one day before UDHR.",
+    "In force 12 January 1951.",
+    "Protected groups: national, ethnical, racial, religious."
+   ],
+   "traps": [
+    "Political groups are not protected groups under the Convention.",
+    "Genocide Convention (1948) is distinct from the Rome Statute (1998) of the ICC."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Intent (dolus specialis) is hard to prove.",
+    "Veto politics in the Security Council blocks action.",
+    "Universal jurisdiction versus sovereignty."
+   ],
+   "way": [
+    "Strengthen early-warning and ICJ/ICC cooperation.",
+    "Pair R2P with regional mechanisms and consent-based prevention."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Genocide Convention was adopted by the UNGA in:",
+    "opts": [
+     "1946",
+     "1948",
+     "1951",
+     "1966"
+    ],
+    "ans": "B",
+    "exp": "Adopted 9 December 1948; in force 12 January 1951."
+   },
+   {
+    "q": "Which group is NOT protected under the Genocide Convention?",
+    "opts": [
+     "Racial",
+     "Religious",
+     "Political",
+     "Ethnical"
+    ],
+    "ans": "C",
+    "exp": "Political groups were excluded (from memory)."
+   }
+  ],
+  "angles": [
+   "Is the Genocide Convention adequate to prevent mass atrocities?",
+   "Compare genocide norm, R2P and humanitarian intervention."
+  ],
+  "examples": [
+   "Rwanda 1994 and Srebrenica 1995 prosecutions.",
+   "The Gambia v Myanmar at the ICJ."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN: Genocide Convention fact sheet",
+    "u": "https://www.un.org/en/genocideprevention/documents/Genocide%20Convention-FactSheet-ENG.pdf"
+   },
+   {
+    "t": "UNHCR RIMAP treaty ratifications",
+    "u": "https://rimap.unhcr.org/node/40639"
+   }
+  ]
+ },
+ {
+  "id": "1210-udhr-1948",
+  "date": "1948-12-10",
+  "year": 1948,
+  "title": "Universal Declaration of Human Rights adopted",
+  "cat": "IR",
+  "age": 80,
+  "label": "80 years",
+  "bg": "The UN General Assembly adopted the UDHR in Paris on 10 December 1948 as resolution 217A(III) by 48 votes with none against and 8 abstentions. India's Hansa Mehta helped change 'all men' to 'all human beings'. It is non-binding but foundational.",
+  "facts": [
+   "Adopted 10 December 1948 at the Palais de Chaillot, Paris; observed as Human Rights Day.",
+   "Vote: 48 in favour, 0 against, 8 abstentions (Soviet bloc, South Africa, Saudi Arabia).",
+   "Commission on Human Rights was chaired by Eleanor Roosevelt; Hansa Mehta represented India.",
+   "Translated into the highest number of languages of any document.",
+   "Binding covenants followed: ICCPR and ICESCR adopted 1966, in force 1976; India acceded in 1979."
+  ],
+  "present": "Human Rights Day 2028 marks 80 years; UDHR principles inform the Indian Constitution's Part III and IV, NHRC functioning and debates on rights in security and digital contexts.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "PSIR2",
+    "Essay"
+   ],
+   "micro": [
+    "International human rights regime",
+    "NHRC and rights institutions",
+    "Rights versus security"
+   ],
+   "psir": [
+    "International Politics: human rights; UN system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PRELIMS",
+    "theme": "Parts of the Constitution reflecting UDHR principles",
+    "kind": "thematic",
+    "note": "Constitution parts reflecting UDHR principles (UPSC CSE 2020 Prelims)"
+   },
+   {
+    "y": 2026,
+    "paper": "PSIR2",
+    "theme": "International human rights frameworks hostage to inter-state politics",
+    "kind": "thematic",
+    "note": "Politicisation of rights"
+   },
+   {
+    "y": 2026,
+    "paper": "GS4",
+    "theme": "Balancing national security with human rights",
+    "kind": "thematic",
+    "note": "Rights-security trade-off"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "UDHR: 10 December 1948, UNGA resolution 217A.",
+    "NHRC was set up under the Protection of Human Rights Act, 1993.",
+    "UDHR is not a treaty; ICCPR and ICESCR are."
+   ],
+   "traps": [
+    "UDHR is a declaration, not legally binding by itself.",
+    "Human Rights Day (10 December) differs from International Day of Persons with Disabilities (3 December)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Universality versus cultural relativism.",
+    "Civil-political versus socio-economic rights.",
+    "Enforcement gap and politicisation."
+   ],
+   "way": [
+    "Strengthen NHRC's independence and follow-up of recommendations.",
+    "Align domestic laws with ICCPR and ICESCR commitments."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The UDHR was adopted by the UN General Assembly on:",
+    "opts": [
+     "24 October 1945",
+     "10 December 1948",
+     "4 April 1949",
+     "26 January 1950"
+    ],
+    "ans": "B",
+    "exp": "Human Rights Day."
+   },
+   {
+    "q": "Which Indian delegate influenced the wording 'all human beings are born free and equal'?",
+    "opts": [
+     "Vijaya Lakshmi Pandit",
+     "Hansa Mehta",
+     "Sarojini Naidu",
+     "Lakshmi Menon"
+    ],
+    "ans": "B",
+    "exp": "Hansa Mehta proposed replacing 'all men'."
+   }
+  ],
+  "angles": [
+   "Is the UDHR still relevant at 80? Evaluate with India's rights framework."
+  ],
+  "examples": [
+   "Hansa Mehta's amendment.",
+   "NHRC under Protection of Human Rights Act 1993."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN: Universal Declaration of Human Rights history",
+    "u": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+   }
+  ]
+ },
+ {
+  "id": "1210-dar-jvp-1948",
+  "date": "1948-12-10",
+  "year": 1948,
+  "title": "Dar Commission report and the JVP Committee: first official rejection of linguistic states",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80 years",
+  "bg": "The S.K. Dar Commission reported in December 1948 against reorganising provinces on linguistic lines, preferring administrative convenience. The Congress Jaipur session then appointed the JVP Committee (Nehru, Patel, Pattabhi Sitaramayya), which in April 1949 advised deferment.",
+  "facts": [
+   "Dar Commission (Linguistic Provinces Commission) was appointed on 17 June 1948 by the President of the Constituent Assembly under Justice S.K. Dar; report dated 10 December 1948.",
+   "It concluded that forming provinces mainly on linguistic grounds was not in the larger interest of the nation.",
+   "The JVP Committee (Jawaharlal Nehru, Vallabhbhai Patel, Pattabhi Sitaramayya) was set up at the Jaipur Congress session, December 1948.",
+   "Its report is dated 1 April 1949; it advised deferring linguistic reorganisation amid post-Partition fears, while conceding a strong Andhra case (sources differ in emphasis).",
+   "The demand revived with Potti Sriramulu's death in December 1952 and Andhra State on 1 October 1953."
+  ],
+  "present": "The question of small states (Vidarbha, Gorkhaland, Bodoland) and Telangana's 2014 creation continue the linguistic-versus-administrative debate.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Linguistic reorganisation of States",
+    "Integration of princely states"
+   ],
+   "psir": [
+    "Indian Govt and Politics: federalism, regionalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Has the formation of linguistic states strengthened Indian unity?",
+    "kind": "direct",
+    "note": "Linguistic states and unity"
+   },
+   {
+    "y": 2026,
+    "paper": "GS1",
+    "theme": "Linguistic reorganisation driven by popular pressure from below",
+    "kind": "direct",
+    "note": "Pressure-from-below argument"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Dar Commission 1948 opposed linguistic provinces.",
+    "JVP: Jawaharlal, Vallabhbhai, Pattabhi.",
+    "Andhra State, 1953, was the first linguistic state."
+   ],
+   "traps": [
+    "Dar Commission and JVP both initially cautioned against; the Fazl Ali SRC (1953-55) accepted language with other factors.",
+    "Do not confuse JVP Committee with the Dhar (Dar) Commission; JVP was Congress's committee."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Unity concerns after Partition versus democratic demands.",
+    "Language as an identity basis.",
+    "Role of agitation in forcing state formation."
+   ],
+   "way": [
+    "Use Article 3 consultatively with strong inter-state councils.",
+    "Weigh viability and equity before new states."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The JVP Committee did NOT include:",
+    "opts": [
+     "Nehru",
+     "Patel",
+     "Pattabhi Sitaramayya",
+     "Rajendra Prasad"
+    ],
+    "ans": "D",
+    "exp": "JVP: Jawaharlal, Vallabhbhai, Pattabhi."
+   },
+   {
+    "q": "The first linguistic state of India was:",
+    "opts": [
+     "Kerala",
+     "Andhra",
+     "Karnataka",
+     "Maharashtra"
+    ],
+    "ans": "B",
+    "exp": "Andhra State, 1953."
+   }
+  ],
+  "angles": [
+   "Linguistic reorganisation: a threat to or a bulwark of national unity?"
+  ],
+  "examples": [
+   "Andhra State 1953 after Potti Sriramulu's fast.",
+   "Telangana, 2014."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Linguistic reorganisation of states",
+    "u": "https://en.wikipedia.org/wiki/Linguistic_reorganisation_of_Indian_states"
+   },
+   {
+    "t": "Report of the Linguistic Provinces Commission 1948",
+    "u": "https://indianculture.gov.in/reports-proceedings/report-linguistic-provinces-commission-1948"
+   }
+  ]
+ }
+]

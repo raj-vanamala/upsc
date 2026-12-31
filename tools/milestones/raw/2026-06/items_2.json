@@ -1,0 +1,887 @@
+[
+ {
+  "id": "0623-brexit-referendum-2016",
+  "date": "2016-06-23",
+  "year": 2016,
+  "title": "Brexit referendum",
+  "cat": "IR",
+  "age": 10,
+  "label": "10 years",
+  "bg": "On 23 June 2016 the UK voted 51.9 to 48.1 per cent to leave the European Union, on a 72 per cent turnout. Prime Minister Cameron resigned, Article 50 was triggered on 29 March 2017, and the UK left on 31 January 2020, with the transition ending on 31 December 2020.",
+  "facts": [
+   "Referendum date: 23 June 2016; Leave won 51.9 per cent; turnout about 72 per cent. (turnout figure from memory)",
+   "Article 50 TEU triggered 29 March 2017; formal exit 31 January 2020. (from memory)",
+   "Transition period ended 31 December 2020; the EU-UK Trade and Cooperation Agreement applies from 1 January 2021. (from memory)",
+   "Scotland and Northern Ireland voted Remain; the Windsor Framework (2023) revised the Northern Ireland Protocol. (from memory)",
+   "India-UK Comprehensive Economic and Trade Agreement was signed on 24 July 2025."
+  ],
+  "present": "At the second EU-UK summit in Brussels on 20 November 2026, negotiations were concluded on an SPS (food and farm standards) agreement, linking of emissions trading systems and a Youth Experience Scheme (up to 100,000 people each way; reported to apply by 2028); the SPS deal is reported to apply from 1 March 2028; legislation is still needed. Electricity-market talks were not ready.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "EU and regional integration",
+    "India-UK and India-EU relations",
+    "Referendum as direct democracy"
+   ],
+   "psir": [
+    "International Politics: Regionalism, EU"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit's effect on EU regionalisation process",
+    "kind": "direct",
+    "note": "Regionalism and integration"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "India's relations with the EU in the context of Brexit",
+    "kind": "direct",
+    "note": "Trade and strategic partnership"
+   },
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "India-EU partnership under tariff threats",
+    "kind": "thematic",
+    "note": "Ongoing FTA push"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 50 of the Treaty on European Union governs withdrawal.",
+    "The UK left the EU on 31 January 2020.",
+    "The UK is not in the euro area or Schengen."
+   ],
+   "traps": [
+    "Leaving the EU (2020) differs from the end of the transition period (31 December 2020).",
+    "The UK never adopted the euro; the Brexit referendum was advisory in law."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Causes: sovereignty, immigration, fiscal contributions and populism.",
+    "Effects: trade friction, Irish border, Scotland independence demands.",
+    "Implications for India: FTA, student mobility, services, trade rerouting."
+   ],
+   "way": [
+    "Negotiate sector-specific bilateral deals including mobility.",
+    "Learn from Brexit about managing regional integration's democratic deficit."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The UK formally left the EU on:",
+    "opts": [
+     "23 June 2016",
+     "29 March 2017",
+     "31 January 2020",
+     "31 December 2020"
+    ],
+    "ans": "C",
+    "exp": "Withdrawal took effect on 31 January 2020."
+   },
+   {
+    "q": "Which article governs EU exit?",
+    "opts": [
+     "Article 40",
+     "Article 50",
+     "Article 60",
+     "Article 100"
+    ],
+    "ans": "B",
+    "exp": "Article 50 TEU."
+   }
+  ],
+  "angles": [
+   "Brexit and the future of regional integration.",
+   "What does Brexit imply for the India-UK and India-EU trade agenda?"
+  ],
+  "examples": [
+   "Windsor Framework (2023) addresses Northern Ireland trade.",
+   "India-UK CETA (2025) is the first big UK post-Brexit deal with India."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UK-EU Summit 2026 explainer",
+    "u": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-html"
+   },
+   {
+    "t": "UK-EU Summit 2026 explainer, GOV.UK",
+    "u": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-html"
+   }
+  ]
+ },
+ {
+  "id": "0627-mtcr-india-2016",
+  "date": "2016-06-27",
+  "year": 2016,
+  "title": "India joins the Missile Technology Control Regime",
+  "cat": "Security",
+  "age": 10,
+  "label": "10 years",
+  "bg": "India became the 35th member of the Missile Technology Control Regime on 27 June 2016, days after the NSG's Seoul plenary (23-24 June 2016) failed to agree on India's entry. MTCR membership eased access to high-end technology and export of BrahMos-type missiles.",
+  "facts": [
+   "India became the 35th MTCR member on 27 June 2016, after formal procedures were completed.",
+   "The MTCR was formed in 1987 by the G7 to curb proliferation of missiles above 300 km range and 500 kg payload. (from memory)",
+   "The NSG plenary in Seoul in June 2016 did not reach consensus on India, with China opposing entry of non-NPT states. (from memory)",
+   "India later joined the Wassenaar Arrangement (December 2017) and the Australia Group (January 2018). (from memory)",
+   "India is still not a member of the Nuclear Suppliers Group. (from memory)"
+  ],
+  "present": "The tenth year highlights India's missile export push and still-pending NSG bid, relevant to the Philippines BrahMos deal and strategic autonomy in non-proliferation regimes.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Export control regimes",
+    "India's nuclear diplomacy",
+    "Defence exports"
+   ],
+   "psir": [
+    "India's Foreign Policy: Non-proliferation"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "US support for India's membership in Australia Group and Wassenaar",
+    "kind": "thematic",
+    "note": "Export control regimes"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of nuclear non-proliferation after the Cold War",
+    "kind": "thematic",
+    "note": "Regimes and India"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Efficacy of India's no first use policy",
+    "kind": "thematic",
+    "note": "India's nuclear posture"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "MTCR is a voluntary, non-binding arrangement of 35 plus members.",
+    "Wassenaar Arrangement (2017) and Australia Group (2018) membership followed.",
+    "MTCR covers missiles and UAVs with 500 kg payload to 300 km range."
+   ],
+   "traps": [
+    "MTCR is not a treaty and not a UN body.",
+    "NSG membership is about nuclear trade, not missiles."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Benefits: tech access, missile exports, legitimacy.",
+    "NSG bid: China's insistence on NPT criterion.",
+    "Balance between regime membership and strategic autonomy."
+   ],
+   "way": [
+    "Build consensus for a criteria-based NSG entry.",
+    "Use MTCR status to expand defence exports responsibly."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India became an MTCR member in:",
+    "opts": [
+     "2008",
+     "2012",
+     "2016",
+     "2018"
+    ],
+    "ans": "C",
+    "exp": "27 June 2016."
+   },
+   {
+    "q": "Which regime did India join in 2018?",
+    "opts": [
+     "MTCR",
+     "Wassenaar Arrangement",
+     "Australia Group",
+     "NSG"
+    ],
+    "ans": "C",
+    "exp": "Australia Group, January 2018."
+   }
+  ],
+  "angles": [
+   "India and export control regimes: gains and limits.",
+   "Why does NSG membership elude India?"
+  ],
+  "examples": [
+   "BrahMos export to the Philippines followed MTCR membership.",
+   "US-India civil nuclear deal and NSG waiver (2008) paved the way."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PM India: India joins MTCR",
+    "u": "https://www.narendramodi.in/india-joins-missile-technology-control-regime"
+   },
+   {
+    "t": "Business Standard: India joins MTCR",
+    "u": "https://www.business-standard.com/article/current-affairs/india-in-restricted-missile-club-116062800038_1.html"
+   },
+   {
+    "t": "MTCR Chair: accession of India",
+    "u": "https://www.mtcr.info/en/news/report-by-the-mtcr-chair-accession-of-india-to-the-mtcr"
+   }
+  ]
+ },
+ {
+  "id": "0622-barbarossa-1941",
+  "date": "1941-06-22",
+  "year": 1941,
+  "title": "Operation Barbarossa: Germany invades the Soviet Union",
+  "cat": "History",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "On 22 June 1941 Germany and its allies attacked the USSR along a front of about 3,000 km, breaking the 1939 Molotov-Ribbentrop Pact. It turned the war into a two-front struggle, brought the USSR into the Allied camp and changed the Indian communists' stand on the war.",
+  "facts": [
+   "Date: 22 June 1941; more than 3 million German and Axis troops took part (sources give 3 to 3.5 million).",
+   "It violated the August 1939 Molotov-Ribbentrop non-aggression pact. (from memory)",
+   "The attack brought the USSR into alliance with Britain and later the US. (from memory)",
+   "Siege of Leningrad and the Battle of Stalingrad (1942-43) turned the tide. (from memory)",
+   "CPI shifted to the 'People's War' line after the attack, supporting the war effort and diverging from the Quit India movement. (from memory)"
+  ],
+  "present": "The 85th year frames the Russia-Ukraine war's historical memory debate and European security order.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World War II and its impact on India",
+    "Communist movement in India"
+   ],
+   "psir": [
+    "International Politics: Cold War origins"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Cripps plan envisaged after the Second World War",
+    "kind": "thematic",
+    "note": "WWII context of Indian nationalism"
+   },
+   {
+    "y": 2008,
+    "paper": "PRELIMS",
+    "theme": "Congress Ministries resigned in 1939 after the war began",
+    "kind": "thematic",
+    "note": "India drawn into WWII"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Operation Barbarossa began on 22 June 1941.",
+    "Molotov-Ribbentrop Pact: 23 August 1939.",
+    "Soviet Union became part of the Allies after the attack."
+   ],
+   "traps": [
+    "Barbarossa (1941) is not the Battle of Stalingrad (1942-43).",
+    "Hitler's invasion of Poland (1939) started the war; Barbarossa widened it."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why Hitler attacked: Lebensraum, resources, ideology.",
+    "Effect on India: CPI line change, war economy, Bengal famine linked to wartime policy.",
+    "Global order: path to US-Soviet superpowers."
+   ],
+   "way": [
+    "Learn about cost of appeasement and pacts of convenience.",
+    "Link to current European security architecture."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Barbarossa was launched on:",
+    "opts": [
+     "1 Sept 1939",
+     "22 June 1941",
+     "7 Dec 1941",
+     "6 June 1944"
+    ],
+    "ans": "B",
+    "exp": "22 June 1941."
+   },
+   {
+    "q": "Operation Barbarossa violated:",
+    "opts": [
+     "Treaty of Versailles",
+     "Munich Agreement",
+     "Molotov-Ribbentrop Pact",
+     "Tripartite Pact"
+    ],
+    "ans": "C",
+    "exp": "The 1939 Soviet-German non-aggression pact."
+   }
+  ],
+  "angles": [
+   "How did the German attack on the USSR change the Indian national movement?",
+   "Examine WWII's role in decolonisation."
+  ],
+  "examples": [
+   "CPI's 'People's War' line (December 1941) contrasted with Congress's Quit India (1942).",
+   "Indian soldiers served in North Africa and Burma fronts."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Operation Barbarossa",
+    "u": "https://www.britannica.com/event/Operation-Barbarossa"
+   }
+  ]
+ },
+ {
+  "id": "0619-apple-satellite-1981",
+  "date": "1981-06-19",
+  "year": 1981,
+  "title": "APPLE: India's first experimental geostationary communication satellite",
+  "cat": "S&T",
+  "age": 45,
+  "label": "45th anniversary",
+  "bg": "ISRO's Ariane Passenger Payload Experiment (APPLE) was launched on 19 June 1981 from Kourou, French Guiana, on an Ariane test flight. It was India's first geostationary communications satellite, testing three-axis stabilisation and C-band transponders and paving the way for INSAT.",
+  "facts": [
+   "Launched 19 June 1981 on the third Ariane test flight from Kourou.",
+   "Weighed about 670 kg (ISRO); carried C-band transponders (sources differ on one or two) and a three-axis stabilised bus.",
+   "It tested TV and radio relay and telephony, supporting INSAT's design. (from memory)",
+   "Preceded by Aryabhata (1975), Bhaskara (1979) and Rohini (SLV-3, 1980). (from memory)",
+   "INSAT-1A followed in 1982; INSAT system launched India's national broadcasting. (from memory)"
+  ],
+  "present": "The 45th year links to ISRO's current communication fleet and commercial launch market (NSIL).",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space programme: communication satellites",
+    "INSAT/GSAT"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2011,
+    "paper": "PRELIMS",
+    "theme": "Geostationary orbit for telecommunication relay satellites",
+    "kind": "thematic",
+    "note": "Orbit concept"
+   },
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Geostationary satellite height and FM transmission",
+    "kind": "thematic",
+    "note": "Orbit basics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "APPLE was launched by Ariane, not by an Indian rocket.",
+    "Geostationary orbit is about 35,786 km above the equator.",
+    "INSAT is Asia-Pacific's large domestic communication system."
+   ],
+   "traps": [
+    "APPLE was not launched by SLV or PSLV.",
+    "Aryabhata (1975) was India's first satellite, not APPLE."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Tech lessons from APPLE for INSAT.",
+    "Role of satellite communication in development.",
+    "International cooperation: ESA and Soviet launches."
+   ],
+   "way": [
+    "Expand private participation via IN-SPACe.",
+    "Maintain indigenous launch capability for GEO satellites."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "APPLE was launched using:",
+    "opts": [
+     "SLV-3",
+     "Ariane",
+     "PSLV",
+     "GSLV"
+    ],
+    "ans": "B",
+    "exp": "Ariane L03 from Kourou."
+   },
+   {
+    "q": "India's first satellite was:",
+    "opts": [
+     "APPLE",
+     "Aryabhata",
+     "Bhaskara",
+     "Rohini"
+    ],
+    "ans": "B",
+    "exp": "Aryabhata, 1975."
+   }
+  ],
+  "angles": [
+   "How has satellite communication transformed Indian development?"
+  ],
+  "examples": [
+   "INSAT system consolidated telecom, TV and weather services.",
+   "GSAT-series now supplies broadband."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ISRO history",
+    "u": "https://www.isro.gov.in/"
+   },
+   {
+    "t": "ISRO: APPLE",
+    "u": "https://www.isro.gov.in/APPLE.html"
+   }
+  ]
+ },
+ {
+  "id": "0602-italy-republic-1946",
+  "date": "1946-06-02",
+  "year": 1946,
+  "title": "Italy votes to abolish the monarchy",
+  "cat": "IR",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 2-3 June 1946 Italians voted in a referendum for a republic over the monarchy by about 54 to 46 per cent, and elected a Constituent Assembly. It was the first national vote with women voting. King Umberto II left for exile, and the Constitution took effect on 1 January 1948.",
+  "facts": [
+   "Referendum held 2-3 June 1946; the Republic won about 54.3 per cent (12,718,641 to 10,718,502 on one tally; turnout about 89 per cent).",
+   "A 556-member Constituent Assembly was elected at the same time.",
+   "It was the first national election in which Italian women could vote and stand.",
+   "Umberto II went into exile; the Savoy monarchy ended. (from memory)",
+   "The Constitution of the Italian Republic took effect on 1 January 1948. (from memory)"
+  ],
+  "present": "The 80th anniversary (Festa della Repubblica on 2 June) draws comparisons on constitution-making by Constituent Assembly, as in India's own 1946-49 process.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Post-WWII political order",
+    "Constituent Assemblies"
+   ],
+   "psir": [
+    "Comparative Politics: Constitutions"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Italy became a republic in 1946.",
+    "The Constitution of Italy came into force on 1 January 1948.",
+    "Italy is a founding member of the EEC (1957)."
+   ],
+   "traps": [
+    "The republic referendum is not the same as Italy's unification (1861)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Post-war regime change through referendum.",
+    "Fascism's legacy and Constitution design.",
+    "Comparison with India's Constituent Assembly."
+   ],
+   "way": [
+    "Study Italy's constitution as an example of parliamentary republic design."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Italy abolished its monarchy by referendum in:",
+    "opts": [
+     "1936",
+     "1946",
+     "1956",
+     "1966"
+    ],
+    "ans": "B",
+    "exp": "June 1946."
+   },
+   {
+    "q": "Italy's Constitution came into force in:",
+    "opts": [
+     "1946",
+     "1947",
+     "1948",
+     "1949"
+    ],
+    "ans": "C",
+    "exp": "1 January 1948."
+   }
+  ],
+  "angles": [
+   "Compare Italy's post-war constitution-making with India's."
+  ],
+  "examples": [
+   "India's Constituent Assembly met in December 1946 and adopted the Constitution in 1949."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Italian Republic: history",
+    "u": "https://www.quirinale.it/"
+   }
+  ]
+ },
+ {
+  "id": "0620-india-ctbt-1996",
+  "date": "1996-06-20",
+  "year": 1996,
+  "title": "India rejects the CTBT draft in Geneva (1996)",
+  "cat": "Security",
+  "age": 30,
+  "label": "Pearl Jubilee",
+  "bg": "In 1996 India declared at the Conference on Disarmament, Geneva, that it would not sign the Comprehensive Nuclear-Test-Ban Treaty, objecting to the entry-into-force clause (Article XIV) and the lack of a disarmament timetable. The treaty was adopted by UNGA on 10 September 1996, with India, Bhutan and Libya voting against.",
+  "facts": [
+   "On 20 June 1996 Arundhati Ghose told the Conference on Disarmament in Geneva that India would not sign; the 44-state entry-into-force clause (needing India) and lack of a time-bound disarmament commitment were central objections.",
+   "Ambassador Arundhati Ghose led India's negotiating position.",
+   "UNGA adopted the CTBT on 10 September 1996; it opened for signature on 24 September 1996. (10 September vote: India, Bhutan and Libya opposed - from memory)",
+   "India's Pokhran-II tests came in May 1998; India has a voluntary moratorium. (from memory)",
+   "India, Pakistan and North Korea have not signed; the CTBT is not in force. (from memory)"
+  ],
+  "present": "Debates on resumption of nuclear testing by major powers keep CTBT relevant; India's moratorium stands.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Non-proliferation regimes",
+    "India's nuclear doctrine"
+   ],
+   "psir": [
+    "India's Foreign Policy: Nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation of nuclear weapons in the post-Cold War period",
+    "kind": "thematic",
+    "note": "Regime context"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Efficacy of India's no first use policy",
+    "kind": "thematic",
+    "note": "Nuclear doctrine"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Reasons behind India's refusal to sign the NPT",
+    "kind": "thematic",
+    "note": "Same logic of discriminatory regimes (PSIR2-2022-Q6c)"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's persistent refusal to sign the NPT despite de facto nuclear status",
+    "kind": "thematic",
+    "note": "PSIR2-2024-Q7b"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "CTBT bans all nuclear explosions; opened for signature in 1996.",
+    "India, Pakistan and North Korea have not signed.",
+    "India declared a unilateral moratorium after the 1998 tests."
+   ],
+   "traps": [
+    "The exact 20 June 1996 date for India's statement could not be confirmed; the verified Geneva statements are from August 1996.",
+    "CTBT is different from NPT and from the PTBT (1963)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "India's objection: discriminatory, no disarmament link.",
+    "Strategic: credible minimum deterrence.",
+    "Global: Annex 2 states block entry into force."
+   ],
+   "way": [
+    "Reaffirm moratorium and seek disarmament linkage.",
+    "Engage in verification science."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The CTBT was opened for signature in:",
+    "opts": [
+     "1968",
+     "1996",
+     "1998",
+     "2005"
+    ],
+    "ans": "B",
+    "exp": "September 1996."
+   },
+   {
+    "q": "India has:",
+    "opts": [
+     "Signed but not ratified CTBT",
+     "Ratified CTBT",
+     "Not signed CTBT",
+     "Withdrawn from CTBT"
+    ],
+    "ans": "C",
+    "exp": "India has not signed."
+   }
+  ],
+  "angles": [
+   "Why has India stayed out of the CTBT?"
+  ],
+  "examples": [
+   "Pokhran-II (1998) and the voluntary moratorium."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNODA: History of the CTBT",
+    "u": "https://disarmament.unoda.org/wmd/nuclear/ctbt"
+   },
+   {
+    "t": "Ghose statement, 10 Sept 1996",
+    "u": "https://www.globalsecurity.org/wmd/library/news/india/1996/ctbt_UN_september_10_96.htm"
+   }
+  ]
+ },
+ {
+  "id": "0625-slovenia-croatia-1991",
+  "date": "1991-06-25",
+  "year": 1991,
+  "title": "Slovenia and Croatia declare independence from Yugoslavia",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 25 June 1991 Slovenia and Croatia declared independence, triggering the Ten-Day War in Slovenia and the Croatian War. The Brioni Agreement (7 July 1991) halted fighting in Slovenia, and the EC recognised both in January 1992. Both are now EU members.",
+  "facts": [
+   "Declarations on 25 June 1991.",
+   "Ten-Day War began 27 June 1991; the Brioni Agreement (7 July 1991) ended the Slovenian fighting and suspended both declarations for three months; it did not stop the war in Croatia.",
+   "EC states agreed in December 1991 to recognise both from 15 January 1992.",
+   "Slovenia joined the EU in 2004; Croatia in 2013. (from memory)",
+   "Croatia adopted the euro and entered Schengen on 1 January 2023. (from memory)"
+  ],
+  "present": "The 35th year ties to the Balkan EU accession debate and to self-determination arguments.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Disintegration of Yugoslavia",
+    "Self-determination"
+   ],
+   "psir": [
+    "International Politics: Post-Cold War"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Impacts of Soviet disintegration",
+    "kind": "thematic",
+    "note": "Break-up of multinational states"
+   },
+   {
+    "y": 2002,
+    "paper": "PRELIMS",
+    "theme": "Albania, Bosnia, Croatia, Macedonia",
+    "kind": "thematic",
+    "note": "Balkan states"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Croatia and Slovenia declared independence on 25 June 1991.",
+    "Croatia joined the EU in 2013.",
+    "Slovenia joined the euro in 2007."
+   ],
+   "traps": [
+    "Slovenia and Croatia joined the EU in different years (2004 and 2013)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Causes: nationalism, economic divergence, weak federal centre.",
+    "International recognition debate.",
+    "Lessons for multi-ethnic federations."
+   ],
+   "way": [
+    "Early diplomacy and minority protection to prevent break-up violence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Croatia joined the EU in:",
+    "opts": [
+     "2004",
+     "2007",
+     "2013",
+     "2020"
+    ],
+    "ans": "C",
+    "exp": "1 July 2013."
+   },
+   {
+    "q": "The Brioni Agreement ended the war in:",
+    "opts": [
+     "Croatia",
+     "Slovenia",
+     "Bosnia",
+     "Kosovo"
+    ],
+    "ans": "B",
+    "exp": "The Ten-Day War in Slovenia."
+   }
+  ],
+  "angles": [
+   "Yugoslavia's disintegration: lessons for federations."
+  ],
+  "examples": [
+   "India's recognition of Croatia and Slovenia came in 1992."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: Yugoslav wars",
+    "u": "https://www.britannica.com/event/Yugoslav-Wars"
+   }
+  ]
+ },
+ {
+  "id": "0629-seychelles-independence-1976",
+  "date": "1976-06-29",
+  "year": 1976,
+  "title": "Seychelles becomes independent",
+  "cat": "IR",
+  "age": 50,
+  "label": "Golden Jubilee",
+  "bg": "Seychelles, an Indian Ocean archipelago of about 115 islands, became independent from Britain on 29 June 1976 with James Mancham as President. A coup in June 1977 brought France-Albert Rene to power. Its strategic location makes it central to India's Indian Ocean diplomacy.",
+  "facts": [
+   "Independence on 29 June 1976.",
+   "James Mancham became first President with Albert Rene as Prime Minister; Rene overthrew him in a coup on 5 June 1977.",
+   "A new multiparty constitution was approved by referendum on 18 June 1993 and multiparty elections followed in July 1993.",
+   "Assumption Island facility proposal with India (2015) stalled (from memory); in 2025 Assumption Island leasing to a Qatari-backed hotel project was an election issue.",
+   "Opposition leader Patrick Herminie defeated President Wavel Ramkalawan in the October 2025 run-off (52.7 per cent) and was sworn in on 26 October 2025; India sent Vice President C.P. Radhakrishnan."
+  ],
+  "present": "The 50th year highlights India's Indian Ocean strategy (SAGAR, MAHASAGAR) with Herminie's new government; his policy on the Assumption Island lease and India projects was not verified.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Indian Ocean Region",
+    "India's maritime neighbourhood"
+   ],
+   "psir": [
+    "India's Foreign Policy: Indian Ocean"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2002,
+    "paper": "PRELIMS",
+    "theme": "Indian Ocean islands on map: Seychelles, Chagos, Mauritius, Socotra",
+    "kind": "thematic",
+    "note": "Location"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "Sea level rise impact on India and Indian Ocean countries",
+    "kind": "thematic",
+    "note": "Small island vulnerability"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Capital: Victoria on Mahe.",
+    "Seychelles is a member of IORA and the Indian Ocean Commission."
+   ],
+   "traps": [
+    "Seychelles is not part of the Mascarene group; Mauritius and Reunion are."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategic geography.",
+    "Small island developing state vulnerability.",
+    "India-China competition."
+   ],
+   "way": [
+    "Capacity building and blue economy partnerships."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Seychelles became independent in:",
+    "opts": [
+     "1960",
+     "1968",
+     "1976",
+     "1990"
+    ],
+    "ans": "C",
+    "exp": "29 June 1976."
+   },
+   {
+    "q": "Capital of Seychelles:",
+    "opts": [
+     "Port Louis",
+     "Victoria",
+     "Male",
+     "Antananarivo"
+    ],
+    "ans": "B",
+    "exp": "Victoria."
+   }
+  ],
+  "angles": [
+   "Small island states in India's Indian Ocean policy."
+  ],
+  "examples": [
+   "Assumption Island facility proposal."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "MEA: Seychelles",
+    "u": "https://www.mea.gov.in/"
+   }
+  ]
+ }
+]

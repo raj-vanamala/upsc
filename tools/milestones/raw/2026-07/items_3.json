@@ -1,0 +1,671 @@
+[
+ {
+  "id": "0709-south-sudan-2011",
+  "date": "2011-07-09",
+  "year": 2011,
+  "title": "South Sudan becomes independent",
+  "cat": "IR",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "South Sudan declared independence from Sudan on 9 July 2011 after the January 2011 referendum approved separation by about 98.8 per cent, under the 2005 Comprehensive Peace Agreement. It became the 193rd UN member on 14 July 2011.",
+  "facts": [
+   "Comprehensive Peace Agreement of 2005 ended the second Sudanese civil war (January 2005 from memory).",
+   "Referendum held 9-15 January 2011; about 98.83 per cent voted for secession.",
+   "Independence on 9 July 2011; Juba is the capital (from memory).",
+   "Civil war began in December 2013 between Salva Kiir and Riek Machar factions.",
+   "India has contributed peacekeepers to UNMISS (from memory)."
+  ],
+  "present": "Fragile peace and delayed elections persist; UNMISS mandate and humanitarian crisis remain issues. Current status in July 2026 not checked here.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Africa: state formation",
+    "UN peacekeeping"
+   ],
+   "psir": [
+    "IR: secession, self-determination"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PRELIMS",
+    "theme": "Bidibidi refugee settlement, refugees from South Sudan",
+    "kind": "thematic",
+    "note": "Refugee flows"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Sudan: war between rival forces",
+    "kind": "thematic",
+    "note": "Regional conflict"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Independence: 9 July 2011.",
+    "193rd UN member.",
+    "Capital: Juba."
+   ],
+   "traps": [
+    "South Sudan is not the same as Sudan; Khartoum is Sudan's capital.",
+    "Eritrea (1993) is the other recent African secession."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Self-determination and the right to secede.",
+    "Ethnic divides and oil revenue.",
+    "Failure of post-independence state building."
+   ],
+   "way": [
+    "Support UN-AU mediation and power-sharing.",
+    "India to deepen development and peacekeeping role."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "South Sudan became independent in",
+    "opts": [
+     "2005",
+     "2009",
+     "2011",
+     "2013"
+    ],
+    "ans": "C",
+    "exp": "9 July 2011."
+   },
+   {
+    "q": "The capital of South Sudan is",
+    "opts": [
+     "Khartoum",
+     "Juba",
+     "Addis Ababa",
+     "Kampala"
+    ],
+    "ans": "B",
+    "exp": "Juba."
+   }
+  ],
+  "angles": [
+   "Does self-determination guarantee stability? (PSIR2)."
+  ],
+  "examples": [
+   "Eritrea 1993.",
+   "UNMISS."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Britannica: South Sudan",
+    "u": "https://www.britannica.com/place/South-Sudan"
+   }
+  ]
+ },
+ {
+  "id": "0706-ministry-cooperation-2021",
+  "date": "2021-07-06",
+  "year": 2021,
+  "title": "Ministry of Cooperation created",
+  "cat": "Polity",
+  "age": 5,
+  "label": "5th anniversary",
+  "bg": "On 6 July 2021 the Centre created a separate Ministry of Cooperation, with Amit Shah as minister, to strengthen the cooperative movement. Cooperation is a State subject (Entry 32, List II), so federal tension is built in.",
+  "facts": [
+   "Ministry of Cooperation was created on 6 July 2021 (functions carved from agriculture ministry, from memory).",
+   "97th Constitutional Amendment 2011 inserted Part IXB and Article 43B and added cooperative societies to Article 19(1)(c).",
+   "Supreme Court struck down Part IXB for States in July 2021 for lack of State ratification (Union of India v Rajendra N. Shah; date 20 July from memory).",
+   "Multi-State Cooperative Societies (Amendment) Act was passed in 2023 (from memory).",
+   "National Cooperation Policy 2025 was launched in July 2025 (from memory)."
+  ],
+  "present": "Five years on, the ministry runs computerisation of PACS and cooperative societies; federal friction with States and the cooperative banks regulatory debate persist.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Cooperative federalism",
+    "Cooperatives"
+   ],
+   "psir": [
+    "Indian Govt: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "ESSAY",
+    "theme": "Cooperative federalism: myth or reality",
+    "kind": "thematic",
+    "note": "Federalism theme"
+   },
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Cooperative federalism: drawbacks in existing structure",
+    "kind": "thematic",
+    "note": "Centre-State relations"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR1",
+    "theme": "Cooperative to competitive federalism",
+    "kind": "thematic",
+    "note": "Federal evolution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Ministry of Cooperation: 6 July 2021.",
+    "Article 43B: promotion of cooperatives (97th Amendment).",
+    "Cooperative societies: State List Entry 32."
+   ],
+   "traps": [
+    "97th Amendment Part IXB applies only to multi-state societies after the 2021 judgment.",
+    "Cooperation is not a Union subject for State societies."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Centralisation under a State subject.",
+    "Financial inclusion via PACS.",
+    "Governance, audit and elections in cooperatives."
+   ],
+   "way": [
+    "Consult States via NITI/Inter-State Council.",
+    "Strengthen audit and professional management."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 97th Amendment inserted which Article on cooperatives?",
+    "opts": [
+     "43A",
+     "43B",
+     "40",
+     "47"
+    ],
+    "ans": "B",
+    "exp": "Article 43B."
+   },
+   {
+    "q": "Cooperative societies fall under",
+    "opts": [
+     "Union List",
+     "State List",
+     "Concurrent List",
+     "Residuary"
+    ],
+    "ans": "B",
+    "exp": "Entry 32 List II."
+   }
+  ],
+  "angles": [
+   "Does the Ministry of Cooperation undermine federalism? (GS2)."
+  ],
+  "examples": [
+   "AMUL model.",
+   "PACS computerisation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Ministry of Cooperation",
+    "u": "https://www.cooperation.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0724-vande-mataram-bill-2026",
+  "date": "2026-07-24",
+  "year": 2026,
+  "title": "Prevention of Insults to National Honour (Amendment) Bill: Vande Mataram given statutory protection",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "The Bill, introduced on 24 July 2026, extends the 1971 Act's protection of the National Anthem to the national song Vande Mataram. Parliament passed it by 30 July 2026 and it became Act 11 of 2026, dated 6 August 2026.",
+  "facts": [
+   "Bill introduced in Rajya Sabha on 24 July 2026 (PRS).",
+   "Rajya Sabha passed it on 29 July and Lok Sabha by voice vote on 30 July 2026.",
+   "It substitutes Section 3 of the Prevention of Insults to National Honour Act 1971, extending protection to the national song.",
+   "Offence: intentionally preventing the singing or disturbing an assembly singing it; up to 3 years, fine or both, unchanged from the 1971 Act (LiveLaw).",
+   "Gazette copy shows Act No. 11 of 2026 dated 6 August; press reports place assent between 7 and 11 August, so assent date is uncertain."
+  ],
+  "present": "2026 is the 150th year of Vande Mataram (composed 1875 by Bankim Chandra Chattopadhyay, in Anandamath 1882). Debate: patriotism by law versus free speech under Article 19(1)(a).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "National symbols",
+    "Fundamental duties Article 51A(a)",
+    "Free speech"
+   ],
+   "psir": [
+    "Indian Govt: citizenship, rights"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Vande Mataram: Bankim Chandra Chattopadhyay, from Anandamath.",
+    "Adopted as national song on 24 January 1950 by Constituent Assembly.",
+    "1971 Act: Prevention of Insults to National Honour Act."
+   ],
+   "traps": [
+    "National Anthem and National Song have different status in the Constitution; the song is not mentioned in the Constitution.",
+    "Anthem Jana Gana Mana adopted on the same day, 24 January 1950."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Article 19(1)(a) and Bijoe Emmanuel (1986) on anthem.",
+    "Symbolic nationalism versus pluralism.",
+    "Penal law as tool for constitutional culture."
+   ],
+   "way": [
+    "Keep penal reach limited to wilful obstruction.",
+    "Promote symbols through education rather than coercion."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Vande Mataram appeared in the novel",
+    "opts": [
+     "Durgeshnandini",
+     "Anandamath",
+     "Devi Chaudhurani",
+     "Kapalkundala"
+    ],
+    "ans": "B",
+    "exp": "Anandamath (1882)."
+   },
+   {
+    "q": "The Prevention of Insults to National Honour Act was enacted in",
+    "opts": [
+     "1950",
+     "1971",
+     "1986",
+     "2000"
+    ],
+    "ans": "B",
+    "exp": "1971."
+   }
+  ],
+  "angles": [
+   "Do penal laws on national symbols conflict with free speech?"
+  ],
+  "examples": [
+   "Bijoe Emmanuel v State of Kerala 1986.",
+   "Article 51A(a)."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Bijoe Emmanuel v State of Kerala (1986)",
+    "body": "Supreme Court held that students could not be punished for refusing to sing the anthem if they stood respectfully (Article 19(1)(a), 25).",
+    "src": "https://indiankanoon.org/doc/1131102/"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS bill track",
+    "u": "https://prsindia.org/billtrack/the-prevention-of-insults-to-national-honour-amendment-bill-2026"
+   },
+   {
+    "t": "LiveLaw: Rajya Sabha passes",
+    "u": "https://www.livelaw.in/top-stories/rajya-sabha-passes-bill-criminalising-insult-to-vande-mataram-giving-it-same-legal-protection-as-national-anthem-543415"
+   }
+  ]
+ },
+ {
+  "id": "0730-public-exams-amendment-2026",
+  "date": "2026-07-30",
+  "year": 2026,
+  "title": "Public Examinations (Prevention of Unfair Means) Amendment Bill passed",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "Introduced in Lok Sabha on 27 July 2026 and passed by Parliament on 30 July 2026, the Bill toughens the 2024 Act after continuing paper-leak scandals, raising penalties and creating fast-track courts.",
+  "facts": [
+   "Introduced in Lok Sabha on 27 July, passed there on 29 July and by Rajya Sabha on 30 July 2026 (PRS).",
+   "Minimum imprisonment 3 to 5 years and maximum 5 to 10 years; fine raised from Rs 10 lakh to Rs 50 lakh.",
+   "Service-provider fine raised from Rs 1 crore to Rs 5 crore; debarment from 4 to 8 years.",
+   "Organised exam crime: minimum 7 years and minimum fine Rs 10 crore (LiveLaw).",
+   "Special Fast Track Courts in every State/UT; trial within three months of chargesheet; investigation within two months."
+  ],
+  "present": "Recurring leaks (NEET 2024 controversy) drove the 2024 Act and now this amendment; the question is whether deterrence or exam-system reform is the answer.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "ESSAY"
+   ],
+   "micro": [
+    "Governance: transparency and recruitment",
+    "Ethics in exams"
+   ],
+   "psir": [
+    "Indian Govt: administration"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Aims and objects of the Public Examination (Prevention of Unfair Means) Act 2024",
+    "kind": "direct",
+    "note": "Same Act now amended"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Parent Act: 2024.",
+    "Fines up to Rs 50 lakh now.",
+    "Fast-track courts: trial in 3 months."
+   ],
+   "traps": [
+    "The Act covers central public examinations (UPSC, SSC, NTA etc.), not university exams.",
+    "Organised paper-leak crimes are non-bailable under the 2024 Act."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Deterrence versus systemic reform (computer-based testing).",
+    "Federal coverage of State exams.",
+    "Candidate-victim protection."
+   ],
+   "way": [
+    "Digital, multi-shift secure testing and audits.",
+    "Time-bound probes and fast convictions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the 2026 amendment, maximum fine for unfair means is",
+    "opts": [
+     "Rs 10 lakh",
+     "Rs 25 lakh",
+     "Rs 50 lakh",
+     "Rs 1 crore"
+    ],
+    "ans": "C",
+    "exp": "Rs 50 lakh."
+   },
+   {
+    "q": "The principal Act on public examinations was passed in",
+    "opts": [
+     "2019",
+     "2022",
+     "2024",
+     "2025"
+    ],
+    "ans": "C",
+    "exp": "2024."
+   }
+  ],
+  "angles": [
+   "Can tougher laws alone stop paper leaks? (GS2)."
+  ],
+  "examples": [
+   "NEET-UG 2024 controversy.",
+   "Rajasthan/UP State anti-leak laws."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PRS July 2026 review",
+    "u": "https://prsindia.org/policy/monthly-policy-review/july-2026"
+   }
+  ]
+ },
+ {
+  "id": "0729-vanashakti-review-2026",
+  "date": "2026-07-29",
+  "year": 2026,
+  "title": "Supreme Court on retrospective environmental clearance (Vanashakti review)",
+  "cat": "Environment",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "The Supreme Court's review judgment in Vanashakti v Union of India, reported at end July 2026, upheld the 2017 one-time retrospective clearance notification but rejected the 2021 office memorandum as an open-ended route.",
+  "facts": [
+   "Judgment delivered on 29 July 2026 by a three-judge bench of CJI Surya Kant, Justices Bagchi and Pancholi (SC Observer).",
+   "2017 notification upheld as narrowly tailored delegated legislation: one-time window for violations as on 14 March 2017.",
+   "2021 Office Memorandum quashed as a perpetual amnesty scheme failing Articles 14 and 21 tests.",
+   "The May 2025 Vanashakti ruling had struck down both; it was recalled on review in November 2025.",
+   "Reports on Article 142 relief were not confirmed here; Alembic (2020) allowed compensation instead of revocation."
+  ],
+  "present": "Critics say ex post facto clearance weakens the precautionary principle and the EIA Notification 2006; industry says it avoids demolition of operating assets.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "EIA",
+    "Environmental jurisprudence",
+    "Precautionary principle"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "Draft EIA Notification 2020 versus 2006",
+    "kind": "direct",
+    "note": "Post-facto clearance was a key difference"
+   },
+   {
+    "y": 2024,
+    "paper": "GS3",
+    "theme": "Role of NGOs in EIA outcomes",
+    "kind": "thematic",
+    "note": "Public participation"
+   },
+   {
+    "y": 2025,
+    "paper": "GS4",
+    "theme": "Ethical dilemmas over environmental clearance and national security",
+    "kind": "thematic",
+    "note": "Development versus environment"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "EIA Notification 2006 under Environment (Protection) Act 1986.",
+    "Principles: precautionary, polluter pays.",
+    "Ex post facto clearance means approval after construction."
+   ],
+   "traps": [
+    "EIA Notification is subordinate legislation, not an Act.",
+    "Environmental clearance is distinct from forest clearance."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Prior clearance versus regularisation.",
+    "Livelihood and sunk cost versus ecology.",
+    "Executive power by OM."
+   ],
+   "way": [
+    "Penalty-based regularisation only in narrow cases.",
+    "Strengthen compliance monitoring."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "EIA Notification 2006 was issued under",
+    "opts": [
+     "Wildlife Act",
+     "Environment (Protection) Act 1986",
+     "Forest Act 1927",
+     "Water Act 1974"
+    ],
+    "ans": "B",
+    "exp": "EPA 1986."
+   },
+   {
+    "q": "Ex post facto environmental clearance is granted",
+    "opts": [
+     "Before the project",
+     "After the project starts or completes",
+     "Only for forests",
+     "Only to mines"
+    ],
+    "ans": "B",
+    "exp": "After."
+   }
+  ],
+  "angles": [
+   "Is post-facto environmental clearance justifiable? (GS3)."
+  ],
+  "examples": [
+   "Common Cause (2017).",
+   "Alembic Pharmaceuticals (2020)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "SC Observer",
+    "u": "https://www.scobserver.in/journal/vanashakti-iii-judgement-summary/"
+   }
+  ]
+ },
+ {
+  "id": "0720-monsoon-session-sc-judges-2026",
+  "date": "2026-07-20",
+  "year": 2026,
+  "title": "Monsoon Session 2026 begins; SC judge strength raised",
+  "cat": "Polity",
+  "age": 0,
+  "label": "Event of the month",
+  "bg": "The Monsoon Session ran from 20 July to 13 August 2026 (19 sittings) and passed 12 Bills. It included the Supreme Court (Number of Judges) Amendment Bill, replacing a May 2026 ordinance and raising strength.",
+  "facts": [
+   "Session ran 20 July to 13 August 2026; 19 sittings (Ministry of Parliamentary Affairs).",
+   "Bills passed: 11 or 12 depending on source; the Indian Statistical Institute Bill was reported pending.",
+   "Productivity: PRS says Lok Sabha 15 and Rajya Sabha 33 per cent of scheduled time; government says 19 and 39 per cent.",
+   "Supreme Court (Number of Judges) Amendment Act: 33 to 37 excluding the CJI (38 including), deemed effective from 16 May 2026, replacing the ordinance.",
+   "Act 14 of 2026 received assent on 11 August 2026; the pendency figure of 92,101 cases was not rechecked."
+  ],
+  "present": "Disruption and thin debate (SC Bill passed in Lok Sabha in under ten minutes per The Wire) raise concerns on legislative scrutiny and the capacity of the judiciary.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS",
+    "PSIR1"
+   ],
+   "micro": [
+    "Parliament functioning",
+    "Judiciary: strength and pendency",
+    "Ordinances Article 123"
+   ],
+   "psir": [
+    "Indian Govt: Parliament and judiciary"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Power to increase number of Supreme Court judges",
+    "kind": "direct",
+    "note": "Parliament decides by law"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Evolution of collegium system",
+    "kind": "thematic",
+    "note": "Judicial appointments"
+   },
+   {
+    "y": 2017,
+    "paper": "GS2",
+    "theme": "SC judgment on NJAC Act 2014",
+    "kind": "thematic",
+    "note": "Appointments"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 124(1): number of SC judges is fixed by Parliament by law.",
+    "Supreme Court (Number of Judges) Act 1956.",
+    "Ordinance under Article 123 lapses six weeks after reassembly."
+   ],
+   "traps": [
+    "The number is fixed by Parliament, not the President or the collegium.",
+    "The 33 figure excludes the Chief Justice."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Pendency: more judges versus efficiency reforms.",
+    "Legislative scrutiny and ordinance routine.",
+    "Appointments and vacancies."
+   ],
+   "way": [
+    "Fill vacancies and use technology.",
+    "Hold time-bound committee scrutiny of Bills."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Number of Supreme Court judges is determined by",
+    "opts": [
+     "President",
+     "Parliament by law",
+     "Collegium",
+     "Law Commission"
+    ],
+    "ans": "B",
+    "exp": "Article 124(1)."
+   },
+   {
+    "q": "An ordinance lapses within how long of Parliament reassembling?",
+    "opts": [
+     "Four weeks",
+     "Six weeks",
+     "Six months",
+     "One year"
+    ],
+    "ans": "B",
+    "exp": "Six weeks."
+   }
+  ],
+  "angles": [
+   "Will increasing judges solve pendency? (GS2)."
+  ],
+  "examples": [
+   "PRS session wrap.",
+   "Original Constitution fixed 8 judges including the CJI."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "PRS Monsoon Session 2026",
+    "body": "Lok Sabha 15 per cent, Rajya Sabha 33 per cent of scheduled time; 12 Bills passed by both Houses.",
+    "src": "https://prsindia.org/sessiontrack/monsoon-session-2026/vital-stats"
+   }
+  ],
+  "src": [
+   {
+    "t": "PRS Session wrap",
+    "u": "https://prsindia.org/files/parliament/session_track/2026/session_wrap/Session_Wrap_MS_2026.pdf"
+   },
+   {
+    "t": "SCC Online on SC judges bill",
+    "u": "https://www.scconline.com/blog/post/2026/08/03/lok-sabha-passes-supreme-court-number-of-judges-amendment-bill-2026/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,925 @@
+[
+ {
+  "id": "0704-ina-bose-1943",
+  "date": "1943-07-04",
+  "year": 1943,
+  "title": "Subhas Chandra Bose takes command of the Indian National Army at Singapore",
+  "cat": "History",
+  "age": 85,
+  "label": "85th anniversary",
+  "bg": "Rash Behari Bose handed leadership of the Indian Independence League and the INA to Subhas Chandra Bose at Singapore in July 1943. Bose reorganised it as the Azad Hind Fauj and set up a provisional government in October 1943.",
+  "facts": [
+   "Rash Behari Bose handed over the Indian Independence League to Subhas Bose at Singapore on 4 July 1943 (web-confirmed; one source dates the speech 5 July). Bose reaching Singapore on 2 July is from memory.",
+   "Bose became INA Commander-in-Chief on 25 August 1943 (Banglapedia); Azad Hind provisional government proclaimed 21 October 1943 (from memory).",
+   "Slogans 'Jai Hind' and 'Delhi Chalo' were popularised; Rani Jhansi Regiment was the women's unit (from memory).",
+   "INA trials at the Red Fort (1945-46) triggered mass sympathy and the 1946 naval mutiny (from memory).",
+   "The INA fought alongside Japanese forces in the Imphal-Kohima campaign (1944) (from memory)."
+  ],
+  "present": "The 85th year revives the debate on Bose's methods versus Gandhian non-violence and on how INA memory shaped post-1947 civil-military relations; Netaji's legacy remains politically invoked.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Subhas Bose, INA and the last phase of the freedom struggle",
+    "Post-war upsurge 1945-46"
+   ],
+   "psir": [
+    "Militant and revolutionary movements"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "Difference in approach of Bose and Gandhi",
+    "kind": "direct",
+    "note": "Comparative leadership styles"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "Role of militant and revolutionary movements in the national movement",
+    "kind": "thematic",
+    "note": "INA as militant strand"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "INA was first led by Mohan Singh (1942) before Bose took over in 1943.",
+    "Azad Hind government was recognised by the Axis powers.",
+    "Red Fort trials (1945) defended by Bhulabhai Desai."
+   ],
+   "traps": [
+    "Rash Behari Bose, not Mohan Singh, handed over leadership to Subhas Bose.",
+    "INA was formed in 1942 in Southeast Asia, not by Bose in Germany (Free India Legion there)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Strategy: external alliance with Axis versus internal mass movement.",
+    "Impact: INA trials weakened British faith in army loyalty.",
+    "Inclusion: Hindu-Muslim-Sikh unity in INA ranks and women's regiment."
+   ],
+   "way": [
+    "Assess INA as a catalyst rather than a cause of independence.",
+    "Treat Bose-Gandhi differences as complementary pressure rather than conflict."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who handed over leadership of the Indian Independence League to Subhas Chandra Bose in 1943?",
+    "opts": [
+     "Mohan Singh",
+     "Rash Behari Bose",
+     "Captain Lakshmi Sahgal",
+     "J. R. Bose"
+    ],
+    "ans": "B",
+    "exp": "Rash Behari Bose passed the leadership at Singapore in July 1943."
+   },
+   {
+    "q": "The Rani Jhansi Regiment was a part of:",
+    "opts": [
+     "Ghadar Party",
+     "Indian National Army",
+     "Royal Indian Navy",
+     "Hindustan Socialist Republican Army"
+    ],
+    "ans": "B",
+    "exp": "It was the women's combat unit of the INA."
+   }
+  ],
+  "angles": [
+   "Evaluate the contribution of the INA to the end of British rule.",
+   "Compare Bose's and Gandhi's visions of freedom and nation-building."
+  ],
+  "examples": [
+   "INA trials of Shah Nawaz Khan, Sahgal and Dhillon in 1945 saw nationwide protests.",
+   "Ross Island renamed Netaji Subhas Chandra Bose Dweep in 2018."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Singapore National Archives / Wikipedia: Azad Hind",
+    "u": "https://en.wikipedia.org/wiki/Azad_Hind"
+   },
+   {
+    "t": "Netaji Subhas Chandra Bose",
+    "u": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
+   }
+  ]
+ },
+ {
+  "id": "0701-npt-opened-1968",
+  "date": "1968-07-01",
+  "year": 1968,
+  "title": "Nuclear Non-Proliferation Treaty opened for signature",
+  "cat": "IR",
+  "age": 60,
+  "label": "Diamond Jubilee",
+  "bg": "The NPT opened for signature on 1 July 1968 in London, Moscow and Washington, dividing states into nuclear-weapon states (those that tested before 1 Jan 1967) and non-nuclear-weapon states. India has refused to join, calling it discriminatory.",
+  "facts": [
+   "Opened for signature 1 July 1968; entered into force 5 March 1970.",
+   "Five recognised nuclear-weapon states: US, USSR/Russia, UK, France, China; cut-off is tests before 1 Jan 1967 (Article IX, from memory).",
+   "Extended indefinitely on 11 May 1995 at the Review and Extension Conference (UNODA).",
+   "India, Pakistan, Israel never joined; North Korea announced withdrawal in 2003 (from memory).",
+   "Three pillars: non-proliferation, disarmament (Article VI) and peaceful use of nuclear energy."
+  ],
+  "present": "The diamond jubilee falls amid arms-control erosion; India's argument of a discriminatory nuclear order and its NSG ambitions stay live.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Nuclear non-proliferation regime",
+    "India's nuclear doctrine and diplomacy"
+   ],
+   "psir": [
+    "Arms control and disarmament",
+    "India's nuclear policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Reasons behind India's refusal to sign NPT",
+    "kind": "direct",
+    "note": "Discriminatory treaty argument"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India's persistent refusal to sign NPT",
+    "kind": "direct",
+    "note": "Critical examination"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT failed to achieve global nuclear disarmament",
+    "kind": "direct",
+    "note": "Deficiency in provisions"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation post-Cold War",
+    "kind": "thematic",
+    "note": "Regime evolution"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NPT entered into force on 5 March 1970.",
+    "Cut-off date for nuclear-weapon state status is 1 January 1967.",
+    "The IAEA administers safeguards under the NPT."
+   ],
+   "traps": [
+    "NPT is different from CTBT, which is not yet in force.",
+    "NPT recognises five NWS; it does not make India a nuclear-weapon state."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Discrimination: nuclear haves and have-nots with weak Article VI delivery.",
+    "India's stance: no first use, credible minimum deterrence, Pokhran-II (1998).",
+    "Regime stress from Iran, North Korea and great-power rivalry."
+   ],
+   "way": [
+    "Keep India's non-NPT status while pursuing NSG entry and export-control alignment.",
+    "Support a universal, non-discriminatory disarmament agenda."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which of the following is a nuclear-weapon state under the NPT?",
+    "opts": [
+     "India",
+     "Pakistan",
+     "France",
+     "Israel"
+    ],
+    "ans": "C",
+    "exp": "NPT recognises US, Russia, UK, France and China."
+   },
+   {
+    "q": "The NPT was indefinitely extended in:",
+    "opts": [
+     "1980",
+     "1995",
+     "2000",
+     "2010"
+    ],
+    "ans": "B",
+    "exp": "1995 Review and Extension Conference."
+   }
+  ],
+  "angles": [
+   "Examine whether the NPT regime remains relevant in a multipolar nuclear world.",
+   "India's nuclear diplomacy outside the NPT."
+  ],
+  "examples": [
+   "Iran JCPOA breakdown.",
+   "India-US civil nuclear deal and 2008 NSG waiver."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNODA: NPT",
+    "u": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+   },
+   {
+    "t": "UN Office for Disarmament Affairs: NPT",
+    "u": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+   }
+  ]
+ },
+ {
+  "id": "0703-iran-air-655-1988",
+  "date": "1988-07-03",
+  "year": 1988,
+  "title": "US warship shoots down Iran Air Flight 655",
+  "cat": "IR",
+  "age": 40,
+  "label": "Ruby",
+  "bg": "USS Vincennes shot down Iran Air Flight 655 over the Persian Gulf on 3 July 1988 during the Iran-Iraq war, killing all 290 on board. The event is linked to Iran's later acceptance of UNSC Resolution 598.",
+  "facts": [
+   "290 civilians were killed when a civilian Airbus A300 was hit by surface-to-air missiles.",
+   "The US expressed regret (from memory) but did not formally apologise; Iran filed its ICJ case on 17 May 1989.",
+   "Settlement of 9 Feb 1996: US$131.8 million overall, US$61.8 million to heirs of Flight 655 victims; ICJ discontinued the case on 22 Feb 1996.",
+   "Iran announced acceptance of UNSC Resolution 598 (adopted 20 July 1987) around 17-18 July 1988 (sources differ); the ceasefire took effect 20 August 1988.",
+   "The incident occurred over the Strait of Hormuz area, a key oil chokepoint (from memory)."
+  ],
+  "present": "Persian Gulf security, the Hormuz chokepoint and civilian-aircraft safety remain relevant to India's energy and diaspora interests in West Asia.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia and India's interests",
+    "International law and airspace"
+   ],
+   "psir": [
+    "Conflict in West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear pact controversy and India's national interest",
+    "kind": "thematic",
+    "note": "Iran and India's energy security"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "US-Iran standoff and India's energy security",
+    "kind": "thematic",
+    "note": "Gulf security link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Iran Air Flight 655 shot down on 3 July 1988.",
+    "Iran-Iraq war ended through UNSC Resolution 598.",
+    "Strait of Hormuz carries a large share of India's oil imports."
+   ],
+   "traps": [
+    "Resolution 598 was a ceasefire resolution, not a sanctions resolution.",
+    "The aircraft was a civilian airliner, not a military charter."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Escalation risks from naval presence in contested waters.",
+    "Impact on India: oil, remittances and evacuation operations.",
+    "International law: accountability for civilian aircraft downing."
+   ],
+   "way": [
+    "Strengthen deconfliction mechanisms and civil aviation safety rules.",
+    "India to maintain balanced ties with Iran and the Gulf Arab states."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNSC Resolution 598 related to:",
+    "opts": [
+     "Suez crisis",
+     "Iran-Iraq ceasefire",
+     "Kuwait invasion",
+     "Korean War"
+    ],
+    "ans": "B",
+    "exp": "It called for a ceasefire in the Iran-Iraq war."
+   },
+   {
+    "q": "The Strait of Hormuz connects the Persian Gulf with:",
+    "opts": [
+     "Red Sea",
+     "Gulf of Oman",
+     "Mediterranean",
+     "Caspian"
+    ],
+    "ans": "B",
+    "exp": "It links the Persian Gulf to the Gulf of Oman."
+   }
+  ],
+  "angles": [
+   "How do Gulf chokepoints shape India's energy security?",
+   "India's balancing in West Asia conflicts."
+  ],
+  "examples": [
+   "Iran Air 655 case at ICJ settled in 1996.",
+   "India's Operation Sankalp for Gulf shipping protection (2019)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ICJ: Aerial Incident of 3 July 1988",
+    "u": "https://icj-cij.org/node/5061"
+   },
+   {
+    "t": "Britannica: Iran Air Flight 655",
+    "u": "https://www.britannica.com/event/Iran-Air-flight-655"
+   }
+  ]
+ },
+ {
+  "id": "0705-nhs-1948",
+  "date": "1948-07-05",
+  "year": 1948,
+  "title": "National Health Service launched in the UK",
+  "cat": "Society",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Britain's NHS began on 5 July 1948 under Health Minister Aneurin Bevan, offering healthcare free at the point of use funded by taxation, following the Beveridge Report (1942). It became a global reference model for universal health coverage.",
+  "facts": [
+   "NHS launched 5 July 1948; the National Health Service Act 1946 received Royal Assent on 6 November 1946 (National Archives).",
+   "Founded on the Beveridge Report (1942) idea of a welfare state against the 'five giants'.",
+   "Funded mainly through general taxation, free at point of use.",
+   "India's Bhore Committee (1946) proposed a similar integrated health system (from memory).",
+   "India's Ayushman Bharat PM-JAY (2018) extends insurance cover rather than a tax-funded service (from memory)."
+  ],
+  "present": "The 80th year offers a comparator for India's health spending debate, universal health coverage and the public-private balance.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Health sector governance",
+    "Welfare state models"
+   ],
+   "psir": [
+    "Comparative public policy: welfare states"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Primary health structure as moral imperative of a welfare state",
+    "kind": "thematic",
+    "note": "UHC and welfare state"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "NHS began 5 July 1948.",
+    "Beveridge Report was published in 1942.",
+    "Bhore Committee reported in 1946."
+   ],
+   "traps": [
+    "Beveridge Report is not the same as the Bhore Committee.",
+    "NHS is tax-funded, unlike insurance-based Ayushman Bharat."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Equity: universal access versus fiscal burden.",
+    "Models: Beveridge (tax) versus Bismarck (insurance).",
+    "India: low public health spending and high out-of-pocket costs."
+   ],
+   "way": [
+    "Raise public health spending toward the policy target of 2.5% of GDP.",
+    "Strengthen primary care and health and wellness centres."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Beveridge Report relates to:",
+    "opts": [
+     "Social insurance in UK",
+     "Taxation in India",
+     "Colonial health",
+     "League of Nations"
+    ],
+    "ans": "A",
+    "exp": "It laid out the UK welfare state blueprint."
+   },
+   {
+    "q": "The Bhore Committee reported in:",
+    "opts": [
+     "1946",
+     "1952",
+     "1964",
+     "1975"
+    ],
+    "ans": "A",
+    "exp": "Appointed 1943, reported 1946."
+   }
+  ],
+  "angles": [
+   "Can India adopt a tax-funded universal health service? Discuss.",
+   "Welfare state models and India."
+  ],
+  "examples": [
+   "Thailand's universal coverage scheme.",
+   "Ayushman Bharat PM-JAY."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UK National Archives: foundation of the NHS",
+    "u": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-foundation-of-the-nhs"
+   },
+   {
+    "t": "NHS",
+    "u": "https://www.nhs.uk/"
+   }
+  ]
+ },
+ {
+  "id": "0709-ethiopia-eritrea-2018",
+  "date": "2018-07-09",
+  "year": 2018,
+  "title": "Ethiopia and Eritrea sign Joint Declaration of Peace and Friendship",
+  "cat": "IR",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 9 July 2018 Ethiopian PM Abiy Ahmed and Eritrean President Isaias Afwerki signed a joint declaration ending the state of war after two decades of hostility, reopening borders and diplomatic ties after the 1998-2000 war.",
+  "facts": [
+   "Asmara summit 8-9 July 2018; the declaration was signed 9 July.",
+   "The 1998-2000 war killed tens of thousands; the Algiers Agreement (December 2000) set up a boundary commission (from memory).",
+   "Ethiopia accepted the boundary decision, including Badme, in June 2018 (from memory).",
+   "Abiy Ahmed received the Nobel Peace Prize in 2019 (from memory).",
+   "UN Security Council lifted Eritrea sanctions on 14 November 2018 (UN News)."
+  ],
+  "present": "The Tigray war (2020-22) showed the fragility of the peace; the Horn of Africa matters for Red Sea security and India's African outreach.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Africa and conflict resolution",
+    "Horn of Africa"
+   ],
+   "psir": [
+    "Conflict resolution; India-Africa"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Joint Declaration signed 9 July 2018.",
+    "Algiers Agreement was signed in December 2000.",
+    "Abiy Ahmed won the Nobel Peace Prize 2019."
+   ],
+   "traps": [
+    "The Nobel went to Ethiopia's PM only, not jointly with Eritrea's president.",
+    "The war ended in 2000; 2018 normalised relations."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Leader-driven peace without institutional depth.",
+    "Regional power competition across the Red Sea.",
+    "Sanctions relief and humanitarian effects."
+   ],
+   "way": [
+    "Institutionalise peace through border demarcation and trade links.",
+    "Engage the African Union and IGAD."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Algiers Agreement (2000) ended the war between:",
+    "opts": [
+     "Ethiopia and Eritrea",
+     "Sudan and Chad",
+     "Kenya and Somalia",
+     "Egypt and Libya"
+    ],
+    "ans": "A",
+    "exp": "It ended the 1998-2000 war."
+   },
+   {
+    "q": "Abiy Ahmed won the Nobel Peace Prize in:",
+    "opts": [
+     "2017",
+     "2018",
+     "2019",
+     "2020"
+    ],
+    "ans": "C",
+    "exp": "Awarded 2019."
+   }
+  ],
+  "angles": [
+   "Evaluate leader-led peace initiatives in Africa.",
+   "India's engagement with the Horn of Africa."
+  ],
+  "examples": [
+   "India's role in UN peacekeeping in Eritrea (UNMEE).",
+   "India-Africa Forum Summit outreach."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN News: Eritrea sanctions lifted",
+    "u": "https://news.un.org/en/story/2018/11/1025761"
+   },
+   {
+    "t": "Al Jazeera: war has come to an end",
+    "u": "https://www.aljazeera.com/news/2018/07/09/ethiopia-and-eritrea-declare-war-has-come-to-an-end/"
+   },
+   {
+    "t": "Britannica: Eritrea",
+    "u": "https://www.britannica.com/place/Eritrea"
+   }
+  ]
+ },
+ {
+  "id": "0704-delhi-govt-lg-2018",
+  "date": "2018-07-04",
+  "year": 2018,
+  "title": "Constitution Bench ruling on Delhi government versus Lieutenant Governor",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 4 July 2018 a five-judge Constitution Bench of the Supreme Court held that the LG of NCT Delhi is bound by the aid and advice of the elected Council of Ministers except on land, police and public order, interpreting Article 239AA.",
+  "facts": [
+   "Decision on 4 July 2018 in Government of NCT of Delhi v. Union of India.",
+   "LG has no independent decision-making power outside reserved subjects.",
+   "LG may refer a difference of opinion to the President under the proviso to Article 239AA(4), but not as a matter of routine (Business Standard/SC Observer).",
+   "Delhi is not a full state; statehood was not conferred by the judgment (from memory). Bench headed by CJI Dipak Misra; unanimous on the core point.",
+   "On 11 May 2023 a Constitution Bench held the Delhi government controls services; the Centre promulgated an ordinance on 19 May 2023, later replaced by the GNCTD (Amendment) Act 2023."
+  ],
+  "present": "Centre-Delhi friction continues over services and the 2023 amendment; the judgment is a key case in cooperative federalism and constitutional morality.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Delhi governance, Article 239AA",
+    "Federalism"
+   ],
+   "psir": [
+    "Indian federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "69th Amendment Act and anomalies causing conflict between elected representatives and LG",
+    "kind": "direct",
+    "note": "Delhi's special status"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Do Lieutenant Governors have more powers than Governors",
+    "kind": "direct",
+    "note": "LG's powers"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 239AA was inserted by the 69th Amendment (1991).",
+    "Land, police and public order remain with the Centre.",
+    "Verdict: 4 July 2018."
+   ],
+   "traps": [
+    "Delhi has a Legislative Assembly but is a Union Territory, not a state.",
+    "The 2018 judgment did not settle 'services'; that was 2023."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism: primacy of the elected government.",
+    "Constitutional morality and collaborative governance.",
+    "Judicial interpretation versus parliamentary override."
+   ],
+   "way": [
+    "Clarify powers through consultation, not litigation.",
+    "Respect Article 239AA by statute and convention."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 239AA relates to:",
+    "opts": [
+     "Delhi's special status",
+     "Panchayat",
+     "Finance Commission",
+     "Emergency"
+    ],
+    "ans": "A",
+    "exp": "Special provisions for Delhi."
+   },
+   {
+    "q": "The 69th Amendment created:",
+    "opts": [
+     "Delhi Legislative Assembly",
+     "Sixth Schedule",
+     "GST Council",
+     "Inter-State Council"
+    ],
+    "ans": "A",
+    "exp": "Inserted Articles 239AA and 239AB."
+   }
+  ],
+  "angles": [
+   "Can a Union Territory with a legislature claim cooperative federalism rights? Discuss.",
+   "Delhi LG versus government."
+  ],
+  "examples": [
+   "2023 services ruling and ordinance.",
+   "Puducherry LG dispute."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "SC Observer: LG and NCT Delhi",
+    "u": "https://www.scobserver.in/cases/nct-delhi-union-of-india-the-lieutenant-governor-and-the-nct-delhi-case-background/"
+   },
+   {
+    "t": "Business Standard: LG has no independent power (4 Jul 2018)",
+    "u": "https://www.business-standard.com/article/pti-stories/delhi-lg-has-no-independent-decision-making-power-sc-118070401059_1.html"
+   },
+   {
+    "t": "Supreme Court of India",
+    "u": "https://www.sci.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "0705-nfso-2013",
+  "date": "2013-07-05",
+  "year": 2013,
+  "title": "Food Security Ordinance promulgated",
+  "cat": "Economy",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "The Centre promulgated the National Food Security Ordinance on 5 July 2013 to make food a legal entitlement. Parliament passed the National Food Security Bill in late August-early September 2013 and the Act was notified in September 2013 (assent 10 September per one source; 12 September per others, so sources differ), covering up to 75% rural and 50% urban population.",
+  "facts": [
+   "Ordinance on 5 July 2013; Bill introduced to replace it on 7 August 2013; Act signed 10 or 12 September 2013 (sources differ; check the Gazette).",
+   "Entitlement of 5 kg per person per month at Rs 3 rice, Rs 2 wheat, Rs 1 coarse grains (for three years from commencement).",
+   "Antyodaya households get 35 kg per household.",
+   "Special provisions for pregnant and lactating women and children (from memory: eldest woman as head of household for ration card).",
+   "Nutrition support through ICDS and mid-day meals; maternity benefit of not less than Rs 6,000."
+  ],
+  "present": "NFSA underpins free-grain schemes like PMGKAY; targeting, leakages and ration-card digitisation remain debated.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Food security, PDS, NFSA"
+   ],
+   "psir": [
+    "Welfare policy"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "Salient features of NFSA 2013 and its role in eliminating hunger",
+    "kind": "direct",
+    "note": "Act features"
+   },
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Food Security Bill apprehensions",
+    "kind": "direct",
+    "note": "Implementation concerns"
+   },
+   {
+    "y": 2022,
+    "paper": "GS3",
+    "theme": "Challenges of PDS",
+    "kind": "thematic",
+    "note": "PDS reform"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Ordinance promulgated 5 July 2013; Act in September 2013 (assent date varies by source).",
+    "Covers up to 75% rural and 50% urban populations (about two-thirds overall).",
+    "Eldest woman of household is head for ration card (from memory)."
+   ],
+   "traps": [
+    "An ordinance is not the Act; Parliament replaced it with the 2013 Act.",
+    "NFSA is a rights-based law, not merely a scheme."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rights versus fiscal burden and subsidy size.",
+    "Leakages versus Aadhaar-based delivery.",
+    "Nutrition beyond calories."
+   ],
+   "way": [
+    "Expand to pulses and fortified foods.",
+    "Reform targeting and strengthen grievance redress."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The NFSA 2013 covers what share of the rural population?",
+    "opts": [
+     "50%",
+     "75%",
+     "90%",
+     "40%"
+    ],
+    "ans": "B",
+    "exp": "Up to 75% rural, 50% urban."
+   },
+   {
+    "q": "Antyodaya households get per month:",
+    "opts": [
+     "5 kg per person",
+     "35 kg per household",
+     "20 kg",
+     "10 kg"
+    ],
+    "ans": "B",
+    "exp": "35 kg per household."
+   }
+  ],
+  "angles": [
+   "Is food security a right or a subsidy? Discuss.",
+   "PDS reform."
+  ],
+  "examples": [
+   "Chhattisgarh PDS model.",
+   "Direct Benefit Transfer pilots."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "NFSA portal",
+    "u": "https://nfsa.gov.in/portal/NFSA-Act"
+   },
+   {
+    "t": "Wikipedia: NFSA 2013",
+    "u": "https://en.wikipedia.org/wiki/National_Food_Security_Act,_2013"
+   },
+   {
+    "t": "PIB",
+    "u": "https://pib.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "0710-lily-thomas-2013",
+  "date": "2013-07-10",
+  "year": 2013,
+  "title": "Lily Thomas v. Union of India: immediate disqualification of convicted legislators",
+  "cat": "Polity",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "On 10 July 2013 the Supreme Court struck down Section 8(4) of the Representation of the People Act 1951, which protected sitting legislators from disqualification for three months or pending appeal, holding that disqualification follows conviction under Articles 102 and 191.",
+  "facts": [
+   "Judgment by A.K. Patnaik and S.J. Mukhopadhaya JJ on 10 July 2013, (2013) 7 SCC 653.",
+   "Section 8(4) declared ultra vires; Parliament cannot create a different disqualification regime for sitting members.",
+   "Disqualification applies on conviction with 2 years or more imprisonment under Section 8(3).",
+   "Disqualification ceases if the conviction is overturned on appeal.",
+   "The 2013 ordinance to nullify the ruling was withdrawn after public outcry."
+  ],
+  "present": "Applied to many MPs and MLAs since; it remains central to the debate on criminalisation of politics.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Electoral reforms, RPA 1951, disqualification"
+   ],
+   "psir": [
+    "Electoral process and reforms"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "Grounds of disqualification under RPA 1951 and remedies",
+    "kind": "direct",
+    "note": "Core subject"
+   },
+   {
+    "y": 2020,
+    "paper": "GS2",
+    "theme": "Simplify disqualification for corrupt practices under RPA",
+    "kind": "thematic",
+    "note": "Disqualification procedure"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Corrupt practices under RPA",
+    "kind": "thematic",
+    "note": "RPA provisions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Struck down Section 8(4) of RPA 1951.",
+    "Judgment date 10 July 2013.",
+    "Articles 102(1)(e) and 191(1)(e) govern disqualification."
+   ],
+   "traps": [
+    "Judgment did not strike down Section 8(1)-(3).",
+    "Disqualification is from conviction, not from framing of charges."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cleaning politics versus legislative autonomy.",
+    "Delay in trials versus punishment before finality.",
+    "Role of ECI and courts."
+   ],
+   "way": [
+    "Fast-track courts for MPs and MLAs.",
+    "Consider a bar on chargesheeted candidates after review."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Section 8(4) of RPA 1951 was struck down in:",
+    "opts": [
+     "Lily Thomas",
+     "ADR v UoI",
+     "Kesavananda",
+     "S.R. Bommai"
+    ],
+    "ans": "A",
+    "exp": "Lily Thomas v UoI 2013."
+   },
+   {
+    "q": "Disqualification on conviction requires punishment of at least:",
+    "opts": [
+     "6 months",
+     "1 year",
+     "2 years",
+     "5 years"
+    ],
+    "ans": "C",
+    "exp": "Section 8(3): two years or more."
+   }
+  ],
+  "angles": [
+   "Judicial activism versus legislative sovereignty in electoral reform.",
+   "Decriminalisation of politics."
+  ],
+  "examples": [
+   "Special courts for legislators set up from 2017.",
+   "The 2013 ordinance withdrawn."
+  ],
+  "data": [
+   {
+    "type": "judgment",
+    "title": "Lily Thomas v Union of India",
+    "body": "Supreme Court, 10 July 2013; struck down Section 8(4) RPA; immediate disqualification on conviction; binding law.",
+    "src": "https://blog.ipleaders.in/lily-thomas-v-union-india-legalising-convicted-mps-mlas/"
+   }
+  ],
+  "src": [
+   {
+    "t": "iPleaders on Lily Thomas v UoI",
+    "u": "https://blog.ipleaders.in/lily-thomas-v-union-india-legalising-convicted-mps-mlas/"
+   },
+   {
+    "t": "GKToday",
+    "u": "https://www.gktoday.in/lily-thomas-v-union-of-india"
+   }
+  ]
+ }
+]

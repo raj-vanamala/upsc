@@ -1,0 +1,914 @@
+[
+ {
+  "id": "0609-sarkaria-commission-1983",
+  "date": "1983-06-09",
+  "year": 1983,
+  "title": "Sarkaria Commission on Centre-State relations appointed",
+  "cat": "Polity",
+  "age": 45,
+  "label": "45 years",
+  "bg": "The Union government appointed a commission under Justice R. S. Sarkaria to review Centre-State relations. Its report remains the main reference for federal debates, including Governors and Article 356.",
+  "facts": [
+   "Appointed by Ministry of Home Affairs notification of 9 June 1983.",
+   "Members: R. S. Sarkaria, B. Sivaraman and S. R. Sen.",
+   "Report dated 27 October 1987 and made public in 1988 (Lok Sabha document; Wikipedia says 1988).",
+   "About 247 recommendations in roughly 1,600 pages.",
+   "Inter-State Council was set up in 1990 following it."
+  ],
+  "present": "Governor-State disputes, GST federalism and the Punchhi Commission (2010) keep these recommendations current.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Federalism",
+    "Centre-State relations",
+    "Governor"
+   ],
+   "psir": [
+    "Indian federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Recent Centre-State changes and trust building",
+    "kind": "thematic",
+    "note": "Federal trust"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 263 provides for the Inter-State Council.",
+    "Commission urged use of Article 356 as a last resort.",
+    "Punchhi Commission reported in 2010 (not verified here)."
+   ],
+   "traps": [
+    "Sarkaria is not the Punchhi Commission.",
+    "Inter-State Council is constitutional (Art 263) but not permanent in practice."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Governor's role.",
+    "Fiscal federalism.",
+    "Cooperative versus competitive federalism."
+   ],
+   "way": [
+    "Make the Inter-State Council meet regularly.",
+    "Consult States on Governor appointments."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Sarkaria Commission was appointed in:",
+    "opts": [
+     "1977",
+     "1983",
+     "1990",
+     "2000"
+    ],
+    "ans": "B",
+    "exp": "1983."
+   },
+   {
+    "q": "Inter-State Council was set up in:",
+    "opts": [
+     "1950",
+     "1983",
+     "1990",
+     "2002"
+    ],
+    "ans": "C",
+    "exp": "1990."
+   }
+  ],
+  "angles": [
+   "Evaluate Centre-State relations after Sarkaria."
+  ],
+  "examples": [
+   "GST Council as federal forum."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "Sarkaria Commission report",
+    "body": "MHA-constituted 1983; report 1987-88; about 247 recommendations on legislative, administrative and financial relations; Inter-State Council set up 1990.",
+    "src": "https://en.wikipedia.org/wiki/Sarkaria_Commission"
+   }
+  ],
+  "src": [
+   {
+    "t": "Lok Sabha document on Sarkaria report",
+    "u": "https://eparlib.nic.in/bitstream/123456789/815755/1/08_XIII_30-03-1989_p206_p266_PII.pdf"
+   },
+   {
+    "t": "Sarkaria Commission overview",
+    "u": "https://en.wikipedia.org/wiki/Sarkaria_Commission"
+   }
+  ]
+ },
+ {
+  "id": "0623-hansen-toronto-1988",
+  "date": "1988-06-23",
+  "year": 1988,
+  "title": "Hansen testimony and Toronto climate conference",
+  "cat": "Environment",
+  "age": 40,
+  "label": "Ruby (40)",
+  "bg": "In June 1988 the US scientist James Hansen told a Senate committee that global warming had begun, and the Toronto conference on the changing atmosphere followed. The Intergovernmental Panel on Climate Change was formed later that year.",
+  "facts": [
+   "Hansen testified before the US Senate Energy and Natural Resources Committee on 23 June 1988 (Wikipedia).",
+   "Toronto Conference on the Changing Atmosphere held 27-30 June 1988 (conference statement to UNGA).",
+   "It urged a cut of about 20 per cent in CO2 from 1988 levels by 2005 and a World Atmosphere Fund; the target was not met.",
+   "IPCC established in 1988 by WMO and UNEP (Wikipedia; November from memory).",
+   "UNFCCC adopted in 1992 (from memory)."
+  ],
+  "present": "IPCC assessment cycles and COP processes are the continuation of this early scientific mobilisation.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Climate change",
+    "IPCC"
+   ],
+   "psir": [
+    "Global environmental governance"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "IPCC sea level rise impact on India",
+    "kind": "thematic",
+    "note": "IPCC findings"
+   },
+   {
+    "y": 2021,
+    "paper": "GS3",
+    "theme": "COP26 outcomes",
+    "kind": "thematic",
+    "note": "Climate regime"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "UNFCCC and UN efforts on environment",
+    "kind": "thematic",
+    "note": "Regime history"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kyoto Protocol 1997; Paris Agreement 2015.",
+    "IPCC releases assessment reports (AR6 in 2021-23).",
+    "India's net zero target is 2070."
+   ],
+   "traps": [
+    "IPCC does not make policy; it assesses science.",
+    "Toronto 1988 is not the Earth Summit 1992."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Science-policy interface.",
+    "Common but differentiated responsibilities.",
+    "Climate justice."
+   ],
+   "way": [
+    "Strengthen adaptation finance.",
+    "Use national carbon markets."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "IPCC was established in:",
+    "opts": [
+     "1972",
+     "1988",
+     "1992",
+     "1997"
+    ],
+    "ans": "B",
+    "exp": "1988."
+   },
+   {
+    "q": "India's net zero target year:",
+    "opts": [
+     "2050",
+     "2060",
+     "2070",
+     "2100"
+    ],
+    "ans": "C",
+    "exp": "2070."
+   }
+  ],
+  "angles": [
+   "How has climate science shaped climate diplomacy?"
+  ],
+  "examples": [
+   "Montreal Protocol success is a counter-example."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "IPCC history",
+    "u": "https://www.ipcc.ch/about/history/"
+   },
+   {
+    "t": "Wikipedia: Toronto Conference on the Changing Atmosphere",
+    "u": "https://en.wikipedia.org/wiki/Toronto_Conference_on_the_Changing_Atmosphere"
+   }
+  ]
+ },
+ {
+  "id": "0601-74th-amendment-1993",
+  "date": "1993-06-01",
+  "year": 1993,
+  "title": "74th Constitutional Amendment (urban local bodies) comes into force",
+  "cat": "Polity",
+  "age": 35,
+  "label": "35 years",
+  "bg": "The 74th Amendment Act gave constitutional status to urban local bodies and added Part IXA and the Twelfth Schedule. It came into force on 1 June 1993.",
+  "facts": [
+   "Came into force 1 June 1993 (Wikipedia).",
+   "Part IXA covers Articles 243P to 243ZG (from memory).",
+   "Twelfth Schedule lists 18 functions (from memory).",
+   "Provides for Nagar Panchayat, Municipal Council and Municipal Corporation; one-third seats for women (Wikipedia).",
+   "73rd Amendment (panchayats) came into force on 24 April 1993 (from memory)."
+  ],
+  "present": "States remain reluctant to devolve functions and finances; municipal finances are weak.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Local government",
+    "Urban governance"
+   ],
+   "psir": [
+    "Indian government and politics: local government"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "74th amendment an unfulfilled dream",
+    "kind": "direct",
+    "note": "Provisions and gaps"
+   },
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "States reluctant to empower ULBs",
+    "kind": "direct",
+    "note": "Devolution"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR1",
+    "theme": "73rd and 74th and women's empowerment",
+    "kind": "thematic",
+    "note": "Reservation"
+   },
+   {
+    "y": 2024,
+    "paper": "PRELIMS",
+    "theme": "Powers of Municipalities in Part IX A; emergency in Part XVIII; amendment in Part XX",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 2024 statement on Part IXA"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "One-third seats reserved for women.",
+    "State Finance Commission reviews finances.",
+    "District Planning Committee (243ZD) and Metropolitan Planning Committee (243ZE)."
+   ],
+   "traps": [
+    "73rd Amendment concerns panchayats; 74th concerns municipalities.",
+    "Local bodies are a State subject."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Devolution of functions, funds, functionaries.",
+    "Weak own-source revenue.",
+    "Mayors' limited powers."
+   ],
+   "way": [
+    "Empower municipal executive and finances.",
+    "Regular elections and ward committees."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Twelfth Schedule contains:",
+    "opts": [
+     "29 matters",
+     "18 matters",
+     "11 matters",
+     "14 matters"
+    ],
+    "ans": "B",
+    "exp": "18 functions."
+   },
+   {
+    "q": "Part IXA covers:",
+    "opts": [
+     "Panchayats",
+     "Municipalities",
+     "Cooperatives",
+     "Tribunals"
+    ],
+    "ans": "B",
+    "exp": "Municipalities."
+   }
+  ],
+  "angles": [
+   "Why has urban governance remained weak despite the 74th Amendment?"
+  ],
+  "examples": [
+   "Smart Cities Mission and AMRUT."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "India Code: Constitution (74th Amendment) Act",
+    "u": "https://www.indiacode.nic.in/"
+   },
+   {
+    "t": "Wikipedia: 74th Amendment",
+    "u": "https://en.wikipedia.org/wiki/Seventy-fourth_Amendment_of_the_Constitution_of_India"
+   }
+  ]
+ },
+ {
+  "id": "0625-vienna-human-rights-1993",
+  "date": "1993-06-25",
+  "year": 1993,
+  "title": "Vienna World Conference on Human Rights ends",
+  "cat": "IR",
+  "age": 35,
+  "label": "35 years",
+  "bg": "The conference adopted the Vienna Declaration and Programme of Action, reaffirming the universality and indivisibility of human rights. It paved the way for the UN High Commissioner for Human Rights.",
+  "facts": [
+   "Held 14-25 June 1993; Declaration adopted by consensus on 25 June by 171 states (Wikipedia).",
+   "Affirmed universality, indivisibility and interdependence of rights.",
+   "Recognised right to development.",
+   "UNGA created the post of High Commissioner for Human Rights on 20 December 1993 (Wikipedia).",
+   "India set up the NHRC in October 1993 (from memory)."
+  ],
+  "present": "NHRC functioning and debates on cultural relativism versus universality continue.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Human rights",
+    "International institutions"
+   ],
+   "psir": [
+    "UN and human rights"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "Human rights commissions' effectiveness",
+    "kind": "thematic",
+    "note": "NHRC"
+   },
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "NHRC effectiveness",
+    "kind": "thematic",
+    "note": "Accountability"
+   },
+   {
+    "y": 2015,
+    "paper": "GS3",
+    "theme": "AFSPA and human rights",
+    "kind": "thematic",
+    "note": "Rights versus security"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Protection of Human Rights Act was enacted in 1993-94.",
+    "UDHR 1948; ICCPR and ICESCR 1966.",
+    "Human Rights Council replaced Commission in 2006."
+   ],
+   "traps": [
+    "Vienna Declaration is not a binding treaty.",
+    "UDHR is not a treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Universalism versus cultural relativism.",
+    "State sovereignty.",
+    "National institutions (Paris Principles)."
+   ],
+   "way": [
+    "Strengthen NHRC independence.",
+    "Align with Paris Principles."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "High Commissioner for Human Rights was created in:",
+    "opts": [
+     "1948",
+     "1993",
+     "2006",
+     "1966"
+    ],
+    "ans": "B",
+    "exp": "December 1993."
+   },
+   {
+    "q": "NHRC was established in:",
+    "opts": [
+     "1990",
+     "1993",
+     "2000",
+     "2006"
+    ],
+    "ans": "B",
+    "exp": "October 1993."
+   }
+  ],
+  "angles": [
+   "Is the universality of human rights compatible with cultural diversity?"
+  ],
+  "examples": [
+   "UPR reviews."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "OHCHR Vienna Declaration",
+    "u": "https://www.ohchr.org/en/instruments-mechanisms/instruments/vienna-declaration-and-programme-action"
+   },
+   {
+    "t": "Wikipedia: World Conference on Human Rights",
+    "u": "https://en.wikipedia.org/wiki/World_Conference_on_Human_Rights"
+   }
+  ]
+ },
+ {
+  "id": "0622-copenhagen-criteria-1993",
+  "date": "1993-06-22",
+  "year": 1993,
+  "title": "European Council adopts Copenhagen criteria",
+  "cat": "IR",
+  "age": 35,
+  "label": "35 years",
+  "bg": "At Copenhagen in June 1993 the EU agreed that eastern European countries could join once they met political and economic conditions. These became the Copenhagen criteria for accession.",
+  "facts": [
+   "European Council of 21-22 June 1993 in Copenhagen (Wikipedia).",
+   "Political criterion: stable democracy, rule of law, human rights, minority protection.",
+   "Economic criterion: functioning market economy.",
+   "Ability to adopt the acquis.",
+   "Maastricht Treaty entered into force 1 November 1993; ten states joined in 2004 (from memory)."
+  ],
+  "present": "Ukraine and Moldova accession and EU enlargement are live issues; status not verified here.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "EU",
+    "Regional organisations"
+   ],
+   "psir": [
+    "Comparative politics: regional integration"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Rise of the EU",
+    "kind": "thematic",
+    "note": "Regional influence"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "EU as successful regional integration",
+    "kind": "thematic",
+    "note": "Integration"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Brexit and regionalisation",
+    "kind": "thematic",
+    "note": "EU"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "EU has 27 members after Brexit.",
+    "Eurozone has a common currency.",
+    "Schengen is not coextensive with EU."
+   ],
+   "traps": [
+    "Copenhagen criteria is not Copenhagen climate summit 2009.",
+    "Maastricht created the EU."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Conditionality as soft power.",
+    "Enlargement fatigue.",
+    "Security and enlargement."
+   ],
+   "way": [
+    "Tie accession to reform.",
+    "Phased integration."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Copenhagen criteria relate to:",
+    "opts": [
+     "Climate",
+     "EU accession",
+     "NATO",
+     "WTO"
+    ],
+    "ans": "B",
+    "exp": "EU membership."
+   },
+   {
+    "q": "Maastricht Treaty in force:",
+    "opts": [
+     "1991",
+     "1993",
+     "1999",
+     "2004"
+    ],
+    "ans": "B",
+    "exp": "1 November 1993."
+   }
+  ],
+  "angles": [
+   "Is EU enlargement a strategic necessity?"
+  ],
+  "examples": [
+   "2004 eastern enlargement."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "EU: Accession criteria",
+    "u": "https://enlargement.ec.europa.eu/enlargement-policy/glossary/accession-criteria_en"
+   },
+   {
+    "t": "Wikipedia: Copenhagen criteria",
+    "u": "https://en.wikipedia.org/wiki/Copenhagen_criteria"
+   }
+  ]
+ },
+ {
+  "id": "0606-unsc-1172-1998",
+  "date": "1998-06-06",
+  "year": 1998,
+  "title": "UNSC Resolution 1172 condemns India and Pakistan tests",
+  "cat": "IR",
+  "age": 30,
+  "label": "30 years",
+  "bg": "The Security Council unanimously condemned the nuclear tests India carried out on 11 and 13 May 1998 and Pakistan on 28 and 30 May 1998. It urged both to join the NPT and CTBT.",
+  "facts": [
+   "Adopted 6 June 1998 at the 3890th meeting, unanimously.",
+   "It endorsed the P5 communique of 4 June 1998 in Geneva.",
+   "Demanded no further tests and urged resumption of dialogue.",
+   "India rejected pressure to sign NPT and CTBT.",
+   "Sanctions followed, notably US sanctions."
+  ],
+  "present": "The resolution is cited in debates on India's nuclear status and engagement with NSG; India later got civil nuclear cooperation with the US (2008).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India's nuclear policy",
+    "UN Security Council"
+   ],
+   "psir": [
+    "IR: India's nuclear doctrine"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "India's refusal to sign NPT",
+    "kind": "thematic",
+    "note": "Context"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "India as de facto nuclear power refusing NPT",
+    "kind": "thematic",
+    "note": "Context"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT deficiencies",
+    "kind": "thematic",
+    "note": "Context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "India declared a voluntary moratorium on testing.",
+    "India's draft nuclear doctrine appeared in 1999.",
+    "India-US civil nuclear agreement 2008 and NSG waiver."
+   ],
+   "traps": [
+    "The resolution was not under Chapter VII sanctions.",
+    "Pokhran-I was 1974, Pokhran-II 1998."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Great power pressure.",
+    "Strategic autonomy.",
+    "Credible minimum deterrence."
+   ],
+   "way": [
+    "Maintain moratorium and no first use.",
+    "Seek NSG membership."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "UNSC 1172 was adopted in:",
+    "opts": [
+     "1996",
+     "1998",
+     "2001",
+     "2008"
+    ],
+    "ans": "B",
+    "exp": "6 June 1998."
+   },
+   {
+    "q": "Pokhran-II tests occurred in:",
+    "opts": [
+     "March 1998",
+     "May 1998",
+     "June 1998",
+     "1974"
+    ],
+    "ans": "B",
+    "exp": "11 and 13 May 1998."
+   }
+  ],
+  "angles": [
+   "Assess India's nuclear diplomacy since 1998."
+  ],
+  "examples": [
+   "India NFU doctrine."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN press release SC/6528",
+    "u": "https://press.un.org/en/1998/sc6528.doc.htm"
+   },
+   {
+    "t": "UN Digital Library: Resolution 1172",
+    "u": "https://digitallibrary.un.org/record/255150"
+   }
+  ]
+ },
+ {
+  "id": "0610-electricity-act-2003",
+  "date": "2003-06-10",
+  "year": 2003,
+  "title": "Electricity Act 2003 comes into force",
+  "cat": "Economy",
+  "age": 25,
+  "label": "Silver (25)",
+  "bg": "The Electricity Act 2003 consolidated power law, delicensed generation and promoted competition and unbundling of State Electricity Boards. It received assent on 26 May 2003 and came into force on 10 June 2003.",
+  "facts": [
+   "Assent 26 May 2003; in force 10 June 2003 (India Code).",
+   "Repealed the Indian Electricity Act 1910, Electricity (Supply) Act 1948 and ERC Act 1998.",
+   "Provided open access, regulators (CERC and SERCs) and an Appellate Tribunal (APTEL).",
+   "Mandated National Electricity Policy and tariff policy.",
+   "Amendment bills proposed in 2014 and 2022."
+  ],
+  "present": "DISCOM losses, tariff reform and renewables integration remain central; status of recent amendment drafts not verified.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Energy sector reforms",
+    "Regulation"
+   ],
+   "psir": []
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Electricity is in the Concurrent List.",
+    "Act created CERC, SERCs and APTEL.",
+    "Distribution reform has been done by schemes such as UDAY (2015)."
+   ],
+   "traps": [
+    "The Act is not a Constitution amendment.",
+    "SEB unbundling was not complete in all states."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism in power.",
+    "Subsidy burden.",
+    "Renewable integration."
+   ],
+   "way": [
+    "Privatise or franchise distribution.",
+    "Timely tariff revisions."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Electricity Act 2003 came into force on:",
+    "opts": [
+     "26 May 2003",
+     "10 June 2003",
+     "1 April 2003",
+     "2 Oct 2003"
+    ],
+    "ans": "B",
+    "exp": "10 June 2003."
+   },
+   {
+    "q": "Appellate body under the Act:",
+    "opts": [
+     "NCLAT",
+     "APTEL",
+     "TDSAT",
+     "SAT"
+    ],
+    "ans": "B",
+    "exp": "APTEL."
+   }
+  ],
+  "angles": [
+   "Evaluate power sector reforms since 2003."
+  ],
+  "examples": [
+   "UDAY scheme."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Ministry of Power: Electricity Act 2003",
+    "u": "https://powermin.gov.in/content/electricity-act-2003"
+   },
+   {
+    "t": "India Code",
+    "u": "https://indiacode.nic.in/handle/123456789/2058"
+   }
+  ]
+ },
+ {
+  "id": "0622-vajpayee-china-2003",
+  "date": "2003-06-22",
+  "year": 2003,
+  "title": "Vajpayee's visit to China and Declaration on Principles",
+  "cat": "IR",
+  "age": 25,
+  "label": "Silver (25)",
+  "bg": "Prime Minister Vajpayee visited China in June 2003. The Declaration on Principles for Relations and Comprehensive Cooperation set up Special Representatives for the boundary question.",
+  "facts": [
+   "Visit ran 22-27 June 2003; declaration signed 23 June.",
+   "Special Representatives: Brajesh Mishra and Dai Bingguo.",
+   "Border trade through Sikkim (Nathu La) agreed; India recognised Tibet as part of China.",
+   "China did not formally recognise Sikkim; sources differ.",
+   "2005 agreement set political parameters for border settlement."
+  ],
+  "present": "India-China border talks and normalisation since 2020 build on the Special Representatives mechanism.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-China relations"
+   ],
+   "psir": [
+    "India's foreign policy: China"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Causes of India-China tension",
+    "kind": "thematic",
+    "note": "Boundary"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "BRI and India-China",
+    "kind": "thematic",
+    "note": "Relations"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Brahmaputra water issues",
+    "kind": "thematic",
+    "note": "Water"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nathu La reopened for trade in 2006.",
+    "Panchsheel signed 1954.",
+    "LAC clash at Galwan 2020."
+   ],
+   "traps": [
+    "India did not give up claim on Aksai Chin.",
+    "Declaration is not a boundary treaty."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Boundary mechanism.",
+    "Tibet and Sikkim.",
+    "Trade and security."
+   ],
+   "way": [
+    "Maintain talks and confidence-building.",
+    "Border infrastructure and diversification."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Special Representatives were:",
+    "opts": [
+     "NSAs/official envoys on boundary",
+     "Trade ministers",
+     "Army chiefs",
+     "Ambassadors"
+    ],
+    "ans": "A",
+    "exp": "Boundary question envoys."
+   },
+   {
+    "q": "Nathu La is in:",
+    "opts": [
+     "Sikkim",
+     "Arunachal",
+     "Ladakh",
+     "Uttarakhand"
+    ],
+    "ans": "A",
+    "exp": "Sikkim."
+   }
+  ],
+  "angles": [
+   "Trace India-China relations since 2003."
+  ],
+  "examples": [
+   "2005 political parameters."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "PIB 24 June 2003",
+    "u": "https://archive.pib.gov.in/release02/lyr2003/rjun2003/24062003/r2406200318.html"
+   },
+   {
+    "t": "Al Jazeera report",
+    "u": "https://www.aljazeera.com/news/2003/6/24/china-india-agree-to-cooperate"
+   }
+  ]
+ }
+]

@@ -1,0 +1,204 @@
+{
+ "month": "2027-04",
+ "coverage": "medium",
+ "note": "22 items; verified by web fetch where flags are removed; remaining flagged items marked. Quiet on major Acts in April.",
+ "idx": {
+  "GS1": [
+   "0401-goi-act-1937",
+   "0401-naya-paisa-1957",
+   "0401-census-2027",
+   "0402-falklands-1982",
+   "0405-kerala-ems-1957",
+   "0408-mangal-pandey-1857",
+   "0410-champaran-1917",
+   "0411-phule-1827",
+   "0429-untouchability-1947"
+  ],
+  "GS2": [
+   "0401-goi-act-1937",
+   "0401-census-2027",
+   "0405-kerala-ems-1957",
+   "0413-macau-1987",
+   "0416-bofors-1987",
+   "0417-canada-1982",
+   "0421-gujral-1997",
+   "0421-greek-coup-1967",
+   "0424-panchayati-raj-1993",
+   "0429-untouchability-1947",
+   "0430-8th-cpc-2025"
+  ],
+  "GS3": [
+   "0401-naya-paisa-1957",
+   "0401-sbi-merger-2017",
+   "0410-bwc-1972",
+   "0416-bofors-1987",
+   "0419-agni5-2012",
+   "0429-cwc-1997",
+   "0430-8th-cpc-2025",
+   "0406-rbi-mpc-2027",
+   "0423-harshad-1992"
+  ],
+  "GS4": [
+   "0410-champaran-1917",
+   "0411-phule-1827",
+   "0416-bofors-1987"
+  ],
+  "ESSAY": [
+   "0411-phule-1827",
+   "0416-bofors-1987",
+   "0401-census-2027",
+   "0410-champaran-1917"
+  ],
+  "PSIR": [
+   "0401-goi-act-1937",
+   "0401-census-2027",
+   "0402-falklands-1982",
+   "0405-kerala-ems-1957",
+   "0408-mangal-pandey-1857",
+   "0410-champaran-1917",
+   "0410-bwc-1972",
+   "0411-phule-1827",
+   "0413-macau-1987",
+   "0417-canada-1982",
+   "0419-agni5-2012",
+   "0421-gujral-1997",
+   "0421-greek-coup-1967",
+   "0424-panchayati-raj-1993",
+   "0429-cwc-1997",
+   "0429-untouchability-1947"
+  ],
+  "PRELIMS": [
+   "0401-goi-act-1937",
+   "0401-naya-paisa-1957",
+   "0401-sbi-merger-2017",
+   "0401-census-2027",
+   "0402-falklands-1982",
+   "0405-kerala-ems-1957",
+   "0408-mangal-pandey-1857",
+   "0410-champaran-1917",
+   "0410-bwc-1972",
+   "0411-phule-1827",
+   "0413-macau-1987",
+   "0416-bofors-1987",
+   "0417-canada-1982",
+   "0419-agni5-2012",
+   "0421-gujral-1997",
+   "0421-greek-coup-1967",
+   "0424-panchayati-raj-1993",
+   "0429-cwc-1997",
+   "0429-untouchability-1947",
+   "0430-8th-cpc-2025",
+   "0406-rbi-mpc-2027",
+   "0423-harshad-1992"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Registrar General / MHA",
+   "year": 2026,
+   "title": "Census 2027 schedule",
+   "findings": "Houselisting Apr-Sep 2026; enumeration Feb 2027; reference date 1 Mar 2027; caste enumeration; first digital Census.",
+   "status": "Enumeration done by April 2027; data release follows",
+   "src": "https://www.deccanherald.com/india/houselisting-first-phase-of-census-2027-to-take-place-between-april-september-ministry-of-home-affairs-3854508"
+  },
+  {
+   "body": "Ministry of Finance",
+   "year": 2025,
+   "title": "8th Central Pay Commission",
+   "findings": "Constituted 3 Nov 2025; 18 months to report (about May 2027).",
+   "status": "Report awaited; implementation date undecided",
+   "src": "https://businesstoday.in/personal-finance/story/8th-pay-commission-18-month-deadline-ends-in-may-2027-what-happens-next-549222-2026-08-14"
+  },
+  {
+   "body": "Supreme Court",
+   "year": 2026,
+   "title": "Bofors final appeal dismissed",
+   "findings": "Last appeal against 2005 Delhi HC quashing dismissed; proceedings ended.",
+   "status": "Closed",
+   "src": "https://www.outlookindia.com/national/supreme-court-dismisses-final-bofors-appeal-ends-decades-long-litigation"
+  },
+  {
+   "body": "Ministry of Social Justice and Empowerment",
+   "year": 2026,
+   "title": "Phule 200th birth anniversary commemoration",
+   "findings": "Two-year programme 11 Apr 2026 to 11 Apr 2028; PM-chaired High-Level Committee of 126 members.",
+   "status": "Ongoing",
+   "src": "https://theprint.in/india/bicentenary-of-jyotiba-phule-two-year-nationwide-celebrations-launched/2902682"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Provincial autonomy under GoI Act 1935 began 1 Apr 1937; Burma separated same day.",
+   "Naya paisa decimal coinage from 1 Apr 1957; 'naya' dropped 1964.",
+   "EMS ministry sworn in 5 Apr 1957; dismissed 31 Jul 1959 (Art 356).",
+   "Phule born 11 Apr 1827; Satyashodhak Samaj 1873.",
+   "Gujral sworn in 21 Apr 1997; CWC in force 29 Apr 1997.",
+   "73rd Amendment in force 24 Apr 1993; Eleventh Schedule has 29 subjects.",
+   "Census 2027 reference date 1 March 2027."
+  ],
+  "traps": [
+   "First use of Art 356 was Punjab 1951, not Kerala 1959.",
+   "BWC has no verification body; CWC has OPCW.",
+   "Population enumeration is in February 2027; reference date is 1 March 2027.",
+   "Champaran 1917 preceded Kheda and Ahmedabad 1918.",
+   "Pay Commission recommendations are advisory."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Centre-State relations and Article 356",
+   "qs": [
+    "Examine the Kerala 1959 dismissal in light of S. R. Bommai."
+   ]
+  },
+  {
+   "theme": "Census, delimitation and caste data",
+   "qs": [
+    "How will Census 2027 reshape delimitation and caste politics?"
+   ]
+  },
+  {
+   "theme": "Arms control and deterrence",
+   "qs": [
+    "Compare BWC and CWC; assess MIRV and India's NFU."
+   ]
+  },
+  {
+   "theme": "Social reformers and anti-caste thought",
+   "qs": [
+    "Assess Phule's contribution in his bicentenary year."
+   ]
+  }
+ ],
+ "essay": [
+  "Social reform and the unfinished agenda of equality",
+  "Counting people: data, democracy and representation",
+  "Transparency is the best antidote to corruption"
+ ],
+ "top": [
+  {
+   "id": "0401-census-2027",
+   "why": "Direct current theme; 2025 PSIR1 asked it twice"
+  },
+  {
+   "id": "0411-phule-1827",
+   "why": "Bicentenary; GS1 2025 direct PYQ"
+  },
+  {
+   "id": "0405-kerala-ems-1957",
+   "why": "Article 356 and Prelims 2018 direct"
+  },
+  {
+   "id": "0421-gujral-1997",
+   "why": "Gujral Doctrine asked in GS2 2013 and Prelims 2019"
+  },
+  {
+   "id": "0424-panchayati-raj-1993",
+   "why": "73rd Amendment repeated in PSIR1"
+  },
+  {
+   "id": "0410-champaran-1917",
+   "why": "Repeated Prelims topic"
+  }
+ ]
+}

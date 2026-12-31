@@ -1,0 +1,226 @@
+[
+ {
+  "id": "0930-munich-1938",
+  "date": "1938-09-30",
+  "year": 1938,
+  "title": "Munich Agreement on the Sudetenland",
+  "cat": "IR",
+  "age": 90,
+  "label": "90th anniversary",
+  "bg": "Germany, Britain, France and Italy agreed in Munich that Czechoslovakia would cede the Sudetenland to Germany, without Czechoslovak participation. The appeasement it symbolises is a standard IR and world-history reference.",
+  "facts": [
+   "Agreement reached at Munich in the early hours of 30 September 1938; the document itself is dated 29 September.",
+   "Signatories were Hitler, Chamberlain, Daladier and Mussolini; Czechoslovakia was not invited.",
+   "Czechoslovakia had to cede the Sudetenland by 10 October 1938; German army occupied it from 1 October.",
+   "Chamberlain claimed peace for our time; Germany occupied the rest of Czechoslovakia in March 1939 (from memory).",
+   "It is the textbook case of appeasement versus collective security."
+  ],
+  "present": "Appeasement is invoked in debates on great-power deals over smaller states' heads, for example over Ukraine.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "World Wars: causes",
+    "Appeasement and collective security"
+   ],
+   "psir": [
+    "IR: collective security, balance of power"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Germany responsibility for causing the two World Wars",
+    "kind": "thematic",
+    "note": "Interwar diplomacy context"
+   },
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Challenge to democratic state system between the two World Wars",
+    "kind": "thematic",
+    "note": "Interwar crisis"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Conceptual dimensions of collective security",
+    "kind": "thematic",
+    "note": "Munich as failure of collective security"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Munich: 29/30 September 1938.",
+    "Four signatories: Germany, Britain, France, Italy."
+   ],
+   "traps": [
+    "Czechoslovakia and the USSR did not sign.",
+    "Munich preceded the Molotov-Ribbentrop Pact (August 1939, from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Appeasement versus deterrence.",
+    "Failure of League of Nations collective security.",
+    "Small-state agency in great-power bargains."
+   ],
+   "way": [
+    "Draw lessons for a rules-based order without simplistic analogies.",
+    "Link to modern collective security debates."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which of the following signed the Munich Agreement of 1938?",
+    "opts": [
+     "Czechoslovakia",
+     "USSR",
+     "Italy",
+     "USA"
+    ],
+    "ans": "C",
+    "exp": "Germany, UK, France and Italy signed."
+   },
+   {
+    "q": "The Munich Agreement concerned",
+    "opts": [
+     "Austria",
+     "Sudetenland",
+     "Danzig",
+     "Rhineland"
+    ],
+    "ans": "B",
+    "exp": "Sudetenland of Czechoslovakia."
+   }
+  ],
+  "angles": [
+   "Appeasement and the origins of the Second World War."
+  ],
+  "examples": [
+   "Munich analogy in contemporary debates."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "History.com: Munich Pact",
+    "u": "https://www.history.com/this-day-in-history/september-30/munich-pact-signed"
+   },
+   {
+    "t": "Czech MFA copy of the Agreement",
+    "u": "https://mzv.gov.cz/file/198473/MunichAgreement.pdf"
+   }
+  ]
+ },
+ {
+  "id": "0911-jinnah-1948",
+  "date": "1948-09-11",
+  "year": 1948,
+  "title": "Death of Muhammad Ali Jinnah",
+  "cat": "Personality",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Muhammad Ali Jinnah, founder and first Governor-General of Pakistan, died at Karachi on 11 September 1948, aged 71, a year after Partition and two days before Operation Polo began.",
+  "facts": [
+   "Died 11 September 1948 at Karachi; buried 12 September at what is now Mazar-e-Quaid.",
+   "He was Pakistan's first Governor-General; Khawaja Nazimuddin succeeded him.",
+   "Illness described as tuberculosis in later accounts; an official statement cited heart failure.",
+   "His death came two days before the Hyderabad action began on 13 September 1948.",
+   "Earlier role: Muslim League leader and Pakistan demand (Lahore Resolution 1940) (from memory)."
+  ],
+  "present": "Jinnah and Partition historiography stay central to GS1 and to India-Pakistan relations.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR2"
+   ],
+   "micro": [
+    "Partition and independence",
+    "Muslim League politics"
+   ],
+   "psir": [
+    "India-Pakistan relations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2000,
+    "paper": "PRE",
+    "theme": "Gandhi's alternative to partition: invite Jinnah to form government",
+    "kind": "thematic",
+    "note": "Jinnah in Partition-era question"
+   },
+   {
+    "y": 1998,
+    "paper": "PRE",
+    "theme": "Mountbatten's instructions on keeping India united",
+    "kind": "thematic",
+    "note": "Partition-era question"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Jinnah died 11 September 1948.",
+    "Governor-General of Pakistan 1947-48."
+   ],
+   "traps": [
+    "Liaquat Ali Khan was Prime Minister, not Governor-General.",
+    "Jinnah died before Pakistan's first Constitution (1956, from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Evolving politics from Congress to Muslim League.",
+    "Role in Partition and its contested historiography."
+   ],
+   "way": [
+    "Use balanced scholarship for value-addition.",
+    "Separate the person from the politics of memory."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first Governor-General of Pakistan was",
+    "opts": [
+     "Liaquat Ali Khan",
+     "M.A. Jinnah",
+     "Khawaja Nazimuddin",
+     "Iskander Mirza"
+    ],
+    "ans": "B",
+    "exp": "Jinnah; he died in 1948."
+   },
+   {
+    "q": "Jinnah died in",
+    "opts": [
+     "1947",
+     "1948",
+     "1949",
+     "1950"
+    ],
+    "ans": "B",
+    "exp": "11 September 1948."
+   }
+  ],
+  "angles": [
+   "Partition and its leaders."
+  ],
+  "examples": [
+   "Operation Polo began two days after his death."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Muhammad Ali Jinnah",
+    "u": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah"
+   },
+   {
+    "t": "Dawn archives: laid to rest",
+    "u": "https://dawn.com/news/1356979"
+   }
+  ]
+ }
+]

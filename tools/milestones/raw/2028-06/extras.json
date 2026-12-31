@@ -1,0 +1,197 @@
+{
+ "month": "2028-06",
+ "coverage": "medium",
+ "note": "23 items; strong on 5-year-step anniversaries (1948, 1993, 1998, 2003 clusters) and IR/polity; no confirmed scheduled June 2028 events found (search returned none), so none listed; 1 item (Che Guevara centenary, details from memory) unverified.",
+ "idx": {
+  "GS1": [
+   "0607-gandhi-pietermaritzburg-1893",
+   "0624-tilak-arrest-1908",
+   "0618-rani-lakshmibai-1858",
+   "0621-rajaji-governor-general-1948",
+   "0624-berlin-blockade-1948",
+   "0628-tito-stalin-split-1948",
+   "0623-spm-death-1953",
+   "0627-manekshaw-2008",
+   "0614-che-guevara-1928"
+  ],
+  "GS2": [
+   "0621-rajaji-governor-general-1948",
+   "0623-spm-death-1953",
+   "0612-npt-unga-1968",
+   "0609-sarkaria-commission-1983",
+   "0601-74th-amendment-1993",
+   "0625-vienna-human-rights-1993",
+   "0622-copenhagen-criteria-1993",
+   "0606-unsc-1172-1998",
+   "0622-vajpayee-china-2003",
+   "0619-jk-pdp-bjp-split-2018",
+   "0612-trump-kim-singapore-2018",
+   "0619-bbnj-adopted-2023"
+  ],
+  "GS3": [
+   "0623-hansen-toronto-1988",
+   "0610-electricity-act-2003",
+   "0616-uttarakhand-floods-2013",
+   "0619-bbnj-adopted-2023",
+   "0602-balasore-train-2023",
+   "0627-manekshaw-2008"
+  ],
+  "GS4": [
+   "0607-gandhi-pietermaritzburg-1893",
+   "0627-manekshaw-2008",
+   "0624-tilak-arrest-1908"
+  ],
+  "ESSAY": [
+   "0607-gandhi-pietermaritzburg-1893",
+   "0623-hansen-toronto-1988",
+   "0619-bbnj-adopted-2023",
+   "0612-trump-kim-singapore-2018"
+  ],
+  "PSIR": [
+   "0624-berlin-blockade-1948",
+   "0628-tito-stalin-split-1948",
+   "0612-npt-unga-1968",
+   "0609-sarkaria-commission-1983",
+   "0601-74th-amendment-1993",
+   "0625-vienna-human-rights-1993",
+   "0622-copenhagen-criteria-1993",
+   "0606-unsc-1172-1998",
+   "0622-vajpayee-china-2003",
+   "0612-trump-kim-singapore-2018",
+   "0619-jk-pdp-bjp-split-2018",
+   "0619-bbnj-adopted-2023",
+   "0607-gandhi-pietermaritzburg-1893",
+   "0624-tilak-arrest-1908",
+   "0614-che-guevara-1928"
+  ],
+  "PRELIMS": [
+   "0624-tilak-arrest-1908",
+   "0618-rani-lakshmibai-1858",
+   "0621-rajaji-governor-general-1948",
+   "0612-npt-unga-1968",
+   "0609-sarkaria-commission-1983",
+   "0601-74th-amendment-1993",
+   "0625-vienna-human-rights-1993",
+   "0622-copenhagen-criteria-1993",
+   "0610-electricity-act-2003",
+   "0606-unsc-1172-1998",
+   "0619-jk-pdp-bjp-split-2018",
+   "0619-bbnj-adopted-2023",
+   "0602-balasore-train-2023"
+  ]
+ },
+ "banks": [
+  {
+   "body": "UN / BBNJ Secretariat",
+   "year": 2026,
+   "title": "BBNJ Agreement in force",
+   "findings": "In force 17 January 2026 with 83 parties (IISD); first COP due by 17 January 2027.",
+   "status": "COP1 date and institutions not confirmed in sources checked",
+   "src": "https://sdg.iisd.org/news/bbnj-agreement-enters-into-force/"
+  },
+  {
+   "body": "Ministry of Home Affairs",
+   "year": 1987,
+   "title": "Sarkaria Commission report",
+   "findings": "About 247 recommendations on Centre-State relations; led to Inter-State Council (1990).",
+   "status": "Punchhi Commission (2010) revisited; implementation partial",
+   "src": "https://eparlib.nic.in/bitstream/123456789/815755/1/08_XIII_30-03-1989_p206_p266_PII.pdf"
+  },
+  {
+   "body": "Commissioner of Railway Safety",
+   "year": 2023,
+   "title": "Balasore accident inquiry",
+   "findings": "Lapses in signalling-circuit alteration at Bahanaga Bazar; report not made public.",
+   "status": "CBI investigation; full report not public",
+   "src": "https://www.business-standard.com/india-news/crs-report-on-odisha-train-accident-won-t-be-made-public-railways-123063000806_1.html"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "Electricity Act 2003 in force 10 June 2003; APTEL is its appellate body.",
+   "UNSC 1172 adopted 6 June 1998.",
+   "BBNJ in force 17 January 2026.",
+   "Sarkaria Commission appointed 9 June 1983; report 1987-88; Inter-State Council 1990.",
+   "74th Amendment: Part IXA, Twelfth Schedule 18 functions.",
+   "NPT in force 1970; nuclear states = tested before 1 Jan 1967.",
+   "Governor's rule in J&K 2018 was under Section 92 of the J&K Constitution."
+  ],
+  "traps": [
+   "73rd concerns panchayats, 74th municipalities.",
+   "Copenhagen criteria are for EU accession, not climate.",
+   "Berlin blockade (1948) differs from Berlin Wall (1961).",
+   "Vienna Declaration is not binding.",
+   "Sarkaria differs from Punchhi."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Federalism",
+   "qs": [
+    "Evaluate Centre-State relations since the Sarkaria Commission.",
+    "Examine Governor's role in State politics."
+   ]
+  },
+  {
+   "theme": "Nuclear order and India",
+   "qs": [
+    "Why does India stay outside the NPT?",
+    "Assess India's nuclear diplomacy since 1998."
+   ]
+  },
+  {
+   "theme": "Local governance",
+   "qs": [
+    "Why have urban local bodies remained weak?"
+   ]
+  },
+  {
+   "theme": "Disaster and safety",
+   "qs": [
+    "Lessons from Uttarakhand 2013 and Balasore 2023."
+   ]
+  },
+  {
+   "theme": "Global commons",
+   "qs": [
+    "Significance of the High Seas Treaty."
+   ]
+  }
+ ],
+ "essay": [
+  "Federalism: cooperation versus competition",
+  "Sedition, speech and the state",
+  "Hubris of nuclear power",
+  "Oceans as a shared inheritance"
+ ],
+ "top": [
+  {
+   "id": "0612-npt-unga-1968",
+   "why": "Repeated direct PSIR2 PYQs (2017, 2022, 2024)"
+  },
+  {
+   "id": "0601-74th-amendment-1993",
+   "why": "Direct PSIR1 and GS2 PYQs"
+  },
+  {
+   "id": "0619-bbnj-adopted-2023",
+   "why": "New treaty in force, high current relevance"
+  },
+  {
+   "id": "0609-sarkaria-commission-1983",
+   "why": "Federalism core"
+  },
+  {
+   "id": "0612-trump-kim-singapore-2018",
+   "why": "Direct PSIR2 2018 PYQ"
+  },
+  {
+   "id": "0619-jk-pdp-bjp-split-2018",
+   "why": "Governor, Art 356, J&K"
+  },
+  {
+   "id": "0606-unsc-1172-1998",
+   "why": "Nuclear diplomacy"
+  }
+ ]
+}

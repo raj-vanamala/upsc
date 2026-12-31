@@ -1,0 +1,204 @@
+{
+ "month": "2026-09",
+ "coverage": "medium",
+ "note": "24 items; 5-year-step anniversaries plus current Census, UNGA 81 and IWT items. Web-verified in an accuracy pass (2026-12-19); items marked 'from memory' keep unchecked details; no item remains flagged unverified.",
+ "idx": {
+  "GS1": [
+   "0901-home-rule-besant-1916",
+   "0902-interim-govt-1946",
+   "0907-second-rtc-1931",
+   "0909-mao-death-1976",
+   "0911-satyagraha-johannesburg-1906",
+   "0915-visvesvaraya-1861",
+   "0922-gandhi-loincloth-1921",
+   "0925-deendayal-upadhyaya-1916",
+   "0930-census-houselisting-2026"
+  ],
+  "GS2": [
+   "0901-nam-belgrade-1961",
+   "0902-interim-govt-1946",
+   "0906-land-boundary-protocol-2011",
+   "0908-san-francisco-treaty-1951",
+   "0908-gst-amendment-2016",
+   "0909-mao-death-1976",
+   "0911-sept11-attacks-2001",
+   "0917-un-admits-baltics-koreas-1991",
+   "0918-punjab-reorganisation-1966",
+   "0918-uri-attack-2016",
+   "0920-punta-del-este-1986",
+   "0922-prakash-singh-2006",
+   "0924-quad-aukus-2021",
+   "0924-ctbt-1996",
+   "0927-abdm-2021",
+   "0930-census-houselisting-2026",
+   "0922-unga81-general-debate-2026"
+  ],
+  "GS3": [
+   "0901-lic-1956",
+   "0908-gst-amendment-2016",
+   "0911-sept11-attacks-2001",
+   "0915-visvesvaraya-1861",
+   "0918-uri-attack-2016",
+   "0920-punta-del-este-1986",
+   "0922-prakash-singh-2006",
+   "0927-abdm-2021"
+  ],
+  "GS4": [
+   "0911-satyagraha-johannesburg-1906",
+   "0922-gandhi-loincloth-1921",
+   "0925-deendayal-upadhyaya-1916"
+  ],
+  "ESSAY": [
+   "0901-lic-1956",
+   "0901-nam-belgrade-1961",
+   "0911-satyagraha-johannesburg-1906"
+  ],
+  "PSIR": [
+   "0901-home-rule-besant-1916",
+   "0901-nam-belgrade-1961",
+   "0902-interim-govt-1946",
+   "0906-land-boundary-protocol-2011",
+   "0907-second-rtc-1931",
+   "0908-san-francisco-treaty-1951",
+   "0908-gst-amendment-2016",
+   "0909-mao-death-1976",
+   "0911-satyagraha-johannesburg-1906",
+   "0911-sept11-attacks-2001",
+   "0917-un-admits-baltics-koreas-1991",
+   "0918-punjab-reorganisation-1966",
+   "0918-uri-attack-2016",
+   "0920-punta-del-este-1986",
+   "0922-prakash-singh-2006",
+   "0922-gandhi-loincloth-1921",
+   "0924-quad-aukus-2021",
+   "0924-ctbt-1996",
+   "0925-deendayal-upadhyaya-1916",
+   "0930-census-houselisting-2026",
+   "0922-unga81-general-debate-2026"
+  ],
+  "PRELIMS": [
+   "0901-lic-1956",
+   "0901-home-rule-besant-1916",
+   "0901-nam-belgrade-1961",
+   "0902-interim-govt-1946",
+   "0906-land-boundary-protocol-2011",
+   "0907-second-rtc-1931",
+   "0908-san-francisco-treaty-1951",
+   "0908-gst-amendment-2016",
+   "0909-mao-death-1976",
+   "0911-sept11-attacks-2001",
+   "0915-visvesvaraya-1861",
+   "0917-un-admits-baltics-koreas-1991",
+   "0918-punjab-reorganisation-1966",
+   "0918-uri-attack-2016",
+   "0920-punta-del-este-1986",
+   "0922-gandhi-loincloth-1921",
+   "0924-quad-aukus-2021",
+   "0924-ctbt-1996",
+   "0927-abdm-2021",
+   "0930-census-houselisting-2026",
+   "0922-unga81-general-debate-2026"
+  ]
+ },
+ "banks": [
+  {
+   "body": "Office of the Registrar General and Census Commissioner",
+   "year": 2026,
+   "title": "Census 2027 schedule",
+   "findings": "Houselisting 1 April-30 September 2026 (state-wise 30-day windows), population enumeration February 2027, reference date 1 March 2027 (PIB backgrounder).",
+   "status": "Schedule confirmed; nationwide completion not confirmed",
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+  },
+  {
+   "body": "Permanent Court of Arbitration / Government of India",
+   "year": 2025,
+   "title": "Indus Waters Treaty abeyance and arbitration",
+   "findings": "India placed treaty in abeyance 23 April 2025; PCA ruled the abeyance impermissible on 31 August 2026; India rejects the ruling.",
+   "status": "Per Wikipedia; primary text not checked",
+   "src": "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
+  },
+  {
+   "body": "GST Council",
+   "year": 2025,
+   "title": "56th meeting: GST rate rationalisation",
+   "findings": "Two main slabs of 5% and 18% plus 40% for sin goods, effective 22 September 2025.",
+   "status": "Approved 3 September 2025, effective 22 September 2025 (Wikipedia); meeting number from memory",
+   "src": "https://gstcouncil.gov.in"
+  }
+ ],
+ "revision": {
+  "facts": [
+   "LIC began 1 Sept 1956; Home Rule Leagues 1916 (Tilak Belgaum April, Besant Madras Sept).",
+   "NAM first summit Belgrade 1961; Interim Government 2 Sept 1946.",
+   "101st Amendment: Art 246A, 279A; GST Council 1/3 Centre, 2/3 states.",
+   "Punjab Reorganisation Act 1966, Haryana 17th state; Prakash Singh 22 Sept 2006.",
+   "CTBT opened 24 Sept 1996, not in force; UNSC 1373 created CTC."
+  ],
+  "traps": [
+   "Poona Pact (1932) is not the Communal Award.",
+   "Balakot (2019) air strike vs 2016 surgical strikes.",
+   "AUKUS excludes India; Quad is not a military alliance.",
+   "GST Council recommendations are not binding (Mohit Minerals).",
+   "CTBT is distinct from NPT."
+  ]
+ },
+ "themes": [
+  {
+   "theme": "Federalism and fiscal/territorial disputes",
+   "qs": [
+    "Examine the 101st Amendment as cooperative federalism after a decade.",
+    "Chandigarh and SYL: federal dispute resolution."
+   ]
+  },
+  {
+   "theme": "Indo-Pacific and nuclear order",
+   "qs": [
+    "Quad versus AUKUS: complementary or overlapping?",
+    "India's CTBT stance after thirty years."
+   ]
+  },
+  {
+   "theme": "Water diplomacy",
+   "qs": [
+    "Ganga Treaty and Indus Waters Treaty: lessons for India's neighbourhood water policy."
+   ]
+  },
+  {
+   "theme": "Police and internal security",
+   "qs": [
+    "Why have the Prakash Singh directives not been fully implemented?"
+   ]
+  }
+ ],
+ "essay": [
+  "Simplicity as strength: from the loincloth to leadership by example",
+  "Has non-alignment outlived its purpose?",
+  "Technology and the last person: Antyodaya in a digital age"
+ ],
+ "top": [
+  {
+   "id": "0908-gst-amendment-2016",
+   "why": "Direct PYQ history across GS2/GS3/PSIR; ten years on"
+  },
+  {
+   "id": "0930-census-houselisting-2026",
+   "why": "Two direct PSIR1 2025 questions; live current affairs"
+  },
+  {
+   "id": "0901-nam-belgrade-1961",
+   "why": "Six PSIR/Essay PYQs"
+  },
+  {
+   "id": "0924-quad-aukus-2021",
+   "why": "Direct GS2 and PSIR PYQs"
+  },
+  {
+   "id": "0918-uri-attack-2016",
+   "why": "Doctrine and IWT status"
+  },
+  {
+   "id": "0920-punta-del-este-1986",
+   "why": "WTO and agriculture repeated PYQs"
+  }
+ ]
+}

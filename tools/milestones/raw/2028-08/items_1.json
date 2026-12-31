@@ -1,0 +1,932 @@
+[
+ {
+  "id": "0820-brahmo-sabha-1828",
+  "date": "1828-08-20",
+  "year": 1828,
+  "title": "Brahmo Sabha founded in Calcutta",
+  "cat": "Society",
+  "age": 200,
+  "label": "Bicentenary",
+  "bg": "Raja Ram Mohan Roy and Dwarkanath Tagore founded the Brahmo Sabha at Calcutta on 20 August 1828, a society for worship of one formless God without idols, priests or caste barriers. It became the Brahmo Samaj after its 1830 trust deed and anchored the Bengal Renaissance.",
+  "facts": [
+   "Founded 20 August 1828 in Calcutta as Brahmo Sabha by Ram Mohan Roy with Dwarkanath Tagore. (from memory; widely cited)",
+   "Trust deed executed in 1830; the first house of prayer opened in January 1830 (now Adi Brahmo Samaj).",
+   "Debendranath Tagore led it after founding the Tattwabodhini Sabha in 1839.",
+   "Split of 1865-66: Keshub Chandra Sen's followers formed the Brahmo Samaj of India; second secession in 1878 produced the Sadharan Brahmo Samaj.",
+   "Allied reforms: opposition to sati (abolished 1829), child marriage, polygamy and caste; support for widow remarriage; Special Marriage Act 1872 followed the Sen controversy."
+  ],
+  "present": "The bicentenary revives debate on rationalist, monotheist reform, the limits of colonial-era social legislation and the place of reason versus tradition in reform, themes that recur in GS1 society and Essay questions.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Socio-religious reform movements of the 19th century",
+    "Bengal Renaissance and Young Bengal",
+    "Raja Ram Mohan Roy: press, education, sati"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Rise and growth of socio-religious reform movements with special reference to Young Bengal and Brahmo Samaj",
+    "kind": "direct",
+    "note": "Direct Brahmo Samaj question"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Statements on Brahmo Samaj (opposed idolatry, denied need for priestly class)",
+    "kind": "direct",
+    "note": "Ideology of the Samaj"
+   },
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Statements on Raja Ram Mohan Roy and Eastern philosophical systems",
+    "kind": "thematic",
+    "note": "Ideas of the founder"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Brahmo Sabha: 20 August 1828; Brahmo Samaj name after the 1830 trust deed.",
+    "Debendranath Tagore founded Tattwabodhini Sabha in 1839.",
+    "Sadharan Brahmo Samaj (1878) came after the Cooch Behar marriage controversy."
+   ],
+   "traps": [
+    "Brahmo Samaj was not founded by Debendranath Tagore or Keshub Sen; they were later leaders.",
+    "Arya Samaj (Dayananda, 1875) rested on Vedic authority and ran the Shuddhi movement; the Brahmos did not (from memory)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rationalist critique of idolatry, sati and caste against textual authority.",
+    "Limits: elite, urban, Bengal-centred reform with small mass base and repeated splits.",
+    "Colonial state and reform: petitions to the Government versus mass social change."
+   ],
+   "way": [
+    "Teach reform movements as a continuum of rights and reason, not merely a list of founders.",
+    "Link historical reform to present social legislation and civic education."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Brahmo Sabha was founded in Calcutta in which year?",
+    "opts": [
+     "1815",
+     "1828",
+     "1839",
+     "1875"
+    ],
+    "ans": "B",
+    "exp": "Founded on 20 August 1828 by Ram Mohan Roy and Dwarkanath Tagore."
+   },
+   {
+    "q": "Which of the following led to the formation of the Sadharan Brahmo Samaj in 1878?",
+    "opts": [
+     "Dissent over Keshub Sen's autocratic leadership and the Cooch Behar marriage",
+     "Passing of the Widow Remarriage Act",
+     "Opposition to Tattwabodhini Sabha",
+     "Partition of Bengal"
+    ],
+    "ans": "A",
+    "exp": "A second secession followed the Cooch Behar marriage dispute."
+   }
+  ],
+  "angles": [
+   "Evaluate the contribution of the Brahmo Samaj to modern India's social reform and its limitations.",
+   "Reform from within or reform by law: assess with 19th-century examples."
+  ],
+  "examples": [
+   "Sati abolished by Regulation XVII of 1829 after Roy's campaign.",
+   "Samvad Kaumudi (1821) and Mirat-ul-Akbar as vehicles of reformist opinion."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Brahmo Samaj (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Brahmo_Samaj"
+   }
+  ]
+ },
+ {
+  "id": "0802-goi-act-1858",
+  "date": "1858-08-02",
+  "year": 1858,
+  "title": "Government of India Act 1858 transfers rule to the Crown",
+  "cat": "Polity",
+  "age": 170,
+  "label": "170th anniversary",
+  "bg": "After the Revolt of 1857 the British Parliament passed the Act for the Better Government of India on 2 August 1858. It abolished East India Company rule, vested governance in the Crown through a Secretary of State and Council, and created the Viceroy.",
+  "facts": [
+   "Royal assent on 2 August 1858 (Act for the Better Government of India); verified on Wikipedia.",
+   "Abolished the Court of Directors and the Board of Control; the Company's territories and army passed to the Crown.",
+   "Secretary of State for India, a British cabinet minister, was assisted by the 15-member Council of India (verified).",
+   "Governor-General became Viceroy; Lord Canning was the first Viceroy (from memory, standard textbook fact).",
+   "Queen Victoria's Proclamation of 1 November 1858 at Allahabad announced the new policy (verified)."
+  ],
+  "present": "The Act is the base text for understanding colonial constitutional continuity into the 1861, 1892, 1909, 1919 and 1935 Acts, repeatedly tested in Prelims and GS2 constitutional history.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Constitutional development: 1773 to 1935",
+    "Consequences of the Revolt of 1857"
+   ],
+   "psir": [
+    "Colonial legacy and constitutional development"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2006,
+    "paper": "PRELIMS",
+    "theme": "Statements on Charter Act 1853 and Government of India Act 1858",
+    "kind": "direct",
+    "note": "Statute sequence"
+   },
+   {
+    "y": 2016,
+    "paper": "GS1",
+    "theme": "1857 as watershed in evolution of British policies",
+    "kind": "thematic",
+    "note": "Policy shifts after revolt"
+   },
+   {
+    "y": 2014,
+    "paper": "PRELIMS",
+    "theme": "Objects of Queen Victoria's Proclamation (1858)",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 2014 tested the aims of the 1858 Proclamation (no annexation, place Indian princes on par etc.)"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "GoI Act 1858 created the Secretary of State for India and the Viceroy's post.",
+    "Queen's Proclamation: 1 November 1858, Allahabad.",
+    "Council of India: 15 members, advisory."
+   ],
+   "traps": [
+    "The Proclamation is not the Act; the Act is the statute, the Proclamation a policy statement.",
+    "The first Viceroy Canning was already Governor-General before 1858; first Governor-General of India was Bentinck under the 1833 Act."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Continuity: structure of administration unchanged beyond the change of master.",
+    "Crown rule and 'divide and rule' plus army reorganisation.",
+    "Promises of the Proclamation versus practice on equality and public service."
+   ],
+   "way": [
+    "Anchor answers to the Act, then the 1861 Councils Act as the first step in legislative devolution.",
+    "Use a comparative table of Acts for quick revision."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Act created the office of the Secretary of State for India?",
+    "opts": [
+     "Charter Act 1833",
+     "Government of India Act 1858",
+     "Indian Councils Act 1861",
+     "Government of India Act 1919"
+    ],
+    "ans": "B",
+    "exp": "The 1858 Act vested rule in the Crown via the Secretary of State."
+   },
+   {
+    "q": "The first Viceroy of India was:",
+    "opts": [
+     "Lord Dalhousie",
+     "Lord Canning",
+     "Lord Ripon",
+     "Lord Lytton"
+    ],
+    "ans": "B",
+    "exp": "Canning became first Viceroy in 1858."
+   }
+  ],
+  "angles": [
+   "Did 1858 mark a change of policy or merely a change of masters?",
+   "Evaluate the Queen's Proclamation as a statement of colonial intent."
+  ],
+  "examples": [
+   "Viceroy's Executive Council later grew into the 1919 and 1935 structures.",
+   "Army reorganisation after 1857 raised the European-to-Indian troop ratio."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Government of India Act 1858 (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Government_of_India_Act_1858"
+   }
+  ]
+ },
+ {
+  "id": "0828-nehru-report-1928",
+  "date": "1928-08-28",
+  "year": 1928,
+  "title": "Nehru Report adopted at Lucknow All Parties Conference",
+  "cat": "Polity",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Indian leaders drafted a constitutional scheme in answer to Lord Birkenhead's challenge. Motilal Nehru's committee reported in August 1928 and the Lucknow All Parties Conference (28-31 August 1928) approved it. It proposed Dominion Status, fundamental rights and joint electorates.",
+  "facts": [
+   "Committee chaired by Motilal Nehru, set up after the Madras Congress (December 1927); Jawaharlal Nehru served as secretary (secretary role from memory).",
+   "Lucknow All Parties Conference, 28-31 August 1928, approved the draft (dates from memory; not on the Wikipedia Nehru Report page).",
+   "Sought Dominion Status; the 19 fundamental-rights list is from Granville Austin, who finds 10 of the 19 reappearing in the 1950 Constitution.",
+   "Rejected separate electorates; allowed minority seat reservation only where a minority was at least 10 per cent of population (Wikipedia).",
+   "Jinnah's amendments were rejected at Calcutta in December 1928 (from memory); his Fourteen Points (March 1929) followed."
+  ],
+  "present": "A centenary link to the genesis of Fundamental Rights: Granville Austin counts 10 of 19 Nehru rights re-appearing in the 1950 Constitution, and others in the Directive Principles.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Nehru Report, Simon Commission and communal question",
+    "Making of the Constitution: antecedents"
+   ],
+   "psir": [
+    "Indian nationalism and constitutional development"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Which was not a recommendation of the Nehru Report (separate electorates)",
+    "kind": "direct",
+    "note": "Joint electorates tested"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Why Indians agitated against the Simon Commission",
+    "kind": "thematic",
+    "note": "Immediate context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Nehru Report 1928: Dominion Status, no separate electorates, 19 fundamental rights.",
+    "Calcutta convention December 1928; Gandhi's one-year ultimatum for Dominion Status.",
+    "Lahore Congress December 1929 declared Purna Swaraj."
+   ],
+   "traps": [
+    "The Nehru Report was drafted by Motilal Nehru, not Jawaharlal; he was secretary.",
+    "It rejected separate electorates; the Muslim League's Fourteen Points demanded them."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "First Indian-drafted constitutional scheme and answer to the 'no unanimity' charge.",
+    "Communal question: joint electorates versus separate electorates, with Muslim League and Sikh opposition.",
+    "Influence on the Constituent Assembly's rights chapter."
+   ],
+   "way": [
+    "Present as a rights-centred precursor, not only a failed compromise.",
+    "Compare with the Cabinet Mission and the Objectives Resolution."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Nehru Report (1928) recommended all EXCEPT:",
+    "opts": [
+     "Dominion Status",
+     "Joint electorates with reserved seats",
+     "Separate electorates for Muslims",
+     "Declaration of fundamental rights"
+    ],
+    "ans": "C",
+    "exp": "The report rejected separate electorates."
+   },
+   {
+    "q": "The Nehru Report was drafted by a committee headed by:",
+    "opts": [
+     "Jawaharlal Nehru",
+     "Motilal Nehru",
+     "Tej Bahadur Sapru",
+     "Jinnah"
+    ],
+    "ans": "B",
+    "exp": "Motilal Nehru chaired it."
+   }
+  ],
+  "angles": [
+   "Assess the Nehru Report as a milestone in India's constitutional history.",
+   "Why did a consensus on the communal question fail in 1928?"
+  ],
+  "examples": [
+   "Austin: ten of 19 rights reappear in Part III of the Constitution.",
+   "Sapru Committee (1945) as a later constitutional proposal."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Nehru Report (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Nehru_Report"
+   },
+   {
+    "t": "The Tribune: Nehru Report 1928",
+    "u": "https://www.tribuneindia.com/news/exam-mentor/august-31-the-nehru-report-1928/"
+   }
+  ]
+ },
+ {
+  "id": "0806-bardoli-1928",
+  "date": "1928-08-06",
+  "year": 1928,
+  "title": "Bardoli Satyagraha ends in settlement",
+  "cat": "History",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Peasants of Bardoli taluka in Surat district refused to pay an enhanced land revenue under Vallabhbhai Patel's leadership. The campaign (February to August 1928) ended with restoration of seized land and an inquiry that cut the enhancement. It is the model of a disciplined no-tax satyagraha.",
+  "facts": [
+   "Satyagraha began 12 February 1928 under Vallabhbhai Patel; sources give the enhancement as about 22 per cent (Wikipedia also cites 29-30 per cent as the earlier assessment).",
+   "Kunverji Mehta and Kalyanji Mehta were local leaders (from memory).",
+   "Government attached land and cattle; settlement in August 1928 (exact day 6 August is from memory) restored seized land.",
+   "The Maxwell-Broomfield inquiry cut the increase to 6.03 per cent (Wikipedia).",
+   "Women's participation was notable; the title 'Sardar' is popularly associated with the campaign."
+  ],
+  "present": "Patel's methods (local mobilisation, tax refusal, discipline) remain a template cited in GS1 and Essay answers on non-violent resistance; farm laws protests 2020-21 revived such comparisons.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Peasant movements: Champaran, Kheda, Bardoli",
+    "Gandhian technique and Patel"
+   ],
+   "psir": [
+    "Gandhian politics"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Jallianwala Bagh in context of which satyagraha; Bardoli among options",
+    "kind": "thematic",
+    "note": "Satyagraha sequence"
+   },
+   {
+    "y": 2026,
+    "paper": "PRELIMS",
+    "theme": "Statements on the Eka Movement and Bardoli Satyagraha",
+    "kind": "direct",
+    "note": "UPSC CSE Pre 2026 paper tested Bardoli (1928) alongside the Eka movement"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Bardoli 1928: Surat district, Gujarat, led by Vallabhbhai Patel.",
+    "Issue: enhanced land revenue; method: no-tax campaign.",
+    "Broomfield-Maxwell inquiry cut the hike to 6.03 per cent."
+   ],
+   "traps": [
+    "Bardoli 1928 is different from the Bardoli resolution of 1922 suspending Non-Cooperation.",
+    "Bardoli was not a Gandhi-led march; Gandhi gave moral support while Patel led."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Peasant mobilisation through local organisation and press.",
+    "State response: attachment, then negotiation via inquiry.",
+    "Leadership: Patel's emergence as national organiser."
+   ],
+   "way": [
+    "Use Bardoli to illustrate conditions for successful non-violent mass action.",
+    "Contrast with 1920s peasant struggles marked by violence."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The 1928 Bardoli Satyagraha was led by:",
+    "opts": [
+     "Mahatma Gandhi",
+     "Vallabhbhai Patel",
+     "Jawaharlal Nehru",
+     "Rajendra Prasad"
+    ],
+    "ans": "B",
+    "exp": "Patel led the no-tax campaign."
+   },
+   {
+    "q": "The Bardoli Satyagraha was launched against:",
+    "opts": [
+     "Salt tax",
+     "Enhanced land revenue",
+     "Indigo cultivation",
+     "Forest laws"
+    ],
+    "ans": "B",
+    "exp": "The target was enhanced revenue assessment."
+   }
+  ],
+  "angles": [
+   "Why did Bardoli succeed where other peasant movements faltered?",
+   "Compare Champaran, Kheda and Bardoli as models of satyagraha."
+  ],
+  "examples": [
+   "Kheda Satyagraha 1918 as a precedent.",
+   "Simon Commission boycott coincided in 1928."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "GKToday: Bardoli Satyagraha",
+    "u": "https://www.gktoday.in/bardoli-satyagraha-and-peasant-resistance/"
+   },
+   {
+    "t": "Insights on India: Bardoli",
+    "u": "https://www.insightsonindia.com/modern-indian-history/other-dimensions/peasants-movement/bardoli-movement/"
+   }
+  ]
+ },
+ {
+  "id": "0827-kellogg-briand-1928",
+  "date": "1928-08-27",
+  "year": 1928,
+  "title": "Kellogg-Briand Pact signed in Paris",
+  "cat": "IR",
+  "age": 100,
+  "label": "Centenary",
+  "bg": "Fifteen states signed the General Treaty for the Renunciation of War in Paris on 27 August 1928, condemning war as an instrument of national policy. It lacked enforcement but shaped the law on aggression and later the UN Charter.",
+  "facts": [
+   "Signed in Paris on 27 August 1928 (verified) by 15 states (from memory) including the USA, France, UK, Germany, Italy and Japan.",
+   "In force on 24 July 1929; total parties reached over 60 (sources give 57 to 63).",
+   "Parties renounced war as an instrument of national policy and pledged peaceful settlement.",
+   "No enforcement or sanctions; the Manchurian crisis (1931) and Italy-Ethiopia (1935) exposed its weakness.",
+   "It was cited at Nuremberg for crimes against peace and foreshadowed Article 2(4) of the UN Charter."
+  ],
+  "present": "Centenary debate on the ban on aggression, Ukraine and other wars and the ineffectiveness of norms without enforcement, relevant to PSIR collective security.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Interwar period and League of Nations",
+    "International law on use of force"
+   ],
+   "psir": [
+    "International organisations and collective security",
+    "Rise and decline of League of Nations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Challenges in operation of collective security principles in UN Charter",
+    "kind": "thematic",
+    "note": "Normative ban on war versus enforcement"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Conceptual dimensions of collective security",
+    "kind": "thematic",
+    "note": "Concept link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Kellogg-Briand Pact: 27 August 1928, Paris; in force 24 July 1929.",
+    "Named for US Secretary of State Frank Kellogg and French Foreign Minister Aristide Briand.",
+    "It renounced war as an instrument of national policy."
+   ],
+   "traps": [
+    "The Pact is not a League of Nations instrument; the USA, a non-member, was its co-author.",
+    "It banned war, not self-defence; no sanctions mechanism existed."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Idealism versus realism in the interwar order.",
+    "Enforcement deficit and appeasement.",
+    "Legacy: Nuremberg, UN Charter Article 2(4)."
+   ],
+   "way": [
+    "Argue that norms need institutions: UN Security Council, ICC and regional mechanisms.",
+    "Use as an example of the limits of declaratory diplomacy."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Kellogg-Briand Pact of 1928 sought to:",
+    "opts": [
+     "Create a collective security army",
+     "Renounce war as an instrument of national policy",
+     "Establish the League of Nations",
+     "Disarm European navies"
+    ],
+    "ans": "B",
+    "exp": "It outlawed war as a policy instrument without sanctions."
+   },
+   {
+    "q": "Which statement on the Pact is correct?",
+    "opts": [
+     "It was signed in Geneva",
+     "The USA co-authored it",
+     "It created sanctions",
+     "It was a League Covenant"
+    ],
+    "ans": "B",
+    "exp": "US Secretary Kellogg co-authored it; signed in Paris."
+   }
+  ],
+  "angles": [
+   "Assess the legacy of the Kellogg-Briand Pact for the prohibition of war.",
+   "Why do declaratory treaties fail without enforcement? Illustrate."
+  ],
+  "examples": [
+   "Nuremberg Tribunal charge of crimes against peace.",
+   "UN Charter Article 2(4) prohibition on threat or use of force."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Kellogg-Briand Pact (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Kellogg%E2%80%93Briand_Pact"
+   },
+   {
+    "t": "World History Encyclopedia",
+    "u": "https://www.worldhistory.org/Kellogg-Briand_Pact/"
+   }
+  ]
+ },
+ {
+  "id": "0809-abdullah-dismissal-1953",
+  "date": "1953-08-09",
+  "year": 1953,
+  "title": "Sheikh Abdullah dismissed and arrested in Jammu and Kashmir",
+  "cat": "Polity",
+  "age": 75,
+  "label": "75th anniversary",
+  "bg": "On 8-9 August 1953 Sadr-i-Riyasat Karan Singh dismissed Sheikh Abdullah as Prime Minister of Jammu and Kashmir. He was arrested and Bakshi Ghulam Mohammad installed, a turning point in the Centre-state relationship and in the story of Article 370.",
+  "facts": [
+   "Wikipedia: dismissed on 8 August 1953 by Sadr-i-Riyasat Karan Singh and arrested immediately; 9 August is often cited as the end of term, so the date varies by source.",
+   "Bakshi Ghulam Mohammad became Prime Minister.",
+   "Abdullah was detained until 8 April 1964, when charges in the conspiracy case were dropped; the Kashmir Conspiracy Case is dated 1958 (from memory).",
+   "Backdrop: the 1952 Delhi Agreement on state autonomy and the 1951 Constituent Assembly elections (from memory).",
+   "He returned to power as Chief Minister on 25 February 1975 under the Indira-Abdullah accord (verified)."
+  ],
+  "present": "Article 370 was abrogated on 5 August 2019; the Supreme Court upheld it in December 2023 and asked for statehood restoration. Assembly elections were held in 2024; check the current statehood status before the exam.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Article 370 and J&K special status",
+    "Centre-state relations",
+    "Kashmir problem"
+   ],
+   "psir": [
+    "Indian federalism",
+    "Kashmir"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "To what extent is Article 370 temporary",
+    "kind": "direct",
+    "note": "Status of Article 370"
+   },
+   {
+    "y": 2025,
+    "paper": "GS2",
+    "theme": "Nature of J&K Legislative Assembly after Reorganisation Act 2019",
+    "kind": "thematic",
+    "note": "Post-2019 status"
+   },
+   {
+    "y": 2026,
+    "paper": "GS3",
+    "theme": "Separatist movements and militancy in J&K",
+    "kind": "thematic",
+    "note": "Long-run context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Article 370 abrogated 5 August 2019; J&K Reorganisation Act 2019.",
+    "Delhi Agreement of 1952 (Nehru-Abdullah) on state autonomy.",
+    "Kashmir Conspiracy Case began 1958."
+   ],
+   "traps": [
+    "The 1952 Delhi Agreement is different from the 1973 Delhi Agreement on POWs.",
+    "Sadr-i-Riyasat was a state head, not the Governor, until the 1965 change to Governor."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Autonomy versus integration in Centre-state relations.",
+    "Role of the Sadr-i-Riyasat and constitutional propriety.",
+    "Long shadow on trust deficit and later accords."
+   ],
+   "way": [
+    "Use the 1953 case to discuss the limits of central intervention in federal units.",
+    "Pair with SC judgment on Article 370 for balance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who replaced Sheikh Abdullah as Prime Minister of Jammu and Kashmir in 1953?",
+    "opts": [
+     "G. M. Sadiq",
+     "Bakshi Ghulam Mohammad",
+     "Mir Qasim",
+     "Farooq Abdullah"
+    ],
+    "ans": "B",
+    "exp": "Bakshi Ghulam Mohammad was installed."
+   },
+   {
+    "q": "The Kashmir Conspiracy Case concerned:",
+    "opts": [
+     "Sheikh Abdullah and associates, 1958",
+     "Maharaja Hari Singh",
+     "Instrument of Accession",
+     "Gilgit rebellion"
+    ],
+    "ans": "A",
+    "exp": "The case was launched in 1958."
+   }
+  ],
+  "angles": [
+   "Evaluate the erosion of J&K's autonomy from 1953 to 2019.",
+   "Is a constitutional head dismissing an elected government compatible with federal principles?"
+  ],
+  "examples": [
+   "In re Article 370 (SC, December 2023).",
+   "1975 Indira-Abdullah accord."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Kashmir Conspiracy case (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Kashmir_Conspiracy_case"
+   },
+   {
+    "t": "News of Kashmir on 9 Aug 1953",
+    "u": "https://newsofkashmir.com/sheikh-abdullahs-dismissal-and-arrest/"
+   }
+  ]
+ },
+ {
+  "id": "0819-iran-coup-1953",
+  "date": "1953-08-19",
+  "year": 1953,
+  "title": "Coup against Iran's PM Mosaddegh",
+  "cat": "IR",
+  "age": 75,
+  "label": "75th anniversary",
+  "bg": "On 19 August 1953 a coup backed by the CIA and MI6 overthrew Prime Minister Mohammad Mosaddegh, who had nationalised the Anglo-Iranian Oil Company in 1951, restoring the Shah's power. It shaped Iranian distrust of the West.",
+  "facts": [
+   "Coup between 15 and 19 August 1953; Mosaddegh was overthrown on 19 August (28 Mordad). Operation Ajax (CIA) and Operation Boot (MI6).",
+   "Mosaddegh became PM in 1951; the Majlis voted to nationalise the oil industry in March 1951, mainly hitting the Anglo-Iranian Oil Company.",
+   "General Fazlollah Zahedi was appointed PM; the Shah Mohammad Reza Pahlavi consolidated power.",
+   "US Secretary of State Albright acknowledged a \"significant role\" in 2000; CIA internal-history documents were published in August 2013; the CIA called the coup undemocratic in 2023.",
+   "The Shah was overthrown in the 1979 Islamic Revolution (from memory)."
+  ],
+  "present": "Anniversary frames the US-Iran distrust that underlies the nuclear dispute and Gulf energy security, directly relevant to India's Chabahar and oil import choices.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and the Gulf and West Asia",
+    "Cold War interventions"
+   ],
+   "psir": [
+    "Cold War politics",
+    "India's foreign policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "US-Iran nuclear pact controversy and national interest of India",
+    "kind": "thematic",
+    "note": "Iran and India"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "US-Iran standoff and India's energy security",
+    "kind": "thematic",
+    "note": "Energy security"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "Challenges and limitations in India-Iran relations",
+    "kind": "thematic",
+    "note": "Bilateral"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "1953 coup: Mosaddegh overthrown; Shah restored.",
+    "Anglo-Iranian Oil Company nationalised 1951.",
+    "Iranian revolution 1979 ended the monarchy."
+   ],
+   "traps": [
+    "The 1953 coup is not the 1979 revolution; the Shah was overthrown only in 1979.",
+    "Mosaddegh was PM, not the Shah or President."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War resource nationalism and Western intervention.",
+    "Long-run effect on Iran's posture towards the West.",
+    "India's balancing: energy needs versus US sanctions."
+   ],
+   "way": [
+    "India should keep strategic autonomy via diversified energy and Chabahar.",
+    "Support diplomacy-led de-escalation in West Asia."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Mohammad Mosaddegh was removed in 1953 after he:",
+    "opts": [
+     "Joined the Baghdad Pact",
+     "Nationalised the Anglo-Iranian Oil Company",
+     "Recognised Israel",
+     "Declared a republic"
+    ],
+    "ans": "B",
+    "exp": "Nationalisation of oil in 1951 led to the coup."
+   },
+   {
+    "q": "The 1953 coup in Iran is associated with:",
+    "opts": [
+     "Operation Ajax",
+     "Operation Desert Storm",
+     "Operation Gladio",
+     "Operation Cyclone"
+    ],
+    "ans": "A",
+    "exp": "Operation Ajax was the CIA codename."
+   }
+  ],
+  "angles": [
+   "How did Cold War interventions shape West Asian politics?",
+   "Assess India's Iran policy under sanctions."
+  ],
+  "examples": [
+   "India's Chabahar port project.",
+   "1979 Islamic Revolution."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "1953 Iranian coup d'etat (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat"
+   }
+  ]
+ },
+ {
+  "id": "0805-ptbt-1963",
+  "date": "1963-08-05",
+  "year": 1963,
+  "title": "Partial Test Ban Treaty signed in Moscow",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "The USA, UK and USSR signed the Treaty Banning Nuclear Weapon Tests in the Atmosphere, in Outer Space and Under Water in Moscow on 5 August 1963. India was among early signatories. It was the first major nuclear arms control agreement.",
+  "facts": [
+   "Signed in Moscow on 5 August 1963 by the USSR, UK and USA (verified); signatories Rusk, Gromyko and Lord Home (from memory).",
+   "Entered into force on 10 October 1963.",
+   "Bans tests in the atmosphere, outer space and underwater; underground tests remain permitted.",
+   "India signed on 8 August 1963 and ratified in October 1963 (from memory).",
+   "France and China did not join; the CTBT (1996) later sought a comprehensive ban."
+  ],
+  "present": "The CTBT of 1996 has not entered into force and India has not signed it; the PTBT underlies debates on testing resumption and non-proliferation.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "Arms control and disarmament",
+    "India's nuclear policy"
+   ],
+   "psir": [
+    "Nuclear non-proliferation",
+    "Cold War arms control"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Evolution of non-proliferation of nuclear weapons in post-Cold War period",
+    "kind": "thematic",
+    "note": "Arms control regime"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "NPT's failure to achieve disarmament",
+    "kind": "thematic",
+    "note": "Treaty deficiencies"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Reasons behind India's refusal to sign NPT",
+    "kind": "thematic",
+    "note": "India's nuclear stance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "PTBT: 5 August 1963; in force 10 October 1963.",
+    "Bans atmospheric, outer-space and underwater nuclear tests.",
+    "India signed on 8 August 1963."
+   ],
+   "traps": [
+    "PTBT allows underground tests; the CTBT bans all tests.",
+    "PTBT is different from the NPT (1968) and from CTBT (1996)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cuban Missile Crisis (1962) as spur to arms control.",
+    "Environmental motive: radioactive fallout from atmospheric tests.",
+    "Loophole: underground tests continued."
+   ],
+   "way": [
+    "Support a verifiable, non-discriminatory test ban regime.",
+    "India should retain a voluntary moratorium while avoiding discriminatory treaties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Partial Test Ban Treaty of 1963 prohibits nuclear tests:",
+    "opts": [
+     "In the atmosphere, outer space and under water",
+     "Underground only",
+     "All environments including underground",
+     "Only in outer space"
+    ],
+    "ans": "A",
+    "exp": "Underground tests were not banned."
+   },
+   {
+    "q": "Which was NOT an original party to the PTBT?",
+    "opts": [
+     "USA",
+     "UK",
+     "USSR",
+     "China"
+    ],
+    "ans": "D",
+    "exp": "China and France did not sign."
+   }
+  ],
+  "angles": [
+   "Evaluate the PTBT as a milestone in nuclear arms control.",
+   "India's evolving position on test-ban treaties."
+  ],
+  "examples": [
+   "Pokhran-I (1974) was underground, consistent with PTBT.",
+   "CTBT Organization's monitoring system."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Partial Test Ban Treaty (US State Dept)",
+    "u": "https://2009-2017.state.gov/t/avc/trty/199116.htm"
+   },
+   {
+    "t": "List of parties to PTBT (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/List_of_parties_to_the_Partial_Nuclear_Test_Ban_Treaty"
+   }
+  ]
+ }
+]

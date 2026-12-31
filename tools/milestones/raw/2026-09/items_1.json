@@ -1,0 +1,1027 @@
+[
+ {
+  "id": "0901-lic-1956",
+  "date": "1956-09-01",
+  "year": 1956,
+  "title": "Life Insurance Corporation of India begins operations",
+  "cat": "Economy",
+  "age": 70,
+  "label": "Platinum Jubilee",
+  "bg": "LIC started on 1 September 1956 under the Life Insurance Corporation Act 1956, after an Ordinance in January 1956 nationalised life insurance. 245 insurers and provident societies were merged into one public monopoly, reflecting the Nehruvian commanding-heights model and the Second Plan's resource needs.",
+  "facts": [
+   "Life insurance was nationalised by ordinance on 19 January 1956 (LIC site); Parliament passed the LIC Act in June 1956 (19 June per LIC; some sources 18 June).",
+   "LIC began with initial capital of Rs 5 crore from the Government of India (from memory).",
+   "Life insurance monopoly ended after the IRDA Act 1999; private insurers entered from 2000 (from memory).",
+   "LIC IPO listed in May 2022, government selling about 3.5% (from memory).",
+   "General insurance was nationalised separately in 1972 (General Insurance Business (Nationalisation) Act 1972)."
+  ],
+  "present": "Insurance liberalisation continues: FDI cap raised from 26% (2015) to 49% (2021) and a 2025 amendment reportedly allows 100% (from memory, not rechecked). LIC remains the dominant life insurer and a major government securities investor.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS",
+    "ESSAY"
+   ],
+   "micro": [
+    "Public sector and nationalisation",
+    "Insurance sector reforms and FDI",
+    "Financial inclusion"
+   ],
+   "psir": [
+    "Indian economy: planning and public sector"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Earliest among nationalisation of insurance companies, SBI, Banking Regulation Act",
+    "kind": "direct",
+    "note": "Chronology of post-independence financial sector steps"
+   },
+   {
+    "y": 2010,
+    "paper": "PRELIMS",
+    "theme": "Bank nationalisation, RRBs, adoption of villages as inclusion steps",
+    "kind": "thematic",
+    "note": "Social banking and inclusion link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "LIC established 1 September 1956; headquarters Mumbai.",
+    "Insurance regulator is IRDAI (statutory under the IRDA Act 1999).",
+    "LIC Act 1956 nationalised life insurance only; general insurance was nationalised in 1972."
+   ],
+   "traps": [
+    "Nationalisation of 14 banks was 1969, not 1956; life insurance (1956) came before banks.",
+    "IRDAI is a statutory body, not constitutional."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Why nationalise: mobilise household savings for Plans, protect policyholders after insurer failures, reach rural areas.",
+    "Criticism: monopoly inefficiency, low penetration, use of LIC as a bailout investor in disinvestment.",
+    "Stakeholders: policyholders, agents, Government, private insurers, IRDAI."
+   ],
+   "way": [
+    "Deepen penetration with microinsurance and digital distribution while keeping prudential regulation strong.",
+    "Insulate LIC investment decisions from fiscal and disinvestment pressure."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Life Insurance Corporation of India was established in:",
+    "opts": [
+     "1947",
+     "1956",
+     "1969",
+     "1972"
+    ],
+    "ans": "B",
+    "exp": "LIC began operations on 1 September 1956 under the LIC Act 1956."
+   },
+   {
+    "q": "Which statute opened the Indian insurance sector to private players?",
+    "opts": [
+     "LIC Act 1956",
+     "General Insurance Business (Nationalisation) Act 1972",
+     "IRDA Act 1999",
+     "Insurance Act 1938"
+    ],
+    "ans": "C",
+    "exp": "The IRDA Act 1999 created the regulator and ended the public monopoly."
+   }
+  ],
+  "angles": [
+   "Evaluate the role of public sector financial institutions in India's development after seventy years.",
+   "Insurance penetration and FDI liberalisation: balancing growth and policyholder protection."
+  ],
+  "examples": [
+   "LIC IPO 2022 as one of India's largest public offers.",
+   "Insurance penetration in India remains low compared with the global average (Swiss Re / IRDAI annual reports)."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Insurance FDI limit",
+    "body": "26% (2015), 49% (2021); 100% under the 2025 insurance-law amendment is from memory and not rechecked.",
+    "src": "https://www.irdai.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "LIC history (official)",
+    "u": "https://licindia.in/history"
+   },
+   {
+    "t": "LIC history",
+    "u": "https://en.wikipedia.org/wiki/Life_Insurance_Corporation"
+   },
+   {
+    "t": "IRDAI",
+    "u": "https://www.irdai.gov.in"
+   }
+  ]
+ },
+ {
+  "id": "0901-home-rule-besant-1916",
+  "date": "1916-09-01",
+  "year": 1916,
+  "title": "Annie Besant launches the Home Rule League at Madras",
+  "cat": "History",
+  "age": 110,
+  "label": "110th anniversary",
+  "bg": "Annie Besant formed her All India Home Rule League in September 1916 at Madras, after Tilak's Indian Home Rule League at Belgaum (April 1916). Modelled on the Irish Home Rule movement, both used wartime discontent to demand self-government within the Empire.",
+  "facts": [
+   "Tilak's League: April 1916, Belgaum; operated in Maharashtra (excluding Bombay city), Karnataka, Central Provinces and Berar.",
+   "Besant's League: September 1916, Madras (Adyar); covered the rest of India with George Arundale as organising secretary.",
+   "Tilak's slogan: 'Swaraj is my birthright and I shall have it'.",
+   "Besant was interned in June 1917; the August 1917 Montagu declaration promised responsible government.",
+   "Besant became president of the Indian National Congress at the Calcutta session of December 1917."
+  ],
+  "present": "The league shows how a moderate-extremist reunion (Lucknow Pact 1916) and mass mobilisation set the stage for Gandhi. It remains a staple for the 'phases of nationalism' question.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Home Rule Movement",
+    "Lucknow Pact 1916",
+    "Montagu Declaration 1917"
+   ],
+   "psir": [
+    "Modern India: nationalist movement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PRELIMS",
+    "theme": "Swadeshi and Boycott first adopted during which agitation (Home Rule was an option)",
+    "kind": "thematic",
+    "note": "Distinguish Home Rule from earlier movements"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Two Home Rule Leagues: Tilak (April 1916) and Besant (September 1916).",
+    "Besant's newspapers: New India and Commonweal.",
+    "Lucknow Pact (December 1916) united Congress and Muslim League."
+   ],
+   "traps": [
+    "Home Rule movement was not a mass boycott or non-cooperation movement; it demanded dominion-style self-rule.",
+    "Besant presided at Calcutta 1917 not Lucknow 1916 (Ambika Charan Majumdar presided at Lucknow)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Nature: constitutional agitation with mass propaganda, bridging moderates and extremists.",
+    "Limits: confined to educated classes and Theosophist networks; Muslim League and non-Brahmins stayed wary.",
+    "Impact: pushed the Montagu Declaration and prepared ground for Gandhian mass politics."
+   ],
+   "way": [
+    "Present as a stage between Swadeshi and Non-Cooperation with clear chronology.",
+    "Link Irish parallels and wartime context in answers."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Indian Home Rule League of Tilak was launched at:",
+    "opts": [
+     "Madras",
+     "Belgaum",
+     "Poona",
+     "Calcutta"
+    ],
+    "ans": "B",
+    "exp": "Tilak's League was set up at Belgaum in April 1916; Besant's was at Madras."
+   },
+   {
+    "q": "Which declaration of 1917 followed the Home Rule agitation?",
+    "opts": [
+     "August Offer",
+     "Montagu Declaration",
+     "Communal Award",
+     "Cripps Offer"
+    ],
+    "ans": "B",
+    "exp": "The Montagu Declaration of 20 August 1917 promised progressive realisation of responsible government."
+   }
+  ],
+  "angles": [
+   "Home Rule Movement as a bridge between moderate and mass politics.",
+   "Role of foreign sympathisers (Besant) in India's freedom struggle."
+  ],
+  "examples": [
+   "Irish Home Rule movement as the model.",
+   "Lucknow Pact 1916 as joint Congress-League demands."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Home Rule Movement",
+    "u": "https://en.wikipedia.org/wiki/Home_Rule_movement"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0901-nam-belgrade-1961",
+  "date": "1961-09-01",
+  "year": 1961,
+  "title": "First Non-Aligned Movement summit at Belgrade (1-6 September)",
+  "cat": "IR",
+  "age": 65,
+  "label": "65th anniversary",
+  "bg": "Twenty-five states met in Belgrade from 1 to 6 September 1961, led by Tito, Nehru, Nasser, Nkrumah and Sukarno. Rooted in Bandung (1955), the summit institutionalised non-alignment as an alternative to Cold War blocs at the height of the Berlin crisis.",
+  "facts": [
+   "Preparatory meeting held in Cairo in June 1961.",
+   "Summit attended by 25 members and 3 observers.",
+   "Criteria adopted: independent policy, support for liberation movements, no membership of multilateral military alliances or bilateral pacts with great powers.",
+   "Panchsheel (1954) and the Bandung Conference (1955) were precursors.",
+   "The 19th summit was at Kampala, Uganda in January 2024 (verify chair status)."
+  ],
+  "present": "With multipolarity and India's 'multi-alignment' or 'strategic autonomy', NAM's relevance is debated again; India's Global South outreach (Voice of Global South summits) echoes its legacy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "ESSAY",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Non-Aligned Movement",
+    "India's foreign policy: strategic autonomy",
+    "Cold War"
+   ],
+   "psir": [
+    "IR: Non-alignment",
+    "India's foreign policy: determinants"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2017,
+    "paper": "ESSAY",
+    "theme": "Has NAM lost its relevance in a multipolar world?",
+    "kind": "direct",
+    "note": "Essay on NAM relevance"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Is NAM irrelevant after bipolarity ended?",
+    "kind": "direct",
+    "note": "Relevance debate"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR2",
+    "theme": "NAM as non-Western contribution to world politics",
+    "kind": "direct",
+    "note": "Significance"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "Note on the 17th NAM Summit in Venezuela",
+    "kind": "direct",
+    "note": "Summit facts"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Strengthening NAM for developing-country challenges",
+    "kind": "direct",
+    "note": "Way forward"
+   },
+   {
+    "y": 2023,
+    "paper": "PSIR2",
+    "theme": "NAM ethos and India's soft power",
+    "kind": "direct",
+    "note": "Soft power link"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "First NAM summit: Belgrade, 1961; founders Tito, Nehru, Nasser, Nkrumah, Sukarno.",
+    "NAM has no permanent secretariat or formal charter.",
+    "NAM summit chair rotates roughly every three years."
+   ],
+   "traps": [
+    "Bandung Conference (1955) was an Afro-Asian conference, not the first NAM summit.",
+    "Non-alignment is not neutrality or isolationism; it allows issue-based positions."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Origins: decolonisation, fear of bloc politics, development needs.",
+    "Criticism: Soviet tilt after 1971, internal divisions, little economic muscle.",
+    "Revival: Global South voice, UN reform, climate finance, G20 inclusion of African Union."
+   ],
+   "way": [
+    "Use NAM's principles within a multi-alignment framework.",
+    "Convert Global South outreach into concrete asks on debt and climate finance."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The first Non-Aligned Movement summit was held in:",
+    "opts": [
+     "Bandung 1955",
+     "Cairo 1964",
+     "Belgrade 1961",
+     "Havana 1979"
+    ],
+    "ans": "C",
+    "exp": "Belgrade hosted the first summit in 1961 with 25 members."
+   },
+   {
+    "q": "Which leader was NOT among the founding five of NAM?",
+    "opts": [
+     "Tito",
+     "Nasser",
+     "Sukarno",
+     "Zhou Enlai"
+    ],
+    "ans": "D",
+    "exp": "Founders were Tito, Nehru, Nasser, Nkrumah and Sukarno."
+   }
+  ],
+  "angles": [
+   "NAM versus strategic autonomy and multi-alignment.",
+   "Global South leadership in a fractured world order."
+  ],
+  "examples": [
+   "Voice of Global South Summit 2023 hosted by India.",
+   "African Union's G20 membership in 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Non-Aligned Movement",
+    "u": "https://en.wikipedia.org/wiki/Non-Aligned_Movement"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0902-interim-govt-1946",
+  "date": "1946-09-02",
+  "year": 1946,
+  "title": "Interim Government under Nehru sworn in",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "On 2 September 1946, an interim government of Indian leaders took office in Delhi with Jawaharlal Nehru as Vice-President of the Viceroy's Executive Council. It followed the Cabinet Mission Plan and Direct Action Day violence; the Muslim League joined only in October.",
+  "facts": [
+   "Direct Action Day (Muslim League) on 16 August 1946 triggered the Calcutta killings.",
+   "Interim Government had 12 members at the start; Viceroy was Lord Wavell.",
+   "Muslim League entered on 26 October 1946; Liaquat Ali Khan took Finance.",
+   "Constituent Assembly first met on 9 December 1946 in Delhi, boycotted by the League.",
+   "Members included Nehru, Patel, Rajendra Prasad, C. Rajagopalachari, Asaf Ali, Jagjivan Ram, Baldev Singh and John Mathai."
+  ],
+  "present": "The 80th year invites reading the transfer-of-power phase and the origins of Indian cabinet government, Constituent Assembly and federal design.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Cabinet Mission 1946",
+    "Interim Government",
+    "Constituent Assembly"
+   ],
+   "psir": [
+    "Modern India: transfer of power",
+    "Constitution making"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2021,
+    "paper": "PRELIMS",
+    "theme": "Asaf Ali, Sarat Bose etc. remembered as members of the Interim Government 1946",
+    "kind": "direct",
+    "note": "Membership facts"
+   },
+   {
+    "y": 2013,
+    "paper": "PRELIMS",
+    "theme": "Quit India launched in response to which proposals (Cripps; options included Cabinet Mission)",
+    "kind": "thematic",
+    "note": "Chronology of constitutional proposals"
+   },
+   {
+    "y": 2015,
+    "paper": "GS1",
+    "theme": "Constituent Assembly's task eased by experience of Government of India Act 1935",
+    "kind": "thematic",
+    "note": "Constitution-making background"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Objective Resolution of the Constituent Assembly",
+    "kind": "thematic",
+    "note": "Constitution-making"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Interim Government sworn in on 2 September 1946; Nehru as Vice-President of the Executive Council.",
+    "Constituent Assembly's first sitting: 9 December 1946.",
+    "Cabinet Mission members: Pethick-Lawrence, Stafford Cripps, A.V. Alexander."
+   ],
+   "traps": [
+    "Interim government was not an 'independent government'; the Viceroy retained powers.",
+    "Muslim League was not part of it on 2 September; it joined in October."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Political context: Cabinet Mission, grouping dispute, communal violence.",
+    "Administration: transition to cabinet government with Indian members holding portfolios.",
+    "Long-run: League's late entry and obstruction hardened Partition."
+   ],
+   "way": [
+    "Study the transfer-of-power sequence as a timeline question.",
+    "Link to constitutional continuity from the 1935 Act."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who was Vice-President of the Executive Council in the 1946 Interim Government?",
+    "opts": [
+     "Sardar Patel",
+     "Jawaharlal Nehru",
+     "Liaquat Ali Khan",
+     "C. Rajagopalachari"
+    ],
+    "ans": "B",
+    "exp": "Nehru headed the Interim Government as Vice-President of the Viceroy's Executive Council."
+   },
+   {
+    "q": "The Constituent Assembly of India first met on:",
+    "opts": [
+     "15 August 1946",
+     "2 September 1946",
+     "9 December 1946",
+     "26 January 1950"
+    ],
+    "ans": "C",
+    "exp": "First sitting was 9 December 1946."
+   }
+  ],
+  "angles": [
+   "Transfer of power: Cabinet Mission to Partition.",
+   "Continuities between the 1946 executive and independent India's cabinet system."
+  ],
+  "examples": [
+   "Liaquat Ali Khan's 'poor man's budget' of 1947.",
+   "Sarat Chandra Bose's membership."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Interim Government of India",
+    "u": "https://en.wikipedia.org/wiki/Interim_Government_of_India"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0906-land-boundary-protocol-2011",
+  "date": "2011-09-06",
+  "year": 2011,
+  "title": "India-Bangladesh Protocol to the 1974 Land Boundary Agreement signed at Dhaka",
+  "cat": "IR",
+  "age": 15,
+  "label": "15th anniversary",
+  "bg": "During Manmohan Singh's Dhaka visit (visit of 6-7 September 2011; Protocol signed 6 September per MEA), the two countries signed a Protocol to the 1974 Indira-Mujib Land Boundary Agreement to settle enclaves, adverse possessions and the undemarcated boundary. The Teesta water deal was shelved over West Bengal's objection.",
+  "facts": [
+   "Original Land Boundary Agreement: 1974 (Indira Gandhi-Mujibur Rahman).",
+   "The Protocol was signed on 6 September 2011 at Dhaka.",
+   "Constitution (100th Amendment) Act 2015 gave effect to the exchange of enclaves.",
+   "From 31 July 2015, 111 Indian enclaves went to Bangladesh and 51 Bangladeshi enclaves to India.",
+   "Ganga Water Treaty of 12 December 1996 has a 30-year term ending December 2026."
+  ],
+  "present": "The 1996 Ganga Water Treaty (30-year term) expired on 12 December 2026 without renewal or replacement, per media reports (Down To Earth, Swarajya); Bangladesh has sought talks and India points to the Joint Rivers Commission. Teesta remains unresolved. Water diplomacy is the live agenda after the August 2024 change of government in Dhaka.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Bangladesh relations",
+    "Boundary agreements",
+    "Water sharing: Ganga and Teesta"
+   ],
+   "psir": [
+    "India's foreign policy: neighbours"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2013,
+    "paper": "GS1",
+    "theme": "India's decisive role in the emergence of Bangladesh",
+    "kind": "thematic",
+    "note": "Historical background"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Hydropolitics in Indo-Bangladesh relations",
+    "kind": "thematic",
+    "note": "Teesta and Ganga"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR2",
+    "theme": "Steps for hydro-cooperation between India and Bangladesh",
+    "kind": "thematic",
+    "note": "Water diplomacy"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Ethnic conflict and migration along India-Myanmar and India-Bangladesh borders",
+    "kind": "thematic",
+    "note": "Border management"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Land Boundary Agreement 1974; Protocol 2011; implemented via the 100th Amendment 2015.",
+    "Teesta flows through Sikkim and West Bengal into Bangladesh.",
+    "Ganga Treaty 1996 sets dry-season sharing at Farakka."
+   ],
+   "traps": [
+    "The 100th Amendment concerned territory exchange, not the Teesta treaty.",
+    "Land Boundary Agreement is different from the maritime boundary award (PCA, 2014)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Border: enclave exchange removed statelessness for about 50,000 people.",
+    "Federal angle: states' consent in treaty-making on rivers (West Bengal and Teesta).",
+    "Strategic angle: China's offers on the Teesta project and Bangladesh's politics."
+   ],
+   "way": [
+    "Negotiate a renewed Ganga arrangement with science-based flow data and basin-wide approach.",
+    "Build state buy-in through the Inter-State Council before treaty signing."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The exchange of enclaves between India and Bangladesh was given effect by which amendment?",
+    "opts": [
+     "97th",
+     "99th",
+     "100th",
+     "101st"
+    ],
+    "ans": "C",
+    "exp": "Constitution (100th Amendment) Act 2015."
+   },
+   {
+    "q": "Which treaty with Bangladesh governs sharing of Ganga water at Farakka?",
+    "opts": [
+     "Indira-Mujib 1974",
+     "Ganga Water Treaty 1996",
+     "Teesta Agreement 2011",
+     "Joint Rivers Commission 1972"
+    ],
+    "ans": "B",
+    "exp": "Signed on 12 December 1996 for 30 years."
+   }
+  ],
+  "angles": [
+   "Federalism and foreign policy: the Teesta case.",
+   "India-Bangladesh relations after 2024: continuity and recalibration."
+  ],
+  "examples": [
+   "Teesta 2011 deal stalled by West Bengal.",
+   "Maritime boundary arbitration award 2014."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Ganga Treaty basics",
+    "body": "Signed 12 December 1996 for 30 years; 50:50 at flows up to 70,000 cusecs (from memory). Expired 12 December 2026 with no successor in place, per media reports; renewal needs mutual consent (Article XII).",
+    "src": "https://en.wikipedia.org/wiki/Ganges_Water_Treaty"
+   }
+  ],
+  "src": [
+   {
+    "t": "MEA LBA booklet",
+    "u": "https://mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"
+   },
+   {
+    "t": "Down To Earth on Ganga treaty",
+    "u": "https://www.downtoearth.org.in/rivers/india-bangladesh-ganga-treaty-experts-differ-on-terms-but-agree-talks-cannot-wait"
+   }
+  ]
+ },
+ {
+  "id": "0907-second-rtc-1931",
+  "date": "1931-09-07",
+  "year": 1931,
+  "title": "Second Round Table Conference opens in London with Gandhi as sole Congress delegate",
+  "cat": "History",
+  "age": 95,
+  "label": "95th anniversary",
+  "bg": "Following the Gandhi-Irwin Pact (March 1931), Gandhi attended the Second Round Table Conference in London from 7 September to 1 December 1931. It collapsed over communal representation, leading to the Communal Award of 1932 and resumption of Civil Disobedience.",
+  "facts": [
+   "Gandhi-Irwin Pact: 5 March 1931; Karachi Congress endorsed it.",
+   "Gandhi represented the Congress; Sarojini Naidu and Madan Mohan Malaviya also attended.",
+   "Conference ran 7 September to 1 December 1931; Gandhi stayed at Kingsley Hall in East London.",
+   "Ambedkar demanded separate electorates for the Depressed Classes, which Gandhi opposed.",
+   "Communal Award: 16 August 1932; Poona Pact: 24 September 1932."
+  ],
+  "present": "The Poona Pact and separate-electorate debate continue to inform reservation and representation questions, including SC/ST political reservation.",
+  "link": {
+   "papers": [
+    "GS1",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Round Table Conferences",
+    "Civil Disobedience Movement",
+    "Communal Award and Poona Pact"
+   ],
+   "psir": [
+    "Modern India: nationalist movement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PRELIMS",
+    "theme": "Gandhi event: attending Second Round Table Conference in London",
+    "kind": "direct",
+    "note": "Event identification"
+   },
+   {
+    "y": 2017,
+    "paper": "PRELIMS",
+    "theme": "Chronology including Second Round Table Conference",
+    "kind": "direct",
+    "note": "Sequence of events"
+   },
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Ambedkar demand at First RTC; Poona Pact provisions",
+    "kind": "thematic",
+    "note": "Depressed class representation"
+   },
+   {
+    "y": 2012,
+    "paper": "PRELIMS",
+    "theme": "Gandhi's fast in 1932 over Communal Award",
+    "kind": "thematic",
+    "note": "Consequences of RTC failure"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Congress participated only in the Second RTC (1931).",
+    "Gandhi-Irwin Pact (Delhi Pact) was signed in March 1931.",
+    "Third RTC: November-December 1932, Congress absent."
+   ],
+   "traps": [
+    "First RTC (1930) was boycotted by the Congress.",
+    "Poona Pact is distinct from the Communal Award; the Pact replaced separate electorates by reserved seats."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Deadlock: minorities' safeguards, Muslim League and Depressed Classes demands.",
+    "Gandhi's claim to represent all India versus other delegates.",
+    "Result: Communal Award and Poona Pact reshaped electoral politics."
+   ],
+   "way": [
+    "Use as a case of negotiation under unequal power.",
+    "Link to Constituent Assembly's later reservation design."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Who represented the Indian National Congress at the Second Round Table Conference?",
+    "opts": [
+     "Nehru",
+     "Gandhi",
+     "Patel",
+     "Rajendra Prasad"
+    ],
+    "ans": "B",
+    "exp": "Gandhi was the sole Congress representative."
+   },
+   {
+    "q": "The Poona Pact of 1932 was signed between:",
+    "opts": [
+     "Gandhi and Irwin",
+     "Gandhi and Ambedkar (and others)",
+     "Ambedkar and MacDonald",
+     "Nehru and Jinnah"
+    ],
+    "ans": "B",
+    "exp": "It ended Gandhi's fast and replaced separate electorates with reserved seats."
+   }
+  ],
+  "angles": [
+   "Why the Second RTC failed and its impact on the Dalit question."
+  ],
+  "examples": [
+   "Communal Award 1932.",
+   "Ambedkar's 'Dalit' political representation."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Round Table Conferences",
+    "u": "https://en.wikipedia.org/wiki/Round_Table_Conferences_(India)"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0908-san-francisco-treaty-1951",
+  "date": "1951-09-08",
+  "year": 1951,
+  "title": "Treaty of San Francisco with Japan; US-Japan Security Treaty",
+  "cat": "IR",
+  "age": 75,
+  "label": "75th anniversary",
+  "bg": "On 8 September 1951, 48 states signed the Treaty of Peace with Japan at San Francisco; Japan regained sovereignty on 28 April 1952. India declined to attend, objecting to continued US bases and the status of Okinawa, and signed a separate peace treaty with Japan in June 1952.",
+  "facts": [
+   "Treaty signed 8 September 1951; in force 28 April 1952.",
+   "US-Japan Security Treaty signed the same day; revised in 1960.",
+   "ANZUS Treaty was signed on 1 September 1951.",
+   "The USSR, Poland and Czechoslovakia attended but did not sign; India and Burma boycotted.",
+   "India-Japan peace treaty signed 9 June 1952 in Tokyo."
+  ],
+  "present": "The 75th year coincides with deepening India-Japan ties (Special Strategic and Global Partnership) and the Quad. San Francisco's unresolved territorial clauses still shape disputes over Kurils, Senkaku and Takeshima.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "India-Japan relations",
+    "Cold War alliances",
+    "Post-war settlement"
+   ],
+   "psir": [
+    "IR: Cold War",
+    "India's foreign policy: Japan"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS2",
+    "theme": "India-Japan global strategic partnership",
+    "kind": "thematic",
+    "note": "Bilateral links"
+   },
+   {
+    "y": 2013,
+    "paper": "GS2",
+    "theme": "India-Japan economic ties and constraints",
+    "kind": "thematic",
+    "note": "Economic relations"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Growing significance of Quad",
+    "kind": "thematic",
+    "note": "Japan as a Quad partner"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Treaty of San Francisco: 1951; Japan's sovereignty restored 1952.",
+    "US-Japan Security Treaty first signed 1951; revised 1960.",
+    "India signed a separate peace treaty with Japan in 1952."
+   ],
+   "traps": [
+    "ANZUS is the Australia, New Zealand, US pact, not the US-Japan treaty.",
+    "India did not sign San Francisco; do not confuse with the later Tokyo treaty of 1952."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Cold War: converting Japan into a US ally.",
+    "Non-aligned India's objection: sovereignty and bases.",
+    "Legacy: territorial disputes and the security architecture in East Asia."
+   ],
+   "way": [
+    "Anchor India-Japan ties in Indo-Pacific infrastructure and technology cooperation."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India refused to attend the 1951 San Francisco conference mainly because:",
+    "opts": [
+     "It supported the USSR bloc",
+     "It objected to US bases and limits on Japan's sovereignty",
+     "It was not invited",
+     "It wanted war reparations"
+    ],
+    "ans": "B",
+    "exp": "India objected to the continued US military presence and terms on Japan's sovereignty."
+   },
+   {
+    "q": "The ANZUS Treaty was signed in:",
+    "opts": [
+     "1949",
+     "1951",
+     "1954",
+     "1960"
+    ],
+    "ans": "B",
+    "exp": "Signed 1 September 1951."
+   }
+  ],
+  "angles": [
+   "India's non-alignment and the San Francisco boycott."
+  ],
+  "examples": [
+   "India-Japan Special Strategic and Global Partnership (2014)."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Treaty of San Francisco",
+    "u": "https://en.wikipedia.org/wiki/Treaty_of_San_Francisco"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0908-gst-amendment-2016",
+  "date": "2016-09-08",
+  "year": 2016,
+  "title": "Constitution (101st Amendment) Act 2016 receives Presidential assent; GST Council first meets",
+  "cat": "Polity",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "The 101st Amendment received assent on 8 September 2016 (GST Council site) and was brought into force by notification on 16 September 2016. It inserted Article 246A and Article 279A (GST Council). The Council met first on 22-23 September 2016; GST rolled out on 1 July 2017.",
+  "facts": [
+   "Article 246A gives Parliament and states concurrent power to tax goods and services; Article 279A creates the GST Council.",
+   "Council: Union Finance Minister chairs; Centre has one-third of votes, states two-thirds; decisions need three-fourths.",
+   "GST launched 1 July 2017 with CGST, SGST, IGST, UTGST and Compensation Act.",
+   "GST Council (meeting numbered 56th, from memory) approved on 3 September 2025 a move to two main slabs (5% and 18%) plus a 40% rate for sin/luxury goods.",
+   "Rate rationalisation took effect on 22 September 2025, replacing the 12% and 28% rates (Wikipedia GST page)."
+  ],
+  "present": "A decade after assent, debates continue on GST 2.0 revenue effects, petroleum and alcohol outside GST, and state fiscal autonomy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "GST and cooperative federalism",
+    "Fiscal federalism",
+    "Indirect taxes"
+   ],
+   "psir": [
+    "Indian federalism: fiscal"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "GS2",
+    "theme": "Significance of 101st Amendment and accommodative federalism",
+    "kind": "direct",
+    "note": "Same Amendment"
+   },
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Rationale for GST and reasons for delay",
+    "kind": "direct",
+    "note": "GST design"
+   },
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Taxes subsumed under GST and revenue effects",
+    "kind": "direct",
+    "note": "Subsumed taxes"
+   },
+   {
+    "y": 2020,
+    "paper": "GS3",
+    "theme": "GST Compensation to States Act and COVID effect",
+    "kind": "direct",
+    "note": "Federal tensions"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "GST and NEET as challenges to federalism",
+    "kind": "direct",
+    "note": "Federalism critique"
+   },
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "Items exempt under GST",
+    "kind": "direct",
+    "note": "Exemptions"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "101st Amendment: Article 246A, 269A, 279A; Article 268A omitted.",
+    "GST Council has a Union Minister of State for Finance as a member and states' ministers.",
+    "Five items (petroleum crude, HSD, petrol, natural gas, ATF) were kept out initially; alcohol for human consumption is outside GST."
+   ],
+   "traps": [
+    "GST Council is a constitutional body but recommendations are not strictly binding (Mohit Minerals v UoI, 2022).",
+    "IGST on inter-state supplies is collected by the Centre and apportioned."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism: shared sovereignty over taxation; veto balance 1/3 versus 2/3.",
+    "Revenue: compensation to states ended after June 2022; rate cuts of 2025.",
+    "Compliance and MSME burden; litigation on retrospective issues."
+   ],
+   "way": [
+    "Bring petroleum and electricity into GST gradually through consensus.",
+    "Strengthen the GST Appellate Tribunal and dispute resolution."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Article created the GST Council?",
+    "opts": [
+     "246A",
+     "269A",
+     "279A",
+     "368"
+    ],
+    "ans": "C",
+    "exp": "Article 279A inserted by the 101st Amendment."
+   },
+   {
+    "q": "In the GST Council, the Centre's vote weight is:",
+    "opts": [
+     "One-half",
+     "One-third",
+     "Two-thirds",
+     "One-fourth"
+    ],
+    "ans": "B",
+    "exp": "Centre one-third, states together two-thirds; decisions need three-fourths of weighted votes."
+   }
+  ],
+  "angles": [
+   "GST as a test of cooperative federalism after ten years."
+  ],
+  "examples": [
+   "GST Council recommendations not binding: Mohit Minerals (2022).",
+   "Compensation cess period ended."
+  ],
+  "data": [
+   {
+    "type": "scheme",
+    "title": "GST 2.0 rate rationalisation",
+    "body": "GST Council decision of 3 September 2025; two main slabs effective 22 September 2025. Meeting number is from memory.",
+    "src": "https://www.gst.gov.in"
+   }
+  ],
+  "src": [
+   {
+    "t": "GST Saga (GST Council)",
+    "u": "https://gstcouncil.gov.in/sites/default/files/2024-02/the-gst-saga.pdf"
+   },
+   {
+    "t": "GST Council",
+    "u": "https://gstcouncil.gov.in"
+   },
+   {
+    "t": "101st Amendment",
+    "u": "https://en.wikipedia.org/wiki/One_hundred_and_first_Amendment_of_the_Constitution_of_India"
+   }
+  ]
+ }
+]

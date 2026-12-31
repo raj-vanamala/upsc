@@ -23,7 +23,7 @@ const { Question, PrelimsQuestion } = require("./models");
     const data = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
     const ops = data.map(q => ({ updateOne: { filter: { qid: q.qid }, upsert: true, update: {
       $set: { subject: q.subject, unit: q.unit, exam: q.exam, examTag: q.examTag, year: q.year, n: q.n, stem: q.stem, options: q.options,
-              answer: q.answer, explanation: q.explanation, pattern: q.pattern, analysis: q.analysis || null, needsReview: q.needsReview, theme: q.theme } } } }));
+              answer: q.answer, explanation: q.explanation, pattern: q.pattern, analysis: q.analysis || null, needsReview: q.needsReview, dropped: !!q.dropped, theme: q.theme } } } }));
     const r = await PrelimsQuestion.bulkWrite(ops); pAdded += r.upsertedCount; pRefreshed += r.modifiedCount;
     const keep = data.map(q => q.qid), prefix = data[0] && data[0].qid.split("-")[0];
     if (prefix) await PrelimsQuestion.deleteMany({ qid: { $regex: "^" + prefix + "-", $nin: keep } });   // drop questions removed from this file

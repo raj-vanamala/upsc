@@ -1,0 +1,874 @@
+[
+ {
+  "id": "0110-sre1-2007",
+  "date": "2007-01-10",
+  "year": 2007,
+  "title": "ISRO's SRE-1 launched on PSLV-C7; recovered 22 January",
+  "cat": "S&T",
+  "age": 20,
+  "label": "20th anniversary (Space)",
+  "bg": "ISRO's Space Capsule Recovery Experiment-1 was launched by PSLV-C7 on 10 January 2007 with Cartosat-2, orbited, and splashed down in the Bay of Bengal on 22 January 2007, demonstrating re-entry and recovery technology needed for human spaceflight.",
+  "facts": [
+   "PSLV-C7 launched SRE-1, Cartosat-2, LAPAN-Tubsat and Pehuensat-1 on 10 January 2007 from Sriharikota.",
+   "On 19 January ISTRAC lowered the orbit (perigee about 485 km); on 22 January the capsule de-boosted at about 09:00-09:10 IST and splashed down in the Bay of Bengal at about 09:46 IST.",
+   "Recovered by the Indian Navy and Coast Guard after about two hours afloat; about 12 days in orbit (ISRO's page says 10).",
+   "Tested ablative thermal protection and navigation during re-entry.",
+   "Precursor to Gaganyaan; Gaganyaan crew module recovery uses similar splashdown logic."
+  ],
+  "present": "Gaganyaan uncrewed missions and the planned crewed flight revive interest in re-entry and recovery heritage.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Space technology; ISRO programmes; Gaganyaan"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2018,
+    "paper": "PRELIMS",
+    "theme": "PSLV versus GSLV statements",
+    "kind": "thematic",
+    "note": "ISRO launch vehicles"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "SRE-1 launched 10 January 2007 on PSLV-C7.",
+    "Splashdown 22 January 2007 in the Bay of Bengal.",
+    "Technology demonstrator for re-entry, relevant to crewed missions."
+   ],
+   "traps": [
+    "SRE-1 is a re-entry capsule, not a satellite for communication.",
+    "Gaganyaan is not the same as SRE-1; crew module is much larger."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Technology maturation: step-by-step demonstrators.",
+    "Dual-use implications and indigenisation.",
+    "Private participation under IN-SPACe."
+   ],
+   "way": [
+    "Sustain steady budgeting for Gaganyaan milestones.",
+    "Build safety culture and recovery logistics."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "SRE-1 was launched on:",
+    "opts": [
+     "PSLV-C7",
+     "GSLV-D5",
+     "PSLV-C37",
+     "LVM3"
+    ],
+    "ans": "A",
+    "exp": "PSLV-C7 on 10 January 2007."
+   },
+   {
+    "q": "SRE-1 splashed down in:",
+    "opts": [
+     "Arabian Sea",
+     "Bay of Bengal",
+     "Indian Ocean far south",
+     "Andaman Sea"
+    ],
+    "ans": "B",
+    "exp": "Bay of Bengal off Sriharikota."
+   }
+  ],
+  "angles": [
+   "How does India's space programme move from demonstration to human spaceflight? Discuss."
+  ],
+  "examples": [
+   "Gaganyaan crew module.",
+   "Chandrayaan-3 soft landing 2023."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "ISRO: SRE-1",
+    "u": "https://www.isro.gov.in/SRE_1.html"
+   },
+   {
+    "t": "Spaceflight Now: SRE-1 splashdown",
+    "u": "https://www.spaceflightnow.com/news/n0701/22capsule/"
+   },
+   {
+    "t": "Wikipedia: Space Capsule Recovery Experiment",
+    "u": "https://en.wikipedia.org/wiki/Space_Capsule_Recovery_Experiment"
+   }
+  ]
+ },
+ {
+  "id": "0112-musharraf-speech-2002",
+  "date": "2002-01-12",
+  "year": 2002,
+  "title": "Musharraf's speech bans Pakistan-based terror outfits",
+  "cat": "IR",
+  "age": 25,
+  "label": "25th anniversary (Silver)",
+  "bg": "After the 13 December 2001 Parliament attack and the Operation Parakram standoff, Pakistan's President Pervez Musharraf in an address on 12 January 2002 banned Jaish-e-Mohammed and Lashkar-e-Taiba and pledged not to allow Pakistani soil to be used for terrorism.",
+  "facts": [
+   "Speech on 12 January 2002 banned five groups: Jaish-e-Mohammed, Lashkar-e-Taiba, Sipah-e-Sahaba, TNSM and Tehrik-e-Jafria (list per Dawn report; Sunni Tehrik only watch-listed).",
+   "Followed the 13 December 2001 attack on Parliament; India mobilised troops from about 20 December 2001 (Operation Parakram).",
+   "Musharraf promised no use of Pakistani territory for terror against anyone.",
+   "LeT re-emerged under new names; FATF later grey-listed Pakistan 2018-22. (from memory)",
+   "Backdrop: post 9/11 US pressure. (from memory)"
+  ],
+  "present": "Cross-border terrorism and Operation Sindoor (May 2025) keep India-Pakistan counter-terror diplomacy central.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "India-Pakistan; terrorism and internal security"
+   ],
+   "psir": [
+    "India's foreign policy: Pakistan"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Cross-border terrorism and Pakistan's interference in member states",
+    "kind": "thematic",
+    "note": "SAARC and terror"
+   },
+   {
+    "y": 2020,
+    "paper": "PSIR2",
+    "theme": "Cross-border terrorism impeding peace in South Asia",
+    "kind": "thematic",
+    "note": "Security"
+   },
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "India-Pakistan mistrust and soft power",
+    "kind": "thematic",
+    "note": "Bilateral ties"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Speech delivered 12 January 2002.",
+    "Operation Parakram began after 13 December 2001 attack.",
+    "JeM and LeT were banned in Pakistan then."
+   ],
+   "traps": [
+    "The 2001 attack was on Parliament, not Mumbai (2008).",
+    "Ban did not end the groups; successor fronts emerged."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Coercive diplomacy and nuclear overhang.",
+    "Role of US and FATF in compelling action.",
+    "Credibility gap of Pakistan's commitments."
+   ],
+   "way": [
+    "Calibrated deterrence plus international legal and financial pressure.",
+    "Keep diplomatic space for dialogue."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Operation Parakram followed the attack on:",
+    "opts": [
+     "Mumbai 2008",
+     "Parliament 2001",
+     "Pathankot 2016",
+     "Pulwama 2019"
+    ],
+    "ans": "B",
+    "exp": "13 December 2001."
+   },
+   {
+    "q": "Musharraf's January 2002 address banned:",
+    "opts": [
+     "TTP and Al Qaeda only",
+     "JeM and LeT",
+     "Hizbul only",
+     "Taliban"
+    ],
+    "ans": "B",
+    "exp": "JeM and LeT among others."
+   }
+  ],
+  "angles": [
+   "Examine coercive diplomacy as an instrument against state-sponsored terror."
+  ],
+  "examples": [
+   "FATF grey list 2018-22.",
+   "Operation Sindoor 2025."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: 2001-02 India-Pakistan standoff",
+    "u": "https://en.wikipedia.org/wiki/2001%E2%80%932002_India%E2%80%93Pakistan_standoff"
+   },
+   {
+    "t": "Dawn: Musharraf speech ban report",
+    "u": "https://www.dawn.com/news/14777"
+   }
+  ]
+ },
+ {
+  "id": "0117-hebron-1997",
+  "date": "1997-01-17",
+  "year": 1997,
+  "title": "Hebron Protocol signed by Israel and the PLO",
+  "cat": "IR",
+  "age": 30,
+  "label": "30th anniversary",
+  "bg": "On 17 January 1997 negotiators of Israel and the PLO signed the Protocol Concerning the Redeployment in Hebron (leaders Netanyahu and Arafat had agreed on 15 January with US mediation), implementing Oslo II (1995); about 80 per cent of the city (H1) passed to Palestinian control, H2 stayed under Israel.",
+  "facts": [
+   "Protocol signed 17 January 1997 by Dan Shomron (Israel) and Saeb Erekat (PLO); Netanyahu-Arafat agreement and cabinet approvals came 15 January.",
+   "US Secretary of State Warren Christopher supervised; Dennis Ross drafted the Note for the Record.",
+   "Divided Hebron into H1 (about 80 per cent, Palestinian) and H2 (Israeli control).",
+   "Part of Oslo II (1995) implementation; third Israeli partial redeployment after Gaza-Jericho.",
+   "Hebron has the Cave of the Patriarchs/Ibrahimi Mosque (from memory); peace process stalled after 2000 (from memory)."
+  ],
+  "present": "Gaza war aftermath and India's Palestine policy show continuity (two-state support) with strategic ties to Israel.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "West Asia; Israel-Palestine conflict"
+   ],
+   "psir": [
+    "India's foreign policy: West Asia"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Continuity and change in India's Palestine policy",
+    "kind": "thematic",
+    "note": "Palestine"
+   },
+   {
+    "y": 2019,
+    "paper": "PSIR2",
+    "theme": "India-Israel closeness and Palestine",
+    "kind": "thematic",
+    "note": "Palestine cause"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "Indo-Israel relations and Palestinian statehood",
+    "kind": "thematic",
+    "note": "Palestine"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Hebron Protocol: signed 17 January 1997 (agreement reached 15 January).",
+    "Oslo II Interim Agreement: 28 September 1995.",
+    "H1 under PA and H2 under Israeli control."
+   ],
+   "traps": [
+    "Oslo I (1993) is not Oslo II (1995).",
+    "Hebron lies in the West Bank, not Gaza."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Gradualism of peace processes.",
+    "Settlements and security arrangements.",
+    "India's balancing."
+   ],
+   "way": [
+    "India supports two-state solution and humanitarian aid.",
+    "Use diplomacy via UN and Quad-type plurilaterals."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Hebron Protocol was signed in:",
+    "opts": [
+     "1993",
+     "1995",
+     "1997",
+     "2000"
+    ],
+    "ans": "C",
+    "exp": "Signed 17 January 1997."
+   },
+   {
+    "q": "Oslo II Interim Agreement dates to:",
+    "opts": [
+     "1993",
+     "1995",
+     "1998",
+     "2002"
+    ],
+    "ans": "B",
+    "exp": "1995."
+   }
+  ],
+  "angles": [
+   "Why did the Oslo process fail? Discuss India's stance."
+  ],
+  "examples": [
+   "India recognised Palestine in 1988.",
+   "Camp David 2000."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Hebron Protocol",
+    "u": "https://en.wikipedia.org/wiki/Hebron_Protocol"
+   },
+   {
+    "t": "Jewish Virtual Library / Yale Avalon: Hebron Protocol",
+    "u": "https://avalon.law.yale.edu/20th_century/hebron.asp"
+   }
+  ]
+ },
+ {
+  "id": "0116-chapultepec-1992",
+  "date": "1992-01-16",
+  "year": 1992,
+  "title": "Chapultepec Peace Accords end El Salvador's civil war",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "Signed in Mexico City on 16 January 1992 between the Salvadoran government and the FMLN, the UN-brokered accords ended a 12-year civil war (1980-92) that killed an estimated 75,000, and set up ONUSAL monitoring.",
+  "facts": [
+   "Signed 16 January 1992 at Chapultepec Castle, Mexico City.",
+   "Civil war began October 1979 and lasted about twelve years; an estimated 70,000-80,000 deaths.",
+   "UN Observer Mission ONUSAL supervised compliance; ceasefire took effect 1 February 1992.",
+   "FMLN (formed 1980) became a legal political party for the 1994 elections; Truth Commission and army reforms followed.",
+   "Part of UN post-Cold War peacebuilding, along with Cambodia and Namibia. (from memory)"
+  ],
+  "present": "UN peacebuilding debates, reform and India's contribution to peacekeeping make the model instructive.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "UN peacekeeping; peacebuilding"
+   ],
+   "psir": [
+    "IR: UN peacekeeping"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "PSIR2",
+    "theme": "Latin America's regional sovereignty and economic integration",
+    "kind": "thematic",
+    "note": "Latin American politics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Chapultepec Accords: 16 January 1992.",
+    "UN mediation led by Secretary-General Pérez de Cuéllar.",
+    "ONUSAL mission 1991-95."
+   ],
+   "traps": [
+    "FMLN was a guerrilla coalition, not government forces.",
+    "Accords were signed in Mexico, not El Salvador."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Negotiated settlement lessons.",
+    "Transitional justice and amnesty controversy.",
+    "UN role post-Cold War."
+   ],
+   "way": [
+    "Pair peace deals with development and justice.",
+    "Strengthen regional guarantors."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Chapultepec Accords ended civil war in:",
+    "opts": [
+     "Guatemala",
+     "El Salvador",
+     "Nicaragua",
+     "Colombia"
+    ],
+    "ans": "B",
+    "exp": "El Salvador."
+   },
+   {
+    "q": "The UN mission there was:",
+    "opts": [
+     "UNTAC",
+     "ONUSAL",
+     "UNPROFOR",
+     "UNAMIC"
+    ],
+    "ans": "B",
+    "exp": "ONUSAL."
+   }
+  ],
+  "angles": [
+   "How successful is UN peacebuilding in ending civil wars?"
+  ],
+  "examples": [
+   "Cambodia UNTAC 1992-93.",
+   "Colombia 2016 accord."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Chapultepec Peace Accords",
+    "u": "https://en.wikipedia.org/wiki/Chapultepec_Peace_Accords"
+   }
+  ]
+ },
+ {
+  "id": "0118-janata-elections-1977",
+  "date": "1977-01-18",
+  "year": 1977,
+  "title": "Indira Gandhi announces Lok Sabha elections during the Emergency",
+  "cat": "Polity",
+  "age": 50,
+  "label": "50th anniversary (Golden)",
+  "bg": "On 18 January 1977 PM Indira Gandhi announced March elections, the Lok Sabha was dissolved and political prisoners began to be released. The Janata Party was formed on 23 January 1977 and won in March; the Emergency was formally revoked on 21 March 1977.",
+  "facts": [
+   "Emergency was proclaimed 25 June 1975 under Article 352 (internal disturbance).",
+   "Election announced 18 January 1977; Janata Party formally formed 23 January 1977 (Morarji Desai chair; some sources date the merger launch to 18 Jan).",
+   "Polls 16-20 March 1977; Emergency revoked 21 March 1977; Congress lost; Morarji Desai became PM (from memory for the PM).",
+   "42nd Amendment (1976) curtailed judiciary; 44th Amendment (1978) restored safeguards and replaced 'internal disturbance' by 'armed rebellion' (from memory).",
+   "Shah Commission probed Emergency excesses; its third and final report is dated 1978."
+  ],
+  "present": "Constitutional safeguards on emergency and executive overreach remain a staple for debates on democratic backsliding.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "ESSAY",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Emergency provisions; 42nd and 44th Amendments; coalition politics"
+   ],
+   "psir": [
+    "Indian Govt: Emergency; party system"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2009,
+    "paper": "PRELIMS",
+    "theme": "Five Year Plan during which Emergency and Janata victory occurred",
+    "kind": "direct",
+    "note": "Emergency-era timeline"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR1",
+    "theme": "Purpose of 42nd Constitutional Amendment",
+    "kind": "thematic",
+    "note": "Emergency legacy"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Emergency declared 25 June 1975; elections announced 18 January 1977; revoked 21 March 1977.",
+    "Janata Party formed 23 January 1977.",
+    "44th Amendment replaced 'internal disturbance' with 'armed rebellion'."
+   ],
+   "traps": [
+    "Emergency was under Art 352, not Art 356.",
+    "44th Amendment (1978) rolled back parts of 42nd (1976)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Executive overreach and judicial capture (ADM Jabalpur).",
+    "Opposition coalition formation.",
+    "Citizen vigilance and institutions."
+   ],
+   "way": [
+    "Build institutional checks on emergency powers.",
+    "Preserve independent judiciary and press."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Janata Party was formed in:",
+    "opts": [
+     "1975",
+     "1977",
+     "1980",
+     "1989"
+    ],
+    "ans": "B",
+    "exp": "23 January 1977."
+   },
+   {
+    "q": "Which amendment replaced 'internal disturbance' with 'armed rebellion'?",
+    "opts": [
+     "42nd",
+     "44th",
+     "52nd",
+     "73rd"
+    ],
+    "ans": "B",
+    "exp": "44th Amendment 1978."
+   }
+  ],
+  "angles": [
+   "How did the 1977 verdict reshape Indian democracy?"
+  ],
+  "examples": [
+   "ADM Jabalpur (1976).",
+   "Shah Commission."
+  ],
+  "data": [
+   {
+    "type": "committee",
+    "title": "Shah Commission",
+    "body": "Set up 1977 under Justice J.C. Shah to probe Emergency excesses; submitted three reports 1978; recommended action against officials.",
+    "src": "https://en.wikipedia.org/wiki/Shah_Commission"
+   }
+  ],
+  "src": [
+   {
+    "t": "Wikipedia: The Emergency (India)",
+    "u": "https://en.wikipedia.org/wiki/The_Emergency_(India)"
+   }
+  ]
+ },
+ {
+  "id": "0121-ne-reorganisation-1972",
+  "date": "1972-01-21",
+  "year": 1972,
+  "title": "North-Eastern Areas (Reorganisation): Meghalaya, Manipur, Tripura statehood",
+  "cat": "Polity",
+  "age": 55,
+  "label": "55th anniversary",
+  "bg": "On 21 January 1972 Manipur and Tripura became full states and Meghalaya a full state (autonomous earlier within Assam), while Mizoram and Arunachal Pradesh (NEFA) became Union Territories, under the North-Eastern Areas (Reorganisation) Act 1971.",
+  "facts": [
+   "Act enacted 30 December 1971; effective 21 January 1972 (North-Eastern Areas (Reorganisation) Act 1971): Manipur and Tripura upgraded to states.",
+   "Meghalaya had been an autonomous state within Assam from 1970.",
+   "Mizoram and Arunachal were made UTs; both became states in 1987.",
+   "North Eastern Council was set up by the NEC Act 1971. (from memory)",
+   "Nagaland became a state in 1963; Sikkim joined as 22nd state in 1975. (from memory)"
+  ],
+  "present": "Peace accords (Bodoland 2020, Karbi 2021, Tripura 2024) and statehood-like autonomy demands keep NE reorganisation relevant.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS3",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Linguistic and ethnic state reorganisation; NE insurgency"
+   ],
+   "psir": [
+    "Indian Govt: federalism"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Peace accords in North-East",
+    "kind": "thematic",
+    "note": "Insurgency"
+   },
+   {
+    "y": 2018,
+    "paper": "PSIR1",
+    "theme": "Ethnic conflicts in North-East India",
+    "kind": "thematic",
+    "note": "Ethnic politics"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Reorganisation effective 21 January 1972.",
+    "Mizoram and Arunachal gained statehood in 1987.",
+    "NEC created 1971."
+   ],
+   "traps": [
+    "Meghalaya was carved out of Assam, not Nagaland.",
+    "UT status for Mizoram preceded statehood (1987)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ethnic homeland politics and federal bargains.",
+    "Insurgency and development.",
+    "Sixth Schedule autonomy."
+   ],
+   "way": [
+    "Strengthen autonomous councils and Act East infrastructure.",
+    "Complete peace accords."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Meghalaya became a full state in:",
+    "opts": [
+     "1963",
+     "1972",
+     "1987",
+     "1975"
+    ],
+    "ans": "B",
+    "exp": "21 January 1972."
+   },
+   {
+    "q": "Arunachal Pradesh attained statehood in:",
+    "opts": [
+     "1972",
+     "1975",
+     "1987",
+     "1990"
+    ],
+    "ans": "C",
+    "exp": "1987."
+   }
+  ],
+  "angles": [
+   "Examine how state reorganisation addressed NE ethnic aspirations."
+  ],
+  "examples": [
+   "Bodoland accord 2020.",
+   "Sixth Schedule councils."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: North-Eastern Areas (Reorganisation) Act, 1971",
+    "u": "https://en.wikipedia.org/wiki/North-Eastern_Areas_(Reorganisation)_Act,_1971"
+   }
+  ]
+ },
+ {
+  "id": "0121-jallikattu-2017",
+  "date": "2017-01-21",
+  "year": 2017,
+  "title": "Jallikattu protests and Tamil Nadu ordinance",
+  "cat": "Society",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "Following the Supreme Court's 2014 ban (A. Nagaraja), mass youth protests at Marina Beach in January 2017 forced the Tamil Nadu government to issue an ordinance on 21 January; an amendment to the Prevention of Cruelty to Animals Act received assent in late January 2017. A Constitution Bench upheld the law in May 2023.",
+  "facts": [
+   "Supreme Court banned Jallikattu in 2014 (Animal Welfare Board of India v. A. Nagaraja).",
+   "Marina Beach protests peaked 17-23 January 2017.",
+   "Protests began at Marina Beach on 8 January 2017 and swelled to the peak mid to late January (peak dates from memory).",
+   "Ordinance issued 21 January 2017; the Prevention of Cruelty to Animals (Tamil Nadu Amendment) Act passed 23 January 2017.",
+   "Supreme Court Constitution Bench upheld the amendment on 18 May 2023."
+  ],
+  "present": "Cultural rights versus animal welfare and legislative override of judicial rulings remain live.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Animal rights, cultural rights and judicial review"
+   ],
+   "psir": [
+    "Indian Govt: judiciary and legislature"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Prevention of cruelty to animals is entry 17 of the Concurrent List.",
+    "2014 judgment by Justice K.S. Radhakrishnan.",
+    "Marina protests January 2017."
+   ],
+   "traps": [
+    "Ordinance route is under Art 213 (state governor).",
+    "Animals are protected under Article 51A(g)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Culture versus animal welfare.",
+    "Judicial verdict versus legislative will.",
+    "Social-media mobilisation."
+   ],
+   "way": [
+    "Regulate events with safety protocols.",
+    "Seek balance via legislative clarity."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Prevention of cruelty to animals is in the:",
+    "opts": [
+     "Union List",
+     "State List",
+     "Concurrent List",
+     "Residuary"
+    ],
+    "ans": "C",
+    "exp": "Concurrent List."
+   },
+   {
+    "q": "Ordinance-making power of Governor is under:",
+    "opts": [
+     "Art 123",
+     "Art 213",
+     "Art 356",
+     "Art 200"
+    ],
+    "ans": "B",
+    "exp": "Art 213."
+   }
+  ],
+  "angles": [
+   "Can cultural practices override animal-welfare law? Discuss with Jallikattu."
+  ],
+  "examples": [
+   "Kambala in Karnataka.",
+   "Marina Beach movement."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Wikipedia: Jallikattu",
+    "u": "https://en.wikipedia.org/wiki/Jallikattu"
+   }
+  ]
+ },
+ {
+  "id": "0122-objectives-resolution-1947",
+  "date": "1947-01-22",
+  "year": 1947,
+  "title": "Constituent Assembly adopts the Objectives Resolution",
+  "cat": "Polity",
+  "age": 80,
+  "label": "80th anniversary",
+  "bg": "Moved by Jawaharlal Nehru on 13 December 1946, the Objectives Resolution was unanimously adopted on 22 January 1947; it declared India an Independent Sovereign Republic and became the source of the Preamble.",
+  "facts": [
+   "Moved 13 December 1946; adopted 22 January 1947.",
+   "Resolved to frame a Constitution for a 'Sovereign, Independent, Indian Republic'; justice, liberty, equality and fraternity were its themes.",
+   "Preamble of the Constitution adopted 26 November 1949 draws on it (from memory).",
+   "Constituent Assembly met first on 9 December 1946; Rajendra Prasad became permanent President. (from memory)",
+   "Drafting Committee under B.R. Ambedkar was set up 29 August 1947. (from memory)"
+  ],
+  "present": "Discussions on Preamble, secularism and basic structure frequently cite this resolution.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Making of the Constitution; Preamble"
+   ],
+   "psir": [
+    "Indian Govt: Constitution making"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "PSIR1",
+    "theme": "Objective Resolution of the Constituent Assembly",
+    "kind": "direct",
+    "note": "Constitution-making"
+   },
+   {
+    "y": 2016,
+    "paper": "GS2",
+    "theme": "Adjectives attached to 'Republic' in Preamble",
+    "kind": "thematic",
+    "note": "Preamble"
+   },
+   {
+    "y": 2022,
+    "paper": "PSIR1",
+    "theme": "Preamble as social contract",
+    "kind": "thematic",
+    "note": "Preamble"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Resolution adopted unanimously on 22 January 1947.",
+    "Moved by Nehru on 13 December 1946.",
+    "Basis of the Preamble."
+   ],
+   "traps": [
+    "Adoption date differs from moving date.",
+    "Objectives Resolution was not part of Preamble text verbatim."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Philosophy of the Constitution.",
+    "Social revolution aim.",
+    "Inclusion and minority safeguards."
+   ],
+   "way": [
+    "Read Preamble with Objectives Resolution for essay answers.",
+    "Connect to DPSP."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Objectives Resolution was moved by:",
+    "opts": [
+     "Ambedkar",
+     "Nehru",
+     "Patel",
+     "Prasad"
+    ],
+    "ans": "B",
+    "exp": "Nehru."
+   },
+   {
+    "q": "It was adopted on:",
+    "opts": [
+     "13 Dec 1946",
+     "22 Jan 1947",
+     "15 Aug 1947",
+     "26 Nov 1949"
+    ],
+    "ans": "B",
+    "exp": "22 January 1947."
+   }
+  ],
+  "angles": [
+   "Trace the Objectives Resolution's imprint on the Preamble."
+  ],
+  "examples": [
+   "Ambedkar's Drafting Committee.",
+   "Preamble amended once in 1976."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Constitution of India resources",
+    "u": "https://www.constitutionofindia.net/"
+   },
+   {
+    "t": "Constitution of India blog: Objectives Resolution",
+    "u": "https://www.constitutionofindia.net/blog/this-month-in-constitution-making-january-1947-the-constituent-assembly-passes-the-objectives-resolution/"
+   }
+  ]
+ }
+]

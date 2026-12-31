@@ -1,0 +1,924 @@
+[
+ {
+  "id": "0909-mao-death-1976",
+  "date": "1976-09-09",
+  "year": 1976,
+  "title": "Death of Mao Zedong",
+  "cat": "IR",
+  "age": 50,
+  "label": "Golden",
+  "bg": "Mao Zedong died on 9 September 1976, ending the Cultural Revolution decade (1966-76). Within a month the Gang of Four were arrested, and by December 1978 Deng Xiaoping launched 'reform and opening up', transforming China's economy and its global role.",
+  "facts": [
+   "Mao died on 9 September 1976, aged 82; Hua Guofeng became Chairman.",
+   "The Gang of Four were arrested in October 1976.",
+   "The Third Plenum of the 11th Central Committee (December 1978) endorsed reforms under Deng.",
+   "India and China restored ambassador-level relations in 1976 after a gap since 1962 (K.R. Narayanan was the first ambassador).",
+   "The 1988 Rajiv Gandhi visit and the 1993 border peace agreement followed."
+  ],
+  "present": "India-China ties are in a managed thaw after the October 2024 patrolling arrangements at Depsang and Demchok; the legacy of the 1962 war and the border question remain central.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Communist revolutions: China",
+    "India-China relations",
+    "Comparative politics: China"
+   ],
+   "psir": [
+    "IR: India-China",
+    "Comparative politics: socialist states"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Causes of India-China tension and ways to improve ties",
+    "kind": "thematic",
+    "note": "Bilateral context"
+   },
+   {
+    "y": 2017,
+    "paper": "PSIR2",
+    "theme": "BRI's effect on India-China relations",
+    "kind": "thematic",
+    "note": "Post-reform China"
+   },
+   {
+    "y": 2005,
+    "paper": "PRELIMS",
+    "theme": "Chinese village where Mao began the Long March",
+    "kind": "thematic",
+    "note": "Mao-era facts"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Mao died 9 September 1976; Cultural Revolution 1966-76.",
+    "Deng's reforms began after the December 1978 plenum.",
+    "China has Special Economic Zones from 1980 (Shenzhen)."
+   ],
+   "traps": [
+    "The Great Leap Forward (1958-62) is distinct from the Cultural Revolution.",
+    "Deng never held the title of head of state during the reform era."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Ideological swing from Maoism to market socialism.",
+    "Economic outcomes: rapid growth, export-led model, rise in global weight.",
+    "India's lessons: state capacity, manufacturing, and the cost of centralised authority."
+   ],
+   "way": [
+    "Understand China's institutions to calibrate India's strategic and economic policy.",
+    "Pursue border stability with trade de-risking."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Cultural Revolution in China lasted:",
+    "opts": [
+     "1949-1958",
+     "1958-1962",
+     "1966-1976",
+     "1978-1989"
+    ],
+    "ans": "C",
+    "exp": "It was launched in 1966 and ended with Mao's death in 1976."
+   },
+   {
+    "q": "Economic reforms in China were formally launched in:",
+    "opts": [
+     "1966",
+     "1971",
+     "1978",
+     "1989"
+    ],
+    "ans": "C",
+    "exp": "Third Plenum, December 1978, under Deng Xiaoping."
+   }
+  ],
+  "angles": [
+   "Compare India's and China's post-1978/1991 reform trajectories."
+  ],
+  "examples": [
+   "Shenzhen SEZ 1980.",
+   "India 1991 reforms for contrast."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Mao Zedong",
+    "u": "https://en.wikipedia.org/wiki/Mao_Zedong"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0911-satyagraha-johannesburg-1906",
+  "date": "1906-09-11",
+  "year": 1906,
+  "title": "Gandhi's mass pledge at the Empire Theatre, Johannesburg",
+  "cat": "History",
+  "age": 120,
+  "label": "120th anniversary",
+  "bg": "On 11 September 1906, about 3,000 Indians at the Empire Theatre in Johannesburg took a pledge to resist the draft Asiatic Law Amendment Ordinance (Black Act) of the Transvaal. Gandhi called it passive resistance; the term 'satyagraha' was coined in 1907-08.",
+  "facts": [
+   "Meeting held on 11 September 1906 at the Empire Theatre, Johannesburg.",
+   "The Ordinance required compulsory registration and fingerprinting of Indians in the Transvaal.",
+   "Term 'Satyagraha' came from a competition in Indian Opinion; Gandhi altered Maganlal Gandhi's 'sadagraha'.",
+   "Phoenix Settlement (1904) and Tolstoy Farm (1910) were bases of the movement.",
+   "Smuts-Gandhi settlement and the Indian Relief Act of 1914 ended the campaign."
+  ],
+  "present": "The 120th year recalls the origins of non-violent mass resistance, central to Gandhian thought and to Mains ethics and history answers.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS4",
+    "PSIR1",
+    "ESSAY"
+   ],
+   "micro": [
+    "Gandhi in South Africa",
+    "Satyagraha: concept",
+    "Gandhian ethics"
+   ],
+   "psir": [
+    "Political theory: Gandhi",
+    "Modern India: Gandhian movement"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2023,
+    "paper": "PSIR1",
+    "theme": "Satyagraha and Indian nationalism",
+    "kind": "thematic",
+    "note": "Concept and practice"
+   },
+   {
+    "y": 2021,
+    "paper": "GS1",
+    "theme": "Constructive programmes of Gandhi during NCM and CDM",
+    "kind": "thematic",
+    "note": "Gandhian methods"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Gandhi spent 1893-1914 in South Africa.",
+    "Phoenix Settlement near Durban (1904); Tolstoy Farm near Johannesburg (1910).",
+    "Indian Opinion was Gandhi's journal in South Africa."
+   ],
+   "traps": [
+    "The term 'satyagraha' did not exist in September 1906; it emerged in 1907-08.",
+    "Champaran (1917) was Gandhi's first satyagraha in India, not South Africa."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Method: non-violence, mass pledge, willingness to suffer jail.",
+    "Context: racial legislation and indentured labour.",
+    "Impact: template for Champaran, Kheda, Non-Cooperation."
+   ],
+   "way": [
+    "Link South African experience to Gandhian ethics of means and ends.",
+    "Use as example in essays on non-violence and civil disobedience."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Gandhi's first mass pledge of resistance in South Africa (1906) targeted:",
+    "opts": [
+     "Indian Relief Act",
+     "Asiatic Law Amendment Ordinance",
+     "Poll tax",
+     "Transvaal Immigration Act 1907"
+    ],
+    "ans": "B",
+    "exp": "The draft Asiatic Law Amendment Ordinance (Black Act)."
+   },
+   {
+    "q": "Gandhi's journal in South Africa was:",
+    "opts": [
+     "Young India",
+     "Harijan",
+     "Indian Opinion",
+     "Navajivan"
+    ],
+    "ans": "C",
+    "exp": "Indian Opinion was started in 1903."
+   }
+  ],
+  "angles": [
+   "Gandhi's South African laboratory and its lessons for Indian nationalism."
+  ],
+  "examples": [
+   "Tolstoy Farm 1910.",
+   "Great March 1913."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "Satyagraha in South Africa",
+    "u": "https://en.wikipedia.org/wiki/Satyagraha"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0911-sept11-attacks-2001",
+  "date": "2001-09-11",
+  "year": 2001,
+  "title": "September 11 attacks; UNSC Resolution 1373",
+  "cat": "Security",
+  "age": 25,
+  "label": "Silver",
+  "bg": "On 11 September 2001, Al-Qaeda hijackers crashed four aircraft into the World Trade Center, the Pentagon and a field in Pennsylvania, killing 2,977 victims. The attacks led to the US war in Afghanistan and the global counter-terrorism legal order, including UNSC Resolution 1373 (28 September 2001).",
+  "facts": [
+   "UNSC Resolution 1368 (12 September 2001) recognised the right of self-defence.",
+   "UNSC Resolution 1373 (28 September 2001), under Chapter VII, obliged states to criminalise terror financing; it created the Counter-Terrorism Committee.",
+   "Operation Enduring Freedom began on 7 October 2001.",
+   "India banned SIMI on 27 September 2001 and enacted POTA in 2002 (repealed in 2004).",
+   "India's proposed Comprehensive Convention on International Terrorism (1996) remains unadopted."
+  ],
+  "present": "Twenty-five years on, the US withdrew from Afghanistan (August 2021) and the Taliban returned; terror financing norms continue under FATF and UN regimes while definitions remain contested.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Global terrorism",
+    "UN counter-terror architecture",
+    "Internal security laws"
+   ],
+   "psir": [
+    "IR: terrorism",
+    "India's foreign policy: Afghanistan"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2024,
+    "paper": "GS2",
+    "theme": "Effectiveness of UNSC Counter Terrorism Committee",
+    "kind": "thematic",
+    "note": "CTC created by Resolution 1373"
+   },
+   {
+    "y": 2021,
+    "paper": "PSIR2",
+    "theme": "Taliban takeover and India's interests",
+    "kind": "thematic",
+    "note": "Afghanistan after the war on terror"
+   },
+   {
+    "y": 2025,
+    "paper": "GS3",
+    "theme": "Manifestation of terrorism in India and counter-measures",
+    "kind": "thematic",
+    "note": "Terror context"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Resolution 1373 created the Counter-Terrorism Committee.",
+    "FATF sets standards for terror financing (grey list).",
+    "UAPA amended in 2004, 2008, 2012 and 2019."
+   ],
+   "traps": [
+    "Resolution 1373 is binding (Chapter VII); General Assembly resolutions are not.",
+    "POTA was repealed in 2004; UAPA now carries terror provisions."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legal: Chapter VII obligations, definition gap on terrorism.",
+    "Security: Pakistan-based groups and cross-border terror.",
+    "Rights: balance between security laws and civil liberties."
+   ],
+   "way": [
+    "Push for adoption of the Comprehensive Convention at UN.",
+    "Strengthen FATF-compliant financial intelligence domestically."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The UN Counter-Terrorism Committee was created by:",
+    "opts": [
+     "Resolution 1267",
+     "Resolution 1368",
+     "Resolution 1373",
+     "Resolution 1540"
+    ],
+    "ans": "C",
+    "exp": "Resolution 1373 (2001)."
+   },
+   {
+    "q": "India's POTA was:",
+    "opts": [
+     "Enacted 2002 and repealed 2004",
+     "Enacted 1987",
+     "Enacted 2008",
+     "Still in force"
+    ],
+    "ans": "A",
+    "exp": "POTA 2002 was repealed in 2004; UAPA continues."
+   }
+  ],
+  "angles": [
+   "Two decades after 9/11: has global counter-terrorism worked?"
+  ],
+  "examples": [
+   "Operation Enduring Freedom.",
+   "Parliament attack, 13 December 2001."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UNSC 1373",
+    "u": "https://www.un.org/securitycouncil/ctc/content/resolution-1373"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0915-visvesvaraya-1861",
+  "date": "1861-09-15",
+  "year": 1861,
+  "title": "Birth of Sir M. Visvesvaraya (Engineers' Day)",
+  "cat": "Personality",
+  "age": 165,
+  "label": "165th birth anniversary",
+  "bg": "Mokshagundam Visvesvaraya was born on 15 September 1861 at Muddenahalli, Karnataka. A civil engineer and statesman, he designed Khadakwasla's automatic sluice gates, flood protection for Hyderabad, the KRS dam, and served as Diwan of Mysore (1912-18). Bharat Ratna 1955.",
+  "facts": [
+   "Born 15 September 1861; Engineers' Day in India is observed on this date.",
+   "Introduced automatic sluice gates at Khadakwasla (Pune), around 1903.",
+   "Chief Engineer of the Krishnaraja Sagara dam on the Cauvery.",
+   "Diwan of Mysore from 1912 to 1918; founded University of Mysore (1916) and Bank of Mysore.",
+   "Author of 'Planned Economy for India' (1934); Bharat Ratna 1955; died 1962 aged 101."
+  ],
+  "present": "Engineers' Day, and debates on dam safety, water-efficient irrigation and planning, give his work present relevance.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Irrigation and dams",
+    "Planning in India",
+    "Personalities"
+   ],
+   "psir": []
+  },
+  "pyq": [
+   {
+    "y": 2019,
+    "paper": "GS3",
+    "theme": "Contributions of Visvesvaraya and Swaminathan in water engineering and agricultural science",
+    "kind": "direct",
+    "note": "Same personality"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Engineers' Day: 15 September.",
+    "Bharat Ratna: 1955.",
+    "Mysore Iron Works at Bhadravati was set up during his tenure."
+   ],
+   "traps": [
+    "Visvesvaraya was Diwan of Mysore, not Prime Minister of a British province.",
+    "Planned Economy for India (1934) predates the Bombay Plan (1944)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Engineering-led state building and industrialisation.",
+    "Water management as a development driver.",
+    "Early advocacy for national planning."
+   ],
+   "way": [
+    "Upgrade dam safety and efficiency using his block-system and flood-control ideas.",
+    "Promote technical education aligned to industry."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Engineers' Day in India is observed on the birth anniversary of:",
+    "opts": [
+     "Homi Bhabha",
+     "M. Visvesvaraya",
+     "A.P.J. Abdul Kalam",
+     "Satish Dhawan"
+    ],
+    "ans": "B",
+    "exp": "15 September, birth date of Visvesvaraya."
+   },
+   {
+    "q": "Visvesvaraya served as Diwan of:",
+    "opts": [
+     "Travancore",
+     "Hyderabad",
+     "Mysore",
+     "Baroda"
+    ],
+    "ans": "C",
+    "exp": "Diwan of Mysore 1912-18."
+   }
+  ],
+  "angles": [
+   "Planning and engineering in India's nation building."
+  ],
+  "examples": [
+   "KRS Dam and Brindavan Gardens.",
+   "Dam Safety Act 2021 for modern parallels."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "M. Visvesvaraya",
+    "u": "https://en.wikipedia.org/wiki/M._Visvesvaraya"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0917-un-admits-baltics-koreas-1991",
+  "date": "1991-09-17",
+  "year": 1991,
+  "title": "UN General Assembly admits Baltic states, two Koreas, Marshall Islands and Micronesia",
+  "cat": "IR",
+  "age": 35,
+  "label": "35th anniversary",
+  "bg": "On 17 September 1991, the UNGA admitted Estonia, Latvia, Lithuania, North and South Korea, the Marshall Islands and Micronesia. It followed the Soviet recognition of Baltic independence (6 September 1991) and the August coup, in the months before the USSR dissolved in December 1991.",
+  "facts": [
+   "Seven states admitted on 17 September 1991, taking UN membership to 166.",
+   "Soviet State Council recognised the Baltic states on 6 September 1991.",
+   "Belovezha Accords (8 December 1991) and Alma-Ata Declaration (21 December) ended the USSR; Gorbachev resigned on 25 December.",
+   "Russia took the Soviet permanent UNSC seat.",
+   "India's own economic reforms began in July 1991 amid the loss of the Soviet trade partner."
+  ],
+  "present": "UN membership growth, Russian war in Ukraine and Baltic security within NATO show the continuing impact of the post-Soviet order; India's UNSC reform push continues.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Disintegration of USSR",
+    "UN: membership and reforms",
+    "India-Russia relations"
+   ],
+   "psir": [
+    "IR: end of Cold War",
+    "Comparative politics: post-communist transition"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "Positive and negative impacts of Soviet disintegration on developing nations",
+    "kind": "thematic",
+    "note": "Post-Soviet order"
+   },
+   {
+    "y": 2021,
+    "paper": "GS2",
+    "theme": "China as a challenge compared with the erstwhile Soviet Union",
+    "kind": "thematic",
+    "note": "Cold War comparison"
+   },
+   {
+    "y": 2015,
+    "paper": "GS2",
+    "theme": "Impediments in India's pursuit of a UNSC permanent seat",
+    "kind": "thematic",
+    "note": "UN reform"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Baltic states: Estonia, Latvia, Lithuania.",
+    "USSR dissolved in December 1991.",
+    "UN admission requires UNSC recommendation and two-thirds of the General Assembly."
+   ],
+   "traps": [
+    "Admission is by General Assembly on UNSC recommendation, not by the Secretary-General.",
+    "The Soviet UN seat passed to Russia (not CIS)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Unipolar moment and shift in alliances.",
+    "Impact on India: loss of Soviet market and strategic partner.",
+    "Rise of new states and regionalism."
+   ],
+   "way": [
+    "Hedge via multi-alignment while preserving India-Russia defence ties."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which two Korean states joined the UN together in 1991?",
+    "opts": [
+     "North and South Korea",
+     "Only South Korea",
+     "Neither",
+     "Only North Korea"
+    ],
+    "ans": "A",
+    "exp": "Both joined on 17 September 1991."
+   },
+   {
+    "q": "The Soviet Union formally ended in:",
+    "opts": [
+     "August 1991",
+     "September 1991",
+     "December 1991",
+     "March 1992"
+    ],
+    "ans": "C",
+    "exp": "Dissolved 25-26 December 1991."
+   }
+  ],
+  "angles": [
+   "Post-Cold War order and India's UN reform advocacy."
+  ],
+  "examples": [
+   "Russia as USSR's successor at UNSC.",
+   "Baltic NATO membership 2004."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "UN member states",
+    "u": "https://www.un.org/en/about-us/member-states"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0918-punjab-reorganisation-1966",
+  "date": "1966-09-18",
+  "year": 1966,
+  "title": "Punjab Reorganisation Act 1966 receives assent; Haryana carved out",
+  "cat": "Polity",
+  "age": 60,
+  "label": "Diamond Jubilee",
+  "bg": "The Punjab Reorganisation Act (Act 31 of 1966) is dated 18 September 1966 (India Code). It followed the Shah Commission, which reported on 31 May 1966, and created Haryana and transferred hill areas to Himachal Pradesh, effective 1 November 1966. Chandigarh became a Union Territory and common capital.",
+  "facts": [
+   "Shah Commission (Justice J.C. Shah) was appointed in spring 1966 (sources differ: March-April) and reported on 31 May 1966.",
+   "Haryana became the 17th state on 1 November 1966.",
+   "Chandigarh became a Union Territory and joint capital of Punjab and Haryana.",
+   "The Act is a law under Article 3, a linguistic reorganisation after the Punjabi Suba agitation.",
+   "The Bhakra Beas Management Board was constituted under the Act."
+  ],
+  "present": "Chandigarh's status, the SYL canal and Punjab's demands recur; a late-2025 proposal to bring Chandigarh under Article 240 drew protests and was reportedly put on hold (from memory, not rechecked).",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Reorganisation of states",
+    "Article 3",
+    "Inter-state disputes"
+   ],
+   "psir": [
+    "Indian federalism"
+   ]
+  },
+  "pyq": [],
+  "pre": {
+   "facts": [
+    "Haryana carved out 1966; 17th state.",
+    "Punjab Reorganisation Act 1966 is a law under Article 3.",
+    "Chandigarh is a UT and capital of two states."
+   ],
+   "traps": [
+    "States Reorganisation Act is 1956; Punjab Reorganisation is 1966.",
+    "Rajiv-Longowal Accord (1985) promised Chandigarh to Punjab but was not implemented."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Linguistic principle and its limits.",
+    "Inter-state river and capital disputes.",
+    "Centre's role as arbiter."
+   ],
+   "way": [
+    "Settle SYL and Chandigarh via negotiated formula under Inter-State Council.",
+    "Strengthen institutional dispute resolution (Article 262)."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Haryana became a separate state in:",
+    "opts": [
+     "1956",
+     "1966",
+     "1971",
+     "1987"
+    ],
+    "ans": "B",
+    "exp": "Effective 1 November 1966."
+   },
+   {
+    "q": "Which commission recommended the Punjab-Haryana demarcation?",
+    "opts": [
+     "Fazl Ali",
+     "Shah",
+     "Dhar",
+     "Sarkaria"
+    ],
+    "ans": "B",
+    "exp": "Justice J.C. Shah Commission, 1966."
+   }
+  ],
+  "angles": [
+   "Chandigarh and SYL: federal dispute lessons."
+  ],
+  "examples": [
+   "Rajiv-Longowal Accord 1985.",
+   "Punjab-Haryana water dispute."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "India Code: Punjab Reorganisation Act 1966",
+    "u": "https://indiacode.nic.in/handle/123456789/1645?locale=en"
+   },
+   {
+    "t": "Punjab Reorganisation Act 1966",
+    "u": "https://en.wikipedia.org/wiki/Punjab_Reorganisation_Act,_1966"
+   }
+  ]
+ },
+ {
+  "id": "0918-uri-attack-2016",
+  "date": "2016-09-18",
+  "year": 2016,
+  "title": "Uri attack and the 29 September surgical strikes",
+  "cat": "Security",
+  "age": 10,
+  "label": "10th anniversary",
+  "bg": "On 18 September 2016, militants attacked an Army base at Uri, killing 19 soldiers. India's response included the Indus Waters Treaty review (Modi: 'blood and water cannot flow together') and cross-LoC surgical strikes on 29 September 2016. It set a new doctrine continued at Balakot (2019) and Operation Sindoor (May 2025).",
+  "facts": [
+   "Uri attack: 18 September 2016; 19 soldiers killed (early reports said 17-18).",
+   "Para SF crossed the LoC on the night of 28-29 September; DGMO Lt Gen Ranbir Singh announced the strikes on 29 September 2016.",
+   "India reviewed the Indus Waters Treaty (signed 19 September 1960) on 26 September 2016.",
+   "The Islamabad SAARC summit (November 2016) was postponed after India and others withdrew.",
+   "On 23 April 2025, after Pahalgam, India placed the Indus Waters Treaty in abeyance."
+  ],
+  "present": "India has held the Indus Waters Treaty in abeyance since 23 April 2025. On 31 August 2026 the Permanent Court of Arbitration ruled that the abeyance was impermissible; India rejected the ruling and the forum (per Wikipedia IWT page, official text not checked).",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "Cross-border terrorism",
+    "Indus Waters Treaty",
+    "India's counter-terror doctrine"
+   ],
+   "psir": [
+    "India-Pakistan relations"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2016,
+    "paper": "GS3",
+    "theme": "Hot pursuit and surgical strikes: strategic impact",
+    "kind": "direct",
+    "note": "Same doctrine"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Uri attack on 18 September 2016; surgical strikes 29 September 2016.",
+    "Indus Waters Treaty signed at Karachi on 19 September 1960; World Bank is signatory for specific provisions.",
+    "India has exclusive use of three eastern rivers (Ravi, Beas, Sutlej)."
+   ],
+   "traps": [
+    "Balakot (2019) was an air strike, unlike the 2016 ground strikes.",
+    "The treaty gives India limited use on western rivers (run-of-river hydropower, restricted irrigation)."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Doctrine shift: from strategic restraint to calibrated retaliation.",
+    "Water as leverage: legal limits under the Vienna Convention on the Law of Treaties.",
+    "Regional impact: SAARC paralysis."
+   ],
+   "way": [
+    "Build tri-service and intelligence integration and border grid strengthening.",
+    "Pair military signalling with diplomatic and FATF pressure."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Indus Waters Treaty was signed in:",
+    "opts": [
+     "1947",
+     "1960",
+     "1972",
+     "1988"
+    ],
+    "ans": "B",
+    "exp": "19 September 1960 at Karachi."
+   },
+   {
+    "q": "Which rivers are allocated to India under the Indus Waters Treaty?",
+    "opts": [
+     "Indus, Jhelum, Chenab",
+     "Ravi, Beas, Sutlej",
+     "Ravi, Chenab, Sutlej",
+     "Beas, Jhelum, Sutlej"
+    ],
+    "ans": "B",
+    "exp": "Eastern rivers Ravi, Beas, Sutlej."
+   }
+  ],
+  "angles": [
+   "Evolution of India's response to cross-border terror, 2016-2025."
+  ],
+  "examples": [
+   "Balakot 2019.",
+   "Operation Sindoor 2025."
+  ],
+  "data": [
+   {
+    "type": "statistic",
+    "title": "Indus Waters Treaty status",
+    "body": "Placed in abeyance 23 April 2025; PCA ruling of 31 August 2026 against India's position, which India rejects (Wikipedia; primary source not checked).",
+    "src": "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
+   }
+  ],
+  "src": [
+   {
+    "t": "DGMO statement 29 Sept 2016",
+    "u": "https://www.narendramodi.in/pa/statement-by-indian-army-dgmo-lt-gen-ranbir-singh"
+   },
+   {
+    "t": "Indus Waters Treaty",
+    "u": "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
+   }
+  ]
+ },
+ {
+  "id": "0920-punta-del-este-1986",
+  "date": "1986-09-20",
+  "year": 1986,
+  "title": "Punta del Este Declaration launches the Uruguay Round",
+  "cat": "Economy",
+  "age": 40,
+  "label": "Ruby",
+  "bg": "On 20 September 1986 GATT ministers at Punta del Este launched the Uruguay Round, the eighth round, extending talks to services, TRIPS, TRIMS and agriculture. It ended at Marrakesh (April 1994) and created the WTO on 1 January 1995.",
+  "facts": [
+   "Round launched 20 September 1986 at Punta del Este, Uruguay.",
+   "Concluded at Marrakesh on 15 April 1994; WTO established 1 January 1995.",
+   "Outcomes include the Agreement on Agriculture, TRIPS, GATS and the Dispute Settlement Understanding.",
+   "India was among the G-10 hardliners opposing services and TRIPS before accepting the package (from memory).",
+   "WTO Appellate Body has been non-functional since December 2019."
+  ],
+  "present": "As trade wars and unilateral tariffs return, the WTO's relevance, public stockholding for food security and the e-commerce moratorium dominate. MC14 was scheduled at Yaounde, Cameroon, in March 2026; its outcome was not checked.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3",
+    "PSIR2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "GATT to WTO",
+    "Agreement on Agriculture",
+    "TRIPS and India"
+   ],
+   "psir": [
+    "IR: global economic institutions"
+   ]
+  },
+  "pyq": [
+   {
+    "y": 2014,
+    "paper": "GS2",
+    "theme": "WTO mandate and bindingness of decisions; India's stand",
+    "kind": "thematic",
+    "note": "Institution link"
+   },
+   {
+    "y": 2018,
+    "paper": "GS2",
+    "theme": "WTO reform amid trade war",
+    "kind": "thematic",
+    "note": "Reform"
+   },
+   {
+    "y": 2023,
+    "paper": "GS3",
+    "theme": "WTO and agricultural subsidies",
+    "kind": "thematic",
+    "note": "AoA"
+   },
+   {
+    "y": 2013,
+    "paper": "GS3",
+    "theme": "Subsidies and WTO concerns",
+    "kind": "thematic",
+    "note": "AoA concerns"
+   },
+   {
+    "y": 2024,
+    "paper": "PSIR2",
+    "theme": "Return of trade barriers and sanctions; decline of WTO since GATT",
+    "kind": "thematic",
+    "note": "WTO's origin in the GATT rounds and its present decline"
+   },
+   {
+    "y": 2016,
+    "paper": "PSIR2",
+    "theme": "IMF, World Bank, G-7, GATT as structures serving TNCs",
+    "kind": "thematic",
+    "note": "GATT as an instrument of global economic governance"
+   }
+  ],
+  "pre": {
+   "facts": [
+    "Uruguay Round: 1986-94; WTO from 1995.",
+    "Peace Clause on public stockholding agreed at Bali 2013.",
+    "TRIPS sets minimum IP standards."
+   ],
+   "traps": [
+    "Doha (2001) is the ninth round, not the Uruguay Round.",
+    "GATT dealt with goods only; WTO covers goods, services and IP."
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Agriculture subsidies and food security (Amber Box limits).",
+    "Services and IP: developing-country concerns.",
+    "Dispute settlement crisis."
+   ],
+   "way": [
+    "Seek a permanent solution on public stockholding.",
+    "Push WTO reform restoring the two-tier dispute system."
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Uruguay Round led to the creation of:",
+    "opts": [
+     "IMF",
+     "WTO",
+     "UNCTAD",
+     "OECD"
+    ],
+    "ans": "B",
+    "exp": "WTO from 1 January 1995."
+   },
+   {
+    "q": "Which agreement of the Uruguay Round deals with intellectual property?",
+    "opts": [
+     "GATS",
+     "TRIMS",
+     "TRIPS",
+     "SPS"
+    ],
+    "ans": "C",
+    "exp": "TRIPS."
+   }
+  ],
+  "angles": [
+   "From GATT to WTO: has the multilateral trading system served developing countries?"
+  ],
+  "examples": [
+   "Bali Package 2013.",
+   "US tariffs in 2025."
+  ],
+  "data": [],
+  "src": [
+   {
+    "t": "WTO Uruguay Round book",
+    "u": "https://www.wto.org/english/res_e/booksp_e/Uruguay_Round_2025_EN_web_complet.pdf"
+   },
+   {
+    "t": "WTO Uruguay Round",
+    "u": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact5_e.htm"
+   }
+  ]
+ }
+]
