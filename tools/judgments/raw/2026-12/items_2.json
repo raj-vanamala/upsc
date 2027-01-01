@@ -1,0 +1,136 @@
+[
+ {
+  "id": "0412-oecd",
+  "date": "2026-12-04",
+  "cat": "International report",
+  "subject": "Economy",
+  "title": "OECD Economic Outlook, Vol 2026 Issue 2: India growth 7.5% for FY2026-27",
+  "issuer": "OECD",
+  "status": "new",
+  "summary": "OECD raised India's FY2026-27 growth forecast to 7.5% from 7.1% and expects slowdown to 6.9% in FY2027-28; global 2026 growth raised to 3.2%. Inflation projections not verified.",
+  "figures": [
+   "7.5% FY27 (from 7.1%)",
+   "6.9% FY28",
+   "Global 2026: 3.2%"
+  ],
+  "why": "External benchmark for India's growth outlook; risks from food and energy prices.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Growth forecasts",
+    "Inflation"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "OECD is Paris-based; India not a member"
+   ],
+   "traps": [
+    "Fiscal year vs calendar year"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Growth drivers and risks"
+   ],
+   "way": [
+    "Manage food/energy shocks"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "India is a member of:",
+    "opts": [
+     "OECD",
+     "IEA",
+     "None of these",
+     "Both"
+    ],
+    "ans": "C",
+    "exp": "India is a key partner, not a member of OECD; not IEA member (association)."
+   }
+  ],
+  "angles": [
+   "Assess India's growth outlook."
+  ],
+  "src": [
+   {
+    "t": "AIR News: OECD raises India growth",
+    "u": "https://newsonair.gov.in/oecd-raises-indias-economic-growth-to-7-5-from-7-1-for-current-fy/"
+   },
+   {
+    "t": "OECD India chapter",
+    "u": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/india_f1481f14.html"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0412-dri",
+  "date": "2026-12-04",
+  "cat": "Indian report",
+  "subject": "Security",
+  "title": "DRI 'Smuggling in India Report 2025-26' released",
+  "issuer": "Directorate of Revenue Intelligence (Ministry of Finance)",
+  "status": "new",
+  "summary": "Released by FM Nirmala Sitharaman at DRI's 69th Foundation Day: 938 commercial fraud cases (~Rs 5,403 cr duty), 231 narcotics cases with 9,247 kg seized, gold seizures 315.82 kg (down from 1,073 kg).",
+  "figures": [
+   "938 cases, Rs 5,403 cr",
+   "231 narcotics cases, 496 arrests",
+   "Gold 315.82 kg vs 1,073 kg",
+   "78 export-fraud cases"
+  ],
+  "why": "Tracks economic security threats: narcotics routes, misdeclaration and gold smuggling.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Economic offences",
+    "Internal security"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "DRI is under CBIC"
+   ],
+   "traps": [
+    "Figures are FY2025-26"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Organised crime",
+    "Customs enforcement"
+   ],
+   "way": [
+    "Data analytics, international cooperation"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "DRI functions under:",
+    "opts": [
+     "CBIC",
+     "CBDT",
+     "RBI",
+     "NCB"
+    ],
+    "ans": "A",
+    "exp": "Central Board of Indirect Taxes and Customs."
+   }
+  ],
+  "angles": [
+   "Discuss smuggling as an economic security challenge."
+  ],
+  "src": [
+   {
+    "t": "Vajiram: Smuggling in India Report",
+    "u": "https://vajiramandravi.com/current-affairs/smuggling-in-india-report/"
+   }
+  ],
+  "unverified": true
+ }
+]

@@ -1,0 +1,569 @@
+[
+ {
+  "id": "0112-dgp",
+  "date": "2026-12-01",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Prakash Singh II: nationwide directions on DGP appointments (UPSC panel)",
+  "issuer": "Supreme Court of India",
+  "bench": "CJI Surya Kant, Justices Joymalya Bagchi and V. Mohana",
+  "status": "new",
+  "summary": "Bench restored an Odisha IPS officer's integrity certificate, ordered fresh consideration and issued nationwide directions: states cannot alter or enlarge a list once sent to UPSC or send combined Level 16/15 lists; Level 16 officers get priority; UPSC to amend guidelines in eight weeks. Reported date 1 Dec (SCC Online reported 2 Dec).",
+  "figures": [
+   "2026 INSC 1304",
+   "UPSC guidelines to be amended within 8 weeks"
+  ],
+  "why": "Tightens police-reform compliance (Prakash Singh 2006) and curbs states' 'acting DGP' and list-manipulation practices.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Police reforms",
+    "Centre-state relations",
+    "UPSC role"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Police and public order are State List subjects",
+    "DGP selected from UPSC-empanelled panel under Prakash Singh (2006)"
+   ],
+   "traps": [
+    "Not a Constitution Bench ruling",
+    "Date varies between sources (1 vs 2 Dec)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Federalism in policing",
+    "Executive discretion vs judicial directions"
+   ],
+   "way": [
+    "Statutory Police Act",
+    "Independent State Security Commission"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the Prakash Singh directions, the State's DGP is selected from a panel prepared by:",
+    "opts": [
+     "State cabinet",
+     "UPSC",
+     "MHA",
+     "State Police Commission"
+    ],
+    "ans": "B",
+    "exp": "The UPSC empanels eligible officers and the State picks one."
+   }
+  ],
+  "angles": [
+   "Has judicial activism in police reform been effective? Discuss."
+  ],
+  "src": [
+   {
+    "t": "Bar and Bench: nationwide DGP directions",
+    "u": "https://www.barandbench.com/news/litigation/supreme-court-issues-nationwide-directions-to-govern-dgp-appointments"
+   },
+   {
+    "t": "Verdictum: Prakash Singh v UoI 2026 INSC 1304",
+    "u": "https://www.verdictum.in/supreme-court/prakash-singh-ors-v-union-of-india-ors-2026-insc-1304-dgp-appointments-1626921"
+   },
+   {
+    "t": "SCC Online: Supreme Court December 2026",
+    "u": "https://www.scconline.com/blog/post/2026/12/27/supreme-court-december-2026-explore-key-judgments-and-stories/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0112-muk",
+  "date": "2026-12-09",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Candidates must disclose every conviction in Form 26; false denial of pending charges is a corrupt practice",
+  "issuer": "Supreme Court of India",
+  "bench": "J.B. Pardiwala and K. Vinod Chandran",
+  "status": "new",
+  "summary": "Bench held that a candidate must disclose every conviction irrespective of sentence length, and falsely denying pending charges amounts to a corrupt practice, rendering votes tainted; election petitioner was declared elected without a fresh poll.",
+  "figures": [
+   "2026 INSC 1335"
+  ],
+  "why": "Strengthens voters' right to information and integrity of election affidavits.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Electoral reforms",
+    "RPA 1951 s.123",
+    "Right to information of voters"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Form 26 is the candidate affidavit under Conduct of Election Rules",
+    "Undue influence/corrupt practice under s.123 RPA"
+   ],
+   "traps": [
+    "Result declared without re-poll is unusual"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Electoral transparency",
+    "Remedies in election petitions"
+   ],
+   "way": [
+    "Stricter scrutiny of affidavits",
+    "Disqualification for suppression"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Candidate affidavits disclosing criminal antecedents were mandated by which judgment?",
+    "opts": [
+     "Lily Thomas",
+     "ADR v Union of India (2002)",
+     "Kihoto Hollohan",
+     "Lok Prahari"
+    ],
+    "ans": "B",
+    "exp": "ADR (2002) recognised voters' right to know."
+   }
+  ],
+  "angles": [
+   "Discuss the role of affidavits in electoral reform."
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview 7-11 Dec 2026",
+    "u": "https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-december-7-december-11-2026-1627779"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0112-bajaj",
+  "date": "2026-12-17",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "Struck down 2009 Validation Act provisions on levy sugar price (Bajaj Hindusthan v UoI)",
+  "issuer": "Supreme Court of India",
+  "bench": "Vikram Nath and Sandeep Mehta",
+  "status": "new",
+  "summary": "Court struck down s.2(a) and s.3 of the Essential Commodities (Amendment and Validation) Act 2009 and the 2010 Sugarcane Control Order change, holding legislative annulment of a judgment impermissible and the amendment arbitrary; levy-sugar price fixation to be redone.",
+  "figures": [
+   "2026 INSC 1389",
+   "Levy sugar price period 1983-2013 (per reports)"
+  ],
+  "why": "Limits retrospective validation laws that override court rulings; affects sugar-mill finances and cane pricing.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Validation laws",
+    "Separation of powers",
+    "Essential Commodities Act",
+    "Sugar sector"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Legislature can cure defects but cannot merely overrule a judgment",
+    "Cane price: FRP"
+   ],
+   "traps": [
+    "Not same as FRP dispute"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Legislative overreach",
+    "Agri-pricing"
+   ],
+   "way": [
+    "Curative legislation only by removing basis of judgment"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "A validation law is valid if it:",
+    "opts": [
+     "Directly overrules a court verdict",
+     "Removes the defect that made the earlier law invalid",
+     "Is retrospective",
+     "Bars judicial review"
+    ],
+    "ans": "B",
+    "exp": "Validating acts must cure the basis of invalidity."
+   }
+  ],
+  "angles": [
+   "Examine limits on legislative validation of invalid acts."
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview 14-18 Dec 2026",
+    "u": "https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269"
+   },
+   {
+    "t": "Bar and Bench: SC quashes sugar pricing changes",
+    "u": "https://www.barandbench.com/news/litigation/supreme-court-quashes-abrupt-rollback-of-safeguards-for-sugar-mills-retrospective-changes-to-sugar-pricing-law"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0112-vantara",
+  "date": "2026-12-18",
+  "cat": "SC judgment",
+  "subject": "Environment",
+  "title": "Nine-member Special Commission (Justice Chelameswar) on Vantara animal acquisitions",
+  "issuer": "Supreme Court of India",
+  "bench": "Prashant Kumar Mishra, Vijay Bishnoi and Shree Chandrashekhar",
+  "status": "new",
+  "summary": "Court set up a nine-member Commission to examine Vantara's animal acquisitions and welfare after 15 Sept 2025, holding matters already examined by the SIT closed; NDAs cannot bar truthful disclosure; referred to a larger bench whether a valid foreign export permit bars checks under WLPA.",
+  "figures": [
+   "2026 INSC 1400",
+   "Cut-off 15 Sept 2025"
+  ],
+  "why": "Tests wildlife-trade regulation (WPA 1972, CITES) and judicial fact-finding via commissions.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Wildlife Protection Act",
+    "CITES",
+    "Judicial commissions"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "CITES regulates international trade in endangered species"
+   ],
+   "traps": [
+    "Earlier SIT clean chit stands for pre-cut-off matters"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Captive wildlife regulation",
+    "Transparency"
+   ],
+   "way": [
+    "Strong CITES/Zoo Authority oversight"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "CITES is concerned with:",
+    "opts": [
+     "Wetlands",
+     "International trade in endangered species",
+     "Migratory birds",
+     "Ozone"
+    ],
+    "ans": "B",
+    "exp": "Convention on International Trade in Endangered Species."
+   }
+  ],
+  "angles": [
+   "Discuss regulation of private zoos and rescue centres."
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview 14-18 Dec 2026",
+    "u": "https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269"
+   },
+   {
+    "t": "SCC Online: Supreme Court December 2026",
+    "u": "https://www.scconline.com/blog/post/2026/12/27/supreme-court-december-2026-explore-key-judgments-and-stories/"
+   },
+   {
+    "t": "SCC Online: Vantara Commission",
+    "u": "https://www.scconline.com/blog/post/2026/12/19/supreme-court-vantara-special-commission-animal-welfare-inquiry/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0112-toll",
+  "date": "2026-12-18",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "Toll only on complete, maintained highways (NHAI v Sugandha Sawhney)",
+  "issuer": "Supreme Court of India",
+  "bench": "Ujjal Bhuyan and Atul S. Chandurkar",
+  "status": "new",
+  "summary": "Court held toll on an incomplete or unmaintained highway is an unreasonable restriction on freedom of movement under Art 19(1)(d) and upheld the direction for 20% toll on the NH-44 Pathankot-Udhampur stretch.",
+  "figures": [
+   "2026 INSC 1397",
+   "20% toll"
+  ],
+  "why": "Sets accountability for NHAI user-fee collection.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Art 19(1)(d)",
+    "Infrastructure user fee"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 19(1)(d): move freely throughout India"
+   ],
+   "traps": [
+    "Toll not abolished; only restricted"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Consumer-like rights against public bodies"
+   ],
+   "way": [
+    "Link toll to road quality"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Freedom of movement throughout India is in:",
+    "opts": [
+     "Art 19(1)(c)",
+     "Art 19(1)(d)",
+     "Art 19(1)(e)",
+     "Art 21"
+    ],
+    "ans": "B",
+    "exp": "19(1)(d)."
+   }
+  ],
+  "angles": [
+   "Should toll be linked to road quality?"
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview 14-18 Dec 2026",
+    "u": "https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269"
+   },
+   {
+    "t": "SCC Online: Supreme Court December 2026",
+    "u": "https://www.scconline.com/blog/post/2026/12/27/supreme-court-december-2026-explore-key-judgments-and-stories/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0112-hrc",
+  "date": "2026-12-17",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "HRCs can examine private-party violations only where State is inactive (Punjab SHRC v Jatt Ram)",
+  "issuer": "Supreme Court of India",
+  "bench": "J.B. Pardiwala and Manmohan",
+  "status": "new",
+  "summary": "Human rights commissions may examine violations by private persons where State inaction exists but cannot direct private persons; recommendations are non-binding but need due consideration.",
+  "figures": [
+   "2026 INSC 1377"
+  ],
+  "why": "Clarifies powers of NHRC/SHRCs under the Protection of Human Rights Act 1993.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "NHRC/SHRC powers"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "PHRA 1993 commissions have recommendatory powers"
+   ],
+   "traps": [
+    "Not binding orders"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Limits of quasi-judicial bodies"
+   ],
+   "way": [
+    "Strengthen enforcement of recommendations"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Recommendations of NHRC are:",
+    "opts": [
+     "Binding",
+     "Recommendatory",
+     "Enforceable as decrees",
+     "Appealable"
+    ],
+    "ans": "B",
+    "exp": "They are recommendatory."
+   }
+  ],
+  "angles": [
+   "Assess NHRC's effectiveness."
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview 14-18 Dec 2026",
+    "u": "https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0112-jojari",
+  "date": "2026-12-10",
+  "cat": "SC judgment",
+  "subject": "Environment",
+  "title": "Jojari river pollution: Rajasthan warned of environmental compensation",
+  "issuer": "Supreme Court of India",
+  "bench": "Vikram Nath and Sandeep Mehta",
+  "status": "new",
+  "summary": "In a suo motu matter on contamination of the Jojari-Bandi-Luni river system, Court warned Rajasthan it may impose environmental compensation if pollution is not controlled.",
+  "figures": [
+   "2026 INSC 1342"
+  ],
+  "why": "Polluter-pays and state accountability for river pollution.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Polluter pays",
+    "River pollution"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Polluter pays is part of Art 21 environmental jurisprudence"
+   ],
+   "traps": [
+    "Interim warning, not final penalty"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Industrial effluents",
+    "Enforcement"
+   ],
+   "way": [
+    "Common effluent plants"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "'Polluter pays' principle was adopted in India in:",
+    "opts": [
+     "Bhopal case",
+     "Vellore Citizens",
+     "Ganga case",
+     "Taj case"
+    ],
+    "ans": "B",
+    "exp": "Vellore Citizens Welfare Forum (1996)."
+   }
+  ],
+  "angles": [
+   "Examine polluter-pays in India."
+  ],
+  "src": [
+   {
+    "t": "Verdictum weekly overview 7-11 Dec 2026",
+    "u": "https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-december-7-december-11-2026-1627779"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0112-hdr",
+  "date": "2026-12-01",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "UNDP Human Development Report 2026 'Thriving Together': India enters High HDI category",
+  "issuer": "UNDP",
+  "status": "new",
+  "summary": "India's HDI is 0.700, rank 127 of 193; first entry into the High category. Report introduces Nature Relationship Index and Planetary Hazards Index.",
+  "figures": [
+   "HDI 0.700 (0.436 in 1990)",
+   "Rank 127/193",
+   "IHDI 0.490 (~30% loss)",
+   "GII 0.380, rank 106",
+   "Life expectancy 72.5",
+   "Mean schooling 7.3 yrs",
+   "GNI pc $10,332 (2021 PPP)",
+   "Planetary-pressures HDI 0.669",
+   "Nature Relationship Index 0.47"
+  ],
+  "why": "Benchmark for social-sector policy; mean schooling and inequality remain gaps.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "HDI",
+    "Inequality-adjusted HDI",
+    "Gender indices"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "HDI: health, education, income",
+    "High HDI band 0.700-0.799"
+   ],
+   "traps": [
+    "Rank not same as 2025 report rank of 130 due to revised series"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Inequality",
+    "Education quality"
+   ],
+   "way": [
+    "Focus on schooling and women's labour participation"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "HDI does NOT directly include:",
+    "opts": [
+     "Life expectancy",
+     "Mean years of schooling",
+     "GNI per capita",
+     "Poverty headcount"
+    ],
+    "ans": "D",
+    "exp": "MPI is separate."
+   }
+  ],
+  "angles": [
+   "Discuss India's HDI progress and gaps."
+  ],
+  "src": [
+   {
+    "t": "UNDP India press release",
+    "u": "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries"
+   },
+   {
+    "t": "Drishti IAS: HDR 2026",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/undp-human-development-report-2026"
+   }
+  ],
+  "unverified": true
+ }
+]
