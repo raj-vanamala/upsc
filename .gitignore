@@ -2,3 +2,12 @@ node_modules/
 .env
 .DS_Store
 Thumbs.db
+
+# Local only: large PDFs, backups and temporary files
+public/papers/
+backups/
+*.bak
+*.bak_*
+__pycache__/
+tools/papers/prelims_order/geom/
+tools/papers/prelims_order/txt2/
