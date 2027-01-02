@@ -18,7 +18,7 @@ def place(v):
     for x in a.split(";"):
         p,n=x.strip().split(" ",1); k=(COD.get(p,p),n); assert k in UN,k; u[p]=[UN[k],n]
     return u,pre
-sec=lambda u:urllib.parse.unquote(u.split("/")[3]).replace("-"," ")
+sec=lambda u:urllib.parse.unquote(u.split("/")[3]).replace("-"," ") if "downtoearth.org.in" in u else "other sites"
 months=[]
 for d in sorted(glob.glob(os.path.join(here,"20??-??"))):
     m=os.path.basename(d); arts=json.load(open(os.path.join(d,"articles.json"),encoding="utf8")); by={a["n"]:a for a in arts}
@@ -52,7 +52,7 @@ for d in sorted(glob.glob(os.path.join(here,"20??-??"))):
                         if z and z.lower() not in low: print("CHECK name",x["n"],z)
             SP.append({**{k:v for k,v in x.items() if k!="a"},"src":[dict(t=by[a]["t"],u=by[a]["u"],d=by[a]["d"]) for a in x["a"]]})
         print(m,len(SP),"species entries;",sum(x["ind"] for x in SP),"India;",sum(x["star"] for x in SP),"starred")
-    months.append(dict(month=m,topics=T,articles=[dict(t=a["t"],d=a["d"],u=a["u"],s=sec(a["u"]),w=a["w"],k=used.get(a["n"],"")) for a in sorted(arts,key=lambda a:a["d"])]))
+    months.append(dict(month=m,part=getattr(mod,"PART",""),topics=T,articles=[dict(t=a["t"],d=a["d"],u=a["u"],s=sec(a["u"]),w=a["w"],k=used.get(a["n"],"")) for a in sorted(arts,key=lambda a:a["d"])]))
     print(m,len(T),"topics;",len(arts),"articles;",len(used),"used; without PYQ:",[t["id"] for t in T if not t["pyq"]])
 order={}
 for q in Q: order.setdefault(q["paper"],[]); (q["topic"] in order[q["paper"]]) or order[q["paper"]].append(q["topic"])

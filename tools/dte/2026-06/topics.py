@@ -1,0 +1,121 @@
+# June 2026. Written from web search summaries (the site refused automated reading), not from full articles. a = numbers in articles.json.
+PART="June notes were written from web search summaries of 29 reports, some of them from other sites. They are shorter than May's and do not cover every June article. Open the source before quoting a figure."
+L=[]
+def T(id,pri,t,a,gist,facts,mains,q,trap=(),bg=()):
+    L.append(dict(id=id,pri=pri,pap=[],subj="",t=t,a=a.split(),gist=gist,facts=list(facts),mains=list(mains),q=q,trap=list(trap),bg=list(bg),kw=[]))
+T("stall","A","Monsoon 2026: late arrival, then a stall","001 002 003",
+"The monsoon reached Kerala on 4 June, stopped advancing in mid-June, and left India with its fifth-driest June since 1901.",
+["Onset over Kerala: 4 June, against the normal date of 1 June and the IMD forecast of 26 May.","NOAA declared the onset of El Niño on 11 June.","1-17 June: national rainfall 38% below normal; central India 62% below.","Full June: 99.5 mm against a normal of 165.3 mm, a 39.8% deficit.","Five reasons for the stall: developing El Niño, weak Madden-Julian Oscillation, dry westerlies, a weak Somali Jet and a neutral Indian Ocean Dipole.","The season finally closed with 759 mm, 13% below the long period average."],
+["Use the five factors as a ready answer on why the monsoon breaks: ocean (El Niño, IOD), atmosphere (MJO, westerlies) and moisture supply (Somali Jet).","El Niño is one control among several. The IOD was neutral, so nothing offset it this year.","Impact chain: delayed sowing, low reservoirs, less hydropower, more coal."],
+"Explain the factors that cause breaks in the south-west monsoon, with reference to the 2026 season. (15 marks, 250 words)",
+["The Somali Jet is a low-level wind that crosses the equator near East Africa and carries moisture to India.","The MJO moves eastward around the tropics in about 30 to 60 days. El Niño stays in the Pacific for months."],
+["A season 10% or more below the long period average is called deficient by IMD."])
+T("kharif","A","Kharif 2026: sowing down, reservoirs low","004 005",
+"The dry June cut kharif sowing by almost a quarter and put around 41% of the sowing area under drought, according to a Down To Earth analysis.",
+["Kharif area by 25 June: 18.272 million hectares, nearly 23% (5.374 million hectares) less than a year earlier.","Reservoirs on 11 June: 28% full. This was 15.8% above normal for the date but 8.17% below the previous year."],
+["Rain-fed farmers lose twice: late sowing now, and lower soil moisture for the rabi crop later.","Response: contingency crop plans, short-duration and drought-tolerant seed, protective irrigation, quick crop insurance payments.","Drought is slow and wide. It needs early declaration and relief before distress, not after."],
+"A dry June is a test of preparedness, not only of rainfall. Discuss measures to protect rain-fed farming in an El Niño year. (15 marks, 250 words)",
+["Reservoirs can be above the 10-year normal and still be below last year. Read which comparison a statement uses."],
+["Types of drought: meteorological (rain), hydrological (water bodies), agricultural (soil moisture)."])
+T("neflood","A","Assam and Arunachal: floods in a rain-deficit month","006 007 008",
+"Both states had less rain than normal in June, yet short and intense bursts on small Himalayan rivers caused flash floods.",
+["Swollen rivers included the Simen, Sibo and Tolon Korong. A railway bridge over the Simen was destroyed, cutting the line to Murkong Selek.","Yazali, Lower Subansiri (Arunachal Pradesh): flash floods and landslides on 24 June. IMD recorded 73 mm in 24 hours, most of it within three hours.","At a NEEPCO colony near the Ranganadi dam, one person died and four were missing. The role of dam releases was still being examined."],
+["Monthly averages hide risk. What matters is rain intensity, slope and river sediment.","Local factors: heavy removal of sand and boulders from river beds, and building on fragile slopes.","Way forward: rain gauges and sensors upstream, warnings on small rivers, dam-release protocols, control of river-bed mining."],
+"How can a region be rain-deficit and flood-hit in the same month? Examine with reference to the eastern Himalaya. (10 marks, 150 words)",
+["IMD calls it a cloudburst only when rain reaches about 100 mm in an hour over a small area. The Yazali reading did not meet this.","The Ranganadi is in Arunachal Pradesh and joins the Subansiri, a tributary of the Brahmaputra."],
+["The river course in the second trap point is general knowledge."])
+T("hkh","A","Hindu Kush Himalaya: a drier but more dangerous monsoon","009",
+"ICIMOD's 2026 outlook expects less rain and more heat across the region, with long dry spells broken by sudden downpours.",
+["Below-normal rain is projected for Bhutan, India, Nepal and Pakistan, with above-normal temperatures over much of the region.","Less lasting snow means the region entered the monsoon with a smaller water reserve.","Risks named: drought, flash floods, landslides and glacial lake outburst floods."],
+["One region can face drought and flood in the same season. Plans should cover both.","Shared rivers need shared data, joint warnings and regional cooperation.","Links well with the May topic on Ghepan lake and Dharali."],
+"The Himalaya is moving from a water tower to a hazard zone. Discuss the need for regional cooperation. (15 marks, 250 words)",
+["ICIMOD is an intergovernmental centre based in Kathmandu, Nepal. India is one of its eight members. It is not a UN body."],
+["ICIMOD members: Afghanistan, Bangladesh, Bhutan, China, India, Myanmar, Nepal, Pakistan."])
+T("bonn","A","Bonn climate talks (SB64): deadlock on adaptation","010 011 012",
+"The mid-year UN climate talks of 8-18 June ended without agreement on adaptation finance, which now moves to COP31 in Antalya, Türkiye.",
+["Talks on the Global Goal on Adaptation ended in deadlock, without even an interim text.","Developed countries did not confirm the tripling of adaptation finance promised at COP30, according to civil society groups.","Loss and damage funding, deeper emission cuts and the move away from fossil fuels were also left open.","One gain: an agreed text on just transition, on how the planned Belém Action Mechanism should work. Who will run and fund it is still open."],
+["Core dispute: developing countries want grants and not more debt.","Adaptation gets less money than mitigation because it earns little private return.","India's line: equity, CBDR and public finance from developed countries under Article 9 of the Paris Agreement.","Much of the criticism comes from campaign groups, so present it as their view."],
+"Adaptation remains the neglected half of climate action. Discuss in the light of recent climate negotiations. (15 marks, 250 words)",
+["SB talks are the yearly meetings in Bonn of the two UNFCCC subsidiary bodies, SBSTA and SBI. They prepare decisions; the COP takes them."],
+["The Global Goal on Adaptation comes from Article 7 of the Paris Agreement. Just transition means moving to clean energy while protecting workers and communities."])
+T("vital","A","Climate indicators: human-caused warming at 1.37°C","013 014",
+"A yearly scientific update released at Bonn on 11 June found that all 11 indicators it tracks have worsened since the last IPCC cycle.",
+["Human-caused warming in 2025: 1.37°C above 1850-1900. Rate over 2016-2025: 0.27°C per decade.","Remaining carbon budget for 1.5°C: 130 billion tonnes of CO2 from the start of 2026, about three years of current emissions.","Human-caused warming is projected to reach 1.5°C around 2030.","Since the last IPCC assessment, CO2 and methane each rose 3.8% and nitrous oxide 2.2%."],
+["Use these figures to update any answer that still quotes the 1.1°C of the IPCC Sixth Assessment.","The carbon budget turns climate justice into arithmetic: who used the budget, and who still needs it?","Action: cut methane fast, phase down coal with finance, protect sinks, and plan for overshoot."],
+"What is a carbon budget? Discuss its significance for equity in climate negotiations. (10 marks, 150 words)",
+["Carbon budget = CO2 that can still be emitted for a given chance of staying within a temperature limit. It is not money.","The update is called Indicators of Global Climate Change. It is not an IPCC report."],
+["IPCC AR6 base period for 'pre-industrial' is also 1850-1900."])
+T("soe","A","State of India's Environment 2026: In Figures","015 016",
+"The CSE and Down To Earth data report of 4 June ranks states and shows extreme weather on 99% of days in 2025.",
+["Extreme weather in 2025: 4,421 deaths and 17.41 million hectares of crop area damaged.","About 97,000 hectares of forest land were diverted between 2020-21 and 2024-25. Diversion rose in 26 states.","Groundwater is over-exploited in 15 states and Union Territories. Punjab, Rajasthan and Haryana draw more than is recharged.","India's share of global air pollution deaths rose from 23.76% (2014) to 25.34% (2023). Deaths linked to outdoor PM2.5 rose 61% in a decade.","Goa ranked first overall. Uttar Pradesh, Maharashtra, Bihar, Madhya Pradesh and West Bengal did poorly on many indicators."],
+["One report gives data for disaster, forest, water and pollution answers.","The five most populous states lag, so most Indians live where indicators are weak.","Limits: rankings depend on the indicators and weights chosen."],
+"Environmental stress in India is now a year-round governance challenge. Discuss with suitable data. (15 marks, 250 words)",
+["It is published by the Centre for Science and Environment and Down To Earth, not by the government.","The India State of Forest Report is a different document, from the Forest Survey of India."])
+T("mental","B","Illness, mental health and suicide","017",
+"Mental illness was behind nearly half of India's illness-related suicides in 2024, based on NCRB data.",
+["Of 30,617 illness-related suicides in 2024, 14,305 (about 47%) were linked to mental illness, up from 13,978 in 2023.","Illness-related suicides as a whole fell by 6%.","Tamil Nadu, Maharashtra, Madhya Pradesh and Karnataka account for nearly half of the mental illness cases."],
+["Treat it as a public health issue: early care, counselling in schools and workplaces, trained staff at primary level.","Stigma and under-reporting affect the data. A rise can partly reflect better recording.","Link with household debt from illness and with farm distress."],
+"Mental health remains the missing link in India's public health system. Examine. (10 marks, 150 words)",
+["NCRB works under the Ministry of Home Affairs. Its data comes from police records."],
+["The Mental Healthcare Act, 2017 gives a right to mental healthcare and presumes severe stress in a suicide attempt. Tele-MANAS is the national helpline (14416)."])
+T("euheat","A","Europe's June 2026 heatwave","018 019 020",
+"Western Europe had its most intense recorded heat in late June, showing that rich countries are also poorly prepared for heat.",
+["From 17 June to 1 July, temperatures were about 5.3°C above the 1991-2020 average.","WHO said the event would have been virtually impossible without human-caused climate change.","A study of 854 cities estimates 50,391 heat deaths in June-August 2026, about two-thirds linked to climate change. These are model estimates.","Belgium: warming made the heatwave 3.9°C hotter and more than doubled heat deaths (about 1,181)."],
+["Causes of high deaths: ageing people, homes built to hold heat, little cooling and hot nights.","Lessons for India: count heat deaths properly, check on older people living alone, redesign buildings.","Attribution science supports climate litigation and loss and damage claims."],
+"Heatwaves are now a global public health emergency. Compare the vulnerabilities of India and Europe. (10 marks, 150 words)",
+["Attribution science estimates how much climate change altered the chance or strength of an event. It does not say the event had only one cause."])
+T("hydro","B","El Niño cuts hydropower, and coal fills the gap","021 022",
+"Asian hydropower fell in June and India had the largest drop, so coal generation rose.",
+["S&P Global: Asian hydropower fell by about 13 average gigawatts from a year earlier. India's share was 6.3.","India's power demand rose by 24.3 gigawatts over the same period. Coal output rose 20.7 and solar and wind together 9.4."],
+["Climate stress can raise emissions: dry rivers lead to more coal.","Hydropower gives flexibility for evening peaks. When it falls, the grid needs storage: pumped hydro and batteries.","Plan energy and water together, and share reserves across regions."],
+"Climate change threatens the clean energy meant to fight it. Discuss with reference to hydropower. (10 marks, 150 words)",
+["Pumped storage is a way to store power. It uses more electricity than it gives back."])
+T("steelcarbon","A","Steel enters India's carbon market","023 024",
+"A draft of 26 June proposed emission targets for 255 iron and steel units. They were notified on 29 December 2026.",
+["With steel, the number of covered units rises to 745.","The targets are on emission intensity: greenhouse gas per tonne of product.","Units that beat the target earn Carbon Credit Certificates. Those that miss it must buy and surrender certificates.","The Carbon Credit Trading Scheme was notified on 28 June 2023 under the Energy Conservation Act."],
+["Intensity targets allow growth, but total emissions can still rise.","A domestic carbon price can strengthen India's case against the European Union's carbon border tax.","Concerns: soft targets, low prices, weak checking and the burden on small mills."],
+"How does India's carbon market differ from a cap-and-trade system? Examine its role in decarbonising steel. (15 marks, 250 words)",
+["Intensity target = emissions per unit of output. A cap = a limit on total emissions.","The Bureau of Energy Efficiency administers the scheme. It is under the Ministry of Power."],
+["The European Union's measure is the Carbon Border Adjustment Mechanism (CBAM). Its link with steel is added by me, not from the sources."])
+T("rules","B","Two June steps: Ecomark draft and contaminated sites committee","025 026",
+"The Environment Ministry proposed changes to the Ecomark Rules and set up a committee to oversee the clean-up of contaminated sites.",
+["8 June: draft amendment to the Ecomark Rules, 2024, open for comments for 60 days.","A Central Remediation Committee was formed to review clean-up work under the 2025 contaminated sites rules."],
+["Ecomark uses consumer choice. Its value depends on testing, trust and demand.","Contaminated sites: apply the polluter pays principle, and decide who pays when the polluter cannot be found."],
+"Discuss the role of eco-labelling and the polluter pays principle in India's environmental governance. (10 marks, 150 words)",
+["Ecomark labels environment-friendly products. The star label of the Bureau of Energy Efficiency is only for energy use."],
+["Exact contents of the Ecomark draft were not available in the sources."])
+T("newsp","B","New species of June","027 028 029",
+"A desert lizard, two hoverflies and a tiger moth were described from India. Full exam points are in the Species Atlas.",
+["Mesalina bishnoi: a lizard from near Gajner, Bikaner. First confirmed record of its genus in India. Named after the Bishnoi community.","Eristalinus sapphirinus and Eristalinus brunettii: hoverflies from the Gangetic plains of West Bengal.","Antaram idukki: a new genus and species of tiger moth from the Western Ghats in Kerala."],
+["Small, little-studied animals keep yielding new species, so surveys and taxonomists need support.","Deserts and farmed plains also hold unique life, not only forests."],
+"Why does India still need investment in taxonomy and species surveys? (10 marks, 150 words)",
+["The Zoological Survey of India studies animals; the Botanical Survey of India studies plants. Both are under the Environment Ministry."])
+PY={
+"stall":["GS1 2015|How far do you agree that the behaviour of the Indian monsoon","GS1 2017|What characteristics can be assigned to monsoon climate"],
+"kharif":["GS3 2014|Drought has been recognized as a disaster","GS1 2023|Discuss the consequences of climate change on the food security"],
+"neflood":["GS3 2022|Explain the mechanism and occurrence of cloudburst","GS1 2024|What is the phenomenon of"],
+"hkh":["GS1 2020|How will the melting of Himalayan glaciers","GS3 2017|‘Climate change’ is a global problem"],
+"bonn":["GS3 2021|Describe the major outcomes of the 26th session","GS3 2025|Write a review on India’s climate commitments"],
+"vital":["GS3 2022|Discuss global warming and mention its effects"],
+"soe":["GS3 2025|Examine the factors responsible for depleting groundwater"],
+"mental":["GS1 2023|Explain why suicide among young women"],
+"euheat":["GS1 2013|(a) Bring out the causes for the formation of heat islands"],
+"steelcarbon":["GS3 2014|Should the pursuit of carbon credits"],
+"newsp":["GS3 2018|How does biodiversity vary in India?","GS3 2026|Discuss the aim and goals of Kunming-Montreal"],
+}
+QP={}
+U={
+"stall":"GS1 Atmosphere, Climate & Oceans | Geography",
+"kharif":"GS3 Agriculture & Cropping Patterns | Geography",
+"neflood":"GS3 Disaster Management; GS1 Geophysical Phenomena & Geography Features | Geography",
+"hkh":"GS1 Geophysical Phenomena & Geography Features; GS3 Disaster Management | Environment",
+"bonn":"GS3 Climate Change & Global Agreements; GS2 International Institutions (UN, WTO, IMF, SCO...) | Environment",
+"vital":"GS3 Climate Change & Global Agreements | Environment",
+"soe":"GS3 Pollution, Waste & Air Quality; ESS Environment & Nature | Environment",
+"mental":"GS2 Health | Polity",
+"euheat":"GS3 Disaster Management; GS1 Urbanization & Smart Cities | Environment",
+"hydro":"GS3 Infrastructure; GS1 Minerals, Energy & Industry | Economy",
+"steelcarbon":"GS3 Climate Change & Global Agreements | Environment",
+"rules":"GS3 Pollution, Waste & Air Quality | Environment",
+"newsp":"GS3 Wetlands, Biodiversity & Conservation | Environment",
+}

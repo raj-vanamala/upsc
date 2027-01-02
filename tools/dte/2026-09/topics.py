@@ -1,0 +1,116 @@
+# September 2026. Written from web search summaries (the English site refuses automated reading) plus open pages. a = numbers in articles.json.
+PART="September notes were written from web search summaries and open pages of 28 sources, several of them from other sites. They are shorter than May's and do not cover every September article. Open the source before quoting a figure."
+L=[]
+def T(id,pri,t,a,gist,facts,mains,q,trap=(),bg=()):
+    L.append(dict(id=id,pri=pri,pap=[],subj="",t=t,a=a.split(),gist=gist,facts=list(facts),mains=list(mains),q=q,trap=list(trap),bg=list(bg),kw=[]))
+T("septdrought","A","Monsoon leaves with half of India dry","001 002 003",
+"As the monsoon began to withdraw, around 52% of India's area was dry or in drought. The government cut its foodgrain target for the year.",
+["16 September: about 52% of the area dry or in drought (IIT Gandhinagar's India Drought Monitor).","1 June to 22 September: 706.9 mm of rain against a normal of 832.4 mm, 15% below.","54 major reservoirs held less than 80% of their normal storage.","Kharif area on 11 September: 109.65 million hectares, 1.6 million less than last year.","29 September: 2026-27 foodgrain target set at 373.93 million tonnes, with 177.72 million tonnes from rabi."],
+["Drought moves in steps: rain, then soil moisture, then reservoirs and wells, then income and food prices.","Rabi depends on soil moisture and stored water, so a poor monsoon costs two seasons.","Actions before rabi: shift from wheat to gram and mustard in dry areas, release buffer stock to calm prices, early wage work and fodder."],
+"A monsoon failure is felt most after the monsoon ends. Discuss with reference to rabi crops, reservoirs and rural incomes. (15 marks, 250 words)",
+["15% was the deficit on 22 September. The final season figure was about 13%."],
+["Drought relief is paid first from the State Disaster Response Fund. The National Disaster Response Fund adds to it in severe cases."])
+T("planetary","A","Planetary Health Check 2026: seven of nine limits crossed","004 005 006",
+"The Potsdam Institute's yearly check says seven of the nine planetary boundaries are crossed, and all seven are at their worst recorded level.",
+["Crossed: climate change, biosphere integrity, land system change, freshwater change, nutrient flows (nitrogen and phosphorus), novel entities and ocean acidification.","Not crossed: ozone depletion and atmospheric aerosols. Both improved over the last decade.","Ocean acidification was the latest to be crossed, in 2025.","South Asia: aerosol level (optical depth) about 0.32, above the proposed regional limit of 0.25."],
+["Use it as a frame for essays and GS3: it links climate, water, farming, chemicals and oceans.","Ozone is the proof that global action works, because of the Montreal Protocol.","For India: aerosols are safe globally but not regionally. They affect health and the monsoon."],
+"The planetary boundaries approach shows that climate change is only one part of the ecological crisis. Discuss. (15 marks, 250 words)",
+["A boundary is a safe limit, not a tipping point.","Aerosols are within the global limit but beyond the regional limit in South Asia."],
+["The concept was proposed in 2009 by a group led by Johan Rockström."])
+T("overshoot","A","UNEP: the world will pass 1.5°C, so limit the overshoot","007 008",
+"A UNEP report in early September says crossing 1.5°C is now expected. The aim must be to keep the overshoot small and short, then come back.",
+["Human-caused warming is close to 1.4°C and rising by about 0.25°C per decade.","Carbon budget left from 2026 for a 50% chance of 1.5°C: about 130 billion tonnes of CO2, roughly three years of present emissions.","Current policies lead to about 2.6°C by 2100.","Five more years of high emissions add about 0.1°C. Reversing that would need removal of about 220 billion tonnes of CO2."],
+["Overshoot, peak and decline is the new phrase. It is not permission to delay.","Some harm cannot be reversed: ice sheets, coral reefs and extinct species.","Equity: countries with small past emissions, such as India, should get more of the remaining budget and finance for carbon removal."],
+"Accepting a temporary overshoot of 1.5°C must not become an excuse for delay. Examine. (15 marks, 250 words)",
+["This is different from the Emissions Gap Report, which UNEP released on 21 October 2026."],
+["Carbon removal: forests, soil, direct air capture, and bioenergy with carbon capture and storage."])
+T("wghats","A","Western Ghats: Karnataka rejects the seventh ESA draft","009 010 011",
+"On 22 September the Karnataka Assembly unanimously rejected the Centre's seventh draft for an Ecologically Sensitive Area (ESA) in its present form.",
+["Draft of 27 July 2026: 56,825.7 sq km across six states.","Karnataka wants only notified and actual forest included, and farms, plantations and homes left out.","It also wants a survey on the ground, and a committee led by a retired judge.","Gadgil panel (2011): almost the whole Ghats in three zones. Kasturirangan group (2013): about 37%, around 60,000 sq km, using satellite maps."],
+["Core conflict: science draws lines by ecology, while people live by village and farm boundaries.","The law allows the Centre to notify, but protection fails without local consent.","Way forward: survey with gram sabhas, clear list of what stays allowed, and payment to villages for ecosystem services.","Delay has a cost: quarrying and building continue while drafts lapse."],
+"Why has the Western Ghats Ecologically Sensitive Area remained a draft for over a decade? Suggest a way to reconcile conservation with livelihoods. (15 marks, 250 words)",
+["ESA here is made under the Environment (Protection) Act, 1986. Eco-sensitive zones around parks also use this Act, but they are a different thing.","The six states are Gujarat, Maharashtra, Goa, Karnataka, Kerala and Tamil Nadu."],
+["The Western Ghats are a World Heritage Site (2012) and one of the world's biodiversity hotspots."])
+T("gec3","A","Green Energy Corridor Phase III approved","012 013 014",
+"On 30 September the Cabinet approved a transmission and battery scheme to carry up to 135 GW of renewable power within states.",
+["Outlay: about Rs 1,86,405 crore. Transmission Rs 1,36,378 crore, batteries Rs 50,000 crore.","Batteries: 50 GWh. Central support: Rs 54,082 crore. Target year: 2032-33.","New projects will be awarded by tariff-based competitive bidding.","About 6,900 GWh of renewable power could not be sent out in 2025-26 because lines were not ready.","Electricity use in September 2026: 162 billion units, 11.3% more than a year earlier."],
+["Solar parks take about one to two years to build, but lines take longer. Plan lines first.","Batteries near the source reduce the need for lines and serve the evening peak.","Other fixes: land and forest clearances, state utility finances and local grid skills."],
+"Transmission, not generation, is the weak link in India's renewable energy plan. Discuss. (15 marks, 250 words)",
+["Phase III is for lines within states (intra-state). Lines between states are a separate system."],
+["Phases I and II of the Green Energy Corridor began in 2015-16 and 2021-22."])
+T("migbirds","A","45% of migratory bird species are declining","015 016",
+"BirdLife's State of the World's Birds report, released in Nairobi on 11 September, looked at migratory birds and their routes for the first time.",
+["45% of 1,843 migratory species are falling in number. 14% are rising.","200 species, about one in nine, are threatened with extinction.","East Asian-Australasian Flyway: 53% of species declining.","The Nairobi Flyways Declaration was signed at the Global Flyways Summit."],
+["A migratory bird needs every stop to be safe. Losing one wetland can break the whole route.","Threats: drained wetlands, hunting, power lines, wind turbines and climate change.","India's role: most of it lies on the Central Asian Flyway, so wetland protection here helps many countries."],
+"Protecting migratory birds needs cooperation along the whole flyway. Discuss India's role. (10 marks, 150 words)",
+["45% is the share of species declining. It does not mean 45% of birds are gone."],
+["India hosted the 13th meeting on the Convention on Migratory Species at Gandhinagar in 2020. This convention is also called the Bonn Convention."])
+T("salborer","A","1.56 lakh sal trees to be cut to stop a beetle","017 018",
+"The Centre allowed the felling of 1,56,319 sal trees in Madhya Pradesh after an outbreak of the sal borer beetle.",
+["Dindori: 1,46,784 trees. Anuppur (Amarkantak area): 9,535 trees.","About 90% of Dindori's affected trees are in the Karanjia range.","Trap trees: cut logs attract the beetles, and villagers are paid Rs 2 for each insect.","19,25,118 insects had been bought so far."],
+["For: infested trees cannot recover, and removal slows the spread.","Against: bare slopes in the Maikal hills erode, and Gond and Baiga families lose sal seed and resin.","Lasting answer: mixed forests, early removal of dead wood and regular surveys, as single-species stands are weak."],
+"Is large-scale felling a sound answer to forest pests? Discuss with the example of the sal borer. (10 marks, 150 words)",
+["Sal borer is a beetle whose larvae feed inside the trunk. It is not a fungus."],
+["The Narmada, Son and Johilla rivers begin in the Amarkantak area. Sal is a tree of moist deciduous forests."])
+T("eiafollow","B","Clearance rules after the Vanashakti ruling; Aravalli deadline","019 020 021",
+"Three follow-ups came in September: a new memo on old violation cases, longer clearance for ports, and a firm date for the Aravalli report.",
+["30 September: Environment Ministry memo explains how pending violation cases will move on the PARIVESH portal.","Ports, harbours, breakwaters and dredging: clearance valid for 20 years, extendable by 5 years after a review of safeguards.","7 September: the Supreme Court refused six more months for the Aravalli expert panel and set 30 November as the deadline."],
+["Longer validity helps investors, but coasts change quickly. Mid-term review should be strict.","The Aravalli case shows that a definition can decide how much land is protected."],
+"How do definitions and procedures shape environmental protection in India? Illustrate with recent examples. (15 marks, 250 words)",
+["PARIVESH is the online system for green clearances. It is not a law."],
+["The panel gave its report later. By December the Court had it on record, and the next hearing was listed for 12 January 2027."])
+T("foplabel","A","Warning labels on packed food: Supreme Court loses patience","022 023",
+"The Supreme Court questioned the food regulator's delay on front-of-pack labels for food high in fat, sugar and salt, and reserved its order on 28 September.",
+["Case: 3S and Our Health Society v. Union of India.","Bench: Justices J B Pardiwala and K Vinod Chandran.","The regulator had asked for one year of voluntary use."],
+["Right to health and the right to know both support clear labels.","Choice of design matters: warning signs tell people what to avoid, while star ratings can make poor food look acceptable.","Industry fears lost sales. Small firms need time and help."],
+"Front-of-pack warning labels are a low-cost tool against lifestyle diseases. Discuss the hurdles in adopting them in India. (10 marks, 150 words)",
+["FSSAI is a statutory body under the Food Safety and Standards Act, 2006, and works under the Health Ministry."],
+["Later: on 26 November 2026 the Court ordered a revised mandatory draft within 10 weeks. The September hearing was not the final order."])
+T("hydrogenhubs","B","Green hydrogen: big plans, 2% built","024",
+"A WRI India study in September found Gujarat the best-placed state for green hydrogen hubs, but very little capacity has come up in India.",
+["Commissioned so far: about 0.34 million tonnes, 2% of the identified capacity.","Water availability ranks third among the factors for choosing a site."],
+["The limits are demand, cost and water, not ambition.","Start with users who already need hydrogen: fertiliser plants and refineries."],
+"What holds back green hydrogen in India? (10 marks, 150 words)",
+["Green hydrogen is made by splitting water with renewable power. Grey hydrogen comes from natural gas."],
+["The National Green Hydrogen Mission aims for 5 million tonnes a year by 2030."])
+T("so2norms","B","Sulphur dioxide from coal plants: court sends case to NGT","025",
+"On 8 September a petition asked the Supreme Court to make coal plants meet sulphur dioxide limits. The Court told the petitioner to go to the National Green Tribunal.",
+["The petition asked for desulphurisation units at category A plants, those nearest to big cities."],
+["Sulphur dioxide turns into fine particles in the air, so it harms people far from the plant.","Cost against health: units raise power cost slightly, but pollution costs are paid by the public."],
+"Should all coal power plants be made to control sulphur dioxide? Discuss. (10 marks, 150 words)",
+["Flue gas desulphurisation removes sulphur dioxide, not carbon dioxide."],
+["In July 2025 the Environment Ministry exempted most coal plants from installing these units, depending on location."])
+T("newspsep","B","New species of September","026 027 028",
+"September brought a mountain toad, a deep-sea eel and a legless amphibian. Full exam points are in the Species Atlas.",
+["Phawngpui toad: from Phawngpui National Park, Mizoram, above 2,000 metres.","A conger eel named after the fisheries institute CMFRI: caught about 300 metres deep off Kollam, Kerala, during a Deep Ocean Mission survey.","Gegeneophis chandgadi: a legless amphibian from a village backyard in Maharashtra's Western Ghats."],
+["Finds came from a park, the deep sea and a backyard. Conservation cannot stop at park boundaries."],
+"New species are often found outside protected areas. What does this mean for conservation policy? (10 marks, 150 words)",
+["Caecilians are amphibians, not snakes or worms."],
+["Phawngpui, also called the Blue Mountain, is the highest peak in Mizoram."])
+PY={
+"septdrought":["GS3 2014|Drought has been recognized as a disaster","GS3 2020|Suggest measures to improve water storage","GS3 2024|Elucidate the importance of buffer stocks"],
+"planetary":["GS3 2022|Discuss global warming and mention its effects"],
+"overshoot":["GS3 2025|Write a review on India’s climate commitments","GS3 2022|Discuss global warming and mention its effects"],
+"wghats":["GS1 2021|Differentiate the causes of landslides"],
+"gec3":["GS3 2021|Explain the purpose of the Green Grid Initiative","GS3 2022|Do you think India will meet 50 percent"],
+"migbirds":["GS3 2018|What is wetland?"],
+"salborer":["GS1 2020|Examine the status of forest resources of India"],
+"eiafollow":["GS4 2022|The Supreme Court has banned mining in the Aravalli","GS3 2014|Environmental Impact Assessment studies are increasingly"],
+"foplabel":["GS2 2024|In a crucial domain like the public healthcare"],
+"newspsep":["GS3 2018|How does biodiversity vary in India?"],
+}
+QP={}
+U={
+"septdrought":"GS3 Agriculture & Cropping Patterns; GS1 Atmosphere, Climate & Oceans | Geography",
+"planetary":"GS3 Climate Change & Global Agreements; ESS Environment & Nature | Environment",
+"overshoot":"GS3 Climate Change & Global Agreements | Environment",
+"wghats":"GS3 Wetlands, Biodiversity & Conservation; GS1 Geophysical Phenomena & Geography Features | Environment",
+"gec3":"GS3 Infrastructure; GS1 Minerals, Energy & Industry | Economy",
+"migbirds":"GS3 Wetlands, Biodiversity & Conservation | Environment",
+"salborer":"GS3 Wetlands, Biodiversity & Conservation; GS1 Agriculture, Food & Forests | Environment",
+"eiafollow":"GS3 EIA, Mining & Development Impact; GS2 Judiciary, Tribunals & Dispute Redressal | Environment",
+"foplabel":"GS2 Health; GS3 Food Processing Industries | Economy",
+"hydrogenhubs":"GS3 Infrastructure | Science & Tech",
+"so2norms":"GS3 Pollution, Waste & Air Quality | Environment",
+"newspsep":"GS3 Wetlands, Biodiversity & Conservation | Environment",
+}

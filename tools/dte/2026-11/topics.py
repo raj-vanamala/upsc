@@ -1,0 +1,118 @@
+# November 2026. Written from web search summaries (the English site refuses automated reading) plus open pages. a = numbers in articles.json.
+PART="November notes were written from web search summaries and open pages of 23 sources, several of them from other sites. They are shorter than May's and do not cover every November article. Open the source before quoting a figure."
+L=[]
+def T(id,pri,t,a,gist,facts,mains,q,trap=(),bg=()):
+    L.append(dict(id=id,pri=pri,pap=[],subj="",t=t,a=a.split(),gist=gist,facts=list(facts),mains=list(mains),q=q,trap=list(trap),bg=list(bg),kw=[]))
+T("cop31","A","COP31 at Antalya ends without its main deal","001 002 003",
+"The climate summit in Antalya, Türkiye, ran 50 hours over time and still failed to adopt its main text, the 'Antalya pact'.",
+["The pact was rejected by the EU, the UK and several vulnerable countries, as it lacked clear words on fossil fuels and finance.","Türkiye hosted, while Australia led the negotiations. The United States sent no delegation.","The mitigation work programme was blocked and moved to Bonn in 2027. The just transition mechanism was pushed to COP32.","One gain: the Adaptation Fund can now get 5% of the revenue from the UN carbon market under Article 6.4.","India said fair access to the remaining carbon budget is 'non-negotiable', and warned against one-sided trade measures."],
+["Two gaps blocked the deal: rich countries wanted stronger words on fossil fuels, and poor countries wanted money.","Decisions need consensus, so a few countries can stop everything. This raises the question of reforming how COPs decide.","For India: keep to equity and finance, and build results through smaller groups such as the International Solar Alliance.","Other agreed items still stand, so 'total failure' is too strong a phrase."],
+"Is the consensus-based climate process still fit for purpose? Discuss with reference to the outcome of COP31. (15 marks, 250 words)",
+["The failed text was the cover decision. Several agenda items were still adopted.","Türkiye was the host, but the president of negotiations was from Australia."],
+["COP30 was held at Belem, Brazil, in 2025. COP32 is due in Ethiopia in 2027.","CBDR-RC means common but differentiated responsibilities and respective capabilities."])
+T("gramsabha","A","Supreme Court: no tribal land without Gram Sabha consent","004 005",
+"The Supreme Court cancelled land acquisition for a Dalmia Cement project in Sundargarh, Odisha, as the Gram Sabhas had not agreed.",
+["Prior consent of the Gram Sabha is a must in Scheduled Areas, under Section 41(3) of the 2013 land acquisition law.","For private companies, at least 80% of affected families must also consent.","The villages had passed resolutions against the project.","A mining lease does not remove the need for consent."],
+["Consent is stronger than consultation. This gives real weight to village self-rule.","Link it to the Samatha (1997) and Niyamgiri (2013) rulings on tribal land and consent.","Gaps remain: fake resolutions, weak social impact studies, and many states with weak PESA rules.","Way forward: video-recorded meetings, papers in the local language, and a share of mining profits."],
+"Gram Sabha consent is the strongest shield for tribal land, but only if it is genuine. Discuss. (15 marks, 250 words)",
+["The 2013 land law requires consent. PESA, 1996 speaks of consultation before land acquisition in Scheduled Areas.","Scheduled Areas are under the Fifth Schedule. Tribal Areas in four north-eastern states are under the Sixth."],
+["Sundargarh is a Fifth Schedule district. Case name: Bibol Toppo v. State of Odisha."])
+T("gcb26","A","Global Carbon Budget 2026: world dips, India rises","006",
+"Fossil emissions are likely to fall slightly worldwide in 2026, while India's are set to rise by 4.4%.",
+["World fossil carbon dioxide in 2026: 38.2 billion tonnes. With land-use change: 43.3 billion tonnes, up from 42.8 billion in 2025.","China's emissions may fall by 0.9%.","Carbon budget left for 1.5°C: 150 billion tonnes, less than four years of present emissions.","One reason for the fall is the blocking of the Strait of Hormuz, which cut oil supply and pushed solar and wind."],
+["India's slow growth in 2025 was not a lasting turn. A hot, dry year raises power demand and coal use.","A fall caused by an oil shock is not the same as a planned transition."],
+"Explain why India's emissions rose in 2026 after slowing in 2025. What does this say about its energy transition? (10 marks, 150 words)",
+["Two reports give two budgets: 150 billion tonnes here, and about 130 billion in UNEP's September report. Name the source when you quote.","Fossil emissions fell, but total emissions including land use rose."],
+["The Strait of Hormuz lies between Iran and Oman."])
+T("foplfinal","A","Supreme Court orders warning labels on packed food","007",
+"On 26 November the Supreme Court found the food regulator's label plan weak and ordered a stronger draft within 10 weeks.",
+["Case: 3S and Our Health Society v. Union of India, 2026 INSC 1275.","The rights to health, food and informed choice are part of Article 21, and the State must act to protect them.","Warnings will be red hexagons for food high in fat, sugar or salt.","Companies get 365 days to comply after the rules are notified.","FSSAI had first proposed star ratings in 2022. That draft drew over 14,000 comments."],
+["A positive duty: the State must act for health, not just avoid harm.","Warning signs work for people who cannot read long tables.","Debate: should a court decide label size and shape, or leave it to experts?"],
+"The right to health includes the right to know what we eat. Discuss in the light of the Supreme Court's 2026 ruling on food labels. (15 marks, 250 words)",
+["The labels are not yet compulsory. The regulator must first notify the rules."],
+["The revised draft is due in early February 2027. Check for it before the exam."])
+T("kharif26","A","Smaller kharif crop, slow rabi sowing","008 009 010",
+"The first estimate puts the kharif foodgrain crop at 167.1 million tonnes, lower than last year. Rabi sowing also began slowly.",
+["Kharif 2026-27: 1,671.43 lakh tonnes. This is 97.67 lakh tonnes above the five-year average.","2025-26 was a record year: 3,785.38 lakh tonnes of foodgrain in all.","Rabi area by mid-November: 178.25 lakh hectares, down 11.33%.","Down To Earth in November: about 47% of the country was dry or in drought."],
+["Record stocks give India a cushion, so food supply is safe. Farm incomes are not.","Less rural income reduces demand for goods, and dearer pulses and vegetables push up inflation.","Steps: short-duration crops, water budgets for each block, and quick crop insurance payments."],
+"How does a poor monsoon affect the Indian economy beyond agriculture? Discuss with reference to 2026. (15 marks, 250 words)",
+["The fall looks like 3.6% or 5.1% in different reports. They compare with the first estimate or the final figure of last year.","These are first estimates and will be revised."],
+["1 million tonnes is 10 lakh tonnes."])
+T("tigercorr","A","Which tiger corridors count? Mining in Gadchiroli","011 012 013",
+"Maharashtra's Chief Minister told forest officials in November to count only 32 listed tiger corridors when checking projects for wildlife clearance.",
+["The 32 corridors are those identified by the National Tiger Conservation Authority.","The dispute is about an iron ore project of Lloyds Metals in Gadchiroli that needs 937 hectares of forest land.","Maps in the approved tiger plan reportedly place much of the site in the Tadoba-Indravati corridor."],
+["Corridors let tigers move and mix. Without them, parks become islands and animals inbreed.","A short fixed list gives clarity to builders, but leaves out routes found by newer studies.","Way forward: update the corridor list with field data, and plan roads and mines around it from the start."],
+"Protecting tiger reserves without protecting corridors is a half measure. Discuss. (15 marks, 250 words)",
+["Corridors are not a category of protected area under the Wild Life (Protection) Act. They get cover through tiger conservation plans."],
+["The Tiger Authority is a statutory body set up after the 2006 amendment to the Wild Life (Protection) Act.","Tadoba is in Maharashtra and Indravati is in Chhattisgarh."])
+T("delhiair26","A","Delhi's air: vehicles matter more than stubble","014 015",
+"Delhi had its worst pre-Diwali week in three years. A CSE study found that transport was the largest source within the city.",
+["Fine particles (PM2.5) averaged 236 micrograms per cubic metre in the week before Diwali.","1 to 8 November: about 54% came from nearby districts, 33% from Delhi itself and 14% from stubble smoke.","Within Delhi's own share, transport was 52%."],
+["Air moves across state borders, so an airshed plan for the whole region is needed.","Emergency curbs under the graded action plan come late. Buses, clean fuel and dust control must work all year.","Blaming farmers alone is not supported by this data."],
+"Emergency measures cannot replace year-round control of air pollution. Discuss with reference to Delhi-NCR. (15 marks, 250 words)",
+["52% is transport's part of Delhi's own sources. It is not 52% of all the pollution in Delhi."],
+["The Commission for Air Quality Management is a statutory body under a 2021 Act. It runs the Graded Response Action Plan (GRAP)."])
+T("wmo26","A","WMO: 2026 among the four hottest years","016",
+"The World Meteorological Organization said in November that 2026 is likely to be one of the four warmest years, with a very strong El Niño building.",
+["January to September 2026 was about 1.47°C above the pre-industrial level.","The past 12 years have been the 12 warmest on record.","El Niño could be the strongest on record by December.","Oceans absorb 90% of the extra heat. Sea level is the highest on record."],
+["El Niño usually heats the year after it starts, so 2027 may be hotter. Heat action plans need money now.","For India: risk of a weak monsoon, heatwaves, lower wheat yield and bleached corals."],
+"How does a strong El Niño add to the risks of a warming world? Discuss with special reference to India. (15 marks, 250 words)",
+["El Niño is a natural cycle. It adds to global warming but does not cause it.","Crossing 1.5°C in one year does not break the Paris goal, which is judged over about 20 years."],
+["El Niño is the warming of the central and eastern tropical Pacific."])
+T("tb26","A","WHO TB report 2026: deaths fall, target missed","018",
+"WHO's report of 12 November says TB deaths in India fell by 38% between 2015 and 2025. India still has the most cases.",
+["World in 2025: an estimated 10.6 million people fell ill and 1.13 million died.","India: about 25% of cases and 23% of deaths. Death rate down from 28 to 18 per lakh.","WHO is reviewing its estimate of new cases in India. New figures are expected in early 2027.","Treatment success for ordinary TB in India: 94%."],
+["India aimed to end TB by 2025. Deaths fell, but the goal was missed.","TB is a disease of poverty: poor food, crowded homes and late diagnosis.","Next steps: food support, wider testing of people without symptoms, and care in private clinics."],
+"Why has India not been able to eliminate tuberculosis despite falling deaths? (15 marks, 250 words)",
+["The 38% is the fall in the death rate. The figure for new cases is under review, so do not quote an old one as current."],
+["TB is caused by a bacterium, Mycobacterium tuberculosis. Ni-kshay Poshan Yojana gives patients money for food."])
+T("bonded26","A","Supreme Court: bonded workers must get help in seven days","019 020 021",
+"On 2 November the Supreme Court ordered one common procedure across India for rescue and rehabilitation of bonded labourers.",
+["Financial help ordinarily within seven days of the release certificate.","Complaints ordinarily to be checked within 24 hours.","States must put the revised procedure in place within six months.","The Court said that rescue alone does not end bondage."],
+["Without work, land or credit, rescued families fall back into debt. Rehabilitation is the real test.","Most bonded workers today are migrants in brick kilns, farms and quarries. So two states must act together.","Link release to ration cards, job cards, housing and schooling."],
+"Bonded labour survives because rehabilitation fails, not because the law is weak. Discuss. (15 marks, 250 words)",
+["Article 23 bans forced labour and applies against private persons also, not only the State."],
+["The Bonded Labour System (Abolition) Act was passed in 1976. The leading case is Bandhua Mukti Morcha (1984)."])
+T("ccpi27","B","Climate Change Performance Index: India slips to 28th","017",
+"India fell five places to 28th in the index released at COP31, with a 'medium' rating.",
+["Score: 60.85. India has lost 18 places in two years.","The index covers 64 countries and the European Union.","The first three places are empty. Denmark is fourth.","India got a low rating for renewable energy overall, but a high one for its trend."],
+["Shows the gap between building solar plants and using their power.","Use with care: the index does not give much weight to low emissions per person."],
+"Why has India slipped in climate rankings despite rapid growth in renewable energy? (10 marks, 150 words)",
+["It is published by Germanwatch and the NewClimate Institute. It is not a UN index."],
+["Ranks begin at 4 because no country does enough in all areas."])
+T("newspnov","B","New species of November","022 023",
+"A damselfly from Assam and a very rare Himalayan plant were described. Exam points are in the Species Atlas.",
+["Dysphaea assamensis: a damselfly from Karbi Anglong, Assam. It was mistaken for a Myanmar species for decades.","Bupleurum oslense: a plant from near Osla village, Uttarakhand, at 2,550 metres. Only three adult plants were found."],
+["A species can be new to science and close to extinction at the same time. Surveys must come before roads and clearing."],
+"How can taxonomy help conservation? Illustrate. (10 marks, 150 words)",
+["Damselflies and dragonflies are in the same order (Odonata), but they are different groups."],
+["Damselflies usually fold their wings at rest. Dragonflies keep them open."])
+PY={
+"cop31":["GS3 2025|Write a review on India’s climate commitments","GS3 2021|Explain the purpose of the Green Grid Initiative"],
+"gramsabha":["GS3 2014|The Right to Fair Compensation and Transparency","GS3 2013|Article 244 of the Indian Constitution","GS1 2025|Does tribal development in India centre around","GS4 2016|Land needed for mining"],
+"gcb26":["GS3 2022|Discuss global warming and mention its effects"],
+"foplfinal":["GS2 2024|In a crucial domain like the public healthcare"],
+"kharif26":["GS3 2014|Drought has been recognized as a disaster","GS3 2024|Elucidate the importance of buffer stocks"],
+"tigercorr":["GS3 2018|How does biodiversity vary in India?"],
+"delhiair26":["GS3 2020|What are the key features of the National Clean Air","GS1 2015|Mumbai, Delhi and Kolkata are the three mega cities"],
+"wmo26":["GS3 2022|Discuss global warming and mention its effects","GS1 2024|What is sea surface temperature rise?"],
+"tb26":["GS2 2015|Public health system has limitations"],
+"bonded26":["GS4 2020|Migrant workers have always remained"],
+"ccpi27":["GS3 2022|Do you think India will meet 50 percent"],
+"newspnov":["GS3 2018|How does biodiversity vary in India?"],
+}
+QP={}
+U={
+"cop31":"GS3 Climate Change & Global Agreements; GS2 International Institutions (UN, WTO, IMF, SCO...) | Environment",
+"gramsabha":"GS2 Local Governance (Panchayats/ULBs); GS1 Tribal Issues & Development; GS3 EIA, Mining & Development Impact | Polity",
+"gcb26":"GS3 Climate Change & Global Agreements | Environment",
+"foplfinal":"GS2 Health; GS3 Food Processing Industries | Polity",
+"kharif26":"GS3 Agriculture & Cropping Patterns | Economy",
+"tigercorr":"GS3 Wetlands, Biodiversity & Conservation | Environment",
+"delhiair26":"GS3 Pollution, Waste & Air Quality; GS1 Urbanization & Smart Cities | Environment",
+"wmo26":"GS3 Climate Change & Global Agreements; GS1 Atmosphere, Climate & Oceans | Geography",
+"tb26":"GS2 Health | Science & Tech",
+"bonded26":"GS2 Poverty, Hunger & Inequality | Polity",
+"ccpi27":"GS3 Climate Change & Global Agreements | Environment",
+"newspnov":"GS3 Wetlands, Biodiversity & Conservation | Environment",
+}

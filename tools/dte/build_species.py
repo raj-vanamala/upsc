@@ -32,7 +32,7 @@ G=["Mammals","Birds","Reptiles","Amphibians","Fish","Insects","Other invertebrat
 out=[]
 for n,s in S.items():
     p=P.P_[n]; s["near"]=p["g"]; s["i"]=len(out); assert s["g"] in G,(n,s["g"]); s["news"].sort(key=lambda x:x["m"],reverse=True); out.append(s)
-json.dump(dict(species=out,q=qs,types=types,groups=G,asof="27 December 2026"),open(os.path.join(root,"public","data","species.json"),"w",encoding="utf8"),ensure_ascii=False,separators=(",",":"))
+json.dump(dict(species=out,q=qs,types=types,groups=G,asof="2 January 2027"),open(os.path.join(root,"public","data","species.json"),"w",encoding="utf8"),ensure_ascii=False,separators=(",",":"))
 import collections
 print(len(out),"species entries;",sum(s["ind"] for s in out),"India;",len(qs),"PYQs;",len(ids),"classified; direct",sum(bool(s["d"]) for s in out),"; months",collections.Counter(x["m"] for s in out for x in s["news"]))
 for t in types: print(len(t["q"]),t["t"],"| since 2020:",sum(qs[i]["y"]>=2020 for i in t["q"]),"| 2011-19:",sum(2011<=qs[i]["y"]<2020 for i in t["q"]))

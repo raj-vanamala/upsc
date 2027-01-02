@@ -1,0 +1,43 @@
+# name | HQ | status | sites;sites | products | note | source
+## Defence PSUs: older companies and shipyards (9)
+Hindustan Aeronautics Ltd (HAL) | Bengaluru | Maharatna | Bengaluru;Nashik;Koraput;Kanpur;Lucknow;Korwa (Amethi);Hyderabad;Tumakuru | Tejas, Su-30MKI, Dhruv, Prachand, Dornier-228, HTT-40, engines | 20 production divisions and 10 R&D centres in 7 States. | A
+Bharat Electronics Ltd (BEL) | Bengaluru | Navratna | Bengaluru;Ghaziabad;Panchkula;Kotdwar;Hyderabad;Machilipatnam;Navi Mumbai;Pune;Chennai | Radars, Akashteer, IACCS, electronic warfare, night vision | First defence PSU to reach 100% renewable electricity. | A
+Bharat Dynamics Ltd (BDL) | Hyderabad | Miniratna I | Hyderabad;Bhanur;Visakhapatnam | Akash, Astra, anti-tank missiles, Varunastra | Main missile producer. | A
+BEML Ltd | Bengaluru | Schedule A | Bengaluru;Kolar;Mysuru;Palakkad | Heavy trucks, trawls, mine buriers, recovery vehicles, metro coaches | Government holds about 54%. | A
+Mishra Dhatu Nigam (MIDHANI) | Hyderabad | Miniratna I | Hyderabad;Rohtak | Titanium, superalloys, special steel, armour | Makes metals for submarines, missiles and ISRO. | A
+Mazagon Dock Shipbuilders (MDL) | Mumbai | Navratna | Mumbai | Destroyers, frigates, Kalvari submarines | Only Indian yard proven in both destroyers and conventional submarines. Bought 51% of Colombo Dockyard. | A
+Garden Reach Shipbuilders and Engineers (GRSE) | Kolkata | Navratna (reported June 2026) | Kolkata | Frigates, corvettes, survey ships, Bailey bridges | Has built 118 warships, the most by any Indian yard. | AN
+Goa Shipyard Ltd (GSL) | Vasco da Gama | Miniratna I, raised to Schedule A in 2026 | Goa | Patrol vessels, frigates, corvettes | | YA
+Hindustan Shipyard Ltd (HSL) | Visakhapatnam | Miniratna I (October 2025) | Visakhapatnam | Diving support and fleet support ships, submarine refits | Came to the Defence Ministry in 2010. | A
+## Defence PSUs: seven formed from the Ordnance Factory Board (1 October 2021)
+Munitions India Ltd (MIL) | Pune | Miniratna I | Pune;Nagpur;Chandrapur;Bolangir | Ammunition, explosives, Pinaka rockets | India's biggest ammunition maker. | A
+Armoured Vehicles Nigam (AVNL) | Chennai | Miniratna I | Avadi (Chennai);Medak;Jabalpur | T-90, T-72, Arjun, BMP-2 | | A
+Advanced Weapons and Equipment India (AWEIL) | Kanpur | | Kanpur;Jabalpur;Ishapore;Korwa (Amethi);Tiruchirappalli | Dhanush, Sharang, rifles, naval guns | About 94% Indian content. | A
+Troop Comforts Ltd (TCL) | Kanpur | | Kanpur;Shahjahanpur;Chennai | Uniforms, high-altitude clothing, tents | | A
+Yantra India Ltd (YIL) | Nagpur | Miniratna I (January 2026) | Nagpur;Jabalpur;Ishapore | Shell bodies, metal parts | 8 production units. | YA
+India Optel Ltd (IOL) | Dehradun | Miniratna I, raised to Schedule A | Dehradun;Chandigarh | Tank sights, rifle sights, binoculars | | YA
+Gliders India Ltd (GIL) | Kanpur | | Kanpur | Parachutes | Only defence PSU for parachutes. | A
+## Public sector, but not under the Defence Ministry
+Cochin Shipyard (CSL) | Kochi | | Kochi | INS Vikrant, shallow water craft | Under the Ministry of Ports, Shipping and Waterways. |
+ECIL | Hyderabad | | Hyderabad | Secure communication, fuses, jammers | Under the Department of Atomic Energy. |
+NewSpace India Ltd (NSIL) | Bengaluru | | Bengaluru | GSAT-7C satellite for the Air Force | Under the Department of Space. | Y
+## Joint ventures
+BrahMos Aerospace | New Delhi | DRDO 50.5%, Russia 49.5% | Hyderabad;Nagpur;Thiruvananthapuram;Lucknow | BrahMos | Lucknow unit opened in May 2025, in the Uttar Pradesh corridor. | N
+Indo-Russian Rifles (IRRPL) | Korwa | India 50.5%, Russia 49.5% | Korwa (Amethi) | AK-203 | |
+Tata and Airbus | Vadodara | Private | Vadodara | C-295 | First private military aircraft line in India. | Y
+Tata-Boeing Aerospace | Hyderabad | Private | Hyderabad | Apache fuselages | |
+Tata-Lockheed Martin Aerostructures | Hyderabad | Private | Hyderabad | C-130J tail sections | |
+Kalyani-Rafael (KRAS) | Hyderabad | Private | Hyderabad | Missile kits, Spike | With Rafael of Israel. |
+SAFHAL | Bengaluru | HAL and Safran | Bengaluru | Aravalli helicopter engine | | Y
+BEL-Safran | Bengaluru | BEL and Safran | Bengaluru | HAMMER guided weapon | | YA
+## Private companies
+Larsen and Toubro | Mumbai | Private | Hazira (Surat);Kattupalli (Chennai);Pune;Coimbatore | K9 Vajra, Zorawar, submarine hulls, ships, launchers | |
+Tata Advanced Systems | Hyderabad | Private | Hyderabad;Vadodara;Vemagal (Kolar);Bengaluru | C-295, ATAGS, WhAP, H125, loitering munitions | | Y
+Bharat Forge / Kalyani Strategic Systems | Pune | Private | Pune | ATAGS, carbines, marine gas turbine sets | Leads the AMCA prototype consortium. | YN
+Adani Defence and Aerospace | Ahmedabad | Private | Hyderabad;Kanpur;Gwalior;Bengaluru | Drishti-10 drone, ammunition, small arms | Kanpur ammunition complex lies in the Uttar Pradesh corridor. |
+Solar Industries | Nagpur | Private | Nagpur | Nagastra-1, Pinaka rockets, explosives | |
+Mahindra Defence | Mumbai | Private | Pune;Faridabad | Armoured vehicles, M777 assembly | |
+ideaForge | Navi Mumbai | Private | Navi Mumbai | SWITCH drone | |
+Data Patterns | Chennai | Private | Chennai | Radars, avionics | Partner in AMCA prototypes. | N
+NIBE | Pune | Private | Pune | Loitering munitions | | Y
+Accord Software and Systems | Bengaluru | Private | Bengaluru | Satellite navigation jammers for the Navy | Order of Rs 449 crore, June 2026. | Y

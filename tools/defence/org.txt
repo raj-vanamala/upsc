@@ -1,0 +1,42 @@
+# name | head | HQ | what it does | watch out | source
+## 1. Constitution and political control
+President | President of India | New Delhi | Supreme Commander of the Defence Forces (Article 53(2)). Acts on the advice of the Council of Ministers. | Supreme command is formal; its exercise is regulated by law. |
+Parliament | | New Delhi | Makes defence law (Union List entries 1 and 2), votes the budget, questions the government, and may limit fundamental rights of the forces (Article 33). | The Standing Committee on Defence examines demands for grants; it does not approve weapons deals. |
+Cabinet Committee on Security (CCS) | Prime Minister | New Delhi | Final political decision on war, national security and the largest weapons purchases. Members: PM, Defence, Home, External Affairs, Finance. | The Defence Minister does not chair it. |
+Defence Minister (Raksha Mantri) | Rajnath Singh | New Delhi | Heads the Ministry of Defence. Chairs the Defence Acquisition Council. | |
+Nuclear Command Authority | Political Council: Prime Minister. Executive Council: National Security Adviser | New Delhi | Only the Political Council can authorise use of nuclear weapons. The Executive Council advises and carries out orders. | The President or the CDS does not authorise nuclear use. |
+## 2. Security advice and planning
+National Security Council (NSC) | Prime Minister | New Delhi | Top advisory body on national security, set up in 1998. Supported by the Strategic Policy Group, the National Security Advisory Board and a Secretariat. | Advisory, and not created by a statute. |
+National Security Adviser | Ajit Doval | New Delhi | Secretary of the NSC; heads the Executive Council of the nuclear command and the Defence Planning Committee. | |
+Defence Planning Committee (2018) | National Security Adviser | New Delhi | Prepares national security strategy, defence capability plan and export strategy. | Chaired by the NSA, not by the CDS. |
+Chiefs of Staff Committee (COSC) | Chief of Defence Staff (permanent chairman) | New Delhi | Brings the three service chiefs together on joint matters. | |
+## 3. Ministry of Defence: five departments
+Department of Defence | Defence Secretary: Rajesh Kumar Singh (term extended to 31 October 2027) | New Delhi | Policy, budget, Parliament, cooperation with other countries. Coordinates all five departments. Coast Guard, Border Roads, NCC and defence estates fall here. | Coast Guard is here, not under Military Affairs. | YA
+Department of Military Affairs (2019) | Chief of Defence Staff: General N S Raja Subramani (since 31 May 2026) | New Delhi | Army, Navy, Air Force, jointness, restructuring of commands, promotion of Indian equipment. | Newest of the five departments. CDS is its Secretary. | YA
+Department of Defence Production | Secretary (Defence Production) | New Delhi | 16 defence public sector undertakings, licensing, exports, indigenisation, quality assurance. | Ordnance Factory Board was dissolved on 1 October 2021. | A
+Department of Defence Research and Development | Secretary and Chairman DRDO: Dr Jagannath Nayak (since 2 December 2026) | New Delhi | DRDO, its 36 laboratories and units, and the Aeronautical Development Agency. | DRDO designs; companies produce. | YA
+Department of Ex-Servicemen Welfare (2004) | Secretary | New Delhi | Pensions, resettlement, health scheme (ECHS), Kendriya Sainik Board. | | A
+## 4. The three services
+Indian Army | General Dhiraj Seth (since 30 June 2026) | New Delhi | Land defence. Seven commands: Northern (Udhampur), Western (Chandimandir), Eastern (Kolkata), Southern (Pune), Central (Lucknow), South Western (Jaipur), Training (Shimla). | Corps and their headquarters were asked in Prelims 2026: 33 Corps is at Sukna, near Siliguri. | Y
+Indian Navy | Admiral Krishna Swaminathan (since 31 May 2026) | New Delhi | Sea defence. Three commands: Western (Mumbai), Eastern (Visakhapatnam), Southern (Kochi, training). | | Y
+Indian Air Force | Air Chief Marshal Ashutosh Dixit (since 31 October 2026) | New Delhi | Air defence. Seven commands: Western (New Delhi), Eastern (Shillong), Central (Prayagraj), South Western (Gandhinagar), Southern (Thiruvananthapuram), Training (Bengaluru), Maintenance (Nagpur). | | Y
+New Army formations | | Borders | Rudra brigade (all arms together), Bhairav battalion (light commando), Shaktibaan regiment and Divyastra battery (artillery with drones), Ashni platoon (drones in every infantry battalion). | Learn name and type of unit together; they make easy matching questions. | A
+## 5. Joint (tri-service) bodies
+Headquarters Integrated Defence Staff | Air Marshal Tejinder Singh, CISC (since 1 July 2026) | New Delhi | Staff support to the CDS and the Chiefs of Staff Committee. Released Defence Forces Vision 2047 in March 2026. | | Y
+Andaman and Nicobar Command (2001) | Commander-in-Chief, rotated among services | Sri Vijaya Puram | India's first joint theatre-type command. Watches the Malacca Strait approach. | |
+Strategic Forces Command (2003) | Commander-in-Chief | New Delhi | Manages and operates nuclear weapons and delivery systems under the Nuclear Command Authority. | It executes; it does not authorise. |
+Defence Cyber Agency | Two-star officer | New Delhi | Military cyber operations and cyber defence. | Civil cyber incidents go to CERT-In. |
+Defence Space Agency | Two-star officer | Bengaluru | Military space operations. Plan to expand it into an interim Space Command in four phases over four years. | | A
+Armed Forces Special Operations Division | Two-star officer | New Delhi | Joint special operations: Para (SF), MARCOS, Garud. | |
+Integrated theatre commands (proposed) | To be decided | | One commander would control all Army, Navy and Air Force units in a region. Blueprint ready; awaiting approval by the Cabinet Committee on Security at end-2026. | Not yet notified. The legal step already taken is the Inter-Services Organisations Act, 2023. | N
+## 6. Coast Guard, border and support bodies
+Indian Coast Guard (1978) | Director General | New Delhi | Maritime law enforcement, search and rescue, pollution response, coastal security in territorial waters. | Under the Ministry of Defence, not Home. | YA
+Border Roads Organisation (1960) | Director General Border Roads | New Delhi | Strategic roads, bridges, tunnels, airfields. Spent a record Rs 17,634 crore in 2025-26. Nimmu-Padam-Darcha road (298 km) opened on 15 October 2026. | Under the Department of Defence. | Y
+National Cadet Corps (1948) | Director General | New Delhi | Youth training under the NCC Act, 1948. | | A
+Directorate General of Quality Assurance | Director General | New Delhi | Checks quality of weapons and stores under Defence Production. | | A
+Defence Innovation Organisation | | New Delhi | Runs iDEX challenges for start-ups. | |
+MP-IDSA | Defence Minister is president | New Delhi | Think tank on defence and security. | | A
+## 7. Forces under other ministries
+Central Armed Police Forces | Ministry of Home Affairs | | BSF (Pakistan, Bangladesh borders), ITBP (China), SSB (Nepal, Bhutan), CRPF (internal security, Maoism), CISF (airports, plants), NSG (counter-terror). | Assam Rifles guards the Myanmar border: Home Ministry administers it, the Army has operational control. |
+Special Protection Group | Cabinet Secretariat | New Delhi | Security of the Prime Minister. SPG Act, 1988. | Not under the Home Ministry. |
+Department of Atomic Energy / ISRO | Prime Minister's portfolio | Mumbai / Bengaluru | Warheads and naval reactors; military satellites. | Neither is under the Defence Ministry. |

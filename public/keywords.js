@@ -123,7 +123,7 @@ const byN = (a, b) => b.n - a.n || b.yrs - a.yrs || a.l.localeCompare(b.l);
 /* ---------- shell ---------- */
 window.kwView = async function () {
   $("#kw").innerHTML = `<div class="mut">Loading keywords…</div>`;
-  try { await loadD(); await loadNotes(); } catch (e) { $("#kw").innerHTML = `<div class="card empty"><h3>Keyword data missing</h3><p class="mut">Run <code>python -X utf8 tools/mains_keywords/build_mains_keywords.py</code>.</p></div>`; return; }
+  try { await loadD(); } catch (e) { $("#kw").innerHTML = `<div class="card empty"><h3>Keyword data missing</h3><p class="mut">Run <code>python -X utf8 tools/mains_keywords/build_mains_keywords.py</code>.</p></div>`; return; }
   const h = location.hash, hv = h.match(/[?&]view=(\w+)/), ho = h.match(/[?&]open=([^&]+)/);   // #keywords?view=syl&open=polity:federalism...
   if (hv && VIEWS.some(v => v[0] === hv[1])) K.view = hv[1];
   const hp = h.match(/[?&]paper=(\w+)/); if (hp && (PAPERS.includes(hp[1]) || hp[1] === "GS" || hp[1] === "PSIR")) K.paper = hp[1];
@@ -163,16 +163,9 @@ function render(keepFocus) {
   if (pos !== null) { const i = $("#kwq"); i.focus(); i.setSelectionRange(pos, pos); }
 }
 
-/* ---------- Prep plan: keywords as a prioritised, trackable checklist linked to notes ---------- */
-let NIX = null, Q2N = {};                       // qid -> [{id,title,done}] from the notes index
-async function loadNotes() {
-  if (NIX) return; try { NIX = await (await fetch("/data/notes_index.json?v=" + Date.now())).json(); } catch (e) { NIX = { papers: [] }; }
-  NIX.papers.forEach(pp => pp.subjects.forEach(s => s.themes.forEach(t => t.topics.forEach(x => x.pyqs.forEach(q => (Q2N[q] = Q2N[q] || []).push({ id: x.id, title: x.title, done: x.status === "done" }))))));
-}
-const noteFor = s => { const c = {}; s.q.forEach(q => (Q2N[q] || []).forEach(t => { const k = t.id; c[k] = c[k] || { ...t, n: 0 }; c[k].n++; })); return Object.values(c).sort((a, b) => (b.done - a.done) || b.n - a.n)[0]; };
+/* ---------- Prep plan: keywords as a prioritised, trackable checklist ---------- */
 const RDY = () => { try { return JSON.parse(localStorage.getItem("kwReady") || "{}"); } catch (e) { return {}; } };
 window.kwReady = (eid, ev) => { if (ev) ev.stopPropagation(); const r = RDY(); if (r[eid]) delete r[eid]; else r[eid] = 1; try { localStorage.setItem("kwReady", JSON.stringify(r)); } catch (e) {} render(); const b = document.getElementById("kwrd-" + eid); if (b) b.textContent = r[eid] ? "✓ Ready" : "Mark ready"; };
-window.kwNote = (id) => { document.querySelectorAll(".kw-ov").forEach(x => x.remove()); if (typeof goNote === "function") goNote(id); };
 const short = t => { const s = t.split(/[:,(]/)[0].trim(); return s.length > 26 ? s.slice(0, 25) + "…" : s; };
 function tiers(L) {
   const must = [], high = [], hook = [], light = []; let rest = 0;
@@ -190,12 +183,12 @@ function tiers(L) {
 function planRows(list, key) {
   const r = RDY(), N = K.more[key] ? list.length : 25;
   return `<div class="wrap"><table class="kw-tbl kw-plan"><tr><th style="width:92px">Ready</th><th>Keyword</th><th>Qs</th><th>Years asked</th><th>Last</th><th>Signals</th><th>Go to</th></tr>
-   ${list.slice(0, N).map(s => { const nt = noteFor(s); return `<tr class="r ${r[s.id] ? "rd" : ""}" onclick="kwOpen('${s.id}')">
+   ${list.slice(0, N).map(s => { return `<tr class="r ${r[s.id] ? "rd" : ""}" onclick="kwOpen('${s.id}')">
     <td><button class="kw-tick ${r[s.id] ? "on" : ""}" onclick="kwReady('${s.id}',event)">${r[s.id] ? "✓ Ready" : "☐"}</button></td>
     <td><b>${esc(s.l)}</b><div class="mut" style="font-size:.74rem">${tinfo(s.t).i} ${esc(tinfo(s.t).l)}</div></td>
     <td class="n">${s.n}</td><td class="n">${s.yrs}</td><td class="n">${s.last}</td>
     <td class="sg">${tagH(s, ["ever", "rise", "new", "cross", "dorm"])}</td>
-    <td onclick="event.stopPropagation()" style="white-space:nowrap">${nt ? `<button class="btn g kw-go" title="${esc(nt.title)}" onclick="kwNote('${nt.id}')">📘 ${esc(short(nt.title))}${nt.done ? "" : " (planned)"}</button>` : ""}<button class="btn g kw-go" onclick="kwOpen('${s.id}')">PYQs (${s.n})</button></td></tr>`; }).join("")}</table></div>
+    <td onclick="event.stopPropagation()" style="white-space:nowrap"><button class="btn g kw-go" onclick="kwOpen('${s.id}')">PYQs (${s.n})</button></td></tr>`; }).join("")}</table></div>
    ${list.length > 25 ? `<button class="kw-more" onclick="kwMore('${key}')">${K.more[key] ? "show top 25" : `show all ${list.length}`}</button>` : ""}`;
 }
 function clusters(L) {
@@ -210,7 +203,7 @@ function vPlan(E) {
   const tier = (key, title, why, l, c) => l.length ? `<div class="card sp kw-tier" style="--c:${c}"><div class="kw-th"><div><h3>${title} <small>${l.length}</small></h3><p>${why}</p></div><div class="kw-tp"><b>${done(l)}/${l.length}</b> ready${bar(l, c)}</div></div>${planRows(l, key)}</div>` : "";
   const cl = clusters(L);
   return `<div class="card kw-how"><b>How to use this tab (10 minutes a day)</b><ol>
-    <li>Work down <b>Must know</b>. For each keyword, open <b>📘 Notes</b> or <b>PYQs</b>, then tick <b>Ready</b> once you can write 5 solid lines on it (definition, an example, a fact, a committee or case, a way forward).</li>
+    <li>Work down <b>Must know</b>. For each keyword, open <b>PYQs</b>, then tick <b>Ready</b> once you can write 5 solid lines on it (definition, an example, a fact, a committee or case, a way forward).</li>
     <li>Then <b>High value</b>. These are rising or shared with other papers: one note serves several answers.</li>
     <li>In the last month, revise <b>Current hooks</b> with fresh examples; keep <b>Revise lightly</b> at one-line level.</li></ol></div>
    ${cl.length ? `<div class="card sp"><h3>Asked together <small class="mut" style="font-weight:400">prepare these pairs as one unit; number = questions that use both</small></h3><div>${cl.map(([k, n]) => { const [a, b] = k.split("|"); return `<span class="kw-pair"><button class="kw-chip" onclick="kwOpen('${a}')">${esc(D.ents[a].l)}</button>+<button class="kw-chip" onclick="kwOpen('${b}')">${esc(D.ents[b].l)}</button><small>${n}</small></span>`; }).join("")}</div></div>` : ""}
@@ -342,7 +335,7 @@ window.kwOpen = async function (eid) {
   ov.innerHTML = `<div class="kw-pan"><button class="kw-x" onclick="this.closest('.kw-ov').remove()">✕ Close</button>
    <div class="mut" style="font-size:.78rem">${tinfo(ent.t).i} ${esc(tinfo(ent.t).l)}</div><h2>${esc(ent.l)}</h2>
    <div>${S ? tagH(S) : ""}</div>
-   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${(() => { const nt = noteFor({ q: all.map(([id]) => id) }); return nt ? `<button class="btn" onclick="kwNote('${nt.id}')">📘 Open notes: ${esc(short(nt.title))}${nt.done ? "" : " (planned)"}</button>` : ""; })()}<button class="btn g" id="kwrd-${eid}" onclick="kwReady('${eid}')">${RDY()[eid] ? "✓ Ready" : "Mark ready"}</button></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn g" id="kwrd-${eid}" onclick="kwReady('${eid}')">${RDY()[eid] ? "✓ Ready" : "Mark ready"}</button></div>
    <div class="mut" style="font-size:.85rem;margin-top:6px">${all.length} question${all.length > 1 ? "s" : ""} · ${all.reduce((a, [, v]) => a + v[3], 0)} marks · ${Object.keys(yc).length} different years · papers ${[...new Set(all.map(([, v]) => v[0]))].sort().map(PL).join(", ")}</div>
    <div class="kw-strip">${strip}</div>
    <div class="kw-sec">Syllabus points</div><div>${Object.entries(units).sort((a, b) => b[1] - a[1]).map(([u, n]) => `<span class="pill">${esc(PL(uinfo(u)[0]))} · ${esc(uinfo(u)[2])} · ${n}</span>`).join("")}</div>

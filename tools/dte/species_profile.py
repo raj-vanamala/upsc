@@ -93,3 +93,64 @@ P("Simonia lawbah and Hamataliwa papikonda","🕷️","","","","Meghalaya cave; 
 P("Mesalina bishnoi","🦎","","","","Near Gajner, Bikaner district, Rajasthan (Thar Desert)",["Named after the Bishnoi community, known for protecting wildlife and khejri trees.","Known only from the place where it was found."],["It is a lizard, not a snake or a plant."],"","SCI-U5-027",[("Mesalina bishnoi is a lizard of the Thar Desert.",True,"It was found near Gajner in Bikaner.")])
 P("Two new hoverflies of Bengal","🪰","","","","Gangetic plains of West Bengal",["Hoverflies look like bees or wasps but do not sting. Adults visit flowers and help pollination."],["Flies have one pair of wings. Bees and wasps have two pairs."],"","SCI-U3-024",[("Hoverflies are a kind of bee.",False,"They are flies that look like bees.")])
 P("Antaram idukki (tiger moth)","🦋","","","","Idukki, Kerala (Western Ghats)",["A new genus is a bigger find than a new species: it means no known genus fits the animal."],["Most moths are active at night. Most butterflies are active by day."],"","SCI-U3-013",())
+# ---- fact check 2 January 2027 ----
+# WPA: scanned text of Act 18 of 2022 (gazette, Himachal Pradesh forest department copy), page given in the comment. CITES: Schedule IV of the same Act, plus CoP20 (2025).
+# IUCN: category cited on each species' Wikipedia page. wpa "NO" = looked for in the Act and not listed.
+def C(n,add=(),mix=(),**k):
+    p=P_[n]
+    for a,v in k.items(): assert a in p; p[a]=v
+    p["pts"]+=list(add); p["mix"]+=list(mix)
+def R(n,key,a,b):
+    l=P_[n][key]
+    if key=="tf": i=[j for j,x in enumerate(l) if a in x[2]]; assert len(i)==1; l[i[0]][2]=l[i[0]][2].replace(a,b)
+    else: i=[j for j,x in enumerate(l) if a in x]; assert len(i)==1,(n,a); l[i[0]]=l[i[0]].replace(a,b)
+C("Dhole (Asiatic wild dog)",wpa="I") # p15
+C("Indian wolf and Tibetan wolf",iucn="VU") # p15; IUCN 2025
+R("Indian wolf and Tibetan wolf","pts","The Red List status shown is for the grey wolf species worldwide. The Indian lineage is far more threatened.","The IUCN assessed the Indian wolf separately for the first time in 2025: Vulnerable, about 2,900 to 3,300 mature animals. The grey wolf as a whole is Least Concern.")
+C("Nilgai (blue bull)",wpa="II",cites="III",add=["Schedule II of the Wildlife Act, not Schedule I like the blackbuck and chinkara. CITES Appendix III listing was made by Pakistan."]) # p39, p149
+C("Chinkara",cites="III",add=["CITES Appendix III listing was made by Pakistan."]) # p14, p149
+C("Striped hyena",wpa="I",cites="II",add=["CITES moved it up from Appendix III to Appendix II at the 2025 meeting in Samarkand."]) # p17
+C("Indian fox (Bengal fox)",wpa="I",cites="III",add=["India itself placed it in CITES Appendix III."]) # p17, p149
+C("Golden jackal",wpa="I",cites="III",add=["India itself placed it in CITES Appendix III."]) # p15, p149
+C("Indian crested porcupine",wpa="I") # p19
+C("Sambar and gaur",wpa="I",add=["Both are in Schedule I. Gaur is also in CITES Appendix I; sambar is not in CITES."],mix=["Chital (spotted deer) is in Schedule II, while sambar is in Schedule I."]) # p16, p21, p92, p39
+C("Amur falcon",wpa="I") # p23
+C("Montagu's harrier and pallid harrier",wpa="I") # p25
+C("Short-toed snake eagle",wpa="I") # p26
+C("Ashy-crowned sparrow-lark",wpa="II") # p56
+C("Sarus crane",wpa="I") # p23
+C("Sei whale",wpa="I") # p21
+C("Porites lutea",iucn="LC",wpa="I",add=["All stony corals are in Schedule I of the Wildlife Act and in CITES Appendix II."]) # p38
+C("Acropora corals",wpa="I",add=["All stony corals are in Schedule I of the Wildlife Act."]) # p38
+C("Himalayan yew",wpa="III",add=["Since the 2022 amendment, Schedule III lists the protected plants (19 entries, including yew, neelakurinji, pitcher plant and kuth). Before that it was Schedule VI."]) # p88
+C("Himalayan pangolin",wpa="I",add=["The Act lists the Indian and the Chinese pangolin in Schedule I. Himalayan animals were covered as Chinese pangolin."]) # p19
+C("Nilgiri marten and Salim Ali's fruit bat",iucn="VU",wpa="I",cites="III",add=["Status shown is for the marten. Salim Ali's fruit bat is Endangered and not in CITES. Both are in Schedule I."]) # p18, p15, p150
+C("African fruit bats",mix=["The Indian flying fox was once in the vermin list. It is now in Schedule II."]) # p39
+C("European honey bee",iucn="",add=["IUCN category: Data Deficient (2025)."])
+C("Lord Howe woodhen",iucn="EN",cites="I"); C("Bannerman's turaco",iucn="NT",cites="II"); C("Galápagos short-eared owl",cites="II")
+C("Amaltas (golden shower tree)",iucn="LC"); C("Cashew",iucn="LC"); C("European forest trees",iucn="LC"); C("Black rat and house mouse",iucn="LC")
+for n in ("Indian honey bee","Giant honey bee (rock bee)","Himalayan giant honey bee","Dwarf honey bee","Stingless bees","Sandalwood","Deodar","Neem, mahua, jamun, babul","Amaltas (golden shower tree)","Broom creeper","Grass pea (lakhori, teora)"): C(n,wpa="NO")
+C("Asiatic lion",add=["2025 census: 891 lions in Gujarat. CITES Appendix I covers only India's lions; African lions are in Appendix II."])
+C("Asian elephant",add=["First DNA-based count (released October 2025): 22,446 elephants, with Karnataka first at 6,013. It should not be compared with the older 2017 count of 29,964, because the method changed."])
+C("Cheetah",add=["Nine more cheetahs came from Botswana on 28 February 2026."])
+R("Cheetah","pts","from Namibia, then South Africa","from Namibia, then South Africa (2023)")
+R("White-rumped, Indian and slender-billed vultures","pts","Ketoprofen and aceclofenac are also banned for animals.","Ketoprofen and aceclofenac were banned for animals in 2023, and nimesulide in December 2024.")
+R("Olive ridley turtle","pts","Smallest and most abundant sea turtle, known","Most abundant sea turtle and among the smallest (Kemp's ridley is slightly smaller), known")
+R("Olive ridley turtle","tf","The olive ridley is the smallest and most abundant.","The olive ridley is the most abundant, and one of the smallest.")
+C("Tiger",add=["The national result of the 2026 estimation was not out on 2 January 2027, so 2022 is still the latest figure."])
+# added 2027-01-02 (July-September and December finds)
+P("Gangaichthys indonepalicus","🐟","","","","Borewells in West Champaran, Bihar, near the Nepal border",["New genus and species. Family Chaudhuriidae (earthworm eels).","No ribs, no body colour, and eyes covered by skin: signs of life in underground water.","Animals that live only in underground water are called stygobites."],["Three blind underground fish of 2026: Gitchak nakana and Rakthamichthys anchi are from Assam, this one is from Bihar."],"","",[("Gangaichthys indonepalicus was found in a cave in Meghalaya.",False,"It came from borewells in Bihar.")])
+P("Indian dory","🐟","","","","Deep sea off Kerala, eastern Lakshadweep Sea",["The name indica refers to the Indian Ocean.","Confirmed by body features and DNA together. This is called integrated taxonomy."],["Indian dory (Cyttopsis indica) and Indian mirror dory (Zenopsis prokofievi) are two different new fish, both from landings at Kollam."],"","",())
+P("Indian mirror dory","🐟","","","","Deep sea off southwest India",["Described by the Zoological Survey of India and CMFRI.","Named after a Russian fish scientist, Prokofiev."],["Not the same as the Indian dory (Cyttopsis indica)."],"","",())
+P("Ariosoma cmfriense (deep-sea eel)","🐍","","","","Arabian Sea off Kollam, Kerala",["A conger eel, which is a true fish.","Known from a single specimen.","The Deep Ocean Mission is run by the Ministry of Earth Sciences."],["CMFRI (Kochi) is under ICAR and the Agriculture side. It is not under the Ministry of Earth Sciences."],"","",[("Eels are reptiles that returned to the sea.",False,"Eels are fish. Sea snakes are reptiles.")])
+P("Phawngpui toad","🐸","","","","Phawngpui National Park, Lawngtlai district, Mizoram",["Phawngpui (Blue Mountain) is the highest peak of Mizoram, about 2,157 m.","Has a thin cream to pale yellow line along the back.","A species found on one mountain top cannot move higher as the climate warms."],["Toads are amphibians of the same order as frogs (Anura)."],"","",[("Phawngpui National Park is in Nagaland.",False,"It is in Mizoram.")])
+P("Lirapex felix (vent snail)","🐌","CR","","","Longqi vent field, Southwest Indian Ridge, Indian Ocean",["Lives near hydrothermal vents, hot springs on the ocean floor.","Life there depends on chemosynthesis by bacteria, not on sunlight.","Only two individuals have been recorded."],["The scaly-foot snail is another vent snail of the Indian Ocean. It was the first species listed as threatened by deep-sea mining (2019)."],"","",[("Food chains at hydrothermal vents are based on photosynthesis.",False,"They are based on chemosynthesis by bacteria.")])
+P("Ceropegia tamilnaduensis","🌸","","","","Nellai Wildlife Sanctuary, Tamil Nadu (Western Ghats)",["Described by the Botanical Survey of India. More than 50 flowering plants were seen.","The describers place it in Data Deficient because its full range is not known."],["Data Deficient does not mean safe. It means there is not enough information."],"","",())
+P("Dysphaea assamensis (damselfly)","🪰","","","","Forest streams of Karbi Anglong, Assam",["Ten species of this genus are now known in the world.","Photos by citizen scientists helped to describe the female.","Forest clearing is a threat. Young damselflies live in water, so clean streams matter."],["Damselflies and dragonflies are both Odonata. Damselflies are slimmer and usually fold their wings at rest."],"","",())
+P("Bupleurum oslense","🌼","","","","Near Osla village, Uttarkashi district, Uttarakhand",["Found during a survey of Govind Pashu Vihar by the Botanical Survey of India.","Reported as Critically Endangered, because only three adult plants are known in about 4 sq km.","Grows up to 80 cm tall and lives for many years (perennial)."],["Govind Pashu Vihar is a national park and wildlife sanctuary in Uttarakhand, known for the snow leopard."],"","",())
+P("Blastomussa angularis (coral)","🪸","","","II","Bangaram Island, Lakshadweep",["Sixth living species of its genus in the world.","Stony corals build reefs from calcium carbonate.","All stony corals are in CITES Appendix II."],["Lakshadweep islands are coral atolls. The Andaman and Nicobar Islands are mostly the tops of a submerged mountain range."],"","SCI-U3-009 GEO-U3-005",())
+P("Ephoron kanagae (burrowing mayfly)","🪰","","","","River Cauvery near Napoklu, Kodagu, Karnataka",["Young mayflies live in water and need it clean and rich in oxygen. So they are bio-indicators.","Adults live for a very short time."],["Mayflies are insects of the order Ephemeroptera. They are not true flies."],"","",[("The presence of mayfly larvae usually shows that a river is badly polluted.",False,"They need clean water with plenty of oxygen.")])
+P("Trap-jaw ants (two species)","🐜","","","","Moist forests of Mizoram and Sikkim",["Found under wet leaves, rotting logs and rocks.","A third species, already known elsewhere, was found in India for the first time in Nagaland."],[],"","",())
+P("Adenophora indica","🌼","","","","Mayodia Pass, Lower Dibang Valley, Arunachal Pradesh",["Flowers from July to September.","Known only from this pass so far, so it may be endemic."],[],"","",())
+P("White-bellied mangrove snake","🐍","","","","Mangroves of Odisha, West Bengal and the Nicobar Islands",["Before this, its presence in India was confirmed only in West Bengal and Nicobar.","Feeds mainly on crabs."],["Bhitarkanika in Odisha is a mangrove area known for saltwater crocodiles. Gahirmatha beach next to it is for olive ridley turtles."],"","",())
+P("Eskimo curlew","🐦","","","","Bred in the Arctic tundra of Canada and Alaska; wintered in South America",["The last known bird was shot in Barbados.","Shows that even a species with huge numbers can vanish through hunting."],["The decision is by Canada's committee. IUCN updates its own Red List separately."],"","",())

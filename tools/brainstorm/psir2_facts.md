@@ -1,0 +1,57 @@
+# Current facts for PSIR2 guides (collected 2027-01-02)
+Sources: T = Tribune year review 31 Dec 2026; U = Ummid year review 29 Dec 2026; others named.
+- US: 50% tariff faced; Feb 2026 framework (extra 25% for Russian oil dropped); US SC struck IEEPA tariffs 20 Feb 2026 (6-3); 14 Dec 2026 interim pact "substantially concluded" at G20 Miami: 17% tariff, US$500bn goal; not signed yet. India joined US-led Pax Silica (chips, minerals). [T,U]
+- China: Xi in New Delhi for BRICS summit 12-13 Sep 2026; cautious thaw, fresh border tension; boundary, trade gap open. [T,U]
+- Russia: Putin at BRICS summit; crude near 2 million bpd till early Nov; worker quota 72,000. [T,U]
+- Pakistan: frozen; Indus treaty in abeyance; trade halted. [T,U]
+- Bangladesh: BNP govt under Tarique Rahman; 1996 Ganga treaty expired Dec 2026 without renewal; Hasina extradition row. [T,U]
+- Nepal: PM Balendra Shah; Nov 2026 Delhi visit; Rs 15,000 crore package. [U only]
+- Colombo Security Conclave roadmap 2026-27. Afghanistan: wider working contact with Taliban, no recognition. [U]
+- West Asia war: US-Israeli strikes on Iran 28 Feb 2026; Hormuz closed; Brent 80->120; Indian ships exempt 4 Nov; Operation Urja Suraksha. Modi in Israel 25-26 Feb. GCC FTA terms signed 5 Feb. [T,U]
+- EU FTA: concluded 27 Jan 2026, signed Brussels 16 Dec 2026, not in force; Security and Defence Partnership; investment pact pending. UK CETA in force 15 Jul 2026. Oman 1 Jun. NZ signed 27 Apr, in force 20 Oct. Canada concluded 12 Dec. [T,U]
+- BRICS New Delhi Declaration 12 Sep 2026 (140 points); China chairs 2027.
+- Quad: FMs New Delhi 26 May 2026 (critical minerals framework); leaders' summit Manila 17 Nov 2026 (few sources).
+- WTO MC14 Yaounde Mar 2026: no moratorium/reform deal; GC Dec 2026: reform talks go on in 2027.
+- V-Dem 2026: 41% of people in autocratising countries; US 20th->51st. Hungary 12 Apr 2026: Tisza 138/199.
+- NATO: Ankara summit July 2026: Article 5 reaffirmed, ~EUR 70bn aid to Ukraine; 5 of 32 members projected to meet 3.5% core goal in 2026; Europe+Canada avg 2.53% of GDP; ~5,000 US troops leaving Germany; Greenland deal signed 22 Sep 2026 (wider US military rights).
+- Ukraine: no peace deal; 48-hour holiday truces Dec 2026; talks planned Abu Dhabi Jan 2027.
+- Nuclear: New START expired 5 Feb 2026, no successor; NPT RevCon Apr-May 2026 failed (third in a row after 2015, 2022).
+- COP31 Antalya Nov 2026: no "Antalya Pact" cover decision; split over fossil fuels; COP32 Ethiopia 2027.
+- Myanmar: Min Aung Hlaing sworn in as president 10 Apr 2026 after army-run polls; ASEAN still bars him from summits.
+- US-China: Trump in Beijing May 2026, Xi in Washington Sept 2026; trade truce (Busan, Oct 2025) extended to 10 Jan 2027; Taiwan unresolved.
+- UN: no SG agreed; Catherine Pollard (Guyana) caretaker SG 1 Jan-28 Feb 2027, first woman to lead UN.
+- WHO: US exit 22 Jan 2026; unpaid dues > US$133m (WHO figure for 2024-25); Pandemic Agreement May 2025; PABS annex result at WHA 2026 not confirmed.
+- SAARC: no summit since 2014; Bangladesh (Tarique Rahman, PM since Feb 2026) and Maldives push revival, India holds back. BIMSTEC: Bangkok summit Apr 2025 (Vision 2030); NSA meet New Delhi July 2026.
+- USMCA: 1 July 2026 joint review: US refused 16-year extension; in force to 2036 with yearly reviews (next 1 July 2027).
+- EU defence: ReArm Europe/Readiness 2030 > EUR 800bn; SAFE loans EUR 150bn, first wave Jan 2026; joint procurement < 20% v 35% goal. EU-Mercosur signed 17 Jan 2026, trade part provisional from 1 May 2026.
+- UN money: 2026 budget US$3.45bn (15% cut, ~19% posts); 2027 budget US$3.39bn adopted 31 Dec 2026 (secondary source); US arrears about US$4bn, varied figures.
+- ICJ Nov 2026 election: 3 new judges replace Abraham, Bhandari and another; India put up no candidate (The Wire). India has launched its bid for a UNSC non-permanent seat.
+- WHO PABS annex not adopted at WHA79 (May 2026); due by WHA80, May 2027.
+- SDG Report 2026: 36% of targets on track or moderate, 49% marginal, 15% reversed; no gender target on track; US$4 trillion yearly gap.
+- EU gas ban law in force 3 Feb 2026: LNG long contracts end 1 Jan 2027, pipeline 30 Sep 2027; Russian gas imports down ~75% 2021-25.
+- SIPRI: world military spending 2025 US$2.89 trillion (+2.9%), 11th yearly rise; US 954bn, China 336bn, Europe 864bn.
+- India-Israel: Modi visit Feb 2026: "Special Strategic Partnership for Peace, Innovation and Prosperity"; defence MoU 4 Nov 2025; co-production; FTA talks; statement welcomed Trump Gaza plan.
+- Chabahar: US waiver ended 26 Apr 2026; India's US$120m paid; IPGL exit planned (Apr report); later status not confirmed.
+- Afghanistan: India's Kabul mission an embassy again after Muttaqi visit Oct 2025; no formal recognition; India condemned Pakistani air raids.
+- Ganga treaty lapsed 12 Dec 2026, no interim pact; Dhaka wants 1977 guarantee clause back.
+- IAFS-IV (New Delhi, 28-31 May 2026) postponed because of Ebola; new dates not found. 190 credit lines, over US$12bn, 43 African countries.
+- UNSC: India launched bid 13 July 2026 for 2028-29, theme SHANTI; vote June 2027; rival Tajikistan; eight past terms.
+- SIPRI Jan 2026: India ~190 warheads (12 deployed), Pakistan 170, China ~620, world 12,187.
+- Lipulekh India-China trade reopened 1 Aug 2026; Nepal objected.
+- Indus: Court of Arbitration awards 15 May 2026 (pondage) and 31 Aug 2026 (abeyance has no basis in treaty); India rejects court and awards; treaty still in abeyance.
+- Bhutan-China: 15th expert meeting Beijing Mar-Apr 2026, 16th Thimphu 13-15 Oct 2026; three-step roadmap.
+- Maldives: 60 years marked July 2025; Rs 4,850 crore credit, FTA talks, US$400m + Rs 3,000 crore swap (Oct 2024).
+- Migration: demography committee notified 26 May 2026; Immigration and Foreigners Act 2025; pushbacks criticised by Dhaka, rights groups; figures vary (4,800-5,000 claimed).
+- Kachchatheevu: TN Assembly resolution 2 Apr 2025; 530 fishermen held in 2024 (TN govt).
+- EU-India Security and Defence Partnership signed 27 Jan 2026 (16th summit, New Delhi): maritime, cyber/hybrid, counter-terror, space, defence industry, crisis management; annual Security and Defence Dialogue; talks launched on security of information agreement; Indian part in EU defence initiatives "explored" (SAFE not confirmed).
+- Russia: US Sanctioning Russia and Iran Act signed 18 Sep 2026 allows tariffs up to 100% on buyers (few sources); Russian crude about 51% of India's imports in July 2026 (single source); US waiver Mar-Jun 2026; India-EAEU FTA not concluded; Dec 2025 summit in Delhi; $100bn goal 2030.
+- China: 25th SR talks Beijing Aug 2026: 8 points, expert group on delimitation "early and substantial harvest", two more hotlines (east, middle), three trade points reopened, river expert meeting; no further de-escalation announced; 26th round India 2027.
+- US: 10-year defence framework 31 Oct 2025 (Kuala Lumpur); Pax Silica joined 20 Feb 2026; Feb 2026 deal 18%, 14 Dec 2026 17% "substantially concluded", signature awaited.
+- Japan: 16th summit New Delhi early July 2026 (Takaichi): economic security declaration, AI, energy statements; 10 trillion yen target (Aug 2025); Joint Declaration on Security Cooperation (Aug 2025).
+- Brazil: Lula visit Feb 2026, critical minerals pact; trade target conflicting: $20bn vs $30bn by 2030.
+- Peacekeeping: 300,000+ Indians in 50+ missions; over 5,000 deployed (2024-25); 184 dead (one report). TCC chiefs' conclave Delhi Oct 2025.
+- WTO MC14 (Yaounde, Mar 2026): no permanent solution on public stockholding; India still asks PSH + SSM.
+- Peacekeepers Feb 2026 (UN table): Rwanda 4,405; Nepal 4,340; India 4,278 (3rd); Bangladesh 4,148. UN peacekeeping short by US$2bn of US$5.6bn (July 2025, SIPRI).
+- Africa: trade about US$94bn 2025-26 (exports 45.4, imports 48.3); exports Apr-Sep 2026 US$31.4bn, +44%. India-SACU PTA terms of reference signed 12 Aug 2026. South Africa trade US$15.56bn 2025-26, down from ~18bn.
+- UNSC reform: IGN continues in 81st session; African model endorsed by AU Feb 2026; G4 says expectations unmet; China: text talks only after consensus on five clusters.
+- WTO: US blocked Appellate Body proposal of 130 members 97th time (May 2026); MC14 reform sent back to Geneva.
