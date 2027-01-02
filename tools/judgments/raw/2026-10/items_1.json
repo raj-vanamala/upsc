@@ -1,0 +1,591 @@
+[
+ {
+  "id": "0510-cec",
+  "date": "2026-10-05",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Powers of the Chief Election Commissioner: SC seeks ECI response on alleged unilateral decisions",
+  "issuer": "Supreme Court of India",
+  "bench": "CJI Surya Kant, Justices Joymalya Bagchi and V. Mohana",
+  "status": "new",
+  "summary": "The Court issued notice to the ECI, CEC Gyanesh Kumar and the two other Election Commissioners on pleas that the CEC took decisions alone. It refused to suspend him in the interim. On 15 October it also issued notice on a challenge to the Special Intensive Revision (SIR) of electoral rolls. No final ruling.",
+  "figures": [
+   "14 allegedly unilateral decisions in a tagged petition",
+   "ECI filed its response on 26 October 2026 (SC Observer)"
+  ],
+  "why": "Tests whether the ECI works as a multi-member body and how its independence is protected.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Election Commission",
+    "Art 324",
+    "Appointment to constitutional bodies"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 324 vests superintendence, direction and control of elections in the ECI",
+    "Under the 2023 Act, the CEC and Election Commissioners decide by majority when they are not unanimous",
+    "T.N. Seshan v. Union of India (1995) upheld the multi-member ECI"
+   ],
+   "traps": [
+    "Only notice was issued; the allegations are not proved",
+    "The CEC is removed in the same manner as a Supreme Court judge; an Election Commissioner is removed on the CEC's recommendation"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Collective decision-making within the ECI",
+    "Judicial review of ECI decisions",
+    "Public trust in electoral rolls"
+   ],
+   "way": [
+    "Publish reasoned minutes of ECI decisions",
+    "Consultative appointment process"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "If the Chief Election Commissioner and the Election Commissioners differ on a matter, how is it decided?",
+    "opts": [
+     "By majority",
+     "By the CEC alone",
+     "By the President",
+     "By the Supreme Court"
+    ],
+    "ans": "A",
+    "exp": "The law provides for decision by majority when they are not unanimous."
+   }
+  ],
+  "angles": [
+   "A multi-member Election Commission is valuable only if it decides collectively. Discuss."
+  ],
+  "src": [
+   {
+    "t": "SC Observer: Powers of the CEC, Day 1",
+    "u": "https://www.scobserver.in/reports/powers-of-the-cec-day-1-sc-seeks-ecis-response-on-plea/"
+   },
+   {
+    "t": "SC Observer: SC puts ECI on notice",
+    "u": "https://www.scobserver.in/journal/sc-puts-eci-on-notice-asks-petitioners-to-explain-conduct/"
+   },
+   {
+    "t": "SC Observer Monthly Review: October 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-october-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0510-patrol",
+  "date": "2026-10-05",
+  "cat": "SC judgment",
+  "subject": "Security",
+  "title": "In Re: Recent Rape Incidents in Delhi NCR (2026 INSC 1096): preventive policing within limits",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices J.B. Pardiwala and K. Vinod Chandran",
+  "status": "new",
+  "summary": "The Court held that preventive policing for women's safety cannot justify arbitrary police powers. It gave directions on patrolling, verification of drivers and monitoring through command centres.",
+  "figures": [
+   "2026 INSC 1096"
+  ],
+  "why": "Balances women's safety in cities with personal liberty.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Women's safety",
+    "Police reforms",
+    "Art 21"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Police and public order are State List subjects",
+    "In Delhi, police is under the Union Ministry of Home Affairs"
+   ],
+   "traps": [
+    "The Court did not approve unlimited stop-and-search powers"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Safety versus liberty",
+    "Use of technology in policing"
+   ],
+   "way": [
+    "Better lighting and public transport",
+    "Gender-sensitive policing with clear procedures"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "\"Police\" and \"Public order\" are placed in which List of the Seventh Schedule?",
+    "opts": [
+     "Union List",
+     "State List",
+     "Concurrent List",
+     "Residuary powers"
+    ],
+    "ans": "B",
+    "exp": "Both are State List subjects."
+   }
+  ],
+  "angles": [
+   "Can preventive policing make cities safer for women without weakening civil liberties?"
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1096",
+    "u": "https://www.verdictum.in/supreme-court/2026-insc-1096-in-re-recent-rape-incidents-in-delhi-ncr-1623614"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0610-privilege",
+  "date": "2026-10-06",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Legislative privilege and press freedom: 23-year-old case of The Hindu closed without deciding the law",
+  "issuer": "Supreme Court of India",
+  "bench": "Seven judges led by CJI Surya Kant (Aravind Kumar, P.K. Mishra, Joymalya Bagchi, V.M. Pancholi, Shree Chandrashekhar, V. Mohana JJ)",
+  "status": "new",
+  "summary": "A seven-judge Constitution Bench disposed of the case as infructuous because the Tamil Nadu Assembly had withdrawn its 2003 resolution against The Hindu in 2004. Whether legislative privilege overrides free speech stays open.",
+  "figures": [
+   "7 judges",
+   "Hearing lasted about 14 minutes",
+   "Referred to seven judges on 8 December 2004"
+  ],
+  "why": "The conflict between Art 194(3) and Art 19(1)(a) remains unsettled because privileges are still not codified.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Legislative privileges",
+    "Freedom of press",
+    "Arts 105, 194, 19(1)(a)"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 105 covers Parliament's privileges; Art 194 covers State Legislatures' privileges",
+    "Searchlight case (1958) held that privilege prevails over Art 19(1)(a)"
+   ],
+   "traps": [
+    "The Bench did not decide the constitutional question",
+    "Privileges are not fully codified in India"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Accountability of legislatures to citizens",
+    "Chilling effect on the press"
+   ],
+   "way": [
+    "Codify privileges",
+    "Limit breach action to real obstruction of House work"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The privileges of State Legislatures and their members are dealt with in which Article?",
+    "opts": [
+     "Article 105",
+     "Article 122",
+     "Article 194",
+     "Article 212"
+    ],
+    "ans": "C",
+    "exp": "Art 194 covers State Legislatures; Art 105 covers Parliament."
+   }
+  ],
+  "angles": [
+   "Should legislative privileges be codified? Examine with reference to press freedom."
+  ],
+  "src": [
+   {
+    "t": "SC Observer: Legislative privilege, Day 1",
+    "u": "https://www.scobserver.in/reports/legislative-privilege-and-free-speech-day-1-supreme-court-disposes-the-23-year-old-case-in-14-minutes/"
+   },
+   {
+    "t": "SC Observer Monthly Review: October 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-october-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0710-petition",
+  "date": "2026-10-07",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Pon. Paneerselvam v. S. Regupathy (2026 INSC 1092): candidate must present the election petition personally",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices P.K. Mishra and Shree Chandrashekhar",
+  "status": "new",
+  "summary": "An election petition must be presented as Section 81 of the Representation of the People Act, 1951 requires. Filing by counsel instead of the petitioner is a defect that cannot be cured. The appeal was dismissed.",
+  "figures": [
+   "2026 INSC 1092",
+   "Section 81, RP Act 1951"
+  ],
+  "why": "Shows the strict procedure for challenging an election.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Representation of the People Act",
+    "Election disputes"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Election petitions are heard by the High Court",
+    "The limit for filing is 45 days from the date of election of the returned candidate",
+    "Art 329(b) bars other court challenges to an election"
+   ],
+   "traps": [
+    "An election petition cannot be filed directly in the Supreme Court; appeals go there"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Certainty of results versus access to justice"
+   ],
+   "way": [
+    "Time-bound disposal of election petitions"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "An election petition against a State Legislative Assembly result is tried by",
+    "opts": [
+     "The Election Commission",
+     "The Supreme Court",
+     "The Governor",
+     "The High Court"
+    ],
+    "ans": "D",
+    "exp": "The RP Act, 1951 gives this jurisdiction to the High Court."
+   }
+  ],
+  "angles": [
+   "Do strict rules on election petitions protect electoral certainty at the cost of justice?"
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1092",
+    "u": "https://www.verdictum.in/supreme-court/v-pon-paneerselvam-v-s-regupathy-2026-insc-1092-representation-of-people-act-election-petition-1623596"
+   },
+   {
+    "t": "SC Observer Law Reports, Vol 10 Issue 2",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-10-issue-2/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0810-pharma",
+  "date": "2026-10-08",
+  "cat": "SC judgment",
+  "subject": "Society",
+  "title": "Freebies to doctors: SC orders a committee on drug marketing practices (2026 INSC 1097)",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices Vikram Nath and Sandeep Mehta",
+  "status": "new",
+  "summary": "Using Article 142, the Court told the Union to set up a three-member committee on unethical drug promotion and the marketing code for medicines. It must be formed within two weeks and report within two months of its first meeting.",
+  "figures": [
+   "3-member committee",
+   "Report within 2 months of first meeting",
+   "2026 INSC 1097"
+  ],
+  "why": "Marketing freebies can raise medicine costs and lead to needless prescriptions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Health governance",
+    "Regulation of medicines",
+    "Medical ethics"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 142 lets the Supreme Court pass orders needed for complete justice",
+    "UCPMP is the Uniform Code for Pharmaceuticals Marketing Practices"
+   ],
+   "traps": [
+    "The Court has not banned all drug promotion; it set up a committee"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Conflict of interest of doctors",
+    "Right to affordable health care"
+   ],
+   "way": [
+    "Legally binding marketing code",
+    "Public disclosure of payments to doctors"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Article 142 of the Constitution relates to",
+    "opts": [
+     "Orders to do complete justice",
+     "Advisory jurisdiction",
+     "Review of judgments",
+     "Special leave to appeal"
+    ],
+    "ans": "A",
+    "exp": "Art 143 is advisory, 137 is review and 136 is special leave."
+   }
+  ],
+  "angles": [
+   "Gifts to doctors are an ethical problem before they are a legal one. Discuss."
+  ],
+  "src": [
+   {
+    "t": "Verdictum: committee on pharma marketing",
+    "u": "https://www.verdictum.in/supreme-court/freebies-to-doctor-directs-centre-form-committee-pharma-practices-marketing-code-1623578"
+   },
+   {
+    "t": "SC Observer Law Reports, Vol 10 Issue 2",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-10-issue-2/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1110-protest",
+  "date": "2026-10-11",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Delhi protests over SIR and the CEC: no blanket shutdown of metro and rail",
+  "issuer": "Supreme Court of India",
+  "bench": "9 October: CJI Surya Kant, Justices Joymalya Bagchi and V. Mohana; 11 October: Justices Bagchi and Mohana",
+  "status": "new",
+  "summary": "On 9 October the Court ruled out a complete closure of metro services. In a special Sunday sitting on 11 October it gave no immediate relief on contempt and habeas corpus, but directed normal metro and rail services, undisturbed internet, and no detention except by procedure established by law.",
+  "figures": [
+   "57 metro stations had gates closed from 9 pm before the 9 October hearing",
+   "Habeas plea sought release of over 7,000 people"
+  ],
+  "why": "Restrictions on protest must be lawful and proportionate.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Right to assemble",
+    "Arts 19 and 21",
+    "Public order"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 19(1)(b) gives the right to assemble peaceably and without arms",
+    "Section 163 BNSS corresponds to Section 144 CrPC"
+   ],
+   "traps": [
+    "These are interim directions; contempt and habeas pleas were still pending",
+    "Art 19 rights are available to citizens only"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Protest versus public order",
+    "Proportionality of transport and internet curbs"
+   ],
+   "way": [
+    "Designated protest sites with clear rules",
+    "Written, published orders for restrictions"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Prohibitory orders earlier issued under Section 144 CrPC are now issued under which provision of the BNSS?",
+    "opts": [
+     "Section 35",
+     "Section 163",
+     "Section 105",
+     "Section 187"
+    ],
+    "ans": "B",
+    "exp": "Section 163 BNSS replaced Section 144 CrPC."
+   }
+  ],
+  "angles": [
+   "The right to protest is meaningful only if the State regulates rather than prevents it. Discuss."
+  ],
+  "src": [
+   {
+    "t": "SC Observer: metro and train services",
+    "u": "https://www.scobserver.in/journal/sc-asks-authorities-to-regulate-metro-train-services-ahead-of-cjp-protest/"
+   },
+   {
+    "t": "SC Observer: contempt and habeas corpus petitions",
+    "u": "https://www.scobserver.in/journal/delhi-protests-no-immediate-relief-on-contempt-and-habeas-corpus-petitions/"
+   },
+   {
+    "t": "SC Observer Monthly Review: October 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-october-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1410-fees",
+  "date": "2026-10-14",
+  "cat": "SC judgment",
+  "subject": "Society",
+  "title": "Dr B.C. Roy Engineering College v. State of West Bengal (2026 INSC 1120): full course fee to be notified before admission",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices P.S. Narasimha and Alok Aradhe",
+  "status": "new",
+  "summary": "The fee for the whole professional course must be notified before admission. It can be changed midway only in exceptional cases. Fee committee decisions are open to High Court review.",
+  "figures": [
+   "2026 INSC 1120"
+  ],
+  "why": "Protects students from sudden fee rises and adds transparency to private education.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Education",
+    "Regulation of private institutions"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "T.M.A. Pai Foundation (2002) recognised the autonomy of private unaided institutions",
+    "Islamic Academy of Education (2003) led to fee committees"
+   ],
+   "traps": [
+    "Mid-course change is not fully banned; it is limited to exceptional cases"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Autonomy versus affordability"
+   ],
+   "way": [
+    "Online publication of full course fees",
+    "Time-bound fee committees"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Supreme Court judgment that recognised the right of private unaided institutions to manage their affairs, subject to reasonable regulation, is",
+    "opts": [
+     "Kesavananda Bharati",
+     "Shah Bano",
+     "T.M.A. Pai Foundation",
+     "Golaknath"
+    ],
+    "ans": "C",
+    "exp": "T.M.A. Pai Foundation v. State of Karnataka (2002)."
+   }
+  ],
+  "angles": [
+   "How can the State regulate fees without destroying the autonomy of private institutions?"
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1120",
+    "u": "https://www.verdictum.in/supreme-court/dr-bc-roy-engineering-college-v-the-state-of-west-bengal-2026-insc-1120-fee-liability-students-college-financial-1624048"
+   },
+   {
+    "t": "SC Observer Law Reports, Vol 10 Issue 3",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-10-issue-3/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1510-convert",
+  "date": "2026-10-15",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Converts cannot claim backward class quota only on pre-conversion status (2026 INSC 1129)",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices P.K. Mishra and Shree Chandrashekhar",
+  "status": "new",
+  "summary": "The Court upheld the Madras High Court decision striking down a Tamil Nadu order of 9 March 2024. Backwardness before conversion does not by itself give a right to reservation under Article 16(4); the order was contrary to Article 14.",
+  "figures": [
+   "2026 INSC 1129",
+   "Tamil Nadu order dated 9 March 2024"
+  ],
+  "why": "Reservation needs proof of present backwardness of the group, not only past status.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "PSIR1"
+   ],
+   "micro": [
+    "Reservation",
+    "Arts 14, 15(4), 16(4)",
+    "Backward classes"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 16(4) allows reservation in posts for backward classes not adequately represented",
+    "The Constitution (Scheduled Castes) Order, 1950 limits SC status to Hindus, Sikhs and Buddhists"
+   ],
+   "traps": [
+    "The ruling is on backward class status, not on SC status",
+    "Muslim groups can still be listed as backward classes on evidence of backwardness"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Caste disadvantage after conversion",
+    "Need for current data"
+   ],
+   "way": [
+    "Backward class commission study before inclusion",
+    "Regular revision of lists"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the Constitution (Scheduled Castes) Order, 1950, SC status is available to persons professing",
+    "opts": [
+     "Hinduism only",
+     "Any religion",
+     "Hinduism, Jainism or Christianity",
+     "Hinduism, Sikhism or Buddhism"
+    ],
+    "ans": "D",
+    "exp": "Sikhs were added in 1956 and Buddhists in 1990."
+   }
+  ],
+  "angles": [
+   "Does caste-based disadvantage survive religious conversion? Examine in the light of reservation policy."
+  ],
+  "src": [
+   {
+    "t": "Verdictum: reservation for religious converts",
+    "u": "https://www.verdictum.in/supreme-court/upholds-hc-striking-down-order-on-reservation-benefits-for-religious-converts-1624019"
+   },
+   {
+    "t": "SC Observer Law Reports, Vol 10 Issue 3",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-10-issue-3/"
+   }
+  ],
+  "unverified": true
+ }
+]

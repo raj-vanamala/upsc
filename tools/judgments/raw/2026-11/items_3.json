@@ -1,0 +1,571 @@
+[
+ {
+  "id": "0311-qs",
+  "date": "2026-11-03",
+  "cat": "Other",
+  "subject": "Society",
+  "title": "QS Asia University Rankings 2027: IIT Delhi 66th",
+  "issuer": "Quacquarelli Symonds (QS)",
+  "status": "new",
+  "summary": "India has 325 ranked institutions, second only to mainland China. IIT Delhi leads India at 66th, down from 59th. Six Indian institutions are in the top 100.",
+  "figures": [
+   "325 Indian institutions",
+   "IIT Delhi 66th; IISc joint 79th; IIT Bombay joint 83rd",
+   "University of Hong Kong is first"
+  ],
+  "why": "More institutions are ranked, but the leading ones have slipped.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Higher education",
+    "Research"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "QS also publishes the World University Rankings",
+    "NIRF is India's own ranking, by the Ministry of Education"
+   ],
+   "traps": [
+    "The 2027 edition was released in November 2026"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Quantity versus quality in higher education"
+   ],
+   "way": [
+    "Research funding",
+    "International faculty and students"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "NIRF rankings of Indian institutions are released by the",
+    "opts": [
+     "Ministry of Education",
+     "UGC",
+     "NITI Aayog",
+     "AICTE"
+    ],
+    "ans": "A",
+    "exp": "NIRF began in 2015."
+   }
+  ],
+  "angles": [
+   "Why do top Indian universities struggle to rise in global rankings?"
+  ],
+  "src": [
+   {
+    "t": "Careers360: QS Asia Rankings 2027",
+    "u": "https://news.careers360.com/qs-asia-rankings-2027-india-adds-34-universities-leads-research-output-iit-delhi-66th-iisc-iit-bombay-jnu-du"
+   },
+   {
+    "t": "Adda247: QS Asia Rankings 2027",
+    "u": "https://currentaffairs.adda247.com/qs-asia-rankings-2027-iit-delhi-leads-india-at-66th-check-top-10-universities/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0911-wmo",
+  "date": "2026-11-09",
+  "cat": "International report",
+  "subject": "Environment",
+  "title": "WMO State of the Climate Update for COP31",
+  "issuer": "World Meteorological Organization",
+  "status": "new",
+  "summary": "The year 2026 will be among the four warmest on record. From January to September, global temperature was about 1.47°C above pre-industrial levels. El Niño may reach record strength by December. The page gives no India-specific finding.",
+  "figures": [
+   "About 1.47°C above 1850–1900",
+   "Highest sea level since satellite records began in 1993",
+   "2015–2026 is set to be the warmest 12-year period"
+  ],
+  "why": "A strong El Niño often weakens India's monsoon and hurts farm output.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS3"
+   ],
+   "micro": [
+    "Climate change",
+    "El Niño"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "COP31 was held in Antalya, Türkiye, from 9 to 20 November 2026",
+    "WMO is a UN specialised agency based in Geneva"
+   ],
+   "traps": [
+    "One year near 1.5°C does not mean the Paris goal is broken; that is judged over decades"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Climate risk to agriculture"
+   ],
+   "way": [
+    "Early warning for all",
+    "Climate-resilient crops"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "COP31 of the UNFCCC was held in",
+    "opts": [
+     "Belém",
+     "Antalya",
+     "Baku",
+     "Addis Ababa"
+    ],
+    "ans": "B",
+    "exp": "COP30 was in Belém, Brazil and COP29 in Baku."
+   }
+  ],
+  "angles": [
+   "How does a strong El Niño affect India's economy and food security?"
+  ],
+  "src": [
+   {
+    "t": "WMO: State of the Climate Update for COP31",
+    "u": "https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "1011-gcb",
+  "date": "2026-11-10",
+  "cat": "Other",
+  "subject": "Environment",
+  "title": "Global Carbon Budget 2026: India's emissions to rise 4.4%",
+  "issuer": "Global Carbon Project",
+  "status": "new",
+  "summary": "Global fossil CO2 emissions are projected to fall 0.4% in 2026, while India's are projected to rise 4.4%, led by coal. India accounts for about 8% of global fossil CO2.",
+  "figures": [
+   "India: +4.4% in 2026",
+   "World: -0.4%",
+   "India's coal emissions: +5.9%"
+  ],
+  "why": "Strengthens global pressure on India's coal use ahead of climate talks.",
+  "link": {
+   "papers": [
+    "GS3",
+    "PSIR2"
+   ],
+   "micro": [
+    "Climate change",
+    "Energy transition"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The carbon budget is the amount of CO2 that can still be emitted within a temperature limit",
+    "China and the US are the two largest emitters"
+   ],
+   "traps": [
+    "These are 2026 projections for fossil CO2 only; the UNEP report covers all greenhouse gases for 2025"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Growth versus emissions",
+    "Equity in the remaining carbon budget"
+   ],
+   "way": [
+    "Energy storage and grid expansion",
+    "Efficiency in steel and cement"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The term \"carbon budget\" refers to",
+    "opts": [
+     "Money for climate projects",
+     "Carbon credits sold in a year",
+     "CO2 that can still be emitted within a warming limit",
+     "Forest carbon stock"
+    ],
+    "ans": "C",
+    "exp": "It is linked to a temperature goal such as 1.5°C."
+   }
+  ],
+  "angles": [
+   "Can India grow fast while bending its emissions curve?"
+  ],
+  "src": [
+   {
+    "t": "The Wire: study on 2026 emissions",
+    "u": "https://m.thewire.in/article/environment/carbon-emissions-worldwide-are-dipping-in-2026-but-indias-are-set-to-rise-by-4-4-study"
+   },
+   {
+    "t": "NEXT IAS, 13 November 2026",
+    "u": "https://www.nextias.com/ca/current-affairs/13-11-2026/2026-global-carbon-budget"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1111-ccpi",
+  "date": "2026-11-11",
+  "cat": "Other",
+  "subject": "Environment",
+  "title": "Climate Change Performance Index 2027: India slips to 28th",
+  "issuer": "Germanwatch and NewClimate Institute",
+  "status": "new",
+  "summary": "India fell five places to 28th and is rated \"medium\". Continued dependence on coal is a main reason. The top three places are left empty because no country does enough; Denmark is fourth.",
+  "figures": [
+   "Rank 28 (23 last year)",
+   "Score 60.85",
+   "64 countries and the EU"
+  ],
+  "why": "Shows the gap between renewable growth and coal dependence.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Climate change",
+    "Renewable energy"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Four categories: greenhouse gas emissions, renewable energy, energy use and climate policy",
+    "Emissions carry 40% weight; the other three carry 20% each"
+   ],
+   "traps": [
+    "It is released by NGOs, not by the UN",
+    "The 2027 edition was released in November 2026"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Coal phase-down",
+    "Policy implementation"
+   ],
+   "way": [
+    "Time-bound coal plan with just transition"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Climate Change Performance Index is published by",
+    "opts": [
+     "UNEP",
+     "World Bank",
+     "IPCC",
+     "Germanwatch with partners"
+    ],
+    "ans": "D",
+    "exp": "Germanwatch also publishes the Climate Risk Index."
+   }
+  ],
+  "angles": [
+   "Why has India slipped in climate performance despite record renewable growth?"
+  ],
+  "src": [
+   {
+    "t": "CCPI: India",
+    "u": "https://ccpi.org/country/ind/"
+   },
+   {
+    "t": "The Wire: India slips five places",
+    "u": "https://m.thewire.in/article/environment/india-slips-five-places-to-28th-in-climate-change-performance-index"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1211-cpi",
+  "date": "2026-11-12",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "Retail inflation crosses 6% in October 2026",
+  "issuer": "Ministry of Statistics and Programme Implementation",
+  "status": "new",
+  "summary": "Consumer price inflation rose to 6.09% in October from 5.54% in September, above the upper limit of the RBI's tolerance band. Food inflation was 8.94%.",
+  "figures": [
+   "CPI inflation: 6.09% (provisional)",
+   "Food inflation: 8.94%",
+   "Rural 6.63%, urban 5.41%"
+  ],
+  "why": "Puts pressure on the RBI and on poor households.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Inflation",
+    "Monetary policy"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The new CPI series has base year 2024",
+    "The RBI is taken to have failed its target if inflation stays outside 2–6% for three quarters in a row"
+   ],
+   "traps": [
+    "One month above 6% is not a failure of the target"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Food inflation and the poor"
+   ],
+   "way": [
+    "Buffer stocks and better storage"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The RBI must explain to the government if average inflation stays outside the 2–6% band for",
+    "opts": [
+     "Three consecutive quarters",
+     "One month",
+     "Two quarters",
+     "One year"
+    ],
+    "ans": "A",
+    "exp": "This is under the flexible inflation targeting framework."
+   }
+  ],
+  "angles": [
+   "Why does food inflation keep returning in India, and how can it be controlled?"
+  ],
+  "src": [
+   {
+    "t": "DD News: retail inflation in October",
+    "u": "https://ddnews.gov.in/en/retail-inflation-rises-to-6-09-percent-in-october-food-inflation-at-8-94-percent-goverment-data/"
+   },
+   {
+    "t": "Monthly Economic Review, November 2026",
+    "u": "https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1211-tb",
+  "date": "2026-11-12",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "WHO Global Tuberculosis Report 2026: India's TB deaths down 38% since 2015",
+  "issuer": "World Health Organization",
+  "status": "new",
+  "summary": "India's TB death rate fell from 28 to 18 per lakh between 2015 and 2025. India still has about 23% of global TB deaths. WHO has held back India's incidence estimate for review.",
+  "figures": [
+   "2.63 lakh deaths in 2025",
+   "25.3 lakh cases notified in 2025",
+   "Treatment success 94%",
+   "World: 10.6 million cases, 1.13 million deaths"
+  ],
+  "why": "India missed its own target of eliminating TB by 2025.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS3"
+   ],
+   "micro": [
+    "Public health",
+    "SDG 3"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "TB is caused by the bacterium Mycobacterium tuberculosis",
+    "Ni-kshay Poshan Yojana gives nutrition support to TB patients",
+    "The WHO End TB Strategy targets 2030"
+   ],
+   "traps": [
+    "Do not quote a 2025 incidence figure for India; WHO has not released it"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Poverty, nutrition and TB",
+    "Drug resistance"
+   ],
+   "way": [
+    "Active case finding",
+    "Nutrition support and shorter treatment"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Ni-kshay Poshan Yojana is related to",
+    "opts": [
+     "Malaria control",
+     "Nutrition support for TB patients",
+     "Child immunisation",
+     "Leprosy"
+    ],
+    "ans": "B",
+    "exp": "It gives direct benefit transfer for nutrition."
+   }
+  ],
+  "angles": [
+   "Why did India miss its 2025 TB elimination goal and what should change?"
+  ],
+  "src": [
+   {
+    "t": "Drishti IAS, 20 November 2026",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-global-tuberculosis-report-2026"
+   },
+   {
+    "t": "WHO information sheet, 12 November 2026",
+    "u": "https://www.who.int/publications/m/item/global-tuberculosis-report-2026---information-sheet"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1211-pli",
+  "date": "2026-11-12",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "NITI Aayog: Impact Assessment of PLI Schemes",
+  "issuer": "NITI Aayog with IIM Ahmedabad",
+  "status": "new",
+  "summary": "A mid-course review of 14 Production Linked Incentive schemes up to March 2026. Investment and production are ahead of schedule, but jobs are far behind. Gains for small firms are uneven and mostly indirect.",
+  "figures": [
+   "Investment: ₹2.40 lakh crore (76% of target)",
+   "Production: 64% of projection",
+   "Jobs: 28% of target",
+   "18.51% of ₹1.91 lakh crore outlay disbursed"
+  ],
+  "why": "Shows that manufacturing growth is not creating enough jobs.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Industrial policy",
+    "Manufacturing",
+    "Employment"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "PLI schemes give incentives on incremental sales of goods made in India",
+    "They cover 14 sectors and began in 2020"
+   ],
+   "traps": [
+    "PLI pays on incremental sales, not on investment alone",
+    "PIB figures up to June 2026 are higher (₹2.58 lakh crore investment), as they are for a later date"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Capital-intensive growth versus jobs",
+    "Dependence on imported parts"
+   ],
+   "way": [
+    "Link incentives to jobs and local value addition",
+    "Support MSME suppliers"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Incentives under the PLI schemes are mainly linked to",
+    "opts": [
+     "Number of patents",
+     "Land acquired",
+     "Incremental sales of goods made in India",
+     "Loans taken"
+    ],
+    "ans": "C",
+    "exp": "The base year differs by scheme."
+   }
+  ],
+  "angles": [
+   "Have PLI schemes changed Indian manufacturing? Assess critically."
+  ],
+  "src": [
+   {
+    "t": "PIB press release",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335594&reg=48&lang=1"
+   },
+   {
+    "t": "Business Standard, 12 November 2026",
+    "u": "https://www.business-standard.com/industry/news/pli-schemes-boost-manufacturing-but-msme-gains-remain-largely-indirect-126111201644_1.html"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1711-cri",
+  "date": "2026-11-17",
+  "cat": "Other",
+  "subject": "Environment",
+  "title": "Climate Risk Index 2027: India 10th most affected since 1996",
+  "issuer": "Germanwatch",
+  "status": "new",
+  "summary": "India ranks 10th among countries hit by extreme weather from 1996 to 2025, with 436 events and about 78,000 deaths. For 2025 alone it ranks 12th. Dominica is first over the long term and Jamaica for 2025.",
+  "figures": [
+   "10th (1996–2025); 12th (2025)",
+   "436 events; about 78,000 deaths",
+   "Losses of about US$170 billion"
+  ],
+  "why": "Supports India's case for adaptation and loss-and-damage funds.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Disaster management",
+    "Climate adaptation"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The Loss and Damage Fund was agreed at COP27 (2022) and started at COP28 (2023)",
+    "Germanwatch is an NGO based in Germany"
+   ],
+   "traps": [
+    "A higher rank here means greater impact, which is bad",
+    "It looks at past impact; it does not predict future risk"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Adaptation finance gap"
+   ],
+   "way": [
+    "Heat action plans",
+    "Climate-proof infrastructure"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Loss and Damage Fund was agreed upon at",
+    "opts": [
+     "COP21 Paris",
+     "COP26 Glasgow",
+     "COP30 Belém",
+     "COP27 Sharm el-Sheikh"
+    ],
+    "ans": "D",
+    "exp": "It was made operational at COP28 in Dubai."
+   }
+  ],
+  "angles": [
+   "Adaptation deserves as much attention as mitigation in India's climate policy. Discuss."
+  ],
+  "src": [
+   {
+    "t": "Down To Earth: Climate Risk Index 2027",
+    "u": "https://www.downtoearth.org.in/climate-change/india-among-10-countries-hardest-hit-by-extreme-weather-since-1996-climate-risk-index-2027"
+   },
+   {
+    "t": "Germanwatch: CRI",
+    "u": "https://www.germanwatch.org/en/cri"
+   }
+  ],
+  "unverified": true
+ }
+]

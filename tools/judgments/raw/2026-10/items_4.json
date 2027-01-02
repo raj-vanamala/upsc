@@ -1,0 +1,220 @@
+[
+ {
+  "id": "2110-egr",
+  "date": "2026-10-21",
+  "cat": "International report",
+  "subject": "Environment",
+  "title": "UNEP Emissions Gap Report 2026: \"The Point of Return\"",
+  "issuer": "United Nations Environment Programme",
+  "status": "new",
+  "summary": "Limiting warming to 1.5°C with little or no overshoot is no longer possible. Current policies lead to about 2.8°C by 2100. India is likely to meet its 2030 and 2035 emissions-intensity targets.",
+  "figures": [
+   "World: 58.4 billion tonnes CO2e in 2025",
+   "India: about 4.5 billion tonnes; 3.1 tonnes per person against 6.4 globally",
+   "2.6°C if national pledges are met"
+  ],
+  "why": "Supports India's equity argument but adds pressure on coal.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2",
+    "ESSAY",
+    "PSIR2"
+   ],
+   "micro": [
+    "Climate change",
+    "Paris Agreement",
+    "NDCs"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The emissions gap is the difference between projected emissions and the level needed for the Paris goals",
+    "India's 2035 target: cut emissions intensity of GDP by 47% from 2005"
+   ],
+   "traps": [
+    "India is the third-largest emitter in total but low per person",
+    "India's target is on intensity, not total emissions"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Climate equity",
+    "Feasibility of large-scale carbon removal"
+   ],
+   "way": [
+    "Faster grid and storage build-up",
+    "Climate finance from developed countries"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Emissions Gap Report is published every year by",
+    "opts": [
+     "UNEP",
+     "IPCC",
+     "WMO",
+     "UNFCCC"
+    ],
+    "ans": "A",
+    "exp": "It is a UNEP report."
+   }
+  ],
+  "angles": [
+   "Is the 1.5°C goal still useful after the overshoot finding? Discuss."
+  ],
+  "src": [
+   {
+    "t": "Mongabay India, 2 November 2026",
+    "u": "https://india.mongabay.com/2026/11/indias-emissions-growth-slows-as-renewable-energy-begins-replacing-coal-unep-report-finds/"
+   },
+   {
+    "t": "Drishti IAS, 24 October 2026",
+    "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/unep-emissions-gap-report-2026"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2110-wjp",
+  "date": "2026-10-21",
+  "cat": "Other",
+  "subject": "Polity",
+  "title": "WJP Rule of Law Index 2026: India 88th of 143",
+  "issuer": "World Justice Project",
+  "status": "new",
+  "summary": "India ranked 88th of 143 countries with a score of 0.48, two places lower than in 2025. Denmark, Norway and Finland lead.",
+  "figures": [
+   "Rank 88 of 143",
+   "Score 0.48",
+   "86th in 2025"
+  ],
+  "why": "Points to delays in justice and weak checks on power.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Rule of law",
+    "Judicial reforms"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The World Justice Project is a civil society organisation based in the United States",
+    "It uses eight factors, including absence of corruption, open government and civil justice"
+   ],
+   "traps": [
+    "It is not a World Bank or UN index"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Pendency and access to justice"
+   ],
+   "way": [
+    "Fill judicial vacancies",
+    "Stronger legal aid"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Rule of Law Index is published by",
+    "opts": [
+     "Transparency International",
+     "World Justice Project",
+     "World Bank",
+     "Amnesty International"
+    ],
+    "ans": "B",
+    "exp": "Transparency International publishes the Corruption Perceptions Index."
+   }
+  ],
+  "angles": [
+   "What keeps India's rule-of-law ranking low despite strong constitutional safeguards?"
+  ],
+  "src": [
+   {
+    "t": "Shanmugam IAS: WJP Index 2026",
+    "u": "https://www.shanmugamiasacademy.in/current-affairs/1338"
+   },
+   {
+    "t": "Eduteria: India ranks 88th",
+    "u": "https://www.eduteria.com/insights/rule-of-law-under-pressure-india-ranks-88th"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2710-ghg",
+  "date": "2026-10-27",
+  "cat": "International report",
+  "subject": "Environment",
+  "title": "WMO Greenhouse Gas Bulletin 2026: record levels in 2025",
+  "issuer": "World Meteorological Organization",
+  "status": "new",
+  "summary": "Carbon dioxide, methane and nitrous oxide reached record levels in 2025. The rise in CO2 was smaller than the record jump of 2023-24. The bulletin has no India-specific ranking.",
+  "figures": [
+   "CO2: 426.8 ppm (153% of the pre-industrial level)",
+   "Rise of 2.8 ppm from 2024 to 2025",
+   "Methane 1,948 ppb; nitrous oxide 339.1 ppb"
+  ],
+  "why": "Higher greenhouse gas levels raise heatwave and monsoon risks for India.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Climate change",
+    "Greenhouse gases"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "About half of the CO2 emitted each year stays in the air; land and oceans absorb the rest",
+    "The bulletin comes from the WMO Global Atmosphere Watch network"
+   ],
+   "traps": [
+    "It reports concentrations in the air, not yearly emissions"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Weakening of natural carbon sinks"
+   ],
+   "way": [
+    "Cut methane from farms and waste",
+    "Protect forests and oceans"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The WMO Greenhouse Gas Bulletin reports",
+    "opts": [
+     "Annual emissions by country",
+     "Carbon credit prices",
+     "Concentrations of gases in the atmosphere",
+     "Forest cover"
+    ],
+    "ans": "C",
+    "exp": "Emissions are covered by reports such as the UNEP Emissions Gap Report."
+   }
+  ],
+  "angles": [
+   "Why do atmospheric concentrations keep rising even when emissions growth slows?"
+  ],
+  "src": [
+   {
+    "t": "WMO press release",
+    "u": "https://wmo.int/news/media-centre/greenhouse-gas-levels-once-again-reach-record-high"
+   },
+   {
+    "t": "UN press conference transcript, 27 October 2026",
+    "u": "https://transcripts.un.org/en/asset/k1y/k1ywcvn57q"
+   }
+  ],
+  "unverified": true
+ }
+]

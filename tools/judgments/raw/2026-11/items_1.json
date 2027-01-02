@@ -1,0 +1,549 @@
+[
+ {
+  "id": "0211-bonded",
+  "date": "2026-11-02",
+  "cat": "SC judgment",
+  "subject": "Society",
+  "title": "Surendra Manjhi v. Union of India (2026 INSC 1185): release of bonded labourers is not enough",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices Vikram Nath and Aparesh Kumar Singh",
+  "status": "new",
+  "summary": "The State's duty to end bonded labour is continuous and covers rescue as well as rehabilitation, under Articles 21 and 23. The Union must revise the standard procedure under the 1976 Act within three months.",
+  "figures": [
+   "2026 INSC 1185",
+   "3 months to revise the procedure"
+  ],
+  "why": "Shifts the focus from rescue to livelihood and dignity.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Vulnerable sections",
+    "Arts 21 and 23",
+    "Labour"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The Bonded Labour System (Abolition) Act is of 1976",
+    "Art 23 prohibits traffic in human beings and forced labour",
+    "Bandhua Mukti Morcha (1984) is the leading case"
+   ],
+   "traps": [
+    "Art 23 applies against private persons too, not only the State"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Debt, migration and caste as causes"
+   ],
+   "way": [
+    "Release certificates on time",
+    "Link rescued workers to housing, jobs and schooling"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Forced labour is prohibited by which Article?",
+    "opts": [
+     "Article 23",
+     "Article 21",
+     "Article 22",
+     "Article 24"
+    ],
+    "ans": "A",
+    "exp": "Art 24 deals with child labour in factories, mines and hazardous work."
+   }
+  ],
+  "angles": [
+   "Why does bonded labour survive five decades after its abolition?"
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 2",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-2/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0411-twochild",
+  "date": "2026-11-04",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Mangala Ingle case (2026 INSC 1193): two-child norm for local body elections sent to a larger Bench",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices P.S. Narasimha and Alok Aradhe",
+  "status": "new",
+  "summary": "The Court referred Javed v. State of Haryana (2003), which upheld the two-child norm, to a larger Bench. It said the norm may have become arbitrary as fertility has fallen. The appellant can continue as Sarpanch for now.",
+  "figures": [
+   "2026 INSC 1193",
+   "Javed judgment: 2003"
+  ],
+  "why": "Affects panchayat democracy, women's choices and population policy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Panchayati Raj",
+    "Population policy",
+    "Art 14"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 243F deals with disqualification for panchayat membership",
+    "Replacement-level fertility is 2.1"
+   ],
+   "traps": [
+    "The norm is not struck down; it stays in force until the larger Bench decides"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Impact on women and poor candidates",
+    "Falling fertility"
+   ],
+   "way": [
+    "Replace penalties with education and health services"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Disqualifications for membership of a Panchayat are dealt with in",
+    "opts": [
+     "Article 243D",
+     "Article 243F",
+     "Article 243I",
+     "Article 243K"
+    ],
+    "ans": "B",
+    "exp": "243D is reservation, 243I is the State Finance Commission and 243K is elections."
+   }
+  ],
+  "angles": [
+   "Are coercive population norms compatible with democratic decentralisation?"
+  ],
+  "src": [
+   {
+    "t": "LawBeat: reference to larger Bench",
+    "u": "https://lawbeat.in/amp/supreme-court-judgments/supreme-court-refers-two-child-policy-judgment-to-larger-bench-questions-its-relevance-1654331"
+   },
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 2",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-2/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0511-arrest",
+  "date": "2026-11-05",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Sujit Das v. Union of India (2026 INSC 1195): 24-hour limit starts from actual detention",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices Ujjal Bhuyan and A.S. Chandurkar",
+  "status": "new",
+  "summary": "The 24-hour limit in Article 22(2) for producing a person before a magistrate runs from the time of physical detention, not from the arrest time written in the records.",
+  "figures": [
+   "2026 INSC 1195",
+   "24 hours, excluding travel time"
+  ],
+  "why": "Closes a loophole used to hide illegal custody.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Arts 21 and 22",
+    "Criminal justice",
+    "Police reforms"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 22(2) excludes the time needed for travel to the magistrate's court",
+    "Section 58 BNSS contains the same 24-hour rule",
+    "D.K. Basu (1997) gave arrest guidelines"
+   ],
+   "traps": [
+    "Art 22(1) and (2) do not apply to enemy aliens or preventive detention"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Custodial abuse",
+    "Accurate police records"
+   ],
+   "way": [
+    "CCTV in police stations",
+    "Digital time-stamp of detention"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The safeguard of production before a magistrate within 24 hours does NOT apply to",
+    "opts": [
+     "Women",
+     "Foreign tourists",
+     "Persons under preventive detention",
+     "Government servants"
+    ],
+    "ans": "C",
+    "exp": "Art 22(3) excludes enemy aliens and preventive detention."
+   }
+  ],
+  "angles": [
+   "Rights of the arrested depend more on police practice than on the text of the law. Discuss."
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 2",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-2/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0611-creamy",
+  "date": "2026-11-06",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Union of India v. Rohith Nathan (2026 INSC 1201): salary kept out of the OBC creamy layer income test",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices P.S. Narasimha and R. Mahadevan",
+  "status": "new",
+  "summary": "The Court upheld the 1993 office memorandum under which salary is excluded from the OBC creamy layer income test. Its March 2026 ruling will not apply to completed service allocations.",
+  "figures": [
+   "2026 INSC 1201",
+   "1993 memorandum"
+  ],
+  "why": "Directly affects OBC candidates in the Civil Services Examination.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Reservation",
+    "Creamy layer",
+    "Civil services"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Indra Sawhney (1992) ordered exclusion of the creamy layer among OBCs",
+    "The creamy layer income limit has been ₹8 lakh a year since 2017"
+   ],
+   "traps": [
+    "Parents' post and status are tested separately from income"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Fair targeting of reservation"
+   ],
+   "way": [
+    "Regular revision of the income limit",
+    "Clear equivalence of PSU and government posts"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The concept of creamy layer for OBCs was upheld in",
+    "opts": [
+     "Champakam Dorairajan",
+     "M.R. Balaji",
+     "Ashoka Kumar Thakur",
+     "Indra Sawhney"
+    ],
+    "ans": "D",
+    "exp": "Indra Sawhney v. Union of India (1992)."
+   }
+  ],
+  "angles": [
+   "Does the creamy layer rule serve the goal of social justice? Examine."
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 3",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-3/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0611-nbt",
+  "date": "2026-11-06",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "National Book Trust is \"State\" under Article 12 (2026 INSC 1202)",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices P.K. Mishra and A.G. Masih",
+  "status": "new",
+  "summary": "The National Book Trust is an \"other authority\" and so \"State\" under Article 12, because the government has deep control over it. The appeal was dismissed.",
+  "figures": [
+   "2026 INSC 1202"
+  ],
+  "why": "Its staff and users can enforce fundamental rights against it.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR1"
+   ],
+   "micro": [
+    "Fundamental rights",
+    "Art 12"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Ajay Hasia (1981) gave tests for deciding whether a body is \"State\"",
+    "Pradeep Kumar Biswas (2002) uses financial, functional and administrative control"
+   ],
+   "traps": [
+    "BCCI was held not to be \"State\" in Zee Telefilms (2005), though writs under Art 226 can lie against it"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Widening reach of fundamental rights"
+   ],
+   "way": [
+    "Clear service rules in autonomous bodies"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which Article defines \"State\" for the purpose of Fundamental Rights?",
+    "opts": [
+     "Article 12",
+     "Article 13",
+     "Article 32",
+     "Article 36"
+    ],
+    "ans": "A",
+    "exp": "Art 36 uses the same meaning for the Directive Principles."
+   }
+  ],
+  "angles": [
+   "Should private bodies doing public functions be bound by fundamental rights?"
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 3",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-3/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0611-succession",
+  "date": "2026-11-06",
+  "cat": "SC judgment",
+  "subject": "Society",
+  "title": "J. Rajesh v. M. Kumaran (2026 INSC 1208): property inherited under Section 8, Hindu Succession Act is the heir's own",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices A.G. Masih and Sunita Agarwal",
+  "status": "new",
+  "summary": "A son who inherits from his father under Section 8 of the Hindu Succession Act, 1956 takes the property as his own. A grandson cannot claim a share as a Class I heir while his father is alive.",
+  "figures": [
+   "2026 INSC 1208"
+  ],
+  "why": "Clarifies the difference between ancestral and self-owned property.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2"
+   ],
+   "micro": [
+    "Personal law",
+    "Property rights"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The 2005 amendment made daughters coparceners by birth",
+    "Vineeta Sharma (2020) held that the father need not be alive in 2005"
+   ],
+   "traps": [
+    "The ruling does not reduce daughters' coparcenary rights"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Codified law versus customary joint family"
+   ],
+   "way": [
+    "Legal awareness on succession and wills"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Daughters were made coparceners by birth through an amendment in",
+    "opts": [
+     "1956",
+     "2005",
+     "1976",
+     "2015"
+    ],
+    "ans": "B",
+    "exp": "The Hindu Succession (Amendment) Act, 2005."
+   }
+  ],
+  "angles": [
+   "How have courts shaped gender justice in Hindu succession law?"
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 3",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-3/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1611-acquitted",
+  "date": "2026-11-16",
+  "cat": "SC judgment",
+  "subject": "Society",
+  "title": "Devilal Gond v. State of Chhattisgarh (2026 INSC 1226): ₹30 lakh for being kept in jail after acquittal",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices A.G. Masih and Sanjeev Sachdeva",
+  "status": "new",
+  "summary": "Keeping a person in prison after acquittal violates Article 21. The Court raised compensation from ₹2 lakh to ₹30 lakh and asked High Courts to consider a system to verify release of prisoners.",
+  "figures": [
+   "2026 INSC 1226",
+   "₹2 lakh raised to ₹30 lakh"
+  ],
+  "why": "Strengthens State liability for wrongful custody.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Art 21",
+    "Prison reforms",
+    "State accountability"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Rudul Sah (1983) first awarded compensation for illegal detention after acquittal",
+    "Prisons are a State List subject"
+   ],
+   "traps": [
+    "Compensation under public law is separate from a civil claim for damages"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Failure of court–prison communication"
+   ],
+   "way": [
+    "FASTER system for electronic release orders",
+    "Fix responsibility of officials"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Compensation for illegal detention as a public law remedy was first awarded in",
+    "opts": [
+     "Hussainara Khatoon",
+     "Sunil Batra",
+     "Rudul Sah v. State of Bihar",
+     "Maneka Gandhi"
+    ],
+    "ans": "C",
+    "exp": "Decided in 1983."
+   }
+  ],
+  "angles": [
+   "Wrongful detention shows the gap between rights on paper and in practice. Comment."
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 4",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-4/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1811-gramsabha",
+  "date": "2026-11-18",
+  "cat": "SC judgment",
+  "subject": "Society",
+  "title": "Bibol Toppo v. State of Odisha (2026 INSC 1244): Gram Sabha consent is mandatory before taking land in Scheduled Areas",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices Dipankar Datta and S.C. Sharma",
+  "status": "new",
+  "summary": "Prior consent of the Gram Sabha or Panchayat under Section 41(3) of the 2013 land acquisition law is mandatory in Scheduled Areas. Notifications for land in Sundargarh, Odisha were set aside.",
+  "figures": [
+   "2026 INSC 1244",
+   "About 273 hectares"
+  ],
+  "why": "Gives real force to tribal self-rule.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Fifth Schedule",
+    "PESA",
+    "Land acquisition"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "PESA is of 1996 and requires consultation with the Gram Sabha before land acquisition",
+    "Niyamgiri case (2013) upheld the role of Gram Sabhas"
+   ],
+   "traps": [
+    "PESA speaks of consultation; Section 41(3) of the 2013 Act requires prior consent",
+    "The Fifth Schedule does not apply to Assam, Meghalaya, Tripura and Mizoram"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Development versus tribal rights"
+   ],
+   "way": [
+    "Informed consent in local language",
+    "Independent record of Gram Sabha meetings"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Consent of the Gram Sabha for land acquisition in Scheduled Areas is required by",
+    "opts": [
+     "Forest Conservation Act, 1980",
+     "Mines Act, 1952",
+     "Environment (Protection) Act, 1986",
+     "RFCTLARR Act, 2013"
+    ],
+    "ans": "D",
+    "exp": "Section 41(3) of the Act."
+   }
+  ],
+  "angles": [
+   "Gram Sabha consent is the heart of tribal self-governance. Examine."
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 4",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-4/"
+   }
+  ],
+  "unverified": true
+ }
+]

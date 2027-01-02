@@ -1,0 +1,140 @@
+[
+ {
+  "id": "2211-api",
+  "date": "2026-11-22",
+  "cat": "Other",
+  "subject": "IR",
+  "title": "Asia Power Index 2026: India stays third",
+  "issuer": "Lowy Institute, Australia",
+  "status": "new",
+  "summary": "India ranks third of 27 countries with a score of 40.5, after the United States (78.9) and China (73.6). Its strongest area is future resources and its weakest is defence networks.",
+  "figures": [
+   "3rd of 27; score 40.5 (+0.5)",
+   "United States 78.9; China 73.6; Japan 38.6"
+  ],
+  "why": "India's influence is still below what its resources allow.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PSIR2"
+   ],
+   "micro": [
+    "India and Indo-Pacific",
+    "Balance of power"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Eight measures, such as military capability, diplomatic influence and defence networks",
+    "Power gap compares expected influence with actual influence"
+   ],
+   "traps": [
+    "It is made by an Australian think tank, not a government or the UN"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Rising power but limited alliances",
+    "Large gap with China"
+   ],
+   "way": [
+    "Deeper trade links with Asia",
+    "Defence partnerships"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Asia Power Index is released by",
+    "opts": [
+     "Lowy Institute",
+     "Brookings",
+     "SIPRI",
+     "RAND Corporation"
+    ],
+    "ans": "A",
+    "exp": "The Lowy Institute is based in Sydney."
+   }
+  ],
+  "angles": [
+   "India has the resources of a major power but not yet the influence. Discuss."
+  ],
+  "src": [
+   {
+    "t": "Lowy Institute: India",
+    "u": "https://power.lowyinstitute.org/countries/india/"
+   },
+   {
+    "t": "IBEF: India retains third spot",
+    "u": "https://www.ibef.org/news/india-retains-third-spot-in-lowy-institute-s-asia-power-index-2026-prime-minister-mr-narendra-modi-ranked-among-most-effective-regional-leaders"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "3011-gdp",
+  "date": "2026-11-30",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "India's GDP grew 7.9% in July–September 2026",
+  "issuer": "National Statistics Office, MoSPI",
+  "status": "new",
+  "summary": "Real GDP grew 7.9% in the second quarter of 2026-27, against 8.1% a year earlier. Industry and services led the growth, while the primary sector grew only 1.2%.",
+  "figures": [
+   "Real GDP 7.9%; nominal GDP 12.5%",
+   "Real GVA 7.8%",
+   "Secondary 9.6%, tertiary 8.8%, primary 1.2%",
+   "Investment (GFCF) 10.4%; private consumption 7.1%"
+  ],
+  "why": "Growth is strong, but farm growth is weak.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "National income",
+    "Growth"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Base year of the new GDP series is 2022-23",
+    "GDP = GVA + taxes on products - subsidies on products"
+   ],
+   "traps": [
+    "7.1% is growth in private consumption, not GDP"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Uneven growth across sectors"
+   ],
+   "way": [
+    "Raise farm productivity",
+    "Keep up public and private investment"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "GVA at basic prices is converted to GDP at market prices by",
+    "opts": [
+     "Adding depreciation",
+     "Adding product taxes and subtracting product subsidies",
+     "Subtracting net factor income from abroad",
+     "Adding transfer payments"
+    ],
+    "ans": "B",
+    "exp": "GDP = GVA + product taxes - product subsidies."
+   }
+  ],
+  "angles": [
+   "Is India's growth broad-based? Examine using recent sectoral data."
+  ],
+  "src": [
+   {
+    "t": "MoSPI press note, 30 November 2026",
+    "u": "https://mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+   }
+  ],
+  "unverified": false
+ }
+]

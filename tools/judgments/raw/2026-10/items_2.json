@@ -1,0 +1,561 @@
+[
+ {
+  "id": "1510-internet",
+  "date": "2026-10-15",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Just Rights for Children Alliance v. S. Harish (2026 INSC 1149): internet access is a fundamental right, including for children",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices J.B. Pardiwala and K. Vinod Chandran",
+  "status": "new",
+  "summary": "Access to and use of the internet is a fundamental right under Article 21 read with Article 19(1)(a), including for children. The Court disapproved of blanket bans on children but allowed proportionate, age-based safeguards. Digital safety and age-appropriate sex education should be part of the core curriculum.",
+  "figures": [
+   "2026 INSC 1149",
+   "Proposed national hash and URL database of child abuse material"
+  ],
+  "why": "Shapes the debate on banning social media for children and on platform duties.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS3",
+    "PSIR1"
+   ],
+   "micro": [
+    "Fundamental rights",
+    "Child protection",
+    "Internet regulation"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Anuradha Bhasin (2020) protected speech and trade over the internet",
+    "Faheema Shirin (Kerala High Court, 2019) recognised a right to internet access",
+    "POCSO Act is of 2012"
+   ],
+   "traps": [
+    "The right is not absolute; proportionate age-based limits are allowed",
+    "Some sites give 23 October, which is the date of reporting, not the judgment"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Digital inclusion versus child safety",
+    "Duties of intermediaries"
+   ],
+   "way": [
+    "Age-appropriate design of platforms",
+    "Digital literacy in schools"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which judgment held that freedom of speech and trade through the internet is constitutionally protected?",
+    "opts": [
+     "Anuradha Bhasin (2020)",
+     "Shreya Singhal (2015)",
+     "Puttaswamy (2017)",
+     "Vishaka (1997)"
+    ],
+    "ans": "A",
+    "exp": "Anuradha Bhasin v. Union of India dealt with internet shutdowns in Jammu and Kashmir."
+   }
+  ],
+  "angles": [
+   "Should children be banned from social media? Discuss using the principle of proportionality."
+  ],
+  "src": [
+   {
+    "t": "Verdictum: internet and children",
+    "u": "https://www.verdictum.in/supreme-court/just-rights-for-children-alliance-v-s-harish-2026-insc-1149-children-irrespective-of-age-fundamental-right-social-media-1624185"
+   },
+   {
+    "t": "Law Times Journal: October 2026 case snippets",
+    "u": "https://lawtimesjournal.in/case-snippets-supreme-court-judgments-of-october-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1510-yesbank",
+  "date": "2026-10-15",
+  "cat": "SC judgment",
+  "subject": "Economy",
+  "title": "YES Bank v. Axis Trustee (2026 INSC 1132): write-down of AT-1 bonds held invalid",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices Dipankar Datta and A.G. Masih",
+  "status": "new",
+  "summary": "The RBI-appointed Administrator could not write down Additional Tier-1 (AT-1) bonds after the write-down clause had been left out of the final reconstruction scheme. The Bombay High Court ruling was upheld.",
+  "figures": [
+   "2026 INSC 1132",
+   "AT-1 bonds: about ₹8,400 crore written down in 2020"
+  ],
+  "why": "Protects investors and the rule of law in bank rescues.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Banking regulation",
+    "Capital markets"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "AT-1 bonds are perpetual and count towards Tier-1 capital under Basel III",
+    "Reconstruction schemes are made under Section 45, Banking Regulation Act, 1949"
+   ],
+   "traps": [
+    "The Court did not say AT-1 bonds can never be written down"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Investor confidence versus bank stability"
+   ],
+   "way": [
+    "Clear order of loss absorption in rescue schemes",
+    "Better disclosure to retail investors"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Additional Tier-1 (AT-1) bonds are best described as",
+    "opts": [
+     "Short-term treasury bills",
+     "Perpetual bonds that can absorb bank losses",
+     "Deposits insured by DICGC",
+     "Sovereign gold bonds"
+    ],
+    "ans": "B",
+    "exp": "They have no fixed maturity and can be written down or converted in stress."
+   }
+  ],
+  "angles": [
+   "Bank rescues must balance financial stability with investor rights. Examine."
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1132",
+    "u": "https://www.verdictum.in/supreme-court/yes-bank-limited-v-axis-trustee-services-limited-2026-insc-1132-reserve-bank-of-india-rbis-regulatory-role-write-down-at-1-bonds-1624125"
+   },
+   {
+    "t": "SC Observer Law Reports, Vol 10 Issue 3",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-10-issue-3/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1610-affidavit",
+  "date": "2026-10-16",
+  "cat": "SC judgment",
+  "subject": "Ethics",
+  "title": "Rajkumar Madki v. Shailendra Beldale (2026 INSC 1138): private complaint allowed for false election affidavits",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices Dipankar Datta and Sheel Nagu",
+  "status": "new",
+  "summary": "A private complaint under Section 125A of the Representation of the People Act, 1951 for false election affidavits is not barred by Section 195 CrPC. On the facts, the High Court order quashing the case was still upheld.",
+  "figures": [
+   "2026 INSC 1138",
+   "Section 125A, RP Act"
+  ],
+  "why": "Voters, not only officials, can act against false disclosure.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4"
+   ],
+   "micro": [
+    "Electoral reforms",
+    "Transparency",
+    "Probity"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Section 125A punishes false information or hiding information in the nomination affidavit",
+    "ADR case (2002) recognised the voter's right to know candidates' background"
+   ],
+   "traps": [
+    "The complaint is allowed in law, but this particular case did not proceed"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Right to know of voters",
+    "Weak punishment for false affidavits"
+   ],
+   "way": [
+    "Time-bound trial of affidavit cases",
+    "Independent checking of affidavits"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The voters' right to know the criminal and financial background of candidates was recognised in",
+    "opts": [
+     "S.R. Bommai",
+     "Indira Sawhney",
+     "Union of India v. ADR (2002)",
+     "Maneka Gandhi"
+    ],
+    "ans": "C",
+    "exp": "It was read into Art 19(1)(a)."
+   }
+  ],
+  "angles": [
+   "Honest disclosure by candidates is the first test of probity in public life. Comment."
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1138",
+    "u": "https://www.verdictum.in/supreme-court/sri-rajkumar-madki-v-dr-shailendra-beldal-2026-insc-1138-complaint-sec125a-representation-of-people-act-1624193"
+   },
+   {
+    "t": "SC Observer Law Reports, Vol 10 Issue 4",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-10-issue-4/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1610-temple",
+  "date": "2026-10-16",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "K. Ramalingam v. Government of Tamil Nadu (2026 INSC 1144): State is custodian, not owner, of temple property",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices P.S. Narasimha and Alok Aradhe",
+  "status": "new",
+  "summary": "The Court held that the State is only a custodian of temple property. A gift to the State of inam land meant for a temple's support is void from the beginning under the Tamil Nadu HR&CE Act, 1959.",
+  "figures": [
+   "2026 INSC 1144",
+   "Tamil Nadu HR&CE Act, 1959"
+  ],
+  "why": "Limits government control over property of religious institutions.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1"
+   ],
+   "micro": [
+    "Arts 25 and 26",
+    "State and religion",
+    "Temple administration"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Art 26 gives religious denominations the right to manage their affairs and property",
+    "A Hindu deity is treated as a juristic person that can own property"
+   ],
+   "traps": [
+    "The ruling does not end State regulation of temple administration"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Secular regulation versus religious autonomy"
+   ],
+   "way": [
+    "Digital records of temple land",
+    "Independent audit of endowments"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The right of a religious denomination to own and administer property is given in",
+    "opts": [
+     "Article 25",
+     "Article 27",
+     "Article 28",
+     "Article 26"
+    ],
+    "ans": "D",
+    "exp": "Art 26(c) and (d)."
+   }
+  ],
+  "angles": [
+   "How far should the State control religious endowments in a secular democracy?"
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1144",
+    "u": "https://www.verdictum.in/supreme-court/k-ramalingam-v-government-of-tamil-nadu-rep-by-its-secretary-2026-insc-1144-property-of-religiouscharitable-institutions-1624191"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1610-water",
+  "date": "2026-10-16",
+  "cat": "SC judgment",
+  "subject": "Environment",
+  "title": "S. Gururaj case (2026 INSC 1146): zoning cannot end the State's rights over water bodies",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices S.V. Bhatti and N.V. Anjaria",
+  "status": "new",
+  "summary": "Residential zoning does not extinguish the State's rights over a water body. The Court affirmed demolition of 20 flats, to follow allotment of alternative housing.",
+  "figures": [
+   "2026 INSC 1146",
+   "20 flats to be demolished"
+  ],
+  "why": "Strengthens protection of urban lakes from encroachment.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS1"
+   ],
+   "micro": [
+    "Wetland conservation",
+    "Urban flooding",
+    "Public trust doctrine"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The public trust doctrine was applied in M.C. Mehta v. Kamal Nath (1997)",
+    "Hinch Lal Tiwari (2001) protected village ponds"
+   ],
+   "traps": [
+    "A planning permit does not make land on a water body legal"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Urban flooding and lost lakes",
+    "Rights of home buyers"
+   ],
+   "way": [
+    "Map and notify all water bodies",
+    "Fix liability on officials and builders"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The public trust doctrine, under which the State holds natural resources for the people, was applied in",
+    "opts": [
+     "M.C. Mehta v. Kamal Nath",
+     "Minerva Mills",
+     "Olga Tellis",
+     "Vishaka"
+    ],
+    "ans": "A",
+    "exp": "The 1997 ruling applied the doctrine to the river Beas."
+   }
+  ],
+  "angles": [
+   "Encroachment of water bodies is a failure of urban governance. Discuss."
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1146",
+    "u": "https://www.verdictum.in/supreme-court/gururaj-v-the-additional-chief-secretarycommissioner-of-land-administration-and-others-2026-insc-1146-1624269"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1610-bribe",
+  "date": "2026-10-16",
+  "cat": "SC judgment",
+  "subject": "Ethics",
+  "title": "Tejaram v. State of Rajasthan (2026 INSC 1147): no Section 17A protection for demanding a bribe",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices S.V. Bhatti and N.V. Anjaria",
+  "status": "new",
+  "summary": "Demanding a bribe is not an act connected with official duty. So prior approval under Section 17A of the Prevention of Corruption Act is not needed to investigate it.",
+  "figures": [
+   "2026 INSC 1147",
+   "Section 17A, PC Act"
+  ],
+  "why": "Stops the approval rule from shielding corrupt officials.",
+  "link": {
+   "papers": [
+    "GS4",
+    "GS2"
+   ],
+   "micro": [
+    "Corruption",
+    "Accountability of civil servants"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Section 17A was added in 2018 and requires prior approval to probe decisions taken in official duty",
+    "Section 19 deals with sanction for prosecution"
+   ],
+   "traps": [
+    "Section 17A (investigation) is different from Section 19 (prosecution)"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Protecting honest officers versus punishing the corrupt"
+   ],
+   "way": [
+    "Time limits for approvals",
+    "Independent approval body"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Section 17A of the Prevention of Corruption Act, 1988 deals with",
+    "opts": [
+     "Sanction for prosecution",
+     "Prior approval for investigation",
+     "Attachment of property",
+     "Protection of whistle-blowers"
+    ],
+    "ans": "B",
+    "exp": "It was inserted by the 2018 amendment."
+   }
+  ],
+  "angles": [
+   "How can the law protect honest officers without protecting corrupt ones?"
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1147",
+    "u": "https://www.verdictum.in/supreme-court/tejaram-v-state-of-rajasthan-2026-insc-1147-bribe-criminal-act-official-functions-sec17a-pc-act-1624195"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2610-rti",
+  "date": "2026-10-26",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Muppathadam Service Co-operative Bank case (2026 INSC 1153): co-operative records can be reached through RTI",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices J.B. Pardiwala and K. Vinod Chandran",
+  "status": "new",
+  "summary": "Records of a co-operative bank fall within \"information\" under Section 2(f) of the RTI Act when a public authority can access them. A member cannot be refused using Sections 8(1)(d) or 8(1)(j). The Joint Registrar must supply the papers within two weeks.",
+  "figures": [
+   "2026 INSC 1153",
+   "2 weeks to give documents"
+  ],
+  "why": "Improves transparency in co-operatives even when they are not public authorities.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "RTI Act",
+    "Co-operatives",
+    "Transparency"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Section 2(f) covers information on a private body that a public authority can access under any law",
+    "Thalappalam (2013) held that co-operative societies are not public authorities merely because they are registered"
+   ],
+   "traps": [
+    "The ruling does not make every co-operative a \"public authority\""
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Member rights in co-operatives",
+    "Privacy versus transparency"
+   ],
+   "way": [
+    "Proactive disclosure by co-operatives"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Under the RTI Act, information about a private body can be obtained if",
+    "opts": [
+     "The body has over 100 workers",
+     "The body is a co-operative",
+     "A public authority can access it under any law",
+     "The Governor approves"
+    ],
+    "ans": "C",
+    "exp": "This is part of the definition in Section 2(f)."
+   }
+  ],
+  "angles": [
+   "Transparency in co-operatives is essential for economic democracy. Discuss."
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 1",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-1/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "2710-uapa",
+  "date": "2026-10-27",
+  "cat": "SC judgment",
+  "subject": "Security",
+  "title": "Union of India v. Mohamed Rifas (2026 INSC 1160): UAPA and bail for a foreigner who overstayed",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices Aravind Kumar and Vipul M. Pancholi",
+  "status": "new",
+  "summary": "The bar on bail in Section 43D(7) of the UAPA does not stop default bail for a foreigner who entered India legally and then overstayed. The High Court bail order was restored.",
+  "figures": [
+   "2026 INSC 1160",
+   "Section 43D(7), UAPA"
+  ],
+  "why": "Separates illegal entry from overstaying and protects the right to default bail.",
+  "link": {
+   "papers": [
+    "GS3",
+    "GS2"
+   ],
+   "micro": [
+    "Internal security laws",
+    "Art 21",
+    "Bail"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Under the UAPA, time for investigation can be extended up to 180 days",
+    "Art 21 protects all persons, including foreigners"
+   ],
+   "traps": [
+    "Section 43D(7) covers foreigners who entered unauthorisedly or illegally",
+    "Default bail is a right when the charge sheet is late; it is not a finding of innocence"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Liberty versus national security"
+   ],
+   "way": [
+    "Faster investigation and trial in UAPA cases"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which fundamental right is available to both citizens and foreigners?",
+    "opts": [
+     "Article 15",
+     "Article 16",
+     "Article 19",
+     "Article 21"
+    ],
+    "ans": "D",
+    "exp": "Arts 15, 16 and 19 are for citizens only."
+   }
+  ],
+  "angles": [
+   "Strict bail rules in special laws should remain the exception. Examine."
+  ],
+  "src": [
+   {
+    "t": "SC Observer Law Reports, Vol 11 Issue 1",
+    "u": "https://www.scobserver.in/journal/sco-lr-2026-volume-11-issue-1/"
+   }
+  ],
+  "unverified": true
+ }
+]

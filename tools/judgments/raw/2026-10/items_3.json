@@ -1,0 +1,581 @@
+[
+ {
+  "id": "2910-kpsc",
+  "date": "2026-10-29",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Srinivasa T. v. State of Karnataka (2026 INSC 1173): law reviving a tainted 2011 selection struck down",
+  "issuer": "Supreme Court of India",
+  "bench": "Justices J.B. Pardiwala and K. Vinod Chandran",
+  "status": "new",
+  "summary": "The Court struck down the 2022 Karnataka Act that validated the cancelled 2011 civil service selection. A legislature can change the basis of a judgment, but it cannot simply cancel a final court decision.",
+  "figures": [
+   "2026 INSC 1173",
+   "362 candidates in the 2011 selection"
+  ],
+  "why": "Protects separation of powers and merit in recruitment.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS4",
+    "PSIR1"
+   ],
+   "micro": [
+    "Separation of powers",
+    "Public Service Commissions",
+    "Art 14"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "A validating law must remove the defect on which the judgment was based",
+    "Art 320 lists functions of Public Service Commissions"
+   ],
+   "traps": [
+    "Legislatures can pass validating laws; they cannot directly overrule a judgment between the parties"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Integrity of public recruitment",
+    "Hardship of honest candidates"
+   ],
+   "way": [
+    "Strong and transparent Public Service Commissions"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "A validating law passed after a court judgment is valid only if it",
+    "opts": [
+     "Removes the defect pointed out in the judgment",
+     "Is approved by the court",
+     "Gets a two-thirds majority",
+     "Is placed in the Ninth Schedule"
+    ],
+    "ans": "A",
+    "exp": "It must change the basis of the judgment."
+   }
+  ],
+  "angles": [
+   "Distinguish between a validating law and legislative overruling of a judgment."
+  ],
+  "src": [
+   {
+    "t": "Verdictum: 2026 INSC 1173",
+    "u": "https://www.verdictum.in/supreme-court/srinivasa-t-v-the-state-of-karnataka-2026-insc-1173-2011-kpsc-recruitment-tainted-employees-1624795"
+   },
+   {
+    "t": "Bar and Bench",
+    "u": "https://www.barandbench.com/amp/story/news/supreme-court-strikes-down-karnataka-law-protecting-tainted-appointments-questions-high-court-ruling"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "3010-clips",
+  "date": "2026-10-30",
+  "cat": "SC judgment",
+  "subject": "Polity",
+  "title": "Courtroom video clips: SC wants guidelines with penalties for misuse",
+  "issuer": "Supreme Court of India",
+  "bench": "CJI Surya Kant, Justices Joymalya Bagchi and V. Mohana",
+  "status": "new",
+  "summary": "On 9 October the Court asked the Union to frame guidelines against commercial use and misrepresentation of courtroom clips. On 30 October it said the policy must provide action against violators. The interim order of 24 July restricting such clips continues.",
+  "figures": [
+   "Interim order dated 24 July 2026",
+   "News outlets are exempt from it"
+  ],
+  "why": "Balances open justice with the dignity of court proceedings.",
+  "link": {
+   "papers": [
+    "GS2"
+   ],
+   "micro": [
+    "Open courts",
+    "Live streaming",
+    "Freedom of speech"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Swapnil Tripathi (2018) allowed live streaming of important cases",
+    "Art 145(4) requires Supreme Court judgments to be delivered in open court"
+   ],
+   "traps": [
+    "Live streaming itself has not been stopped"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Open justice versus distortion on social media"
+   ],
+   "way": [
+    "Official archive of hearings",
+    "Clear fair-use rules"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Live streaming of Supreme Court proceedings was allowed in",
+    "opts": [
+     "Naresh Mirajkar (1966)",
+     "Swapnil Tripathi (2018)",
+     "Arnab Goswami (2020)",
+     "Prashant Bhushan (2020)"
+    ],
+    "ans": "B",
+    "exp": "Swapnil Tripathi v. Supreme Court of India."
+   }
+  ],
+  "angles": [
+   "Does live streaming strengthen or weaken public trust in courts?"
+  ],
+  "src": [
+   {
+    "t": "SC Observer: no question of gagging",
+    "u": "https://www.scobserver.in/journal/no-question-of-gagging-supreme-court-seeks-guidelines-on-disseminating-courtroom-clips/"
+   },
+   {
+    "t": "SC Observer: teeth in curbs on clips",
+    "u": "https://www.scobserver.in/journal/supreme-court-wants-teeth-in-curbs-on-courtroom-clips/"
+   },
+   {
+    "t": "SC Observer Monthly Review: October 2026",
+    "u": "https://www.scobserver.in/journal/monthly-review-october-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0610-wb",
+  "date": "2026-10-06",
+  "cat": "International report",
+  "subject": "Economy",
+  "title": "World Bank India Development Update, October 2026: growth of 7.1% in 2026-27",
+  "issuer": "World Bank",
+  "status": "new",
+  "summary": "The World Bank projects India's growth at 7.1% in 2026-27, citing strong domestic demand. The report's special theme is artificial intelligence and jobs. External risks are high.",
+  "figures": [
+   "India: 7.1% in 2026-27",
+   "South Asia: 6.9% in 2026",
+   "Global Capability Centres: 2.36 million professionals in 2025",
+   "Private AI investment: $4.1 billion in 2025"
+  ],
+  "why": "Gives an outside view of growth, AI-led services and external risks.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Growth",
+    "Services sector",
+    "AI and employment"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "India Development Update is a World Bank report on the Indian economy",
+    "Global Capability Centres are in-house service units of multinational firms"
+   ],
+   "traps": [
+    "This forecast (7.1%) is the World Bank's; the IMF gave 7% in October 2026"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "AI as a job creator and a threat"
+   ],
+   "way": [
+    "Skilling for AI",
+    "Ease of doing business"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The \"India Development Update\" is published by",
+    "opts": [
+     "IMF",
+     "NITI Aayog",
+     "World Bank",
+     "ADB"
+    ],
+    "ans": "C",
+    "exp": "It is a regular World Bank publication."
+   }
+  ],
+  "angles": [
+   "Can India turn artificial intelligence into a source of quality jobs?"
+  ],
+  "src": [
+   {
+    "t": "World Bank press release, 6 October 2026",
+    "u": "https://www.worldbank.org/en/news/press-release/2026/10/06/india-development-update-oct-2026"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "0710-mpc",
+  "date": "2026-10-07",
+  "cat": "Indian report",
+  "subject": "Economy",
+  "title": "RBI Monetary Policy, October 2026: repo rate raised to 5.50%",
+  "issuer": "Reserve Bank of India (MPC)",
+  "status": "new",
+  "summary": "The MPC raised the repo rate by 25 basis points to 5.50%, the first increase since February 2023. The stance changed from neutral to calibrated tightening by a 4-2 vote.",
+  "figures": [
+   "Repo 5.50%, SDF 5.25%, MSF 5.75%",
+   "CRR unchanged at 3%",
+   "GDP growth 2026-27: 7.1%",
+   "CPI inflation 2026-27: 5.2%"
+  ],
+  "why": "Shows the response to inflation driven by high oil prices, a weaker rupee and El Niño risk.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Monetary policy",
+    "Inflation targeting"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The MPC has six members under Section 45ZB of the RBI Act",
+    "The inflation target is 4% with a band of 2% to 6%",
+    "SDF is the lower end and MSF the upper end of the policy corridor"
+   ],
+   "traps": [
+    "The rate decision was unanimous; the stance was 4-2",
+    "Calibrated tightening means rate cuts are off the table for now"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Limits of rate hikes against supply-side inflation"
+   ],
+   "way": [
+    "Supply-side steps on food and fuel along with monetary policy"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "In the RBI's liquidity adjustment corridor, the floor rate is the",
+    "opts": [
+     "Repo rate",
+     "Bank rate",
+     "MSF rate",
+     "Standing Deposit Facility rate"
+    ],
+    "ans": "D",
+    "exp": "SDF is the floor and MSF is the ceiling."
+   }
+  ],
+  "angles": [
+   "How effective is monetary policy when inflation comes from supply shocks?"
+  ],
+  "src": [
+   {
+    "t": "CorpLawUpdates: MPC minutes, October 2026",
+    "u": "https://www.corplawupdates.in/updates/rbi-mpc-minutes-october-2026-repo-rate-5-50-rate-cuts-off-table"
+   },
+   {
+    "t": "Pravia: MPC note, 9 October 2026",
+    "u": "http://www.pravia.in/public/storage/macro-research/1792044540_Monetary_Policy_Committee_Meeting_-_Oct_2026.pdf"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "0910-henley",
+  "date": "2026-10-09",
+  "cat": "Other",
+  "subject": "IR",
+  "title": "Henley Passport Index, October 2026: India 84th",
+  "issuer": "Henley & Partners",
+  "status": "new",
+  "summary": "India ranked 84th, with access to 55 destinations without a prior visa. The rank was 85th in October 2025, but the number of destinations was higher then (57). Singapore is first.",
+  "figures": [
+   "India: 84th",
+   "55 destinations",
+   "Singapore: 193 destinations"
+  ],
+  "why": "An indicator of travel freedom and of visa diplomacy.",
+  "link": {
+   "papers": [
+    "GS2",
+    "PRELIMS"
+   ],
+   "micro": [
+    "International relations",
+    "Indices"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The index covers 199 passports and 227 destinations",
+    "It uses data from the International Air Transport Association (IATA)"
+   ],
+   "traps": [
+    "Rank can improve even when the number of destinations falls",
+    "It is a private index, not a UN index"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Passport strength and economic diplomacy"
+   ],
+   "way": [
+    "More visa-free agreements"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The Henley Passport Index mainly measures",
+    "opts": [
+     "Destinations accessible without a prior visa",
+     "Number of passports issued",
+     "Quality of airports",
+     "Number of migrants"
+    ],
+    "ans": "A",
+    "exp": "Access without a prior visa decides the score."
+   }
+  ],
+  "angles": [
+   "What does passport strength tell us about a country's soft power?"
+  ],
+  "src": [
+   {
+    "t": "Adda247: Henley Passport Index, October 2026",
+    "u": "https://currentaffairs.adda247.com/indias-passport-ranks-84th-in-henley-passport-index-october-2026/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1210-mpi",
+  "date": "2026-10-12",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "Global Multidimensional Poverty Index 2026: poverty rises for the first time since 2010",
+  "issuer": "UNDP and Oxford Poverty and Human Development Initiative (OPHI)",
+  "status": "new",
+  "summary": "About 1.2 billion people in 108 countries live in acute multidimensional poverty. In India, the share of poor people fell from 55.1% in 2005-06 to 16.4% in 2019-21.",
+  "figures": [
+   "1.2 billion poor people (18.9%) in 108 countries",
+   "83.3% of the poor live in rural areas",
+   "India: 55.1% (2005-06) to 16.4% (2019-21)"
+  ],
+  "why": "Shows India's long-term progress, but its figure still rests on NFHS-5 data.",
+  "link": {
+   "papers": [
+    "GS1",
+    "GS2",
+    "GS3",
+    "ESSAY"
+   ],
+   "micro": [
+    "Poverty",
+    "Human development",
+    "SDG 1"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Three dimensions: health, education and standard of living; ten indicators",
+    "A person is poor if deprived in one-third or more of the weighted indicators"
+   ],
+   "traps": [
+    "India's figure is from 2019-21, not 2026",
+    "The global MPI has 10 indicators; India's national MPI has 12"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Income poverty versus multidimensional poverty"
+   ],
+   "way": [
+    "Target nutrition and schooling gaps",
+    "Use NFHS-6 data for new estimates"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "How many indicators does the Global Multidimensional Poverty Index use?",
+    "opts": [
+     "8",
+     "10",
+     "12",
+     "15"
+    ],
+    "ans": "B",
+    "exp": "There are 10 indicators under three dimensions. India's national MPI uses 12."
+   }
+  ],
+  "angles": [
+   "Poverty is more than lack of income. Discuss with reference to the MPI."
+  ],
+  "src": [
+   {
+    "t": "OPHI: Global MPI 2026",
+    "u": "https://ophi.org.uk/global-mpi/2026"
+   },
+   {
+    "t": "Global MPI 2026 Statistical Update",
+    "u": "https://ophi.org.uk/sites/default/files/2026-10/OPHI_UNDP_2026_GMPI_Statistical_Update.pdf"
+   }
+  ],
+  "unverified": false
+ },
+ {
+  "id": "1310-weo",
+  "date": "2026-10-13",
+  "cat": "International report",
+  "subject": "Economy",
+  "title": "IMF World Economic Outlook, October 2026: India to grow 7%",
+  "issuer": "International Monetary Fund",
+  "status": "new",
+  "summary": "The IMF projects India's growth at 7% in both 2026-27 and 2027-28, among the fastest of major economies. Global growth is put at 3.1% in 2026 and 3.4% in 2027.",
+  "figures": [
+   "India: 7% in 2026-27 and 2027-28",
+   "World: 3.1% (2026), 3.4% (2027)",
+   "China: 4.5% (2026)",
+   "India inflation: 5% in 2026"
+  ],
+  "why": "A key reference for India's place in the world economy.",
+  "link": {
+   "papers": [
+    "GS3"
+   ],
+   "micro": [
+    "Growth",
+    "Global economy"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "The IMF publishes the World Economic Outlook in April and October, with updates in January and July",
+    "The World Bank publishes Global Economic Prospects"
+   ],
+   "traps": [
+    "On a calendar-year basis the IMF figure for 2026 is 7.4%"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Resilience versus external shocks"
+   ],
+   "way": [
+    "Raise private investment",
+    "Diversify energy imports"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "The World Economic Outlook is published by",
+    "opts": [
+     "World Bank",
+     "WEF",
+     "IMF",
+     "UNCTAD"
+    ],
+    "ans": "C",
+    "exp": "It is the IMF's flagship report."
+   }
+  ],
+  "angles": [
+   "What explains India's growth in a weak global economy?"
+  ],
+  "src": [
+   {
+    "t": "DD India, 13 October 2026",
+    "u": "https://ddindia.co.in/2026/10/imf-raises-indias-growth-forecast-to-7-for-2026-keeps-it-among-fastest-growing-major-economies/"
+   }
+  ],
+  "unverified": true
+ },
+ {
+  "id": "1410-ghi",
+  "date": "2026-10-14",
+  "cat": "International report",
+  "subject": "Society",
+  "title": "Global Hunger Index 2026: India 100th of 122",
+  "issuer": "Welthungerhilfe, Helvetas and IFHV",
+  "status": "new",
+  "summary": "India scored 24.1, in the \"serious\" category. Its child wasting rate of 19% is the highest in the report. The index advises against comparing ranks across years.",
+  "figures": [
+   "Rank 100 of 122; score 24.1",
+   "Undernourishment 9.8%",
+   "Child wasting 19.0%, stunting 29.3%",
+   "Under-five mortality 2.7%"
+  ],
+  "why": "Child nutrition remains weak despite food security.",
+  "link": {
+   "papers": [
+    "GS2",
+    "GS1",
+    "GS3",
+    "ESSAY"
+   ],
+   "micro": [
+    "Hunger",
+    "Malnutrition",
+    "SDG 2"
+   ]
+  },
+  "pre": {
+   "facts": [
+    "Four indicators: undernourishment, child stunting, child wasting and child mortality",
+    "Sri Lanka (53), Nepal (72) and Bangladesh (84) are ahead; Pakistan (106) and Afghanistan (108) are behind"
+   ],
+   "traps": [
+    "A lower score is better",
+    "Scores can be compared only for 2000, 2006, 2012, 2018 and 2026",
+    "The 2026 publishers are Welthungerhilfe, Helvetas and IFHV"
+   ]
+  },
+  "mains": {
+   "dims": [
+    "Hidden hunger despite surplus grain",
+    "Dispute over method"
+   ],
+   "way": [
+    "Focus on the first 1,000 days",
+    "Better diet diversity in PDS and mid-day meals"
+   ]
+  },
+  "mcq": [
+   {
+    "q": "Which of these is NOT an indicator in the Global Hunger Index?",
+    "opts": [
+     "Child wasting",
+     "Undernourishment",
+     "Under-five mortality",
+     "Anaemia among women"
+    ],
+    "ans": "D",
+    "exp": "The fourth indicator is child stunting."
+   }
+  ],
+  "angles": [
+   "Why does child malnutrition persist in a food-surplus country?"
+  ],
+  "src": [
+   {
+    "t": "Global Hunger Index: India",
+    "u": "https://www.globalhungerindex.org/india.html"
+   },
+   {
+    "t": "Global Hunger Index: ranking",
+    "u": "https://www.globalhungerindex.org/ranking.html"
+   },
+   {
+    "t": "Release date: padhai.ai",
+    "u": "https://padhai.ai/economy/global-hunger-index-2026-ranking-score-and-data-for-india"
+   }
+  ],
+  "unverified": false
+ }
+]
